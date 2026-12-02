@@ -404,6 +404,10 @@ people:
       role: "Staging"
       name: "Frank Gregory"
       person_id: "35506"
+    - department: "direction"
+      role: "Director"
+      name: "Frank Gregory"
+      person_id: "35506"
   producers:
     - role: "producer"
       name: "Sidney Phillips"
@@ -584,6 +588,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Frank Gregory |
 | Staging | Frank Gregory |
 | director (staging) | Frank Gregory |
 
@@ -644,3 +649,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Girls in Uniform](https://en.wikipedia.org/wiki/Girls_in_Uniform) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/girls-in-uniform-11703): opening-night credits, orchestra and understudies.

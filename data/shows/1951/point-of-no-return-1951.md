@@ -239,6 +239,18 @@ people:
       role: "Assistant to the Costume Designer"
       name: "Frank Spencer"
       person_id: "35974"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Mainbocher"
+      person_id: "pbp-mainbocher"
   producers:
     - role: "producer"
       name: "Leland Hayward"
@@ -292,6 +304,12 @@ people:
     - role: "Press Representative"
       name: "Lorella Val Mery"
       person_id: "68534"
+    - role: "Company Manager"
+      name: "Abe Cohen"
+      person_id: "555"
+    - role: "Publicity Assistant"
+      name: "Betty Lee Hunt"
+      person_id: "10692"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -598,8 +616,11 @@ No music credits recorded.
 | --- | --- |
 | Assistant to the Costume Designer | Frank Spencer |
 | Costume Design | Mainbocher |
+| Costume Designer | Mainbocher |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | assistant to the costume designer | Frank Spencer |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Jo Mielziner |
@@ -617,9 +638,11 @@ No music credits recorded.
 | --- | --- |
 | Assistant Stage Manager | James Jolley |
 | Casting | Marshall Jamison |
+| Company Manager | Abe Cohen |
 | General Manager | Herman Bernstein |
 | Press Representative | Abner D Klipstein, Leo Freedman, Lorella Val Mery |
 | Production Stage Manager | David Gray Jr. |
+| Publicity Assistant | Betty Lee Hunt |
 | Stage Manager | Robert Linden |
 | assistant stage manager | James Jolley |
 | casting | Marshall Jamison |
@@ -693,6 +716,7 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Point of No Return (play)](https://en.wikipedia.org/wiki/Point_of_No_Return_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/point-of-no-return-1984): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -204,6 +204,10 @@ people:
       role: "Source Material"
       name: "Vicki Baum"
       person_id: "107087"
+    - department: "writing"
+      role: "Writer"
+      name: "W A Drake"
+      person_id: "108645"
     - department: "direction"
       role: "assistant director"
       name: "Fritz Feld"
@@ -222,6 +226,10 @@ people:
       person_id: "3554"
     - department: "design"
       role: "Scenic Design"
+      name: "Aline Bernstein"
+      person_id: "3554"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Aline Bernstein"
       person_id: "3554"
   producers:
@@ -410,6 +418,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Aline Bernstein |
+| Scenic Designer | Aline Bernstein |
 | scenic designer | Aline Bernstein |
 
 ## Producing and Management
@@ -477,3 +486,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Grand Hotel (play)](https://en.wikipedia.org/wiki/Grand_Hotel_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/grand-hotel-11262): opening-night credits, orchestra and understudies.

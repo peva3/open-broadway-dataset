@@ -1017,6 +1017,14 @@ people:
       role: "Musical Director"
       name: "Gustave Salzer"
       person_id: "42279"
+    - department: "music"
+      role: "Composer"
+      name: "Walter Donaldson"
+      person_id: "109020"
+    - department: "music"
+      role: "Lyricist"
+      name: "Gus Kahn"
+      person_id: "42191"
     - department: "writing"
       role: "source material (based on play)"
       name: "Owen Davis"
@@ -1029,6 +1037,10 @@ people:
       role: "Source Material (from \"The Nervous Wreck\")"
       name: "Owen Davis"
       person_id: "86400"
+    - department: "writing"
+      role: "Book Writer"
+      name: "William Anthony McGuire"
+      person_id: "110182"
     - department: "direction"
       role: "choreographer"
       name: "Seymour Felix"
@@ -1063,6 +1075,14 @@ people:
       person_id: "60074"
     - department: "design"
       role: "Costume Design"
+      name: "John Harkrider"
+      person_id: "57660"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Joseph Urban"
+      person_id: "60074"
+    - department: "design"
+      role: "Costume Designer"
       name: "John Harkrider"
       person_id: "57660"
   producers:
@@ -1322,6 +1342,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Walter Donaldson |
+| Lyricist | Gus Kahn |
 | Musical Director | Gustave Salzer |
 | composer | Walter Donaldson |
 | lyricist | Gus Kahn |
@@ -1342,7 +1364,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John Harkrider |
+| Costume Designer | John Harkrider |
 | Scenic Design | Joseph Urban |
+| Scenic Designer | Joseph Urban |
 | costume designer | John Harkrider |
 | scenic designer | Joseph Urban |
 
@@ -1403,3 +1427,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Whoopee!](https://en.wikipedia.org/wiki/Whoopee%21) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/whoopee-10796): opening-night credits, orchestra and understudies.

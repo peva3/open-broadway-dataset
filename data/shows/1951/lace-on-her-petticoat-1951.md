@@ -99,6 +99,10 @@ people:
       role: "Staging"
       name: "Herman Shumlin"
       person_id: "46845"
+    - department: "direction"
+      role: "Director"
+      name: "Herman Shumlin"
+      person_id: "46845"
     - department: "design"
       role: "costume designer"
       name: "Hazel Roy"
@@ -115,6 +119,14 @@ people:
       role: "Costume Design"
       name: "Hazel Roy"
       person_id: "44804"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Samuel Leve"
+      person_id: "98375"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Hazel Roy"
+      person_id: "44804"
   producers:
     - role: "Producer"
       name: "Herman Shumlin"
@@ -126,6 +138,9 @@ people:
     - role: "General Stage Manager"
       name: "James S Gelb"
       person_id: "52116"
+    - role: "General Stage Manager"
+      name: "James Gelb"
+      person_id: "51555"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -285,6 +300,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Herman Shumlin |
 | Staging | Herman Shumlin |
 | director (staging) | Herman Shumlin |
 
@@ -293,7 +309,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Hazel Roy |
+| Costume Designer | Hazel Roy |
 | Scenic Design | Samuel Leve |
+| Scenic Designer | Samuel Leve |
 | costume designer | Hazel Roy |
 | scenic designer | Samuel Leve |
 
@@ -307,7 +325,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Stage Manager | James S Gelb |
+| General Stage Manager | James Gelb, James S Gelb |
 | general stage manager | James Gelb |
 
 ## Orchestra
@@ -363,4 +381,5 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Lace on Her Petticoat](https://en.wikipedia.org/wiki/Lace_on_Her_Petticoat) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/lace-on-her-petticoat-1953): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

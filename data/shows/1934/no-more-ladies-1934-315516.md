@@ -148,12 +148,20 @@ people:
       role: "Staging"
       name: "Harry Wagstaff Gribble"
       person_id: "44489"
+    - department: "direction"
+      role: "Director"
+      name: "Harry Wagstaff Gribble"
+      person_id: "44489"
     - department: "design"
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
     - department: "design"
       role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Watson Barratt"
       person_id: "109569"
   producers:
@@ -295,6 +303,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harry Wagstaff Gribble |
 | Staging | Harry Wagstaff Gribble |
 | director (staging) | Harry Wagstaff Gribble |
 
@@ -303,6 +312,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Watson Barratt |
+| Scenic Designer | Watson Barratt |
 | scenic designer | Watson Barratt |
 
 ## Producing and Management
@@ -358,3 +368,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [No More Ladies (play)](https://en.wikipedia.org/wiki/No_More_Ladies_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/no-more-ladies-11904): opening-night credits, orchestra and understudies.

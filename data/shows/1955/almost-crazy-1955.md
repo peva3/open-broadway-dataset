@@ -323,6 +323,30 @@ people:
       role: "Musical Director"
       name: "Al Rickey"
       person_id: "1664"
+    - department: "music"
+      role: "Composer"
+      name: "Portia Nelson"
+      person_id: "90358"
+    - department: "music"
+      role: "Composer"
+      name: "Raymond Taylor"
+      person_id: "91807"
+    - department: "music"
+      role: "Composer"
+      name: "James Shelton"
+      person_id: "52147"
+    - department: "music"
+      role: "Lyricist"
+      name: "Portia Nelson"
+      person_id: "90358"
+    - department: "music"
+      role: "Lyricist"
+      name: "Raymond Taylor"
+      person_id: "91807"
+    - department: "music"
+      role: "Lyricist"
+      name: "James Shelton"
+      person_id: "52147"
     - department: "writing"
       role: "director (sketches director)"
       name: "Christopher Hewett"
@@ -345,6 +369,22 @@ people:
       person_id: "pbp-robertabernstein"
     - department: "writing"
       role: "Sketches Director"
+      name: "Christopher Hewett"
+      person_id: "18091"
+    - department: "writing"
+      role: "Sketches by"
+      name: "James Shelton"
+      person_id: "52147"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Hal Hackady"
+      person_id: "42895"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Robert A. Bernstein"
+      person_id: "pbp-robertabernstein"
+    - department: "writing"
+      role: "Sketches directed by"
       name: "Christopher Hewett"
       person_id: "18091"
     - department: "direction"
@@ -379,6 +419,18 @@ people:
       role: "Costume Design"
       name: "Stanley Simmons"
       person_id: "100957"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Robert Lloyd"
+      person_id: "58444"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Stanley Simmons"
+      person_id: "100957"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Robert Lloyd"
+      person_id: "58444"
   producers:
     - role: "producer"
       name: "John S Cobb"
@@ -399,6 +451,9 @@ people:
     - role: "Stage Manager"
       name: "Fred Nay"
       person_id: "36568"
+    - role: "Stage Manager"
+      name: "Freddie Nay"
+      person_id: "36758"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -541,6 +596,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | James Shelton, Portia Nelson, Raymond Taylor |
+| Lyricist | James Shelton, Portia Nelson, Raymond Taylor |
 | Musical Director | Al Rickey |
 | lyricist | Raymond Taylor |
 | music arranger | Ted Royal |
@@ -559,8 +616,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Stanley Simmons |
+| Costume Designer | Stanley Simmons |
 | Lighting Design | John Robert Lloyd |
+| Lighting Designer | John Robert Lloyd |
 | Scenic Design | John Robert Lloyd |
+| Scenic Designer | John Robert Lloyd |
 | costume designer | Stanley Simmons |
 | scenic designer | John Robert Lloyd |
 
@@ -576,7 +636,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Production Stage Manager | Walter Rinner |
-| Stage Manager | Fred Nay |
+| Stage Manager | Fred Nay, Freddie Nay |
 | production stage manager | Walter Rinner |
 | stage manager | Freddie Nay |
 
@@ -624,3 +684,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/almost-crazy-2520): opening-night credits, orchestra and understudies.

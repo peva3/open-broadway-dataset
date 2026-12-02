@@ -180,6 +180,42 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Wanda"
+      performer: "Bonnie Bedelia"
+      person_id: "12391"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Kolowitz"
+      performer: "Mae Schoenfeld"
+      person_id: "pbp-maeschoenfeld"
+      covers: null
+      start: null
+      end: null
+    - character: "Waiter, Don Baxter, Don Darwin"
+      performer: "Arthur Abelson"
+      person_id: "pbp-arthurabelson"
+      covers: null
+      start: null
+      end: null
+    - character: "Angela, Miss B"
+      performer: "Jeri Archer"
+      person_id: "54766"
+      covers: null
+      start: null
+      end: null
+    - character: "Marvin, Lawyer"
+      performer: "Bob Spencer"
+      person_id: "12155"
+      covers: null
+      start: null
+      end: null
+    - character: "David Kolowitz"
+      performer: "Marc Yohanna"
+      person_id: "pbp-marcyohanna"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -213,6 +249,9 @@ people:
     - role: "Producer"
       name: "Morton Gottlieb"
       person_id: "81933"
+    - role: "Assistant to the Producer"
+      name: "Ruth Newton"
+      person_id: "97341"
   crew:
     - role: "production stage manager"
       name: "Del Hughes"
@@ -451,11 +490,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Angela, Miss B | Jeri Archer | Understudy/Swing |
 | Angela; Mrs. Kolowitz | Iris O'Connor | Understudy/Swing |
+| David Kolowitz | Marc Yohanna | Understudy/Swing |
 | David Kolowitz; Marvin | Walt Wanderman | Understudy/Swing |
 | Marlowe; Pike | Tom Gorman | Understudy/Swing |
+| Marvin, Lawyer | Bob Spencer | Understudy/Swing |
 | Mr. Foreman; Mr. Kolowitz | Shimen Ruskin | Understudy/Swing |
+| Mrs. Kolowitz | Mae Schoenfeld | Understudy/Swing |
 | Roger | Charles Randall | Understudy/Swing |
+| Waiter, Don Baxter, Don Darwin | Arthur Abelson | Understudy/Swing |
+| Wanda | Bonnie Bedelia | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -495,6 +540,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Ruth Newton |
 | Producer | Morton Gottlieb |
 | assistant to the producer | Ruth Newton |
 | producer | Morton Gottlieb |
@@ -569,5 +615,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Enter Laughing](https://en.wikipedia.org/wiki/Enter_Laughing) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/enter-laughing-2995): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

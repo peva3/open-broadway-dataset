@@ -876,6 +876,26 @@ people:
       role: "Vocal Arrangements"
       name: "Lyn Murray"
       person_id: "70363"
+    - department: "music"
+      role: "Lyricist"
+      name: "Eddie de Lange"
+      person_id: "26839"
+    - department: "music"
+      role: "Composer"
+      name: "Jimmy Van+Heusen"
+      person_id: "55714"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Lyn Murray"
+      person_id: "70363"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Gilbert Seldes"
+      person_id: "40503"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Erik Charell"
+      person_id: "31334"
     - department: "direction"
       role: "director (staging)"
       name: "Erik Charell"
@@ -886,6 +906,10 @@ people:
       person_id: "89777"
     - department: "direction"
       role: "Staging"
+      name: "Erik Charell"
+      person_id: "31334"
+    - department: "direction"
+      role: "Director"
       name: "Erik Charell"
       person_id: "31334"
     - department: "design"
@@ -904,6 +928,18 @@ people:
       role: "Scenic Design"
       name: "Walter Jagemann"
       person_id: "109134"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Herbert Andrews"
+      person_id: "46516"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Walter Jagemann"
+      person_id: "109134"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Herbert Andrews"
+      person_id: "46516"
   producers:
     - role: "producer (in association with)"
       name: "Jean Rodney"
@@ -1128,10 +1164,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Jimmy Van+Heusen |
+| Lyricist | Eddie de Lange |
 | Musical Director | Don Voorhees |
 | Musical Supervisor | Benny Goodman, Don Voorhees |
 | Orchestrator | Ardon Cornwell, Fletcher Henderson, Herb Guigley, Phil Wall |
 | Vocal Arrangements | Lyn Murray |
+| Vocal arrangements by | Lyn Murray |
 | composer | Jimmy Van+Heusen |
 | lyricist | Willie Spotswood |
 | musical supervisor | Don Voorhees |
@@ -1142,6 +1181,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Erik Charell |
 | Staging | Erik Charell |
 | director (dialogue director) | Philip Loeb |
 | director (staging) | Erik Charell |
@@ -1151,7 +1191,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Herbert Andrews |
+| Costume Designer | Herbert Andrews |
 | Scenic Design | Herbert Andrews, Walter Jagemann |
+| Scenic Designer | Herbert Andrews, Walter Jagemann |
 | scenic designer | Walter Jagemann |
 
 ## Producing and Management
@@ -1253,3 +1295,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/swingin-the-dream-13212): opening-night credits, orchestra and understudies.

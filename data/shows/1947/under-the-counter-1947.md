@@ -126,8 +126,20 @@ people:
       role: "composer"
       name: "Manning Sherwin"
       person_id: "71878"
+    - department: "music"
+      role: "Composer"
+      name: "Manning Sherwin"
+      person_id: "71878"
+    - department: "music"
+      role: "Lyricist"
+      name: "Harold Purcell"
+      person_id: "43402"
     - department: "writing"
       role: "bookwriter"
+      name: "Arthur Macrae"
+      person_id: "7164"
+    - department: "writing"
+      role: "Book Writer"
       name: "Arthur Macrae"
       person_id: "7164"
     - department: "direction"
@@ -152,6 +164,10 @@ people:
       person_id: "19105"
     - department: "design"
       role: "Scenic Design"
+      name: "Clifford Pember"
+      person_id: "19105"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Clifford Pember"
       person_id: "19105"
   producers:
@@ -291,6 +307,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Manning Sherwin |
+| Lyricist | Harold Purcell |
 | composer | Manning Sherwin |
 | lyricist | Harold Purcell |
 
@@ -307,6 +325,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Clifford Pember |
+| Scenic Designer | Clifford Pember |
 | scenic designer | Clifford Pember |
 
 ## Producing and Management
@@ -368,3 +387,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Under the Counter (musical)](https://en.wikipedia.org/wiki/Under_the_Counter_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/under-the-counter-1570): opening-night credits, orchestra and understudies.

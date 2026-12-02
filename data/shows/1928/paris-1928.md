@@ -94,12 +94,32 @@ people:
       role: "composer"
       name: "Cole Porter"
       person_id: "19271"
+    - department: "music"
+      role: "Composer"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "music"
+      role: "Lyricist"
+      name: "E Ray Goetz"
+      person_id: "26210"
+    - department: "music"
+      role: "Lyricist"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Martin Brown"
+      person_id: "75227"
     - department: "direction"
       role: "director (staging)"
       name: "W H Gilmore"
       person_id: "108443"
     - department: "direction"
       role: "Staging"
+      name: "W H Gilmore"
+      person_id: "108443"
+    - department: "direction"
+      role: "Director"
       name: "W H Gilmore"
       person_id: "108443"
   producers:
@@ -235,12 +255,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Cole Porter |
+| Lyricist | Cole Porter, E Ray Goetz |
 | composer | Cole Porter |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | W H Gilmore |
 | Staging | W H Gilmore |
 | director (staging) | W H Gilmore |
 
@@ -306,3 +329,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Paris (1928 musical)](https://en.wikipedia.org/wiki/Paris_%281928_musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/paris-10737): opening-night credits, orchestra and understudies.

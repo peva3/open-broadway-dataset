@@ -450,6 +450,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mr. O'Rourke"
+      performer: "George Anderson"
+      person_id: "pbp-georgeanderson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Postman"
+      performer: "Daniel Sullivan"
+      person_id: "21069"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -482,8 +496,32 @@ people:
       role: "Orchestration"
       name: "Frank Tours"
       person_id: "36025"
+    - department: "music"
+      role: "Composer"
+      name: "Irving Berlin"
+      person_id: "48723"
+    - department: "music"
+      role: "Lyricist"
+      name: "Irving Berlin"
+      person_id: "48723"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Russell Bennett"
+      person_id: "96925"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Frank Tours"
+      person_id: "36025"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Maurice DePackh"
+      person_id: "77127"
     - department: "writing"
       role: "bookwriter"
+      name: "Moss Hart"
+      person_id: "81986"
+    - department: "writing"
+      role: "Book Writer"
       name: "Moss Hart"
       person_id: "81986"
     - department: "direction"
@@ -532,6 +570,22 @@ people:
       person_id: "pbp-kiviette"
     - department: "design"
       role: "Costume Design"
+      name: "Weld"
+      person_id: "pbp-weld"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Hassard Short"
+      person_id: "44615"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Kiviette"
+      person_id: "pbp-kiviette"
+    - department: "design"
+      role: "Costume Designer"
       name: "Weld"
       person_id: "pbp-weld"
   producers:
@@ -686,10 +740,12 @@ No pre-Broadway engagement recorded.
 | Miss Eisenheimer | Margot Adams |
 | Mme. Elise | Dorothy Drum |
 | Mr. O'Rourke | "i" George Anderson |
+| Mr. O'Rourke | George Anderson |
 | Mrs. Meshbesher | Mary Boland |
 | Mrs. Meshbesher's Footman | Peter Sargent |
 | Pat Mason, Jr. | John Barker |
 | Pickles | Margaret Lee |
+| Postman | Daniel Sullivan |
 | Postman | "ii" Daniel Sullivan |
 | Prosecuting Attorney | John Earle |
 | Rivington | Oscar Polk |
@@ -719,8 +775,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Irving Berlin |
 | Conductor | Emil Newman |
+| Lyricist | Irving Berlin |
 | Orchestration | Frank Tours, Maurice DePackh, Robert Russell Bennett |
+| Orchestrator | Frank Tours, Maurice DePackh, Russell Bennett |
 | composer | Irving Berlin |
 | conductor | Emil Newman |
 | orchestrator | Frank Tours |
@@ -742,8 +801,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Kiviette, Weld |
+| Costume Designer | Kiviette, Weld |
 | Lighting Design | Hassard Short |
+| Lighting Designer | Hassard Short |
 | Scenic Design | Albert R Johnson |
+| Scenic Designer | Albert R Johnson |
 | scenic designer | Albert R Johnson |
 
 ## Producing and Management
@@ -833,3 +895,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Face the Music (musical)](https://en.wikipedia.org/wiki/Face_the_Music_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/face-the-music-11706): opening-night credits, orchestra and understudies.

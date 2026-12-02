@@ -124,6 +124,10 @@ people:
       role: "Staging"
       name: "Reginald Denham"
       person_id: "92035"
+    - department: "direction"
+      role: "Director"
+      name: "Reginald Denham"
+      person_id: "92035"
     - department: "design"
       role: "lighting designer"
       name: "Jack Daniels"
@@ -148,6 +152,18 @@ people:
       role: "Lighting Design"
       name: "Jack Daniels"
       person_id: "50178"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Samuel Leve"
+      person_id: "98375"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Kermit Love"
+      person_id: "63555"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jack Daniels"
+      person_id: "50178"
   producers:
     - role: "producer"
       name: "Sam H Grisman"
@@ -158,7 +174,16 @@ people:
     - role: "Producer"
       name: "Sam H Grisman"
       person_id: "98097"
-  crew: []
+  crew:
+    - role: "Stage Manager"
+      name: "Jack Daniels"
+      person_id: "50178"
+    - role: "Press Representative"
+      name: "Willard Keefe"
+      person_id: "110103"
+    - role: "Press Representative"
+      name: "James Davis"
+      person_id: "51398"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -202,7 +227,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -277,6 +301,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Reginald Denham |
 | Staging | Reginald Denham |
 | director (staging) | Reginald Denham |
 
@@ -285,8 +310,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Kermit Love |
+| Costume Designer | Kermit Love |
 | Lighting Design | Jack Daniels |
+| Lighting Designer | Jack Daniels |
 | Scenic Design | Samuel Leve |
+| Scenic Designer | Samuel Leve |
 | costume designer | Kermit Love |
 | lighting designer | Jack Daniels |
 | scenic designer | Samuel Leve |
@@ -300,7 +328,10 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Press Representative | James Davis, Willard Keefe |
+| Stage Manager | Jack Daniels |
 
 ## Orchestra
 
@@ -331,7 +362,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -343,3 +373,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/dark-hammock-1606): opening-night credits, orchestra and understudies.

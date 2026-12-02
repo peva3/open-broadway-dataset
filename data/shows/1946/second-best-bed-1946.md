@@ -157,6 +157,14 @@ people:
       role: "Costume Design"
       name: "Motley"
       person_id: "pbp-motley"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Motley"
+      person_id: "pbp-motley"
   producers:
     - role: "producer"
       name: "John Huntington"
@@ -305,7 +313,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Motley |
+| Costume Designer | Motley |
 | Scenic Design | Motley |
+| Scenic Designer | Motley |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
@@ -361,3 +371,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Second Best Bed](https://en.wikipedia.org/wiki/Second_Best_Bed) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/second-best-bed-1445): opening-night credits, orchestra and understudies.

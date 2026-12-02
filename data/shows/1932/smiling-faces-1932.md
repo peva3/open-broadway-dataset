@@ -413,10 +413,22 @@ people:
       role: "lyricist"
       name: "Mack Gordon"
       person_id: "71188"
+    - department: "music"
+      role: "Composer"
+      name: "Harry Revel"
+      person_id: "44337"
+    - department: "music"
+      role: "Lyricist"
+      name: "Mack Gordon"
+      person_id: "71188"
     - department: "writing"
       role: "bookwriter"
       name: "\"i\" Harry Clarke"
       person_id: "43841"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Harry Clarke"
+      person_id: "pbp-harryclarke"
     - department: "direction"
       role: "choreographer"
       name: "Merriel Abbott"
@@ -433,6 +445,10 @@ people:
       role: "Choreographer"
       name: "Merriel Abbott"
       person_id: "78284"
+    - department: "direction"
+      role: "Director"
+      name: "RH Burnside"
+      person_id: "90787"
     - department: "design"
       role: "costume designer"
       name: "Ernest Schrapps"
@@ -449,6 +465,14 @@ people:
       role: "Costume Design"
       name: "Ernest Schrapps"
       person_id: "31577"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ernest Schrapps"
+      person_id: "31577"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -456,6 +480,9 @@ people:
     - role: "Producer"
       name: "Messrs Shubert"
       person_id: "78339"
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
   crew: []
   orchestra: []
   replacements: []
@@ -623,6 +650,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Harry Revel |
+| Lyricist | Mack Gordon |
 | composer | Harry Revel |
 | lyricist | Mack Gordon |
 
@@ -631,6 +660,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Merriel Abbott |
+| Director | RH Burnside |
 | Staging | RH Burnside |
 | choreographer | Merriel Abbott |
 | director (staging) | RH Burnside |
@@ -640,7 +670,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ernest Schrapps |
+| Costume Designer | Ernest Schrapps |
 | Scenic Design | Watson Barratt |
+| Scenic Designer | Watson Barratt |
 | costume designer | Ernest Schrapps |
 | scenic designer | Watson Barratt |
 
@@ -648,7 +680,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Messrs Shubert |
+| Producer | Messrs Shubert, Messrs. Shubert (Lee and J. J.) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -701,3 +733,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Smiling Faces](https://en.wikipedia.org/wiki/Smiling_Faces) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/smiling-faces-11616): opening-night credits, orchestra and understudies.

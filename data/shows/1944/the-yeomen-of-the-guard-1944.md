@@ -148,6 +148,10 @@ people:
       role: "Musical Director"
       name: "Louis Kroll"
       person_id: "69156"
+    - department: "music"
+      role: "Composer"
+      name: "Sir Arthur Sullivan"
+      person_id: "pbp-sirarthursullivan"
     - department: "writing"
       role: "librettist"
       name: "W S Gilbert"
@@ -175,6 +179,9 @@ people:
     - role: "Producer"
       name: "The Gilbert and Sullivan Opera Company"
       person_id: "pbp-thegilbertandsullivanoperacompany"
+    - role: "Producer"
+      name: "Gilbert and Sullivan Opera Company"
+      person_id: "ibdbp-gilbertandsullivanoperacompany"
   crew: []
   orchestra: []
   replacements: []
@@ -295,6 +302,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Sir Arthur Sullivan |
 | Musical Director | Louis Kroll |
 | musical director | Louis Kroll |
 
@@ -313,7 +321,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | The Gilbert and Sullivan Opera Company |
+| Producer | Gilbert and Sullivan Opera Company, The Gilbert and Sullivan Opera Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -363,3 +371,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-yeomen-of-the-guard-1402): opening-night credits, orchestra and understudies.

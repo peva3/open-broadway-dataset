@@ -176,12 +176,40 @@ people:
       role: "Adaptation of Book"
       name: "Hugo Hauff"
       person_id: "pbp-hugohauff"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Lothar Metzl"
+      person_id: "68787"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Werner Michel"
+      person_id: "pbp-wernermichel"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Hans Weigel"
+      person_id: "43130"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Jura Soyfer"
+      person_id: "pbp-jurasoyfer"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Peter Hammerschlag"
+      person_id: "pbp-peterhammerschlag"
+    - department: "writing"
+      role: "Book Writer"
+      name: "David Gregory"
+      person_id: "pbp-davidgregory"
     - department: "direction"
       role: "director (staging)"
       name: "Herbert Berghof"
       person_id: "46528"
     - department: "direction"
       role: "Staging"
+      name: "Herbert Berghof"
+      person_id: "46528"
+    - department: "direction"
+      role: "Director"
       name: "Herbert Berghof"
       person_id: "46528"
     - department: "design"
@@ -206,6 +234,18 @@ people:
       person_id: "48549"
     - department: "design"
       role: "Lighting Design"
+      name: "Hassard Short"
+      person_id: "44615"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Hassard Short"
       person_id: "44615"
   producers:
@@ -342,6 +382,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Herbert Berghof |
 | Staging | Herbert Berghof |
 | director (staging) | Herbert Berghof |
 
@@ -350,8 +391,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Irene Sharaff |
+| Costume Designer | Irene Sharaff |
 | Lighting Design | Hassard Short |
+| Lighting Designer | Hassard Short |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | costume designer | Irene Sharaff |
 | lighting designer | Hassard Short |
 | scenic designer | Donald Oenslager |
@@ -413,3 +457,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/from-vienna-12883): opening-night credits, orchestra and understudies.

@@ -187,12 +187,20 @@ people:
       role: "Staging"
       name: "Sam Spewack"
       person_id: "98206"
+    - department: "direction"
+      role: "Director"
+      name: "Sam Spewack"
+      person_id: "98206"
     - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
     - department: "design"
       role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Raymond Sovey"
       person_id: "91802"
   producers:
@@ -202,6 +210,9 @@ people:
     - role: "Producer"
       name: "William Harris, Jr."
       person_id: "pbp-williamharrisjr"
+    - role: "Producer"
+      name: "William H. Harris Jr."
+      person_id: "110752"
   crew: []
   orchestra: []
   replacements: []
@@ -330,6 +341,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Sam Spewack |
 | Staging | Sam Spewack |
 | director (staging) | Sam Spewack |
 
@@ -338,13 +350,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Raymond Sovey |
+| Scenic Designer | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | William Harris, Jr. |
+| Producer | William H. Harris Jr., William Harris, Jr. |
 | producer | William H. Harris Jr. |
 
 ## Stage Crew
@@ -392,3 +405,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/miss-swan-expects-12431): opening-night credits, orchestra and understudies.

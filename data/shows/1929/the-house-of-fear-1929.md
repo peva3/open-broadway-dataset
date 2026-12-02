@@ -127,6 +127,10 @@ people:
       role: "Director"
       name: "Elmer Brown"
       person_id: "30147"
+    - department: "direction"
+      role: "Director"
+      name: "Elmer H Brown"
+      person_id: "30156"
   producers:
     - role: "producer"
       name: "Inc. Ray Productions"
@@ -254,7 +258,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Director | Elmer Brown |
+| Director | Elmer Brown, Elmer H Brown |
 | director | Elmer H Brown |
 
 ## Design
@@ -313,3 +317,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-house-of-fear-10948): opening-night credits, orchestra and understudies.

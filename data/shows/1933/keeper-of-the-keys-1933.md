@@ -134,12 +134,20 @@ people:
       role: "Staging"
       name: "Sigourney Thayer"
       person_id: "100232"
+    - department: "direction"
+      role: "Director"
+      name: "Sigourney Thayer"
+      person_id: "100232"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
       person_id: "24343"
     - department: "design"
       role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Donald Oenslager"
       person_id: "24343"
   producers:
@@ -274,6 +282,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Sigourney Thayer |
 | Staging | Sigourney Thayer |
 | director (staging) | Sigourney Thayer |
 
@@ -282,6 +291,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management
@@ -337,3 +347,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Keeper of the Keys](https://en.wikipedia.org/wiki/Keeper_of_the_Keys) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/keeper-of-the-keys-11770): opening-night credits, orchestra and understudies.

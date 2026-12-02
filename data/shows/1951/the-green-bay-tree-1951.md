@@ -97,6 +97,14 @@ people:
       role: "Lighting Design"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
   producers:
     - role: "Producer"
       name: "Shepard Traube"
@@ -132,6 +140,9 @@ people:
     - role: "Press Representative"
       name: "Dorothy Ross"
       person_id: "25361"
+    - role: "Press Associate"
+      name: "Madelin Blitzstein"
+      person_id: "71285"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -278,7 +289,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Raymond Sovey |
+| Lighting Designer | Raymond Sovey |
 | Scenic Design | Raymond Sovey |
+| Scenic Designer | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
@@ -293,6 +306,7 @@ No music credits recorded.
 | --- | --- |
 | Assistant Stage Manager | Bob Myerson |
 | General Manager | Leonard Field |
+| Press Associate | Madelin Blitzstein |
 | Press Representative | Dorothy Ross, George Ross |
 | Stage Manager | Bill Ross |
 | assistant stage manager | Bob Myerson |
@@ -354,4 +368,5 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Green Bay Tree](https://en.wikipedia.org/wiki/The_Green_Bay_Tree) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-green-bay-tree-1911): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

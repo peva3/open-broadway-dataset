@@ -212,6 +212,18 @@ people:
       role: "Costume Design"
       name: "Stanley Simmons"
       person_id: "100957"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Stanley Simmons"
+      person_id: "100957"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
   producers:
     - role: "producer"
       name: "William Hammerstein"
@@ -280,6 +292,9 @@ people:
     - role: "Press Representative"
       name: "Seymour Krawitz"
       person_id: "99379"
+    - role: "Stage Manager"
+      name: "Ronnie Welsh"
+      person_id: "95878"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -428,8 +443,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Stanley Simmons |
+| Costume Designer | Stanley Simmons |
 | Lighting Design | Ralph Alswang |
+| Lighting Designer | Ralph Alswang |
 | Scenic Design | Ralph Alswang |
+| Scenic Designer | Ralph Alswang |
 | costume designer | Stanley Simmons |
 | lighting designer | Ralph Alswang |
 
@@ -451,7 +469,7 @@ No music credits recorded.
 | Press Assistant | Judith S Davidson |
 | Press Representative | Dick Weaver, Merle Debuskey, Seymour Krawitz |
 | Production Stage Manager | Frederic de Wilde, James Russo |
-| Stage Manager | E M Margolese, Ron Welsh |
+| Stage Manager | E M Margolese, Ron Welsh, Ronnie Welsh |
 | casting | Lenny Debin Inc |
 | company manager | Stewart Long |
 | general manager | Walter Fried |
@@ -501,3 +519,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Come Blow Your Horn](https://en.wikipedia.org/wiki/Come_Blow_Your_Horn) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/come-blow-your-horn-2294): opening-night credits, orchestra and understudies.

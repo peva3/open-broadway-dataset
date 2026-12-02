@@ -190,12 +190,20 @@ people:
       role: "Staging"
       name: "Auriol Lee"
       person_id: "7767"
+    - department: "direction"
+      role: "Director"
+      name: "Auriol Lee"
+      person_id: "7767"
     - department: "design"
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
     - department: "design"
       role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Watson Barratt"
       person_id: "109569"
   producers:
@@ -343,6 +351,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Auriol Lee |
 | Staging | Auriol Lee |
 | director (staging) | Auriol Lee |
 
@@ -351,6 +360,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Watson Barratt |
+| Scenic Designer | Watson Barratt |
 | scenic designer | Watson Barratt |
 
 ## Producing and Management
@@ -406,3 +416,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Leave Her to Heaven (play)](https://en.wikipedia.org/wiki/Leave_Her_to_Heaven_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/leave-her-to-heaven-13235): opening-night credits, orchestra and understudies.

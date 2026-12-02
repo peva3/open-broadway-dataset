@@ -240,6 +240,14 @@ people:
       role: "Staging"
       name: "Anita Loos"
       person_id: "5134"
+    - department: "direction"
+      role: "Director"
+      name: "John Emerson"
+      person_id: "57388"
+    - department: "direction"
+      role: "Director"
+      name: "Anita Loos"
+      person_id: "5134"
   producers:
     - role: "producer"
       name: "Inc. Erlanger Productions"
@@ -382,6 +390,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Anita Loos, John Emerson |
 | Staging | Anita Loos, John Emerson |
 | director (staging) | Anita Loos |
 
@@ -441,3 +450,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-social-register-10407): opening-night credits, orchestra and understudies.

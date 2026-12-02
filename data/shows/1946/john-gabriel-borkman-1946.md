@@ -148,12 +148,24 @@ people:
       role: "General Press Director"
       name: "Wolfe Kaufman"
       person_id: "112078"
+    - department: "direction"
+      role: "Director"
+      name: "Eva LeGallienne"
+      person_id: "32624"
     - department: "design"
       role: "Scenic Design"
       name: "Paul Morrison"
       person_id: "87854"
     - department: "design"
       role: "Costume Design"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Costume Designer"
       name: "Paul Morrison"
       person_id: "87854"
   producers:
@@ -163,6 +175,9 @@ people:
     - role: "Producer"
       name: "American Repertory Theater"
       person_id: "pbp-americanrepertorytheater"
+    - role: "Producer"
+      name: "The American Repertory Theatre"
+      person_id: "ibdbp-theamericanrepertorytheatre"
   crew:
     - role: "assistant stage manager"
       name: "Donald Keyes"
@@ -323,6 +338,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Eva LeGallienne |
 | General Press Director | Wolfe Kaufman |
 | Staging | Eva LeGallienne |
 | Technical Director | Paul Morrison |
@@ -334,13 +350,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Paul Morrison |
+| Costume Designer | Paul Morrison |
 | Scenic Design | Paul Morrison |
+| Scenic Designer | Paul Morrison |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | American Repertory Theater |
+| Producer | American Repertory Theater, The American Repertory Theatre |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -401,3 +419,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [John Gabriel Borkman](https://en.wikipedia.org/wiki/John_Gabriel_Borkman) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/john-gabriel-borkman-1479): opening-night credits, orchestra and understudies.

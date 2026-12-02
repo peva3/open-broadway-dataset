@@ -85,6 +85,10 @@ people:
       role: "Staging"
       name: "Edward Elsner"
       person_id: "27846"
+    - department: "direction"
+      role: "Director"
+      name: "Edward Elsner"
+      person_id: "27846"
   producers:
     - role: "producer"
       name: "George E Wintz"
@@ -217,6 +221,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Edward Elsner |
 | Staging | Edward Elsner |
 | director (staging) | Edward Elsner |
 
@@ -277,3 +282,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [She Got What She Wanted](https://en.wikipedia.org/wiki/She_Got_What_She_Wanted) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/she-got-what-she-wanted-10860): opening-night credits, orchestra and understudies.

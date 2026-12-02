@@ -115,6 +115,14 @@ people:
       role: "Costume Design"
       name: "Natalie Barth Walker"
       person_id: "83782"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Larry Eggleton"
+      person_id: "64684"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Natalie Barth Walker"
+      person_id: "83782"
   producers:
     - role: "producer"
       name: "John J Wildberg"
@@ -269,7 +277,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Natalie Barth Walker |
+| Costume Designer | Natalie Barth Walker |
 | Scenic Design | Larry Eggleton |
+| Scenic Designer | Larry Eggleton |
 | costume designer | Natalie Barth Walker |
 | scenic designer | Larry Eggleton |
 
@@ -339,4 +349,5 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Black Chiffon](https://en.wikipedia.org/wiki/Black_Chiffon) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/black-chiffon-1874): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

@@ -247,6 +247,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Martin an Orderly"
+      performer: "Bob Lewis"
+      person_id: "ibdbp-boblewis"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -267,6 +274,10 @@ people:
       role: "Staging"
       name: "Cheryl Crawford"
       person_id: "17495"
+    - department: "direction"
+      role: "Director"
+      name: "Cheryl Crawford"
+      person_id: "17495"
   producers:
     - role: "producer"
       name: "Theatre"
@@ -274,6 +285,9 @@ people:
     - role: "Producer"
       name: "The Group Theatre Company"
       person_id: "pbp-thegrouptheatrecompany"
+    - role: "Producer"
+      name: "The Group Theatre, Inc."
+      person_id: "ibdbp-thegrouptheatreinc"
   crew: []
   orchestra: []
   replacements: []
@@ -390,6 +404,7 @@ No pre-Broadway engagement recorded.
 | Karl Taussig | Walter Coy |
 | Major Duhring | Roman Bohnen |
 | Martin | Robert Lewis |
+| Martin an Orderly | Bob Lewis |
 | Other Prisoner | Paul Morrison |
 | Performer | Dane Clark |
 | Schlupp | Russell Collins |
@@ -422,6 +437,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Cheryl Crawford |
 | Staging | Cheryl Crawford |
 | director (staging) | Cheryl Crawford |
 
@@ -433,7 +449,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | The Group Theatre Company |
+| Producer | The Group Theatre Company, The Group Theatre, Inc. |
 | producer | Theatre |
 
 ## Stage Crew
@@ -482,3 +498,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Till the Day I Die](https://en.wikipedia.org/wiki/Till_the_Day_I_Die) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/till-the-day-i-die-9727): opening-night credits, orchestra and understudies.

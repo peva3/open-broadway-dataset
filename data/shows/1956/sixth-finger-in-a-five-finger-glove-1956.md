@@ -171,6 +171,14 @@ people:
       role: "Lighting Design"
       name: "Paul Morrison"
       person_id: "87854"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Morrison"
+      person_id: "87854"
   producers:
     - role: "producer"
       name: "Thelma Finger"
@@ -338,7 +346,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Paul Morrison |
+| Lighting Designer | Paul Morrison |
 | Scenic Design | Paul Morrison |
+| Scenic Designer | Paul Morrison |
 | scenic designer | Paul Morrison |
 
 ## Producing and Management
@@ -401,3 +411,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/sixth-finger-in-a-five-finger-glove-2566): opening-night credits, orchestra and understudies.

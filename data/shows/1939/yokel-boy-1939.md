@@ -552,6 +552,34 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "Lew Brown"
+      person_id: "66922"
+    - department: "music"
+      role: "Composer"
+      name: "Charles Tobias"
+      person_id: "17055"
+    - department: "music"
+      role: "Composer"
+      name: "Sam H Stept"
+      person_id: "98099"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lew Brown"
+      person_id: "66922"
+    - department: "music"
+      role: "Lyricist"
+      name: "Charles Tobias"
+      person_id: "17055"
+    - department: "music"
+      role: "Lyricist"
+      name: "Sam H Stept"
+      person_id: "98099"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Lew Brown"
+      person_id: "66922"
     - department: "direction"
       role: "choreographer"
       name: "Gene Snyder"
@@ -582,6 +610,14 @@ people:
       person_id: "109134"
     - department: "design"
       role: "Costume Design"
+      name: "Frances Feist"
+      person_id: "34620"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Walter Jagemann"
+      person_id: "109134"
+    - department: "design"
+      role: "Costume Designer"
       name: "Frances Feist"
       person_id: "34620"
   producers:
@@ -829,7 +865,10 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | Charles Tobias, Lew Brown, Sam H Stept |
+| Lyricist | Charles Tobias, Lew Brown, Sam H Stept |
 
 ## Direction and Choreography
 
@@ -845,7 +884,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Frances Feist |
+| Costume Designer | Frances Feist |
 | Scenic Design | Walter Jagemann |
+| Scenic Designer | Walter Jagemann |
 | costume designer | Frances Feist |
 | scenic designer | Walter Jagemann |
 
@@ -913,3 +954,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Yokel Boy](https://en.wikipedia.org/wiki/Yokel_Boy) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/yokel-boy-12884): opening-night credits, orchestra and understudies.

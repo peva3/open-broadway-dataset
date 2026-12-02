@@ -169,6 +169,10 @@ people:
       role: "Staging"
       name: "George S Kaufman"
       person_id: "39348"
+    - department: "direction"
+      role: "Director"
+      name: "George S Kaufman"
+      person_id: "39348"
     - department: "design"
       role: "costume designer"
       name: "Bianca Stroock"
@@ -183,6 +187,14 @@ people:
       person_id: "27913"
     - department: "design"
       role: "Costume Design"
+      name: "Bianca Stroock"
+      person_id: "10996"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Edward Gilbert"
+      person_id: "27913"
+    - department: "design"
+      role: "Costume Designer"
       name: "Bianca Stroock"
       person_id: "10996"
   producers:
@@ -323,6 +335,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George S Kaufman |
 | Staging | George S Kaufman |
 | director (staging) | George S Kaufman |
 
@@ -331,7 +344,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Bianca Stroock |
+| Costume Designer | Bianca Stroock |
 | Scenic Design | Edward Gilbert |
+| Scenic Designer | Edward Gilbert |
 | costume designer | Bianca Stroock |
 | scenic designer | Edward Gilbert |
 
@@ -389,3 +404,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/metropole-1821): opening-night credits, orchestra and understudies.

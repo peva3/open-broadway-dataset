@@ -135,6 +135,10 @@ people:
       role: "Scenic Design"
       name: "Perry Watkins"
       person_id: "88952"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Perry Watkins"
+      person_id: "88952"
   producers:
     - role: "producer"
       name: "Walter Drey"
@@ -273,6 +277,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Perry Watkins |
+| Scenic Designer | Perry Watkins |
 | scenic designer | Perry Watkins |
 
 ## Producing and Management
@@ -327,3 +332,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/manhattan-nocturne-1348): opening-night credits, orchestra and understudies.

@@ -45,6 +45,10 @@ people:
       role: "composer"
       name: "Irving Actman"
       person_id: "48714"
+    - department: "music"
+      role: "Composer"
+      name: "Irving Actman"
+      person_id: "48714"
   producers:
     - role: "producer"
       name: "Arthur Lesser"
@@ -168,6 +172,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Irving Actman |
 | composer | Irving Actman |
 
 ## Direction and Choreography
@@ -233,3 +238,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Maurice Chevalier](https://en.wikipedia.org/wiki/Maurice_Chevalier) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/maurice-chevalier-1532): opening-night credits, orchestra and understudies.

@@ -141,12 +141,20 @@ people:
       role: "Staging"
       name: "Guthrie McClintic"
       person_id: "42299"
+    - department: "direction"
+      role: "Director"
+      name: "Guthrie McClintic"
+      person_id: "42299"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
     - department: "design"
       role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Jo Mielziner"
       person_id: "55771"
   producers:
@@ -298,6 +306,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Guthrie McClintic |
 | Staging | Guthrie McClintic |
 | director (staging) | Guthrie McClintic |
 
@@ -306,6 +315,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
@@ -367,3 +377,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/christmas-eve-13221): opening-night credits, orchestra and understudies.

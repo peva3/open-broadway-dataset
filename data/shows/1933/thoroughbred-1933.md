@@ -141,6 +141,10 @@ people:
       role: "Staging"
       name: "Theodore Hammerstein"
       person_id: "104142"
+    - department: "direction"
+      role: "Director"
+      name: "Theodore J Hammerstein"
+      person_id: "104151"
     - department: "design"
       role: "Scenic Design"
       name: "William Warren"
@@ -152,6 +156,9 @@ people:
     - role: "Producer"
       name: "Denis Du-For"
       person_id: "pbp-denisdufor"
+    - role: "Producer"
+      name: "Theodore J Hammerstein"
+      person_id: "104151"
   crew: []
   orchestra: []
   replacements: []
@@ -274,6 +281,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Theodore J Hammerstein |
 | Staging | Theodore Hammerstein |
 | director (staging) | Theodore J Hammerstein |
 
@@ -287,7 +295,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Denis Du-For, Theodore Hammerstein |
+| Producer | Denis Du-For, Theodore Hammerstein, Theodore J Hammerstein |
 
 ## Stage Crew
 
@@ -336,3 +344,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/thoroughbred-11786): opening-night credits, orchestra and understudies.

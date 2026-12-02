@@ -282,6 +282,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "York"
+      performer: "Robert H Gordon"
+      person_id: "94187"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -302,12 +309,20 @@ people:
       role: "Staging"
       name: "Benno Schneider"
       person_id: "9491"
+    - department: "direction"
+      role: "Director"
+      name: "Benno Schneider"
+      person_id: "9491"
     - department: "design"
       role: "scenic designer"
       name: "Stewart Chaney"
       person_id: "101745"
     - department: "design"
       role: "Scenic Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Stewart Chaney"
       person_id: "101745"
   producers:
@@ -451,6 +466,7 @@ No pre-Broadway engagement recorded.
 | Wilson | Anthony Ross |
 | Wilson | Anthony Ross |
 | York | "i" Robert Gordon |
+| York | Robert H Gordon |
 | York | Robert Gordon |
 | Zhlub | John Call |
 
@@ -476,6 +492,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Benno Schneider |
 | Staging | Benno Schneider |
 | director (staging) | Benno Schneider |
 
@@ -484,6 +501,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Stewart Chaney |
+| Scenic Designer | Stewart Chaney |
 | scenic designer | Stewart Chaney |
 
 ## Producing and Management
@@ -541,3 +559,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [But for the Grace of God (play)](https://en.wikipedia.org/wiki/But_for_the_Grace_of_God_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/but-for-the-grace-of-god-12184): opening-night credits, orchestra and understudies.

@@ -121,6 +121,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Paul Crochet"
+      performer: "Gerald Matthews"
+      person_id: "39907"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -149,12 +156,20 @@ people:
       role: "Staging"
       name: "Herman Shumlin"
       person_id: "46845"
+    - department: "direction"
+      role: "Director"
+      name: "Herman Shumlin"
+      person_id: "46845"
     - department: "design"
       role: "scenic designer"
       name: "Howard Bay"
       person_id: "47356"
     - department: "design"
       role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Howard Bay"
       person_id: "47356"
   producers:
@@ -277,6 +292,7 @@ No pre-Broadway engagement recorded.
 | Mr. Dupre | Nat Burns |
 | Mr. Tobin | John Morny |
 | Mrs. Crochet | Dorothy Gish |
+| Paul Crochet | Gerald Matthews |
 | Paul Crochet | Gerry Matthews |
 | Tayo Delacroix | Ralph Bell |
 | Topal Crochet | Jeanne Perkins Smith |
@@ -303,6 +319,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Herman Shumlin |
 | Staging | Herman Shumlin |
 | director (staging) | Herman Shumlin |
 
@@ -311,6 +328,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 | scenic designer | Howard Bay |
 
 ## Producing and Management
@@ -376,3 +394,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-great-big-doorstep-1246): opening-night credits, orchestra and understudies.

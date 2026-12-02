@@ -260,6 +260,10 @@ people:
       role: "Director"
       name: "Robert Lewis"
       person_id: "94419"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Judd Mathison"
+      person_id: "60646"
     - department: "design"
       role: "costume designer"
       name: "Kathryn B Miller"
@@ -270,6 +274,10 @@ people:
       person_id: "91802"
     - department: "design"
       role: "Costume Design"
+      name: "Kathryn B Miller"
+      person_id: "62580"
+    - department: "design"
+      role: "Costume Designer"
       name: "Kathryn B Miller"
       person_id: "62580"
   producers:
@@ -514,6 +522,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Judd Mathison |
 | Director | Robert Lewis |
 | assistant to the director | Judd Mathison |
 | director | Robert Lewis |
@@ -523,6 +532,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Kathryn B Miller |
+| Costume Designer | Kathryn B Miller |
 | costume designer | Kathryn B Miller |
 | production designer | Raymond Sovey |
 
@@ -600,5 +610,6 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Witness for the Prosecution (play)](https://en.wikipedia.org/wiki/Witness_for_the_Prosecution_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/witness-for-the-prosecution-2485): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

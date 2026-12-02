@@ -283,6 +283,10 @@ people:
       role: "Incidental Music and Songs"
       name: "Hall Overton"
       person_id: "pbp-halloverton"
+    - department: "music"
+      role: "Incidental Music and Songs by"
+      name: "Hall Overton"
+      person_id: "pbp-halloverton"
     - department: "writing"
       role: "playwright"
       name: "William Shakespeare"
@@ -311,6 +315,14 @@ people:
       role: "Lighting Design"
       name: "Ralph Alswang"
       person_id: "90994"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
   producers:
     - role: "producer"
       name: "Derrick Lynn Thomas"
@@ -328,6 +340,9 @@ people:
     - role: "Stage Manager"
       name: "Morgan James"
       person_id: "81797"
+    - role: "Production Stage Manager"
+      name: "Morgan O'Brien James"
+      person_id: "81806"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -492,6 +507,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music and Songs | Hall Overton |
+| Incidental Music and Songs by | Hall Overton |
 
 ## Direction and Choreography
 
@@ -505,7 +521,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Ralph Alswang |
+| Lighting Designer | Ralph Alswang |
 | Scenic Design | Ralph Alswang |
+| Scenic Designer | Ralph Alswang |
 | scenic designer | Ralph Alswang |
 
 ## Producing and Management
@@ -519,6 +537,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Morgan O'Brien James |
 | Stage Manager | Morgan James |
 | production stage manager | Morgan O'Brien James |
 
@@ -585,4 +604,5 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Julius Caesar (play)](https://en.wikipedia.org/wiki/Julius_Caesar_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/julius-caesar-arena-theatre-vault-0000013083): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/julius-caesar-2148): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

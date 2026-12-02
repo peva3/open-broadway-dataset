@@ -190,6 +190,10 @@ people:
       role: "Staging"
       name: "Guthrie McClintic"
       person_id: "42299"
+    - department: "direction"
+      role: "Director"
+      name: "Guthrie McClintic"
+      person_id: "42299"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
@@ -342,6 +346,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Guthrie McClintic |
 | Staging | Guthrie McClintic |
 | director (staging) | Guthrie McClintic |
 
@@ -406,3 +411,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Barretts of Wimpole Street](https://en.wikipedia.org/wiki/The_Barretts_of_Wimpole_Street) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-barretts-of-wimpole-street-11958): opening-night credits, orchestra and understudies.

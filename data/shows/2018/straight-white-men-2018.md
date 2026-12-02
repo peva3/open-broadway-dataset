@@ -120,11 +120,21 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Ed"
+      performer: "David Manis"
+      person_id: "22029"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "writing"
       role: "Playwright"
+      name: "Young Jean Lee"
+      person_id: "pbp-youngjeanlee"
+    - department: "writing"
+      role: "Writer"
       name: "Young Jean Lee"
       person_id: "pbp-youngjeanlee"
     - department: "direction"
@@ -171,6 +181,18 @@ people:
       role: "Executive Director, Second Stage Theater"
       name: "Casey Reitz"
       person_id: "15245"
+    - department: "direction"
+      role: "2ST Director of Marketing & Communications"
+      name: "Laura DiLorenzo"
+      person_id: "pbp-lauradilorenzo"
+    - department: "direction"
+      role: "2ST Director of Finance"
+      name: "Samuel J. Bellinger"
+      person_id: "pbp-samueljbellinger"
+    - department: "direction"
+      role: "2ST Director of Development"
+      name: "Rob Mooney"
+      person_id: "pbp-robmooney"
     - department: "design"
       role: "lighting design"
       name: "Donald Holder"
@@ -229,6 +251,54 @@ people:
       person_id: "pbp-jacobchasmanbeck"
     - department: "design"
       role: "Assistant Sound Designer"
+      name: "John Kemp"
+      person_id: "pbp-johnkemp"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Todd Rosenthal"
+      person_id: "105249"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Suttirat Larlarb"
+      person_id: "102287"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Designer"
+      name: "ML Dogg"
+      person_id: "70879"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Jason Allen"
+      person_id: "53103"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Jason Allen"
+      person_id: "53103"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Vivien Leone"
+      person_id: "108228"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Alan E Schwanke"
+      person_id: "1805"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Elizabeth Donelan"
+      person_id: "ibdbp-elizabethdonelan"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Coby Chasman-Beck"
+      person_id: "ibdbp-cobychasmanbeck"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Yuki Nakase"
+      person_id: "pbp-yukinakase"
+    - department: "design"
+      role: "Assistant Sound Design"
       name: "John Kemp"
       person_id: "pbp-johnkemp"
   producers:
@@ -293,6 +363,27 @@ people:
     - role: "Advertising"
       name: "RPM"
       person_id: "pbp-rpm"
+    - role: "2ST General Manager"
+      name: "Sara Danielsen"
+      person_id: "pbp-saradanielsen"
+    - role: "2ST Production Manager"
+      name: "Bethany Weinstein Stewert"
+      person_id: "pbp-bethanyweinsteinstewert"
+    - role: "Production Stage Manager"
+      name: "Jane Grey"
+      person_id: "52593"
+    - role: "Casting"
+      name: "Adam Caldwell, CSA"
+      person_id: "ibdbp-adamcaldwellcsa"
+    - role: "Casting"
+      name: "William Cantler CSA"
+      person_id: "110357"
+    - role: "Casting"
+      name: "Karyn Casl, CSA"
+      person_id: "ibdbp-karyncaslcsa"
+    - role: "Press Representative"
+      name: "Polk  Co"
+      person_id: "90270"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -476,6 +567,7 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Ed | David Manis | Understudy/Swing |
 | Jake; Drew; Matt | Cary Donaldson | Understudy/Swing |
 | Person in Charge 1; Person in Charge 2 | T.L. Thompson | Understudy/Swing |
 
@@ -497,6 +589,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| 2ST Director of Development | Rob Mooney |
+| 2ST Director of Finance | Samuel J. Bellinger |
+| 2ST Director of Marketing & Communications | Laura DiLorenzo |
 | Choreographer | Faye Driscoll |
 | Director | Anna D Shapiro |
 | Director of Development, Second Stage Theater | Rob Mooney |
@@ -513,16 +608,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Elizabeth Donelan |
 | Assistant Costume Designer | Lizzie Donelan |
+| Assistant Lighting Design | Coby Chasman-Beck, Yuki Nakase |
 | Assistant Lighting Designer | Jacob Chasman-Beck, Yuki Nakase |
+| Assistant Scenic Design | Alan E Schwanke |
 | Assistant Scenic Designer | Alan E Schwanke |
+| Assistant Sound Design | John Kemp |
 | Assistant Sound Designer | John Kemp |
+| Associate Lighting Design | Vivien Leone |
 | Associate Lighting Designer | Vivien Leone |
 | Costume Design | Suttirat Larlarb |
+| Costume Designer | Suttirat Larlarb |
 | Hair & Makeup Design | Jason Allen |
+| Hair Designer | Jason Allen |
 | Lighting Design | Donald Holder |
+| Lighting Designer | Donald Holder |
+| Make-up Designer | Jason Allen |
 | Scenic Design | Todd Rosenthal |
+| Scenic Designer | Todd Rosenthal |
 | Sound Design | ML Dogg |
+| Sound Designer | ML Dogg |
 | costume design | Suttirat Larlarb |
 | lighting design | Donald Holder |
 | scenic design | Todd Rosenthal |
@@ -541,14 +647,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| 2ST General Manager | Sara Danielsen |
+| 2ST Production Manager | Bethany Weinstein Stewert |
 | Advertising | RPM |
-| Casting | Adam Caldwell, Karyn Casl, Telsey + Company, William Cantler |
+| Casting | Adam Caldwell, Adam Caldwell, CSA, Karyn Casl, Karyn Casl, CSA, Telsey + Company, William Cantler, William Cantler CSA |
 | Company Manager | Jonathan Whitton |
 | General Manager | Sara Danielsen |
 | General Press Representative | Polk &amp; Co. |
-| Press Representative | Kelly Stotmeister, Lauren Murphy, Matt Polk, Tom D'Ambrosio |
+| Press Representative | Kelly Stotmeister, Lauren Murphy, Matt Polk, Polk  Co, Tom D'Ambrosio |
 | Production Manager | Bethany Weinstein Stewert |
-| Production Stage Manager | Jane Grey-Jones |
+| Production Stage Manager | Jane Grey, Jane Grey-Jones |
 | Stage Manager | Brian Bogin |
 | casting | Telsey + Company |
 
@@ -611,5 +719,6 @@ During the Christmas holidays, three brothers return to their family home in the
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Straight White Men](https://en.wikipedia.org/wiki/Straight_White_Men) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/straight-white-men-helen-hayes-theater-2018-2019): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/straight-white-men-517091): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

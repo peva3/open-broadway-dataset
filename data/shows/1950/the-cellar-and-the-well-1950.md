@@ -178,6 +178,14 @@ people:
       role: "Costume Design"
       name: "Ruth Morley"
       person_id: "97332"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ruth Morley"
+      person_id: "97332"
   producers:
     - role: "producer"
       name: "Roger L Stevens"
@@ -191,6 +199,9 @@ people:
     - role: "Producer"
       name: "The American National Theatre and Academy"
       person_id: "pbp-theamericannationaltheatreandacademy"
+    - role: "Producer"
+      name: "ANTA"
+      person_id: "ibdbp-anta"
   crew: []
   orchestra: []
   replacements: []
@@ -324,7 +335,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ruth Morley |
+| Costume Designer | Ruth Morley |
 | Scenic Design | Paul Morrison |
+| Scenic Designer | Paul Morrison |
 | costume designer | Ruth Morley |
 | scenic designer | Paul Morrison |
 
@@ -332,7 +345,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | George Freedley, Roger L Stevens, The American National Theatre and Academy |
+| Producer | ANTA, George Freedley, Roger L Stevens, The American National Theatre and Academy |
 | producer | Roger L Stevens |
 
 ## Stage Crew
@@ -380,3 +393,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-cellar-and-the-well-1895): opening-night credits, orchestra and understudies.

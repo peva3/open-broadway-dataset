@@ -162,6 +162,18 @@ people:
       role: "Lighting Design"
       name: "Duwico"
       person_id: "pbp-duwico"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Barbara Barondess MacLean"
+      person_id: "8125"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Duwico"
+      person_id: "pbp-duwico"
   producers:
     - role: "producer"
       name: "Richard W Krakauer"
@@ -169,6 +181,9 @@ people:
     - role: "Producer"
       name: "Richard W Krakauer"
       person_id: "93230"
+    - role: "Producer"
+      name: "Richard W. Krakeur"
+      person_id: "ibdbp-richardwkrakeur"
   crew:
     - role: "press representative"
       name: "Anne Sloper"
@@ -197,6 +212,15 @@ people:
     - role: "Press Representative"
       name: "Anne Sloper"
       person_id: "5916"
+    - role: "Assistant Stage Manager"
+      name: "Harry Anderson"
+      person_id: "43719"
+    - role: "Press Representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
+    - role: "Press Representative"
+      name: "Harvey Sabinson"
+      person_id: "ibdbp-harveysabinson"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -324,8 +348,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Barbara Barondess MacLean |
+| Costume Designer | Barbara Barondess MacLean |
 | Lighting Design | Duwico |
+| Lighting Designer | Duwico |
 | Scenic Design | Paul Morrison |
+| Scenic Designer | Paul Morrison |
 | costume designer | Barbara Barondess MacLean |
 | lighting designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Paul Morrison |
@@ -334,16 +361,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Richard W Krakauer |
+| Producer | Richard W Krakauer, Richard W. Krakeur |
 | producer | Richard W Krakauer |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Harry Anderson |
 | Company Manager | Clarence Taylor |
 | General Manager | Paul Vroom |
-| Press Representative | Anne Sloper |
+| Press Representative | Anne Sloper, Harvey Sabinson, Karl Bernstein |
 | Production Stage Manager | Harry Howell |
 | assistant stage manager | Harry Anderson |
 | company manager | Clarence Taylor |
@@ -395,3 +423,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/faithfully-yours-1966): opening-night credits, orchestra and understudies.

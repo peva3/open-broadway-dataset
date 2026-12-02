@@ -212,6 +212,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Muche"
+      performer: "Herbert Druce"
+      person_id: "ibdbp-herbertdruce"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -236,6 +243,10 @@ people:
       role: "Staging"
       name: "Stanley Logan"
       person_id: "100915"
+    - department: "direction"
+      role: "Director"
+      name: "Stanley Logan"
+      person_id: "100915"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -246,6 +257,9 @@ people:
     - role: "Producer"
       name: "JJ Shubert"
       person_id: "49938"
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
   crew: []
   orchestra: []
   replacements: []
@@ -357,6 +371,7 @@ No pre-Broadway engagement recorded.
 | Le Ribonchon; Butler | Cornelius Vezin |
 | Mentez | Martin Postal |
 | Muche | Hubert Druce |
+| Muche | Herbert Druce |
 | Officer | Cecil Clovelly |
 | Pitart-Vergniolles | Peter Boylan |
 | Roger de Berville | Nicholas Joy |
@@ -389,6 +404,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Stanley Logan |
 | Staging | Stanley Logan |
 | director (staging) | Stanley Logan |
 
@@ -400,7 +416,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | JJ Shubert, Lee Shubert |
+| Producer | JJ Shubert, Lee Shubert, Messrs. Shubert (Lee and J. J.) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -449,3 +465,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Topaze (play)](https://en.wikipedia.org/wiki/Topaze_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/topaze-11051): opening-night credits, orchestra and understudies.

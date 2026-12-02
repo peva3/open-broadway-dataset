@@ -128,6 +128,14 @@ people:
       role: "Lighting Design"
       name: "Eldon Elder"
       person_id: "28962"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Eldon Elder"
+      person_id: "28962"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Eldon Elder"
+      person_id: "28962"
   producers:
     - role: "producer (in association with)"
       name: "Don Hershey"
@@ -178,6 +186,12 @@ people:
     - role: "Press Associate"
       name: "Madelin Blitzstein"
       person_id: "71285"
+    - role: "Company Manager"
+      name: "JH Del Bondio"
+      person_id: "49908"
+    - role: "Stage Manager"
+      name: "Daniel S Broun"
+      person_id: "21054"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -336,7 +350,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Eldon Elder |
+| Lighting Designer | Eldon Elder |
 | Scenic Design | Eldon Elder |
+| Scenic Designer | Eldon Elder |
 | lighting designer | Eldon Elder |
 
 ## Producing and Management
@@ -353,10 +369,10 @@ No music credits recorded.
 | --- | --- |
 | Assistant Stage Manager | Bruce Savan |
 | Business Manager | Edward Choate |
-| Company Manager | John H. Del Bondio |
+| Company Manager | JH Del Bondio, John H. Del Bondio |
 | Press Associate | Madelin Blitzstein |
 | Press Representative | George Ross |
-| Stage Manager | Daniel Broun |
+| Stage Manager | Daniel Broun, Daniel S Broun |
 | assistant stage manager | Bruce Savan |
 | business manager | Edward Choate |
 | company manager | JH Del Bondio |
@@ -422,4 +438,5 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Time Out for Ginger](https://en.wikipedia.org/wiki/Time_Out_for_Ginger) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/time-out-for-ginger-2363): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

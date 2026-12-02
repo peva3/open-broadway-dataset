@@ -571,6 +571,42 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Ludlow Lowell"
+      performer: "Dick Bernie"
+      person_id: "23441"
+      covers: null
+      start: null
+      end: null
+    - character: "Melba Snyder"
+      performer: "Aleen Buchanan"
+      person_id: "2408"
+      covers: null
+      start: null
+      end: null
+    - character: "Joey Evans"
+      performer: "Leonard Claret"
+      person_id: "66359"
+      covers: null
+      start: null
+      end: null
+    - character: "Linda English"
+      performer: "Betty Gillette"
+      person_id: "10609"
+      covers: null
+      start: null
+      end: null
+    - character: "Vera Simpson"
+      performer: "Holly Harris"
+      person_id: "47148"
+      covers: null
+      start: null
+      end: null
+    - character: "Valerie"
+      performer: "Helene Keller"
+      person_id: "45803"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -598,6 +634,26 @@ people:
       role: "Special Orchestrations"
       name: "Don Walker"
       person_id: "24133"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lorenz Hart"
+      person_id: "68556"
+    - department: "music"
+      role: "Special orchestrations by"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Original orchestrations by"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "writing"
+      role: "Book Writer"
+      name: "John O'Hara"
+      person_id: "58254"
     - department: "direction"
       role: "director (book direction)"
       name: "David Alexander"
@@ -624,6 +680,18 @@ people:
       person_id: "79944"
     - department: "design"
       role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Miles White"
+      person_id: "79944"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Peggy Clark"
       person_id: "88510"
   producers:
@@ -691,6 +759,9 @@ people:
     - role: "Stage Manager"
       name: "John Kheun"
       person_id: "pbp-johnkheun"
+    - role: "Production Stage Manager"
+      name: "Neil Hartley"
+      person_id: "84128"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1258,8 +1329,14 @@ Roles are alphabetical; the source does not preserve billing order.
 | Commissioner O'Brien; Ernest | Reed Allyn | Understudy/Swing |
 | Gladys Bumps | Lynn Joelson | Understudy/Swing |
 | Joey Evans | Bob Fosse | Understudy/Swing |
+| Joey Evans | Leonard Claret | Understudy/Swing |
 | Kid | Patty Ann Jackson | Understudy/Swing |
+| Linda English | Betty Gillette | Understudy/Swing |
+| Ludlow Lowell | Dick Bernie | Understudy/Swing |
+| Melba Snyder | Aleen Buchanan | Understudy/Swing |
 | Mike Spears; The Tenor | T J Halligan | Understudy/Swing |
+| Valerie | Helene Keller | Understudy/Swing |
+| Vera Simpson | Holly Harris | Understudy/Swing |
 | Victor | David Neuman | Understudy/Swing |
 
 ## Cast Replacements
@@ -1291,9 +1368,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Richard Rodgers |
+| Lyricist | Lorenz Hart |
 | Musical Director | Max Meth |
 | Original Orchestrations | Hans Spialek |
+| Original orchestrations by | Hans Spialek |
 | Special Orchestrations | Don Walker |
+| Special orchestrations by | Don Walker |
 | musical director | Max Meth |
 | orchestrator | Hans Spialek |
 | orchestrator (additional orchestrations) | Don Walker |
@@ -1311,8 +1392,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Miles White |
+| Costume Designer | Miles White |
 | Lighting Design | Peggy Clark |
+| Lighting Designer | Peggy Clark |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | costume designer | Miles White |
 
 ## Producing and Management
@@ -1333,7 +1417,7 @@ No guest appearances recorded.
 | Company Manager | Michael Goldreyer |
 | Press Representative | John L Toohey |
 | Production Manager | Rose Goldstein |
-| Production Stage Manager | Neil C Hartley |
+| Production Stage Manager | Neil C Hartley, Neil Hartley |
 | Stage Manager | Barry Ryan, John Kheun |
 | advertising | Lawrence Weiner |
 | assistant stage manager | Reed Allyn |
@@ -1431,6 +1515,7 @@ The chorus girls and singers from the old club have relocated to "Chez Joey", wh
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Pal Joey (musical)](https://en.wikipedia.org/wiki/Pal_Joey_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/pal-joey-broadhurst-theatre-vault-0000002084): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/pal-joey-2165): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

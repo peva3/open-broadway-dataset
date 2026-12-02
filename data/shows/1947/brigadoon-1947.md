@@ -534,6 +534,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Stuart Dalrymple"
+      performer: "Paul Anderson"
+      person_id: "87424"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Kenneth LeRoy"
+      person_id: "63387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Alan Waine"
+      person_id: "ibdbp-alanwaine"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -566,8 +587,28 @@ people:
       role: "Music Orchestrations"
       name: "Ted Royal"
       person_id: "103270"
+    - department: "music"
+      role: "Composer"
+      name: "Frederick Loewe"
+      person_id: "36975"
+    - department: "music"
+      role: "Lyricist"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Ted Royal"
+      person_id: "103270"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Frederick Loewe"
+      person_id: "36975"
     - department: "writing"
       role: "bookwriter"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
+    - department: "writing"
+      role: "Book Writer"
       name: "Alan Jay Lerner"
       person_id: "1849"
     - department: "direction"
@@ -598,6 +639,10 @@ people:
       role: "Press Director"
       name: "Wolfe Kaufman"
       person_id: "112078"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Lewis"
+      person_id: "94419"
     - department: "design"
       role: "costume designer"
       name: "David Ffolkes"
@@ -616,6 +661,18 @@ people:
       person_id: "21728"
     - department: "design"
       role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David Ffolkes"
+      person_id: "21728"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Peggy Clark"
       person_id: "88510"
   producers:
@@ -972,12 +1029,14 @@ No pre-Broadway engagement recorded.
 | Dancer | Anna Friedland |
 | Dancer | Ken Leroy |
 | Dancer | Kenneth Le Roy |
+| Dancer | Kenneth LeRoy |
 | Dancer | Kirsten Valbor |
 | Dancer | Mary Martinet |
 | Dancer | Nathan Baker |
 | Dancer | Olga Lunick |
 | Dancer | Phyllis Gehrig |
 | Dancer | Richard D'Arcy |
+| Dancer | Alan Waine |
 | Dancer; Fishmonger | Bunty Kelley |
 | Dancer; Maggie Anderson | Lidija Franklin |
 | Dancer; Sword Dancer | George Drake |
@@ -1022,6 +1081,7 @@ No pre-Broadway engagement recorded.
 | Singer | Shirley Robbins |
 | Singer; Stuart Dalrymple | Delbert Anderson |
 | Stuart Dalrymple | Delbert Anderson |
+| Stuart Dalrymple | Paul Anderson |
 | Sword Dancer | George Drake |
 | Sword Dancer | Roland Guerard |
 | Tommy Albright | David Brooks |
@@ -1048,9 +1108,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Frederick Loewe |
+| Lyricist | Alan Jay Lerner |
 | Music Orchestrations | Ted Royal |
 | Musical Director | Franz Allers |
+| Orchestrator | Ted Royal |
 | Vocal Arrangements | Frederick Loewe |
+| Vocal arrangements by | Frederick Loewe |
 | composer | Frederick Loewe |
 | musical director | Franz Allers |
 | orchestrator | Ted Royal |
@@ -1061,6 +1125,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Agnes de+Mille |
+| Director | Robert Lewis |
 | Press Director | Wolfe Kaufman |
 | Staging | Robert Lewis |
 | Technical Director | Peggy Clark |
@@ -1073,8 +1138,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | David Ffolkes |
+| Costume Designer | David Ffolkes |
 | Lighting Design | Peggy Clark |
+| Lighting Designer | Peggy Clark |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | costume designer | David Ffolkes |
 | lighting designer | Peggy Clark |
 
@@ -1181,6 +1249,7 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Brigadoon](https://en.wikipedia.org/wiki/Brigadoon) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/brigadoon-ziegfeld-theatre-vault-0000011703): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/brigadoon-1534): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

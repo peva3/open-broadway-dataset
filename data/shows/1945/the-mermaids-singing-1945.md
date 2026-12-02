@@ -155,12 +155,20 @@ people:
       role: "Staging"
       name: "John Van+Druten"
       person_id: "58724"
+    - department: "direction"
+      role: "Director"
+      name: "John Van+Druten"
+      person_id: "58724"
     - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
     - department: "design"
       role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Raymond Sovey"
       person_id: "91802"
   producers:
@@ -319,6 +327,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Van+Druten |
 | Staging | John Van+Druten |
 | director (staging) | John Van+Druten |
 
@@ -327,6 +336,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Raymond Sovey |
+| Scenic Designer | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
@@ -391,4 +401,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Mermaids Singing (play)](https://en.wikipedia.org/wiki/The_Mermaids_Singing_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-mermaids-singing-1746): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

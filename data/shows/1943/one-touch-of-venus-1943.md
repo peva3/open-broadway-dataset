@@ -603,6 +603,18 @@ people:
       role: "Musical Director"
       name: "Maurice Abravanel"
       person_id: "77094"
+    - department: "music"
+      role: "Composer"
+      name: "Kurt Weill"
+      person_id: "64241"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ogden Nash"
+      person_id: "85683"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Kurt Weill"
+      person_id: "64241"
     - department: "writing"
       role: "source material (based on novel)"
       name: "FJ Anstey"
@@ -611,6 +623,14 @@ people:
       role: "adaptation"
       name: "Leonard Foglia"
       person_id: "66372"
+    - department: "writing"
+      role: "Book Writer"
+      name: "SJ Perelman"
+      person_id: "97701"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Ogden Nash"
+      person_id: "85683"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Agnes De Mille"
@@ -631,6 +651,10 @@ people:
       role: "Musical Staging"
       name: "Agnes de+Mille"
       person_id: "1397"
+    - department: "direction"
+      role: "Director"
+      name: "Elia Kazan"
+      person_id: "29305"
     - department: "design"
       role: "Scenic Design"
       name: "Howard Bay"
@@ -643,6 +667,18 @@ people:
       role: "Costume Design"
       name: "Kermit Love"
       person_id: "63555"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Paul Du+Pont"
+      person_id: "87569"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Kermit Love"
+      person_id: "63555"
   producers:
     - role: "associate producer"
       name: "John Wildberg"
@@ -653,6 +689,9 @@ people:
     - role: "Associated Producer"
       name: "John J Wildberg"
       person_id: "57825"
+    - role: "Associate Producer"
+      name: "John Wildberg"
+      person_id: "58832"
   crew:
     - role: "stage manager"
       name: "Frank Coletti"
@@ -921,13 +960,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Kurt Weill |
+| Lyricist | Ogden Nash |
 | Musical Director | Maurice Abravanel |
+| Orchestrator | Kurt Weill |
 | music arranger | Kurt Weill |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Elia Kazan |
 | Musical Staging | Agnes de+Mille |
 | Staging | Elia Kazan |
 | choreographer | Agnes de+Mille |
@@ -939,12 +982,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Kermit Love, Paul Du+Pont |
+| Costume Designer | Kermit Love, Paul Du+Pont |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | John Wildberg |
 | Associated Producer | John J Wildberg |
 | Producer | Cheryl Crawford |
 | associate producer | John Wildberg |
@@ -1010,3 +1056,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [One Touch of Venus](https://en.wikipedia.org/wiki/One_Touch_of_Venus) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/one-touch-of-venus-1341): opening-night credits, orchestra and understudies.

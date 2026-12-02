@@ -392,8 +392,20 @@ people:
       role: "Musical Director"
       name: "Roy Webb"
       person_id: "96648"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lorenz Hart"
+      person_id: "68556"
     - department: "writing"
       role: "bookwriter"
+      name: "Herbert Fields"
+      person_id: "46593"
+    - department: "writing"
+      role: "Book Writer"
       name: "Herbert Fields"
       person_id: "46593"
     - department: "direction"
@@ -412,6 +424,10 @@ people:
       role: "Choreographer"
       name: "Busby Berkeley"
       person_id: "13591"
+    - department: "direction"
+      role: "Director"
+      name: "Alexander Leftwich"
+      person_id: "2653"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -426,6 +442,14 @@ people:
       person_id: "46750"
     - department: "design"
       role: "Costume Design"
+      name: "Milgrims"
+      person_id: "pbp-milgrims"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Herbert Ward"
+      person_id: "46750"
+    - department: "design"
+      role: "Costume Designer"
       name: "Milgrims"
       person_id: "pbp-milgrims"
   producers:
@@ -597,6 +621,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Richard Rodgers |
+| Lyricist | Lorenz Hart |
 | Musical Director | Roy Webb |
 | musical director | Roy Webb |
 
@@ -605,6 +631,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Busby Berkeley |
+| Director | Alexander Leftwich |
 | Staging | Alexander Leftwich |
 | choreographer | Busby Berkeley |
 | director (staging) | Alexander Leftwich |
@@ -614,7 +641,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Milgrims |
+| Costume Designer | Milgrims |
 | Scenic Design | Herbert Ward |
+| Scenic Designer | Herbert Ward |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Herbert Ward |
 
@@ -674,3 +703,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Present Arms (musical)](https://en.wikipedia.org/wiki/Present_Arms_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/present-arms-10636): opening-night credits, orchestra and understudies.

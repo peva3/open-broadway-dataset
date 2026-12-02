@@ -198,6 +198,14 @@ people:
       role: "Staging"
       name: "Mack Hilliard"
       person_id: "71190"
+    - department: "direction"
+      role: "Director"
+      name: "Shepard Traube"
+      person_id: "99749"
+    - department: "direction"
+      role: "Director"
+      name: "Mack Hilliard"
+      person_id: "71190"
   producers:
     - role: "producer"
       name: "Harlem Players"
@@ -348,6 +356,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Mack Hilliard, Shepard Traube |
 | Staging | Mack Hilliard, Shepard Traube |
 | director (staging) | Shepard Traube |
 
@@ -408,3 +417,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sailor Beware](https://en.wikipedia.org/wiki/Sailor_Beware) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/sailor-beware-11567): opening-night credits, orchestra and understudies.

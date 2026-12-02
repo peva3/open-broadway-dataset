@@ -77,12 +77,20 @@ people:
       role: "Writer"
       name: "A B Sheffrin"
       person_id: "122"
+    - department: "writing"
+      role: "Writer"
+      name: "A. B. Shiffrin"
+      person_id: "ibdbp-abshiffrin"
     - department: "direction"
       role: "director (staging)"
       name: "Gregory Ratoff"
       person_id: "42002"
     - department: "direction"
       role: "Staging"
+      name: "Gregory Ratoff"
+      person_id: "42002"
+    - department: "direction"
+      role: "Director"
       name: "Gregory Ratoff"
       person_id: "42002"
     - department: "design"
@@ -95,6 +103,14 @@ people:
       person_id: "111193"
     - department: "design"
       role: "Costume Design"
+      name: "William Molyneux"
+      person_id: "111193"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William Molyneux"
+      person_id: "111193"
+    - department: "design"
+      role: "Costume Designer"
       name: "William Molyneux"
       person_id: "111193"
   producers:
@@ -235,6 +251,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gregory Ratoff |
 | Staging | Gregory Ratoff |
 | director (staging) | Gregory Ratoff |
 
@@ -243,7 +260,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | William Molyneux |
+| Costume Designer | William Molyneux |
 | Scenic Design | William Molyneux |
+| Scenic Designer | William Molyneux |
 | scenic designer | William Molyneux |
 
 ## Producing and Management
@@ -304,3 +323,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Black-Eyed Susan](https://en.wikipedia.org/wiki/Black-Eyed_Susan) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/black-eyed-susan-2487): opening-night credits, orchestra and understudies.

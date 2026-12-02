@@ -1421,6 +1421,70 @@ people:
       role: "Orchestration"
       name: "Will Vodery"
       person_id: "110058"
+    - department: "music"
+      role: "Lyricist"
+      name: "Gene Buck"
+      person_id: "37905"
+    - department: "music"
+      role: "Lyricist"
+      name: "Joseph McCarthy"
+      person_id: "59831"
+    - department: "music"
+      role: "Lyricist"
+      name: "Charles Farrell"
+      person_id: "pbp-charlesfarrell"
+    - department: "music"
+      role: "Lyricist"
+      name: "Mack Gordon"
+      person_id: "71188"
+    - department: "music"
+      role: "Lyricist"
+      name: "JP Murray"
+      person_id: "49973"
+    - department: "music"
+      role: "Lyricist"
+      name: "Barry Trivers"
+      person_id: "8604"
+    - department: "music"
+      role: "Lyricist"
+      name: "EY Harburg"
+      person_id: "26327"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jack Norworth"
+      person_id: "50537"
+    - department: "music"
+      role: "Composer"
+      name: "Harry Revel"
+      person_id: "44337"
+    - department: "music"
+      role: "Composer"
+      name: "Ben Oakland"
+      person_id: "pbp-benoakland"
+    - department: "music"
+      role: "Composer"
+      name: "Dave Stamper"
+      person_id: "21451"
+    - department: "music"
+      role: "Composer"
+      name: "Dimitri Tiomkin"
+      person_id: "23591"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Maurice DePackh"
+      person_id: "77127"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Will Vodery"
+      person_id: "110058"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Howard Jackson"
+      person_id: "47441"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Joe Jordan"
+      person_id: "56356"
     - department: "writing"
       role: "bookwriter"
       name: "JP Murray"
@@ -1437,6 +1501,18 @@ people:
       role: "Sketches"
       name: "JP Murray"
       person_id: "49973"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Mark Hellinger"
+      person_id: "74661"
+    - department: "writing"
+      role: "Sketches by"
+      name: "JP Murray"
+      person_id: "49973"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Gene Buck"
+      person_id: "37905"
     - department: "direction"
       role: "director (staging)"
       name: "Florenz Ziegfeld Jr."
@@ -1461,6 +1537,14 @@ people:
       role: "Dialogue Staging"
       name: "Edward Clarke Lilley"
       person_id: "27770"
+    - department: "direction"
+      role: "Director"
+      name: "Florenz Ziegfeld Jr."
+      person_id: "82703"
+    - department: "direction"
+      role: "Director"
+      name: "Gene Buck"
+      person_id: "37905"
     - department: "design"
       role: "costume designer"
       name: "John Harkrider"
@@ -1475,6 +1559,14 @@ people:
       person_id: "60074"
     - department: "design"
       role: "Costume Design"
+      name: "John Harkrider"
+      person_id: "57660"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Joseph Urban"
+      person_id: "60074"
+    - department: "design"
+      role: "Costume Designer"
       name: "John Harkrider"
       person_id: "57660"
   producers:
@@ -1779,8 +1871,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Ben Oakland, Dave Stamper, Dimitri Tiomkin, Harry Revel |
+| Lyricist | Barry Trivers, Charles Farrell, EY Harburg, Gene Buck, JP Murray, Jack Norworth, Joseph McCarthy, Mack Gordon |
 | Musical Director | Oscar Bradley |
 | Orchestration | Howard Jackson, Joe Jordan, Maurice DePackh, Will Vodery |
+| Orchestrator | Howard Jackson, Joe Jordan, Maurice DePackh, Will Vodery |
 | composer | Dimitri Tiomkin |
 | lyricist | Barry Trivers |
 | musical director | Oscar Bradley |
@@ -1792,6 +1887,7 @@ No guest appearances recorded.
 | --- | --- |
 | Dance Staging | Albertina Rasch, Bobby Connolly |
 | Dialogue Staging | Edward Clarke Lilley |
+| Director | Florenz Ziegfeld Jr., Gene Buck |
 | Staging | Florenz Ziegfeld Jr., Gene Buck |
 | director (staging) | Florenz Ziegfeld Jr. |
 
@@ -1800,7 +1896,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John Harkrider |
+| Costume Designer | John Harkrider |
 | Scenic Design | Joseph Urban |
+| Scenic Designer | Joseph Urban |
 | costume designer | John Harkrider |
 | scenic designer | Joseph Urban |
 
@@ -1866,3 +1964,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/ziegfeld-follies-of-1931-11389): opening-night credits, orchestra and understudies.

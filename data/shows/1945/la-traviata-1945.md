@@ -149,6 +149,104 @@ people:
       start: null
       end: null
       note: null
+    - character: "Baron Dauphol a rival of Alfredo"
+      performer: "Hamilton Benz"
+      person_id: "43006"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gastone de Letorieres"
+      performer: "Henry Cordy"
+      person_id: "46060"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Solo Dancer"
+      performer: "Pilar Gomez"
+      person_id: "90212"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alfredo Germont Violetta's lover"
+      performer: "John Hamill"
+      person_id: "57645"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Giorgio Germont Alfredo's father"
+      performer: "Mack Harrell"
+      person_id: "71189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flora Bervoix Violetta's friend"
+      performer: "Marjorie King"
+      person_id: "74424"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Violetta Vallery a courtesan"
+      performer: "Dorothy Kirsten"
+      person_id: "25199"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor Grenvil"
+      performer: "Ralph Leonard"
+      person_id: "91108"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor Grenvil"
+      performer: "Alexander Lorber"
+      person_id: "2658"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gastone de Letorieres"
+      performer: "Frank Murray"
+      person_id: "35797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Solo Dancer"
+      performer: "Giovanni Rozzino"
+      person_id: "40667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Annina confidante of Violetta"
+      performer: "Nina Sanya"
+      person_id: "84971"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flora Bervoix Violetta's friend"
+      performer: "Ilona Szendy"
+      person_id: "48155"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marquis d'Obigny"
+      performer: "Edward Visca"
+      person_id: "28355"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -169,6 +267,14 @@ people:
       role: "Musical Director"
       name: "Jean Morel"
       person_id: "53677"
+    - department: "music"
+      role: "Composer"
+      name: "Giuseppe Verdi"
+      person_id: "40699"
+    - department: "music"
+      role: "Musical Director"
+      name: "Wolfgang Martin"
+      person_id: "112084"
     - department: "writing"
       role: "librettist"
       name: "Francesco Maria Piave"
@@ -197,6 +303,10 @@ people:
       role: "Choreographer"
       name: "Igor Schwezoff"
       person_id: "48107"
+    - department: "direction"
+      role: "Director"
+      name: "José Ruben"
+      person_id: "60423"
     - department: "design"
       role: "scenic designer"
       name: "Richard Rychtarik"
@@ -205,7 +315,10 @@ people:
       role: "Scenic Design"
       name: "Richard Rychtarik"
       person_id: "93107"
-  producers: []
+  producers:
+    - role: "Producer"
+      name: "New York City Center Light Opera Company"
+      person_id: "pbp-newyorkcitycenterlightoperacompany"
   crew: []
   orchestra: []
   replacements: []
@@ -305,18 +418,32 @@ No pre-Broadway engagement recorded.
 | Alfredo Germont | Rafael La Gares |
 | Alfredo Germont | Rafael Lagares |
 | Alfredo Germont | Pvt. Eugene Conley |
+| Alfredo Germont Violetta's lover | John Hamill |
 | Annina | Blanche Archembault |
 | Annina | Elsa Rosner |
+| Annina confidante of Violetta | Nina Sanya |
 | Baron Dauphol | Grant Garnell |
+| Baron Dauphol a rival of Alfredo | Hamilton Benz |
+| Doctor Grenvil | Alexander Lorber |
 | Doctor Grenvil | Arthur Newman |
+| Doctor Grenvil | Ralph Leonard |
 | Flora Bervoix | Susan Griska |
+| Flora Bervoix Violetta's friend | Ilona Szendy |
+| Flora Bervoix Violetta's friend | Marjorie King |
+| Gastone de Letorieres | Frank Murray |
+| Gastone de Letorieres | Henry Cordy |
 | Gastone de Letorieres | John Harrold |
 | Gastone de Letorieres | Nathaniel Sprinzena |
 | Giorgio Germont | Daniel Duno |
 | Giorgio Germont | Gordon Dilworth |
+| Giorgio Germont Alfredo's father | Mack Harrell |
+| Marquis d'Obigny | Edward Visca |
 | Marquis d'Obigny | Gil Gallagher |
 | Marquis d'Obigny | Morton Davenport |
+| Solo Dancer | Giovanni Rozzino |
+| Solo Dancer | Pilar Gomez |
 | Violetta Vallery | Rosemarie Brancato |
+| Violetta Vallery a courtesan | Dorothy Kirsten |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -336,7 +463,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Musical Director | Jean Morel, Thomas Martin |
+| Composer | Giuseppe Verdi |
+| Musical Director | Jean Morel, Thomas Martin, Wolfgang Martin |
 | composer | Giuseppe Verdi |
 | musical director | Jean Morel |
 
@@ -345,6 +473,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Carl Randall, Igor Schwezoff |
+| Director | José Ruben |
 | Staging | Sally Stanfield |
 | choreographer | Igor Schwezoff |
 | director (staging) | Sally Stanfield |
@@ -358,7 +487,9 @@ No guest appearances recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | New York City Center Light Opera Company |
 
 ## Stage Crew
 
@@ -409,3 +540,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [La traviata](https://en.wikipedia.org/wiki/La_traviata) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/la-traviata-470670): opening-night credits, orchestra and understudies.

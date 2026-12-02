@@ -96,6 +96,10 @@ people:
       role: "Staging"
       name: "John C Wilson"
       person_id: "57054"
+    - department: "direction"
+      role: "Director"
+      name: "John C Wilson"
+      person_id: "57054"
     - department: "design"
       role: "costume designer"
       name: "Aline Bernstein"
@@ -110,6 +114,14 @@ people:
       person_id: "24343"
     - department: "design"
       role: "Costume Design"
+      name: "Aline Bernstein"
+      person_id: "3554"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Designer"
       name: "Aline Bernstein"
       person_id: "3554"
   producers:
@@ -266,6 +278,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John C Wilson |
 | Staging | John C Wilson |
 | director (staging) | John C Wilson |
 
@@ -274,7 +287,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Aline Bernstein |
+| Costume Designer | Aline Bernstein |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | costume designer | Aline Bernstein |
 | scenic designer | Donald Oenslager |
 
@@ -345,3 +360,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-eagle-has-two-heads-1536): opening-night credits, orchestra and understudies.

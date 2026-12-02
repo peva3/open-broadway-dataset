@@ -106,6 +106,10 @@ people:
       role: "Staging"
       name: "Edward Clarke Lilley"
       person_id: "27770"
+    - department: "direction"
+      role: "Director"
+      name: "Edward Clarke Lilley"
+      person_id: "27770"
     - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
@@ -249,6 +253,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Edward Clarke Lilley |
 | Staging | Edward Clarke Lilley |
 | director (staging) | Edward Clarke Lilley |
 
@@ -312,3 +317,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Dominant Sex](https://en.wikipedia.org/wiki/The_Dominant_Sex) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-dominant-sex-9730): opening-night credits, orchestra and understudies.

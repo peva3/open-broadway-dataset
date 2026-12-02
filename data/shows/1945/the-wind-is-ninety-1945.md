@@ -164,6 +164,10 @@ people:
       role: "Writer"
       name: "Ralph Nelson"
       person_id: "91139"
+    - department: "writing"
+      role: "Writer"
+      name: "Capt. Ralph Nelson"
+      person_id: "ibdbp-captralphnelson"
     - department: "direction"
       role: "Director"
       name: "Albert De Courville"
@@ -184,6 +188,14 @@ people:
       role: "Lighting Design"
       name: "John Douglas"
       person_id: "57298"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Douglas"
+      person_id: "57298"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -197,6 +209,9 @@ people:
     - role: "Producer"
       name: "JJ Shubert"
       person_id: "49938"
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
   crew:
     - role: "Stage Manager"
       name: "John Holden"
@@ -373,7 +388,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | John Douglas |
+| Lighting Designer | John Douglas |
 | Scenic Design | Frederick Fox |
+| Scenic Designer | Frederick Fox |
 | lighting designer | John Douglas |
 | scenic designer | Frederick Fox |
 
@@ -381,7 +398,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | JJ Shubert, Lee Shubert |
+| Producer | JJ Shubert, Lee Shubert, Messrs. Shubert (Lee and J. J.) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Albert De Courville |
 
@@ -440,4 +457,5 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-wind-is-ninety-1714): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

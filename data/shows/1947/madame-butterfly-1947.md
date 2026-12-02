@@ -106,8 +106,20 @@ people:
       role: "Musical Director"
       name: "Victor Trucco"
       person_id: "107255"
+    - department: "music"
+      role: "Composer"
+      name: "Giacomo Puccini"
+      person_id: "40407"
     - department: "writing"
       role: "librettist"
+      name: "Luigi Illica"
+      person_id: "70113"
+    - department: "writing"
+      role: "Libretto by"
+      name: "Giuseppe Giacosa"
+      person_id: "40694"
+    - department: "writing"
+      role: "Libretto by"
       name: "Luigi Illica"
       person_id: "70113"
     - department: "direction"
@@ -252,6 +264,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Giacomo Puccini |
 | Musical Director | Anton Coppola, Victor Trucco |
 | composer | Giacomo Puccini |
 | musical director | Victor Trucco |
@@ -322,3 +335,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/madame-butterfly-13388): opening-night credits, orchestra and understudies.

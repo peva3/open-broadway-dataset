@@ -730,6 +730,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "A Lamplighter"
+      performer: "Johnny V. R. Thompson"
+      person_id: "ibdbp-johnnyvrthompson"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Maisie Doll"
       performer: "Irene Carroll"
@@ -809,6 +816,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Principal Dancer"
+      performer: "Bob Tucker"
+      person_id: "12169"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -828,6 +841,26 @@ people:
       role: "Vocal Arrangements"
       name: "Jay Blackton"
       person_id: "53245"
+    - department: "music"
+      role: "Composer"
+      name: "Irving Berlin"
+      person_id: "48723"
+    - department: "music"
+      role: "Lyricist"
+      name: "Irving Berlin"
+      person_id: "48723"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Jay Blackton"
+      person_id: "53245"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Robert E Sherwood"
+      person_id: "94033"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Harry Rogue"
@@ -840,6 +873,14 @@ people:
       role: "Choreographer"
       name: "Jerome Robbins"
       person_id: "54836"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Harry Rogue"
+      person_id: "44348"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Fred Hearn"
+      person_id: "36440"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -856,6 +897,18 @@ people:
       role: "Costume Design"
       name: "Motley"
       person_id: "pbp-motley"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
   producers:
     - role: "Producer"
       name: "Robert E Sherwood"
@@ -915,6 +968,10 @@ people:
       person_id: "45865"
       chair: null
     - instrument: "Piano Arrangements"
+      performer: "Helmy Kresa"
+      person_id: "45865"
+      chair: null
+    - instrument: "Piano Arrangements by"
       performer: "Helmy Kresa"
       person_id: "45865"
       chair: null
@@ -1196,6 +1253,7 @@ No pre-Broadway engagement recorded.
 | A Gendarme; Singer | Robert Penn |
 | A Lamplighter | Johnny Thompson |
 | A Lamplighter | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| A Lamplighter | Johnny V. R. Thompson |
 | A Lover; A Minister; Singer | Ed Chappel |
 | A Maid | Gloria Patrice |
 | A Maid; Dancer | Gloria Patrice |
@@ -1303,6 +1361,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Maisie Doll | Irene Carroll | Understudy/Swing |
 | Monique DuPont | Norma Doggett | Understudy/Swing |
 | Principal Dancer | Virginia Conwell | Understudy/Swing |
+| Principal Dancer | Bob Tucker | Understudy/Swing |
 | Principal Dancer | Eddie Phillips | Understudy/Swing |
 | Principal Dancer | Patricia Hammerlee | Understudy/Swing |
 | Principal Dancer | Robert Tucker | Understudy/Swing |
@@ -1321,15 +1380,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Irving Berlin |
+| Lyricist | Irving Berlin |
 | Musical Director | Jay Blackton |
 | Orchestrations | Don Walker |
+| Orchestrator | Don Walker |
 | Vocal Arrangements | Jay Blackton |
+| Vocal arrangements by | Jay Blackton |
 | composer | Irving Berlin |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant. to the Choreographer | Fred Hearn, Harry Rogue |
 | Choreographer | Jerome Robbins |
 | Director | Moss Hart |
 | assistant to the choreographer | Harry Rogue |
@@ -1339,8 +1403,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Motley |
+| Costume Designer | Motley |
 | Lighting Design | Oliver Smith |
+| Lighting Designer | Oliver Smith |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
@@ -1371,6 +1438,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Piano Arrangements | Helmy Kresa |
+| Piano Arrangements by | Helmy Kresa |
 | music arrangements (piano) | Helmy Kresa |
 
 ## Other Credits
@@ -1437,5 +1505,6 @@ In 1885, New York Herald publisher James Gordon Bennett assigns novice reporter 
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Miss Liberty](https://en.wikipedia.org/wiki/Miss_Liberty) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/miss-liberty-1840): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

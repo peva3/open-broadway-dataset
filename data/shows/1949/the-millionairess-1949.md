@@ -133,10 +133,17 @@ people:
       role: "Lighting Design"
       name: "Norman Leigh"
       person_id: "pbp-normanleigh"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Julian Casey"
+      person_id: "61058"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Dramatic Workshop of The New School"
+      person_id: "ibdbp-dramaticworkshopofthenewschool"
   crew:
     - role: "Production Stage Manager"
       name: "Charles D. Rice"
@@ -279,12 +286,14 @@ No music credits recorded.
 | --- | --- |
 | Lighting Design | Norman Leigh |
 | Scenic Design | Julian Casey |
+| Scenic Designer | Julian Casey |
 | scenic designer | Julian Casey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Dramatic Workshop of The New School |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -340,3 +349,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Millionairess (play)](https://en.wikipedia.org/wiki/The_Millionairess_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-millionairess-1830): opening-night credits, orchestra and understudies.

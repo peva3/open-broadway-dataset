@@ -453,12 +453,40 @@ people:
       role: "Music Orchestrations"
       name: "Howard Jackson"
       person_id: "47441"
+    - department: "music"
+      role: "Composer"
+      name: "Ray Henderson"
+      person_id: "91535"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lew Brown"
+      person_id: "66922"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Howard Jackson"
+      person_id: "47441"
+    - department: "writing"
+      role: "Book Writer"
+      name: "George White"
+      person_id: "39604"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Irving Caesar"
+      person_id: "48728"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Lew Brown"
+      person_id: "66922"
     - department: "direction"
       role: "director (staging)"
       name: "George White"
       person_id: "39604"
     - department: "direction"
       role: "Staging"
+      name: "George White"
+      person_id: "39604"
+    - department: "direction"
+      role: "Director"
       name: "George White"
       person_id: "39604"
     - department: "design"
@@ -475,6 +503,14 @@ people:
       person_id: "60074"
     - department: "design"
       role: "Costume Design"
+      name: "Charles LeMaire"
+      person_id: "16631"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Joseph Urban"
+      person_id: "60074"
+    - department: "design"
+      role: "Costume Designer"
       name: "Charles LeMaire"
       person_id: "16631"
   producers:
@@ -652,8 +688,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Ray Henderson |
+| Lyricist | Lew Brown |
 | Music Orchestrations | Howard Jackson |
 | Musical Director | Al Goodman |
+| Orchestrator | Howard Jackson |
 | lyricist | Lew Brown |
 | musical director | Al Goodman |
 | orchestrator | Howard Jackson |
@@ -662,6 +701,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George White |
 | Staging | George White |
 | director (staging) | George White |
 
@@ -670,7 +710,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Charles LeMaire |
+| Costume Designer | Charles LeMaire |
 | Scenic Design | Joseph Urban |
+| Scenic Designer | Joseph Urban |
 | costume designer | Charles LeMaire |
 | scenic designer | Joseph Urban |
 
@@ -733,3 +775,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [George White's Scandals](https://en.wikipedia.org/wiki/George_White%27s_Scandals) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/george-whites-scandals-1931-11161): opening-night credits, orchestra and understudies.

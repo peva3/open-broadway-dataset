@@ -154,6 +154,18 @@ people:
       role: "Costume Design"
       name: "Anna Hill Johnstone"
       person_id: "5570"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Anna Hill Johnstone"
+      person_id: "5570"
   producers:
     - role: "producer"
       name: "Kermit Bloomgarden"
@@ -186,6 +198,9 @@ people:
     - role: "Press Representative"
       name: "Sol Jacobson"
       person_id: "100469"
+    - role: "Master Electrician"
+      name: "Richard Raven"
+      person_id: "93075"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -337,8 +352,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Anna Hill Johnstone |
+| Costume Designer | Anna Hill Johnstone |
 | Lighting Design | Howard Bay |
+| Lighting Designer | Howard Bay |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 | costume designer | Anna Hill Johnstone |
 | lighting designer | Howard Bay |
 
@@ -355,6 +373,7 @@ No music credits recorded.
 | --- | --- |
 | Assistant Stage Manager | Leonard Patrick |
 | General Manager | Max Allentuck |
+| Master Electrician | Richard Raven |
 | Press Representative | Richard Maney, Sol Jacobson |
 | assistant stage manager | Leonard Patrick |
 | general manager | Max Allentuck |
@@ -416,4 +435,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Autumn Garden](https://en.wikipedia.org/wiki/The_Autumn_Garden) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-autumn-garden-1928): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -274,6 +274,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Abigail Williams"
+      performer: "Crickett Coan"
+      person_id: "20035"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -313,6 +319,18 @@ people:
       role: "Costume Design"
       name: "Carrie F Robbins"
       person_id: "15102"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Carrie Fishbein Robbins"
+      person_id: "15104"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -320,6 +338,9 @@ people:
     - role: "Producer"
       name: "Lincoln Center Theater"
       person_id: "pbp-lincolncentertheater"
+    - role: "Producer"
+      name: "Repertory Theatre of Lincoln Center (under the direction of Jules Irving)"
+      person_id: "ibdbp-repertorytheatreoflincolncenterunderthedirectionofjulesirvin"
   crew:
     - role: "stage manager"
       name: "Barbara Mae Phillips"
@@ -479,6 +500,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Abigail Williams | Caryll Coan | Understudy/Swing |
+| Abigail Williams | Crickett Coan | Understudy/Swing |
 | Ann Putnam; Elizabeth Proctor; Sarah Good | Barbara Tarbuck | Understudy/Swing |
 | Deputy-Governor Danforth; Francis Nurse; Giles Corey | John Newton | Understudy/Swing |
 | John Proctor | Richard Greene | Understudy/Swing |
@@ -515,8 +537,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Carrie F Robbins |
+| Costume Designer | Carrie Fishbein Robbins |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | Carrie Fishbein Robbins |
 | scenic designer | Jo Mielziner |
 
@@ -524,7 +549,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Lincoln Center Theater |
+| Producer | Lincoln Center Theater, Repertory Theatre of Lincoln Center (under the direction of Jules Irving) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -586,4 +611,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Crucible](https://en.wikipedia.org/wiki/The_Crucible) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-crucible-vivian-beaumont-theatre-vault-0000011284): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-crucible-3537): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

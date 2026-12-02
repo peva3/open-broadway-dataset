@@ -753,6 +753,26 @@ people:
       role: "Music Orchestrations"
       name: "Max Steiner"
       person_id: "77421"
+    - department: "music"
+      role: "Lyricist"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "music"
+      role: "Composer"
+      name: "Vincent Youmans"
+      person_id: "107487"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Max Steiner"
+      person_id: "77421"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Laurence Stallings"
+      person_id: "65145"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
     - department: "direction"
       role: "choreographer"
       name: "Busby Berkeley"
@@ -773,6 +793,10 @@ people:
       role: "Research and Technical director"
       name: "Leighton K Brill"
       person_id: "65821"
+    - department: "direction"
+      role: "Director"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
     - department: "design"
       role: "costume designer"
       name: "Charles LeMaire"
@@ -793,6 +817,18 @@ people:
       role: "Costume Design"
       name: "Charles LeMaire"
       person_id: "16631"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Charles LeMaire"
+      person_id: "16631"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Frank E Gates"
+      person_id: "35413"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Edward A Morange"
+      person_id: "27645"
   producers:
     - role: "producer"
       name: "Philip Goodman"
@@ -1013,8 +1049,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Vincent Youmans |
+| Lyricist | Oscar Hammerstein II |
 | Music Orchestrations | Max Steiner |
 | Musical Director | Max Steiner |
+| Orchestrator | Max Steiner |
 | musical director | Max Steiner |
 
 ## Direction and Choreography
@@ -1022,6 +1061,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Busby Berkeley |
+| Director | Oscar Hammerstein II |
 | Research and Technical director | Leighton K Brill |
 | Staging | Oscar Hammerstein II |
 | choreographer | Busby Berkeley |
@@ -1032,7 +1072,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Charles LeMaire |
+| Costume Designer | Charles LeMaire |
 | Scenic Design | Edward A Morange, Frank E Gates |
+| Scenic Designer | Edward A Morange, Frank E Gates |
 | costume designer | Charles LeMaire |
 | scenic designer | Edward A Morange |
 
@@ -1093,3 +1135,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Rainbow (musical)](https://en.wikipedia.org/wiki/Rainbow_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/rainbow-10785): opening-night credits, orchestra and understudies.

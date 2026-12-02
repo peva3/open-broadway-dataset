@@ -261,6 +261,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Cy Allen"
+      performer: "Fred DeCordova"
+      person_id: "36376"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -279,6 +286,10 @@ people:
       person_id: "98082"
     - department: "direction"
       role: "Staging"
+      name: "Sam Forrest"
+      person_id: "98082"
+    - department: "direction"
+      role: "Director"
       name: "Sam Forrest"
       person_id: "98082"
   producers:
@@ -381,6 +392,7 @@ No pre-Broadway engagement recorded.
 | Bull Wade | Tom Blake |
 | Chief Harris | Edwin Walter |
 | Cy Allen | Fred De Cordova |
+| Cy Allen | Fred DeCordova |
 | Cy Allen | Frederick De Cordova |
 | Dave Walker | Harold Healy |
 | Ed Murphy | Edgar Eastman |
@@ -430,6 +442,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Sam Forrest |
 | Staging | Sam Forrest |
 | director (staging) | Sam Forrest |
 
@@ -489,3 +502,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/elmer-the-great-10720): opening-night credits, orchestra and understudies.

@@ -155,6 +155,10 @@ people:
       role: "Staging"
       name: "Edward Elsner"
       person_id: "27846"
+    - department: "direction"
+      role: "Director"
+      name: "Edward Elsner"
+      person_id: "27846"
   producers:
     - role: "producer"
       name: "Leo De Valery"
@@ -286,6 +290,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Edward Elsner |
 | Staging | Edward Elsner |
 | director (staging) | Edward Elsner |
 
@@ -345,3 +350,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-comedy-of-women-9425): opening-night credits, orchestra and understudies.

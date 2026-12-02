@@ -267,6 +267,10 @@ people:
       role: "Staging"
       name: "Howard Lindsay"
       person_id: "47471"
+    - department: "direction"
+      role: "Director"
+      name: "Howard Lindsay"
+      person_id: "47471"
   producers:
     - role: "producer"
       name: "Peggy Fears"
@@ -422,6 +426,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Howard Lindsay |
 | Staging | Howard Lindsay |
 | director (staging) | Howard Lindsay |
 
@@ -482,3 +487,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Child of Manhattan (play)](https://en.wikipedia.org/wiki/Child_of_Manhattan_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/child-of-manhattan-11502): opening-night credits, orchestra and understudies.

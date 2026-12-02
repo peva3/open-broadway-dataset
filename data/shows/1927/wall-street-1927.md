@@ -268,6 +268,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "William Thompson, Asst. District Attorney"
+      performer: "Samuel Levine"
+      person_id: "98377"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -286,6 +293,10 @@ people:
       person_id: "27920"
     - department: "direction"
       role: "Staging"
+      name: "Edward Goodman"
+      person_id: "27920"
+    - department: "direction"
+      role: "Director"
       name: "Edward Goodman"
       person_id: "27920"
   producers:
@@ -424,6 +435,7 @@ No pre-Broadway engagement recorded.
 | William Patterson | Ernest Howard |
 | William Thompson, Asst. District Attorney | Sam Levene |
 | William Thompson, Asst. District Attorney | Samuel Levene |
+| William Thompson, Asst. District Attorney | Samuel Levine |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -447,6 +459,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Edward Goodman |
 | Staging | Edward Goodman |
 | director (staging) | Edward Goodman |
 
@@ -507,3 +520,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Wall Street](https://en.wikipedia.org/wiki/Wall_Street) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/wall-street-10290): opening-night credits, orchestra and understudies.

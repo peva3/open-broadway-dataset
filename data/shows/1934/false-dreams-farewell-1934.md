@@ -303,6 +303,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Bishop Bliss"
+      performer: "Royal Dana Tracy"
+      person_id: "ibdbp-royaldanatracy"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -315,6 +322,10 @@ people:
       role: "Writer"
       name: "Hugh Stanislaus Stange"
       person_id: "47739"
+    - department: "writing"
+      role: "Writer"
+      name: "Hugh Stange"
+      person_id: "47738"
     - department: "direction"
       role: "director (staging)"
       name: "Frank Merlin"
@@ -323,12 +334,20 @@ people:
       role: "Staging"
       name: "Frank Merlin"
       person_id: "35770"
+    - department: "direction"
+      role: "Director"
+      name: "Frank Merlin"
+      person_id: "35770"
     - department: "design"
       role: "scenic designer"
       name: "Arne Lundborg"
       person_id: "6682"
     - department: "design"
       role: "Scenic Design"
+      name: "Arne Lundborg"
+      person_id: "6682"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Arne Lundborg"
       person_id: "6682"
   producers:
@@ -425,6 +444,7 @@ No pre-Broadway engagement recorded.
 | A Deck Steward | Leslie Urbach |
 | Bingham Baldy | Blaine Cordner |
 | Bishop Bliss | Dana Tracy |
+| Bishop Bliss | Royal Dana Tracy |
 | Bishop Bliss | Royal Dana Tracey |
 | Camera-Man | Ben Delano |
 | Captain Sackett | Clyde Fillmore |
@@ -483,6 +503,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Frank Merlin |
 | Staging | Frank Merlin |
 | director (staging) | Frank Merlin |
 
@@ -491,6 +512,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Arne Lundborg |
+| Scenic Designer | Arne Lundborg |
 | scenic designer | Arne Lundborg |
 
 ## Producing and Management
@@ -544,3 +566,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/false-dreams-farewell-11821): opening-night credits, orchestra and understudies.

@@ -172,12 +172,20 @@ people:
       role: "Writer"
       name: "Edward Knoblock"
       person_id: "28045"
+    - department: "writing"
+      role: "Writer"
+      name: "Edward Knoblauch"
+      person_id: "ibdbp-edwardknoblauch"
     - department: "direction"
       role: "director (staging)"
       name: "Henry Stillman"
       person_id: "46399"
     - department: "direction"
       role: "Staging"
+      name: "Henry Stillman"
+      person_id: "46399"
+    - department: "direction"
+      role: "Director"
       name: "Henry Stillman"
       person_id: "46399"
   producers:
@@ -321,6 +329,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Henry Stillman |
 | Staging | Henry Stillman |
 | director (staging) | Henry Stillman |
 
@@ -384,3 +393,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Milestones (play)](https://en.wikipedia.org/wiki/Milestones_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/milestones-9813): opening-night credits, orchestra and understudies.

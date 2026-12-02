@@ -120,6 +120,10 @@ people:
       role: "Staging"
       name: "David Belasco"
       person_id: "21533"
+    - department: "direction"
+      role: "Director"
+      name: "David Belasco"
+      person_id: "21533"
   producers:
     - role: "Producer"
       name: "David Belasco"
@@ -243,6 +247,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | David Belasco |
 | Staging | David Belasco |
 | director (staging) | David Belasco |
 
@@ -301,3 +306,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/tonight-or-never-11268): opening-night credits, orchestra and understudies.

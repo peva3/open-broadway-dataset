@@ -211,6 +211,10 @@ people:
       role: "Staging"
       name: "Rouben Mamoulian"
       person_id: "96432"
+    - department: "direction"
+      role: "Director"
+      name: "Rouben Mamoulian"
+      person_id: "96432"
   producers:
     - role: "producer"
       name: "Guild"
@@ -357,6 +361,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Rouben Mamoulian |
 | Staging | Rouben Mamoulian |
 | director (staging) | Rouben Mamoulian |
 
@@ -418,3 +423,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Month in the Country (play)](https://en.wikipedia.org/wiki/A_Month_in_the_Country_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-month-in-the-country-11077): opening-night credits, orchestra and understudies.

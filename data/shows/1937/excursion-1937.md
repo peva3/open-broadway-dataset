@@ -316,6 +316,10 @@ people:
       role: "Staging"
       name: "Worthington Miner"
       person_id: "112130"
+    - department: "direction"
+      role: "Director"
+      name: "C Worthington Miner"
+      person_id: "13876"
     - department: "design"
       role: "scenic designer"
       name: "GE Calthrop"
@@ -324,6 +328,10 @@ people:
       role: "Scenic Design"
       name: "Gladys E Calthrop"
       person_id: "40763"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "GE Calthrop"
+      person_id: "37405"
   producers:
     - role: "producer"
       name: "John C Wilson"
@@ -478,6 +486,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | C Worthington Miner |
 | Staging | Worthington Miner |
 | director (staging) | C Worthington Miner |
 
@@ -486,6 +495,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Gladys E Calthrop |
+| Scenic Designer | GE Calthrop |
 | scenic designer | GE Calthrop |
 
 ## Producing and Management
@@ -540,3 +550,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/excursion-12217): opening-night credits, orchestra and understudies.

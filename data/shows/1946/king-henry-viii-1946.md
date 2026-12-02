@@ -411,6 +411,10 @@ people:
       role: "Incidental Music"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Lehman Engel"
+      person_id: "65787"
     - department: "writing"
       role: "playwright"
       name: "William Shakespeare"
@@ -447,6 +451,10 @@ people:
       role: "General Press Director"
       name: "Wolfe Kaufman"
       person_id: "112078"
+    - department: "direction"
+      role: "Director"
+      name: "Margaret Webster"
+      person_id: "72713"
     - department: "design"
       role: "scenic designer"
       name: "David Ffolkes"
@@ -459,6 +467,14 @@ people:
       role: "Costume Design"
       name: "David Ffolkes"
       person_id: "21728"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Ffolkes"
+      person_id: "21728"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David Ffolkes"
+      person_id: "21728"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -466,6 +482,9 @@ people:
     - role: "Producer"
       name: "American Repertory Theater"
       person_id: "pbp-americanrepertorytheater"
+    - role: "Producer"
+      name: "The American Repertory Theatre"
+      person_id: "ibdbp-theamericanrepertorytheatre"
   crew:
     - role: "assistant stage manager"
       name: "Donald Keyes"
@@ -670,6 +689,7 @@ No guest appearances recorded.
 | --- | --- |
 | Conductor | Max Marlin |
 | Incidental Music | Lehman Engel |
+| Incidental music by | Lehman Engel |
 | Musical Director | Lehman Engel |
 | composer (incidental music) | Lehman Engel |
 | conductor | Max Marlin |
@@ -679,6 +699,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Felicia Sorel |
+| Director | Margaret Webster |
 | General Press Director | Wolfe Kaufman |
 | Staging | Margaret Webster |
 | Technical Director | Paul Morrison |
@@ -691,14 +712,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | David Ffolkes |
+| Costume Designer | David Ffolkes |
 | Scenic Design | David Ffolkes |
+| Scenic Designer | David Ffolkes |
 | scenic designer | David Ffolkes |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | American Repertory Theater |
+| Producer | American Repertory Theater, The American Repertory Theatre |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -762,4 +785,5 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/king-henry-viii-1476): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -750,6 +750,22 @@ people:
       role: "Musical Director"
       name: "Max Meth"
       person_id: "77372"
+    - department: "music"
+      role: "Composer"
+      name: "Harry Akst"
+      person_id: "43713"
+    - department: "music"
+      role: "Composer"
+      name: "Maurie Rubens"
+      person_id: "77262"
+    - department: "music"
+      role: "Lyricist"
+      name: "Benny Davis"
+      person_id: "9495"
+    - department: "music"
+      role: "Lyricist"
+      name: "J Keirn Brennan"
+      person_id: "49571"
     - department: "direction"
       role: "director (staging)"
       name: "Charles Judels"
@@ -802,6 +818,14 @@ people:
       role: "Costume Design"
       name: "Ernest Schrapps"
       person_id: "31577"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ernest Schrapps"
+      person_id: "31577"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -812,6 +836,9 @@ people:
     - role: "Producer"
       name: "Lee Shubert"
       person_id: "65730"
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
   crew: []
   orchestra: []
   replacements: []
@@ -1024,6 +1051,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Harry Akst, Maurie Rubens |
+| Lyricist | Benny Davis, J Keirn Brennan |
 | Musical Director | Max Meth |
 | composer | Harry Akst |
 | lyricist | Benny Davis |
@@ -1044,7 +1073,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ernest Schrapps |
+| Costume Designer | Ernest Schrapps |
 | Scenic Design | Watson Barratt |
+| Scenic Designer | Watson Barratt |
 | costume designer | Ernest Schrapps |
 | scenic designer | Watson Barratt |
 
@@ -1052,7 +1083,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | JJ Shubert, Lee Shubert |
+| Producer | JJ Shubert, Lee Shubert, Messrs. Shubert (Lee and J. J.) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -1110,3 +1141,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Artists and Models](https://en.wikipedia.org/wiki/Artists_and_Models) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/artists-and-models-1927-10491): opening-night credits, orchestra and understudies.

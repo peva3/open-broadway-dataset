@@ -411,6 +411,10 @@ people:
       role: "Incidental Music"
       name: "Herbert Menges"
       person_id: "46674"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Herbert Menges"
+      person_id: "46674"
     - department: "writing"
       role: "Writer"
       name: "William Shakespeare"
@@ -445,6 +449,14 @@ people:
       person_id: "95381"
     - department: "design"
       role: "Costume Design"
+      name: "Audrey Cruddas"
+      person_id: "7606"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Roger Furse"
+      person_id: "95381"
+    - department: "design"
+      role: "Costume Designer"
       name: "Audrey Cruddas"
       person_id: "7606"
   producers:
@@ -488,6 +500,12 @@ people:
     - role: "Company Manager"
       name: "Ben A Boyar"
       person_id: "9125"
+    - role: "Company Manager"
+      name: "Ben Boyar"
+      person_id: "9147"
+    - role: "Assistant Stage Manager"
+      name: "Jessie Barclay"
+      person_id: "55224"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -652,6 +670,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Herbert Menges |
+| Incidental music by | Herbert Menges |
 | Musical Director | Jacques Singer |
 | composer | Mark Bennett |
 | composer (incidental music) | Herbert Menges |
@@ -672,6 +691,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Audrey Cruddas |
+| Costume Designer | Audrey Cruddas |
+| Scenic Designer | Roger Furse |
 | costume designer | Audrey Cruddas |
 | scenic designer | Roger Furse |
 
@@ -687,7 +708,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Ben A Boyar |
+| Assistant Stage Manager | Jessie Barclay |
+| Company Manager | Ben A Boyar, Ben Boyar |
 | General Manager | Morton Gottlieb |
 | Production Manager | David Kentish |
 | Stage Manager | Anthony Pelly, Terence Owen |
@@ -753,3 +775,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Antony and Cleopatra](https://en.wikipedia.org/wiki/Antony_and_Cleopatra) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/antony-and-cleopatra-ziegfeld-theatre-vault-0000011693): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/antony-and-cleopatra-2163): opening-night credits, orchestra and understudies.

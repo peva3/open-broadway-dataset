@@ -116,6 +116,10 @@ people:
       role: "Staging"
       name: "Antoinette Perry"
       person_id: "pbp-antoinetteperry"
+    - department: "direction"
+      role: "Director"
+      name: "Antoinette Perry"
+      person_id: "pbp-antoinetteperry"
   producers:
     - role: "producer"
       name: "Sidney M Biddell"
@@ -242,6 +246,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Antoinette Perry |
 | Staging | Antoinette Perry |
 
 ## Design
@@ -300,3 +305,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/divorce-me-dear-11418): opening-night credits, orchestra and understudies.

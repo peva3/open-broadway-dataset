@@ -145,6 +145,10 @@ people:
       role: "Staging"
       name: "Arthur Hopkins"
       person_id: "7072"
+    - department: "direction"
+      role: "Director"
+      name: "Robert B Sinclair"
+      person_id: "93721"
     - department: "design"
       role: "lighting designer"
       name: "Robert Edmond Jones"
@@ -155,6 +159,14 @@ people:
       person_id: "94044"
     - department: "design"
       role: "Lighting Design"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Robert Edmond Jones"
       person_id: "94044"
   producers:
@@ -322,6 +334,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert B Sinclair |
 | Staging | Arthur Hopkins, Robert B Sinclair |
 | director (staging) | Robert B Sinclair |
 
@@ -330,7 +343,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Robert Edmond Jones |
+| Lighting Designer | Robert Edmond Jones |
 | Scenic Design | Robert Edmond Jones |
+| Scenic Designer | Robert Edmond Jones |
 | lighting designer | Robert Edmond Jones |
 
 ## Producing and Management
@@ -398,3 +413,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Without Love (film)](https://en.wikipedia.org/wiki/Without_Love_%28film%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/without-love-1238): opening-night credits, orchestra and understudies.

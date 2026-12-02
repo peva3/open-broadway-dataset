@@ -162,12 +162,20 @@ people:
       role: "Staging"
       name: "Melville Burke"
       person_id: "78147"
+    - department: "direction"
+      role: "Director"
+      name: "Melville Burke"
+      person_id: "78147"
     - department: "design"
       role: "scenic designer"
       name: "Tom Adrian Cracraft"
       person_id: "105272"
     - department: "design"
       role: "Scenic Design"
+      name: "Tom Adrian Cracraft"
+      person_id: "105272"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Tom Adrian Cracraft"
       person_id: "105272"
   producers:
@@ -311,6 +319,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Melville Burke |
 | Staging | Melville Burke |
 | director (staging) | Melville Burke |
 
@@ -319,6 +328,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Tom Adrian Cracraft |
+| Scenic Designer | Tom Adrian Cracraft |
 | scenic designer | Tom Adrian Cracraft |
 
 ## Producing and Management
@@ -374,3 +384,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [All Rights Reserved (play)](https://en.wikipedia.org/wiki/All_Rights_Reserved_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/all-rights-reserved-11935): opening-night credits, orchestra and understudies.

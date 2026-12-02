@@ -150,6 +150,10 @@ people:
       role: "playwright"
       name: "TS Eliot"
       person_id: "102902"
+    - department: "writing"
+      role: "Writer"
+      name: "TS Eliot"
+      person_id: "102902"
     - department: "direction"
       role: "director"
       name: "E Martin Browne"
@@ -168,6 +172,14 @@ people:
       person_id: "91802"
     - department: "design"
       role: "Lighting Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Raymond Sovey"
       person_id: "91802"
   producers:
@@ -607,7 +619,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Raymond Sovey |
+| Lighting Designer | Raymond Sovey |
 | Scenic Design | Raymond Sovey |
+| Scenic Designer | Raymond Sovey |
 | lighting designer | Raymond Sovey |
 
 ## Producing and Management
@@ -701,6 +715,7 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Cocktail Party](https://en.wikipedia.org/wiki/The_Cocktail_Party) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-cocktail-party-1856): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

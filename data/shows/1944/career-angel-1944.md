@@ -156,6 +156,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Rinn"
+      performer: "Carleton Carpenter"
+      person_id: "14452"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -190,6 +197,14 @@ people:
       person_id: "14318"
     - department: "design"
       role: "Lighting Design"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Carl Kent"
+      person_id: "14318"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Frederick Fox"
       person_id: "36919"
   producers:
@@ -303,6 +318,7 @@ No pre-Broadway engagement recorded.
 | Glinsky | Robert Ramsen |
 | Hurdles | Alvin Allen |
 | Kurt Rheinhold | Tony Miller |
+| Rinn | Carleton Carpenter |
 | Rinn | Charleton Carpenter |
 | Thompson | Robert Lee |
 | Willie Garvey | David Kelly |
@@ -337,7 +353,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Frederick Fox |
+| Lighting Designer | Frederick Fox |
 | Scenic Design | Carl Kent |
+| Scenic Designer | Carl Kent |
 | lighting designer | Frederick Fox |
 | scenic designer | Carl Kent |
 
@@ -393,3 +411,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/career-angel-1306): opening-night credits, orchestra and understudies.

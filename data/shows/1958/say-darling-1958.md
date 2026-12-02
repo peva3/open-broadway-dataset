@@ -359,10 +359,34 @@ people:
       role: "musical director"
       name: "Sid Ramin"
       person_id: "100038"
+    - department: "music"
+      role: "Composer"
+      name: "Jule Styne"
+      person_id: "60836"
+    - department: "music"
+      role: "Lyricist"
+      name: "Betty Comden"
+      person_id: "10545"
+    - department: "music"
+      role: "Lyricist"
+      name: "Adolph Green"
+      person_id: "1121"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Richard Bissell"
       person_id: "92528"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Richard Bissell"
+      person_id: "92528"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Abe Burrows"
+      person_id: "554"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Marian Bissell"
+      person_id: "pbp-marianbissell"
     - department: "direction"
       role: "choreographer"
       name: "Matt Mattox"
@@ -371,6 +395,10 @@ people:
       role: "Director"
       name: "Abe Burrows"
       person_id: "554"
+    - department: "direction"
+      role: "Managing Director for the ANTA Theatre"
+      name: "Louis A Lotito"
+      person_id: "68977"
     - department: "design"
       role: "Costume Design"
       name: "Alvin Colt"
@@ -387,6 +415,18 @@ people:
       role: "Assistant Designer to Alvin Colt"
       name: "Stanley Simmons"
       person_id: "100957"
+    - department: "design"
+      role: "Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peggy Clark"
+      person_id: "88510"
   producers:
     - role: "associate producer"
       name: "George Gilbert"
@@ -397,6 +437,9 @@ people:
     - role: "Producer"
       name: "Lester Osterman Jr."
       person_id: "66858"
+    - role: "Associate Producer"
+      name: "George Gilbert"
+      person_id: "38784"
   crew:
     - role: "stage manager"
       name: "Daniel S Broun"
@@ -437,6 +480,15 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner"
       person_id: "65400"
+    - role: "Stage Manager"
+      name: "Daniel S Broun"
+      person_id: "21054"
+    - role: "Assistant Stage Manager"
+      name: "Michael Wettach"
+      person_id: "79287"
+    - role: "Assistant Casting"
+      name: "Daphne Mayo"
+      person_id: "ibdbp-daphnemayo"
   orchestra:
     - instrument: "At the pianos"
       performer: "Colin Romoff"
@@ -671,6 +723,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Jule Styne |
+| Lyricist | Adolph Green, Betty Comden |
 | musical director | Sid Ramin |
 
 ## Direction and Choreography
@@ -678,6 +732,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Director | Abe Burrows |
+| Managing Director for the ANTA Theatre | Louis A Lotito |
 | choreographer | Matt Mattox |
 
 ## Design
@@ -687,12 +742,16 @@ No guest appearances recorded.
 | Assistant Designer to Alvin Colt | Stanley Simmons |
 | Assistant Designer to Oliver Smith | Robert O'Hearn |
 | Costume Design | Alvin Colt |
+| Costume Designer | Alvin Colt |
+| Designer | Oliver Smith |
 | Lighting Design | Peggy Clark |
+| Lighting Designer | Peggy Clark |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | George Gilbert |
 | Producer | Jule Styne, Lester Osterman Jr. |
 | associate producer | George Gilbert |
 
@@ -701,11 +760,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Lawrence Weiner |
+| Assistant Casting | Daphne Mayo |
+| Assistant Stage Manager | Michael Wettach |
 | Business Manager | Michael Goldreyer |
 | General Manager | Sylvia Herscher |
 | Press Representative | John L Toohey |
 | Production Stage Manager | Robert Downing |
-| Stage Manager | Daniel Broun |
+| Stage Manager | Daniel Broun, Daniel S Broun |
 | advertising | Lawrence Weiner |
 | assistant stage manager | Michael Wettach |
 | business manager | Michael Goldreyer |
@@ -774,5 +835,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Say, Darling](https://en.wikipedia.org/wiki/Say%2C_Darling) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/say-darling-anta-playhouse-vault-0000005318): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/say-darling-2684): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

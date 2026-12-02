@@ -289,6 +289,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "John (Red) Kullers"
+      person_id: "ibdbp-johnredkullers"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sanders (Sandy) Turner"
+      person_id: "ibdbp-sanderssandyturner"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -323,6 +337,14 @@ people:
       person_id: "55771"
     - department: "design"
       role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Jo Mielziner"
       person_id: "55771"
   producers:
@@ -387,6 +409,9 @@ people:
     - role: "Press Representative"
       name: "Abner D Klipstein"
       person_id: "598"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1016,6 +1041,8 @@ No pre-Broadway engagement recorded.
 | Ensemble | Len Smith Jr. |
 | Ensemble | Mikel Kane |
 | Ensemble | "Sandy" Sanders Turner |
+| Ensemble | John (Red) Kullers |
+| Ensemble | Sanders (Sandy) Turner |
 | Ensemble | John |
 | Ensemble | Sanders |
 | Ensign Pulver | David Wayne |
@@ -1079,7 +1106,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
@@ -1093,7 +1122,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, Fred Golden, The Blaine Thompson Agency |
 | Assistant Stage Manager | Len Smith Jr. |
 | Casting | Maynard Morris |
 | General Manager | Herman Bernstein |
@@ -1176,6 +1205,7 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Mister Roberts (play)](https://en.wikipedia.org/wiki/Mister_Roberts_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/mister-roberts-1660): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

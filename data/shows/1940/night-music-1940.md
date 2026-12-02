@@ -259,6 +259,10 @@ people:
       role: "Incidental Music"
       name: "Hanns Eisler"
       person_id: "43086"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Hanns Eisler"
+      person_id: "43086"
     - department: "writing"
       role: "playwright"
       name: "Clifford Odets"
@@ -273,6 +277,10 @@ people:
       person_id: "43235"
     - department: "direction"
       role: "Staging"
+      name: "Harold Clurman"
+      person_id: "43235"
+    - department: "direction"
+      role: "Director"
       name: "Harold Clurman"
       person_id: "43235"
     - department: "design"
@@ -291,6 +299,14 @@ people:
       role: "Lighting Design"
       name: "Michael Gordon"
       person_id: "78712"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Mordecai Gorelik"
+      person_id: "81777"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Michael Gordon"
+      person_id: "78712"
   producers:
     - role: "producer"
       name: "Theatre"
@@ -298,6 +314,9 @@ people:
     - role: "Producer"
       name: "The Group Theatre Company"
       person_id: "pbp-thegrouptheatrecompany"
+    - role: "Producer"
+      name: "The Group Theatre"
+      person_id: "ibdbp-thegrouptheatre"
   crew: []
   orchestra: []
   replacements: []
@@ -446,12 +465,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Hanns Eisler |
+| Incidental music by | Hanns Eisler |
 | composer (incidental music) | Hanns Eisler |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Harold Clurman |
 | Staging | Harold Clurman |
 | director (staging) | Harold Clurman |
 
@@ -460,7 +481,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Michael Gordon |
+| Lighting Designer | Michael Gordon |
 | Scenic Design | Mordecai Gorelik |
+| Scenic Designer | Mordecai Gorelik |
 | lighting designer | Michael Gordon |
 | scenic designer | Mordecai Gorelik |
 
@@ -468,7 +491,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | The Group Theatre Company |
+| Producer | The Group Theatre, The Group Theatre Company |
 | producer | Theatre |
 
 ## Stage Crew
@@ -548,3 +571,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Night Music (play)](https://en.wikipedia.org/wiki/Night_Music_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/night-music-13233): opening-night credits, orchestra and understudies.

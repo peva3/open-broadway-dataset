@@ -168,10 +168,26 @@ people:
       role: "lyricist"
       name: "Irving Caesar"
       person_id: "48728"
+    - department: "music"
+      role: "Composer"
+      name: "Roger Wolfe Kahn"
+      person_id: "pbp-rogerwolfekahn"
+    - department: "music"
+      role: "Lyricist"
+      name: "JP McEvoy"
+      person_id: "49972"
+    - department: "music"
+      role: "Lyricist"
+      name: "Irving Caesar"
+      person_id: "48728"
     - department: "writing"
       role: "bookwriter"
       name: "J P McEvoy"
       person_id: "49670"
+    - department: "writing"
+      role: "Book Writer"
+      name: "JP McEvoy"
+      person_id: "49972"
     - department: "direction"
       role: "director"
       name: "J P McEvoy"
@@ -316,6 +332,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Roger Wolfe Kahn |
+| Lyricist | Irving Caesar, JP McEvoy |
 | composer | Henry Souvaine |
 | lyricist | Irving Caesar |
 
@@ -387,3 +405,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Americana (revue)](https://en.wikipedia.org/wiki/Americana_%28revue%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/americana-10760): opening-night credits, orchestra and understudies.

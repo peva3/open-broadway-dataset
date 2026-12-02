@@ -158,6 +158,10 @@ people:
       role: "Director"
       name: "John Gielgud"
       person_id: "100351"
+    - department: "direction"
+      role: "ANTA Theatre Managing Director"
+      name: "Louis A Lotito"
+      person_id: "68977"
     - department: "design"
       role: "sound designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -180,6 +184,22 @@ people:
       person_id: "75818"
     - department: "design"
       role: "Sound Design"
+      name: "Masque Sound Engineering Company"
+      person_id: "pbp-masquesoundengineeringcompany"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Mary Grant"
+      person_id: "75818"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Sound Designer"
       name: "Masque Sound Engineering Company"
       person_id: "pbp-masquesoundengineeringcompany"
   producers:
@@ -244,6 +264,12 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner"
       person_id: "65400"
+    - role: "General Manager"
+      name: "Oscar Olesen"
+      person_id: "86252"
+    - role: "Press Representative"
+      name: "Lila Glaser"
+      person_id: "67196"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -454,6 +480,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| ANTA Theatre Managing Director | Louis A Lotito |
 | Director | John Gielgud |
 | director | John Gielgud |
 
@@ -462,9 +489,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Mary Grant |
+| Costume Designer | Mary Grant |
 | Lighting Design | Ben Edwards |
+| Lighting Designer | Ben Edwards |
 | Scenic Design | Ben Edwards |
+| Scenic Designer | Ben Edwards |
 | Sound Design | Masque Sound Engineering Company |
+| Sound Designer | Masque Sound Engineering Company |
 | costume designer | Mary Grant |
 | sound designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -482,10 +513,10 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Lawrence Weiner |
 | Casting | Terry Fay |
-| General Manager | Oscar E Olesen |
+| General Manager | Oscar E Olesen, Oscar Olesen |
 | General Press Representative | Harvey B Sabinson |
 | General Stage Manager | John Maxtone Graham |
-| Press Representative | David Powers, Lila Glaser King, Ted Goldsmith |
+| Press Representative | David Powers, Lila Glaser, Lila Glaser King, Ted Goldsmith |
 | Stage Manager | Ben Morse |
 | advertising | Lawrence Weiner |
 | casting | Terry Fay |
@@ -552,5 +583,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Big Fish, Little Fish](https://en.wikipedia.org/wiki/Big_Fish%2C_Little_Fish) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/big-fish-little-fish-2299): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

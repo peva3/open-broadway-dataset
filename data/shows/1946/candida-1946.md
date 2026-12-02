@@ -103,6 +103,10 @@ people:
       role: "Scenic Design"
       name: "Woodman Thompson"
       person_id: "pbp-woodmanthompson"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Woodman Thompson"
+      person_id: "pbp-woodmanthompson"
   producers:
     - role: "producer (in association with)"
       name: "Gilbert Miller"
@@ -262,6 +266,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Woodman Thompson |
+| Scenic Designer | Woodman Thompson |
 | scenic designer | Thompson |
 
 ## Producing and Management
@@ -325,4 +330,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Candida (play)](https://en.wikipedia.org/wiki/Candida_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/candida-1783): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

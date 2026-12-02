@@ -38,6 +38,10 @@ people:
       role: "composer"
       name: "Peter Ilyich Tchaikovsky"
       person_id: "89236"
+    - department: "music"
+      role: "Composer"
+      name: "Peter Ilyich Tchaikovsky"
+      person_id: "89236"
     - department: "direction"
       role: "choreographer"
       name: "George Balanchine"
@@ -52,6 +56,10 @@ people:
       person_id: "88041"
     - department: "design"
       role: "Costume Design"
+      name: "Paul Tchelichew"
+      person_id: "88041"
+    - department: "design"
+      role: "Costume Designer"
       name: "Paul Tchelichew"
       person_id: "88041"
   producers:
@@ -176,6 +184,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Peter Ilyich Tchaikovsky |
 | composer | Peter Ilyich Tchaikovsky |
 
 ## Direction and Choreography
@@ -190,6 +199,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Paul Tchelichew |
+| Costume Designer | Paul Tchelichew |
 | costume designer | Paul Tchelichew |
 
 ## Producing and Management
@@ -248,3 +258,4 @@ Flags: `no-cast`, `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Serenade](https://en.wikipedia.org/wiki/Serenade) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/serenade-11962): opening-night credits, orchestra and understudies.

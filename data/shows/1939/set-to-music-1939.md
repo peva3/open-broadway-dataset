@@ -373,6 +373,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mrs. F.N.J. Wilson Midnight Matinee"
+      performer: "Tilda Getze"
+      person_id: "104901"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -393,6 +400,14 @@ people:
       role: "Music Orchestrations"
       name: "Hans Spialek"
       person_id: "43127"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "Musical Director"
+      name: "John McManus"
+      person_id: "58129"
     - department: "writing"
       role: "Sketches"
       name: "Noel Coward"
@@ -415,6 +430,14 @@ people:
       person_id: "40763"
     - department: "design"
       role: "Costume Design"
+      name: "Gladys E Calthrop"
+      person_id: "40763"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Gladys E Calthrop"
+      person_id: "40763"
+    - department: "design"
+      role: "Costume Designer"
       name: "Gladys E Calthrop"
       person_id: "40763"
   producers:
@@ -552,6 +575,7 @@ No pre-Broadway engagement recorded.
 | Miss Rebecca Mosenthorpe | Laura Douglas |
 | Mr. Stuart Ingleby | Richard Haydn |
 | Mrs. F.N.J. Wilson | Tilda Getz |
+| Mrs. F.N.J. Wilson Midnight Matinee | Tilda Getze |
 | Sasha | Robert Shackelton |
 | Serge | Sanders Draper |
 | Society Woman's Friend | Rosemary Lomax |
@@ -589,6 +613,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Music Orchestrations | Hans Spialek |
+| Musical Director | John McManus |
+| Orchestrator | Hans Spialek |
 | lyricist | Noel Coward |
 | musical director | John McManus |
 | orchestrator | Hans Spialek |
@@ -605,7 +631,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Gladys E Calthrop |
+| Costume Designer | Gladys E Calthrop |
 | Scenic Design | Gladys E Calthrop |
+| Scenic Designer | Gladys E Calthrop |
 | scenic designer | Gladys E Calthrop |
 
 ## Producing and Management
@@ -725,3 +753,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Set to Music](https://en.wikipedia.org/wiki/Set_to_Music) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/set-to-music-12418): opening-night credits, orchestra and understudies.

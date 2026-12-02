@@ -127,6 +127,10 @@ people:
       role: "Musical Director"
       name: "Isidore Godfrey"
       person_id: "pbp-isidoregodfrey"
+    - department: "music"
+      role: "Composer"
+      name: "Sir Arthur Sullivan"
+      person_id: "pbp-sirarthursullivan"
     - department: "writing"
       role: "librettist"
       name: "W S Gilbert"
@@ -137,6 +141,10 @@ people:
       person_id: "111432"
     - department: "writing"
       role: "Libretto"
+      name: "W S Gilbert"
+      person_id: "108590"
+    - department: "writing"
+      role: "Libretto by"
       name: "W S Gilbert"
       person_id: "108590"
     - department: "direction"
@@ -153,6 +161,10 @@ people:
       person_id: "39397"
     - department: "design"
       role: "Costume Design"
+      name: "George Sheringham"
+      person_id: "39397"
+    - department: "design"
+      role: "Costume Designer"
       name: "George Sheringham"
       person_id: "39397"
   producers:
@@ -314,6 +326,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Sir Arthur Sullivan |
 | Musical Director | Isidore Godfrey |
 | musical director | Isadore Godfrey |
 
@@ -329,6 +342,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | George Sheringham |
+| Costume Designer | George Sheringham |
 | costume designer | George Sheringham |
 
 ## Producing and Management
@@ -401,3 +415,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Pirates of Penzance](https://en.wikipedia.org/wiki/The_Pirates_of_Penzance) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-pirates-of-penzance-shubert-theatre-vault-0000010507): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-pirates-of-penzance-2534): opening-night credits, orchestra and understudies.

@@ -131,6 +131,10 @@ people:
       role: "Staging"
       name: "Edward Sargent Brown"
       person_id: "28271"
+    - department: "direction"
+      role: "Director"
+      name: "Edward Sargent Brown"
+      person_id: "28271"
   producers:
     - role: "producer"
       name: "Inc. Radiant Productions"
@@ -258,6 +262,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Edward Sargent Brown |
 | Staging | Edward Sargent Brown |
 | director (staging) | Edward Sargent Brown |
 
@@ -317,3 +322,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/ladies-dont-lie-10953): opening-night credits, orchestra and understudies.

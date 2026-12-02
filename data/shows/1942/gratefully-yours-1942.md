@@ -87,6 +87,9 @@ people:
     - role: "Producer"
       name: "British and American Ambulance Corps"
       person_id: "pbp-britishandamericanambulancecorps"
+    - role: "Producer"
+      name: "American Theatre Wing War Service"
+      person_id: "pbp-americantheatrewingwarservice"
   crew: []
   orchestra: []
   replacements: []
@@ -209,7 +212,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | British and American Ambulance Corps |
+| Producer | American Theatre Wing War Service, British and American Ambulance Corps |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -259,3 +262,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/gratefully-yours-1184): opening-night credits, orchestra and understudies.

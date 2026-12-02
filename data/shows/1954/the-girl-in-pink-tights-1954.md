@@ -626,6 +626,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Bruce, Policeman"
+      performer: "Herb Banke"
+      person_id: "46480"
+      covers: null
+      start: null
+      end: null
+    - character: "Van Beuren, Mike"
+      performer: "Tom Rieder"
+      person_id: "105580"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -645,6 +657,18 @@ people:
       role: "Music Orchestrations"
       name: "Don Walker"
       person_id: "24133"
+    - department: "music"
+      role: "Composer"
+      name: "Sigmund Romberg"
+      person_id: "100216"
+    - department: "music"
+      role: "Lyricist"
+      name: "Leo Robin"
+      person_id: "66134"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "writing"
       role: "bookwriter"
       name: "Joseph Fields"
@@ -653,6 +677,14 @@ people:
       role: "Music Adaptation"
       name: "Don Walker"
       person_id: "24133"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Jerome Chodorov"
+      person_id: "54786"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Joseph Fields"
+      person_id: "59590"
     - department: "direction"
       role: "choreographer"
       name: "Agnes De Mille"
@@ -669,6 +701,10 @@ people:
       role: "Choreographer"
       name: "Agnes de+Mille"
       person_id: "1397"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Dania Krupska"
+      person_id: "20848"
     - department: "design"
       role: "scenic designer"
       name: "Eldon Elder"
@@ -685,6 +721,18 @@ people:
       role: "Costume Design"
       name: "Miles White"
       person_id: "79944"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Eldon Elder"
+      person_id: "28962"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Miles White"
+      person_id: "79944"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Eldon Elder"
+      person_id: "28962"
   producers:
     - role: "Producer"
       name: "Shepard Traube"
@@ -720,6 +768,9 @@ people:
     - role: "Press Representative"
       name: "Madelin Blitzstein"
       person_id: "71285"
+    - role: "General Manager"
+      name: "JH Del Bondio"
+      person_id: "49908"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -904,6 +955,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Blanchette | Rhoda Kerns | Understudy/Swing |
 | Boris | Perry Bruskin | Understudy/Swing |
+| Bruce, Policeman | Herb Banke | Understudy/Swing |
 | Bruce; Policeman | Herbert Banke | Understudy/Swing |
 | Clyde Hallam | Ray Mason | Understudy/Swing |
 | Eddington | Douglas Rideout | Understudy/Swing |
@@ -915,6 +967,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Lotta Leslie | Michelle Reiner | Understudy/Swing |
 | Maestro Gallo | Ted Thurston | Understudy/Swing |
 | Mike; Van Beuren | Thomas Reider | Understudy/Swing |
+| Van Beuren, Mike | Tom Rieder | Understudy/Swing |
 | Volodya Kuzentsov | William Weslow | Understudy/Swing |
 
 ## Cast Replacements
@@ -933,14 +986,18 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choral Director | Sylvan Levin |
+| Composer | Sigmund Romberg |
+| Lyricist | Leo Robin |
 | Music Orchestrations | Don Walker |
 | Musical Director | Sylvan Levin |
+| Orchestrator | Don Walker |
 | choral director | Sylvan Levin |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant. to the Choreographer | Dania Krupska |
 | Choreographer | Agnes de+Mille |
 | Director | Shepard Traube |
 | assistant to the choreographer | Dania Krupska |
@@ -951,8 +1008,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Miles White |
+| Costume Designer | Miles White |
 | Lighting Design | Eldon Elder |
+| Lighting Designer | Eldon Elder |
 | Scenic Design | Eldon Elder |
+| Scenic Designer | Eldon Elder |
 | scenic designer | Eldon Elder |
 
 ## Producing and Management
@@ -965,7 +1025,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | John H. Del Bondio |
+| General Manager | JH Del Bondio, John H. Del Bondio |
 | Press Representative | George Ross, Madelin Blitzstein |
 | Production Stage Manager | Bill Ross |
 | Stage Manager | Bruce Savan, Perry Bruskin |
@@ -1028,3 +1088,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Girl in Pink Tights](https://en.wikipedia.org/wiki/The_Girl_in_Pink_Tights) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-girl-in-pink-tights-2444): opening-night credits, orchestra and understudies.

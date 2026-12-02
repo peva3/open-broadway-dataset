@@ -345,6 +345,10 @@ people:
       role: "Musical Director"
       name: "Thomas Martin"
       person_id: "104632"
+    - department: "music"
+      role: "Composer"
+      name: "Johann Strauss"
+      person_id: "ibdbp-johannstrauss"
     - department: "writing"
       role: "librettist"
       name: "Carl Haffner"
@@ -365,6 +369,18 @@ people:
       role: "Libretto"
       name: "Richard Genee"
       person_id: "92757"
+    - department: "writing"
+      role: "Libretto by"
+      name: "Carl Haffner"
+      person_id: "14285"
+    - department: "writing"
+      role: "Libretto by"
+      name: "Richard Genee"
+      person_id: "92757"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Glenn Jordan"
+      person_id: "40974"
     - department: "direction"
       role: "director (staging)"
       name: "Glenn Jordan"
@@ -381,6 +397,10 @@ people:
       role: "Choreographer"
       name: "Robert Pagent"
       person_id: "94634"
+    - department: "direction"
+      role: "Director"
+      name: "Glenn Jordan"
+      person_id: "40974"
     - department: "design"
       role: "lighting designer"
       name: "Jean Rosenthal"
@@ -395,6 +415,14 @@ people:
       person_id: "56949"
     - department: "design"
       role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John Boyt"
+      person_id: "56949"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Jean Rosenthal"
       person_id: "53730"
   producers:
@@ -571,6 +599,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Johann Strauss |
 | Musical Director | Thomas Martin |
 | composer | Johann Strauss Jr. |
 | lyricist | Arthur Anderson |
@@ -581,6 +610,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Robert Pagent |
+| Director | Glenn Jordan |
 | Staging | Glenn Jordan |
 | choreographer | Robert Pagent |
 | director (staging) | Glenn Jordan |
@@ -590,7 +620,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John Boyt |
+| Costume Designer | John Boyt |
 | Lighting Design | Jean Rosenthal |
+| Lighting Designer | Jean Rosenthal |
 | costume designer | John Boyt |
 | lighting designer | Jean Rosenthal |
 
@@ -658,3 +690,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/die-fledermaus-478001): opening-night credits, orchestra and understudies.

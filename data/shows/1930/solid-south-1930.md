@@ -93,6 +93,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Edward V. T. B. Garrison"
+      performer: "Moffat Johnston"
+      person_id: "81463"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -111,6 +118,10 @@ people:
       person_id: "96432"
     - department: "direction"
       role: "Staging"
+      name: "Rouben Mamoulian"
+      person_id: "96432"
+    - department: "direction"
+      role: "Director"
       name: "Rouben Mamoulian"
       person_id: "96432"
   producers:
@@ -208,6 +219,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Bam | Bette Davis |
 | Edward V. T. B. Garrison | Moffat Johnson |
+| Edward V. T. B. Garrison | Moffat Johnston |
 | Elijah | Richard Huey |
 | Geneva | Elizabeth Patterson |
 | Jasper | Lew Payton |
@@ -238,6 +250,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Rouben Mamoulian |
 | Staging | Rouben Mamoulian |
 | director (staging) | Rouben Mamoulian |
 
@@ -297,3 +310,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/solid-south-11230): opening-night credits, orchestra and understudies.

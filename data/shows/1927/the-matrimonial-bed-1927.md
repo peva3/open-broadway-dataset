@@ -134,6 +134,10 @@ people:
       role: "Staging"
       name: "Bertram Harrison"
       person_id: "10083"
+    - department: "direction"
+      role: "Director"
+      name: "Bertram Harrison"
+      person_id: "10083"
   producers:
     - role: "producer"
       name: "A H Woods"
@@ -270,6 +274,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Bertram Harrison |
 | Staging | Bertram Harrison |
 | director (staging) | Bertram Harrison |
 
@@ -332,3 +337,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Matrimonial Bed](https://en.wikipedia.org/wiki/The_Matrimonial_Bed) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-matrimonial-bed-7881): opening-night credits, orchestra and understudies.

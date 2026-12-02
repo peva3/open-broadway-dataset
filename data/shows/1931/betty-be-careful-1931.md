@@ -113,6 +113,10 @@ people:
       role: "Staging"
       name: "Earle Boothe"
       person_id: "26464"
+    - department: "direction"
+      role: "Director"
+      name: "Earle Boothe"
+      person_id: "26464"
   producers:
     - role: "producer"
       name: "Gerald F Bacon"
@@ -238,6 +242,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Earle Boothe |
 | Staging | Earle Boothe |
 | director (staging) | Earle Boothe |
 
@@ -297,3 +302,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/betty-be-careful-11361): opening-night credits, orchestra and understudies.

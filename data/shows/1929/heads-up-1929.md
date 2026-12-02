@@ -171,6 +171,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Bob"
+      performer: "Atlas & La Mar"
+      person_id: "ibdbp-atlaslamar"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -187,8 +194,24 @@ people:
       role: "Musical Director"
       name: "Alfred Newman"
       person_id: "3020"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lorenz Hart"
+      person_id: "68556"
     - department: "writing"
       role: "bookwriter"
+      name: "Paul Gerard Smith"
+      person_id: "87633"
+    - department: "writing"
+      role: "Book Writer"
+      name: "John McGowan"
+      person_id: "pbp-johnmcgowan"
+    - department: "writing"
+      role: "Book Writer"
       name: "Paul Gerard Smith"
       person_id: "87633"
     - department: "direction"
@@ -213,6 +236,14 @@ people:
       person_id: "24343"
     - department: "design"
       role: "Costume Design"
+      name: "Kiviette"
+      person_id: "pbp-kiviette"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Designer"
       name: "Kiviette"
       person_id: "pbp-kiviette"
   producers:
@@ -314,6 +345,7 @@ No pre-Broadway engagement recorded.
 | "Skippy" Dugan | Victor Moore |
 | Betty Boyd | Betty Starbuck |
 | Bob | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Bob | Atlas & La Mar |
 | Bob; Harry | Atlas and La Mar |
 | Captain Denny | Robert Gleckler |
 | Carson; Ensemble | Louis Delgado |
@@ -350,6 +382,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Richard Rodgers |
+| Lyricist | Lorenz Hart |
 | Musical Director | Alfred Newman |
 | music arranger | Robert Russell Bennett |
 | musical director | Alfred Newman |
@@ -366,7 +400,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Kiviette |
+| Costume Designer | Kiviette |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Donald Oenslager |
 
@@ -427,3 +463,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/heads-up-10975): opening-night credits, orchestra and understudies.

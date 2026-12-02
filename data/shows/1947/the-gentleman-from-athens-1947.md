@@ -195,6 +195,14 @@ people:
       role: "Lighting Design"
       name: "Ralph Alswang"
       person_id: "90994"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
   producers:
     - role: "producer"
       name: "Eunice Healy"
@@ -202,6 +210,9 @@ people:
     - role: "Producer"
       name: "Martin Gosch"
       person_id: "pbp-martingosch"
+    - role: "Producer"
+      name: "Eunice Healy"
+      person_id: "32545"
   crew: []
   orchestra: []
   replacements: []
@@ -338,14 +349,16 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Ralph Alswang |
+| Lighting Designer | Ralph Alswang |
 | Scenic Design | Ralph Alswang |
+| Scenic Designer | Ralph Alswang |
 | lighting designer | Ralph Alswang |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Martin Gosch |
+| Producer | Eunice Healy, Martin Gosch |
 | producer | Eunice Healy |
 
 ## Stage Crew
@@ -393,3 +406,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-gentleman-from-athens-1807): opening-night credits, orchestra and understudies.

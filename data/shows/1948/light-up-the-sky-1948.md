@@ -168,6 +168,14 @@ people:
       role: "Fur Designer"
       name: "Maximilian"
       person_id: "pbp-maximilian"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Kiviette"
+      person_id: "pbp-kiviette"
   producers:
     - role: "producer"
       name: "Joseph M Hyman"
@@ -218,6 +226,12 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner"
       person_id: "65400"
+    - role: "Stage Manager"
+      name: "Terence Little"
+      person_id: "103420"
+    - role: "Company Press Representative"
+      name: "Dick Williams"
+      person_id: "23544"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -441,8 +455,10 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Kiviette |
+| Costume Designer | Kiviette |
 | Fur Designer | Maximilian |
 | Scenic Design | Frederick Fox |
+| Scenic Designer | Frederick Fox |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Frederick Fox |
 
@@ -458,12 +474,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Lawrence Weiner |
-| Company Press Representative | Michael O'Shea |
+| Company Press Representative | Dick Williams, Michael O'Shea |
 | Company Press Representive | Dick Williams |
 | General Manager | Al Goldin |
 | General Press Representative | Bill Doll |
 | General Stage Manager | Don Hershey |
-| Stage Manager | Terence J. Little |
+| Stage Manager | Terence J. Little, Terence Little |
 | advertising | Lawrence Weiner |
 | company press representative | Dick Williams |
 | general manager | Al Goldin |
@@ -529,4 +545,5 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Light Up the Sky (play)](https://en.wikipedia.org/wiki/Light_Up_the_Sky_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/light-up-the-sky-2040): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

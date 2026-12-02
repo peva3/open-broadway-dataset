@@ -108,6 +108,18 @@ people:
       role: "Costume Design"
       name: "Motley"
       person_id: "pbp-motley"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
   producers:
     - role: "producer"
       name: "Thomas Hammond"
@@ -285,8 +297,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Motley |
+| Costume Designer | Motley |
 | Lighting Design | Donald Oenslager |
+| Lighting Designer | Donald Oenslager |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Donald Oenslager |
 
@@ -368,4 +383,5 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Candida (play)](https://en.wikipedia.org/wiki/Candida_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/candida-2064): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

@@ -246,6 +246,14 @@ people:
       role: "bookwriter"
       name: "Inc. Theatre Workshop"
       person_id: "103995"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Charles Chilton"
+      person_id: "pbp-charleschilton"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Theatre Workshop, Inc."
+      person_id: "pbp-theatreworkshopinc"
     - department: "direction"
       role: "choreographer"
       name: "Bob Stevenson"
@@ -282,6 +290,18 @@ people:
       role: "Costume Design"
       name: "Una Collins"
       person_id: "106412"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Bury"
+      person_id: "57003"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Una Collins"
+      person_id: "106412"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Bury"
+      person_id: "57003"
   producers:
     - role: "producer"
       name: "Gerry Raffles"
@@ -568,8 +588,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Una Collins |
+| Costume Designer | Una Collins |
 | Lighting Design | John Bury |
+| Lighting Designer | John Bury |
 | Scenic Design | John Bury |
+| Scenic Designer | John Bury |
 | costume designer | Una Collins |
 | scenic designer | John Bury |
 
@@ -656,5 +679,6 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Oh! What a Lovely War](https://en.wikipedia.org/wiki/Oh%21_What_a_Lovely_War) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/oh-what-a-lovely-war-broadhurst-theatre-vault-0000002060): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/oh-what-a-lovely-war-3214): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

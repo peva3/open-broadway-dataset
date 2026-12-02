@@ -179,6 +179,14 @@ people:
       role: "Hair and Wig Design"
       name: "Ronald Demann"
       person_id: "95743"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Ronald Demann"
+      person_id: "95743"
   producers:
     - role: "producer"
       name: "Jay Julien"
@@ -226,6 +234,15 @@ people:
     - role: "Press Representative"
       name: "Robert Ganshaw"
       person_id: "94139"
+    - role: "Production Stage Manager"
+      name: "James Gelb"
+      person_id: "51555"
+    - role: "Press Representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
+    - role: "Press Representative"
+      name: "Harvey Sabinson"
+      person_id: "ibdbp-harveysabinson"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -356,7 +373,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Motley |
+| Costume Designer | Motley |
 | Hair and Wig Design | Ronald Demann |
+| Hair and Wig Designer | Ronald Demann |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | hair and wig designer | Ronald De Mann |
 | production designer | Boris Aronson |
@@ -374,8 +393,8 @@ No music credits recorded.
 | --- | --- |
 | Assistant Stage Manager | Edward Julien, Joanne Taylor, John Crawford |
 | General Manager | Max Allentuck |
-| Press Representative | Harvey B Sabinson, Karl N Bernstein, Robert Ganshaw |
-| Production Stage Manager | James S Gelb |
+| Press Representative | Harvey B Sabinson, Harvey Sabinson, Karl Bernstein, Karl N Bernstein, Robert Ganshaw |
+| Production Stage Manager | James Gelb, James S Gelb |
 | assistant stage manager | Joanne Taylor |
 | general manager | Max Allentuck |
 | press representative | Harvey B Sabinson |
@@ -426,3 +445,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/mademoiselle-colombe-2430): opening-night credits, orchestra and understudies.

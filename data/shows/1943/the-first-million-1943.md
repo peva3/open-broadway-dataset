@@ -128,6 +128,10 @@ people:
       role: "Scenic Design"
       name: "Wolfgang Roth"
       person_id: "112085"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Wolfgang Roth"
+      person_id: "112085"
   producers:
     - role: "producer"
       name: "James S Elliott"
@@ -262,6 +266,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Wolfgang Roth |
+| Scenic Designer | Wolfgang Roth |
 | scenic designer | Wolfgang Roth |
 
 ## Producing and Management
@@ -316,3 +321,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-first-million-1288): opening-night credits, orchestra and understudies.

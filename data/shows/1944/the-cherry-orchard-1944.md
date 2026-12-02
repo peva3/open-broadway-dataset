@@ -222,6 +222,10 @@ people:
       role: "Scenic Design"
       name: "Motley"
       person_id: "pbp-motley"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Motley"
+      person_id: "pbp-motley"
   producers:
     - role: "producer"
       name: "Carly Wharton"
@@ -381,6 +385,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Motley |
+| Scenic Designer | Motley |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
@@ -444,3 +449,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Cherry Orchard](https://en.wikipedia.org/wiki/The_Cherry_Orchard) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/the-cherry-orchard-broadway-nederlander-theatre-1944): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-cherry-orchard-1383): opening-night credits, orchestra and understudies.

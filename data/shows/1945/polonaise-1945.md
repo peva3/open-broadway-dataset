@@ -562,6 +562,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Count Gronski"
+      performer: "Walter F Appler"
+      person_id: "109039"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Princess Lydia"
+      performer: "Leta Mauree"
+      person_id: "ibdbp-letamauree"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -594,6 +608,14 @@ people:
       role: "Music Orchestrator"
       name: "Don Walker"
       person_id: "24133"
+    - department: "music"
+      role: "Lyricist"
+      name: "John Latouche"
+      person_id: "57953"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "writing"
       role: "source material (based on music)"
       name: "Frédéric Chopin"
@@ -606,6 +628,18 @@ people:
       role: "Source Material (from the music)"
       name: "Frédéric Chopin"
       person_id: "37233"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Gottfried Reinhardt"
+      person_id: "41382"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Anthony Veiller"
+      person_id: "pbp-anthonyveiller"
+    - department: "writing"
+      role: "Adaptations and Original Numbers by"
+      name: "Bronislaw Kaper"
+      person_id: "pbp-bronislawkaper"
     - department: "direction"
       role: "choreographer"
       name: "David Lichine"
@@ -636,6 +670,14 @@ people:
       person_id: "47356"
     - department: "design"
       role: "Costume Design"
+      name: "Mary Grant"
+      person_id: "75818"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Designer"
       name: "Mary Grant"
       person_id: "75818"
   producers:
@@ -767,6 +809,7 @@ No pre-Broadway engagement recorded.
 | Captain Adams; Male Singer | John Schmidt |
 | Colonel Hale | Martin Lewis |
 | Count Casimir Zaleski; General Washington | Josef Draper |
+| Count Gronski | Walter F Appler |
 | Countess Ludwika Zaleski | Rose Inghram |
 | Female Dancer | Bettye Durrence |
 | Female Dancer | Dorothy Love |
@@ -828,6 +871,7 @@ No pre-Broadway engagement recorded.
 | Priest | Larry O'Dell |
 | Princess Anna | Martha Emma Watson |
 | Princess Lania | Sherry Shadburne |
+| Princess Lydia | Leta Mauree |
 | Princess Margarita | Candy Jones |
 | Private Tompkins | Sidney Lawson |
 | Sergeant Wacek Zapolski | Rex Weber |
@@ -856,8 +900,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choral Director | Irving Landau |
+| Lyricist | John Latouche |
 | Music Orchestrator | Don Walker |
 | Musical Director | Ignace Strasfogel |
+| Orchestrator | Don Walker |
 | choral director | Irving Landau |
 | lyricist | John La Touche |
 | musical director | Ignace Strasfogel |
@@ -877,7 +923,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Mary Grant |
+| Costume Designer | Mary Grant |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 | costume designer | Mary Grant |
 | scenic designer | Howard Bay |
 
@@ -947,3 +995,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/polonaise-1730): opening-night credits, orchestra and understudies.

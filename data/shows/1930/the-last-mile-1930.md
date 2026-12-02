@@ -162,6 +162,10 @@ people:
       role: "Staging"
       name: "Chester Erskin"
       person_id: "17538"
+    - department: "direction"
+      role: "Director"
+      name: "Chester Erskin"
+      person_id: "17538"
   producers:
     - role: "producer"
       name: "Herman Shumlin"
@@ -302,6 +306,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Chester Erskin |
 | Staging | Chester Erskin |
 | director (staging) | Chester Erskin |
 
@@ -362,3 +367,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Last Mile (play)](https://en.wikipedia.org/wiki/The_Last_Mile_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-last-mile-11052): opening-night credits, orchestra and understudies.

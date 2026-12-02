@@ -129,6 +129,10 @@ people:
       role: "bookwriter"
       name: "Don Mullally"
       person_id: "24051"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Don Mullally"
+      person_id: "24051"
     - department: "direction"
       role: "director"
       name: "Don Mullally"
@@ -318,3 +322,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/wanted-10398): opening-night credits, orchestra and understudies.

@@ -85,6 +85,10 @@ people:
       role: "Staging"
       name: "Carl Hunt"
       person_id: "14301"
+    - department: "direction"
+      role: "Director"
+      name: "Carl Hunt"
+      person_id: "14301"
   producers:
     - role: "producer"
       name: "Thomas Kilpatrick"
@@ -213,6 +217,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Carl Hunt |
 | Staging | Carl Hunt |
 | director (staging) | Carl Hunt |
 
@@ -274,3 +279,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Springtime for Henry](https://en.wikipedia.org/wiki/Springtime_for_Henry) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/springtime-for-henry-9694): opening-night credits, orchestra and understudies.

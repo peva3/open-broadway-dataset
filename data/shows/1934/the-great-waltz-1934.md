@@ -1318,6 +1318,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Boy in the Ensemble"
+      performer: "Jimmy Ryan"
+      person_id: "55698"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -1350,6 +1357,42 @@ people:
       role: "Music Orchestrations"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "music"
+      role: "Composer"
+      name: "Johann Strauss, Sr."
+      person_id: "pbp-johannstrausssr"
+    - department: "music"
+      role: "Composer"
+      name: "Johann Strauss Jr."
+      person_id: "56686"
+    - department: "music"
+      role: "Lyricist"
+      name: "Desmond Carter"
+      person_id: "pbp-desmondcarter"
+    - department: "music"
+      role: "Orchestrator"
+      name: "EW Korngold"
+      person_id: "26325"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Julius Bittner"
+      person_id: "pbp-juliusbittner"
+    - department: "music"
+      role: "Orchestrator"
+      name: "G.H. Clutsam"
+      person_id: "pbp-ghclutsam"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Herbert Griffiths"
+      person_id: "pbp-herbertgriffiths"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Frank Tours"
+      person_id: "36025"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Russell Bennett"
+      person_id: "96925"
     - department: "writing"
       role: "source material (based on original)"
       name: "AM Willner"
@@ -1374,6 +1417,30 @@ people:
       role: "Book based on the libretto"
       name: "Caswell Garth"
       person_id: "pbp-caswellgarth"
+    - department: "writing"
+      role: "Book based on the libretto by"
+      name: "Dr. A. M. Willner"
+      person_id: "pbp-dramwillner"
+    - department: "writing"
+      role: "Book based on the libretto by"
+      name: "Heinz Reichert"
+      person_id: "44953"
+    - department: "writing"
+      role: "Book based on the libretto by"
+      name: "Ernst Marischka"
+      person_id: "pbp-ernstmarischka"
+    - department: "writing"
+      role: "Book based on the libretto by"
+      name: "Caswell Garth"
+      person_id: "pbp-caswellgarth"
+    - department: "writing"
+      role: "Book based on the libretto by"
+      name: "Desmond Carter"
+      person_id: "pbp-desmondcarter"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Moss Hart"
+      person_id: "81986"
     - department: "direction"
       role: "choreographer"
       name: "Albertina Rasch"
@@ -1404,6 +1471,22 @@ people:
       person_id: "24776"
     - department: "design"
       role: "Original Costume Designs"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Hassard Short"
+      person_id: "44615"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Doris Zinkeisen"
+      person_id: "24776"
+    - department: "design"
+      role: "Original Costume Designs by"
       name: "Irene Sharaff"
       person_id: "48549"
   producers:
@@ -1456,6 +1539,12 @@ people:
     - role: "Assistant Press Representative"
       name: "Ted Goldsmith"
       person_id: "103209"
+    - role: "General Manager"
+      name: "Ben Boyar"
+      person_id: "9147"
+    - role: "Assistant Stage Manager"
+      name: "Ward Tallman"
+      person_id: "109442"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1581,6 +1670,7 @@ No pre-Broadway engagement recorded.
 | Boy in the Ensemble | Jerry Moore |
 | Boy in the Ensemble | Jim Ryan |
 | Boy in the Ensemble | "ii" Jim Ryan |
+| Boy in the Ensemble | Jimmy Ryan |
 | Boy in the Ensemble | John Crayton |
 | Boy in the Ensemble | John Fredrick |
 | Boy in the Ensemble | Joseph Olney |
@@ -1753,7 +1843,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Johann Strauss Jr., Johann Strauss, Sr. |
+| Lyricist | Desmond Carter |
 | Music Orchestrations | EW Korngold, Frank Tours, G.H. Clutsam, Herbert Griffiths, Julius Bittner, Robert Russell Bennett |
+| Orchestrator | EW Korngold, Frank Tours, G.H. Clutsam, Herbert Griffiths, Julius Bittner, Russell Bennett |
 | music arranger | Frank Tours |
 
 ## Direction and Choreography
@@ -1769,9 +1862,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Doris Zinkeisen |
+| Costume Designer | Doris Zinkeisen |
 | Lighting Design | Hassard Short |
+| Lighting Designer | Hassard Short |
 | Original Costume Designs | Irene Sharaff |
+| Original Costume Designs by | Irene Sharaff |
 | Scenic Design | Albert R Johnson |
+| Scenic Designer | Albert R Johnson |
 | lighting designer | Hassard Short |
 
 ## Producing and Management
@@ -1785,8 +1882,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Press Representative | Ted Goldsmith |
-| Assistant Stage Manager | Bernard Hart, Pat O'Brien, Ward Tallmon, William Torpey |
-| General Manager | Ben A Boyar |
+| Assistant Stage Manager | Bernard Hart, Pat O'Brien, Ward Tallman, Ward Tallmon, William Torpey |
+| General Manager | Ben A Boyar, Ben Boyar |
 | General Stage Manager | Frank Hall |
 | Press Representative | Howard S Benedict |
 | Stage Manager | Edward Salpaugh |
@@ -1853,3 +1950,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Great Waltz (musical)](https://en.wikipedia.org/wiki/The_Great_Waltz_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-great-waltz-11917): opening-night credits, orchestra and understudies.

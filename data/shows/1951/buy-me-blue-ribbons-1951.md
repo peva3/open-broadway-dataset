@@ -136,6 +136,14 @@ people:
       role: "Scenic Design"
       name: "Jack Landau"
       person_id: "50402"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jack Landau"
+      person_id: "50402"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jack Landau"
+      person_id: "50402"
   producers:
     - role: "producer"
       name: "Jay Robinson"
@@ -146,6 +154,9 @@ people:
     - role: "Producer"
       name: "Jay Robinson"
       person_id: "53345"
+    - role: "Assistant to the Producer"
+      name: "Tricia Hurst"
+      person_id: "106164"
   crew:
     - role: "stage manager"
       name: "Allen Collins"
@@ -168,6 +179,9 @@ people:
     - role: "Press Representative"
       name: "Ben Kornzweig"
       person_id: "9235"
+    - role: "Assistant Stage Manager"
+      name: "Eugene Stuckmann"
+      person_id: "32454"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -307,13 +321,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | Jack Landau |
 | Scenic Design | Jack Landau |
+| Scenic Designer | Jack Landau |
 | scenic designer | Jack Landau |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Tricia Hurst |
 | Producer | Jay Robinson |
 | assistant to the producer | Tricia Hurst |
 | producer | Jay Robinson |
@@ -322,6 +339,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Eugene Stuckmann |
 | General Press Representative | Wolfe Kaufman |
 | Press Representative | Ben Kornzweig |
 | Stage Manager | Allen Collins |
@@ -384,4 +402,5 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Buy Me Blue Ribbons](https://en.wikipedia.org/wiki/Buy_Me_Blue_Ribbons) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/buy-me-blue-ribbons-1965): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

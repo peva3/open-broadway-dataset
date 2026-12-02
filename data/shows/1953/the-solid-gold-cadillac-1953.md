@@ -198,6 +198,14 @@ people:
       role: "Staging"
       name: "George S Kaufman"
       person_id: "39348"
+    - department: "direction"
+      role: "Director"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Ann Noyes"
+      person_id: "5377"
     - department: "design"
       role: "sound designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -212,6 +220,14 @@ people:
       person_id: "27913"
     - department: "design"
       role: "Sound Design"
+      name: "Masque Sound Engineering Company"
+      person_id: "pbp-masquesoundengineeringcompany"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Edward Gilbert"
+      person_id: "27913"
+    - department: "design"
+      role: "Sound Designer"
       name: "Masque Sound Engineering Company"
       person_id: "pbp-masquesoundengineeringcompany"
   producers:
@@ -267,6 +283,9 @@ people:
     - role: "Associate Press Representative"
       name: "Irvin Dorfman"
       person_id: "48704"
+    - role: "Press Representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -417,6 +436,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Ann Noyes |
+| Director | George S Kaufman |
 | Staging | George S Kaufman |
 | assistant to the director | Ann Noyes |
 | director (staging) | George S Kaufman |
@@ -426,7 +447,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Edward Gilbert |
+| Scenic Designer | Edward Gilbert |
 | Sound Design | Masque Sound Engineering Company |
+| Sound Designer | Masque Sound Engineering Company |
 | scenic designer | Edward Gilbert |
 | sound designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -445,7 +468,7 @@ No music credits recorded.
 | Associate Press Representative | Irvin Dorfman |
 | Company Manager | Clifford Hayman |
 | General Manager | Al Goldin |
-| Press Representative | Nat N Dorfman |
+| Press Representative | Nat Dorfman, Nat N Dorfman |
 | Production Stage Manager | Joseph Olney |
 | Stage Manager | Carl Judd |
 | assistant stage manager | Howard Adelman |
@@ -503,3 +526,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Solid Gold Cadillac](https://en.wikipedia.org/wiki/The_Solid_Gold_Cadillac) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-solid-gold-cadillac-2385): opening-night credits, orchestra and understudies.

@@ -181,6 +181,10 @@ people:
       role: "Incidental Music"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Lehman Engel"
+      person_id: "65787"
     - department: "writing"
       role: "playwright"
       name: "Daniel Taradash"
@@ -237,6 +241,30 @@ people:
       role: "Associate Designer to Mr. Mielziner"
       name: "John Harvey"
       person_id: "57667"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patton Campbell"
+      person_id: "87378"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Ronald Demann"
+      person_id: "95743"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Ming Cho Lee"
+      person_id: "80250"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Hugh Hardy"
+      person_id: "47673"
   producers:
     - role: "associate producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -250,6 +278,9 @@ people:
     - role: "Producer"
       name: "Lawrence Carr"
       person_id: "65265"
+    - role: "Associate Producer"
+      name: "Theatrical Interests Plan, Inc."
+      person_id: "pbp-theatricalinterestsplaninc"
   crew:
     - role: "general manager"
       name: "Ben F Stein"
@@ -293,6 +324,12 @@ people:
     - role: "Advertising"
       name: "Don Josephson"
       person_id: "24001"
+    - role: "Assistant Stage Manager"
+      name: "Phillip Pruneau"
+      person_id: "89930"
+    - role: "Assistant Stage Manager"
+      name: "Val Ruffino"
+      person_id: "106537"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -451,6 +488,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Lehman Engel |
+| Incidental music by | Lehman Engel |
 | composer (incidental music) | Lehman Engel |
 
 ## Direction and Choreography
@@ -464,11 +502,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Hugh Hardy, Ming Cho Lee |
 | Associate Designer to Mr. Mielziner | John Harvey |
 | Costume Design | Patton Campbell |
+| Costume Designer | Patton Campbell |
 | Hair Design | Ronald Demann |
+| Hair Designer | Ronald Demann |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | assistant scenic designer | Ming Cho Lee |
 | costume designer | Patton Campbell |
 | hair designer | Ronald De Mann |
@@ -478,6 +521,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Theatrical Interests Plan, Inc. |
 | Producer | Lawrence Carr, Robert Fryer |
 | associate producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Robert Fryer |
@@ -487,6 +531,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Don Josephson, Fred Golden |
+| Assistant Stage Manager | Phillip Pruneau, Val Ruffino |
 | Company Manager | David Lawlor |
 | General Manager | Ben F Stein |
 | Press Representative | Betty Lee Hunt |
@@ -548,5 +593,6 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/there-was-a-little-girl-2190): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

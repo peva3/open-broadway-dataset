@@ -113,14 +113,26 @@ covers) and very large for 1990s–2020s musicals, where the page supplies the p
 roster, the full producer list and a dozen or more understudies.
 
 The harvest exploited that shape by sorting newest-first, so the era that pays
-was captured before the era that does not. It stopped after the 1950s at 2,957
-of 6,796 candidate shows, retried the 690 unmatched ones (447 more matched), and
-applied 2,389 pages: **+33,508 credit lines** (389,985 → 423,493), orchestra
-813 → 863 shows, understudies 2,422 → 2,484, crew 4,004 → 4,038, producers
-7,096 → 7,105, creative 7,213 → 7,220, cast 7,068 → 7,075. The stratified
-control predicted this exactly — 1920s/1930s/1940s pages returned 4/5/0 new rows
-per five shows because the seed already carries those lines, while 2010s pages
-returned 192.
+was captured before the era that does not. The first pass stopped after the
+1950s at 2,957 of 6,796 candidate shows, retried the 690 unmatched ones (447
+more matched), and applied 2,389 pages: **+33,508 credit lines** against the
+then-current corpus, at 20.7 lines per applied page.
+
+A second pass then harvested the remaining 4,247 shows precisely to test the
+claim that the early era was worthless. It was not worthless, only expensive:
+3,088 matched pages applied and added **+11,837 lines** (4.3 per page), and
+because those rows land on productions that already have a cast, they moved the
+bucket counts further than their line count suggests — crew 4,038 → 4,135,
+understudies 2,484 → 2,501, orchestra 863 → 871, producers 7,105 → 7,113,
+creative 7,220 → 7,224, cast 7,075 → 7,078.
+
+Combined result: 5,557 matched pages of 6,161 saved, 5,111 applied,
+**389,985 → 435,330 credit lines**. The stratified control under-predicted the
+early era (it sampled five shows per decade and saw mostly cast duplication)
+and matched the modern era exactly (192 new rows per five 2010s shows). The
+lesson is that a cheap measurement of *new rows* and an expensive measurement of
+*new shows per bucket* can disagree, because bucket coverage only counts the
+shows that had nothing at all.
 
 ### 2026-12-01 — Markdown is canonical, not a database
 

@@ -252,6 +252,10 @@ people:
       role: "On stage Choral Director"
       name: "Richard White"
       person_id: "93259"
+    - department: "music"
+      role: "Composer"
+      name: "Walter Schumann"
+      person_id: "109305"
     - department: "writing"
       role: "playwright"
       name: "Stephen Vincent Benet"
@@ -282,6 +286,15 @@ people:
     - role: "Producer"
       name: "Paul Gregory"
       person_id: "87649"
+    - role: "Assistant to the Producer"
+      name: "Richard Randolph"
+      person_id: "93071"
+    - role: "Assistant to the Producer"
+      name: "Arthur Kennard"
+      person_id: "ibdbp-arthurkennard"
+    - role: "Assistant to the Producer"
+      name: "William Gallagher"
+      person_id: "110656"
   crew:
     - role: "stage manager"
       name: "Clay Randolph"
@@ -310,6 +323,15 @@ people:
     - role: "Press Representative on Tour"
       name: "Helen Richards"
       person_id: "45551"
+    - role: "Company Manager"
+      name: "Les Thomas"
+      person_id: "66613"
+    - role: "General Press Representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
+    - role: "Press Representative"
+      name: "Harvey Sabinson"
+      person_id: "ibdbp-harveysabinson"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -469,6 +491,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Walter Schumann |
 | On stage Choral Director | Richard White |
 | composer | Walter Schumann |
 
@@ -487,6 +510,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Arthur Kennard, Richard Randolph, William Gallagher |
 | Producer | Paul Gregory |
 | assistant to the producer | Richard Randolph |
 | producer | Paul Gregory |
@@ -495,8 +519,9 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | Harvey B Sabinson, Karl N Bernstein |
-| Press Representative | Robert Ganshaw |
+| Company Manager | Les Thomas |
+| General Press Representative | Harvey B Sabinson, Karl Bernstein, Karl N Bernstein |
+| Press Representative | Harvey Sabinson, Robert Ganshaw |
 | Press Representative on Tour | Helen Richards |
 | Stage Manager | Clay Randolph |
 | company manager | Les Thomas |
@@ -553,3 +578,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/john-browns-body-2217): opening-night credits, orchestra and understudies.

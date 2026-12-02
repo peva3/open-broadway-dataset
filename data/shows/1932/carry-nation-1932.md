@@ -344,12 +344,20 @@ people:
       role: "Staging"
       name: "Blanche Yurka"
       person_id: "11886"
+    - department: "direction"
+      role: "Director"
+      name: "Blanche Yurka"
+      person_id: "11886"
     - department: "design"
       role: "scenic designer"
       name: "Charles Boss"
       person_id: "15993"
     - department: "design"
       role: "Scenic Design"
+      name: "Charles Boss"
+      person_id: "15993"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Charles Boss"
       person_id: "15993"
   producers:
@@ -359,6 +367,9 @@ people:
     - role: "Producer"
       name: "Arthur Beckhard"
       person_id: "pbp-arthurbeckhard"
+    - role: "Producer"
+      name: "Arthur J Beckhard"
+      person_id: "7085"
   crew: []
   orchestra: []
   replacements: []
@@ -518,6 +529,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Blanche Yurka |
 | Staging | Blanche Yurka |
 | director (staging) | Blanche Yurka |
 
@@ -526,13 +538,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Charles Boss |
+| Scenic Designer | Charles Boss |
 | scenic designer | Charles Boss |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Arthur Beckhard |
+| Producer | Arthur Beckhard, Arthur J Beckhard |
 | producer | Arthur J Beckhard |
 
 ## Stage Crew
@@ -581,3 +594,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Carry Nation (play)](https://en.wikipedia.org/wiki/Carry_Nation_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/carry-nation-11663): opening-night credits, orchestra and understudies.

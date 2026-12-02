@@ -670,6 +670,14 @@ people:
       role: "Conductor"
       name: "Andre Polah"
       person_id: "4548"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stephen Foster"
+      person_id: "101264"
+    - department: "music"
+      role: "Composer"
+      name: "Stephen Foster"
+      person_id: "101264"
     - department: "writing"
       role: "bookwriter"
       name: "Sarah Newmeyer"
@@ -682,12 +690,24 @@ people:
       role: "Writer"
       name: "Clarence Loomis"
       person_id: "pbp-clarenceloomis"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Sarah Newmeyer"
+      person_id: "98777"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Clarence Loomis"
+      person_id: "pbp-clarenceloomis"
     - department: "direction"
       role: "director (staging)"
       name: "José Ruben"
       person_id: "60423"
     - department: "direction"
       role: "Staging"
+      name: "José Ruben"
+      person_id: "60423"
+    - department: "direction"
+      role: "Director"
       name: "José Ruben"
       person_id: "60423"
     - department: "design"
@@ -702,6 +722,14 @@ people:
       role: "Lighting Design"
       name: "Robert Edmond Jones"
       person_id: "94044"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -712,6 +740,9 @@ people:
     - role: "Producer"
       name: "American Lyric Theatre"
       person_id: "pbp-americanlyrictheatre"
+    - role: "Producer"
+      name: "American Lyric Theatre (Robert Edmond Jones, Managing Director)"
+      person_id: "ibdbp-americanlyrictheatrerobertedmondjonesmanagingdirector"
   crew: []
   orchestra: []
   replacements: []
@@ -905,7 +936,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Stephen Foster |
 | Conductor | Andre Polah |
+| Lyricist | Stephen Foster |
 | Musical Director | Lee Pattison |
 | conductor | Andre Polah |
 | lyricist | Stephen Foster |
@@ -915,6 +948,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | José Ruben |
 | Staging | José Ruben |
 | director (staging) | José Ruben |
 
@@ -923,14 +957,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Robert Edmond Jones |
+| Lighting Designer | Robert Edmond Jones |
 | Scenic Design | Robert Edmond Jones |
+| Scenic Designer | Robert Edmond Jones |
 | lighting designer | Robert Edmond Jones |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | American Lyric Theatre |
+| Producer | American Lyric Theatre, American Lyric Theatre (Robert Edmond Jones, Managing Director) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -986,3 +1022,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/susanna-dont-you-cry-12455): opening-night credits, orchestra and understudies.

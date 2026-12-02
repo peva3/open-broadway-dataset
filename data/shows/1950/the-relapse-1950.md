@@ -225,6 +225,14 @@ people:
       role: "Conductor"
       name: "Thomas Philips"
       person_id: "104703"
+    - department: "music"
+      role: "Composer"
+      name: "Leslie Bridgewater"
+      person_id: "66658"
+    - department: "music"
+      role: "Lyricist"
+      name: "Clifford Bax"
+      person_id: "19057"
     - department: "writing"
       role: "playwright"
       name: "John Vanbrugh"
@@ -259,6 +267,14 @@ people:
       person_id: "94613"
     - department: "design"
       role: "Costume Design"
+      name: "Robert O'Hearn"
+      person_id: "94613"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert O'Hearn"
+      person_id: "94613"
+    - department: "design"
+      role: "Costume Designer"
       name: "Robert O'Hearn"
       person_id: "94613"
   producers:
@@ -302,6 +318,9 @@ people:
     - role: "Press Representative"
       name: "Frank Goodman"
       person_id: "35496"
+    - role: "General Stage Manager"
+      name: "Burry Frederick"
+      person_id: "13534"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -452,7 +471,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Leslie Bridgewater |
 | Conductor | Thomas Philips |
+| Lyricist | Clifford Bax |
 | composer | Leslie Bridgewater |
 | conductor | Thomas Philips |
 | lyricist | Clifford Bax |
@@ -471,7 +492,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Robert O'Hearn |
+| Costume Designer | Robert O'Hearn |
 | Scenic Design | Robert O'Hearn |
+| Scenic Designer | Robert O'Hearn |
 | costume designer | Robert O'Hearn |
 
 ## Producing and Management
@@ -488,7 +511,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Company Manager | Peter Davis |
-| General Stage Manager | Burry Fredrik |
+| General Stage Manager | Burry Frederick, Burry Fredrik |
 | Press Representative | Frank Goodman, Richard Maney |
 | Production Stage Manager | Miles Morgan |
 | company manager | Peter Davis |
@@ -555,4 +578,5 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Relapse](https://en.wikipedia.org/wiki/The_Relapse) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-relapse-1890): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

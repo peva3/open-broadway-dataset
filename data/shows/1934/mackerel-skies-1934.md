@@ -120,12 +120,20 @@ people:
       role: "Staging"
       name: "John Roche"
       person_id: "58449"
+    - department: "direction"
+      role: "Director"
+      name: "John Roche"
+      person_id: "58449"
     - department: "design"
       role: "scenic designer"
       name: "Aline Bernstein"
       person_id: "3554"
     - department: "design"
       role: "Scenic Design"
+      name: "Aline Bernstein"
+      person_id: "3554"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Aline Bernstein"
       person_id: "3554"
   producers:
@@ -257,6 +265,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Roche |
 | Staging | John Roche |
 | director (staging) | John Roche |
 
@@ -265,6 +274,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Aline Bernstein |
+| Scenic Designer | Aline Bernstein |
 | scenic designer | Aline Bernstein |
 
 ## Producing and Management
@@ -322,3 +332,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/mackerel-skies-11827): opening-night credits, orchestra and understudies.

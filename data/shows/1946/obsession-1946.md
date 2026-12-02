@@ -68,6 +68,10 @@ people:
       role: "Staging"
       name: "Reginald Denham"
       person_id: "92035"
+    - department: "direction"
+      role: "Director"
+      name: "Reginald Denham"
+      person_id: "92035"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -88,6 +92,18 @@ people:
       role: "Costume Design"
       name: "Adrian"
       person_id: "pbp-adrian"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Adrian"
+      person_id: "pbp-adrian"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
   producers:
     - role: "producer"
       name: "Homer Curran"
@@ -209,6 +225,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Reginald Denham |
 | Staging | Reginald Denham |
 | director (staging) | Reginald Denham |
 
@@ -217,8 +234,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Adrian |
+| Costume Designer | Adrian |
 | Lighting Design | Stewart Chaney |
+| Lighting Designer | Stewart Chaney |
 | Scenic Design | Stewart Chaney |
+| Scenic Designer | Stewart Chaney |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Stewart Chaney |
 
@@ -277,3 +297,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/obsession-1458): opening-night credits, orchestra and understudies.

@@ -110,6 +110,10 @@ people:
       role: "Staging"
       name: "Sidney Salkow"
       person_id: "100161"
+    - department: "direction"
+      role: "Director"
+      name: "Sidney Salkow"
+      person_id: "100161"
   producers:
     - role: "producer"
       name: "Ben F Stein"
@@ -117,6 +121,9 @@ people:
     - role: "Producer"
       name: "Ben F Stein"
       person_id: "9173"
+    - role: "Producer"
+      name: "Ben Stein"
+      person_id: "ibdbp-benstein"
   crew: []
   orchestra: []
   replacements: []
@@ -234,6 +241,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Sidney Salkow |
 | Staging | Sidney Salkow |
 | director (staging) | Sidney Salkow |
 
@@ -245,7 +253,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Ben F Stein |
+| Producer | Ben F Stein, Ben Stein |
 | producer | Ben F Stein |
 
 ## Stage Crew
@@ -293,3 +301,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-black-tower-11484): opening-night credits, orchestra and understudies.

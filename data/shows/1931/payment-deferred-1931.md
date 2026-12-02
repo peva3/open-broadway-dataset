@@ -127,6 +127,10 @@ people:
       role: "Staging"
       name: "H K Ayliff"
       person_id: "42634"
+    - department: "direction"
+      role: "Director"
+      name: "H K Ayliff"
+      person_id: "42634"
   producers:
     - role: "producer"
       name: "Gilbert Miller"
@@ -264,6 +268,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | H K Ayliff |
 | Staging | H K Ayliff |
 | director (staging) | H K Ayliff |
 
@@ -324,3 +329,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Payment Deferred](https://en.wikipedia.org/wiki/Payment_Deferred) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/payment-deferred-11410): opening-night credits, orchestra and understudies.

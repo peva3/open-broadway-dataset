@@ -317,6 +317,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Clerk"
+      performer: "Leonard Bernstein"
+      person_id: "66345"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -329,8 +336,24 @@ people:
       role: "Musical Director"
       name: "Howard Shanet"
       person_id: "47534"
+    - department: "music"
+      role: "Composer"
+      name: "Marc Blitzstein"
+      person_id: "71981"
+    - department: "music"
+      role: "Lyricist"
+      name: "Marc Blitzstein"
+      person_id: "71981"
+    - department: "music"
+      role: "Conductor"
+      name: "Leonard Bernstein"
+      person_id: "66345"
     - department: "writing"
       role: "bookwriter"
+      name: "Marc Blitzstein"
+      person_id: "71981"
+    - department: "writing"
+      role: "Book Writer"
       name: "Marc Blitzstein"
       person_id: "71981"
     - department: "direction"
@@ -470,6 +493,7 @@ No pre-Broadway engagement recorded.
 | Chorus | Napoleon Reed |
 | Chorus | Robert Burr |
 | Clerk | Howard Shanet |
+| Clerk | Leonard Bernstein |
 | Cop | Taggart Casey |
 | Dauber | Chandler Cowles |
 | Dick | Jesse White |
@@ -520,6 +544,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Marc Blitzstein |
+| Conductor | Leonard Bernstein |
+| Lyricist | Marc Blitzstein |
 | Musical Director | Howard Shanet |
 | musical director | Howard Shanet |
 
@@ -601,4 +628,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Cradle Will Rock](https://en.wikipedia.org/wiki/The_Cradle_Will_Rock) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-cradle-will-rock-1625): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

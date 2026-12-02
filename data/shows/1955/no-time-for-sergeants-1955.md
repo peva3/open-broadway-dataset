@@ -368,6 +368,18 @@ people:
       role: "Lighting Design"
       name: "Peggy Clark"
       person_id: "88510"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peggy Clark"
+      person_id: "88510"
   producers:
     - role: "producer (in association with)"
       name: "Emmett Rogers"
@@ -647,8 +659,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Noel Taylor |
+| Costume Designer | Noel Taylor |
 | Lighting Design | Peggy Clark |
+| Lighting Designer | Peggy Clark |
 | Scenic Design | Peter Larkin |
+| Scenic Designer | Peter Larkin |
 | costume designer | Noel Taylor |
 | lighting designer | Peggy Clark |
 | scenic designer | Peter Larkin |
@@ -729,5 +744,6 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [No Time for Sergeants](https://en.wikipedia.org/wiki/No_Time_for_Sergeants) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/no-time-for-sergeants-2543): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

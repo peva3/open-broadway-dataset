@@ -179,6 +179,10 @@ people:
       role: "Staging"
       name: "Elliott Nugent"
       person_id: "30081"
+    - department: "direction"
+      role: "Director"
+      name: "Elliott Nugent"
+      person_id: "30081"
     - department: "design"
       role: "production designer"
       name: "Raymond Sovey"
@@ -344,6 +348,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Elliott Nugent |
 | Staging | Elliott Nugent |
 | director (staging) | Elliott Nugent |
 
@@ -423,3 +428,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Tomorrow, the World!](https://en.wikipedia.org/wiki/Tomorrow%2C_the_World%21) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/tomorrow-the-world-1287): opening-night credits, orchestra and understudies.

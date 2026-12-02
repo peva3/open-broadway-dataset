@@ -129,6 +129,10 @@ people:
       role: "Incidental Music"
       name: "John Lewis"
       person_id: "57984"
+    - department: "music"
+      role: "Incidental music by"
+      name: "John Lewis"
+      person_id: "57984"
     - department: "writing"
       role: "playwright"
       name: "William Inge"
@@ -143,6 +147,10 @@ people:
       person_id: "105953"
     - department: "direction"
       role: "Staging"
+      name: "Tony Richardson"
+      person_id: "105953"
+    - department: "direction"
+      role: "Director"
       name: "Tony Richardson"
       person_id: "105953"
     - department: "design"
@@ -163,6 +171,18 @@ people:
       person_id: "5403"
     - department: "design"
       role: "Lighting Design"
+      name: "Jack Brown"
+      person_id: "50103"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Jack Brown"
       person_id: "50103"
   producers:
@@ -303,12 +323,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | John Lewis |
+| Incidental music by | John Lewis |
 | composer (incidental music) | John Lewis |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Tony Richardson |
 | Staging | Tony Richardson |
 | director (staging) | Tony Richardson |
 
@@ -317,8 +339,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Lighting Design | Jack Brown |
+| Lighting Designer | Jack Brown |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | costume designer | Ann Roth |
 | lighting designer | Jack Brown |
 
@@ -379,3 +404,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/natural-affection-2983): opening-night credits, orchestra and understudies.

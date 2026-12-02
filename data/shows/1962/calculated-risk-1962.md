@@ -207,6 +207,18 @@ people:
       role: "Lighting Design"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Mary McKinley"
+      person_id: "76093"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "associate producer"
       name: "Lyn Austin"
@@ -275,6 +287,15 @@ people:
     - role: "Advertising"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "Production Stage Manager"
+      name: "Paul A Foley"
+      person_id: "87405"
+    - role: "Press Representative"
+      name: "Harvey Sabinson"
+      person_id: "ibdbp-harveysabinson"
+    - role: "Associate Press Representative"
+      name: "Lila Glaser"
+      person_id: "67196"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -408,8 +429,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Mary McKinley |
+| Costume Designer | Mary McKinley |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | Robert Randolph |
+| Scenic Designer | Robert Randolph |
 | costume designer | Mary McKinley |
 | lighting designer | Tharon Musser |
 | scenic designer | Robert Randolph |
@@ -428,12 +452,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Fred Golden |
-| Associate Press Representative | Lila Glaser King |
+| Associate Press Representative | Lila Glaser, Lila Glaser King |
 | Casting | Terry Fay |
 | Company Manager | Edward H Davis |
 | General Manager | Clayre Ribner |
-| Press Representative | Harvey B Sabinson |
-| Production Stage Manager | Paul Foley |
+| Press Representative | Harvey B Sabinson, Harvey Sabinson |
+| Production Stage Manager | Paul A Foley, Paul Foley |
 | Stage Manager | Martin Ashe |
 | advertising | Fred Golden |
 | associate press representative | Lila Glaser |
@@ -488,3 +512,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/calculated-risk-2928): opening-night credits, orchestra and understudies.

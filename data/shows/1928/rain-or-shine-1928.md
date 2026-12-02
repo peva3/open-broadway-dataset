@@ -253,6 +253,26 @@ people:
       role: "Orchestrator"
       name: "William Still"
       person_id: "111542"
+    - department: "music"
+      role: "Composer"
+      name: "Milton Ager"
+      person_id: "80048"
+    - department: "music"
+      role: "Composer"
+      name: "Owen Murphy"
+      person_id: "86427"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jack Yellen"
+      person_id: "50770"
+    - department: "writing"
+      role: "Book Writer"
+      name: "James Gleason"
+      person_id: "51565"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Maurice Marks"
+      person_id: "77193"
     - department: "direction"
       role: "orchestra director"
       name: "Don Voorhees"
@@ -271,6 +291,14 @@ people:
       person_id: "18727"
     - department: "design"
       role: "Costume Design"
+      name: "Charles LeMaire"
+      person_id: "16631"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Clark Robinson"
+      person_id: "18727"
+    - department: "design"
+      role: "Costume Designer"
       name: "Charles LeMaire"
       person_id: "16631"
   producers:
@@ -425,6 +453,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Milton Ager, Owen Murphy |
+| Lyricist | Jack Yellen |
 | Orchestrator | Arthur Schutt, William Still |
 | composer | Owen Murphy |
 | orchestrator | William Still |
@@ -440,7 +470,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Charles LeMaire |
+| Costume Designer | Charles LeMaire |
 | Scenic Design | Clark Robinson |
+| Scenic Designer | Clark Robinson |
 | costume designer | Charles Le Maire |
 | scenic designer | Clark Robinson |
 
@@ -504,3 +536,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Rain or Shine (musical)](https://en.wikipedia.org/wiki/Rain_or_Shine_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/rain-or-shine-10575): opening-night credits, orchestra and understudies.

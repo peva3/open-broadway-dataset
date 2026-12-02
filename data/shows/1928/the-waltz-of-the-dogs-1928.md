@@ -94,11 +94,22 @@ people:
       role: "playwright"
       name: "Leonid Andreyev"
       person_id: "66496"
+    - department: "writing"
+      role: "Writer"
+      name: "Leonid Andreyev"
+      person_id: "66496"
     - department: "direction"
       role: "director"
       name: "Celia Avramo"
       person_id: "15714"
-  producers: []
+    - department: "direction"
+      role: "Director"
+      name: "Celia Avramo"
+      person_id: "15714"
+  producers:
+    - role: "Producer"
+      name: "Celia Avramo"
+      person_id: "15714"
   crew: []
   orchestra: []
   replacements: []
@@ -217,6 +228,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Celia Avramo |
 | director | Celia Avramo |
 
 ## Design
@@ -225,7 +237,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Celia Avramo |
 
 ## Stage Crew
 
@@ -273,3 +287,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-waltz-of-the-dogs-10634): opening-night credits, orchestra and understudies.

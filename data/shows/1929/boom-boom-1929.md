@@ -436,6 +436,22 @@ people:
       role: "Orchestration"
       name: "Werner Janssen"
       person_id: "109726"
+    - department: "music"
+      role: "Composer"
+      name: "Werner Janssen"
+      person_id: "109726"
+    - department: "music"
+      role: "Lyricist"
+      name: "Mann Holiner"
+      person_id: "71870"
+    - department: "music"
+      role: "Lyricist"
+      name: "J Keirn Brennan"
+      person_id: "49571"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Werner Janssen"
+      person_id: "109726"
     - department: "writing"
       role: "bookwriter"
       name: "Fanny Todd Mitchell"
@@ -444,6 +460,10 @@ people:
       role: "Source Material (from the play \"Mlle. Ma Mere\")"
       name: "Louis Verneuil"
       person_id: "69299"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Fanny Todd Mitchell"
+      person_id: "33465"
     - department: "direction"
       role: "director (staging)"
       name: "George Marion"
@@ -460,6 +480,10 @@ people:
       role: "Choreographer"
       name: "John Boyle"
       person_id: "56947"
+    - department: "direction"
+      role: "Director"
+      name: "George Marion"
+      person_id: "39091"
     - department: "design"
       role: "costume designer"
       name: "Orry Kelly"
@@ -484,6 +508,22 @@ people:
       role: "Costume Design"
       name: "Orry Kelly"
       person_id: "86174"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Designer"
+      name: "George Barbier"
+      person_id: "38341"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Josephs"
+      person_id: "pbp-josephs"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Orry Kelly"
+      person_id: "86174"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -494,6 +534,9 @@ people:
     - role: "Producer"
       name: "JJ Shubert"
       person_id: "49938"
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
   crew: []
   orchestra: []
   replacements: []
@@ -653,8 +696,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Werner Janssen |
+| Lyricist | J Keirn Brennan, Mann Holiner |
 | Musical Director | Tom Jones |
 | Orchestration | Werner Janssen |
+| Orchestrator | Werner Janssen |
 | composer | Werner Janssen |
 | lyricist | Mann Holiner |
 | musical director | "ii" Tom Jones |
@@ -665,6 +711,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | John Boyle |
+| Director | George Marion |
 | Staging | George F Marion |
 | choreographer | John Boyle |
 | director (staging) | George Marion |
@@ -674,7 +721,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | George Barbier, Josephs, Orry Kelly |
+| Costume Designer | George Barbier, Josephs, Orry Kelly |
 | Scenic Design | Watson Barratt |
+| Scenic Designer | Watson Barratt |
 | costume designer | Orry Kelly |
 | scenic designer | Watson Barratt |
 
@@ -682,7 +731,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | JJ Shubert, Lee Shubert |
+| Producer | JJ Shubert, Lee Shubert, Messrs. Shubert (Lee and J. J.) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -735,3 +784,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/boom-boom-10842): opening-night credits, orchestra and understudies.

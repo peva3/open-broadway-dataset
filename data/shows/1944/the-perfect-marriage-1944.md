@@ -99,12 +99,20 @@ people:
       role: "Staging"
       name: "Samson Raphaelson"
       person_id: "98291"
+    - department: "direction"
+      role: "Director"
+      name: "Samson Raphaelson"
+      person_id: "98291"
     - department: "design"
       role: "scenic designer"
       name: "Oliver Smith"
       person_id: "85993"
     - department: "design"
       role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Oliver Smith"
       person_id: "85993"
   producers:
@@ -114,7 +122,22 @@ people:
     - role: "Producer"
       name: "Cheryl Crawford"
       person_id: "17495"
-  crew: []
+  crew:
+    - role: "General Manager"
+      name: "Nick Holde"
+      person_id: "84668"
+    - role: "Company Manager"
+      name: "Phil Adler"
+      person_id: "89545"
+    - role: "Stage Manager"
+      name: "Robert Thomsen"
+      person_id: "94895"
+    - role: "Press Representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
+    - role: "Press Representative"
+      name: "Thomas Barrows"
+      person_id: "104351"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -158,7 +181,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -230,6 +252,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Samson Raphaelson |
 | Staging | Samson Raphaelson |
 | director (staging) | Samson Raphaelson |
 
@@ -238,6 +261,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | scenic designer | Oliver Smith |
 
 ## Producing and Management
@@ -249,7 +273,12 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | Phil Adler |
+| General Manager | Nick Holde |
+| Press Representative | Karl Bernstein, Thomas Barrows |
+| Stage Manager | Robert Thomsen |
 
 ## Orchestra
 
@@ -280,7 +309,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -292,3 +320,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-perfect-marriage-1589): opening-night credits, orchestra and understudies.

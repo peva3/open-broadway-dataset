@@ -345,7 +345,86 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Dancer"
+      performer: "Adriane Rogers"
+      person_id: "1189"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Joe Dynamite"
+      performer: "Charles Braswell"
+      person_id: "16004"
+      covers: null
+      start: null
+      end: null
+    - character: "Sheriff Sam Gore"
+      performer: "HF Green"
+      person_id: "42789"
+      covers: null
+      start: null
+      end: null
+    - character: "Wildcat Jackson"
+      performer: "Shelah Hackett"
+      person_id: "99668"
+      covers: null
+      start: null
+      end: null
+    - character: "Sandy"
+      performer: "Jan Leighton"
+      person_id: "52407"
+      covers: null
+      start: null
+      end: null
+    - character: "Oney, Corky"
+      performer: "Ralph Linn"
+      person_id: "91110"
+      covers: null
+      start: null
+      end: null
+    - character: "Sookie, Hank"
+      performer: "Bill Linton"
+      person_id: "11193"
+      covers: null
+      start: null
+      end: null
+    - character: "Matt, Tattoo"
+      performer: "Ray Mason"
+      person_id: "91576"
+      covers: null
+      start: null
+      end: null
+    - character: "Countess Emily O'Brien"
+      performer: "Virginia Oswald"
+      person_id: "107986"
+      covers: null
+      start: null
+      end: null
+    - character: "Miguel"
+      performer: "Anthony Saverino"
+      person_id: "6260"
+      covers: null
+      start: null
+      end: null
+    - character: "Cisco"
+      performer: "John Sharpe"
+      person_id: "58541"
+      covers: null
+      start: null
+      end: null
+    - character: "Jane Jackson"
+      performer: "Jeanne Steel"
+      person_id: "54035"
+      covers: null
+      start: null
+      end: null
+    - character: "Wildcat Jackson"
+      performer: "Betty Jane Watson"
+      person_id: "10660"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -373,8 +452,32 @@ people:
       role: "Dance and Vocal Arrangements"
       name: "John Morris"
       person_id: "58197"
+    - department: "music"
+      role: "Composer"
+      name: "Cy Coleman"
+      person_id: "20159"
+    - department: "music"
+      role: "Lyricist"
+      name: "Carolyn Leigh"
+      person_id: "15036"
+    - department: "music"
+      role: "Dance and vocal arrangements by"
+      name: "John Morris"
+      person_id: "58197"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Robert Ginzler"
+      person_id: "94155"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Sid Ramin"
+      person_id: "100038"
     - department: "writing"
       role: "bookwriter"
+      name: "N Richard Nash"
+      person_id: "83265"
+    - department: "writing"
+      role: "Book Writer"
       name: "N Richard Nash"
       person_id: "83265"
     - department: "direction"
@@ -389,6 +492,10 @@ people:
       role: "Choreographer"
       name: "Michael Kidd"
       person_id: "78848"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Shelah Hackett"
+      person_id: "99668"
     - department: "design"
       role: "costume designer"
       name: "Alvin Colt"
@@ -419,6 +526,22 @@ people:
       person_id: "16252"
     - department: "design"
       role: "Hair Design"
+      name: "Ronald Demann"
+      person_id: "95743"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Charles Elson"
+      person_id: "16252"
+    - department: "design"
+      role: "Hair Designer"
       name: "Ronald Demann"
       person_id: "95743"
   producers:
@@ -462,6 +585,9 @@ people:
     - role: "Press Representative"
       name: "Harvey B Sabinson"
       person_id: "44551"
+    - role: "Production Stage Manager"
+      name: "Terence Little"
+      person_id: "103420"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -513,11 +639,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -583,6 +707,7 @@ No pre-Broadway engagement recorded.
 | Countess Emily O'Brien | Edith King |
 | Dancer | Valerie Harper |
 | Dancer | Bill Richards |
+| Dancer | Adriane Rogers |
 | Dancer | Frank Pietri |
 | Dancer | Gerald Teijelo |
 | Dancer | Jacqueline Maria |
@@ -623,7 +748,20 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cisco | John Sharpe | Understudy/Swing |
+| Countess Emily O'Brien | Virginia Oswald | Understudy/Swing |
+| Jane Jackson | Jeanne Steel | Understudy/Swing |
+| Joe Dynamite | Charles Braswell | Understudy/Swing |
+| Matt, Tattoo | Ray Mason | Understudy/Swing |
+| Miguel | Anthony Saverino | Understudy/Swing |
+| Oney, Corky | Ralph Linn | Understudy/Swing |
+| Sandy | Jan Leighton | Understudy/Swing |
+| Sheriff Sam Gore | HF Green | Understudy/Swing |
+| Sookie, Hank | Bill Linton | Understudy/Swing |
+| Wildcat Jackson | Betty Jane Watson | Understudy/Swing |
+| Wildcat Jackson | Shelah Hackett | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -637,9 +775,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Cy Coleman |
 | Dance and Vocal Arrangements | John Morris |
+| Dance and vocal arrangements by | John Morris |
+| Lyricist | Carolyn Leigh |
 | Music Orchestrations | Robert Ginzler, Sid Ramin |
 | Musical Director | John Morris |
+| Orchestrator | Robert Ginzler, Sid Ramin |
 | composer | Cy Coleman |
 | lyricist | Carolyn Leigh |
 
@@ -647,6 +789,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Shelah Hackett |
 | Choreographer | Michael Kidd |
 | Director | Michael Kidd |
 | choreographer | Michael Kidd |
@@ -656,9 +799,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Alvin Colt |
+| Costume Designer | Alvin Colt |
 | Hair Design | Ronald Demann |
+| Hair Designer | Ronald Demann |
 | Lighting Design | Charles Elson |
+| Lighting Designer | Charles Elson |
 | Scenic Design | Peter Larkin |
+| Scenic Designer | Peter Larkin |
 | costume designer | Alvin Colt |
 | hair designer | Ronald De Mann |
 | lighting designer | Charles Elson |
@@ -678,7 +825,7 @@ No guest appearances recorded.
 | Company Manager | Ira Bernstein |
 | General Manager | Joseph Harris |
 | Press Representative | Harvey B Sabinson |
-| Production Stage Manager | Terence J. Little |
+| Production Stage Manager | Terence J. Little, Terence Little |
 | Stage Manager | Arthur Rubin |
 | company manager | Ira Bernstein |
 | general manager | Joseph Harris |
@@ -725,16 +872,16 @@ Wildcat "Wildy" Jackson arrives in 1912 in Centavo City with dreams of striking 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Wildcat (musical)](https://en.wikipedia.org/wiki/Wildcat_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/wildcat-2280): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

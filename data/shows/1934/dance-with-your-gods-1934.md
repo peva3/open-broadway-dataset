@@ -372,6 +372,10 @@ people:
       role: "Staging"
       name: "Robert B Sinclair"
       person_id: "93721"
+    - department: "direction"
+      role: "Director"
+      name: "Robert B Sinclair"
+      person_id: "93721"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
@@ -542,6 +546,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert B Sinclair |
 | Staging | Robert B Sinclair |
 | director (staging) | Robert B Sinclair |
 
@@ -604,3 +609,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/dance-with-your-gods-10687): opening-night credits, orchestra and understudies.

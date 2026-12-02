@@ -105,6 +105,18 @@ people:
       role: "Costume Design"
       name: "Robert Mackintosh"
       person_id: "pbp-robertmackintosh"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Robert Mackintosh"
+      person_id: "pbp-robertmackintosh"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howard Bay"
+      person_id: "47356"
   producers:
     - role: "producer"
       name: "Walter N Trenerry"
@@ -118,6 +130,9 @@ people:
     - role: "Producer"
       name: "Walter N Trenerry"
       person_id: "109223"
+    - role: "Producer"
+      name: "Richard Myers"
+      person_id: "92998"
   crew:
     - role: "press representative"
       name: "Bernard Simon"
@@ -263,8 +278,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Robert Mackintosh |
+| Costume Designer | Robert Mackintosh |
 | Lighting Design | Howard Bay |
+| Lighting Designer | Howard Bay |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 | costume designer | "ii" Robert Mackintosh |
 | scenic designer | Howard Bay |
 
@@ -272,7 +290,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Julius Fleischmann, Richard Meyers, Walter N Trenerry |
+| Producer | Julius Fleischmann, Richard Meyers, Richard Myers, Walter N Trenerry |
 | producer | Walter N Trenerry |
 
 ## Stage Crew
@@ -325,3 +343,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/interlock-2673): opening-night credits, orchestra and understudies.

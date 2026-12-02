@@ -184,6 +184,97 @@ people:
       start: null
       end: null
       note: null
+    - character: "Brinkerhof Private, M.C., U.S.A"
+      performer: "Pvt. Whitner Bissell"
+      person_id: "ibdbp-pvtwhitnerbissell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Carlos Finlay"
+      performer: "Pvt. Philip Bourneuf"
+      person_id: "ibdbp-pvtphilipbourneuf"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "O'Hara Private, M.C., U.S.A"
+      performer: "Pvt. John Forsythe"
+      person_id: "ibdbp-pvtjohnforsythe"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "William H. Dean Private, U.S.A."
+      performer: "Pfc. Donald Hanmer"
+      person_id: "ibdbp-pfcdonaldhanmer"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major Cartwright"
+      performer: "Pfc. Pitt Herbert"
+      person_id: "ibdbp-pfcpittherbert"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roger P. Ames Asst. Surgeon, M.C., U.S.A."
+      performer: "2nd Lt. Gilbert Herman"
+      person_id: "ibdbp-2ndltgilbertherman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Walter Reed Major, M.C., U.S.A."
+      performer: "Cpl. Gary Merrill"
+      person_id: "ibdbp-cplgarymerrill"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel Tory of the Marine Hospital Corp."
+      performer: "Sgt. Joseph Meyer"
+      person_id: "ibdbp-sgtjosephmeyer"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James Carroll Member of the American Yellow Fever Commission in"
+      performer: "Sgt. George Reeves"
+      person_id: "ibdbp-sgtgeorgereeves"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aristides Agramonte Member of the American Yellow Fever Commission in"
+      performer: "Pvt. Grant Richards"
+      person_id: "ibdbp-pvtgrantrichards"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "McClelland Private, M.C., U.S.A"
+      performer: "Pfc. Robert Rose"
+      person_id: "ibdbp-pfcrobertrose"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jesse W. Lazear Member of the American Yellow Fever Commission in"
+      performer: "Pvt. Alfred Ryder"
+      person_id: "ibdbp-pvtalfredryder"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Commissary Sergeant"
+      performer: "Pfc. Kenneth Utt"
+      person_id: "ibdbp-pfckennethutt"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -212,6 +303,10 @@ people:
       role: "Director"
       name: "Martin Ritt"
       person_id: "89529"
+    - department: "direction"
+      role: "Director"
+      name: "Pfc. Martin Ritt"
+      person_id: "ibdbp-pfcmartinritt"
     - department: "design"
       role: "scenic designer"
       name: "Robert Rowe Paddock"
@@ -220,6 +315,10 @@ people:
       role: "Scenic Design"
       name: "Robert Rowe Paddock"
       person_id: "89534"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Pfc. Robert Rowe Paddock"
+      person_id: "ibdbp-pfcrobertrowepaddock"
   producers: []
   crew: []
   orchestra: []
@@ -317,27 +416,40 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Commissary Sergeant | Kenneth Utt |
+| A Commissary Sergeant | Pfc. Kenneth Utt |
 | Aristides Agramonte | Grant Richards |
+| Aristides Agramonte Member of the American Yellow Fever Commission in | Pvt. Grant Richards |
 | Brinkerhof | Whitner Bissell |
 | Brinkerhof | Whitner Bissell |
+| Brinkerhof Private, M.C., U.S.A | Pvt. Whitner Bissell |
 | Busch | Louis Neistadt |
 | Busch | Louis Nye |
 | Colonel Tory | Joseph Meyer |
+| Colonel Tory of the Marine Hospital Corp. | Sgt. Joseph Meyer |
 | Dr. Carlos Finlay | Philip Bourneuf |
+| Dr. Carlos Finlay | Pvt. Philip Bourneuf |
 | James Carroll | George Reeves |
+| James Carroll Member of the American Yellow Fever Commission in | Sgt. George Reeves |
 | Jesse W. Lazear | Alfred Ryder |
+| Jesse W. Lazear Member of the American Yellow Fever Commission in | Pvt. Alfred Ryder |
 | Major Cartwright | Pitt Herbert |
+| Major Cartwright | Pfc. Pitt Herbert |
 | McClelland | Robert Rose |
 | McClelland | Robert Rose |
+| McClelland Private, M.C., U.S.A | Pfc. Robert Rose |
 | Miss Blake | Olive Deering |
 | O'Hara | John Forsythe |
+| O'Hara Private, M.C., U.S.A | Pvt. John Forsythe |
 | Quartet; A Commissary Sergeant | Kenneth Utt |
 | Roger P. Ames | Gilbert Herman |
+| Roger P. Ames Asst. Surgeon, M.C., U.S.A. | 2nd Lt. Gilbert Herman |
 | Walter Reed | Gary Merrill |
 | Walter Reed | Gary Merrill |
+| Walter Reed Major, M.C., U.S.A. | Cpl. Gary Merrill |
 | William Crawford Gorgas | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | William Crawford Gorgas | Cpl. Fred Cotton |
 | William H. Dean | Don Hanmer |
+| William H. Dean Private, U.S.A. | Pfc. Donald Hanmer |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -363,7 +475,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Director | Martin Ritt |
+| Director | Martin Ritt, Pfc. Martin Ritt |
 | director | Martin Ritt |
 
 ## Design
@@ -371,6 +483,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Robert Rowe Paddock |
+| Scenic Designer | Pfc. Robert Rowe Paddock |
 | scenic designer | Robert Rowe Paddock |
 
 ## Producing and Management
@@ -426,3 +539,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Yellow Jack (play)](https://en.wikipedia.org/wiki/Yellow_Jack_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/yellow-jack-456487): opening-night credits, orchestra and understudies.

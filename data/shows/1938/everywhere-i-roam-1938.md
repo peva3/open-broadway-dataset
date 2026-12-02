@@ -469,6 +469,14 @@ people:
       role: "Choral Arrangements"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "music"
+      role: "Choral Arrangements by"
+      name: "A Lehman Engel"
+      person_id: "266"
+    - department: "music"
+      role: "Choral Director"
+      name: "A Lehman Engel"
+      person_id: "266"
     - department: "writing"
       role: "playwright"
       name: "Arnold Sundgaard"
@@ -497,6 +505,10 @@ people:
       role: "Choreographer"
       name: "Felicia Sorel"
       person_id: "33588"
+    - department: "direction"
+      role: "Director"
+      name: "Marc Connelly"
+      person_id: "71990"
     - department: "design"
       role: "scenic designer"
       name: "Robert Edmond Jones"
@@ -507,6 +519,14 @@ people:
       person_id: "94044"
     - department: "design"
       role: "Costume Design"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
+    - department: "design"
+      role: "Costume Designer"
       name: "Robert Edmond Jones"
       person_id: "94044"
   producers:
@@ -684,6 +704,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choral Arrangements | Lehman Engel |
+| Choral Arrangements by | A Lehman Engel |
+| Choral Director | A Lehman Engel |
 | choral director | A Lehman Engel |
 
 ## Direction and Choreography
@@ -691,6 +713,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Felicia Sorel |
+| Director | Marc Connelly |
 | Staging | Marc Connelly |
 | choreographer | Felicia Sorel |
 | director (staging) | Marc Connelly |
@@ -700,7 +723,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Robert Edmond Jones |
+| Costume Designer | Robert Edmond Jones |
 | Scenic Design | Robert Edmond Jones |
+| Scenic Designer | Robert Edmond Jones |
 | scenic designer | Robert Edmond Jones |
 
 ## Producing and Management
@@ -755,3 +780,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/everywhere-i-roam-12401): opening-night credits, orchestra and understudies.

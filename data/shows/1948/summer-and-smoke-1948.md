@@ -161,6 +161,10 @@ people:
       role: "Incidental Music"
       name: "Paul Bowles"
       person_id: "87470"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Paul Bowles"
+      person_id: "87470"
     - department: "writing"
       role: "playwright"
       name: "Tennessee Williams"
@@ -175,6 +179,10 @@ people:
       person_id: "72855"
     - department: "direction"
       role: "Staging"
+      name: "Margo Jones"
+      person_id: "72855"
+    - department: "direction"
+      role: "Director"
       name: "Margo Jones"
       person_id: "72855"
     - department: "design"
@@ -195,6 +203,18 @@ people:
       person_id: "55771"
     - department: "design"
       role: "Costume Design"
+      name: "Rose Bogdanoff"
+      person_id: "96060"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
       name: "Rose Bogdanoff"
       person_id: "96060"
   producers:
@@ -229,6 +249,12 @@ people:
     - role: "Press Representative"
       name: "Sol Jacobson"
       person_id: "100469"
+    - role: "Assistant Stage Manager"
+      name: "Spencer James"
+      person_id: "100681"
+    - role: "Assistant Stage Manager"
+      name: "Dan Levin"
+      person_id: "20683"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -421,12 +447,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Paul Bowles |
+| Incidental music by | Paul Bowles |
 | composer (incidental music) | Paul Bowles |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Margo Jones |
 | Staging | Margo Jones |
 | director (staging) | Margo Jones |
 
@@ -435,8 +463,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Rose Bogdanoff |
+| Costume Designer | Rose Bogdanoff |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | Rose Bogdanoff |
 | scenic designer | Jo Mielziner |
 
@@ -450,6 +481,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Dan Levin, Spencer James |
 | Company Manager | Morry Efron |
 | General Manager | Manning Gurian |
 | Press Representative | Sol Jacobson |
@@ -523,6 +555,7 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Summer and Smoke](https://en.wikipedia.org/wiki/Summer_and_Smoke) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/summer-and-smoke-2026): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

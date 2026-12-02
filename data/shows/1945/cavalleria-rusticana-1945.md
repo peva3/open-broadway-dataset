@@ -86,6 +86,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Turiddu"
+      performer: "Thomas Hayward"
+      person_id: "104526"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lola"
+      performer: "Alice Howland"
+      person_id: "3315"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Santuzza"
+      performer: "Mobley Lushanya"
+      person_id: "81448"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alfio"
+      performer: "Francis Row"
+      person_id: "35076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Turiddu"
+      performer: "Eric Rowton"
+      person_id: "31239"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -106,6 +141,14 @@ people:
       role: "Musical Director"
       name: "Laszlo Halasz"
       person_id: "64841"
+    - department: "music"
+      role: "Composer"
+      name: "Pietro Mascagni"
+      person_id: "90205"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jean Morel"
+      person_id: "53677"
     - department: "writing"
       role: "librettist"
       name: "Giovanni Targioni Tozzetti"
@@ -118,6 +161,14 @@ people:
       role: "Libretto"
       name: "Guido Menasci"
       person_id: "pbp-guidomenasci"
+    - department: "writing"
+      role: "Writer"
+      name: "Giovanni Targioni Tozzetti"
+      person_id: "40669"
+    - department: "writing"
+      role: "Writer"
+      name: "Guido Menasci"
+      person_id: "pbp-guidomenasci"
     - department: "direction"
       role: "director (staging)"
       name: "Eugene S Bryden"
@@ -126,6 +177,10 @@ people:
       role: "Staging"
       name: "Eugene S Bryden"
       person_id: "32433"
+    - department: "direction"
+      role: "Director"
+      name: "William Wymetal"
+      person_id: "111734"
   producers: []
   crew: []
   orchestra: []
@@ -220,12 +275,17 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Alfio | Francis Row |
 | Alfio | Grant Garnell |
+| Lola | Alice Howland |
 | Lola | Gladys Zieher |
 | Lola | Louise Bernhardt |
 | Mamma Lucia | Carol Taussig |
 | Mamma Lucia | Mary Kreste |
 | Santuzza | Doris Doree |
+| Santuzza | Mobley Lushanya |
+| Turiddu | Thomas Hayward |
+| Turiddu | Eric Rowton |
 | Turiddu | Giulio Gari |
 | Turiddu | Ian Cosman |
 
@@ -247,7 +307,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Musical Director | Julius Rudel, Laszlo Halasz |
+| Composer | Pietro Mascagni |
+| Musical Director | Jean Morel, Julius Rudel, Laszlo Halasz |
 | composer | Pietro Mascagni |
 | musical director | Julius Rudel |
 
@@ -255,6 +316,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | William Wymetal |
 | Staging | Eugene S Bryden |
 | director (staging) | Eugene S Bryden |
 
@@ -325,3 +387,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Cavalleria rusticana](https://en.wikipedia.org/wiki/Cavalleria_rusticana) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/cavalleria-rusticana-471121): opening-night credits, orchestra and understudies.

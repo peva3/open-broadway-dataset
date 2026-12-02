@@ -756,6 +756,22 @@ people:
       role: "Orchestrations"
       name: "Kurt Weill"
       person_id: "64241"
+    - department: "music"
+      role: "Lyricist"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
+    - department: "music"
+      role: "Composer"
+      name: "Kurt Weill"
+      person_id: "64241"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Kurt Weill"
+      person_id: "64241"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
     - department: "direction"
       role: "Director"
       name: "Elia Kazan"
@@ -778,6 +794,18 @@ people:
       person_id: "69975"
     - department: "design"
       role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Peggy Clark"
       person_id: "88510"
   producers:
@@ -1157,8 +1185,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Kurt Weill |
+| Lyricist | Alan Jay Lerner |
 | Musical Director | Joseph Littau |
 | Orchestrations | Kurt Weill |
+| Orchestrator | Kurt Weill |
 | bookwriter/lyricist | Alan Jay Lerner |
 | orchestrator | Kurt Weill |
 
@@ -1175,8 +1206,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lucinda Ballard |
+| Costume Designer | Lucinda Ballard |
 | Lighting Design | Peggy Clark |
+| Lighting Designer | Peggy Clark |
 | Scenic Design | Boris Aronson |
+| Scenic Designer | Boris Aronson |
 
 ## Producing and Management
 
@@ -1262,5 +1296,6 @@ The show told the story of a married couple, Sam and Susan Cooper, who never age
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Love Life (musical)](https://en.wikipedia.org/wiki/Love_Life_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/love-life-46th-street-theatre-vault-0000003125): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/love-life-2027): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

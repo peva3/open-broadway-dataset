@@ -201,6 +201,10 @@ people:
       role: "Staging"
       name: "Marion Gering"
       person_id: "74063"
+    - department: "direction"
+      role: "Director"
+      name: "Marion Gering"
+      person_id: "74063"
     - department: "design"
       role: "scenic designer"
       name: "Harry Horner"
@@ -211,6 +215,14 @@ people:
       person_id: "99427"
     - department: "design"
       role: "Lighting Design"
+      name: "Feder"
+      person_id: "pbp-feder"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Harry Horner"
+      person_id: "99427"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Feder"
       person_id: "pbp-feder"
   producers:
@@ -353,6 +365,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Marion Gering |
 | Staging | Marion Gering |
 | director (staging) | Marion Gering |
 
@@ -361,7 +374,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Feder |
+| Lighting Designer | Feder |
 | Scenic Design | Harry Horner |
+| Scenic Designer | Harry Horner |
 | scenic designer | Harry Horner |
 
 ## Producing and Management
@@ -416,3 +431,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-walking-gentleman-1194): opening-night credits, orchestra and understudies.

@@ -313,6 +313,18 @@ people:
       role: "Orchestration"
       name: "Joe Jordan"
       person_id: "56356"
+    - department: "music"
+      role: "Composer"
+      name: "Michael H Cleary"
+      person_id: "78739"
+    - department: "music"
+      role: "Lyricist"
+      name: "Arthur Swanstrom"
+      person_id: "7336"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Joe Jordan"
+      person_id: "56356"
     - department: "writing"
       role: "bookwriter"
       name: "Arthur Swanstrom"
@@ -329,6 +341,10 @@ people:
       role: "Source Material (\"The Cat Came Back\")"
       name: "Beula King"
       person_id: "pbp-beulaking"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Arthur Swanstrom"
+      person_id: "7336"
     - department: "direction"
       role: "director (book staging)"
       name: "Bertram Harrison"
@@ -343,6 +359,10 @@ people:
       person_id: "10083"
     - department: "direction"
       role: "Choreography"
+      name: "Johnny Mattison"
+      person_id: "58955"
+    - department: "direction"
+      role: "Choreographer"
       name: "Johnny Mattison"
       person_id: "58955"
     - department: "design"
@@ -379,6 +399,30 @@ people:
       person_id: "16082"
     - department: "design"
       role: "Lighting Design"
+      name: "Alfred Cheney Johnston"
+      person_id: "2894"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Mabel A Buell"
+      person_id: "70908"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Brooks"
+      person_id: "82660"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jay-Thorp"
+      person_id: "pbp-jaythorp"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Charles Christie Company"
+      person_id: "16082"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Grace Acuri"
+      person_id: "pbp-graceacuri"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Alfred Cheney Johnston"
       person_id: "2894"
   producers:
@@ -542,8 +586,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Michael H Cleary |
+| Lyricist | Arthur Swanstrom |
 | Musical Director | Frank Cork |
 | Orchestration | Joe Jordan |
+| Orchestrator | Joe Jordan |
 | composer | Michael H Cleary |
 | musical director | Frank Cork |
 | orchestrator | Joe Jordan |
@@ -552,6 +599,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Johnny Mattison |
 | Choreography | Johnny Mattison |
 | Staging | Bertram Harrison |
 | choreographer | Johnny Mattison |
@@ -562,8 +610,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Brooks, Charles Christie Company, Grace Acuri, Jay-Thorp |
+| Costume Designer | Brooks, Charles Christie Company, Grace Acuri, Jay-Thorp |
 | Lighting Design | Alfred Cheney Johnston |
+| Lighting Designer | Alfred Cheney Johnston |
 | Scenic Design | Mabel A Buell |
+| Scenic Designer | Mabel A Buell |
 | costume designer | Charles Christie Company |
 | lighting designer | Alfred Cheney Johnston |
 | scenic designer | Mabel A Buell |
@@ -625,3 +676,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sea Legs](https://en.wikipedia.org/wiki/Sea_Legs) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/sea-legs-12225): opening-night credits, orchestra and understudies.

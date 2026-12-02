@@ -214,12 +214,20 @@ people:
       role: "Setting Designed from Sketches by"
       name: "Santiago Ontanon"
       person_id: "pbp-santiagoontanon"
+    - department: "writing"
+      role: "Writer"
+      name: "Frederico Garcia Lorca"
+      person_id: "37109"
     - department: "direction"
       role: "director (staging)"
       name: "Irene Lewisohn"
       person_id: "48494"
     - department: "direction"
       role: "Staging"
+      name: "Irene Lewisohn"
+      person_id: "48494"
+    - department: "direction"
+      role: "Director"
       name: "Irene Lewisohn"
       person_id: "48494"
     - department: "design"
@@ -230,6 +238,10 @@ people:
       role: "Scenic Designer"
       name: "Cleon Throckmorton"
       person_id: "19001"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Polaire Weissmann"
+      person_id: "90265"
   producers:
     - role: "producer"
       name: "The Neighborhood Playhouse"
@@ -237,7 +249,22 @@ people:
     - role: "Producer"
       name: "Playhouse Repertory Co"
       person_id: "90250"
-  crew: []
+    - role: "Producer"
+      name: "The Neighborhood Playhouse"
+      person_id: "103853"
+  crew:
+    - role: "General Manager"
+      name: "Helen Ingersoll"
+      person_id: "ibdbp-heleningersoll"
+    - role: "Stage Manager"
+      name: "Milano Tilden"
+      person_id: "79688"
+    - role: "Assistant Stage Manager"
+      name: "Eric Kelton"
+      person_id: "31181"
+    - role: "Press Representative"
+      name: "Julia Chandler"
+      person_id: "60926"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -281,7 +308,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -370,6 +396,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Irene Lewisohn |
 | Staging | Irene Lewisohn |
 | director (staging) | Irene Lewisohn |
 
@@ -377,6 +404,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | Polaire Weissmann |
 | Scenic Designer | Cleon Throckmorton |
 | scenic designer | Cleon Throckmorton |
 
@@ -384,12 +412,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Playhouse Repertory Co |
+| Producer | Playhouse Repertory Co, The Neighborhood Playhouse |
 | producer | The Neighborhood Playhouse |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Eric Kelton |
+| General Manager | Helen Ingersoll |
+| Press Representative | Julia Chandler |
+| Stage Manager | Milano Tilden |
 
 ## Orchestra
 
@@ -422,7 +455,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -434,3 +466,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/bitter-oleander-11941): opening-night credits, orchestra and understudies.

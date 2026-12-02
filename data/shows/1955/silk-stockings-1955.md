@@ -397,6 +397,48 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Commissar Markovitch, Pierre Bouchard"
+      performer: "David Collyer"
+      person_id: "21630"
+      covers: null
+      start: null
+      end: null
+    - character: "Janice Dayton"
+      performer: "Dee Harless"
+      person_id: "22767"
+      covers: null
+      start: null
+      end: null
+    - character: "Ninotchka"
+      performer: "Greb Lober"
+      person_id: "41866"
+      covers: null
+      start: null
+      end: null
+    - character: "Movie Director"
+      performer: "Win Mayo"
+      person_id: "111916"
+      covers: null
+      start: null
+      end: null
+    - character: "Brankov, M. Fabour"
+      performer: "Ben Raisen"
+      person_id: "pbp-benraisen"
+      covers: null
+      start: null
+      end: null
+    - character: "Janice Dayton"
+      performer: "Carol Risser"
+      person_id: "14813"
+      covers: null
+      start: null
+      end: null
+    - character: "Ninotchka"
+      performer: "Jan Sherwood"
+      person_id: "52431"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -420,10 +462,38 @@ people:
       role: "Vocal Arrangements"
       name: "Herbert Greene"
       person_id: "46612"
+    - department: "music"
+      role: "Composer"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "music"
+      role: "Lyricist"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Herbert Greene"
+      person_id: "46612"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "writing"
       role: "source material (based on story)"
       name: "Melchior Lengyel"
       person_id: "78068"
+    - department: "writing"
+      role: "Book Writer"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Leueen MacGrath"
+      person_id: "66904"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Abe Burrows"
+      person_id: "554"
     - department: "direction"
       role: "choreographer"
       name: "Eugene Loring"
@@ -464,6 +534,30 @@ people:
       role: "Hair Design"
       name: "Ronald Demann"
       person_id: "95743"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "John Harvey"
+      person_id: "57667"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Warren Clymer"
+      person_id: "109484"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Ronald Demann"
+      person_id: "95743"
   producers:
     - role: "producer"
       name: "Ernest Martin"
@@ -480,6 +574,9 @@ people:
     - role: "Associate Producer"
       name: "Arthur Lewis"
       person_id: "7145"
+    - role: "Producer"
+      name: "Feuer  Martin"
+      person_id: "33736"
   crew:
     - role: "assistant stage manager"
       name: "Arthur Rubin"
@@ -535,6 +632,12 @@ people:
     - role: "Press Representative"
       name: "Robert Ganshaw"
       person_id: "94139"
+    - role: "Stage Manager"
+      name: "Terence Little"
+      person_id: "103420"
+    - role: "General Press Representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -782,7 +885,14 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Anna | Verna Cain | Understudy/Swing |
 | Bibinski; Peter Ilyitch Boroff | Stanley Simmonds | Understudy/Swing |
+| Brankov, M. Fabour | Ben Raisen | Understudy/Swing |
+| Commissar Markovitch, Pierre Bouchard | David Collyer | Understudy/Swing |
 | Commissar Markovitch; Ivanov | Forrest Green | Understudy/Swing |
+| Janice Dayton | Carol Risser | Understudy/Swing |
+| Janice Dayton | Dee Harless | Understudy/Swing |
+| Movie Director | Win Mayo | Understudy/Swing |
+| Ninotchka | Greb Lober | Understudy/Swing |
+| Ninotchka | Jan Sherwood | Understudy/Swing |
 | Saleslady; Sonia | Pat McBride | Understudy/Swing |
 | Vera | Devra Kline | Understudy/Swing |
 
@@ -820,9 +930,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Cole Porter |
+| Lyricist | Cole Porter |
 | Musical Director | Anton Coppola, Herbert Greene |
 | Orchestrations | Don Walker |
+| Orchestrator | Don Walker |
 | Vocal Arrangements | Herbert Greene |
+| Vocal arrangements by | Herbert Greene |
 | composer/lyricist | Cole Porter |
 
 ## Direction and Choreography
@@ -838,10 +952,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | John Harvey, Warren Clymer |
 | Costume Design | Lucinda Ballard |
+| Costume Designer | Lucinda Ballard |
 | Hair Design | Ronald Demann |
+| Hair Designer | Ronald Demann |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | assistant lighting designer | John Harvey |
 | hair designer | Ronald De Mann |
 
@@ -850,7 +969,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Arthur Lewis, Monty Shaff |
-| Producer | Feuer &amp; Martin |
+| Producer | Feuer  Martin, Feuer &amp; Martin |
 | associate producer | Monty Shaff |
 | producer | Ernest Martin |
 
@@ -861,10 +980,10 @@ No guest appearances recorded.
 | Assistant Stage Manager | Arthur Rubin, Marvin Goodis |
 | Casting | Ira Bernstein |
 | Company Manager | Joseph Harris |
-| General Press Representative | Karl N Bernstein |
+| General Press Representative | Karl Bernstein, Karl N Bernstein |
 | Press Representative | Harvey B Sabinson, Robert Ganshaw |
 | Production Stage Manager | Henri Caubisens, Herman Magidson |
-| Stage Manager | Lawrence Kasha, Terence J. Little |
+| Stage Manager | Lawrence Kasha, Terence J. Little, Terence Little |
 | assistant stage manager | Arthur Rubin |
 | casting | Ira Bernstein |
 | company manager | Joseph Harris |
@@ -936,4 +1055,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Silk Stockings](https://en.wikipedia.org/wiki/Silk_Stockings) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/silk-stockings-2504): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

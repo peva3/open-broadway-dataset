@@ -150,6 +150,14 @@ people:
       role: "Costume Design"
       name: "Guy Kent"
       person_id: "42343"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Edward Gilbert"
+      person_id: "27913"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Guy Kent"
+      person_id: "42343"
   producers:
     - role: "producer"
       name: "Lester Cutler"
@@ -292,7 +300,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Guy Kent |
+| Costume Designer | Guy Kent |
 | Scenic Design | Edward Gilbert |
+| Scenic Designer | Edward Gilbert |
 | costume designer | Guy Kent |
 | scenic designer | Edward Gilbert |
 
@@ -360,4 +370,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/magnolia-alley-1832): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

@@ -120,12 +120,20 @@ people:
       role: "Staging"
       name: "Arthur Hopkins"
       person_id: "7072"
+    - department: "direction"
+      role: "Director"
+      name: "Arthur Hopkins"
+      person_id: "7072"
     - department: "design"
       role: "scenic designer"
       name: "Thompson"
       person_id: "112104"
     - department: "design"
       role: "Scenic Design"
+      name: "Woodman Thompson"
+      person_id: "pbp-woodmanthompson"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Woodman Thompson"
       person_id: "pbp-woodmanthompson"
   producers:
@@ -268,6 +276,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arthur Hopkins |
 | Staging | Arthur Hopkins |
 | director (staging) | Arthur Hopkins |
 
@@ -276,6 +285,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Woodman Thompson |
+| Scenic Designer | Woodman Thompson |
 | scenic designer | Thompson |
 
 ## Producing and Management
@@ -335,3 +345,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/hear-that-trumpet-1461): opening-night credits, orchestra and understudies.

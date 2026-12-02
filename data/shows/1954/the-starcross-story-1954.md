@@ -134,12 +134,20 @@ people:
       role: "Staging"
       name: "John C Wilson"
       person_id: "57054"
+    - department: "direction"
+      role: "Director"
+      name: "John C Wilson"
+      person_id: "57054"
     - department: "design"
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
     - department: "design"
       role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Watson Barratt"
       person_id: "109569"
   producers:
@@ -152,6 +160,9 @@ people:
     - role: "Producer"
       name: "Sherman S Krellberg"
       person_id: "99798"
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
   crew:
     - role: "stage manager"
       name: "Ward Bishop"
@@ -278,6 +289,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John C Wilson |
 | Staging | John C Wilson |
 | director (staging) | John C Wilson |
 
@@ -286,13 +298,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Watson Barratt |
+| Scenic Designer | Watson Barratt |
 | scenic designer | Watson Barratt |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | John C Wilson, Messrs Shubert, Sherman S Krellberg |
+| Producer | John C Wilson, Messrs Shubert, Messrs. Shubert (Lee and J. J.), Sherman S Krellberg |
 
 ## Stage Crew
 
@@ -341,3 +354,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-starcross-story-2433): opening-night credits, orchestra and understudies.

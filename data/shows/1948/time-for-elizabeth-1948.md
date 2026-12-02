@@ -159,12 +159,20 @@ people:
       role: "Staging"
       name: "Norman Krasna"
       person_id: "85428"
+    - department: "direction"
+      role: "Director"
+      name: "Norman Krasna"
+      person_id: "85428"
     - department: "design"
       role: "scenic designer"
       name: "George Jenkins"
       person_id: "38939"
     - department: "design"
       role: "Scenic Design"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Scenic Designer"
       name: "George Jenkins"
       person_id: "38939"
   producers:
@@ -310,6 +318,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Norman Krasna |
 | Staging | Norman Krasna |
 | director (staging) | Norman Krasna |
 
@@ -318,6 +327,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | George Jenkins |
+| Scenic Designer | George Jenkins |
 | scenic designer | George Jenkins |
 
 ## Producing and Management
@@ -372,3 +382,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Time for Elizabeth](https://en.wikipedia.org/wiki/Time_for_Elizabeth) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/time-for-elizabeth-2023): opening-night credits, orchestra and understudies.

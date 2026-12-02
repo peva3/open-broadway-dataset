@@ -206,6 +206,18 @@ people:
       role: "Lighting Design"
       name: "Jack Landau"
       person_id: "50402"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Rose Bogdanoff"
+      person_id: "96060"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Rose Bogdanoff"
+      person_id: "96060"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jack Landau"
+      person_id: "50402"
   producers:
     - role: "producer"
       name: "The Escholiers"
@@ -353,8 +365,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Rose Bogdanoff |
+| Costume Designer | Rose Bogdanoff |
 | Lighting Design | Jack Landau |
+| Lighting Designer | Jack Landau |
 | Scenic Design | Rose Bogdanoff |
+| Scenic Designer | Rose Bogdanoff |
 | lighting designer | Jack Landau |
 | scenic designer | Rose Bogdanoff |
 
@@ -410,3 +425,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/war-president-1417): opening-night credits, orchestra and understudies.

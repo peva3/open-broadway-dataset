@@ -105,6 +105,10 @@ people:
       role: "Writer"
       name: "A B Sheffrin"
       person_id: "122"
+    - department: "writing"
+      role: "Writer"
+      name: "A. B. Shiffrin"
+      person_id: "ibdbp-abshiffrin"
     - department: "direction"
       role: "director"
       name: "Charles K Freeman"
@@ -119,6 +123,10 @@ people:
       person_id: "90994"
     - department: "design"
       role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Ralph Alswang"
       person_id: "90994"
   producers:
@@ -254,6 +262,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Ralph Alswang |
+| Scenic Designer | Ralph Alswang |
 | scenic designer | Ralph Alswang |
 
 ## Producing and Management
@@ -308,3 +317,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/i-like-it-here-1780): opening-night credits, orchestra and understudies.

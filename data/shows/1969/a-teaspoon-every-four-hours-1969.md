@@ -93,7 +93,44 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Replaced Lee Wallace in previews Mike"
+      performer: "Mac Robbins"
+      person_id: "ibdbp-macrobbins"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Bruce Weiss"
+      performer: "Bruce Adler"
+      person_id: "13115"
+      covers: null
+      start: null
+      end: null
+    - character: "Virginia Collins, Patty"
+      performer: "Doris Berry"
+      person_id: "ibdbp-dorisberry"
+      covers: null
+      start: null
+      end: null
+    - character: "Sylvia Rubin, Trixie"
+      performer: "Pamela Duncan"
+      person_id: "ibdbp-pameladuncan"
+      covers: null
+      start: null
+      end: null
+    - character: "Lou Abrams"
+      performer: "Stanley Simmonds"
+      person_id: "100955"
+      covers: null
+      start: null
+      end: null
+    - character: "Mike"
+      performer: "Tom Winston"
+      person_id: "ibdbp-tomwinston"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -103,6 +140,10 @@ people:
       person_id: "56476"
     - department: "music"
       role: "Incidental Music"
+      name: "Joe Raposo"
+      person_id: "56476"
+    - department: "music"
+      role: "Incidental music by"
       name: "Joe Raposo"
       person_id: "56476"
     - department: "writing"
@@ -125,6 +166,10 @@ people:
       role: "Director"
       name: "Jeremy Stevens"
       person_id: "54756"
+    - department: "direction"
+      role: "Director"
+      name: "Roger Girard"
+      person_id: "ibdbp-rogergirard"
     - department: "design"
       role: "lighting designer"
       name: "Jay Moore"
@@ -149,6 +194,18 @@ people:
       role: "Lighting Design"
       name: "Jay Moore"
       person_id: "53326"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Winn Morton"
+      person_id: "111991"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Jay Moore"
+      person_id: "57835"
   producers:
     - role: "producer"
       name: "Bernard M Weber"
@@ -178,6 +235,27 @@ people:
     - role: "Press Representative"
       name: "Ellen Levene"
       person_id: "29959"
+    - role: "General Manager"
+      name: "Norman Maibaum"
+      person_id: "85446"
+    - role: "Company Manager"
+      name: "Michael L. Goldreyer"
+      person_id: "ibdbp-michaellgoldreyer"
+    - role: "Production Stage Manager"
+      name: "Leonard Auerbach"
+      person_id: "66337"
+    - role: "Stage Manager"
+      name: "Bernard Pollock"
+      person_id: "9667"
+    - role: "General Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "Press Associate"
+      name: "Ellen Levene"
+      person_id: "29959"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -214,10 +292,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -275,6 +351,7 @@ No pre-Broadway engagement recorded.
 | Mike | Lee Wallace |
 | Nat Weiss | Jackie Mason |
 | Patty | Vera Moore |
+| Replaced Lee Wallace in previews Mike | Mac Robbins |
 | Sylvia Rubin | Marilyn Cooper |
 | Trixie | Lee Meredith |
 | Virginia | Billie Allen |
@@ -283,7 +360,13 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bruce Weiss | Bruce Adler | Understudy/Swing |
+| Lou Abrams | Stanley Simmonds | Understudy/Swing |
+| Mike | Tom Winston | Understudy/Swing |
+| Sylvia Rubin, Trixie | Pamela Duncan | Understudy/Swing |
+| Virginia Collins, Patty | Doris Berry | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -298,13 +381,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Joe Raposo |
+| Incidental music by | Joe Raposo |
 | composer (incidental music) | Joe Raposo |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
-| Director | Jeremy Stevens |
+| Director | Jeremy Stevens, Roger Girard |
 | director | Jeremy Stevens |
 
 ## Design
@@ -312,8 +396,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Winn Morton |
+| Costume Designer | Winn Morton |
 | Lighting Design | Jay Moore |
+| Lighting Designer | John Jay Moore |
 | Scenic Design | Robert Randolph |
+| Scenic Designer | Robert Randolph |
 | costume designer | Winn Morton |
 | lighting designer | Jay Moore |
 | scenic designer | Robert Randolph |
@@ -329,9 +416,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Blaine Thompson |
+| Company Manager | Michael L. Goldreyer |
+| General Manager | Norman Maibaum |
+| General Press Representative | Seymour Krawitz |
+| Press Associate | Ellen Levene |
 | Press Representative | Ellen Levene, Seymour Krawitz |
-| Production Stage Manager | Mortimer V Halpern |
-| Stage Manager | Leonard Auerbach |
+| Production Stage Manager | Leonard Auerbach, Mortimer V Halpern |
+| Stage Manager | Bernard Pollock, Leonard Auerbach |
 | press representative | Ellen Levene |
 | production stage manager | Mortimer Halpern |
 | stage manager | Leonard Auerbach |
@@ -362,16 +454,16 @@ Nat Weiss (played by Mason himself in the Broadway production) is a Jewish widow
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Teaspoon Every Four Hours](https://en.wikipedia.org/wiki/A_Teaspoon_Every_Four_Hours) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-teaspoon-every-four-hours-2872): opening-night credits, orchestra and understudies.

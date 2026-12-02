@@ -70,12 +70,20 @@ people:
       role: "Writer"
       name: "Bernard Reives"
       person_id: "9675"
+    - department: "writing"
+      role: "Writer"
+      name: "Bernard Reines"
+      person_id: "9673"
     - department: "direction"
       role: "director (staging)"
       name: "Peter Fry"
       person_id: "89161"
     - department: "direction"
       role: "Staging"
+      name: "Peter Frye"
+      person_id: "pbp-peterfrye"
+    - department: "direction"
+      role: "Director"
       name: "Peter Frye"
       person_id: "pbp-peterfrye"
     - department: "design"
@@ -90,6 +98,14 @@ people:
       role: "Lighting Design"
       name: "Perry Watkins"
       person_id: "88952"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Perry Watkins"
+      person_id: "88952"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Perry Watkins"
+      person_id: "88952"
   producers:
     - role: "producer"
       name: "Inc. Theatre Enterprises"
@@ -97,6 +113,9 @@ people:
     - role: "Producer"
       name: "Leon J. Bronesky"
       person_id: "pbp-leonjbronesky"
+    - role: "Producer"
+      name: "Theatre Enterprises, Inc."
+      person_id: "ibdbp-theatreenterprisesinc"
   crew: []
   orchestra: []
   replacements: []
@@ -216,6 +235,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Peter Frye |
 | Staging | Peter Frye |
 | director (staging) | Peter Fry |
 
@@ -224,14 +244,16 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Perry Watkins |
+| Lighting Designer | Perry Watkins |
 | Scenic Design | Perry Watkins |
+| Scenic Designer | Perry Watkins |
 | lighting designer | Perry Watkins |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Leon J. Bronesky |
+| Producer | Leon J. Bronesky, Theatre Enterprises, Inc. |
 | producer | Inc. Theatre Enterprises |
 
 ## Stage Crew
@@ -291,4 +313,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/forward-the-heart-2106): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

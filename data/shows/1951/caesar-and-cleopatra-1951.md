@@ -428,6 +428,10 @@ people:
       role: "Incidental Music"
       name: "Herbert Menges"
       person_id: "46674"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Herbert Menges"
+      person_id: "46674"
     - department: "writing"
       role: "playwright"
       name: "George Bernard Shaw"
@@ -436,6 +440,10 @@ people:
       role: "Writer"
       name: "George Bernard Shaw"
       person_id: "38378"
+    - department: "writing"
+      role: "Writer"
+      name: "Bernard Shaw"
+      person_id: "ibdbp-bernardshaw"
     - department: "direction"
       role: "director"
       name: "Michael Benthall"
@@ -480,6 +488,14 @@ people:
       role: "Assistant to the Designer"
       name: "Roger Ramsdell"
       person_id: "95453"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Roger Furse"
+      person_id: "95381"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Audrey Cruddas"
+      person_id: "7606"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -527,6 +543,9 @@ people:
     - role: "Press Representative"
       name: "Arthur Cantor"
       person_id: "6901"
+    - role: "Company Manager"
+      name: "Ben Boyar"
+      person_id: "9147"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -693,6 +712,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Herbert Menges |
+| Incidental music by | Herbert Menges |
 | Musical Director | Jacques Singer |
 | composer (incidental music) | Herbert Menges |
 | musical director | Jacques Singer |
@@ -713,7 +733,9 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant to the Designer | Roger Ramsdell |
 | Costume Design | Audrey Cruddas |
+| Costume Designer | Audrey Cruddas |
 | Scenic Design | Roger K Furse |
+| Scenic Designer | Roger Furse |
 | assistant to the designer | Roger Ramsdell |
 | costume designer | Audrey Cruddas |
 | scenic designer | Roger Furse |
@@ -731,6 +753,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Jessie Barclay |
+| Company Manager | Ben Boyar |
 | General Manager | Morton Gottlieb |
 | Press Representative | Arthur Cantor, Frank Goodman, Richard Maney |
 | Stage Manager | Anthony Pelly, Terence Owen |
@@ -794,3 +817,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Caesar and Cleopatra (play)](https://en.wikipedia.org/wiki/Caesar_and_Cleopatra_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/caesar-and-cleopatra-ziegfeld-theatre-vault-0000011694): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/caesar-and-cleopatra-1985): opening-night credits, orchestra and understudies.

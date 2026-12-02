@@ -66,6 +66,10 @@ people:
       role: "Costume Design"
       name: "Franklin Watkins"
       person_id: "36205"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Franklin Watkins"
+      person_id: "36205"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -192,6 +196,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Franklin Watkins |
+| Costume Designer | Franklin Watkins |
 | Scenic Designer | Gaston Longchamp |
 | costume designer | Franklin Watkins |
 | scenic designer | Gaston Longchamp |
@@ -249,3 +254,4 @@ Flags: `no-cast`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/transcendence-11965): opening-night credits, orchestra and understudies.

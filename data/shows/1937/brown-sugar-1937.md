@@ -273,6 +273,10 @@ people:
       role: "Incidental Music"
       name: "Haven Johnson"
       person_id: "44661"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Haven Johnson"
+      person_id: "44661"
     - department: "writing"
       role: "playwright"
       name: "Bernie Angus"
@@ -281,8 +285,16 @@ people:
       role: "Writer"
       name: "Bernadine Angus"
       person_id: "9563"
+    - department: "writing"
+      role: "Writer"
+      name: "Bernie Angus"
+      person_id: "9779"
     - department: "direction"
       role: "Staging"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "direction"
+      role: "Director"
       name: "George Abbott"
       person_id: "38274"
     - department: "design"
@@ -295,6 +307,14 @@ people:
       person_id: "45824"
     - department: "design"
       role: "Costume Design"
+      name: "Helene Pons"
+      person_id: "45824"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Cirker  Robbins"
+      person_id: "18277"
+    - department: "design"
+      role: "Costume Designer"
       name: "Helene Pons"
       person_id: "45824"
   producers:
@@ -452,12 +472,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Haven Johnson |
+| Incidental music by | Haven Johnson |
 | composer (incidental music) | Haven Johnson |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | George Abbott |
 | Staging | George Abbott |
 
 ## Design
@@ -465,6 +487,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Helene Pons |
+| Costume Designer | Helene Pons |
+| Scenic Designer | Cirker  Robbins |
 | costume designer | Helene Pons |
 | scenic designer | Cirker  Robbins |
 
@@ -521,3 +545,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Brown Sugar (play)](https://en.wikipedia.org/wiki/Brown_Sugar_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/brown-sugar-12324): opening-night credits, orchestra and understudies.

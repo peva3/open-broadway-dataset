@@ -113,6 +113,10 @@ people:
       role: "Staging"
       name: "John Reich"
       person_id: "58420"
+    - department: "direction"
+      role: "Director"
+      name: "John Reich"
+      person_id: "58420"
     - department: "design"
       role: "scenic designer"
       name: "Leo Kerz"
@@ -125,6 +129,14 @@ people:
       role: "Lighting Design"
       name: "Leo Kerz"
       person_id: "66098"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Leo Kerz"
+      person_id: "66098"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Leo Kerz"
+      person_id: "66098"
   producers:
     - role: "producer"
       name: "Anthony Parella"
@@ -132,7 +144,19 @@ people:
     - role: "Producer"
       name: "Anthony Parella"
       person_id: "6230"
-  crew: []
+  crew:
+    - role: "Company Manager"
+      name: "Robert Willey"
+      person_id: "99440"
+    - role: "Stage Manager"
+      name: "Guy Thomajan"
+      person_id: "42386"
+    - role: "Stage Manager"
+      name: "Peg Santvoord"
+      person_id: "ibdbp-pegsantvoord"
+    - role: "Press Representative"
+      name: "David Lipsky"
+      person_id: "21997"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -189,7 +213,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -274,6 +297,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Reich |
 | Staging | John Reich |
 | director (staging) | John Reich |
 
@@ -282,7 +306,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Leo Kerz |
+| Lighting Designer | Leo Kerz |
 | Scenic Design | Leo Kerz |
+| Scenic Designer | Leo Kerz |
 | scenic designer | Leo Kerz |
 
 ## Producing and Management
@@ -294,7 +320,11 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | Robert Willey |
+| Press Representative | David Lipsky |
+| Stage Manager | Guy Thomajan, Peg Santvoord |
 
 ## Orchestra
 
@@ -342,7 +372,6 @@ After this revelation, the play ends as Nurse Wayland asks Dr. Harvester to sign
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -353,4 +382,5 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Sacred Flame (play)](https://en.wikipedia.org/wiki/The_Sacred_Flame_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-sacred-flame-2339): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

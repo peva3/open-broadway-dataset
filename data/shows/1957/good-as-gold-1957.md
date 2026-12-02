@@ -214,6 +214,18 @@ people:
       role: "Lighting Design"
       name: "Albert Alloy"
       person_id: "1997"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Albert Alloy"
+      person_id: "1997"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. Angus Equities"
@@ -407,8 +419,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Noel Taylor |
+| Costume Designer | Noel Taylor |
 | Lighting Design | Albert Alloy |
+| Lighting Designer | Albert Alloy |
 | Scenic Design | Peter Larkin |
+| Scenic Designer | Peter Larkin |
 | costume designer | Noel Taylor |
 | lighting designer | Albert Alloy |
 | scenic designer | Peter Larkin |
@@ -483,4 +498,5 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/good-as-gold-2621): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

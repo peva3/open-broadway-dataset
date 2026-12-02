@@ -250,6 +250,10 @@ people:
       role: "Staging"
       name: "Robert B Sinclair"
       person_id: "93721"
+    - department: "direction"
+      role: "Director"
+      name: "Robert B Sinclair"
+      person_id: "93721"
     - department: "design"
       role: "costume designer"
       name: "Jo Mielziner"
@@ -260,6 +264,14 @@ people:
       person_id: "55771"
     - department: "design"
       role: "Costume Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
       name: "Jo Mielziner"
       person_id: "55771"
   producers:
@@ -303,6 +315,9 @@ people:
     - role: "Press Representative"
       name: "Ted Goldsmith"
       person_id: "103209"
+    - role: "Stage Manager"
+      name: "Eddie Sobol"
+      person_id: "26822"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -441,6 +456,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert B Sinclair |
 | Staging | Robert B Sinclair |
 | director (staging) | Robert B Sinclair |
 
@@ -449,7 +465,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jo Mielziner |
+| Costume Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | Jo Mielziner |
 
 ## Producing and Management
@@ -467,7 +485,7 @@ No guest appearances recorded.
 | Company Manager | AL Rheinstrom |
 | General Manager | Ben A Boyar |
 | Press Representative | Max Gendel, Ted Goldsmith |
-| Stage Manager | Edward Sobol |
+| Stage Manager | Eddie Sobol, Edward Sobol |
 | assistant stage manager | Jock Munro |
 | company manager | AL Rheinstrom |
 | general manager | Ben A Boyar |
@@ -517,3 +535,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/pride-and-prejudice-12018): opening-night credits, orchestra and understudies.

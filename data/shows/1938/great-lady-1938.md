@@ -590,6 +590,30 @@ people:
       role: "Orchestrations"
       name: "Hans Spialek"
       person_id: "43127"
+    - department: "music"
+      role: "Composer"
+      name: "Frederick Loewe"
+      person_id: "36975"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "Lyricist"
+      name: "Earle Crooker"
+      person_id: "26470"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lowell Brentano"
+      person_id: "pbp-lowellbrentano"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Earle Crooker"
+      person_id: "26470"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Lowell Brentano"
+      person_id: "pbp-lowellbrentano"
     - department: "direction"
       role: "director (staging)"
       name: "Bretaigne Windust"
@@ -606,6 +630,10 @@ people:
       role: "Choreographer"
       name: "William Dollar"
       person_id: "110506"
+    - department: "direction"
+      role: "Director"
+      name: "Bretaigne Windust"
+      person_id: "12773"
     - department: "design"
       role: "scenic designer"
       name: "Albert R Johnson"
@@ -624,6 +652,18 @@ people:
       person_id: "69975"
     - department: "design"
       role: "Costume Design"
+      name: "Scott Wilson"
+      person_id: "99088"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+    - department: "design"
+      role: "Costume Designer"
       name: "Scott Wilson"
       person_id: "99088"
   producers:
@@ -820,8 +860,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Frederick Loewe |
+| Lyricist | Earle Crooker, Lowell Brentano |
 | Musical Director | John Fredhoven |
 | Orchestrations | Hans Spialek |
+| Orchestrator | Hans Spialek |
 | composer | Frederick Loewe |
 | lyricist | Earle Crooker |
 | musical director | John Fredhoven |
@@ -832,6 +875,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | William Dollar |
+| Director | Bretaigne Windust |
 | Staging | Bretaigne Windust |
 | choreographer | William Dollar |
 | director (staging) | Bretaigne Windust |
@@ -841,7 +885,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lucinda Ballard, Scott Wilson |
+| Costume Designer | Lucinda Ballard, Scott Wilson |
 | Scenic Design | Albert R Johnson |
+| Scenic Designer | Albert R Johnson |
 | costume designer | Scott Wilson |
 | scenic designer | Albert R Johnson |
 
@@ -903,3 +949,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/great-lady-11220): opening-night credits, orchestra and understudies.

@@ -119,6 +119,10 @@ people:
       role: "Incidental Music"
       name: "Will Irwin"
       person_id: "109984"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Will Irwin"
+      person_id: "109984"
     - department: "writing"
       role: "playwright"
       name: "A B Sheffrin"
@@ -127,6 +131,10 @@ people:
       role: "Writer"
       name: "A B Sheffrin"
       person_id: "122"
+    - department: "writing"
+      role: "Writer"
+      name: "A. B. Shiffrin"
+      person_id: "ibdbp-abshiffrin"
     - department: "direction"
       role: "director"
       name: "John Larson"
@@ -151,6 +159,18 @@ people:
       role: "Lighting Design"
       name: "John Blankenchip"
       person_id: "89524"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Blankenchip"
+      person_id: "89524"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John Blankenchip"
+      person_id: "89524"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Blankenchip"
+      person_id: "89524"
   producers:
     - role: "producer"
       name: "Anthony Brady Farrell"
@@ -161,6 +181,9 @@ people:
     - role: "Producer"
       name: "Anthony B Farrell"
       person_id: "6123"
+    - role: "Producer"
+      name: "Anthony Brady Farrell"
+      person_id: "6133"
   crew:
     - role: "stage manager"
       name: "Paul M Heller"
@@ -314,6 +337,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Will Irwin |
+| Incidental music by | Will Irwin |
 | composer (incidental music) | Will Irwin |
 
 ## Direction and Choreography
@@ -328,15 +352,18 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John Blankenchip |
+| Costume Designer | John Blankenchip |
 | Lighting Design | John Blankenchip |
+| Lighting Designer | John Blankenchip |
 | Scenic Design | John Blankenchip |
+| Scenic Designer | John Blankenchip |
 | scenic designer | John Blankenchip |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Anthony B Farrell, Eddie Dowling |
+| Producer | Anthony B Farrell, Anthony Brady Farrell, Eddie Dowling |
 | producer | Anthony Brady Farrell |
 
 ## Stage Crew
@@ -398,4 +425,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/angel-in-the-pawnshop-1907): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

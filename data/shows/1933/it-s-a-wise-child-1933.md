@@ -120,6 +120,10 @@ people:
       role: "Staging"
       name: "Harlan Briggs"
       person_id: "43169"
+    - department: "direction"
+      role: "Director"
+      name: "Harlan Briggs"
+      person_id: "43169"
   producers:
     - role: "producer"
       name: "O E Wee"
@@ -249,6 +253,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harlan Briggs |
 | Staging | Harlan Briggs |
 | director (staging) | Harlan Briggs |
 
@@ -308,3 +313,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/its-a-wise-child-9705): opening-night credits, orchestra and understudies.

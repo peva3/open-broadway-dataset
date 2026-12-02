@@ -208,12 +208,20 @@ people:
       role: "Staging"
       name: "Bertram Harrison"
       person_id: "10083"
+    - department: "direction"
+      role: "Director"
+      name: "Bertram Harrison"
+      person_id: "10083"
     - department: "design"
       role: "scenic designer"
       name: "S Syrjala"
       person_id: "97679"
     - department: "design"
       role: "Scenic Design"
+      name: "S Syrjala"
+      person_id: "97679"
+    - department: "design"
+      role: "Scenic Designer"
       name: "S Syrjala"
       person_id: "97679"
   producers:
@@ -362,6 +370,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Bertram Harrison |
 | Staging | Bertram Harrison |
 | director (staging) | Bertram Harrison |
 
@@ -370,6 +379,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | S Syrjala |
+| Scenic Designer | S Syrjala |
 | scenic designer | S Syrjala |
 
 ## Producing and Management
@@ -425,3 +435,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Swing Your Lady](https://en.wikipedia.org/wiki/Swing_Your_Lady) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/swing-your-lady-11211): opening-night credits, orchestra and understudies.

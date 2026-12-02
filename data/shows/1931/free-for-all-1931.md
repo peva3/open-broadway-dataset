@@ -274,8 +274,28 @@ people:
       role: "Musical Director"
       name: "John L McManus"
       person_id: "57928"
+    - department: "music"
+      role: "Composer"
+      name: "Richard A Whiting"
+      person_id: "92455"
+    - department: "music"
+      role: "Lyricist"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "music"
+      role: "Musical Director"
+      name: "John McManus"
+      person_id: "58129"
     - department: "writing"
       role: "bookwriter"
+      name: "Laurence Schwab"
+      person_id: "65142"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "writing"
+      role: "Book Writer"
       name: "Laurence Schwab"
       person_id: "65142"
     - department: "direction"
@@ -284,6 +304,10 @@ people:
       person_id: "86224"
     - department: "direction"
       role: "Staging"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "direction"
+      role: "Director"
       name: "Oscar Hammerstein II"
       person_id: "86224"
     - department: "design"
@@ -300,6 +324,14 @@ people:
       person_id: "24343"
     - department: "design"
       role: "Costume Design"
+      name: "Kiviette"
+      person_id: "pbp-kiviette"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Designer"
       name: "Kiviette"
       person_id: "pbp-kiviette"
   producers:
@@ -449,7 +481,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Musical Director | John L McManus |
+| Composer | Richard A Whiting |
+| Lyricist | Oscar Hammerstein II |
+| Musical Director | John L McManus, John McManus |
 | composer | Richard A Whiting |
 | lyricist | Oscar Hammerstein II |
 | musical director | John McManus |
@@ -458,6 +492,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Oscar Hammerstein II |
 | Staging | Oscar Hammerstein II |
 | director (staging) | Oscar Hammerstein II |
 
@@ -466,7 +501,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Kiviette |
+| Costume Designer | Kiviette |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Donald Oenslager |
 
@@ -527,3 +564,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/free-for-all-11405): opening-night credits, orchestra and understudies.

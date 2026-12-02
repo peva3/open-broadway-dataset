@@ -411,12 +411,20 @@ people:
       role: "Associate Conductor"
       name: "William Jonson"
       person_id: "110964"
+    - department: "music"
+      role: "Composer"
+      name: "Virgil Thomson"
+      person_id: "107771"
     - department: "writing"
       role: "libretto"
       name: "Gertrude Stein"
       person_id: "40371"
     - department: "writing"
       role: "Libretto"
+      name: "Gertrude Stein"
+      person_id: "40371"
+    - department: "writing"
+      role: "Libretto by"
       name: "Gertrude Stein"
       person_id: "40371"
     - department: "direction"
@@ -447,6 +455,14 @@ people:
       role: "Costume Design"
       name: "Paul Morrison"
       person_id: "87854"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Paul Morrison"
+      person_id: "87854"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -457,6 +473,9 @@ people:
     - role: "Producer"
       name: "The American National Theatre and Academy"
       person_id: "pbp-theamericannationaltheatreandacademy"
+    - role: "Producer"
+      name: "ANTA (Robert Whitehead, Managing Director)"
+      person_id: "ibdbp-antarobertwhiteheadmanagingdirector"
   crew: []
   orchestra: []
   replacements: []
@@ -626,6 +645,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Conductor | William Jonson |
 | Choral Director | William Jonson |
+| Composer | Virgil Thomson |
 | composer | Virgil Thomson |
 | musical director | Virgil Thomson |
 | musical director (choral) | William Jonson |
@@ -644,14 +664,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Paul Morrison |
+| Costume Designer | Paul Morrison |
 | Scenic Design | Paul Morrison |
+| Scenic Designer | Paul Morrison |
 | costume designer | Paul Morrison |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | The American National Theatre and Academy |
+| Producer | ANTA (Robert Whitehead, Managing Director), The American National Theatre and Academy |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Ethel Linder Reiner |
 
@@ -718,4 +740,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/four-saints-in-three-acts-2062): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

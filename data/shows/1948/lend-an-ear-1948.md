@@ -410,6 +410,18 @@ people:
       role: "Vocal Arrangements"
       name: "Dorothea Freitag"
       person_id: "24805"
+    - department: "music"
+      role: "Lyricist"
+      name: "Charles Gaynor"
+      person_id: "16339"
+    - department: "music"
+      role: "Composer"
+      name: "Charles Gaynor"
+      person_id: "16339"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Dorothy Freitag"
+      person_id: "ibdbp-dorothyfreitag"
     - department: "writing"
       role: "bookwriter"
       name: "Charles Gaynor"
@@ -430,6 +442,22 @@ people:
       role: "Additional Sketches"
       name: "Will Glickman"
       person_id: "pbp-willglickman"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Charles Gaynor"
+      person_id: "16339"
+    - department: "writing"
+      role: "Additional sketches by"
+      name: "Joseph Stein"
+      person_id: "60043"
+    - department: "writing"
+      role: "Additional sketches by"
+      name: "Will Glickman"
+      person_id: "pbp-willglickman"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Charles Gaynor"
+      person_id: "16339"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Gower Champion"
@@ -448,6 +476,10 @@ people:
       person_id: "41384"
     - department: "direction"
       role: "Assistant to the Choreographer"
+      name: "Marge Champion"
+      person_id: "72749"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
       name: "Marge Champion"
       person_id: "72749"
     - department: "design"
@@ -525,6 +557,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Hal Hackett"
       person_id: "42896"
+    - role: "Press Representative"
+      name: "Harvey Sabinson"
+      person_id: "ibdbp-harveysabinson"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -794,15 +832,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Charles Gaynor |
+| Lyricist | Charles Gaynor |
 | Musical Director | George Bauer |
 | Orchestrator | Clare Grundman |
 | Vocal Arrangements | Dorothea Freitag |
+| Vocal arrangements by | Dorothy Freitag |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
 | Assistant to the Choreographer | Marge Champion |
+| Assistant. to the Choreographer | Marge Champion |
 | Director | Hal Gerson |
 | Musical Staging | Gower Champion |
 | assistant to the choreographer | Marge Champion |
@@ -827,11 +869,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, Fred Golden, The Blaine Thompson Agency |
 | Assistant Stage Manager | Hal Hackett, Raymond Thomas |
 | General Manager | Michael Goldreyer |
 | General Press Representative | Samuel J Friedman |
-| Press Representative | Harvey B Sabinson |
+| Press Representative | Harvey B Sabinson, Harvey Sabinson |
 | Production Stage Manager | David Kanter |
 | Stage Manager | Peter Lawrence, Raymond Thomas |
 | advertising | Fred Golden |
@@ -913,6 +955,7 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Lend an Ear](https://en.wikipedia.org/wiki/Lend_an_Ear) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/lend-an-ear-2046): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -138,6 +138,10 @@ people:
       role: "Scenic Design"
       name: "Boris Aronson"
       person_id: "12475"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Boris Aronson"
+      person_id: "12475"
   producers:
     - role: "producer"
       name: "Theatre"
@@ -145,6 +149,9 @@ people:
     - role: "Producer"
       name: "The Group Theatre Company"
       person_id: "pbp-thegrouptheatrecompany"
+    - role: "Producer"
+      name: "The Group Theatre, Inc."
+      person_id: "ibdbp-thegrouptheatreinc"
   crew: []
   orchestra: []
   replacements: []
@@ -281,13 +288,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Boris Aronson |
+| Scenic Designer | Boris Aronson |
 | scenic designer | Boris Aronson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | The Group Theatre Company |
+| Producer | The Group Theatre Company, The Group Theatre, Inc. |
 | producer | Theatre |
 
 ## Stage Crew
@@ -338,3 +346,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Awake and Sing!](https://en.wikipedia.org/wiki/Awake_and_Sing%21) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/awake-and-sing-belasco-theatre-vault-0000013286): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/awake-and-sing-11954): opening-night credits, orchestra and understudies.

@@ -242,6 +242,10 @@ people:
       role: "Orchestrator"
       name: "George Siravo"
       person_id: "39407"
+    - department: "music"
+      role: "Songs and incidental music by"
+      name: "James Shelton"
+      person_id: "52147"
     - department: "writing"
       role: "playwright"
       name: "Charles Sebree"
@@ -284,6 +288,9 @@ people:
     - role: "Producer"
       name: "Leonard Sillman"
       person_id: "66451"
+    - role: "Assistant to the Producer"
+      name: "Jacqueline Adams"
+      person_id: "50921"
   crew:
     - role: "national press representative"
       name: "Bill Doll"
@@ -318,6 +325,12 @@ people:
     - role: "Associate Press Representative"
       name: "Merle Debuskey"
       person_id: "78261"
+    - role: "Production Stage Manager"
+      name: "Mortimer Halpern"
+      person_id: "81912"
+    - role: "Associate Press Representative"
+      name: "Robert Ullman"
+      person_id: "94916"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -450,6 +463,7 @@ No guest appearances recorded.
 | Musical Director | Abba Bogin |
 | Orchestrator | George Siravo |
 | Songs and Incidental Music | James Shelton |
+| Songs and incidental music by | James Shelton |
 | composer/lyricist | James Shelton |
 | musical director | Abba Bogin |
 | orchestrator | George Siravo |
@@ -473,6 +487,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Jacqueline Adams |
 | Producer | Leonard Sillman |
 | assistant to the producer | Jacqueline Adams |
 | producer | Leonard Sillman |
@@ -481,10 +496,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Press Representative | Bob Ullman, Merle Debuskey |
+| Associate Press Representative | Bob Ullman, Merle Debuskey, Robert Ullman |
 | General Manager | Leon Spachner |
 | National Press Representative | Bill Doll |
-| Production Stage Manager | Mortimer V Halpern |
+| Production Stage Manager | Mortimer Halpern, Mortimer V Halpern |
 | Stage Manager | Leonard Auerbach |
 | associate press representative | Robert Ullman |
 | general manager | Leon Spachner |
@@ -536,3 +551,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/mrs-patterson-2480): opening-night credits, orchestra and understudies.

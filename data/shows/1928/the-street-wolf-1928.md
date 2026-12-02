@@ -137,6 +137,10 @@ people:
       role: "Writer"
       name: "Edward A Paulton"
       person_id: "27647"
+    - department: "writing"
+      role: "Writer"
+      name: "Edward Paulton"
+      person_id: "ibdbp-edwardpaulton"
     - department: "direction"
       role: "director"
       name: "Hyman Adler"
@@ -329,3 +333,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-street-wolf-10818): opening-night credits, orchestra and understudies.

@@ -195,12 +195,20 @@ people:
       role: "Technical Director"
       name: "Peter Davis"
       person_id: "89097"
+    - department: "direction"
+      role: "Director"
+      name: "Marcel Varneli"
+      person_id: "72097"
     - department: "design"
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
     - department: "design"
       role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Watson Barratt"
       person_id: "109569"
   producers:
@@ -217,6 +225,9 @@ people:
     - role: "Stage Manager"
       name: "Frederick Kaufman"
       person_id: "36954"
+    - role: "Stage Manager"
+      name: "Fred Kaufman"
+      person_id: "36490"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -357,6 +368,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Marcel Varneli |
 | Staging | Marcel Varneli |
 | Technical Director | Peter Davis |
 | director (staging) | Marcel Varneli |
@@ -367,6 +379,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Watson Barratt |
+| Scenic Designer | Watson Barratt |
 | scenic designer | Watson Barratt |
 
 ## Producing and Management
@@ -380,7 +393,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Stage Manager | Frederick Kaufman |
+| Stage Manager | Fred Kaufman, Frederick Kaufman |
 | stage manager | Fred Kaufman |
 
 ## Orchestra
@@ -426,3 +439,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [As You Desire Me](https://en.wikipedia.org/wiki/As_You_Desire_Me) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/as-you-desire-me-11312): opening-night credits, orchestra and understudies.

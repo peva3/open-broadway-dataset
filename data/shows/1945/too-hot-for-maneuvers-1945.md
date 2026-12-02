@@ -228,6 +228,14 @@ people:
       role: "Costume Design"
       name: "Lou Eisele"
       person_id: "68881"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Wolfgang Roth"
+      person_id: "112085"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lou Eisele"
+      person_id: "68881"
   producers:
     - role: "producer"
       name: "James S Elliott"
@@ -235,7 +243,19 @@ people:
     - role: "Producer"
       name: "James S Elliott"
       person_id: "52115"
-  crew: []
+  crew:
+    - role: "Company Manager"
+      name: "Al Rosen"
+      person_id: "1666"
+    - role: "Stage Manager"
+      name: "Sid Martoff"
+      person_id: "100036"
+    - role: "Press Representative"
+      name: "Harry Davies"
+      person_id: "43892"
+    - role: "Press Representative"
+      name: "Joe Phillips"
+      person_id: "56467"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -279,7 +299,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -373,7 +392,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lou Eisele |
+| Costume Designer | Lou Eisele |
 | Scenic Design | Wolfgang Roth |
+| Scenic Designer | Wolfgang Roth |
 | costume designer | Lou Eisele |
 | scenic designer | Wolfgang Roth |
 
@@ -386,7 +407,11 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | Al Rosen |
+| Press Representative | Harry Davies, Joe Phillips |
+| Stage Manager | Sid Martoff |
 
 ## Orchestra
 
@@ -419,7 +444,6 @@ Too Hot for Maneuvers was redirected by Tommy Ward beginning May 12, 1945.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
@@ -431,3 +455,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/too-hot-for-maneuvers-broadhurst-theatre-vault-0000002107): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/too-hot-for-maneuvers-1697): opening-night credits, orchestra and understudies.

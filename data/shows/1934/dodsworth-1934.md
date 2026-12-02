@@ -317,6 +317,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Traveling Gentleman"
+      performer: "Nick Adams"
+      person_id: "84634"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -339,6 +346,10 @@ people:
       person_id: "55771"
     - department: "design"
       role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Jo Mielziner"
       person_id: "55771"
   producers:
@@ -364,6 +375,24 @@ people:
     - role: "company manager"
       name: "Robert Milford"
       person_id: "94544"
+    - role: "General Manager"
+      name: "Ben A Boyar"
+      person_id: "9125"
+    - role: "Company Manager"
+      name: "Robert Milford"
+      person_id: "94544"
+    - role: "Stage Manager"
+      name: "Paul Porter"
+      person_id: "87919"
+    - role: "Assistant Stage Manager"
+      name: "Albert Wyart"
+      person_id: "2294"
+    - role: "Assistant Stage Manager"
+      name: "Charles Christensen"
+      person_id: "16080"
+    - role: "Press Representative"
+      name: "Howard S Benedict"
+      person_id: "47526"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -495,6 +524,7 @@ No pre-Broadway engagement recorded.
 | Traveling Gentleman | William E Morris |
 | Traveling Gentleman | William Morris |
 | Traveling Gentleman | Nicholas Adams |
+| Traveling Gentleman | Nick Adams |
 | Traveling Gentleman | "ii" Nick Adams |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -527,6 +557,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
@@ -540,6 +571,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Albert Wyart, Charles Christensen |
+| Company Manager | Robert Milford |
+| General Manager | Ben A Boyar |
+| Press Representative | Howard S Benedict |
+| Stage Manager | Paul Porter |
 | assistant stage manager | Albert Wyart |
 | company manager | Robert Milford |
 | general manager | Ben A Boyar |
@@ -590,3 +626,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Dodsworth (play)](https://en.wikipedia.org/wiki/Dodsworth_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/dodsworth-shubert-theatre-vault-0000010560): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/dodsworth-11841): opening-night credits, orchestra and understudies.

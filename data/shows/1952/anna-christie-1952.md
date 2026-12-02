@@ -141,6 +141,10 @@ people:
       role: "Staging"
       name: "Michael Gordon"
       person_id: "78712"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Gordon"
+      person_id: "78712"
     - department: "design"
       role: "costume designer"
       name: "Emeline C Roche"
@@ -151,6 +155,14 @@ people:
       person_id: "30543"
     - department: "design"
       role: "Costume Design"
+      name: "Emeline C Roche"
+      person_id: "30543"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Emeline C Roche"
+      person_id: "30543"
+    - department: "design"
+      role: "Costume Designer"
       name: "Emeline C Roche"
       person_id: "30543"
   producers:
@@ -305,6 +317,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Michael Gordon |
 | Staging | Michael Gordon |
 | director (staging) | Michael Gordon |
 
@@ -313,7 +326,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Emeline C Roche |
+| Costume Designer | Emeline C Roche |
 | Scenic Design | Emeline C Roche |
+| Scenic Designer | Emeline C Roche |
 | costume designer | Emeline C Roche |
 
 ## Producing and Management
@@ -383,4 +398,5 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Anna Christie](https://en.wikipedia.org/wiki/Anna_Christie) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/anna-christie-city-center-vault-0000007190): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/anna-christie-2168): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

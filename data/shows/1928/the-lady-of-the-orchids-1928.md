@@ -96,6 +96,10 @@ people:
       role: "Director"
       name: "W H Gilmore"
       person_id: "108443"
+    - department: "direction"
+      role: "Director"
+      name: "William H Gilmore"
+      person_id: "110745"
   producers:
     - role: "producer"
       name: "E Ray Goetz"
@@ -218,7 +222,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Director | W H Gilmore |
+| Director | W H Gilmore, William H Gilmore |
 | director | William H Gilmore |
 
 ## Design
@@ -277,3 +281,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-lady-of-the-orchids-10801): opening-night credits, orchestra and understudies.

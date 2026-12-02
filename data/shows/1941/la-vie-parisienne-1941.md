@@ -450,6 +450,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ballet"
+      performer: "Remington Olmsted"
+      person_id: "ibdbp-remingtonolmsted"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -470,6 +477,10 @@ people:
       role: "Conductor"
       name: "Antal Dorati"
       person_id: "6109"
+    - department: "music"
+      role: "Composer"
+      name: "Jacques Offenbach"
+      person_id: "51033"
     - department: "writing"
       role: "bookwriter"
       name: "Frank Torloff"
@@ -490,6 +501,10 @@ people:
       role: "Choreography"
       name: "Igor Schwezoff"
       person_id: "48107"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Igor Schwezoff"
+      person_id: "48107"
     - department: "design"
       role: "scenic designer"
       name: "Marco Montedoro"
@@ -500,6 +515,14 @@ people:
       person_id: "72204"
     - department: "design"
       role: "Costume Design"
+      name: "Marco Montedoro"
+      person_id: "72204"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Marco Montedoro"
+      person_id: "72204"
+    - department: "design"
+      role: "Costume Designer"
       name: "Marco Montedoro"
       person_id: "72204"
   producers:
@@ -611,6 +634,7 @@ No pre-Broadway engagement recorded.
 | Ballet | Phyllis Le Gassie |
 | Ballet | Remington Olmstead |
 | Ballet | Serge Ismailoff |
+| Ballet | Remington Olmsted |
 | Baron Bobinet | John Tyers |
 | Baron Bobinet | John Tyers |
 | Chorus | Bertram Briess |
@@ -674,6 +698,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Jacques Offenbach |
 | Conductor | Antal Dorati |
 | composer | Jacques Offenbach |
 | conductor | Antal Dorati |
@@ -683,6 +708,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Igor Schwezoff |
 | Choreography | Igor Schwezoff |
 | Director | Felix Brentano |
 | choreographer | Igor Schwezoff |
@@ -693,7 +719,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Marco Montedoro |
+| Costume Designer | Marco Montedoro |
 | Scenic Design | Marco Montedoro |
+| Scenic Designer | Marco Montedoro |
 | scenic designer | Marco Montedoro |
 
 ## Producing and Management
@@ -754,3 +782,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/la-vie-parisienne-419084): opening-night credits, orchestra and understudies.

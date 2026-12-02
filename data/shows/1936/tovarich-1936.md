@@ -158,6 +158,10 @@ people:
       role: "English Adaptation"
       name: "Robert E Sherwood"
       person_id: "94033"
+    - department: "writing"
+      role: "English adaptation by"
+      name: "Robert E Sherwood"
+      person_id: "94033"
     - department: "direction"
       role: "Director"
       name: "Gilbert Miller"
@@ -411,3 +415,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/tovarich-11209): opening-night credits, orchestra and understudies.

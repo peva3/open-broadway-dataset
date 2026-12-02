@@ -130,12 +130,20 @@ people:
       role: "Staging"
       name: "Frank Coletti"
       person_id: "35308"
+    - department: "direction"
+      role: "Director"
+      name: "Frank Coletti"
+      person_id: "35308"
     - department: "design"
       role: "scenic designer"
       name: "Frederick Fox"
       person_id: "36919"
     - department: "design"
       role: "Scenic Design"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Frederick Fox"
       person_id: "36919"
   producers:
@@ -266,6 +274,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Frank Coletti |
 | Staging | Frank Coletti |
 | director (staging) | Frank Coletti |
 
@@ -274,6 +283,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Frederick Fox |
+| Scenic Designer | Frederick Fox |
 | scenic designer | Frederick Fox |
 
 ## Producing and Management
@@ -330,3 +340,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-strangler-fig-13256): opening-night credits, orchestra and understudies.

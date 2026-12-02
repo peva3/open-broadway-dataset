@@ -173,6 +173,10 @@ people:
       role: "Staging"
       name: "Harry Horner"
       person_id: "99427"
+    - department: "direction"
+      role: "Director"
+      name: "Harry Horner"
+      person_id: "99427"
     - department: "design"
       role: "costume designer"
       name: "Noel Taylor"
@@ -181,6 +185,14 @@ people:
       role: "Costume Design"
       name: "Noel Taylor"
       person_id: "85110"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Harry Horner"
+      person_id: "99427"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -330,6 +342,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harry Horner |
 | Staging | Harry Horner |
 | director (staging) | Harry Horner |
 
@@ -338,6 +351,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Noel Taylor |
+| Costume Designer | Noel Taylor |
+| Scenic Designer | Harry Horner |
 | costume designer | Noel Taylor |
 
 ## Producing and Management
@@ -406,4 +421,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/tovarich-477630): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

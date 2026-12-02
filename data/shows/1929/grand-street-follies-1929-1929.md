@@ -154,6 +154,22 @@ people:
       role: "composer"
       name: "Arthur Schwartz"
       person_id: "7290"
+    - department: "music"
+      role: "Composer"
+      name: "Arthur Schwartz"
+      person_id: "7290"
+    - department: "music"
+      role: "Composer"
+      name: "Max Ewing"
+      person_id: "77323"
+    - department: "music"
+      role: "Lyricist"
+      name: "Agnes Morgan"
+      person_id: "1355"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Agnes Morgan"
+      person_id: "1355"
     - department: "direction"
       role: "director (staging)"
       name: "Agnes Morgan"
@@ -170,6 +186,10 @@ people:
       role: "Choreographer"
       name: "Dave Gould"
       person_id: "21406"
+    - department: "direction"
+      role: "Director"
+      name: "Agnes Morgan"
+      person_id: "1355"
   producers:
     - role: "producer"
       name: "Inc. Actors-Managers"
@@ -304,6 +324,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Arthur Schwartz, Max Ewing |
+| Lyricist | Agnes Morgan |
 | composer | Arthur Schwartz |
 | lyricist | Agnes Morgan |
 
@@ -312,6 +334,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Dave Gould |
+| Director | Agnes Morgan |
 | Staging | Agnes Morgan |
 | choreographer | Dave Gould |
 | director (staging) | Agnes Morgan |
@@ -379,3 +402,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/grand-street-follies-1929-10897): opening-night credits, orchestra and understudies.

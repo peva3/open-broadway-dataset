@@ -401,6 +401,54 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Hasler, Pop"
+      performer: "Ralph Chambers"
+      person_id: "91029"
+      covers: null
+      start: null
+      end: null
+    - character: "2nd Helper"
+      performer: "Erik Kristen"
+      person_id: "31344"
+      covers: null
+      start: null
+      end: null
+    - character: "Prez"
+      performer: "Del Anderson"
+      person_id: "22811"
+      covers: null
+      start: null
+      end: null
+    - character: "Sid Sorokin"
+      performer: "Art Carroll"
+      person_id: "6781"
+      covers: null
+      start: null
+      end: null
+    - character: "Worker"
+      performer: "Kenneth LeRoy"
+      person_id: "63387"
+      covers: null
+      start: null
+      end: null
+    - character: "Gladys"
+      performer: "Lynda Lynch"
+      person_id: "70378"
+      covers: null
+      start: null
+      end: null
+    - character: "Mabel"
+      performer: "Colleen O'Connor"
+      person_id: "19362"
+      covers: null
+      start: null
+      end: null
+    - character: "Babe Williams"
+      performer: "Mary Stanton"
+      person_id: "76264"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -432,8 +480,40 @@ people:
       role: "Music Orchestrator"
       name: "Don Walker"
       person_id: "24133"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Adler"
+      person_id: "92460"
+    - department: "music"
+      role: "Composer"
+      name: "Jerry Ross"
+      person_id: "55013"
+    - department: "music"
+      role: "Lyricist"
+      name: "Richard Adler"
+      person_id: "92460"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jerry Ross"
+      person_id: "55013"
+    - department: "music"
+      role: "Musical Director"
+      name: "Hal Hastings"
+      person_id: "42898"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "writing"
       role: "source material (based on novel)"
+      name: "Richard Bissell"
+      person_id: "92528"
+    - department: "writing"
+      role: "Book Writer"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "writing"
+      role: "Book Writer"
       name: "Richard Bissell"
       person_id: "92528"
     - department: "direction"
@@ -468,6 +548,14 @@ people:
       role: "Costume Design"
       name: "Lemuel Ayers"
       person_id: "65915"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lemuel Ayers"
+      person_id: "65915"
   producers:
     - role: "producer"
       name: "Harold S Prince"
@@ -481,6 +569,9 @@ people:
     - role: "Producer"
       name: "Harold Prince"
       person_id: "43400"
+    - role: "Producer"
+      name: "Harold S Prince"
+      person_id: "43416"
   crew:
     - role: "general manager"
       name: "Carl Fisher"
@@ -866,13 +957,21 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | 2nd Helper | Eric Kristen | Understudy/Swing |
+| 2nd Helper | Erik Kristen | Understudy/Swing |
+| Babe Williams | Mary Stanton | Understudy/Swing |
 | Brenda | Mary Roche | Understudy/Swing |
 | Charlie | Gordon Woodburn | Understudy/Swing |
+| Gladys | Lynda Lynch | Understudy/Swing |
 | Gladys | Shirley MacLaine | Understudy/Swing |
+| Hasler, Pop | Ralph Chambers | Understudy/Swing |
 | Hasler; Pop | Ralph W Chambers | Understudy/Swing |
 | Hines | Stanley Prager | Understudy/Swing |
+| Mabel | Colleen O'Connor | Understudy/Swing |
 | Mae | Mara Landi | Understudy/Swing |
+| Prez | Del Anderson | Understudy/Swing |
 | Salesman | John Ford | Understudy/Swing |
+| Sid Sorokin | Art Carroll | Understudy/Swing |
+| Worker | Kenneth LeRoy | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -916,8 +1015,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Jerry Ross, Richard Adler |
+| Lyricist | Jerry Ross, Richard Adler |
 | Music Orchestrator | Don Walker |
-| Musical Director | Harold Hastings, Philip Ingalls |
+| Musical Director | Hal Hastings, Harold Hastings, Philip Ingalls |
+| Orchestrator | Don Walker |
 | dance music arranger | Roger Adams |
 | lyricist | Jerry Ross |
 | musical director | Hal Hastings |
@@ -937,14 +1039,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lemuel Ayers |
+| Costume Designer | Lemuel Ayers |
 | Scenic Design | Lemuel Ayers |
+| Scenic Designer | Lemuel Ayers |
 | scenic designer | Lemuel Ayers |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Frederick Brisson, Harold Prince, Robert E Griffith |
+| Producer | Frederick Brisson, Harold Prince, Harold S Prince, Robert E Griffith |
 | producer | Harold S Prince |
 
 ## Stage Crew
@@ -1029,5 +1133,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Pajama Game](https://en.wikipedia.org/wiki/The_Pajama_Game) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-pajama-game-st-james-theatre-vault-0000004209): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-pajama-game-2454): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

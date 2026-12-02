@@ -218,6 +218,18 @@ people:
       role: "Costume Design"
       name: "Ruth Morley"
       person_id: "97332"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Richard Burns"
+      person_id: "92565"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ruth Morley"
+      person_id: "97332"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Burns"
+      person_id: "92565"
   producers:
     - role: "producer"
       name: "Equity Library Theatre"
@@ -375,8 +387,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ruth Morley |
+| Costume Designer | Ruth Morley |
 | Lighting Design | Richard Burns |
+| Lighting Designer | Richard Burns |
 | Scenic Design | Richard Burns |
+| Scenic Designer | Richard Burns |
 | costume designer | Ruth Morley |
 | scenic designer | Richard Burns |
 
@@ -457,3 +472,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Night Music (play)](https://en.wikipedia.org/wiki/Night_Music_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/night-music-1937): opening-night credits, orchestra and understudies.

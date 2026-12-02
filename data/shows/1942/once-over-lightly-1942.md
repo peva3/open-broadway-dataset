@@ -164,6 +164,38 @@ people:
       role: "composer"
       name: "Alec Wilder"
       person_id: "2402"
+    - department: "music"
+      role: "Composer"
+      name: "Gioacchino Rossini"
+      person_id: "40649"
+    - department: "music"
+      role: "Composer"
+      name: "Dean Fuller"
+      person_id: "22570"
+    - department: "music"
+      role: "Composer"
+      name: "Alec Wilder"
+      person_id: "2402"
+    - department: "music"
+      role: "Composer"
+      name: "Samuel Mathovsky"
+      person_id: "pbp-samuelmathovsky"
+    - department: "music"
+      role: "Composer"
+      name: "Ralph Strain"
+      person_id: "pbp-ralphstrain"
+    - department: "music"
+      role: "Lyricist"
+      name: "Marshall Barer"
+      person_id: "74970"
+    - department: "music"
+      role: "Lyricist"
+      name: "William Engvick"
+      person_id: "pbp-williamengvick"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ira Wallach"
+      person_id: "48376"
     - department: "writing"
       role: "sketches"
       name: "Ira Wallach"
@@ -176,6 +208,14 @@ people:
       role: "Book Adaptation"
       name: "Laszlo Halasz"
       person_id: "64841"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Louis Garden"
+      person_id: "69086"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Robert Pierpont Forshaw"
+      person_id: "pbp-robertpierpontforshaw"
     - department: "direction"
       role: "choreographer"
       name: "George Mead"
@@ -198,6 +238,10 @@ people:
       person_id: "93107"
     - department: "design"
       role: "Scenic Design"
+      name: "Richard Rychtarik"
+      person_id: "93107"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Richard Rychtarik"
       person_id: "93107"
   producers:
@@ -333,6 +377,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Alec Wilder, Dean Fuller, Gioacchino Rossini, Ralph Strain, Samuel Mathovsky |
+| Lyricist | Ira Wallach, Marshall Barer, William Engvick |
 | composer | Alec Wilder |
 
 ## Direction and Choreography
@@ -349,6 +395,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Richard Rychtarik |
+| Scenic Designer | Richard Rychtarik |
 | scenic designer | Richard Rychtarik |
 
 ## Producing and Management
@@ -408,3 +455,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://ibdb.com/broadway-production/once-over-lightly-1241): opening-night credits, orchestra and understudies.

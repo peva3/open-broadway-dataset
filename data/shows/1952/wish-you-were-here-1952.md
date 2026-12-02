@@ -502,6 +502,60 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Herman Fabricant, Lou Kandel, Schmutz"
+      performer: "Frank Aletter"
+      person_id: "35167"
+      covers: null
+      start: null
+      end: null
+    - character: "Teddy Stern"
+      performer: "Mardi Bayne"
+      person_id: "72247"
+      covers: null
+      start: null
+      end: null
+    - character: "Itchy Flexner"
+      performer: "Larry Blyden"
+      person_id: "64651"
+      covers: null
+      start: null
+      end: null
+    - character: "Pinky Harris"
+      performer: "Richard France"
+      person_id: "92728"
+      covers: null
+      start: null
+      end: null
+    - character: "Eli"
+      performer: "Frank Green"
+      person_id: "35504"
+      covers: null
+      start: null
+      end: null
+    - character: "Chick Miller"
+      performer: "Stan Grover"
+      person_id: "100789"
+      covers: null
+      start: null
+      end: null
+    - character: "Lenny"
+      performer: "Larry Howard"
+      person_id: "64724"
+      covers: null
+      start: null
+      end: null
+    - character: "Lou Kandel, Herman Fabricant"
+      performer: "John Martin"
+      person_id: "58071"
+      covers: null
+      start: null
+      end: null
+    - character: "Teddy Stern"
+      performer: "Bernice Massi"
+      person_id: "9755"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -517,10 +571,30 @@ people:
       role: "Music Orchestrations"
       name: "Don Walker"
       person_id: "24133"
+    - department: "music"
+      role: "Composer"
+      name: "Harold Rome"
+      person_id: "43412"
+    - department: "music"
+      role: "Lyricist"
+      name: "Harold Rome"
+      person_id: "43412"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "writing"
       role: "source material (original author)"
       name: "Arthur Kober"
       person_id: "7117"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Arthur Kober"
+      person_id: "7117"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Joshua Logan"
+      person_id: "60363"
     - department: "direction"
       role: "director/choreographer"
       name: "Jerome Robbins"
@@ -563,6 +637,18 @@ people:
       person_id: "55771"
     - department: "design"
       role: "Costume Design"
+      name: "Robert Mackintosh"
+      person_id: "pbp-robertmackintosh"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
       name: "Robert Mackintosh"
       person_id: "pbp-robertmackintosh"
   producers:
@@ -627,6 +713,9 @@ people:
     - role: "Press Representative"
       name: "Abner D Klipstein"
       person_id: "598"
+    - role: "Production Stage Manager"
+      name: "Robert Griffith"
+      person_id: "94178"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1023,18 +1112,27 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Chick Miller | Stan Grover | Understudy/Swing |
 | Chick Miller | Robert Dixon | Understudy/Swing |
+| Eli | Frank Green | Understudy/Swing |
 | Fay Fromkin | Norma Doggett | Understudy/Swing |
 | Fay Fromkin | Phyllis Newman | Understudy/Swing |
 | Gussie | Gloria Van Deweel | Understudy/Swing |
 | Harry "Muscles" Green | Steve Wiland | Understudy/Swing |
 | Harry "Muscles" Green | Leo Kayeworth | Understudy/Swing |
+| Herman Fabricant, Lou Kandel, Schmutz | Frank Aletter | Understudy/Swing |
+| Itchy Flexner | Larry Blyden | Understudy/Swing |
 | Lenny | Wally Strauss | Understudy/Swing |
 | Lenny | Gus Giordano | Understudy/Swing |
+| Lenny | Larry Howard | Understudy/Swing |
+| Lou Kandel, Herman Fabricant | John Martin | Understudy/Swing |
 | Marvin | Tom Ayre | Understudy/Swing |
 | Pinky Harris | Tom Tryon | Understudy/Swing |
+| Pinky Harris | Richard France | Understudy/Swing |
 | Schmutz | Reid Shelton | Understudy/Swing |
 | Sonja | Nancy Franklin | Understudy/Swing |
+| Teddy Stern | Mardi Bayne | Understudy/Swing |
+| Teddy Stern | Bernice Massi | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1079,8 +1177,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Harold Rome |
+| Lyricist | Harold Rome |
 | Music Orchestrations | Don Walker |
 | Musical Director | Jay Blackton |
+| Orchestrator | Don Walker |
 | composer/lyricist | Harold Rome |
 
 ## Direction and Choreography
@@ -1099,8 +1200,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Robert Mackintosh |
+| Costume Designer | Robert Mackintosh |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
@@ -1120,7 +1224,7 @@ No guest appearances recorded.
 | Master Carpenter | Abe Kurnit |
 | Press Assistant | Betty Lee Hunt |
 | Press Representative | Abner D Klipstein, Leo Freedman |
-| Production Stage Manager | Robert E Griffith |
+| Production Stage Manager | Robert E Griffith, Robert Griffith |
 | Stage Manager | Dan W Sattler |
 | casting | Marshall Jamison |
 | company manager | Carl Fisher |
@@ -1204,5 +1308,6 @@ In the end, ready to escort her home, Chick is still with Teddy and thanks her f
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Wish You Were Here (musical)](https://en.wikipedia.org/wiki/Wish_You_Were_Here_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/wish-you-were-here-2333): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

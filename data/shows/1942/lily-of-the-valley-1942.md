@@ -195,6 +195,14 @@ people:
       role: "Lighting Design"
       name: "Harry Horner"
       person_id: "99427"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Harry Horner"
+      person_id: "99427"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Harry Horner"
+      person_id: "99427"
   producers:
     - role: "producer"
       name: "Gilbert Miller"
@@ -346,7 +354,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Harry Horner |
+| Lighting Designer | Harry Horner |
 | Scenic Design | Harry Horner |
+| Scenic Designer | Harry Horner |
 | scenic designer | Harry Horner |
 
 ## Producing and Management
@@ -402,3 +412,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Lily of the Valley (play)](https://en.wikipedia.org/wiki/Lily_of_the_Valley_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/lily-of-the-valley-1165): opening-night credits, orchestra and understudies.

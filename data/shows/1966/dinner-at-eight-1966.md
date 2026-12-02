@@ -298,6 +298,18 @@ people:
       role: "Costume Design"
       name: "Ray Diffen"
       person_id: "91501"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ray Diffen"
+      person_id: "91501"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David Hays"
+      person_id: "21829"
   producers:
     - role: "producer"
       name: "Elliot Martin"
@@ -339,6 +351,15 @@ people:
     - role: "Press Representative"
       name: "Irvin Dorfman"
       person_id: "48704"
+    - role: "Stage Manager"
+      name: "Frank Hamilton"
+      person_id: "35530"
+    - role: "Stage Manager"
+      name: "Wally Peterson"
+      person_id: "108881"
+    - role: "Press Representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -509,8 +530,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ray Diffen |
+| Costume Designer | Ray Diffen |
 | Lighting Design | David Hays |
+| Lighting Designer | David Hays |
 | Scenic Design | David Hays |
+| Scenic Designer | David Hays |
 | costume designer | Ray Diffen |
 | lighting designer | David Hays |
 
@@ -527,8 +551,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Irvin Dorfman, Nat N Dorfman |
+| Press Representative | Irvin Dorfman, Nat Dorfman, Nat N Dorfman |
 | Production Stage Manager | Frederic de Wilde |
+| Stage Manager | Frank Hamilton, Wally Peterson |
 | press representative | Nat Dorfman |
 | production stage manager | Frederic de Wilde |
 
@@ -578,4 +603,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Dinner at Eight (play)](https://en.wikipedia.org/wiki/Dinner_at_Eight_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/dinner-at-eight-alvin-theatre-vault-0000000890): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/dinner-at-eight-3287): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

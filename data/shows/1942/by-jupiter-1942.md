@@ -475,10 +475,38 @@ people:
       role: "Vocal Arrangements"
       name: "H Clay Warnick"
       person_id: "42547"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lorenz Hart"
+      person_id: "68556"
+    - department: "music"
+      role: "Musical Director"
+      name: "Johnny Green"
+      person_id: "58935"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Johnny Green"
+      person_id: "58935"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Clay Warnick"
+      person_id: "18917"
     - department: "writing"
       role: "source material (based on play)"
       name: "Julian F Thompson"
       person_id: "61070"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Lorenz Hart"
+      person_id: "68556"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Richard Rodgers"
+      person_id: "93093"
     - department: "direction"
       role: "director (staging)"
       name: "Joshua Logan"
@@ -495,6 +523,10 @@ people:
       role: "Choreographer"
       name: "Robert Alton"
       person_id: "93688"
+    - department: "direction"
+      role: "Director"
+      name: "Joshua Logan"
+      person_id: "60363"
     - department: "design"
       role: "costume designer"
       name: "Irene Sharaff"
@@ -515,6 +547,18 @@ people:
       role: "Costume Design"
       name: "Irene Sharaff"
       person_id: "48549"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer"
       name: "Dwight Deere Wiman"
@@ -700,8 +744,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Musical Director | John W Green |
+| Composer | Richard Rodgers |
+| Lyricist | Lorenz Hart |
+| Musical Director | John W Green, Johnny Green |
 | Vocal Arrangements | H Clay Warnick, John W Green |
+| Vocal arrangements by | Clay Warnick, Johnny Green |
 | music arranger | Don Walker |
 | vocal music arranger | Clay Warnick |
 
@@ -710,6 +757,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Robert Alton |
+| Director | Joshua Logan |
 | Staging | Joshua Logan |
 | choreographer | "i" Robert Alton |
 | director (staging) | Joshua Logan |
@@ -719,8 +767,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Irene Sharaff |
+| Costume Designer | Irene Sharaff |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | Irene Sharaff |
 | scenic designer | Jo Mielziner |
 
@@ -785,3 +836,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [By Jupiter](https://en.wikipedia.org/wiki/By_Jupiter) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/by-jupiter-1202): opening-night credits, orchestra and understudies.

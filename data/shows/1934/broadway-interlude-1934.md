@@ -148,8 +148,16 @@ people:
       role: "director (staging)"
       name: "Theodore J Hammerstein"
       person_id: "104151"
+    - department: "direction"
+      role: "Director"
+      name: "Theodore J Hammerstein"
+      person_id: "104151"
     - department: "design"
       role: "scenic designer"
+      name: "Karl Amend"
+      person_id: "61876"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Karl Amend"
       person_id: "61876"
   producers:
@@ -159,6 +167,9 @@ people:
     - role: "Producer"
       name: "Denis Du-For"
       person_id: "pbp-denisdufor"
+    - role: "Producer"
+      name: "Theodore J Hammerstein"
+      person_id: "104151"
   crew: []
   orchestra: []
   replacements: []
@@ -282,19 +293,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Theodore J Hammerstein |
 | director (staging) | Theodore J Hammerstein |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | Karl Amend |
 | scenic designer | Karl Amend |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Denis Du-For, Theodore Hammerstein |
+| Producer | Denis Du-For, Theodore Hammerstein, Theodore J Hammerstein |
 
 ## Stage Crew
 
@@ -343,3 +356,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/broadway-interlude-11865): opening-night credits, orchestra and understudies.

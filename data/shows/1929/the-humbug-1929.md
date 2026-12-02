@@ -148,6 +148,10 @@ people:
       role: "Staging"
       name: "Max Marcin"
       person_id: "77366"
+    - department: "direction"
+      role: "Director"
+      name: "Max Marcin"
+      person_id: "77366"
   producers:
     - role: "Producer"
       name: "Max Marcin"
@@ -275,6 +279,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Max Marcin |
 | Staging | Max Marcin |
 | director (staging) | Max Marcin |
 
@@ -333,3 +338,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-humbug-10994): opening-night credits, orchestra and understudies.

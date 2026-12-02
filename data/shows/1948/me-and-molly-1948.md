@@ -201,6 +201,10 @@ people:
       role: "Staging"
       name: "Ezra Stone"
       person_id: "99419"
+    - department: "direction"
+      role: "Director"
+      name: "Ezra Stone"
+      person_id: "99419"
     - department: "design"
       role: "scenic designer"
       name: "Harry Horner"
@@ -223,6 +227,18 @@ people:
       person_id: "96060"
     - department: "design"
       role: "Lighting Design"
+      name: "Leo Kerz"
+      person_id: "66098"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Harry Horner"
+      person_id: "99427"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Rose Bogdanoff"
+      person_id: "96060"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Leo Kerz"
       person_id: "66098"
   producers:
@@ -281,6 +297,9 @@ people:
     - role: "Press Representative"
       name: "Henry Senber"
       person_id: "46372"
+    - role: "Press Representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -481,6 +500,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Ezra Stone |
 | Staging | Ezra Stone |
 | director (staging) | Ezra Stone |
 
@@ -489,8 +509,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Rose Bogdanoff |
+| Costume Designer | Rose Bogdanoff |
 | Lighting Design | Leo Kerz |
+| Lighting Designer | Leo Kerz |
 | Scenic Design | Harry Horner |
+| Scenic Designer | Harry Horner |
 | costume designer | Rose Bogdanoff |
 | lighting designer | Leo Kerz |
 | scenic designer | Harry Horner |
@@ -511,7 +534,7 @@ No guest appearances recorded.
 | Company Manager | Richard Highley |
 | General Manager | Jesse Long |
 | General Stage Manager | John E Sola |
-| Press Representative | Henry Senber, Karl N Bernstein |
+| Press Representative | Henry Senber, Karl Bernstein, Karl N Bernstein |
 | Stage Manager | Mark Forbes |
 | assistant stage manager | Henry Lascoe |
 | company manager | Richard Highley |
@@ -574,4 +597,5 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Me and Molly](https://en.wikipedia.org/wiki/Me_and_Molly) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/me-and-molly-1808): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

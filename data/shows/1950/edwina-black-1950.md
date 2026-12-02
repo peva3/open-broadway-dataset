@@ -89,6 +89,10 @@ people:
       role: "Staging"
       name: "David Alexander"
       person_id: "21487"
+    - department: "direction"
+      role: "Director"
+      name: "David Alexander"
+      person_id: "21487"
     - department: "design"
       role: "costume designer"
       name: "Elfi Von Kantzow"
@@ -103,6 +107,14 @@ people:
       person_id: "66098"
     - department: "design"
       role: "Costume Design"
+      name: "Elfi Von Kantzow"
+      person_id: "29283"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Leo Kerz"
+      person_id: "66098"
+    - department: "design"
+      role: "Costume Designer"
       name: "Elfi Von Kantzow"
       person_id: "29283"
   producers:
@@ -245,6 +257,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | David Alexander |
 | Staging | David Alexander |
 | director (staging) | David Alexander |
 
@@ -253,7 +266,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Elfi Von Kantzow |
+| Costume Designer | Elfi Von Kantzow |
 | Scenic Design | Leo Kerz |
+| Scenic Designer | Leo Kerz |
 | costume designer | Elfi Von Kantzow |
 | scenic designer | Leo Kerz |
 
@@ -327,4 +342,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/edwina-black-1889): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

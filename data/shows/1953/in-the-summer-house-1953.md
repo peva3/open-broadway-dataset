@@ -147,6 +147,10 @@ people:
       role: "Musical Conductor"
       name: "Frank Weisberg"
       person_id: "pbp-frankweisberg"
+    - department: "music"
+      role: "Composer"
+      name: "Paul Bowles"
+      person_id: "87470"
     - department: "writing"
       role: "playwright"
       name: "Jane Bowles"
@@ -185,6 +189,22 @@ people:
       person_id: "88510"
     - department: "design"
       role: "Miss Anderson\\'s hair style"
+      name: "Eugene Orosz"
+      person_id: "pbp-eugeneorosz"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Miss Anderson's hair style by"
       name: "Eugene Orosz"
       person_id: "pbp-eugeneorosz"
   producers:
@@ -357,6 +377,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Paul Bowles |
 | Musical Conductor | Frank Weisberg |
 | composer | Paul Bowles |
 
@@ -372,9 +393,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Noel Taylor |
+| Costume Designer | Noel Taylor |
 | Lighting Design | Peggy Clark |
+| Lighting Designer | Peggy Clark |
+| Miss Anderson's hair style by | Eugene Orosz |
 | Miss Anderson\'s hair style | Eugene Orosz |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | costume designer | Noel Taylor |
 | lighting designer | Peggy Clark |
 
@@ -448,3 +473,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/in-the-summer-house-playhouse-theatre-vault-0000009374): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/in-the-summer-house-2428): opening-night credits, orchestra and understudies.

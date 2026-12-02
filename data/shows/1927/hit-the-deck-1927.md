@@ -521,6 +521,22 @@ people:
       name: "Paul Lannin"
       person_id: "87772"
     - department: "music"
+      role: "Composer"
+      name: "Vincent Youmans"
+      person_id: "107487"
+    - department: "music"
+      role: "Lyricist"
+      name: "Clifford Grey"
+      person_id: "19079"
+    - department: "music"
+      role: "Lyricist"
+      name: "Leo Robin"
+      person_id: "66134"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Paul Lannin"
+      person_id: "87772"
+    - department: "music"
       role: "Orchestrator"
       name: "Stephen Jones"
       person_id: "101302"
@@ -532,6 +548,10 @@ people:
       role: "Source Material (from the play)"
       name: "Hubert Osborne"
       person_id: "47617"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Herbert Fields"
+      person_id: "46593"
     - department: "direction"
       role: "director"
       name: "Alexander Leftwich"
@@ -566,6 +586,10 @@ people:
       person_id: "pbp-wardandharveystudios"
     - department: "design"
       role: "Costume Design"
+      name: "Mark Mooring"
+      person_id: "74735"
+    - department: "design"
+      role: "Costume Designer"
       name: "Mark Mooring"
       person_id: "74735"
     - department: "design"
@@ -763,9 +787,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Vincent Youmans |
+| Lyricist | Clifford Grey, Leo Robin |
 | Musical Director | Paul Lannin |
 | Orchestration | Paul Lannin, Stephen Jones |
-| Orchestrator | Stephen Jones |
+| Orchestrator | Paul Lannin, Stephen Jones |
 | composer | Vincent Youmans |
 | lyricist | Leo Robin |
 | musical director | Paul Lannin |
@@ -783,6 +809,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Mark Mooring |
+| Costume Designer | Mark Mooring |
 | Scenic Design | Ward and Harvey Studios |
 | Scenic Designer | Ward and Harvey Studios |
 | costume designer | Mark Mooring |
@@ -845,3 +872,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hit the Deck (musical)](https://en.wikipedia.org/wiki/Hit_the_Deck_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/hit-the-deck-10292): opening-night credits, orchestra and understudies.

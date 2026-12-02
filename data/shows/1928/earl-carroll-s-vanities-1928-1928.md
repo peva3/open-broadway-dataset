@@ -516,10 +516,38 @@ people:
       role: "Musical Director"
       name: "Ray Kavanaugh"
       person_id: "91551"
+    - department: "music"
+      role: "Lyricist"
+      name: "Grace Henry"
+      person_id: "41555"
+    - department: "music"
+      role: "Composer"
+      name: "Morris Hamilton"
+      person_id: "81859"
     - department: "writing"
       role: "bookwriter"
       name: "Robert T Tarrant"
       person_id: "94870"
+    - department: "writing"
+      role: "Book Writer"
+      name: "WC Fields"
+      person_id: "108660"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Paul Gerard Smith"
+      person_id: "87633"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Joe Frisco"
+      person_id: "56321"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Robert T Tarrant"
+      person_id: "94870"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Herman Meyer"
+      person_id: "pbp-hermanmeyer"
     - department: "direction"
       role: "choreographer"
       name: "Busby Berkeley"
@@ -544,6 +572,10 @@ people:
       role: "Machinery Ballet Creation and Staging"
       name: "Marmein Sisters"
       person_id: "pbp-marmeinsisters"
+    - department: "direction"
+      role: "Director"
+      name: "Edgar J MacGregor"
+      person_id: "26915"
     - department: "design"
       role: "scenic designer"
       name: "Hugh Willoughby"
@@ -564,6 +596,18 @@ people:
       role: "Costume Design"
       name: "W.h. Matthews Jr."
       person_id: "108695"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Hugh Willoughby"
+      person_id: "47753"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Mabel E Johnston"
+      person_id: "70978"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William H Matthews"
+      person_id: "110759"
   producers:
     - role: "producer"
       name: "Earl Carroll"
@@ -742,6 +786,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Morris Hamilton |
+| Lyricist | Grace Henry |
 | Musical Director | Ray Kavanaugh |
 | composer | Morris Hamilton |
 | composer (additional music) | George Whiting |
@@ -753,7 +799,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Busby Berkeley |
-| Director | Earl Carroll |
+| Director | Earl Carroll, Edgar J MacGregor |
 | Machinery Ballet Creation and Staging | Marmein Sisters |
 | Staging | Edgar MacGregor |
 | choreographer | Busby Berkeley |
@@ -764,7 +810,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Mabel E Johnston, W.h. Matthews Jr. |
+| Costume Designer | Mabel E Johnston, William H Matthews |
 | Scenic Design | Hugh Willoughby |
+| Scenic Designer | Hugh Willoughby |
 | costume designer | William H Matthews |
 | scenic designer | Hugh Willoughby |
 
@@ -827,3 +875,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/earl-carrolls-vanities-1928-10651): opening-night credits, orchestra and understudies.

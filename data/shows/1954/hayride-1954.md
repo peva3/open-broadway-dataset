@@ -204,6 +204,18 @@ people:
       role: "Scenic Design"
       name: "Jack Derrenberger"
       person_id: "pbp-jackderrenberger"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Art Guild"
+      person_id: "pbp-artguild"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jack Woodson"
+      person_id: "50766"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jack Derrenberger"
+      person_id: "pbp-jackderrenberger"
   producers:
     - role: "producer"
       name: "Jack Stone"
@@ -355,6 +367,7 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Art Guild, Jack Derrenberger, Jack Woodson |
+| Scenic Designer | Art Guild, Jack Derrenberger, Jack Woodson |
 | scenic designer | Jack Woodson |
 
 ## Producing and Management
@@ -411,3 +424,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/hayride-2456): opening-night credits, orchestra and understudies.

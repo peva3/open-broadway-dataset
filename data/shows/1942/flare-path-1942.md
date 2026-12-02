@@ -128,6 +128,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Percy"
+      performer: "Bob White"
+      person_id: "12178"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -154,6 +161,10 @@ people:
       person_id: "91802"
     - department: "design"
       role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Raymond Sovey"
       person_id: "91802"
   producers:
@@ -265,6 +276,7 @@ No pre-Broadway engagement recorded.
 | Mrs. MillerMaudie | Helena Pickard |
 | Mrs. Oakes | Cynthia Latham |
 | Patricia Graham | Nancy Kelly |
+| Percy | Bob White |
 | Percy | Jackie Kelk |
 | Peter Kyle | Arthur Margetson |
 | Sergeant Miller | Gerald Savory |
@@ -301,6 +313,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Raymond Sovey |
+| Scenic Designer | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
@@ -362,3 +375,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Flare Path](https://en.wikipedia.org/wiki/Flare_Path) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/flare-path-1255): opening-night credits, orchestra and understudies.

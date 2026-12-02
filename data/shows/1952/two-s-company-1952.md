@@ -725,6 +725,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Singer of \"Haunted Hot Spot\", Singer of \"Roundabout\""
+      performer: "Sue Hight"
+      person_id: "101928"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -772,6 +778,30 @@ people:
       role: "Vocal Arrangements"
       name: "Milton Rosenstock"
       person_id: "80129"
+    - department: "music"
+      role: "Composer"
+      name: "Vernon Duke"
+      person_id: "106998"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ogden Nash"
+      person_id: "85683"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Milton Rosenstock"
+      person_id: "80129"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Clare Grundman"
+      person_id: "18568"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Phil Lang"
+      person_id: "89592"
     - department: "writing"
       role: "sketches"
       name: "Charles Sherman"
@@ -820,6 +850,42 @@ people:
       role: "Sketch Director"
       name: "Jules Dassin"
       person_id: "60849"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Charles Sherman"
+      person_id: "16977"
+    - department: "writing"
+      role: "Sketches written with"
+      name: "Peter DeVries"
+      person_id: "89107"
+    - department: "writing"
+      role: "Additional sketches by"
+      name: "Arnold B Horwitt"
+      person_id: "6696"
+    - department: "writing"
+      role: "Additional sketches by"
+      name: "Lee Rogow"
+      person_id: "pbp-leerogow"
+    - department: "writing"
+      role: "Additonal sketch by"
+      name: "Mort Green"
+      person_id: "pbp-mortgreen"
+    - department: "writing"
+      role: "Additonal sketch by"
+      name: "Nat Hiken"
+      person_id: "pbp-nathiken"
+    - department: "writing"
+      role: "Additional sketch by"
+      name: "George Foster"
+      person_id: "38739"
+    - department: "writing"
+      role: "Additional Sketch by"
+      name: "Billy Friedberg"
+      person_id: "ibdbp-billyfriedberg"
+    - department: "writing"
+      role: "Sketches Directed by"
+      name: "Jules Dassin"
+      person_id: "60849"
     - department: "direction"
       role: "choreographer"
       name: "Jerome Robbins"
@@ -848,6 +914,18 @@ people:
       role: "Costume Design"
       name: "Miles White"
       person_id: "79944"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Miles White"
+      person_id: "79944"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
   producers:
     - role: "associate producer"
       name: "Clifford Hayman"
@@ -1162,6 +1240,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Helen; Jezebela; Performer of "Street Scenes"; Singer/Dancer of "Roll Along, Sadie"; Singer/Dancer of "Turn Me Loose on Broadway"; Sybill; That One | May Muth | Understudy/Swing |
 | Introducer of "Opening - Theatre is a Lady"; Performer of "Street Scenes"; Peter ("Going to the Studio"); Peter ("Purple Rose"); Reggie | George S Irving | Understudy/Swing |
 | Singer of "Clear Blue Sky"; Singer of "It Just Occurred to Me" | Art Carroll | Understudy/Swing |
+| Singer of "Haunted Hot Spot", Singer of "Roundabout" | Sue Hight | Understudy/Swing |
 | Singer of "Roundabout"; Singer of "Haunted Hot Spot" | Susan Hight | Understudy/Swing |
 
 ## Cast Replacements
@@ -1180,11 +1259,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Vernon Duke |
 | Conductor | Milton Rosenstock |
+| Lyricist | Ogden Nash |
 | Music Orchestrator | Clare Grundman, Don Walker |
 | Musical Supervisor | Milton Rosenstock |
-| Orchestrator | Philip J Lang |
+| Orchestrator | Clare Grundman, Don Walker, Phil Lang, Philip J Lang |
 | Vocal Arrangements | Milton Rosenstock |
+| Vocal arrangements by | Milton Rosenstock |
 | composer | Genevieve Pitot |
 | composer (additional) | Sheldon Harnick |
 | conductor | Milton Rosenstock |
@@ -1205,8 +1287,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Miles White |
+| Costume Designer | Miles White |
 | Lighting Design | Ralph Alswang |
+| Lighting Designer | Ralph Alswang |
 | Scenic Design | Ralph Alswang |
+| Scenic Designer | Ralph Alswang |
 
 ## Producing and Management
 
@@ -1302,6 +1387,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Two's Company (musical)](https://en.wikipedia.org/wiki/Two%27s_Company_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/twos-company-2203): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

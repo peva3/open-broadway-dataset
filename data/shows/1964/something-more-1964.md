@@ -406,6 +406,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Suzy Deems"
+      performer: "Katey O'Brady"
+      person_id: "62147"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -445,12 +451,40 @@ people:
       role: "Vocal Arrangements"
       name: "Buster Davis"
       person_id: "13598"
+    - department: "music"
+      role: "Composer"
+      name: "Sammy Fain"
+      person_id: "98276"
+    - department: "music"
+      role: "Lyricist"
+      name: "Marilyn Bergman"
+      person_id: "pbp-marilynbergman"
+    - department: "music"
+      role: "Lyricist"
+      name: "Alan Bergman"
+      person_id: "1763"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Ralph Burns"
+      person_id: "91023"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Buster Davis"
+      person_id: "13598"
+    - department: "music"
+      role: "Dance Orchestrations by"
+      name: "Robert Prince"
+      person_id: "94682"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Gerald Green"
       person_id: "39883"
     - department: "writing"
       role: "bookwriter"
+      name: "Nate Monaster"
+      person_id: "83891"
+    - department: "writing"
+      role: "Book Writer"
       name: "Nate Monaster"
       person_id: "83891"
     - department: "direction"
@@ -469,6 +503,10 @@ people:
       role: "Choreographer"
       name: "Robert Herget"
       person_id: "pbp-robertherget"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Bob Herget"
+      person_id: "12026"
     - department: "design"
       role: "costume designer"
       name: "Alvin Colt"
@@ -489,6 +527,18 @@ people:
       role: "Costume Design"
       name: "Alvin Colt"
       person_id: "4089"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Robert Randolph"
+      person_id: "94704"
   producers:
     - role: "Producer"
       name: "Lester Osterman Jr."
@@ -667,6 +717,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Mrs. Ferenzi | Bobbi Lange | Understudy/Swing |
 | Mrs. Veloz | Connie Sanchez | Understudy/Swing |
 | Suzy Deems | Kate O'Brady | Understudy/Swing |
+| Suzy Deems | Katey O'Brady | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -680,10 +731,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Sammy Fain |
 | Dance Orchestrations | Robert Prince |
+| Dance Orchestrations by | Robert Prince |
+| Lyricist | Alan Bergman, Marilyn Bergman |
 | Music Orchestrator | Ralph Burns |
 | Musical Director | Oscar Kosarin |
+| Orchestrator | Ralph Burns |
 | Vocal Arrangements | Buster Davis |
+| Vocal arrangements by | Buster Davis |
 | dance music arranger | Robert Prince |
 | lyricist | Alan Bergman |
 | musical director | Oscar Kosarin |
@@ -694,7 +750,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Choreographer | Robert Herget |
+| Choreographer | Bob Herget, Robert Herget |
 | Director | Jule Styne |
 | choreographer | Bob Herget |
 | director | Jule Styne |
@@ -704,8 +760,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Alvin Colt |
+| Costume Designer | Alvin Colt |
 | Lighting Design | Robert Randolph |
+| Lighting Designer | Robert Randolph |
 | Scenic Design | Robert Randolph |
+| Scenic Designer | Robert Randolph |
 | costume designer | Alvin Colt |
 | lighting designer | Robert Randolph |
 
@@ -771,3 +830,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Something More!](https://en.wikipedia.org/wiki/Something_More%21) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/something-more-2831): opening-night credits, orchestra and understudies.

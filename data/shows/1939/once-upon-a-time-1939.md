@@ -157,6 +157,14 @@ people:
       role: "Lighting Design"
       name: "Bolton Wilder"
       person_id: "12370"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Cirker  Robbins"
+      person_id: "18277"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Bolton Wilder"
+      person_id: "12370"
   producers:
     - role: "producer"
       name: "Hal A Salzman"
@@ -294,7 +302,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Bolton Wilder |
+| Lighting Designer | Bolton Wilder |
 | Scenic Design | Cirker &amp; Robbins |
+| Scenic Designer | Cirker  Robbins |
 | lighting designer | Bolton Wilder |
 | scenic designer | Cirker  Robbins |
 
@@ -350,3 +360,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/once-upon-a-time-13217): opening-night credits, orchestra and understudies.

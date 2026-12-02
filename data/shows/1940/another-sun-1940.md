@@ -131,6 +131,10 @@ people:
       role: "Staging"
       name: "Fritz Kortner"
       person_id: "37201"
+    - department: "direction"
+      role: "Director"
+      name: "Fritz Kortner"
+      person_id: "37201"
     - department: "design"
       role: "scenic designer"
       name: "Ben Edwards"
@@ -145,6 +149,14 @@ people:
       person_id: "9169"
     - department: "design"
       role: "Costume Design"
+      name: "Paul Du+Pont"
+      person_id: "87569"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Designer"
       name: "Paul Du+Pont"
       person_id: "87569"
   producers:
@@ -274,6 +286,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Fritz Kortner |
 | Staging | Fritz Kortner |
 | director (staging) | Fritz Kortner |
 
@@ -282,7 +295,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Paul Du+Pont |
+| Costume Designer | Paul Du+Pont |
 | Scenic Design | Ben Edwards |
+| Scenic Designer | Ben Edwards |
 | costume designer | Paul Du+Pont |
 | scenic designer | Ben Edwards |
 
@@ -338,3 +353,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/another-sun-13234): opening-night credits, orchestra and understudies.

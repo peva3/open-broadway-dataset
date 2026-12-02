@@ -425,12 +425,20 @@ people:
       role: "Staging"
       name: "Bretaigne Windust"
       person_id: "12773"
+    - department: "direction"
+      role: "Director"
+      name: "Bretaigne Windust"
+      person_id: "12773"
     - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
     - department: "design"
       role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Raymond Sovey"
       person_id: "91802"
   producers:
@@ -481,6 +489,12 @@ people:
       name: "Harry Forwood"
       person_id: "43970"
     - role: "Press"
+      name: "John L Toohey"
+      person_id: "57932"
+    - role: "Press Representative"
+      name: "Harry Forwood"
+      person_id: "43970"
+    - role: "Press Representative"
       name: "John L Toohey"
       person_id: "57932"
   orchestra: []
@@ -643,6 +657,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Bretaigne Windust |
 | Staging | Bretaigne Windust |
 | director (staging) | Bretaigne Windust |
 
@@ -651,6 +666,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Raymond Sovey |
+| Scenic Designer | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
@@ -669,6 +685,7 @@ No music credits recorded.
 | General Manager | Walter Fried |
 | General Stage Manager | Walter Wagner |
 | Press | Harry Forwood, John L Toohey |
+| Press Representative | Harry Forwood, John L Toohey |
 | assistant stage manager | Edward Downes |
 | company manager | Leo Rose |
 | general manager | Walter Fried |
@@ -719,3 +736,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/strip-for-action-1223): opening-night credits, orchestra and understudies.

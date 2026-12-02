@@ -75,6 +75,12 @@ people:
     - role: "Press Representative"
       name: "Arthur Solomon"
       person_id: "7311"
+    - role: "Production Stage Manager"
+      name: "Paul A Foley"
+      person_id: "87405"
+    - role: "Press Representative"
+      name: "Artie Solomon"
+      person_id: "7427"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -207,8 +213,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Arthur Solomon |
-| Production Stage Manager | Paul Foley |
+| Press Representative | Arthur Solomon, Artie Solomon |
+| Production Stage Manager | Paul A Foley, Paul Foley |
 | press representative | Artie Solomon |
 | production stage manager | Paul A Foley |
 
@@ -255,3 +261,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [By George](https://en.wikipedia.org/wiki/By_George) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/by-george-2957): opening-night credits, orchestra and understudies.

@@ -555,6 +555,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Slave Mother"
+      performer: "Grant Mitchell"
+      person_id: "41816"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -587,12 +594,24 @@ people:
       role: "Choreography"
       name: "Georgie Graham"
       person_id: "39791"
+    - department: "direction"
+      role: "Director"
+      name: "Vincent Sherman"
+      person_id: "107470"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Georgie Graham"
+      person_id: "39791"
     - department: "design"
       role: "scenic designer"
       name: "Howard Bay"
       person_id: "47356"
     - department: "design"
       role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Howard Bay"
       person_id: "47356"
   producers:
@@ -760,6 +779,7 @@ No pre-Broadway engagement recorded.
 | Salmon Brown | George Ward |
 | Shields Green | George Whittington |
 | Slave Mother | Gant Mitchell |
+| Slave Mother | Grant Mitchell |
 | Slave Woman | Ringgold Watts |
 | Watson Brown | Anthony Heathe |
 | William Lloyd Garrison; Ensemble in Prologues and Epilogue | Lewis Paul |
@@ -786,7 +806,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Georgie Graham |
 | Choreography | Georgie Graham |
+| Director | Vincent Sherman |
 | Staging | Vincent Sherman |
 | choreographer | Georgie Graham |
 | director (staging) | Vincent Sherman |
@@ -796,6 +818,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 | scenic designer | Howard Bay |
 
 ## Producing and Management
@@ -850,3 +873,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/battle-hymn-12083): opening-night credits, orchestra and understudies.

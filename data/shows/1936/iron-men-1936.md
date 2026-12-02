@@ -253,8 +253,16 @@ people:
       role: "Staging"
       name: "Norman Bel Geddes"
       person_id: "85359"
+    - department: "direction"
+      role: "Director"
+      name: "Norman Bel Geddes"
+      person_id: "85359"
     - department: "design"
       role: "Scenic Design"
+      name: "Norman Bel Geddes"
+      person_id: "85359"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Norman Bel Geddes"
       person_id: "85359"
   producers:
@@ -412,6 +420,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Norman Bel Geddes |
 | Staging | Norman Bel Geddes |
 | director (staging) | Norman Bel Geddes |
 
@@ -420,6 +429,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Norman Bel Geddes |
+| Scenic Designer | Norman Bel Geddes |
 
 ## Producing and Management
 
@@ -473,3 +483,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Iron Men](https://en.wikipedia.org/wiki/Iron_Men) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/iron-men-11212): opening-night credits, orchestra and understudies.

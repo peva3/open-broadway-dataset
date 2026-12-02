@@ -900,7 +900,7 @@ awards:
     result: "won"
     recipient: "John Driver"
     recipient_type: "person"
-    person_id: "57315"
+    person_id: "57314"
     productions:
       - "Over Here!"
     production_ids:

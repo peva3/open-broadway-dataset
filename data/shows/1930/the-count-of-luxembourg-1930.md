@@ -180,12 +180,24 @@ people:
       role: "Book Adaptation"
       name: "Glen MacDonough"
       person_id: "40928"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Robert Bodansky"
+      person_id: "93782"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Dr. A. M. Willner"
+      person_id: "pbp-dramwillner"
     - department: "direction"
       role: "director (staging)"
       name: "Milton Aborn"
       person_id: "80047"
     - department: "direction"
       role: "Staging"
+      name: "Milton Aborn"
+      person_id: "80047"
+    - department: "direction"
+      role: "Director"
       name: "Milton Aborn"
       person_id: "80047"
   producers:
@@ -325,6 +337,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Milton Aborn |
 | Staging | Milton Aborn |
 | director (staging) | Milton Aborn |
 
@@ -387,3 +400,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-count-of-luxembourg-11055): opening-night credits, orchestra and understudies.

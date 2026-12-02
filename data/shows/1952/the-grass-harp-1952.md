@@ -176,6 +176,10 @@ people:
       role: "Incidental Music"
       name: "Virgil Thomson"
       person_id: "107771"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Virgil Thomson"
+      person_id: "107771"
     - department: "writing"
       role: "playwright"
       name: "Truman Capote"
@@ -196,6 +200,10 @@ people:
       role: "Director"
       name: "Robert Lewis"
       person_id: "94419"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Andrew Lyndon"
+      person_id: "4752"
     - department: "design"
       role: "costume designer"
       name: "Cecil Beaton"
@@ -206,6 +214,14 @@ people:
       person_id: "15567"
     - department: "design"
       role: "Costume Design"
+      name: "Cecil Beaton"
+      person_id: "15567"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Cecil Beaton"
+      person_id: "15567"
+    - department: "design"
+      role: "Costume Designer"
       name: "Cecil Beaton"
       person_id: "15567"
   producers:
@@ -221,6 +237,12 @@ people:
     - role: "Producer"
       name: "Arnold Saint Subber"
       person_id: "6740"
+    - role: "Producer"
+      name: "Saint Subber"
+      person_id: "ibdbp-saintsubber"
+    - role: "Assistant to the Producer"
+      name: "Ellen Newald"
+      person_id: "29984"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -255,6 +277,9 @@ people:
     - role: "Press Associate"
       name: "Madelin Blitzstein"
       person_id: "71285"
+    - role: "Production Stage Manager"
+      name: "BD Kranz"
+      person_id: "7987"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -386,6 +411,7 @@ No guest appearances recorded.
 | --- | --- |
 | Conductor | Claude Monteux |
 | Incidental Music | Virgil Thomson |
+| Incidental music by | Virgil Thomson |
 | composer (incidental music) | Virgil Thomson |
 | conductor | Claude Monteux |
 
@@ -393,6 +419,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Andrew Lyndon |
 | Director | Robert Lewis |
 | assistant to the director | Andrew Lyndon |
 | director | Robert Lewis |
@@ -402,14 +429,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Cecil Beaton |
+| Costume Designer | Cecil Beaton |
 | Scenic Design | Cecil Beaton |
+| Scenic Designer | Cecil Beaton |
 | costume designer | Cecil Beaton |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Arnold Saint Subber |
+| Assistant to the Producer | Ellen Newald |
+| Producer | Arnold Saint Subber, Saint Subber |
 | assistant to the producer | Ellen Newald |
 | producer | Subber |
 | producer (in association with) | Rita Allen |
@@ -422,7 +452,7 @@ No guest appearances recorded.
 | General Manager | Warren P. Munsell, Jr. |
 | Press Associate | Madelin Blitzstein |
 | Press Representative | Dorothy Ross, George Ross |
-| Production Stage Manager | Ben Kranz |
+| Production Stage Manager | BD Kranz, Ben Kranz |
 | assistant stage manager | Jules Racine |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press associate | Madelin Blitzstein |
@@ -477,3 +507,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Grass Harp (play)](https://en.wikipedia.org/wiki/The_Grass_Harp_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-grass-harp-2057): opening-night credits, orchestra and understudies.

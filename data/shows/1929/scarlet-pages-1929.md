@@ -229,6 +229,10 @@ people:
       role: "Staging"
       name: "Ira Hards"
       person_id: "48355"
+    - department: "direction"
+      role: "Director"
+      name: "Ira Hards"
+      person_id: "48355"
   producers:
     - role: "producer"
       name: "A H Woods"
@@ -377,6 +381,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Ira Hards |
 | Staging | Ira Hards |
 | director (staging) | Ira Hards |
 
@@ -438,3 +443,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Scarlet Pages](https://en.wikipedia.org/wiki/Scarlet_Pages) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/scarlet-pages-9420): opening-night credits, orchestra and understudies.

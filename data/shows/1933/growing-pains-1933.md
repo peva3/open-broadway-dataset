@@ -267,12 +267,20 @@ people:
       role: "Staging"
       name: "Arthur Lubin"
       person_id: "7154"
+    - department: "direction"
+      role: "Director"
+      name: "Arthur Lubin"
+      person_id: "7154"
     - department: "design"
       role: "scenic designer"
       name: "Herbert Moore"
       person_id: "46677"
     - department: "design"
       role: "Scenic Design"
+      name: "Herbert Moore"
+      person_id: "46677"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Herbert Moore"
       person_id: "46677"
   producers:
@@ -419,6 +427,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arthur Lubin |
 | Staging | Arthur Lubin |
 | director (staging) | Arthur Lubin |
 
@@ -427,6 +436,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Herbert Moore |
+| Scenic Designer | Herbert Moore |
 | scenic designer | Herbert Moore |
 
 ## Producing and Management
@@ -480,3 +490,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/growing-pains-11796): opening-night credits, orchestra and understudies.

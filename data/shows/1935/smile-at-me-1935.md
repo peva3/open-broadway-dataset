@@ -188,6 +188,34 @@ people:
       role: "Orchestration"
       name: "Paul Hill"
       person_id: "pbp-paulhill"
+    - department: "music"
+      role: "Lyricist"
+      name: "Edward J Lambert"
+      person_id: "28002"
+    - department: "music"
+      role: "Composer"
+      name: "Gerald Dolin"
+      person_id: "pbp-geralddolin"
+    - department: "music"
+      role: "Composer"
+      name: "Edward J Lambert"
+      person_id: "28002"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Gerald Dolin"
+      person_id: "pbp-geralddolin"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Joe Jordan"
+      person_id: "56356"
+    - department: "music"
+      role: "Orchestrator"
+      name: "LeRoy Harris"
+      person_id: "pbp-leroyharris"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Paul Hill"
+      person_id: "pbp-paulhill"
     - department: "writing"
       role: "bookwriter"
       name: "Jack Osterman"
@@ -198,6 +226,10 @@ people:
       person_id: "50548"
     - department: "writing"
       role: "Sketches"
+      name: "Edward J Lambert"
+      person_id: "28002"
+    - department: "writing"
+      role: "Sketches by"
       name: "Edward J Lambert"
       person_id: "28002"
     - department: "direction"
@@ -216,6 +248,14 @@ people:
       role: "Choreography"
       name: "Paul Florenz"
       person_id: "87603"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Paul Florenz"
+      person_id: "87603"
+    - department: "direction"
+      role: "Director"
+      name: "Frank Merlin"
+      person_id: "35770"
     - department: "design"
       role: "costume designer"
       name: "Dorothy Van Winkle"
@@ -230,6 +270,14 @@ people:
       person_id: "61923"
     - department: "design"
       role: "Costume Design"
+      name: "Dorothy Van Winkle"
+      person_id: "25453"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Karl Amend"
+      person_id: "61876"
+    - department: "design"
+      role: "Costume Designer"
       name: "Dorothy Van Winkle"
       person_id: "25453"
   producers:
@@ -362,8 +410,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Edward J Lambert, Gerald Dolin |
+| Lyricist | Edward J Lambert |
 | Musical Director | Gerald Dolin |
 | Orchestration | Gerald Dolin, Joe Jordan, LeRoy Harris, Paul Hill |
+| Orchestrator | Gerald Dolin, Joe Jordan, LeRoy Harris, Paul Hill |
 | composer | Grace Lambert |
 | orchestrator | Joe Jordan |
 
@@ -371,7 +422,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Paul Florenz |
 | Choreography | Paul Florenz |
+| Director | Frank Merlin |
 | Staging | Frank Merlin |
 | choreographer | Paul Florenz |
 | director (staging) | Frank Merlin |
@@ -381,7 +434,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Dorothy Van Winkle |
+| Costume Designer | Dorothy Van Winkle |
 | Scenic Design | Karl O Amend |
+| Scenic Designer | Karl Amend |
 | costume designer | Dorothy Van Winkle |
 | scenic designer | Karl Amend |
 
@@ -443,3 +498,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/smile-at-me-11977): opening-night credits, orchestra and understudies.

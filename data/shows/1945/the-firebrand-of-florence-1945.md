@@ -283,10 +283,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Gelfomino"
+      performer: "Kenneth LeRoy"
+      person_id: "63387"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Swing"
       performer: "Lys Symonette"
       person_id: "pbp-lyssymonette"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Lys Bert"
+      person_id: "70534"
       covers: null
       start: null
       end: null
@@ -309,6 +322,26 @@ people:
       role: "Music Orchestrator"
       name: "Kurt Weill"
       person_id: "64241"
+    - department: "music"
+      role: "Composer"
+      name: "Kurt Weill"
+      person_id: "64241"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ira Gershwin"
+      person_id: "48353"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Kurt Weill"
+      person_id: "64241"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Edwin Justus Mayer"
+      person_id: "28518"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Ira Gershwin"
+      person_id: "48353"
     - department: "direction"
       role: "choreographer"
       name: "Catherine Littlefield"
@@ -329,6 +362,10 @@ people:
       role: "Choreographer"
       name: "Catherine Littlefield"
       person_id: "15412"
+    - department: "direction"
+      role: "Director"
+      name: "John Murray Anderson"
+      person_id: "58216"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
@@ -349,6 +386,14 @@ people:
       role: "Costume Design"
       name: "Raoul Pène+Du+Bois"
       person_id: "91409"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer"
       name: "Max Gordon"
@@ -356,7 +401,19 @@ people:
     - role: "Producer"
       name: "Max Gordon"
       person_id: "77337"
-  crew: []
+  crew:
+    - role: "General Manager"
+      name: "Ben A Boyar"
+      person_id: "9125"
+    - role: "Company Manager"
+      name: "Rube Bernstein"
+      person_id: "96694"
+    - role: "Stage Manager"
+      name: "William McFadden"
+      person_id: "111148"
+    - role: "Press Representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -397,7 +454,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -465,6 +521,7 @@ No pre-Broadway engagement recorded.
 | Fiorinetta | Mary Alice Bingham |
 | Gelfomino | Ken Leroy |
 | Gelfomino | Kenneth Le Roy |
+| Gelfomino | Kenneth LeRoy |
 | Hangman | Randolph Symonette |
 | Harlequin | Jean Guelis |
 | Maffio | Boyd Heathen |
@@ -492,6 +549,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Swing | Lys Symonette | Understudy/Swing |
+| Understudy/Swing | Lys Bert | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -505,8 +563,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Kurt Weill |
+| Lyricist | Ira Gershwin |
 | Music Orchestrator | Kurt Weill |
 | Musical Director | Maurice Abravanel |
+| Orchestrator | Kurt Weill |
 | musical director | Maurice Abravanel |
 | orchestrator | Kurt Weill |
 
@@ -515,6 +576,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Catherine Littlefield |
+| Director | John Murray Anderson |
 | Staging | John Murray Anderson |
 | choreographer | Catherine Littlefield |
 | director (book direction) | John Haggott |
@@ -526,7 +588,9 @@ No guest appearances recorded.
 | --- | --- |
 | Costume Design | Raoul Pène+Du+Bois |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | Raoul Pène+Du+Bois |
 | scenic designer | Jo Mielziner |
 
@@ -539,7 +603,12 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | Rube Bernstein |
+| General Manager | Ben A Boyar |
+| Press Representative | Nat Dorfman |
+| Stage Manager | William McFadden |
 
 ## Orchestra
 
@@ -581,7 +650,6 @@ The people of Florence gather in a carnival atmosphere once again ("Hear Ye!"). 
 
 - No preview start recorded; the preview count is also unknown.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
@@ -593,3 +661,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Firebrand of Florence](https://en.wikipedia.org/wiki/The_Firebrand_of_Florence) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-firebrand-of-florence-1687): opening-night credits, orchestra and understudies.

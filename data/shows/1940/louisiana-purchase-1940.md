@@ -617,10 +617,22 @@ people:
       role: "Additional Orchestrations"
       name: "N. Lang Van Cleve"
       person_id: "pbp-nlangvancleve"
+    - department: "music"
+      role: "Composer"
+      name: "Irving Berlin"
+      person_id: "48723"
+    - department: "music"
+      role: "Lyricist"
+      name: "Irving Berlin"
+      person_id: "48723"
     - department: "writing"
       role: "source material (based on story)"
       name: "B G DeSylva"
       person_id: "7917"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Morrie Ryskind"
+      person_id: "81837"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Carl Randall"
@@ -645,6 +657,10 @@ people:
       role: "General Stage Director"
       name: "Sam Ledner"
       person_id: "98134"
+    - department: "direction"
+      role: "Director"
+      name: "Edgar MacGregor"
+      person_id: "26928"
     - department: "design"
       role: "costume designer"
       name: "\"ii\" Tom Lee"
@@ -657,6 +673,14 @@ people:
       role: "Costume Design"
       name: "Tom Lee"
       person_id: "105480"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tom Lee"
+      person_id: "105480"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Tom Lee"
+      person_id: "105480"
   producers:
     - role: "producer"
       name: "B G DeSylva"
@@ -664,6 +688,9 @@ people:
     - role: "Producer"
       name: "Buddy DeSylva"
       person_id: "13416"
+    - role: "Producer"
+      name: "BG DeSylva"
+      person_id: "7993"
   crew:
     - role: "company manager"
       name: "Charles Harris"
@@ -689,6 +716,9 @@ people:
     - role: "General Press Representative"
       name: "Nat N Dorfman"
       person_id: "83740"
+    - role: "General Press Representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -889,6 +919,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestrations | N. Lang Van Cleve |
+| Composer | Irving Berlin |
+| Lyricist | Irving Berlin |
 | Musical Director | Robert Emmett Dolan |
 | Orchestrator | N. Lang Van Cleve |
 | composer | Irving Berlin |
@@ -897,6 +929,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Edgar MacGregor |
 | General Stage Director | Sam Ledner |
 | Musical Staging | Carl Randall |
 | Staging | Edgar MacGregor |
@@ -909,14 +942,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Tom Lee |
+| Costume Designer | Tom Lee |
 | Scenic Design | Tom Lee |
+| Scenic Designer | Tom Lee |
 | costume designer | "ii" Tom Lee |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Buddy DeSylva |
+| Producer | BG DeSylva, Buddy DeSylva |
 | producer | B G DeSylva |
 
 ## Stage Crew
@@ -925,7 +960,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Stage Manager | Ned Coupland |
 | Company Manager | Charles Harris |
-| General Press Representative | Nat N Dorfman |
+| General Press Representative | Nat Dorfman, Nat N Dorfman |
 | Stage Manager | Paul Porter |
 | assistant stage manager | Ned Coupland |
 | company manager | Charles Harris |
@@ -983,3 +1018,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Louisiana Purchase (musical)](https://en.wikipedia.org/wiki/Louisiana_Purchase_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/louisiana-purchase-13260): opening-night credits, orchestra and understudies.

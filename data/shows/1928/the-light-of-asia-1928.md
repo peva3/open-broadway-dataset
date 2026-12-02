@@ -415,6 +415,10 @@ people:
       role: "Choreographer"
       name: "Ruth St Denis"
       person_id: "97426"
+    - department: "direction"
+      role: "Director"
+      name: "Walter Hampden"
+      person_id: "109095"
   producers:
     - role: "Producer"
       name: "Walter Hampden"
@@ -580,6 +584,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Ruth St Denis |
+| Director | Walter Hampden |
 | Staging | Walter Hampden |
 | choreographer | Ruth St Denis |
 | director (staging) | Walter Hampden |
@@ -639,3 +644,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-light-of-asia-10741): opening-night credits, orchestra and understudies.

@@ -115,12 +115,20 @@ people:
       role: "Writer"
       name: "Daniel Jarrett"
       person_id: "20956"
+    - department: "writing"
+      role: "Writer"
+      name: "Dan Jarrett"
+      person_id: "20672"
     - department: "direction"
       role: "director (staging)"
       name: "John Golden"
       person_id: "57569"
     - department: "direction"
       role: "Staging"
+      name: "John Golden"
+      person_id: "57569"
+    - department: "direction"
+      role: "Director"
       name: "John Golden"
       person_id: "57569"
   producers:
@@ -247,6 +255,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Golden |
 | Staging | John Golden |
 | director (staging) | John Golden |
 
@@ -305,3 +314,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/salt-water-10990): opening-night credits, orchestra and understudies.

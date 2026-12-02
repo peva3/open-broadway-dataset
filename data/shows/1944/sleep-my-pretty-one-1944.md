@@ -116,12 +116,20 @@ people:
       role: "Writer"
       name: "Oliver H. P. Garrett"
       person_id: "pbp-oliverhpgarrett"
+    - department: "direction"
+      role: "Stage Director"
+      name: "Harry Howell"
+      person_id: "44065"
     - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
     - department: "design"
       role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Raymond Sovey"
       person_id: "91802"
   producers:
@@ -134,7 +142,16 @@ people:
     - role: "Producer"
       name: "Richard W Krakauer"
       person_id: "93230"
-  crew: []
+    - role: "Producer"
+      name: "Richard W. Krakeur"
+      person_id: "ibdbp-richardwkrakeur"
+  crew:
+    - role: "General Manager"
+      name: "Ralph Kravette"
+      person_id: "91102"
+    - role: "General Press Representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -178,7 +195,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -251,26 +267,32 @@ No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Stage Director | Harry Howell |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
 | Scenic Design | Raymond Sovey |
+| Scenic Designer | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Richard W Krakauer |
+| Producer | Richard W Krakauer, Richard W. Krakeur |
 | producer | Richard W Krakauer |
 | producer (in association with) | "ii" Roger Clark |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| General Manager | Ralph Kravette |
+| General Press Representative | Karl N Bernstein |
 
 ## Orchestra
 
@@ -303,7 +325,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -315,3 +336,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/sleep-my-pretty-one-1594): opening-night credits, orchestra and understudies.

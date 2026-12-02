@@ -289,6 +289,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ned Bennett"
+      performer: "Earl Jones"
+      person_id: "ibdbp-earljones"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -317,6 +324,10 @@ people:
       role: "Staging"
       name: "Martin Ritt"
       person_id: "89529"
+    - department: "direction"
+      role: "Director"
+      name: "Martin Ritt"
+      person_id: "89529"
     - department: "design"
       role: "costume designer"
       name: "Ernest Schrapps"
@@ -331,6 +342,14 @@ people:
       person_id: "90994"
     - department: "design"
       role: "Costume Design"
+      name: "Ernest Schrapps"
+      person_id: "31577"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Designer"
       name: "Ernest Schrapps"
       person_id: "31577"
   producers:
@@ -472,6 +491,7 @@ No pre-Broadway engagement recorded.
 | Monday Gell | Charles McRae |
 | Morris Brown | Frank Wilson |
 | Ned Bennett | Robert Earl Jones |
+| Ned Bennett | Earl Jones |
 | Patrolman | Tyler Carpenter |
 | Perault Prioleau | John Bouie |
 | Peter Poyas | Earl Sydnor |
@@ -511,6 +531,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Martin Ritt |
 | Staging | Martin Ritt |
 | director (staging) | Martin Ritt |
 
@@ -519,7 +540,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ernest Schrapps |
+| Costume Designer | Ernest Schrapps |
 | Scenic Design | Ralph Alswang |
+| Scenic Designer | Ralph Alswang |
 | costume designer | Ernest Schrapps |
 | scenic designer | Ralph Alswang |
 
@@ -589,4 +612,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/set-my-people-free-2034): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

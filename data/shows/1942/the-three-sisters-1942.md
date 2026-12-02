@@ -186,6 +186,10 @@ people:
       role: "Staging"
       name: "Guthrie McClintic"
       person_id: "42299"
+    - department: "direction"
+      role: "Director"
+      name: "Guthrie McClintic"
+      person_id: "42299"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -196,6 +200,14 @@ people:
       person_id: "pbp-motley"
     - department: "design"
       role: "Costume Design"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Costume Designer"
       name: "Motley"
       person_id: "pbp-motley"
   producers:
@@ -236,6 +248,9 @@ people:
     - role: "Press Representative"
       name: "Walter Alford"
       person_id: "108912"
+    - role: "Company Manager"
+      name: "William Tisdale"
+      person_id: "111605"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -368,6 +383,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Guthrie McClintic |
 | Staging | Guthrie McClintic |
 | director (staging) | Guthrie McClintic |
 
@@ -376,7 +392,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Motley |
+| Costume Designer | Motley |
 | Scenic Design | Motley |
+| Scenic Designer | Motley |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
@@ -391,7 +409,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Peter Boyne |
-| Company Manager | William G Tisdale |
+| Company Manager | William G Tisdale, William Tisdale |
 | General Manager | Gertrude Macy |
 | Press Representative | Walter Alford |
 | Stage Manager | Edward P Dimond |
@@ -447,3 +465,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/the-three-sisters-ethel-barrymore-theatre-vault-0000004416): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-three-sisters-1253): opening-night credits, orchestra and understudies.

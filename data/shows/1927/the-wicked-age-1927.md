@@ -288,6 +288,10 @@ people:
       role: "Staging"
       name: "Edward Elsner"
       person_id: "27846"
+    - department: "direction"
+      role: "Director"
+      name: "Edward Elsner"
+      person_id: "27846"
   producers:
     - role: "producer"
       name: "Anton Scibilia"
@@ -438,6 +442,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Edward Elsner |
 | Staging | Edward Elsner |
 | director (staging) | Edward Elsner |
 
@@ -497,3 +502,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-wicked-age-10481): opening-night credits, orchestra and understudies.

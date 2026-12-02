@@ -120,6 +120,10 @@ people:
       role: "Staging"
       name: "Albert Marre"
       person_id: "2158"
+    - department: "direction"
+      role: "Director"
+      name: "Albert Marre"
+      person_id: "2158"
     - department: "design"
       role: "costume designer"
       name: "Cecil Beaton"
@@ -138,6 +142,18 @@ people:
       person_id: "15567"
     - department: "design"
       role: "Lighting Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Cecil Beaton"
+      person_id: "15567"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Cecil Beaton"
+      person_id: "15567"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Raymond Sovey"
       person_id: "91802"
   producers:
@@ -397,6 +413,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Albert Marre |
 | Staging | Albert Marre |
 | director (staging) | Albert Marre |
 
@@ -405,8 +422,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Cecil Beaton |
+| Costume Designer | Cecil Beaton |
 | Lighting Design | Raymond Sovey |
+| Lighting Designer | Raymond Sovey |
 | Scenic Design | Cecil Beaton |
+| Scenic Designer | Cecil Beaton |
 | costume designer | Cecil Beaton |
 | lighting designer | Raymond Sovey |
 
@@ -483,5 +503,6 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Chalk Garden (play)](https://en.wikipedia.org/wiki/The_Chalk_Garden_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-chalk-garden-2546): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

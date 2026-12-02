@@ -478,6 +478,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mr. Richards Albert's Valet"
+      performer: "Albert Froom"
+      person_id: "2081"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -492,6 +499,14 @@ people:
       person_id: "2634"
     - department: "music"
       role: "Incidental Music Arrangements"
+      name: "Walter Leigh"
+      person_id: "pbp-walterleigh"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Alexander Haas"
+      person_id: "2634"
+    - department: "music"
+      role: "Incidental music arranged by"
       name: "Walter Leigh"
       person_id: "pbp-walterleigh"
     - department: "writing"
@@ -518,6 +533,10 @@ people:
       role: "General Stage Director"
       name: "Lewis Allen"
       person_id: "66985"
+    - department: "direction"
+      role: "Director"
+      name: "Gilbert Miller"
+      person_id: "40491"
     - department: "design"
       role: "Scenic Design"
       name: "Rex Whistler"
@@ -719,6 +738,7 @@ No pre-Broadway engagement recorded.
 | Mr. Anson | Oswald Marshall |
 | Mr. Oakley | James Bedford |
 | Mr. Richards | Albert Froome |
+| Mr. Richards Albert's Valet | Albert Froom |
 | Prince Albert | Vincent Price |
 | Prince Ernest | George Macready |
 | Queen's Attendant | Hitous Gray |
@@ -778,12 +798,15 @@ No guest appearances recorded.
 | --- | --- |
 | Conductor | Alexander Haas |
 | Incidental Music Arrangements | Walter Leigh |
+| Incidental music arranged by | Walter Leigh |
 | Orchestration | Alexander Haas |
+| Orchestrator | Alexander Haas |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Gilbert Miller |
 | General Stage Director | Lewis Allen |
 | Staging | Gilbert Miller |
 | director (staging) | Gilbert Miller |
@@ -859,3 +882,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Victoria Regina (play)](https://en.wikipedia.org/wiki/Victoria_Regina_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/victoria-regina-12049): opening-night credits, orchestra and understudies.

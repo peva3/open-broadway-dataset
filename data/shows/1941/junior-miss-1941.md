@@ -233,6 +233,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Western Union Boy"
+      performer: "James Elliott"
+      person_id: "51475"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -249,6 +256,10 @@ people:
       role: "Writer"
       name: "Joseph A Fields"
       person_id: "59363"
+    - department: "writing"
+      role: "Writer"
+      name: "Joseph Fields"
+      person_id: "59590"
     - department: "direction"
       role: "director (staging)"
       name: "Moss Hart"
@@ -257,12 +268,20 @@ people:
       role: "Staging"
       name: "Moss Hart"
       person_id: "81986"
+    - department: "direction"
+      role: "Director"
+      name: "Moss Hart"
+      person_id: "81986"
     - department: "design"
       role: "scenic designer"
       name: "Frederick Fox"
       person_id: "36919"
     - department: "design"
       role: "Scenic Design"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Frederick Fox"
       person_id: "36919"
   producers:
@@ -429,6 +448,7 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Robert Woodburn |
 | Unnamed role | Burton Boyar |
 | Western Union Boy | James Elliot |
+| Western Union Boy | James Elliott |
 | Willis Reynolds | Alexander Kirkland |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -453,6 +473,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Moss Hart |
 | Staging | Moss Hart |
 | director (staging) | Moss Hart |
 
@@ -461,6 +482,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Frederick Fox |
+| Scenic Designer | Frederick Fox |
 | scenic designer | Frederick Fox |
 
 ## Producing and Management
@@ -531,3 +553,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Junior Miss](https://en.wikipedia.org/wiki/Junior_Miss) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/junior-miss-lyceum-theatre-vault-0000007208): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/junior-miss-1136): opening-night credits, orchestra and understudies.

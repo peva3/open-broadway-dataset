@@ -604,6 +604,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Moe Zimmermann"
+      performer: "Joe Smith"
+      person_id: "56513"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -620,6 +627,30 @@ people:
       role: "Musical Director"
       name: "Arthur Lange"
       person_id: "7131"
+    - department: "music"
+      role: "Composer"
+      name: "Eddie Dowling"
+      person_id: "pbp-eddiedowling"
+    - department: "music"
+      role: "Composer"
+      name: "Jimmy Hanley"
+      person_id: "ibdbp-jimmyhanley"
+    - department: "music"
+      role: "Lyricist"
+      name: "Eddie Dowling"
+      person_id: "pbp-eddiedowling"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jimmy Hanley"
+      person_id: "ibdbp-jimmyhanley"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Eddie Dowling"
+      person_id: "pbp-eddiedowling"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Jimmy Hanley"
+      person_id: "ibdbp-jimmyhanley"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Earl Lindsay"
@@ -636,6 +667,14 @@ people:
       role: "Staging"
       name: "Edgar MacGregor"
       person_id: "26928"
+    - department: "direction"
+      role: "Director"
+      name: "Edgar MacGregor"
+      person_id: "26928"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Earl Lindsay"
+      person_id: "26405"
     - department: "design"
       role: "costume designer"
       name: "Robert Stevenson"
@@ -660,6 +699,18 @@ people:
       role: "Costume Designer"
       name: "Francillon, Inc."
       person_id: "pbp-francilloninc"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Sheldon K Viele"
+      person_id: "99682"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Maybelle Manning"
+      person_id: "pbp-maybellemanning"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Robert Stevenson"
+      person_id: "94848"
   producers:
     - role: "producer"
       name: "Charles Dillingham"
@@ -819,6 +870,7 @@ No pre-Broadway engagement recorded.
 | Miss Brown | Carolyn Nolte |
 | Miss Smith | Woodey Lee Wilson |
 | Moe Zimmermann | Joe Smith |
+| Moe Zimmermann | Joe Smith |
 | Monk | Lester Hope |
 | Mrs. Brewster | Winifred Harris |
 | Mrs. O'Brien | Elizabeth Murray |
@@ -854,6 +906,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Eddie Dowling, Jimmy Hanley |
+| Lyricist | Eddie Dowling, Jimmy Hanley |
 | Musical Director | Arthur Lange |
 | composer | James F Hanley |
 | musical director | Arthur Lange |
@@ -862,7 +916,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Musical Staging | Earl Lindsey |
+| Director | Edgar MacGregor |
+| Musical Staging | Earl Lindsay, Earl Lindsey |
 | Staging | Edgar MacGregor |
 | choreographer (musical staging) | Earl Lindsay |
 | director (staging) | Edgar MacGregor |
@@ -872,8 +927,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Maybelle Manning, Robert Stevenson |
-| Costume Designer | Francillon, Inc. |
+| Costume Designer | Francillon, Inc., Maybelle Manning, Robert Stevenson |
 | Scenic Design | Sheldon K Viele |
+| Scenic Designer | Sheldon K Viele |
 | costume designer | Robert Stevenson |
 | scenic designer | Sheldon K Viele |
 
@@ -935,3 +991,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/sidewalks-of-new-york-10459): opening-night credits, orchestra and understudies.

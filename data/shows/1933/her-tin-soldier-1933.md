@@ -169,12 +169,20 @@ people:
       role: "Staging"
       name: "Milton Stiefel"
       person_id: "80150"
+    - department: "direction"
+      role: "Director"
+      name: "Milton Stiefel"
+      person_id: "80150"
     - department: "design"
       role: "scenic designer"
       name: "Livingston Platt"
       person_id: "68124"
     - department: "design"
       role: "Scenic Design"
+      name: "Livingston Platt"
+      person_id: "68124"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Livingston Platt"
       person_id: "68124"
   producers:
@@ -314,6 +322,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Milton Stiefel |
 | Staging | Milton Stiefel |
 | director (staging) | Milton Stiefel |
 
@@ -322,6 +331,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Livingston Platt |
+| Scenic Designer | Livingston Platt |
 | scenic designer | Livingston Platt |
 
 ## Producing and Management
@@ -377,3 +387,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/her-tin-soldier-11747): opening-night credits, orchestra and understudies.

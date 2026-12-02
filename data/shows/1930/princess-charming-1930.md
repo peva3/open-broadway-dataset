@@ -821,6 +821,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Christian II of Elyria"
+      performer: "George Grossmith Jr."
+      person_id: "38822"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -841,6 +848,22 @@ people:
       role: "Musical Director"
       name: "Al Goodman"
       person_id: "1586"
+    - department: "music"
+      role: "Composer"
+      name: "Albert Sirmay"
+      person_id: "2245"
+    - department: "music"
+      role: "Composer"
+      name: "Arthur Schwartz"
+      person_id: "7290"
+    - department: "music"
+      role: "Lyricist"
+      name: "Arthur Swanstrom"
+      person_id: "7336"
+    - department: "music"
+      role: "Musical Director"
+      name: "Alfred Goodman"
+      person_id: "2946"
     - department: "writing"
       role: "bookwriter"
       name: "Laurie Wylie"
@@ -857,6 +880,10 @@ people:
       role: "Source Material"
       name: "Lauri Wylie"
       person_id: "65169"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Jack Donahue"
+      person_id: "50199"
     - department: "direction"
       role: "director"
       name: "Edward Clarke Lilley"
@@ -883,6 +910,14 @@ people:
       person_id: "60074"
     - department: "design"
       role: "Costume Design"
+      name: "Charles LeMaire"
+      person_id: "16631"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Joseph Urban"
+      person_id: "60074"
+    - department: "design"
+      role: "Costume Designer"
       name: "Charles LeMaire"
       person_id: "16631"
   producers:
@@ -1001,6 +1036,7 @@ No pre-Broadway engagement recorded.
 | Baron Sigman | Roy Gordon |
 | Captain Torrelli of the Cruiser Elyria | Robert Halliday |
 | Christian II of Elyria | George Grossmith |
+| Christian II of Elyria | George Grossmith Jr. |
 | Colette | Irene Bostick |
 | Ensemble | Stella Kehr |
 | Ensemble | Tessie Pearson |
@@ -1127,7 +1163,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Musical Director | Al Goodman |
+| Composer | Albert Sirmay, Arthur Schwartz |
+| Lyricist | Arthur Swanstrom |
+| Musical Director | Al Goodman, Alfred Goodman |
 | composer | Arthur Swartz |
 | lyricist | Arthur Wimperis |
 | musical director | Alfred Goodman |
@@ -1144,7 +1182,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Charles LeMaire |
+| Costume Designer | Charles LeMaire |
 | Scenic Design | Joseph Urban |
+| Scenic Designer | Joseph Urban |
 | costume designer | Charles LeMaire |
 | scenic designer | Joseph Urban |
 
@@ -1207,3 +1247,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Princess Charming](https://en.wikipedia.org/wiki/Princess_Charming) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/princess-charming-11229): opening-night credits, orchestra and understudies.

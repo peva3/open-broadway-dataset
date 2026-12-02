@@ -51,7 +51,25 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Seymour"
+      performer: "Lawrence Keith"
+      person_id: "65329"
+      covers: null
+      start: null
+      end: null
+    - character: "Griselda"
+      performer: "Simon McQueen"
+      person_id: "100291"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Haber"
+      performer: "Evelyn Russell"
+      person_id: "32996"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -63,6 +81,10 @@ people:
       role: "Writer"
       name: "Jerome Weisman"
       person_id: "54861"
+    - department: "writing"
+      role: "Writer"
+      name: "Jerome Weidman"
+      person_id: "54860"
     - department: "direction"
       role: "director"
       name: "Larry Blyden"
@@ -87,6 +109,18 @@ people:
       role: "Costume Design"
       name: "Jane Greenwood"
       person_id: "52592"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
   producers:
     - role: "producer (in association with)"
       name: "AVCO Embassy Pictures"
@@ -113,6 +147,15 @@ people:
     - role: "Press Representative"
       name: "Alan Eichler"
       person_id: "1808"
+    - role: "General Manager"
+      name: "Allentuck, Azenberg, and Wolsk"
+      person_id: "ibdbp-allentuckazenbergandwolsk"
+    - role: "General Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -149,12 +192,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -205,7 +246,11 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Griselda | Simon McQueen | Understudy/Swing |
+| Mrs. Haber | Evelyn Russell | Understudy/Swing |
+| Seymour | Lawrence Keith | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -231,8 +276,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Lighting Design | Ben Edwards |
+| Lighting Designer | Ben Edwards |
 | Scenic Design | Ben Edwards |
+| Scenic Designer | Ben Edwards |
 | scenic designer | Ben Edwards |
 
 ## Producing and Management
@@ -247,6 +295,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Company |
+| General Manager | Allentuck, Azenberg, and Wolsk |
+| General Press Representative | Frank Goodman |
 | Press Representative | Alan Eichler, Frank Goodman |
 | Stage Manager | Hal Halvorsen |
 | press representative | Frank Goodman |
@@ -281,7 +332,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -289,8 +339,9 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-mother-lover-3454): opening-night credits, orchestra and understudies.

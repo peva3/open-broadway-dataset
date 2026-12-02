@@ -120,12 +120,20 @@ people:
       role: "Staging"
       name: "Milton Roberts"
       person_id: "80128"
+    - department: "direction"
+      role: "Director"
+      name: "Milton Roberts"
+      person_id: "80128"
     - department: "design"
       role: "scenic designer"
       name: "Philip Gelb"
       person_id: "89721"
     - department: "design"
       role: "Scenic Design"
+      name: "Philip Gelb"
+      person_id: "89721"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Philip Gelb"
       person_id: "89721"
   producers:
@@ -254,6 +262,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Milton Roberts |
 | Staging | Milton Roberts |
 | director (staging) | Milton Roberts |
 
@@ -262,6 +271,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Philip Gelb |
+| Scenic Designer | Philip Gelb |
 | scenic designer | Philip Gelb |
 
 ## Producing and Management
@@ -316,3 +326,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/come-easy-7920): opening-night credits, orchestra and understudies.

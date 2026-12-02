@@ -128,6 +128,10 @@ people:
       role: "Technical Director"
       name: "Kate Drain Lawson"
       person_id: "62023"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Kate Lawson"
+      person_id: "62068"
     - department: "design"
       role: "production designer"
       name: "Lee Simonson"
@@ -177,6 +181,9 @@ people:
     - role: "Assistant Press Representative"
       name: "Mark Barron"
       person_id: "74572"
+    - role: "Stage Manager"
+      name: "Herbert J Biberman"
+      person_id: "46633"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -302,7 +309,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Director | Philip Moeller |
-| Technical Director | Kate Drain Lawson |
+| Technical Director | Kate Drain Lawson, Kate Lawson |
 | director | Philip Moeller |
 | technical director | Kate Lawson |
 
@@ -328,7 +335,7 @@ No music credits recorded.
 | Assistant Stage Manager | George Freedley, Rupert Carr |
 | Business Manager | Warren P Munsell |
 | Press Representative | Robert Sisk |
-| Stage Manager | Herbert Biberman |
+| Stage Manager | Herbert Biberman, Herbert J Biberman |
 | assistant press representative | Mark Barron |
 | assistant stage manager | George Freedley |
 | business manager | Warren P Munsell |
@@ -391,3 +398,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Dynamo (play)](https://en.wikipedia.org/wiki/Dynamo_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/dynamo-10848): opening-night credits, orchestra and understudies.

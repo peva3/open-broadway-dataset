@@ -126,6 +126,26 @@ people:
       role: "lyricist"
       name: "Sid Silvers"
       person_id: "100044"
+    - department: "music"
+      role: "Composer"
+      name: "Georgie Price"
+      person_id: "39808"
+    - department: "music"
+      role: "Lyricist"
+      name: "Abner Silver"
+      person_id: "602"
+    - department: "music"
+      role: "Lyricist"
+      name: "Sid Silvers"
+      person_id: "100044"
+    - department: "music"
+      role: "Lyricist"
+      name: "Phil Baker"
+      person_id: "89548"
+    - department: "music"
+      role: "Lyricist"
+      name: "Herb Magidson"
+      person_id: "pbp-herbmagidson"
     - department: "writing"
       role: "playwright"
       name: "Crane Wilbur"
@@ -142,12 +162,20 @@ people:
       role: "Staging"
       name: "Alexander Leftwich"
       person_id: "2653"
+    - department: "direction"
+      role: "Director"
+      name: "Alexander Leftwich"
+      person_id: "2653"
     - department: "design"
       role: "scenic designer"
       name: "William Oden Waller"
       person_id: "111263"
     - department: "design"
       role: "Scenic Design"
+      name: "William Oden Waller"
+      person_id: "111263"
+    - department: "design"
+      role: "Scenic Designer"
       name: "William Oden Waller"
       person_id: "111263"
   producers:
@@ -274,6 +302,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Georgie Price |
+| Lyricist | Abner Silver, Herb Magidson, Phil Baker, Sid Silvers |
 | composer | Georgie Price |
 | lyricist | Sid Silvers |
 
@@ -281,6 +311,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alexander Leftwich |
 | Staging | Alexander Leftwich |
 | director (staging) | Alexander Leftwich |
 
@@ -289,6 +320,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | William Oden Waller |
+| Scenic Designer | William Oden Waller |
 | scenic designer | William Oden Waller |
 
 ## Producing and Management
@@ -346,3 +378,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-song-writer-10655): opening-night credits, orchestra and understudies.

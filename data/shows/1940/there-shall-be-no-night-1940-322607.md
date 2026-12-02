@@ -315,6 +315,14 @@ people:
       role: "Costume Design"
       name: "Valentina"
       person_id: "pbp-valentina"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Richard Whorf"
+      person_id: "93261"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Valentina"
+      person_id: "pbp-valentina"
   producers:
     - role: "producer"
       name: "Guild"
@@ -535,7 +543,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Valentina |
+| Costume Designer | Valentina |
 | Scenic Design | Richard Whorf |
+| Scenic Designer | Richard Whorf |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Richard Whorf |
 
@@ -609,4 +619,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [There Shall Be No Night](https://en.wikipedia.org/wiki/There_Shall_Be_No_Night) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/there-shall-be-no-night-1002): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

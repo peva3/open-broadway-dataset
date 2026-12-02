@@ -114,6 +114,18 @@ people:
       role: "Lighting Design"
       name: "Feder"
       person_id: "pbp-feder"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Feder"
+      person_id: "pbp-feder"
   producers:
     - role: "producer"
       name: "Charles Hopkins"
@@ -255,8 +267,11 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ben Edwards |
+| Costume Designer | Ben Edwards |
 | Lighting Design | Feder |
+| Lighting Designer | Feder |
 | Scenic Design | Ben Edwards |
+| Scenic Designer | Ben Edwards |
 | costume designer | Ben Edwards |
 
 ## Producing and Management
@@ -320,3 +335,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Diff'rent](https://en.wikipedia.org/wiki/Diff%27rent) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/diffrent-12361): opening-night credits, orchestra and understudies.

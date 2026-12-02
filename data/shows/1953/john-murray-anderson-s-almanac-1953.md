@@ -569,6 +569,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Pierrette Ensemble Prologue: Harlequinade"
+      performer: "Lee Becker"
+      person_id: "ibdbp-leebecker"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Beth; Columbine; The Bouquet; The Nightingale"
       performer: "Imelda De Martin"
@@ -645,6 +652,30 @@ people:
       role: "Vocal Arrangements"
       name: "Buster Davis"
       person_id: "13598"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Adler"
+      person_id: "92460"
+    - department: "music"
+      role: "Composer"
+      name: "Jerry Ross"
+      person_id: "55013"
+    - department: "music"
+      role: "Lyricist"
+      name: "Richard Adler"
+      person_id: "92460"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jerry Ross"
+      person_id: "55013"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Ted Royal"
+      person_id: "103270"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Buster Davis"
+      person_id: "13598"
     - department: "writing"
       role: "director (sketches director)"
       name: "Cyril Ritchard"
@@ -681,6 +712,34 @@ people:
       role: "Sketches Directed"
       name: "Cyril Ritchard"
       person_id: "20275"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Jean Kerr"
+      person_id: "53612"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Sumner Locke Elliott"
+      person_id: "101987"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Arthur Macrae"
+      person_id: "7164"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Herbert Farjeon"
+      person_id: "46591"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Lauri Wylie"
+      person_id: "65169"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Billy K Wells"
+      person_id: "11552"
+    - department: "writing"
+      role: "Sketches Directed by"
+      name: "Cyril Ritchard"
+      person_id: "20275"
     - department: "direction"
       role: "choreographer"
       name: "Donald Saddler"
@@ -699,6 +758,10 @@ people:
       person_id: "91409"
     - department: "design"
       role: "Costume Design"
+      name: "Thomas Becher"
+      person_id: "104357"
+    - department: "design"
+      role: "Costume Designer"
       name: "Thomas Becher"
       person_id: "104357"
   producers:
@@ -1034,6 +1097,7 @@ No pre-Broadway engagement recorded.
 | Performer | Monique Van+Vooren |
 | Performer | Ronald Cecill |
 | Pierrette Ensemble | Greb Lober |
+| Pierrette Ensemble Prologue: Harlequinade | Lee Becker |
 | Pierrette Ensemble; Singer in "Tin Pan Alley"; The Coquette | Margot Myers |
 | Pierrette Ensemble; Singer in "Tin Pan Alley"; Train Bearer | Imelda De Martin |
 | Pierrette Ensemble; Singer in "Tin Pan Alley"; Train Bearer | Lee Theodore |
@@ -1110,9 +1174,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Jerry Ross, Richard Adler |
+| Lyricist | Jerry Ross, Richard Adler |
 | Music Orchestrations | Ted Royal |
 | Musical Director | Buster Davis |
+| Orchestrator | Ted Royal |
 | Vocal Arrangements | Buster Davis |
+| Vocal arrangements by | Buster Davis |
 | composer | Jerry Ross |
 | composer (additional music) | Henry Sullivan |
 | composer/lyricist (additional) | Henry Sullivan |
@@ -1130,6 +1198,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Thomas Becher |
+| Costume Designer | Thomas Becher |
 | Scenic Design | Raoul Pène+Du+Bois |
 
 ## Producing and Management
@@ -1222,5 +1291,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [John Murray Anderson's Almanac](https://en.wikipedia.org/wiki/John_Murray_Anderson%27s_Almanac) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/john-murray-andersons-almanac-2422): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

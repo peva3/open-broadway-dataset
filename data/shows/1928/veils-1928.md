@@ -276,8 +276,20 @@ people:
       role: "composer"
       name: "Donald Heywood"
       person_id: "24272"
+    - department: "music"
+      role: "Composer"
+      name: "Donald Heywood"
+      person_id: "24272"
+    - department: "music"
+      role: "Lyricist"
+      name: "Donald Heywood"
+      person_id: "24272"
     - department: "writing"
       role: "bookwriter"
+      name: "Irving Kaye Davis"
+      person_id: "48767"
+    - department: "writing"
+      role: "Book Writer"
       name: "Irving Kaye Davis"
       person_id: "48767"
     - department: "direction"
@@ -286,6 +298,10 @@ people:
       person_id: "27846"
     - department: "direction"
       role: "Staging"
+      name: "Edward Elsner"
+      person_id: "27846"
+    - department: "direction"
+      role: "Director"
       name: "Edward Elsner"
       person_id: "27846"
   producers:
@@ -434,12 +450,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Donald Heywood |
+| Lyricist | Donald Heywood |
 | composer | Donald Heywood |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Edward Elsner |
 | Staging | Edward Elsner |
 | director (staging) | Edward Elsner |
 
@@ -503,3 +522,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/veils-10609): opening-night credits, orchestra and understudies.

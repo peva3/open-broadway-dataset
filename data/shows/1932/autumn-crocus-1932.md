@@ -164,6 +164,10 @@ people:
       role: "Writer"
       name: "Dodie Smith"
       person_id: "23699"
+    - department: "writing"
+      role: "Writer"
+      name: "C.L. Anthony"
+      person_id: "ibdbp-clanthony"
     - department: "direction"
       role: "director (stage director)"
       name: "Ronald T Hammond"
@@ -176,6 +180,10 @@ people:
       role: "Stage Director"
       name: "Ronald T Hammond"
       person_id: "95817"
+    - department: "direction"
+      role: "Director"
+      name: "Basil Dean"
+      person_id: "8655"
     - department: "design"
       role: "scenic designer"
       name: "Rollo Wayne"
@@ -188,6 +196,14 @@ people:
       role: "Scenic Design"
       name: "Rollo Wayne"
       person_id: "95554"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Rollo Wayne"
+      person_id: "95554"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Gladys E Calthrop"
+      person_id: "40763"
   producers:
     - role: "producer (in association with)"
       name: "Basil Dean"
@@ -342,6 +358,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Basil Dean |
 | Stage Director | Ronald T Hammond |
 | Staging | Basil Dean |
 | director (stage director) | Ronald T Hammond |
@@ -351,6 +368,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Gladys E Calthrop, Rollo Wayne |
+| Scenic Designer | Gladys E Calthrop, Rollo Wayne |
 | scenic designer | Rollo Wayne |
 
 ## Producing and Management
@@ -412,3 +430,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Autumn Crocus (play)](https://en.wikipedia.org/wiki/Autumn_Crocus_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/autumn-crocus-11679): opening-night credits, orchestra and understudies.

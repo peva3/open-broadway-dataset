@@ -253,12 +253,20 @@ people:
       role: "Staging"
       name: "Roy Hargrave"
       person_id: "96546"
+    - department: "direction"
+      role: "Director"
+      name: "Roy Hargrave"
+      person_id: "96546"
     - department: "design"
       role: "scenic designer"
       name: "Stewart Chaney"
       person_id: "101745"
     - department: "design"
       role: "Scenic Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Stewart Chaney"
       person_id: "101745"
   producers:
@@ -271,7 +279,19 @@ people:
     - role: "Producer"
       name: "Dorothy Willard"
       person_id: "25490"
-  crew: []
+  crew:
+    - role: "General Manager"
+      name: "Forrest C Haring"
+      person_id: "34433"
+    - role: "Stage Manager"
+      name: "Frank E. Brown"
+      person_id: "ibdbp-frankebrown"
+    - role: "Press Representative"
+      name: "Leo Freedman"
+      person_id: "66072"
+    - role: "Press Representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -315,7 +335,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -409,6 +428,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Roy Hargrave |
 | Staging | Roy Hargrave |
 | director (staging) | Roy Hargrave |
 
@@ -417,6 +437,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Stewart Chaney |
+| Scenic Designer | Stewart Chaney |
 | scenic designer | Stewart Chaney |
 
 ## Producing and Management
@@ -428,7 +449,11 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| General Manager | Forrest C Haring |
+| Press Representative | Ben Kornzweig, Leo Freedman |
+| Stage Manager | Frank E. Brown |
 
 ## Orchestra
 
@@ -461,7 +486,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -473,3 +497,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/signature-1675): opening-night credits, orchestra and understudies.

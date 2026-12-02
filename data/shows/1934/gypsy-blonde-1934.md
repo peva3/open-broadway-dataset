@@ -296,6 +296,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dancer"
+      performer: "Helene Ecklund"
+      person_id: "45783"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -316,8 +323,20 @@ people:
       role: "Musical Director"
       name: "Fred Hoff"
       person_id: "36452"
+    - department: "music"
+      role: "Composer"
+      name: "Michael Balfe"
+      person_id: "78438"
+    - department: "music"
+      role: "Lyricist"
+      name: "Frank Gabrielson"
+      person_id: "35470"
     - department: "writing"
       role: "bookwriter"
+      name: "Kenneth Johns"
+      person_id: "63366"
+    - department: "writing"
+      role: "Book Writer"
       name: "Kenneth Johns"
       person_id: "63366"
     - department: "direction"
@@ -336,6 +355,10 @@ people:
       role: "Choreographer"
       name: "Vaughn Godfrey"
       person_id: "106761"
+    - department: "direction"
+      role: "Director"
+      name: "Dmitri Ostrov"
+      person_id: "23673"
     - department: "design"
       role: "scenic designer"
       name: "Karl Amend"
@@ -348,6 +371,14 @@ people:
       role: "Costume Designer"
       name: "Eaves Costume Company"
       person_id: "26502"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Karl Amend"
+      person_id: "61876"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Eaves"
+      person_id: "ibdbp-eaves"
   producers:
     - role: "Producer"
       name: "Dmitri Ostrov"
@@ -448,6 +479,7 @@ No pre-Broadway engagement recorded.
 | Dancer | Diane Demler |
 | Dancer | Grace Gillern |
 | Dancer | Helen Ecklund |
+| Dancer | Helene Ecklund |
 | Dancer | Madeline MacDonald |
 | Dancer | Mildred Hamilton |
 | Dancer | Myra Scott |
@@ -495,6 +527,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Michael Balfe |
+| Lyricist | Frank Gabrielson |
 | Musical Director | Fred Hoff |
 | composer | Michael Balfe |
 | lyricist | Frank Gabrielson |
@@ -505,6 +539,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Vaughn Godfrey |
+| Director | Dmitri Ostrov |
 | Staging | Dmitri Ostrov |
 | choreographer | Vaughn Godfrey |
 | director (staging) | Dmitri Ostrov |
@@ -513,8 +548,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Costume Designer | Eaves Costume Company |
-| Scenic Designer | Karl O Amend |
+| Costume Designer | Eaves, Eaves Costume Company |
+| Scenic Designer | Karl Amend, Karl O Amend |
 | scenic designer | Karl Amend |
 
 ## Producing and Management
@@ -575,3 +610,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/gypsy-blonde-11888): opening-night credits, orchestra and understudies.

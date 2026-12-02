@@ -173,6 +173,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Louis, Constant Coquelin"
+      performer: "Stephen Barker Turner"
+      person_id: "pbp-stephenbarkerturner"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -182,6 +188,10 @@ people:
       person_id: "104260"
     - department: "writing"
       role: "Playwright"
+      name: "Theresa Rebeck"
+      person_id: "104260"
+    - department: "writing"
+      role: "Writer"
       name: "Theresa Rebeck"
       person_id: "104260"
     - department: "direction"
@@ -228,6 +238,26 @@ people:
       role: "Executive Director, Roundabout Theatre Company"
       name: "Julia C Levy"
       person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "Elizabeth Kandel"
+      person_id: "pbp-elizabethkandel"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Christopher Nave, CFRE"
+      person_id: "ibdbp-christophernavecfre"
+    - department: "direction"
+      role: "Roundabout Director of New Play Development"
+      name: "Jill Rafsen"
+      person_id: "ibdbp-jillrafsen"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
+    - department: "direction"
+      role: "Roundabout Adams Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
     - department: "design"
       role: "set designer"
       name: "Beowulf Boritt"
@@ -284,6 +314,50 @@ people:
       role: "Associate Sound Designer"
       name: "Brad Ward"
       person_id: "pbp-bradward"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Beowulf Boritt"
+      person_id: "9520"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Toni Leslie James"
+      person_id: "105802"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Bradley King"
+      person_id: "12615"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Fitz Patton"
+      person_id: "33792"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Matthew B. Armentrout"
+      person_id: "pbp-matthewbarmentrout"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Alexis Distler"
+      person_id: "2804"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Michael Magaraci"
+      person_id: "pbp-michaelmagaraci"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Nick Solyom"
+      person_id: "84715"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Brad Ward"
+      person_id: "pbp-bradward"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Sun Hee Kil"
+      person_id: "pbp-sunheekil"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Jared Rutherford"
+      person_id: "pbp-jaredrutherford"
   producers:
     - role: "producer"
       name: "Roundabout Theatre Company"
@@ -343,6 +417,21 @@ people:
     - role: "General Manager, Roundabout Theatre Company"
       name: "Sydney Beers"
       person_id: "102516"
+    - role: "\"Bernhardt/Hamlet\" General Manager"
+      name: "Denise Cooper"
+      person_id: "22954"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Casting"
+      name: "Carrie Gardner C.S.A."
+      person_id: "15108"
+    - role: "Press Representative"
+      name: "Polk  Co"
+      person_id: "90270"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -595,6 +684,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Alphonse Mucha; Raoul; François | Chris Thorn | Understudy/Swing |
 | Constant Coquelin | Tony Carlin | Understudy/Swing |
 | Edmond Rostand; Maurice | Matthew Amendt | Understudy/Swing |
+| Louis, Constant Coquelin | Stephen Barker Turner | Understudy/Swing |
 | Lysette; Rosamond | Jenelle Chu | Understudy/Swing |
 | Sarah Bernhardt | Kate Levy | Understudy/Swing |
 
@@ -624,6 +714,11 @@ No music credits recorded.
 | Director of New Play Development, Roundabout Theatre Company | Jill Rafson |
 | Executive Director, Roundabout Theatre Company | Julia C Levy |
 | Founding Director, Roundabout Theatre Company | Gene Feist |
+| Roundabout Adams Associate Artistic Director | Scott Ellis |
+| Roundabout Director of Development | Christopher Nave, CFRE |
+| Roundabout Director of Marketing | Elizabeth Kandel |
+| Roundabout Director of New Play Development | Jill Rafsen |
+| Roundabout Founding Director | Gene Feist |
 | director | Moritz von Stuelpnagel |
 | producer (artistic director/ceo, roundabout theatre company) | Todd Haimes |
 | producer (executive director, roundabout theatre company) | Julia C Levy |
@@ -632,15 +727,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Jared Rutherford |
 | Assistant Set Designer | Jared Rutherford |
+| Associate Costume Design | Michael Magaraci |
 | Associate Costume Designer | Michael Magaraci |
+| Associate Lighting Design | Nick Solyom |
 | Associate Lighting Designer | Nick Solyom |
+| Associate Scenic Design | Alexis Distler |
 | Associate Set Designer | Alexis Distler |
+| Associate Sound Design | Brad Ward, Sun Hee Kil |
 | Associate Sound Designer | Brad Ward, Sun Hee Kil |
 | Costume Design | Toni Leslie James |
+| Costume Designer | Toni Leslie James |
 | Hair & Wig Design | Matthew B. Armentrout |
+| Hair and Wig Designer | Matthew B. Armentrout |
 | Lighting Design | Bradley King |
+| Lighting Designer | Bradley King |
 | Original Music and Sound Design | Fitz Patton |
+| Scenic Designer | Beowulf Boritt |
+| Sound Designer | Fitz Patton |
 | costume designer | Toni Leslie James |
 | lighting designer | Bradley King |
 | original music and sound design | Fitz Patton |
@@ -659,15 +764,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| "Bernhardt/Hamlet" General Manager | Denise Cooper |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Stage Manager | Jereme Kyle Lewis |
-| Casting | Carrie Gardner |
+| Casting | Carrie Gardner, Carrie Gardner C.S.A. |
 | Company Manager | Lee Poulin |
 | General Manager | Denise Cooper |
 | General Manager, Roundabout Theatre Company | Sydney Beers |
 | General Press Representative | Polk &amp; Co. |
 | Interactive Marketing | Situation Interactive |
-| Press Representative | Jeffrey Fauver, Jessica Johnson, Maral Chouljian, Matt Polk |
+| Press Representative | Jeffrey Fauver, Jessica Johnson, Maral Chouljian, Matt Polk, Polk  Co |
+| Production Manager | Aurora Productions |
 | Production Properties Supervisor | Kathy FabianPropstar |
 | Production Stage Manager | James FitzSimmons |
 | general manager | Denise Cooper |
@@ -739,6 +846,7 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/bernhardt-hamlet-518406): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

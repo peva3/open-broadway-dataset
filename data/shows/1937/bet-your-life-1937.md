@@ -138,12 +138,20 @@ people:
       role: "Staging"
       name: "AH Van Buren"
       person_id: "407"
+    - department: "direction"
+      role: "Director"
+      name: "AH Van Buren"
+      person_id: "407"
     - department: "design"
       role: "scenic designer"
       name: "Stagecraft Studios"
       person_id: "100779"
     - department: "design"
       role: "Scenic Design"
+      name: "Stagecraft Studios"
+      person_id: "100779"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Stagecraft Studios"
       person_id: "100779"
   producers:
@@ -153,6 +161,9 @@ people:
     - role: "Producer"
       name: "Ben F Stein"
       person_id: "9173"
+    - role: "Producer"
+      name: "Ben Stein"
+      person_id: "ibdbp-benstein"
   crew: []
   orchestra: []
   replacements: []
@@ -274,6 +285,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | AH Van Buren |
 | Staging | AH Van Buren |
 | director (staging) | AH Van Buren |
 
@@ -282,13 +294,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Stagecraft Studios |
+| Scenic Designer | Stagecraft Studios |
 | scenic designer | Stagecraft Studios |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Ben F Stein |
+| Producer | Ben F Stein, Ben Stein |
 | producer | Ben F Stein |
 
 ## Stage Crew
@@ -336,3 +349,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/bet-your-life-12214): opening-night credits, orchestra and understudies.

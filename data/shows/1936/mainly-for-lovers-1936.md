@@ -85,12 +85,20 @@ people:
       role: "Staging"
       name: "Harry Wagstaff Gribble"
       person_id: "44489"
+    - department: "direction"
+      role: "Director"
+      name: "Harry Wagstaff Gribble"
+      person_id: "44489"
     - department: "design"
       role: "scenic designer"
       name: "Clark Robinson"
       person_id: "18727"
     - department: "design"
       role: "Scenic Design"
+      name: "Clark Robinson"
+      person_id: "18727"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Clark Robinson"
       person_id: "18727"
   producers:
@@ -103,6 +111,9 @@ people:
     - role: "Producer"
       name: "Richard W Krakauer"
       person_id: "93230"
+    - role: "Producer"
+      name: "Richard W. Krakeur"
+      person_id: "ibdbp-richardwkrakeur"
   crew: []
   orchestra: []
   replacements: []
@@ -217,6 +228,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harry Wagstaff Gribble |
 | Staging | Harry Wagstaff Gribble |
 | director (staging) | Harry Wagstaff Gribble |
 
@@ -225,13 +237,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Clark Robinson |
+| Scenic Designer | Clark Robinson |
 | scenic designer | Clark Robinson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | B. Charles-Dean, Richard W Krakauer |
+| Producer | B. Charles-Dean, Richard W Krakauer, Richard W. Krakeur |
 | producer | Richard W Krakauer |
 
 ## Stage Crew
@@ -279,3 +292,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/mainly-for-lovers-12097): opening-night credits, orchestra and understudies.

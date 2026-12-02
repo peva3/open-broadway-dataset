@@ -125,6 +125,14 @@ people:
       role: "Lighting Design"
       name: "Beulah Frankel"
       person_id: "10895"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Beulah Frankel"
+      person_id: "10895"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Beulah Frankel"
+      person_id: "10895"
   producers:
     - role: "producer"
       name: "Derrick Lynn Thomas"
@@ -285,7 +293,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Beulah Frankel |
+| Costume Designer | Beulah Frankel |
 | Lighting Design | Beulah Frankel |
+| Lighting Designer | Beulah Frankel |
 | costume designer | Beulah Frankel |
 
 ## Producing and Management
@@ -355,4 +365,5 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Show-Off](https://en.wikipedia.org/wiki/The_Show-Off) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-show-off-2147): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

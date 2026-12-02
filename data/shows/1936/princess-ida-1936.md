@@ -143,6 +143,48 @@ people:
       start: null
       end: null
       note: null
+    - character: "Chloe"
+      performer: "Maisie Baxter"
+      person_id: "71711"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Psyche"
+      performer: "Doreen Denny"
+      person_id: "24575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Princess Ida"
+      performer: "Muriel Dickson"
+      person_id: "82923"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sacharissa"
+      performer: "Kathleen Frances"
+      person_id: "62480"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Blanche"
+      performer: "Dorothy Gill"
+      person_id: "25102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ada"
+      performer: "Elizabeth Nickell Lean"
+      person_id: "29695"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -155,6 +197,10 @@ people:
       role: "Musical Director"
       name: "Isidore Godfrey"
       person_id: "pbp-isidoregodfrey"
+    - department: "music"
+      role: "Composer"
+      name: "Sir Arthur Sullivan"
+      person_id: "pbp-sirarthursullivan"
     - department: "writing"
       role: "librettist"
       name: "W S Gilbert"
@@ -167,6 +213,18 @@ people:
       role: "Writer"
       name: "W S Gilbert"
       person_id: "108590"
+    - department: "writing"
+      role: "Libretto by"
+      name: "W S Gilbert"
+      person_id: "108590"
+    - department: "direction"
+      role: "Director"
+      name: "James McRobbie Gordon"
+      person_id: "51911"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Percy Anderson"
+      person_id: "88834"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -260,8 +318,10 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Ada | Elizabeth Nickell Lean |
 | Ada | Elsie Winnall |
 | Arac | Darrell Fancourt |
+| Chloe | Maisie Baxter |
 | Chloe | Marjorie Abbott |
 | Cyril | John Dean |
 | Florian | Leslie Rands |
@@ -269,11 +329,15 @@ No pre-Broadway engagement recorded.
 | Hilarion | Derek Oldham |
 | King Gama | Martyn Green |
 | King Hildebrand | Sydney Granville |
+| Lady Blanche | Dorothy Gill |
 | Lady Blanche | Evelyn Gardiner |
 | Lady Blanche | Ann Drummond Grant |
+| Lady Psyche | Doreen Denny |
 | Lady Psyche | Ann Drummond Grant |
 | Melissa | Marjorie Eyre |
 | Princess Ida | Sylvia Cecil |
+| Princess Ida | Muriel Dickson |
+| Sacharissa | Kathleen Frances |
 | Sacharissa | Kathleen Naylor |
 | Scynthius | Radley Flynn |
 
@@ -295,16 +359,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Sir Arthur Sullivan |
 | Musical Director | Isidore Godfrey |
 | musical director | Isadore Godfrey |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | James McRobbie Gordon |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Designer | Percy Anderson |
 
 ## Producing and Management
 
@@ -360,3 +429,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/princess-ida-11902): opening-night credits, orchestra and understudies.

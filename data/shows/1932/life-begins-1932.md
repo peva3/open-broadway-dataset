@@ -239,6 +239,10 @@ people:
       role: "Staging"
       name: "Joseph Santley"
       person_id: "59992"
+    - department: "direction"
+      role: "Director"
+      name: "Joseph Santley"
+      person_id: "59992"
   producers:
     - role: "Producer"
       name: "Joseph Santley"
@@ -392,6 +396,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joseph Santley |
 | Staging | Joseph Santley |
 | director (staging) | Joseph Santley |
 
@@ -451,3 +456,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Life Begins](https://en.wikipedia.org/wiki/Life_Begins) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/life-begins-11515): opening-night credits, orchestra and understudies.

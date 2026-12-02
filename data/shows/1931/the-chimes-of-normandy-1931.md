@@ -305,6 +305,10 @@ people:
       role: "Musical Director"
       name: "Louis Kroll"
       person_id: "69156"
+    - department: "music"
+      role: "Composer"
+      name: "Robert Planquette"
+      person_id: "94672"
     - department: "writing"
       role: "Original French Libretto (\"Les Cloches de Corneville\")"
       name: "Charles Gabet"
@@ -313,6 +317,14 @@ people:
       role: "Original French Libretto (\"Les Cloches de Corneville\")"
       name: "Clairville"
       person_id: "pbp-clairville"
+    - department: "writing"
+      role: "Original French libretto \"Les Cloches de Corneville\" by"
+      name: "Clairville"
+      person_id: "pbp-clairville"
+    - department: "writing"
+      role: "Original French libretto \"Les Cloches de Corneville\" by"
+      name: "Charles Gabet"
+      person_id: "16330"
     - department: "direction"
       role: "art director"
       name: "Charles Baatz"
@@ -325,12 +337,20 @@ people:
       role: "Staging"
       name: "Milton Aborn"
       person_id: "80047"
+    - department: "direction"
+      role: "Director"
+      name: "Milton Aborn"
+      person_id: "80047"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - department: "design"
       role: "Costume Design"
+      name: "Brooks"
+      person_id: "82660"
+    - department: "design"
+      role: "Costume Designer"
       name: "Brooks"
       person_id: "82660"
   producers:
@@ -482,6 +502,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Robert Planquette |
 | Musical Director | Louis Kroll |
 | composer | Robert Planquette |
 | musical director | Louis Kroll |
@@ -490,6 +511,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Milton Aborn |
 | Staging | Milton Aborn |
 | art director | Charles Baatz |
 | director (staging) | Milton Aborn |
@@ -499,6 +521,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Brooks |
+| Costume Designer | Brooks |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
@@ -556,3 +579,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-chimes-of-normandy-11439): opening-night credits, orchestra and understudies.

@@ -253,6 +253,10 @@ people:
       role: "Staging"
       name: "Rouben Mamoulian"
       person_id: "96432"
+    - department: "direction"
+      role: "Director"
+      name: "Rouben Mamoulian"
+      person_id: "96432"
   producers:
     - role: "producer"
       name: "Guild"
@@ -406,6 +410,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Rouben Mamoulian |
 | Staging | Rouben Mamoulian |
 | director (staging) | Rouben Mamoulian |
 
@@ -466,3 +471,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Marco Millions](https://en.wikipedia.org/wiki/Marco_Millions) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/marco-millions-11066): opening-night credits, orchestra and understudies.

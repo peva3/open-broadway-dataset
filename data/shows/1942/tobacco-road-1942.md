@@ -201,6 +201,10 @@ people:
       role: "Scenic Design"
       name: "Robert Redington Sharpe"
       person_id: "94715"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Redington Sharpe"
+      person_id: "94715"
   producers:
     - role: "producer"
       name: "Harry H Oshrin"
@@ -372,6 +376,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Robert Redington Sharpe |
+| Scenic Designer | Robert Redington Sharpe |
 | scenic designer | Robert Redington Sharpe |
 
 ## Producing and Management
@@ -436,3 +441,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Tobacco Road (play)](https://en.wikipedia.org/wiki/Tobacco_Road_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/tobacco-road-forrest-theatre-vault-0000004800): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/tobacco-road-1213): opening-night credits, orchestra and understudies.

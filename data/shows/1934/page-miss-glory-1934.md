@@ -292,12 +292,20 @@ people:
       role: "Staging"
       name: "George Abbott"
       person_id: "38274"
+    - department: "direction"
+      role: "Director"
+      name: "George Abbott"
+      person_id: "38274"
     - department: "design"
       role: "scenic designer"
       name: "Arne Lundborg"
       person_id: "6682"
     - department: "design"
       role: "Scenic Design"
+      name: "Arne Lundborg"
+      person_id: "6682"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Arne Lundborg"
       person_id: "6682"
   producers:
@@ -465,6 +473,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Abbott |
 | Staging | George Abbott |
 | director (staging) | George Abbott |
 
@@ -473,6 +482,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Arne Lundborg |
+| Scenic Designer | Arne Lundborg |
 | scenic designer | Arne Lundborg |
 
 ## Producing and Management
@@ -528,3 +538,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Page Miss Glory](https://en.wikipedia.org/wiki/Page_Miss_Glory) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/page-miss-glory-9386): opening-night credits, orchestra and understudies.

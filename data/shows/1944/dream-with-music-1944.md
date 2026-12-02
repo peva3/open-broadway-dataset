@@ -366,6 +366,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "The Little One"
+      performer: "Dorothy Babbs"
+      person_id: "24846"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Twin"
+      performer: "Lucile Barnes"
+      person_id: "ibdbp-lucilebarnes"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard"
+      performer: "Jerry Ross"
+      person_id: "55013"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -410,10 +431,34 @@ people:
       role: "Orchestration"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "music"
+      role: "Composer"
+      name: "Clay Warnick"
+      person_id: "18917"
+    - department: "music"
+      role: "Lyricist"
+      name: "Edward Eager"
+      person_id: "27836"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Clay Warnick"
+      person_id: "18917"
     - department: "writing"
       role: "bookwriter"
       name: "Sidney Shelton"
       person_id: "100170"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Sidney Sheldon"
+      person_id: "100169"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Dorothy Kilgallen"
+      person_id: "pbp-dorothykilgallen"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Ben Roberts"
+      person_id: "9279"
     - department: "direction"
       role: "choreographer"
       name: "George Balanchine"
@@ -452,6 +497,14 @@ people:
       person_id: "101745"
     - department: "design"
       role: "Costume Design"
+      name: "Miles White"
+      person_id: "79944"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Costume Designer"
       name: "Miles White"
       person_id: "79944"
   producers:
@@ -545,6 +598,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Twin | Lois Barnes |
+| A Twin | Lucile Barnes |
 | Aladdin's Aide | Bill Weber |
 | Candy Salesman | Bill Jones |
 | Caryatid | Bonita Purdue |
@@ -564,6 +618,7 @@ No pre-Broadway engagement recorded.
 | Ella | Betty Allen |
 | Fispah | Jane Hetherington |
 | Genie | Dave Ballard |
+| Guard | Jerry Ross |
 | Guard | Larry Evers |
 | I.J. | Robert Beam |
 | Jasmin | Joy Hodges |
@@ -589,6 +644,7 @@ No pre-Broadway engagement recorded.
 | Tap Specialist | Dolores Milan |
 | Tap Specialist | Mavis Mims |
 | The Blonde One | Dee Turnell |
+| The Little One | Dorothy Babbs |
 | The One With the Pug Nose | Tari Vance |
 | Twin | Lucille Barnes |
 | Western Union Boy | Alex Rotov |
@@ -611,9 +667,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Clay Warnick |
 | Conductor | Max Meth |
+| Lyricist | Edward Eager |
 | Orchestration | H Clay Warnick, Hans Spialek, Robert Russell Bennett, Ted Royal |
 | Vocal Arrangements | H Clay Warnick |
+| Vocal arrangements by | Clay Warnick |
 | composer | Clay Warnick |
 | lyricist | Edward Eager |
 | musical director | Max Meth |
@@ -635,7 +694,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Miles White |
+| Costume Designer | Miles White |
 | Scenic Design | Stewart Chaney |
+| Scenic Designer | Stewart Chaney |
 | costume designer | Miles White |
 | scenic designer | Stewart Chaney |
 
@@ -756,3 +817,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/dream-with-music-1427): opening-night credits, orchestra and understudies.

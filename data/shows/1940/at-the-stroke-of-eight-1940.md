@@ -176,12 +176,20 @@ people:
       role: "Staging"
       name: "Albert De Courville"
       person_id: "2061"
+    - department: "direction"
+      role: "Director"
+      name: "Albert De Courville"
+      person_id: "2061"
     - department: "design"
       role: "scenic designer"
       name: "Lawrence L Goldwasser"
       person_id: "65335"
     - department: "design"
       role: "Scenic Design"
+      name: "Lawrence L Goldwasser"
+      person_id: "65335"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Lawrence L Goldwasser"
       person_id: "65335"
   producers:
@@ -321,6 +329,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Albert De Courville |
 | Staging | Albert De Courville |
 | director (staging) | Albert De Courville |
 
@@ -329,6 +338,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Lawrence L Goldwasser |
+| Scenic Designer | Lawrence L Goldwasser |
 | scenic designer | Lawrence L Goldwasser |
 
 ## Producing and Management
@@ -383,3 +393,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/at-the-stroke-of-eight-1003): opening-night credits, orchestra and understudies.

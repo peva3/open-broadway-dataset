@@ -130,6 +130,18 @@ people:
       role: "Costume Design"
       name: "Anna Hill Johnstone"
       person_id: "5570"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Anna Hill Johnstone"
+      person_id: "5570"
   producers:
     - role: "producer"
       name: "Clinton Wilder"
@@ -293,8 +305,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Anna Hill Johnstone |
+| Costume Designer | Anna Hill Johnstone |
 | Lighting Design | Paul Morrison |
+| Lighting Designer | Paul Morrison |
 | Scenic Design | Paul Morrison |
+| Scenic Designer | Paul Morrison |
 | costume designer | Anna Hill Johnstone |
 | lighting designer | Paul Morrison |
 
@@ -361,3 +376,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Tender Trap (play)](https://en.wikipedia.org/wiki/The_Tender_Trap_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-tender-trap-2468): opening-night credits, orchestra and understudies.

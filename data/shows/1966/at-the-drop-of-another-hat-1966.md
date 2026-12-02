@@ -56,6 +56,14 @@ people:
       role: "lyricist"
       name: "Michael Flanders"
       person_id: "78664"
+    - department: "music"
+      role: "Composer"
+      name: "Donald Swann"
+      person_id: "24383"
+    - department: "music"
+      role: "Lyricist"
+      name: "Michael Flanders"
+      person_id: "78664"
     - department: "design"
       role: "sound designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -66,6 +74,10 @@ people:
       person_id: "90994"
     - department: "design"
       role: "Sound Design"
+      name: "Bishop Sound and Electrical Co., Ltd."
+      person_id: "pbp-bishopsoundandelectricalcoltd"
+    - department: "design"
+      role: "Sound Designer"
       name: "Bishop Sound and Electrical Co., Ltd."
       person_id: "pbp-bishopsoundandelectricalcoltd"
   producers:
@@ -90,6 +102,9 @@ people:
     - role: "Original Producer"
       name: "Nine O'Clock Theatre"
       person_id: "84997"
+    - role: "Assistant to the Producer"
+      name: "Davina Crawford"
+      person_id: "22460"
   crew:
     - role: "general press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -139,6 +154,9 @@ people:
     - role: "Advertising"
       name: "Ingram Ash"
       person_id: "48294"
+    - role: "General Press Representative"
+      name: "Bill Doll & Company, Inc."
+      person_id: "ibdbp-billdollcompanyinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -253,6 +271,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Donald Swann |
+| Lyricist | Michael Flanders |
 | composer | Donald Swann |
 | lyricist | Michael Flanders |
 
@@ -265,6 +285,7 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Sound Design | Bishop Sound and Electrical Co., Ltd. |
+| Sound Designer | Bishop Sound and Electrical Co., Ltd. |
 | production designer | Ralph Alswang |
 | sound designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -272,6 +293,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Davina Crawford |
 | Associate Producer | Sidney Lanier |
 | Original Producer | Nine O'Clock Theatre |
 | Producer | Alexander H Cohen |
@@ -287,7 +309,7 @@ No direction and choreography credits recorded.
 | Advertising | Ingram Ash |
 | Company Manager | Seymour Herscher |
 | General Manager | Roy A Somlyo |
-| General Press Representative | Bill Doll &amp; Company, Inc. |
+| General Press Representative | Bill Doll & Company, Inc., Bill Doll &amp; Company, Inc. |
 | Press Representative | Midori Tsuji, Ted Goldsmith, Virginia Holden |
 | Production Stage Manager | Jake Hamilton |
 | Stage Manager | Paul Maloney |
@@ -349,3 +371,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [At the Drop of Another Hat](https://en.wikipedia.org/wiki/At_the_Drop_of_Another_Hat) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/at-the-drop-of-another-hat-3364): opening-night credits, orchestra and understudies.

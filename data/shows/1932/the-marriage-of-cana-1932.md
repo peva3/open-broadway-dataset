@@ -129,6 +129,10 @@ people:
       role: "bookwriter"
       name: "Julian L McDonald"
       person_id: "61085"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Julian L McDonald"
+      person_id: "61085"
     - department: "direction"
       role: "director"
       name: "Anatol Bendukov"
@@ -318,3 +322,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-marriage-of-cana-7902): opening-night credits, orchestra and understudies.

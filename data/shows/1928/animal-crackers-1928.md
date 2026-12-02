@@ -536,8 +536,36 @@ people:
       role: "Musical Director"
       name: "Gustave Salzer"
       person_id: "42279"
+    - department: "music"
+      role: "Composer"
+      name: "Bert Kalmar"
+      person_id: "9878"
+    - department: "music"
+      role: "Composer"
+      name: "Harry Ruby"
+      person_id: "44357"
+    - department: "music"
+      role: "Lyricist"
+      name: "Bert Kalmar"
+      person_id: "9878"
+    - department: "music"
+      role: "Lyricist"
+      name: "Harry Ruby"
+      person_id: "44357"
+    - department: "music"
+      role: "Musical Director"
+      name: "Gus Salzer"
+      person_id: "42211"
     - department: "writing"
       role: "bookwriter"
+      name: "Morrie Ryskind"
+      person_id: "81837"
+    - department: "writing"
+      role: "Book Writer"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "writing"
+      role: "Book Writer"
       name: "Morrie Ryskind"
       person_id: "81837"
     - department: "direction"
@@ -556,6 +584,10 @@ people:
       role: "Musical Staging"
       name: "Russell Markert"
       person_id: "96977"
+    - department: "direction"
+      role: "Director"
+      name: "Oscar Eagle"
+      person_id: "86217"
     - department: "design"
       role: "costume designer"
       name: "Mabel E Johnston"
@@ -576,6 +608,18 @@ people:
       role: "Costume Design"
       name: "Mabel E Johnston"
       person_id: "70978"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Mabel E Johnston"
+      person_id: "70978"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Eaves Costume Company"
+      person_id: "26502"
   producers:
     - role: "producer"
       name: "Sam H Harris"
@@ -767,7 +811,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Musical Director | Gustave Salzer |
+| Composer | Bert Kalmar, Harry Ruby |
+| Lyricist | Bert Kalmar, Harry Ruby |
+| Musical Director | Gus Salzer, Gustave Salzer |
 | lyricist | Harry Ruby |
 | musical director | Gus Salzer |
 
@@ -775,6 +821,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Oscar Eagle |
 | Musical Staging | Russell Markert |
 | Staging | Oscar Eagle |
 | choreographer (musical staging) | Russell Markert |
@@ -785,7 +832,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Eaves Costume Company, Mabel E Johnston |
+| Costume Designer | Eaves Costume Company, Mabel E Johnston |
 | Scenic Design | Raymond Sovey |
+| Scenic Designer | Raymond Sovey |
 | costume designer | Mabel E Johnston |
 | scenic designer | Raymond Sovey |
 
@@ -846,3 +895,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Animal Crackers (musical)](https://en.wikipedia.org/wiki/Animal_Crackers_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/animal-crackers-10753): opening-night credits, orchestra and understudies.

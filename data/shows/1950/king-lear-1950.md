@@ -240,6 +240,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Edmund Gloucester's Bastard Son"
+      performer: "Joseph Wiseman"
+      person_id: "60114"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -258,6 +265,10 @@ people:
       person_id: "57753"
     - department: "direction"
       role: "Staging"
+      name: "John Houseman"
+      person_id: "57753"
+    - department: "direction"
+      role: "Director"
       name: "John Houseman"
       person_id: "57753"
     - department: "design"
@@ -280,6 +291,18 @@ people:
       role: "Costume Design"
       name: "Dorothy Jeakins"
       person_id: "25169"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Dorothy Jeakins"
+      person_id: "25169"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
   producers:
     - role: "producer"
       name: "Robert L Joseph"
@@ -421,6 +444,7 @@ No pre-Broadway engagement recorded.
 | Earl of Kent | Martin Gabel |
 | Edgar | Wesley Addy |
 | Edmund | Joseph Weiseman |
+| Edmund Gloucester's Bastard Son | Joseph Wiseman |
 | Ensemble | Ted Baden |
 | Ensemble | Earl F Simmons |
 | Ensemble | Earl Simmons |
@@ -465,6 +489,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Houseman |
 | Staging | John Houseman |
 | director (staging) | John Houseman |
 
@@ -473,8 +498,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Dorothy Jeakins |
+| Costume Designer | Dorothy Jeakins |
 | Lighting Design | Ralph Alswang |
+| Lighting Designer | Ralph Alswang |
 | Scenic Design | Ralph Alswang |
+| Scenic Designer | Ralph Alswang |
 | costume designer | Dorothy Jeakins |
 | scenic designer | Ralph Alswang |
 
@@ -555,4 +583,5 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [King Lear](https://en.wikipedia.org/wiki/King_Lear) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/king-lear-national-theatre-vault-0000002798): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/king-lear-1900): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

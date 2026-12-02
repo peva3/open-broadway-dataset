@@ -145,6 +145,10 @@ people:
       role: "Staging"
       name: "Hyman Adler"
       person_id: "47842"
+    - department: "direction"
+      role: "Director"
+      name: "Hyman Adler"
+      person_id: "47842"
   producers:
     - role: "Producer"
       name: "Hyman Adler"
@@ -271,6 +275,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Hyman Adler |
 | Staging | Hyman Adler |
 | director (staging) | Hyman Adler |
 
@@ -329,3 +334,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-challenge-of-youth-11034): opening-night credits, orchestra and understudies.

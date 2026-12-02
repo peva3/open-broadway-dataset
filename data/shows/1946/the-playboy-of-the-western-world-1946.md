@@ -183,6 +183,10 @@ people:
       role: "Staging"
       name: "Guthrie McClintic"
       person_id: "42299"
+    - department: "direction"
+      role: "Director"
+      name: "Guthrie McClintic"
+      person_id: "42299"
     - department: "design"
       role: "scenic designer"
       name: "John Boyt"
@@ -193,6 +197,14 @@ people:
       person_id: "56949"
     - department: "design"
       role: "Costume Design"
+      name: "John Boyt"
+      person_id: "56949"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Boyt"
+      person_id: "56949"
+    - department: "design"
+      role: "Costume Designer"
       name: "John Boyt"
       person_id: "56949"
   producers:
@@ -344,6 +356,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Guthrie McClintic |
 | Staging | Guthrie McClintic |
 | director (staging) | Guthrie McClintic |
 
@@ -352,7 +365,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John Boyt |
+| Costume Designer | John Boyt |
 | Scenic Design | John Boyt |
+| Scenic Designer | John Boyt |
 | scenic designer | John Boyt |
 
 ## Producing and Management
@@ -408,3 +423,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Playboy of the Western World](https://en.wikipedia.org/wiki/The_Playboy_of_the_Western_World) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-playboy-of-the-western-world-1471): opening-night credits, orchestra and understudies.

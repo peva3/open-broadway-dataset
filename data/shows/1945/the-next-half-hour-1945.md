@@ -120,6 +120,10 @@ people:
       role: "Staging"
       name: "George S Kaufman"
       person_id: "39348"
+    - department: "direction"
+      role: "Director"
+      name: "George S Kaufman"
+      person_id: "39348"
     - department: "design"
       role: "scenic designer"
       name: "Edward Gilbert"
@@ -134,6 +138,14 @@ people:
       person_id: "27913"
     - department: "design"
       role: "Costume Design"
+      name: "Mary Percy Schenck"
+      person_id: "76173"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Edward Gilbert"
+      person_id: "27913"
+    - department: "design"
+      role: "Costume Designer"
       name: "Mary Percy Schenck"
       person_id: "76173"
   producers:
@@ -174,6 +186,9 @@ people:
     - role: "Press Representative"
       name: "Nat N Dorfman"
       person_id: "83740"
+    - role: "Press Representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -302,6 +317,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George S Kaufman |
 | Staging | George S Kaufman |
 | director (staging) | George S Kaufman |
 
@@ -310,7 +326,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Mary Percy Schenck |
+| Costume Designer | Mary Percy Schenck |
 | Scenic Design | Edward Gilbert |
+| Scenic Designer | Edward Gilbert |
 | costume designer | Mary Percy Schenck |
 | scenic designer | Edward Gilbert |
 
@@ -328,7 +346,7 @@ No music credits recorded.
 | Assistant Stage Manager | Robert Brian |
 | Company Manager | John Henry Mears |
 | General Manager | Ben A Boyar |
-| Press Representative | Nat N Dorfman |
+| Press Representative | Nat Dorfman, Nat N Dorfman |
 | Stage Manager | William McFadden |
 | assistant stage manager | Robert Brian |
 | company manager | John Henry Mears |
@@ -376,3 +394,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-next-half-hour-1735): opening-night credits, orchestra and understudies.

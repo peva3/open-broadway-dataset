@@ -282,6 +282,30 @@ people:
       role: "Music Orchestrations"
       name: "Maurice DePackh"
       person_id: "77127"
+    - department: "music"
+      role: "Composer"
+      name: "Ray Henderson"
+      person_id: "91535"
+    - department: "music"
+      role: "Lyricist"
+      name: "BG DeSylva"
+      person_id: "7993"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lew Brown"
+      person_id: "66922"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Maurice DePackh"
+      person_id: "77127"
+    - department: "writing"
+      role: "Book Writer"
+      name: "William K Wells"
+      person_id: "110976"
+    - department: "writing"
+      role: "Book Writer"
+      name: "George White"
+      person_id: "39604"
     - department: "direction"
       role: "director (staging)"
       name: "George White"
@@ -298,6 +322,10 @@ people:
       role: "Stage Director"
       name: "Sam Ledner"
       person_id: "98134"
+    - department: "direction"
+      role: "Director"
+      name: "George White"
+      person_id: "39604"
     - department: "design"
       role: "costume designer"
       name: "Max Weldy"
@@ -314,6 +342,14 @@ people:
       role: "Costume Design"
       name: "Max Weldy"
       person_id: "77436"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Max Weldy"
+      person_id: "77436"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William Oden Waller"
+      person_id: "111263"
   producers:
     - role: "Producer"
       name: "George White"
@@ -335,6 +371,15 @@ people:
       name: "Ben F Holzman"
       person_id: "9172"
     - role: "Press"
+      name: "Nat N Dorfman"
+      person_id: "83740"
+    - role: "Company Manager"
+      name: "HJ Donovan"
+      person_id: "42806"
+    - role: "Press Representative"
+      name: "Ben F Holzman"
+      person_id: "9172"
+    - role: "Press Representative"
       name: "Nat N Dorfman"
       person_id: "83740"
   orchestra: []
@@ -472,9 +517,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Ray Henderson |
 | Conductor | Maurice DePackh |
+| Lyricist | BG DeSylva, Lew Brown |
 | Music Orchestrations | Maurice DePackh |
 | Musical Director | William Daly |
+| Orchestrator | Maurice DePackh |
 | conductor | Maurice De Packh |
 | lyricist | BG DeSylva |
 | musical director | William Daly |
@@ -483,6 +531,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George White |
 | Stage Director | Sam Ledner |
 | Staging | George White |
 | director (stage director) | Sam Ledner |
@@ -493,7 +542,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Max Weldy |
+| Costume Designer | Max Weldy |
 | Scenic Design | William Oden Waller |
+| Scenic Designer | William Oden Waller |
 | costume designer | Max Weldy |
 | scenic designer | William Oden Waller |
 
@@ -507,7 +558,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | HJ Donovan |
 | Press | Ben F Holzman, Nat N Dorfman |
+| Press Representative | Ben F Holzman, Nat N Dorfman |
 | Stage Manager | Victor Munro |
 | company manager | HJ Donovan |
 | press representative | Ben F Holzman |
@@ -559,3 +612,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/manhattan-mary-10376): opening-night credits, orchestra and understudies.

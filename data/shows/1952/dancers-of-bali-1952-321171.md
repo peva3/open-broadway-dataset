@@ -29,11 +29,114 @@ venues:
     engagements: []
   tours: []
 people:
-  cast: []
+  cast:
+    - character: "Performer"
+      performer: "Anak Agung Anom"
+      person_id: "ibdbp-anakagunganom"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Narrator"
+      performer: "Beryl Berney"
+      person_id: "ibdbp-berylberney"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Kakul"
+      person_id: "ibdbp-kakul"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Anak Agung Oka"
+      person_id: "ibdbp-anakagungoka"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Tjokorda Oka"
+      person_id: "ibdbp-tjokordaoka"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Story Teller"
+      performer: "Winarti Partaningrat"
+      person_id: "ibdbp-winartipartaningrat"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Desak Putu"
+      person_id: "ibdbp-desakputu"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Anak Agung Raka"
+      person_id: "ibdbp-anakagungraka"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ni Gusti Raka"
+      person_id: "ibdbp-nigustiraka"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rinda"
+      person_id: "ibdbp-rinda"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Sampih"
+      person_id: "ibdbp-sampih"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Sangaju"
+      person_id: "ibdbp-sangaju"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Serog"
+      person_id: "ibdbp-serog"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "direction"
+      role: "Director"
+      name: "Anak Agung Gde Mandera"
+      person_id: "ibdbp-anakagunggdemandera"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Richard Harrison Senie"
+      person_id: "92798"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Harrison Senie"
+      person_id: "92798"
   producers:
     - role: "producer"
       name: "Inc. Columbia Artist Theatricals"
@@ -41,7 +144,25 @@ people:
     - role: "Producer"
       name: "The Columbia Concerts Corporation"
       person_id: "pbp-thecolumbiaconcertscorporation"
-  crew: []
+    - role: "Producer"
+      name: "Columbia Artists Management"
+      person_id: "ibdbp-columbiaartistsmanagement"
+    - role: "Producer"
+      name: "John Coast"
+      person_id: "57142"
+  crew:
+    - role: "Company Manager"
+      name: "Richard Skinner"
+      person_id: "93155"
+    - role: "Dance Company Manager"
+      name: "R. Suprapto"
+      person_id: "ibdbp-rsuprapto"
+    - role: "Stage Manager"
+      name: "Thomas Skelton"
+      person_id: "104756"
+    - role: "Press Representative"
+      name: "Isadora Bennett"
+      person_id: "49005"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -78,16 +199,13 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-cast"
   - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -127,7 +245,23 @@ No pre-Broadway engagement recorded.
 
 ## Cast
 
-No cast credits recorded.
+| Character | Performer |
+| --- | --- |
+| Narrator | Beryl Berney |
+| Performer | Anak Agung Anom |
+| Performer | Anak Agung Oka |
+| Performer | Anak Agung Raka |
+| Performer | Desak Putu |
+| Performer | Kakul |
+| Performer | Ni Gusti Raka |
+| Performer | Rinda |
+| Performer | Sampih |
+| Performer | Sangaju |
+| Performer | Serog |
+| Performer | Tjokorda Oka |
+| Story Teller | Winarti Partaningrat |
+
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
@@ -147,22 +281,32 @@ No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Anak Agung Gde Mandera |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Lighting Designer | Richard Harrison Senie |
+| Scenic Designer | Richard Harrison Senie |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | The Columbia Concerts Corporation |
+| Producer | Columbia Artists Management, John Coast, The Columbia Concerts Corporation |
 | producer | Inc. Columbia Artist Theatricals |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | Richard Skinner |
+| Dance Company Manager | R. Suprapto |
+| Press Representative | Isadora Bennett |
+| Stage Manager | Thomas Skelton |
 
 ## Orchestra
 
@@ -191,18 +335,17 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No cast credits recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-cast`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/dancers-of-bali-2335): opening-night credits, orchestra and understudies.

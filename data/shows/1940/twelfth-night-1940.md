@@ -317,6 +317,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Viola"
+      performer: "Helen Hayes"
+      person_id: "pbp-helenhayes"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Toby Belch Olivia's kinsman"
+      performer: "Mark Smith"
+      person_id: "82779"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sea Captain"
+      performer: "Anthony Ross"
+      person_id: "89513"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -329,6 +350,10 @@ people:
       role: "Composer"
       name: "Joseph R. Wood, Jr."
       person_id: "pbp-josephrwoodjr"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Paul Bowles"
+      person_id: "87470"
     - department: "writing"
       role: "playwright"
       name: "William Shakespeare"
@@ -349,6 +374,10 @@ people:
       role: "Director"
       name: "George Shdanoff"
       person_id: "39394"
+    - department: "direction"
+      role: "Director"
+      name: "Margaret Webster"
+      person_id: "72713"
     - department: "design"
       role: "scenic designer"
       name: "Stewart Chaney"
@@ -361,6 +390,14 @@ people:
       role: "Costume Design"
       name: "Michael Chekhov"
       person_id: "78535"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
   producers:
     - role: "producer"
       name: "Gilbert Miller"
@@ -371,6 +408,12 @@ people:
     - role: "Producer"
       name: "The Chekhov Theater Players"
       person_id: "pbp-thechekhovtheaterplayers"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
+    - role: "Producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
   crew:
     - role: "company manager"
       name: "Harry Essex"
@@ -384,6 +427,18 @@ people:
     - role: "press representative"
       name: "Joseph Heidt"
       person_id: "59664"
+    - role: "Company Manager"
+      name: "Harry Essex"
+      person_id: "43945"
+    - role: "Stage Manager"
+      name: "John Cornell"
+      person_id: "57168"
+    - role: "Assistant Stage Manager"
+      name: "Jacqueline Paige"
+      person_id: "50978"
+    - role: "Press Representative"
+      name: "Joseph Heidt"
+      person_id: "90523"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -500,6 +555,7 @@ No pre-Broadway engagement recorded.
 | Page to the Duke | Osbert Chevers |
 | Priest | William Hansen |
 | Sea Captain | Frank Rader |
+| Sea Captain | Anthony Ross |
 | Sebastian | Alex Courtnay |
 | Sebastian | Ronald Bennett |
 | Second Officer | Charles Barnett |
@@ -512,11 +568,13 @@ No pre-Broadway engagement recorded.
 | Sir Andrew Aguecheek | Hurd Hatfield |
 | Sir Toby Belch | Ford Rainey |
 | Sir Toby Belch | Mark Smith |
+| Sir Toby Belch Olivia's kinsman | Mark Smith |
 | Soldier | Anthony Ross |
 | Valentine | Lester Bacharach |
 | Valentine | Philip Huston |
 | Viola | "i" Helen Hayes |
 | Viola | Beatrice Straight |
+| Viola | Helen Hayes |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -537,13 +595,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | Joseph R. Wood, Jr. |
+| Incidental music by | Paul Bowles |
 | composer (incidental music) | Paul Bowles |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
-| Director | George Shdanoff, Michael Chekhov |
+| Director | George Shdanoff, Margaret Webster, Michael Chekhov |
 | director | Margaret Webster |
 
 ## Design
@@ -551,20 +610,26 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Michael Chekhov |
+| Costume Designer | Stewart Chaney |
 | Scenic Design | Michael Chekhov |
+| Scenic Designer | Stewart Chaney |
 | scenic designer | Stewart Chaney |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Michael Chekhov, The Chekhov Theater Players |
+| Producer | Gilbert Miller, Michael Chekhov, The Chekhov Theater Players, The Theatre Guild |
 | producer | Gilbert Miller |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jacqueline Paige |
+| Company Manager | Harry Essex |
+| Press Representative | Joseph Heidt |
+| Stage Manager | John Cornell |
 | assistant stage manager | Jacqueline Paige |
 | company manager | Harry Essex |
 | press representative | Joseph Heidt |
@@ -623,3 +688,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Twelfth Night](https://en.wikipedia.org/wiki/Twelfth_Night) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/twelfth-night-st-james-theatre-vault-0000004236): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/twelfth-night-1034): opening-night credits, orchestra and understudies.

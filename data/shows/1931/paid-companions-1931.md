@@ -113,6 +113,10 @@ people:
       role: "Staging"
       name: "Dan Malloy"
       person_id: "20692"
+    - department: "direction"
+      role: "Director"
+      name: "Dan Malloy"
+      person_id: "20692"
   producers:
     - role: "producer"
       name: "Inc. Seecil Productions"
@@ -238,6 +242,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Dan Malloy |
 | Staging | Dan Malloy |
 | director (staging) | Dan Malloy |
 
@@ -297,3 +302,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/paid-companions-11387): opening-night credits, orchestra and understudies.

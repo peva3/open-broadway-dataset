@@ -296,6 +296,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "A Butler"
+      performer: "Royal Stout"
+      person_id: "ibdbp-royalstout"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -320,12 +327,20 @@ people:
       role: "Staging"
       name: "George S Kaufman"
       person_id: "39348"
+    - department: "direction"
+      role: "Director"
+      name: "George S Kaufman"
+      person_id: "39348"
     - department: "design"
       role: "scenic designer"
       name: "Thompson"
       person_id: "112104"
     - department: "design"
       role: "Scenic Design"
+      name: "Woodman Thompson"
+      person_id: "pbp-woodmanthompson"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Woodman Thompson"
       person_id: "pbp-woodmanthompson"
   producers:
@@ -429,6 +444,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Butler | Stout |
+| A Butler | Royal Stout |
 | A Butler | Royal C. Stout |
 | A Girl | Kathleen Moran |
 | A Nurse | Mary Power |
@@ -489,6 +505,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George S Kaufman |
 | Staging | George S Kaufman |
 | director (staging) | George S Kaufman |
 
@@ -497,6 +514,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Woodman Thompson |
+| Scenic Designer | Woodman Thompson |
 | scenic designer | Thompson |
 
 ## Producing and Management
@@ -554,3 +572,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/tomorrows-a-holiday-12053): opening-night credits, orchestra and understudies.

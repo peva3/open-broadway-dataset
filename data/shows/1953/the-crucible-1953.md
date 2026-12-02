@@ -247,6 +247,14 @@ people:
       role: "Staging"
       name: "Jed Harris"
       person_id: "54127"
+    - department: "direction"
+      role: "Director"
+      name: "Jed Harris"
+      person_id: "54127"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Shirley Berick"
+      person_id: "99888"
     - department: "design"
       role: "scenic designer"
       name: "Boris Aronson"
@@ -261,6 +269,14 @@ people:
       person_id: "12475"
     - department: "design"
       role: "Costume Design"
+      name: "Edith Lutyens"
+      person_id: "27129"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Designer"
       name: "Edith Lutyens"
       person_id: "27129"
   producers:
@@ -328,6 +344,12 @@ people:
     - role: "Company Manager"
       name: "Tom Powers"
       person_id: "105570"
+    - role: "Company Manager"
+      name: "SM Handelsman"
+      person_id: "97709"
+    - role: "Press Representative"
+      name: "James Proctor"
+      person_id: "52038"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -579,6 +601,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Shirley Berick |
+| Director | Jed Harris |
 | Staging | Jed Harris |
 | assistant to the director | Shirley Berick |
 | director (staging) | Jed Harris |
@@ -588,7 +612,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Edith Lutyens |
+| Costume Designer | Edith Lutyens |
 | Scenic Design | Boris Aronson |
+| Scenic Designer | Boris Aronson |
 | costume designer | Edith Lutyens |
 | scenic designer | Boris Aronson |
 
@@ -606,9 +632,9 @@ No guest appearances recorded.
 | Assistant Stage Manager | Donald Marye, Harry Young |
 | Business Manager | Jack Schlissel |
 | Casting | Jane Broder |
-| Company Manager | Sam Handelsman, Tom Powers |
+| Company Manager | SM Handelsman, Sam Handelsman, Tom Powers |
 | General Manager | Louis A Lotito |
-| Press Representative | James D Proctor, Merle Debuskey |
+| Press Representative | James D Proctor, James Proctor, Merle Debuskey |
 | Production Stage Manager | Del Hughes |
 | Stage Manager | Leonard Patrick |
 | assistant stage manager | Harry Young |
@@ -678,5 +704,6 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Crucible](https://en.wikipedia.org/wiki/The_Crucible) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-crucible-martin-beck-theatre-vault-0000008275): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-crucible-2211): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

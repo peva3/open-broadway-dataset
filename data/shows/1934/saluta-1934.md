@@ -484,6 +484,26 @@ people:
       role: "Music Director"
       name: "John L McManus"
       person_id: "57928"
+    - department: "music"
+      role: "Composer"
+      name: "Frank D'Armond"
+      person_id: "35345"
+    - department: "music"
+      role: "Lyricist"
+      name: "William Morrissey"
+      person_id: "111207"
+    - department: "music"
+      role: "Lyricist"
+      name: "Milton Berle"
+      person_id: "80054"
+    - department: "music"
+      role: "Musical Director"
+      name: "John McManus"
+      person_id: "58129"
+    - department: "writing"
+      role: "Book Writer"
+      name: "William Morrissey"
+      person_id: "111207"
     - department: "direction"
       role: "choreographer"
       name: "Boots McKenna"
@@ -531,6 +551,9 @@ people:
     - role: "Producer"
       name: "Arthur Lipper, Jr."
       person_id: "pbp-arthurlipperjr"
+    - role: "Producer"
+      name: "R A Reppil"
+      person_id: "90618"
   crew: []
   orchestra: []
   replacements: []
@@ -698,7 +721,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Frank D'Armond |
+| Lyricist | Milton Berle, William Morrissey |
 | Music Director | John L McManus |
+| Musical Director | John McManus |
 | composer | Frank D'Armond |
 | lyricist | Milton Berle |
 | musical director | John McManus |
@@ -726,7 +752,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Arthur Lipper, Jr. |
+| Producer | Arthur Lipper, Jr., R A Reppil |
 | producer | R A Reppil |
 
 ## Stage Crew
@@ -779,3 +805,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/saluta-11892): opening-night credits, orchestra and understudies.

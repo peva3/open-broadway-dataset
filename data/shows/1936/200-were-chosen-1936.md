@@ -285,12 +285,24 @@ people:
       role: "Staging"
       name: "Worthington Miner"
       person_id: "112130"
+    - department: "direction"
+      role: "Director"
+      name: "C Worthington Miner"
+      person_id: "13876"
+    - department: "direction"
+      role: "Director"
+      name: "J Edward Shugrue"
+      person_id: "49391"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
       person_id: "24343"
     - department: "design"
       role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Donald Oenslager"
       person_id: "24343"
   producers:
@@ -445,6 +457,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | C Worthington Miner, J Edward Shugrue |
 | Staging | J Edward Shugrue, Worthington Miner |
 | director (staging) | J Edward Shugrue |
 
@@ -453,6 +466,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management
@@ -507,3 +521,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/200-were-chosen-12167): opening-night credits, orchestra and understudies.

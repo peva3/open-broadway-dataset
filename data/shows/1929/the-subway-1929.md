@@ -100,6 +100,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "George Clark"
+      performer: "Harry J(ay) Marks"
+      person_id: "ibdbp-harryjaymarks"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,14 +115,25 @@ people:
       role: "playwright"
       name: "Elmer Rice"
       person_id: "30168"
+    - department: "writing"
+      role: "Writer"
+      name: "Elmer Rice"
+      person_id: "30168"
     - department: "direction"
       role: "director (staging)"
+      name: "Adele Gutman Nathan"
+      person_id: "993"
+    - department: "direction"
+      role: "Director"
       name: "Adele Gutman Nathan"
       person_id: "993"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Lenox Hill Players"
+      person_id: "pbp-thelenoxhillplayers"
   crew: []
   orchestra: []
   replacements: []
@@ -206,6 +224,7 @@ No pre-Broadway engagement recorded.
 | Annie Smith | Evah Schwab |
 | Eugene Bohm | Louis John Latzer |
 | George Clark | "ay" Harry J Marks |
+| George Clark | Harry J(ay) Marks |
 | James Bradley | Mitchell Padraic Marcus |
 | Maxwell Hurst | Ben Nelson |
 | Mr. Smith | E Brooks Dascomb |
@@ -236,6 +255,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Adele Gutman Nathan |
 | director (staging) | Adele Gutman Nathan |
 
 ## Design
@@ -246,6 +266,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Lenox Hill Players |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -294,3 +315,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-subway-10841): opening-night credits, orchestra and understudies.

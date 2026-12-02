@@ -113,6 +113,10 @@ people:
       role: "Staging"
       name: "John Van+Druten"
       person_id: "58724"
+    - department: "direction"
+      role: "Director"
+      name: "John Van+Druten"
+      person_id: "58724"
     - department: "design"
       role: "production designer"
       name: "Boris Aronson"
@@ -127,7 +131,22 @@ people:
     - role: "Producer"
       name: "Walter Starcke"
       person_id: "109320"
-  crew: []
+  crew:
+    - role: "Company Manager"
+      name: "Richard Horner"
+      person_id: "92828"
+    - role: "Stage Manager"
+      name: "John Sola"
+      person_id: "58574"
+    - role: "Stage Manager"
+      name: "Wesley Lau"
+      person_id: "109751"
+    - role: "Press Representative"
+      name: "Barry Hyams"
+      person_id: "8543"
+    - role: "Press Representative"
+      name: "Martin Schwartz"
+      person_id: "75354"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -170,7 +189,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -255,6 +273,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Van+Druten |
 | Staging | John Van+Druten |
 | director (staging) | John Van+Druten |
 
@@ -273,7 +292,11 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | Richard Horner |
+| Press Representative | Barry Hyams, Martin Schwartz |
+| Stage Manager | John Sola, Wesley Lau |
 
 ## Orchestra
 
@@ -308,7 +331,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
@@ -321,3 +343,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [I've Got Sixpence](https://en.wikipedia.org/wiki/I%27ve_Got_Sixpence) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/ive-got-sixpence-2367): opening-night credits, orchestra and understudies.

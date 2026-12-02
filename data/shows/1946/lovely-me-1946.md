@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "Arthur Siegel"
+      person_id: "7305"
+    - department: "music"
+      role: "Composer"
+      name: "Jeff Bailey"
+      person_id: "pbp-jeffbailey"
     - department: "writing"
       role: "playwright"
       name: "Jacqueline Susann"
@@ -144,6 +152,14 @@ people:
       role: "Costume Design"
       name: "Eleanore Goldsmith"
       person_id: "29222"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
   producers:
     - role: "producer"
       name: "David Lowe"
@@ -264,7 +280,9 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | Arthur Siegel, Jeff Bailey |
 
 ## Direction and Choreography
 
@@ -279,7 +297,9 @@ No music credits recorded.
 | --- | --- |
 | Costume Design | Eleanore Goldsmith |
 | Lighting Design | Donald Oenslager |
+| Lighting Designer | Donald Oenslager |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | costume designer | Eleanore Goldsmith |
 | scenic designer | Donald Oenslager |
 
@@ -337,3 +357,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/lovely-me-1496): opening-night credits, orchestra and understudies.

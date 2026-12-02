@@ -80,6 +80,10 @@ people:
       role: "Writer"
       name: "Jor Marcy"
       person_id: "pbp-jormarcy"
+    - department: "writing"
+      role: "Writer"
+      name: "Nathan Sherman"
+      person_id: "83947"
     - department: "direction"
       role: "director (staging)"
       name: "Nathan Sherman"
@@ -88,6 +92,10 @@ people:
       role: "Staging"
       name: "Jor Marcy"
       person_id: "pbp-jormarcy"
+    - department: "direction"
+      role: "Director"
+      name: "Nathan Sherman"
+      person_id: "83947"
     - department: "design"
       role: "scenic designer"
       name: "Samuel L Tabor"
@@ -98,6 +106,14 @@ people:
       person_id: "pbp-walterstreet"
     - department: "design"
       role: "Scenic Design"
+      name: "Samuel L Tabor"
+      person_id: "98372"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Walter Street"
+      person_id: "pbp-walterstreet"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Samuel L Tabor"
       person_id: "98372"
   producers:
@@ -223,6 +239,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Nathan Sherman |
 | Staging | Jor Marcy |
 | director (staging) | Nathan Sherman |
 
@@ -231,6 +248,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Samuel L Tabor, Walter Street |
+| Scenic Designer | Samuel L Tabor, Walter Street |
 | scenic designer | Samuel L Tabor |
 
 ## Producing and Management
@@ -286,3 +304,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/late-wisdom-11866): opening-night credits, orchestra and understudies.

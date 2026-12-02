@@ -438,6 +438,34 @@ people:
       role: "Musical Director"
       name: "Val Ernie"
       person_id: "106527"
+    - department: "music"
+      role: "Composer"
+      name: "Bert Kalmar"
+      person_id: "9878"
+    - department: "music"
+      role: "Composer"
+      name: "Harry Ruby"
+      person_id: "44357"
+    - department: "music"
+      role: "Lyricist"
+      name: "Bert Kalmar"
+      person_id: "9878"
+    - department: "music"
+      role: "Lyricist"
+      name: "Harry Ruby"
+      person_id: "44357"
+    - department: "writing"
+      role: "Book Writer"
+      name: "George Jessel"
+      person_id: "38940"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Bert Kalmar"
+      person_id: "9878"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Harry Ruby"
+      person_id: "44357"
     - department: "direction"
       role: "choreographer"
       name: "Carl Randall"
@@ -625,6 +653,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Bert Kalmar, Harry Ruby |
+| Lyricist | Bert Kalmar, Harry Ruby |
 | Musical Director | Val Ernie |
 | lyricist | Harry Ruby |
 | musical director | Val Ernie |
@@ -700,3 +730,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/high-kickers-1124): opening-night credits, orchestra and understudies.

@@ -130,6 +130,10 @@ people:
       role: "Writer"
       name: "Daniel Jarrett"
       person_id: "20956"
+    - department: "writing"
+      role: "Writer"
+      name: "Dan Jarrett"
+      person_id: "20672"
     - department: "direction"
       role: "director (staging)"
       name: "Dan Jarrett"
@@ -138,6 +142,10 @@ people:
       role: "Staging"
       name: "Daniel Jarrett"
       person_id: "20956"
+    - department: "direction"
+      role: "Director"
+      name: "Dan Jarrett"
+      person_id: "20672"
   producers:
     - role: "producer"
       name: "Dimitri Tiomkin"
@@ -266,6 +274,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Dan Jarrett |
 | Staging | Daniel Jarrett |
 | director (staging) | Dan Jarrett |
 
@@ -325,3 +334,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/keeping-expenses-down-11653): opening-night credits, orchestra and understudies.

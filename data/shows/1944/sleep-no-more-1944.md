@@ -174,6 +174,10 @@ people:
       role: "Scenic Design"
       name: "Albert A Ostrander"
       person_id: "1992"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Albert A Ostrander"
+      person_id: "1992"
   producers:
     - role: "producer"
       name: "Clyde Elliott"
@@ -181,7 +185,16 @@ people:
     - role: "Producer"
       name: "Clyde Elliott"
       person_id: "19203"
-  crew: []
+  crew:
+    - role: "General Manager"
+      name: "Chandos Sweet"
+      person_id: "15803"
+    - role: "Stage Manager"
+      name: "Louis Cruger"
+      person_id: "69030"
+    - role: "Press Representative"
+      name: "Hal Olver"
+      person_id: "ibdbp-halolver"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -224,7 +237,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -338,6 +350,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Albert A Ostrander |
+| Scenic Designer | Albert A Ostrander |
 | scenic designer | Albert A Ostrander |
 
 ## Producing and Management
@@ -349,7 +362,11 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| General Manager | Chandos Sweet |
+| Press Representative | Hal Olver |
+| Stage Manager | Louis Cruger |
 
 ## Orchestra
 
@@ -380,7 +397,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
@@ -393,3 +409,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sleep No More](https://en.wikipedia.org/wiki/Sleep_No_More) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/sleep-no-more-1323): opening-night credits, orchestra and understudies.

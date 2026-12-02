@@ -164,6 +164,10 @@ people:
       role: "lyricist"
       name: "W H Auden"
       person_id: "108434"
+    - department: "music"
+      role: "Lyricist"
+      name: "W H Auden"
+      person_id: "108434"
     - department: "writing"
       role: "playwright"
       name: "Ernst Toller"
@@ -178,6 +182,10 @@ people:
       person_id: "16485"
     - department: "direction"
       role: "Staging"
+      name: "Charles Hopkins"
+      person_id: "82668"
+    - department: "direction"
+      role: "Director"
       name: "Charles Hopkins"
       person_id: "82668"
     - department: "design"
@@ -198,6 +206,18 @@ people:
       person_id: "9169"
     - department: "design"
       role: "Lighting Design"
+      name: "Feder"
+      person_id: "pbp-feder"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lester Lang"
+      person_id: "66839"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Feder"
       person_id: "pbp-feder"
   producers:
@@ -330,12 +350,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Lyricist | W H Auden |
 | lyricist | W H Auden |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Charles Hopkins |
 | Staging | Charles Hopkins |
 | director (staging) | Charles Hopkins |
 
@@ -344,8 +366,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ben Edwards |
+| Costume Designer | Ben Edwards |
 | Lighting Design | Feder |
+| Lighting Designer | Feder |
 | Scenic Design | Lester Lang |
+| Scenic Designer | Lester Lang |
 | costume designer | Ben Edwards |
 | scenic designer | Lester Lang |
 
@@ -403,3 +428,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/no-more-peace-12364): opening-night credits, orchestra and understudies.

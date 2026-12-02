@@ -180,6 +180,10 @@ people:
       role: "Staging"
       name: "Arthur Hopkins"
       person_id: "7072"
+    - department: "direction"
+      role: "Director"
+      name: "Arthur Hopkins"
+      person_id: "7072"
   producers:
     - role: "Producer"
       name: "Arthur Hopkins"
@@ -311,6 +315,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arthur Hopkins |
 | Staging | Arthur Hopkins |
 | director (staging) | Arthur Hopkins |
 
@@ -369,3 +374,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-channel-road-10959): opening-night credits, orchestra and understudies.

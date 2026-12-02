@@ -317,6 +317,18 @@ people:
       role: "Additional Orchestration"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "music"
+      role: "Composer"
+      name: "Sigmund Romberg"
+      person_id: "100216"
+    - department: "music"
+      role: "Lyricist"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "writing"
       role: "Adaptation (\"The Happy Alienist\")"
       name: "Wallace Smith"
@@ -325,6 +337,10 @@ people:
       role: "Adaptation (\"The Happy Alienist\")"
       name: "Eric Von Stroheim"
       person_id: "pbp-ericvonstroheim"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Frank Mandel"
+      person_id: "35716"
     - department: "direction"
       role: "director (book staging)"
       name: "José Ruben"
@@ -347,6 +363,14 @@ people:
       person_id: "91802"
     - department: "design"
       role: "Costume Design"
+      name: "Kay Morrison"
+      person_id: "62867"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Costume Designer"
       name: "Kay Morrison"
       person_id: "62867"
   producers:
@@ -531,8 +555,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestration | Robert Russell Bennett |
+| Composer | Sigmund Romberg |
+| Lyricist | Oscar Hammerstein II |
 | Musical Director | Robert Emmett Dolan |
 | Orchestration | Don Walker |
+| Orchestrator | Don Walker |
 | musical director | Robert Emmett Dolan |
 | orchestrator | Don Walker |
 | orchestrator (additional orchestrations) | Russell Bennett |
@@ -549,7 +576,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Kay Morrison |
+| Costume Designer | Kay Morrison |
 | Scenic Design | Raymond Sovey |
+| Scenic Designer | Raymond Sovey |
 | costume designer | Kay Morrison |
 | scenic designer | Raymond Sovey |
 
@@ -618,3 +647,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [May Wine](https://en.wikipedia.org/wiki/May_Wine) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/may-wine-12039): opening-night credits, orchestra and understudies.

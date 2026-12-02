@@ -202,6 +202,14 @@ people:
       role: "Costume Design"
       name: "Jean Denis Malclés"
       person_id: "53822"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Félix Labisse"
+      person_id: "37253"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jean Denis Malclés"
+      person_id: "53822"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -237,6 +245,9 @@ people:
     - role: "General Press Representative"
       name: "Martin Feinstein"
       person_id: "75249"
+    - role: "Company Manager"
+      name: "Edward Haas"
+      person_id: "27946"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -379,7 +390,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jean Denis Malclés |
+| Costume Designer | Jean Denis Malclés |
 | Scenic Design | Félix Labisse |
+| Scenic Designer | Félix Labisse |
 | costume designer | Jean Denis Malclés |
 | scenic designer | Félix Labisse |
 
@@ -395,7 +408,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Edward A Haas |
+| Company Manager | Edward A Haas, Edward Haas |
 | General Press Representative | Martin Feinstein |
 | Production Stage Manager | Carmen Capalbo |
 | Stage Manager for Compagnie Madeleine Renaud / Jean-Louis Barrault | Roger Guttin |
@@ -458,3 +471,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Occupe-toi d'Amélie!](https://en.wikipedia.org/wiki/Occupe-toi_d%27Am%C3%A9lie%21) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/occupe-toi-damelie-2362): opening-night credits, orchestra and understudies.

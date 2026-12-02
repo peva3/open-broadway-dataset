@@ -884,6 +884,22 @@ people:
       role: "Vocal Arrangements"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "music"
+      role: "Composer"
+      name: "Harold J Rome"
+      person_id: "43326"
+    - department: "music"
+      role: "Lyricist"
+      name: "Harold J Rome"
+      person_id: "43326"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Lehman Engel"
+      person_id: "65787"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "writing"
       role: "sketches"
       name: "Arnold Auerbach"
@@ -892,6 +908,10 @@ people:
       role: "Sketches"
       name: "Arnold M. Auerbach"
       person_id: "pbp-arnoldmauerbach"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Arnold Auerbach"
+      person_id: "6695"
     - department: "direction"
       role: "choreographer"
       name: "Helen Tamiris"
@@ -902,6 +922,10 @@ people:
       person_id: "57054"
     - department: "direction"
       role: "Staging"
+      name: "John C Wilson"
+      person_id: "57054"
+    - department: "direction"
+      role: "Director"
       name: "John C Wilson"
       person_id: "57054"
     - department: "design"
@@ -918,6 +942,14 @@ people:
       person_id: "79944"
     - department: "design"
       role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Miles White"
+      person_id: "79944"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Peggy Clark"
       person_id: "88510"
   producers:
@@ -1238,9 +1270,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Harold J Rome |
+| Lyricist | Harold J Rome |
 | Music Orchestrator | Don Walker |
 | Musical Director | Lehman Engel |
+| Orchestrator | Don Walker |
 | Vocal Arrangements | Lehman Engel |
+| Vocal arrangements by | Lehman Engel |
 | composer (additional) | Don Walker |
 | lyricist | Harold J Rome |
 | musical director | Lehman Engel |
@@ -1249,6 +1285,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John C Wilson |
 | Staging | John C Wilson |
 | choreographer | Helen Tamiris |
 | director (staging) | John C Wilson |
@@ -1258,7 +1295,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Miles White |
+| Costume Designer | Miles White |
 | Lighting Design | Peggy Clark |
+| Lighting Designer | Peggy Clark |
 | costume designer | Miles White |
 | lighting designer | Peggy Clark |
 
@@ -1357,5 +1396,6 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/bless-you-all-1896): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -330,8 +330,28 @@ people:
       role: "Orchestrations"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "music"
+      role: "Composer"
+      name: "David Raksin"
+      person_id: "22177"
+    - department: "music"
+      role: "Lyricist"
+      name: "June Carroll"
+      person_id: "61393"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
     - department: "writing"
       role: "bookwriter"
+      name: "Robert Duke"
+      person_id: "94012"
+    - department: "writing"
+      role: "Book Writer"
+      name: "June Carroll"
+      person_id: "61393"
+    - department: "writing"
+      role: "Book Writer"
       name: "Robert Duke"
       person_id: "94012"
     - department: "direction"
@@ -350,6 +370,10 @@ people:
       role: "Choreographer"
       name: "Charles Weidman"
       person_id: "17134"
+    - department: "direction"
+      role: "Director"
+      name: "Eugene S Bryden"
+      person_id: "32433"
     - department: "design"
       role: "scenic designer"
       name: "Edward Gilbert"
@@ -364,6 +388,14 @@ people:
       person_id: "27913"
     - department: "design"
       role: "Costume Design"
+      name: "Kathryn Kuhn"
+      person_id: "62645"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Edward Gilbert"
+      person_id: "27913"
+    - department: "design"
+      role: "Costume Designer"
       name: "Kathryn Kuhn"
       person_id: "62645"
   producers:
@@ -518,7 +550,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | David Raksin |
+| Lyricist | June Carroll |
 | Orchestrations | Robert Russell Bennett |
+| Orchestrator | Robert Russell Bennett |
 | composer | David Raksin |
 | lyricist | June Carroll |
 | orchestrator | Robert Russell Bennett |
@@ -528,6 +563,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Charles Weidman |
+| Director | Eugene S Bryden |
 | Staging | Eugene S Bryden |
 | choreographer | Charles Weidman |
 | director (staging) | Eugene S Bryden |
@@ -537,7 +573,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Kathryn Kuhn |
+| Costume Designer | Kathryn Kuhn |
 | Scenic Design | Edward Gilbert |
+| Scenic Designer | Edward Gilbert |
 | costume designer | Kathryn Kuhn |
 | scenic designer | Edward Gilbert |
 
@@ -597,3 +635,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/if-the-shoe-fits-1490): opening-night credits, orchestra and understudies.

@@ -163,6 +163,10 @@ people:
       role: "Scenic Design"
       name: "Ned Crane"
       person_id: "84037"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ned Crane"
+      person_id: "84037"
   producers:
     - role: "producer"
       name: "Mark Linder"
@@ -302,6 +306,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Ned Crane |
+| Scenic Designer | Ned Crane |
 | scenic designer | Ned Crane |
 
 ## Producing and Management
@@ -356,3 +361,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/triplets-11627): opening-night credits, orchestra and understudies.

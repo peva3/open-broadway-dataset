@@ -283,8 +283,36 @@ people:
       role: "Music Orchestrations"
       name: "Henry Redfield"
       person_id: "46339"
+    - department: "music"
+      role: "Lyricist"
+      name: "Bud Green"
+      person_id: "13378"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stanley Adams"
+      person_id: "100834"
+    - department: "music"
+      role: "Composer"
+      name: "Sam H Stept"
+      person_id: "98099"
+    - department: "music"
+      role: "Composer"
+      name: "Jesse Greer"
+      person_id: "pbp-jessegreer"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Charles L Cooke"
+      person_id: "16590"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Henry Redfield"
+      person_id: "46339"
     - department: "writing"
       role: "bookwriter"
+      name: "Estelle Morando"
+      person_id: "31792"
+    - department: "writing"
+      role: "Book Writer"
       name: "Estelle Morando"
       person_id: "31792"
     - department: "direction"
@@ -293,6 +321,10 @@ people:
       person_id: "104142"
     - department: "direction"
       role: "Staging"
+      name: "Theodore Hammerstein"
+      person_id: "104142"
+    - department: "direction"
+      role: "Director"
       name: "Theodore Hammerstein"
       person_id: "104142"
     - department: "design"
@@ -313,6 +345,18 @@ people:
       person_id: "82660"
     - department: "design"
       role: "Costume Design"
+      name: "Billi Livingston"
+      person_id: "11334"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tom Adrian Cracraft"
+      person_id: "105272"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Brooks"
+      person_id: "82660"
+    - department: "design"
+      role: "Costume Designer"
       name: "Billi Livingston"
       person_id: "11334"
   producers:
@@ -466,8 +510,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Jesse Greer, Sam H Stept |
+| Lyricist | Bud Green, Stanley Adams |
 | Music Orchestrations | Charles L Cooke, Henry Redfield |
 | Musical Director | Max Hoffman Sr. |
+| Orchestrator | Charles L Cooke, Henry Redfield |
 | composer | Sam H Stept |
 | composer (additional music) | Serge Walter |
 | lyricist | Bud Green |
@@ -478,6 +525,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Theodore Hammerstein |
 | Staging | Theodore Hammerstein |
 | director (staging) | Theodore Hammerstein |
 
@@ -486,7 +534,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Billi Livingston, Brooks |
+| Costume Designer | Billi Livingston, Brooks |
 | Scenic Design | Tom Adrian Cracraft |
+| Scenic Designer | Tom Adrian Cracraft |
 | costume designer | Billi Livingston |
 | scenic designer | Tom Adrian Cracraft |
 
@@ -551,3 +601,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Shady Lady (musical)](https://en.wikipedia.org/wiki/Shady_Lady_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/shady-lady-7909): opening-night credits, orchestra and understudies.

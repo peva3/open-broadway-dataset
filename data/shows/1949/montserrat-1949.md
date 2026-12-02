@@ -169,6 +169,10 @@ people:
       role: "Staging"
       name: "Lillian Hellman"
       person_id: "67412"
+    - department: "direction"
+      role: "Director"
+      name: "Lillian Hellman"
+      person_id: "67412"
     - department: "design"
       role: "scenic designer"
       name: "Howard Bay"
@@ -183,6 +187,14 @@ people:
       person_id: "47356"
     - department: "design"
       role: "Costume Design"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Designer"
       name: "Irene Sharaff"
       person_id: "48549"
   producers:
@@ -362,6 +374,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Lillian Hellman |
 | Staging | Lillian Hellman |
 | director (staging) | Lillian Hellman |
 
@@ -370,7 +383,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Irene Sharaff |
+| Costume Designer | Irene Sharaff |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 | costume designer | Irene Sharaff |
 | scenic designer | Howard Bay |
 
@@ -442,4 +457,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/montserrat-2127): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

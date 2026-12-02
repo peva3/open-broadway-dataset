@@ -198,6 +198,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mrs. Bardell"
+      performer: "Norah Howard"
+      person_id: "85231"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -233,7 +240,25 @@ people:
     - role: "Producer"
       name: "The Playwrights' Company"
       person_id: "103876"
-  crew: []
+  crew:
+    - role: "Business Manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "Stage Manager"
+      name: "Phil Stein"
+      person_id: "89631"
+    - role: "Stage Manager"
+      name: "Norman Shelly"
+      person_id: "85494"
+    - role: "Press Representative"
+      name: "William Fields"
+      person_id: "110608"
+    - role: "Press Representative"
+      name: "Walter Alford"
+      person_id: "108912"
+    - role: "Press Representative"
+      name: "Pat Butler"
+      person_id: "86768"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -291,7 +316,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -353,6 +377,7 @@ No pre-Broadway engagement recorded.
 | Mr. Weller | Louis Hector |
 | Mr. Winkle | Derek Tansley |
 | Mrs. Bardell | Nora Howard |
+| Mrs. Bardell | Norah Howard |
 | Mrs. Cluppins | Lucie Lancaster |
 | Mrs. Leo Hunter | Estelle Winwood |
 | Mrs. Weller | Philippa Bevans |
@@ -401,7 +426,11 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Business Manager | Victor Samrock |
+| Press Representative | Pat Butler, Walter Alford, William Fields |
+| Stage Manager | Norman Shelly, Phil Stein |
 
 ## Orchestra
 
@@ -447,7 +476,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
@@ -458,4 +486,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/mr-pickwick-2336): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

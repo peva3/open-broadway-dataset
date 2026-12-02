@@ -61,12 +61,20 @@ people:
       role: "Staging"
       name: "Cornelia Otis Skinner"
       person_id: "19808"
+    - department: "direction"
+      role: "Director"
+      name: "Cornelia Otis Skinner"
+      person_id: "19808"
     - department: "design"
       role: "costume designer"
       name: "Helene Pons"
       person_id: "45824"
     - department: "design"
       role: "Costume Design"
+      name: "Helene Pons"
+      person_id: "45824"
+    - department: "design"
+      role: "Costume Designer"
       name: "Helene Pons"
       person_id: "45824"
   producers:
@@ -185,6 +193,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Cornelia Otis Skinner |
 | Staging | Cornelia Otis Skinner |
 | director (staging) | Cornelia Otis Skinner |
 
@@ -193,6 +202,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Helene Pons |
+| Costume Designer | Helene Pons |
 | costume designer | Helene Pons |
 
 ## Producing and Management
@@ -248,3 +258,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/mansion-on-the-hudson-9731): opening-night credits, orchestra and understudies.

@@ -107,6 +107,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Fred Morgan"
+      performer: "Royal Stout"
+      person_id: "ibdbp-royalstout"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -127,12 +134,20 @@ people:
       role: "Staging"
       name: "Robert Ober"
       person_id: "94618"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Ober"
+      person_id: "94618"
     - department: "design"
       role: "scenic designer"
       name: "P Dodd Ackerman"
       person_id: "86450"
     - department: "design"
       role: "Scenic Design"
+      name: "P Dodd Ackerman"
+      person_id: "86450"
+    - department: "design"
+      role: "Scenic Designer"
       name: "P Dodd Ackerman"
       person_id: "86450"
   producers:
@@ -235,6 +250,7 @@ No pre-Broadway engagement recorded.
 | Electrician | Richard Reeves |
 | Esmond Rockwell | William Balfour |
 | Fred Morgan | Stout |
+| Fred Morgan | Royal Stout |
 | Fred Morgan | Royal C. Stout |
 | Jean Standing | Helene Calahan |
 | Peony Rockwell | Kay Linaker |
@@ -262,6 +278,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Ober |
 | Staging | Robert Ober |
 | director (staging) | Robert Ober |
 
@@ -270,6 +287,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | P Dodd Ackerman |
+| Scenic Designer | P Dodd Ackerman |
 | scenic designer | P Dodd Ackerman |
 
 ## Producing and Management
@@ -324,3 +342,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/yesterdays-orchids-10685): opening-night credits, orchestra and understudies.

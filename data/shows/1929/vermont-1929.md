@@ -141,6 +141,10 @@ people:
       role: "Staging"
       name: "Sam Forrest"
       person_id: "98082"
+    - department: "direction"
+      role: "Director"
+      name: "Sam Forrest"
+      person_id: "98082"
   producers:
     - role: "producer"
       name: "George M Cohan"
@@ -270,6 +274,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Sam Forrest |
 | Staging | Sam Forrest |
 | director (staging) | Sam Forrest |
 
@@ -329,3 +334,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/vermont-10822): opening-night credits, orchestra and understudies.

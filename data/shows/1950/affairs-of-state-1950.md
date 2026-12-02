@@ -99,6 +99,10 @@ people:
       role: "Staging"
       name: "Louis Verneuil"
       person_id: "69299"
+    - department: "direction"
+      role: "Director"
+      name: "Louis Verneuil"
+      person_id: "69299"
     - department: "design"
       role: "costume designer"
       name: "Dorothy Jenkins"
@@ -115,6 +119,14 @@ people:
       role: "Costume Design"
       name: "Dorothy Jeakins"
       person_id: "25169"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Dorothy Jeakins"
+      person_id: "25169"
   producers:
     - role: "producer"
       name: "Richard W Krakauer"
@@ -125,6 +137,9 @@ people:
     - role: "Producer"
       name: "Fred F Finklehoffe"
       person_id: "36396"
+    - role: "Producer"
+      name: "Richard W. Krakeur"
+      person_id: "ibdbp-richardwkrakeur"
   crew:
     - role: "stage manager"
       name: "Elmer Brown"
@@ -156,6 +171,12 @@ people:
     - role: "Press Representative"
       name: "Harvey B Sabinson"
       person_id: "44551"
+    - role: "General Press Representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
+    - role: "Press Representative"
+      name: "Harvey Sabinson"
+      person_id: "ibdbp-harveysabinson"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -291,6 +312,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Louis Verneuil |
 | Staging | Louis Verneuil |
 | director (staging) | Louis Verneuil |
 
@@ -299,7 +321,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Dorothy Jeakins |
+| Costume Designer | Dorothy Jeakins |
 | Scenic Design | Paul Morrison |
+| Scenic Designer | Paul Morrison |
 | costume designer | Dorothy Jenkins |
 | scenic designer | Paul Morrison |
 
@@ -307,7 +331,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Fred F Finklehoffe, Richard W Krakauer |
+| Producer | Fred F Finklehoffe, Richard W Krakauer, Richard W. Krakeur |
 | producer | Richard W Krakauer |
 
 ## Stage Crew
@@ -315,8 +339,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | General Manager | Paul Vroom |
-| General Press Representative | Karl N Bernstein |
-| Press Representative | Harvey B Sabinson |
+| General Press Representative | Karl Bernstein, Karl N Bernstein |
+| Press Representative | Harvey B Sabinson, Harvey Sabinson |
 | Production Stage Manager | Herman Shapiro |
 | Stage Manager | Elmer Brown |
 | general manager | Paul Vroom |
@@ -382,4 +406,5 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Affairs of State](https://en.wikipedia.org/wiki/Affairs_of_State) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/affairs-of-state-2158): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

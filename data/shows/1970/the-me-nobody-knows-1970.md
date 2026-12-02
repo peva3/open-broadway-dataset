@@ -173,6 +173,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Danny Beard"
+      person_id: "21147"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Marley Sims"
+      person_id: "74881"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -194,6 +206,18 @@ people:
       person_id: "28320"
     - department: "music"
       role: "Music Orchestrations"
+      name: "Gary William Friedman"
+      person_id: "37785"
+    - department: "music"
+      role: "Composer"
+      name: "Gary William Friedman"
+      person_id: "37785"
+    - department: "music"
+      role: "Lyricist"
+      name: "Will Holt"
+      person_id: "109980"
+    - department: "music"
+      role: "Orchestrator"
       name: "Gary William Friedman"
       person_id: "37785"
     - department: "writing"
@@ -232,6 +256,10 @@ people:
       role: "Publicity Director"
       name: "Samuel J Friedman"
       person_id: "98353"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Gerri Dean"
+      person_id: "40083"
     - department: "design"
       role: "costume designer"
       name: "Patricia Quinn Stuart"
@@ -246,6 +274,18 @@ people:
       person_id: "18736"
     - department: "design"
       role: "Costume Design"
+      name: "Patricia Quinn Stuart"
+      person_id: "87092"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Clarke Dunham"
+      person_id: "18736"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Clarke Dunham"
+      person_id: "18736"
+    - department: "design"
+      role: "Costume Designer"
       name: "Patricia Quinn Stuart"
       person_id: "87092"
   producers:
@@ -270,6 +310,9 @@ people:
     - role: "Associate to the Producer"
       name: "Sidney Annis"
       person_id: "100057"
+    - role: "Assistant to the Producer"
+      name: "Erlinda Zetlin"
+      person_id: "31407"
   crew:
     - role: "assistant stage manager"
       name: "G Dean"
@@ -319,6 +362,12 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Press Representative"
+      name: "Louise Ment"
+      person_id: "69553"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -597,6 +646,8 @@ Roles are alphabetical; the source does not preserve billing order.
 | Understudy | Lenny Bari | Understudy/Swing |
 | Understudy | Roy Bailey | Understudy/Swing |
 | Understudy | Edloe | Understudy/Swing |
+| Understudy/Swing | Danny Beard | Understudy/Swing |
+| Understudy/Swing | Marley Sims | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -620,8 +671,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Gary William Friedman |
+| Lyricist | Will Holt |
 | Music Orchestrations | Gary William Friedman |
 | Musical Director | Edward Strauss |
+| Orchestrator | Gary William Friedman |
 | musical director | Edward Strauss |
 | orchestrations/arrangements | Gary William Friedman |
 | orchestrator | Gary William Friedman |
@@ -630,6 +684,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant. to the Choreographer | Gerri Dean |
 | Director | Robert H Livingston |
 | Publicity Director | Samuel J Friedman |
 | assistant to the choreographer | Gerri Dean |
@@ -642,14 +697,18 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Patricia Quinn Stuart |
+| Costume Designer | Patricia Quinn Stuart |
 | Lighting Design | Clarke Dunham |
+| Lighting Designer | Clarke Dunham |
 | Scenic Design | Clarke Dunham |
+| Scenic Designer | Clarke Dunham |
 | costume designer | Patricia Quinn Stuart |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Erlinda Zetlin |
 | Associate to the Producer | Sidney Annis |
 | Producer | Jeff Britton |
 | assistant to the producer | Erlinda Zetlin |
@@ -662,10 +721,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash, Matthew Serino, The Blaine Thompson Agency |
+| Advertising | Ingram Ash, Matthew Serino, The Blaine Thompson Agency, The Blaine Thompson Company |
 | Casting | Erlinda Zetlin |
 | General Manager | Jose Véga, Malcolm Allen |
-| Press Representative | Louise Weiner Ment |
+| Press Representative | Louise Ment, Louise Weiner Ment |
 | Production Stage Manager | Martha Knight |
 | Stage Manager | G Dean, Jason Travis |
 | advertising | Matthew Serino |
@@ -746,5 +805,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Me Nobody Knows](https://en.wikipedia.org/wiki/The_Me_Nobody_Knows) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-me-nobody-knows-3572): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

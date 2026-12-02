@@ -361,7 +361,7 @@ people:
       note: null
     - character: "\"Dusty\""
       performer: "Clinton \"Dusty\" Fletcher"
-      person_id: "pbp-clintondustyfletcher"
+      person_id: "ibdbp-clintondustyfletcher"
       billing: null
       start: null
       end: null
@@ -449,7 +449,7 @@ people:
     - department: "design"
       role: "Costume Design"
       name: "Lili"
-      person_id: "pbp-lili"
+      person_id: "ibdbp-lili"
   producers:
     - role: "producer"
       name: "Irving Cooper"

@@ -62,6 +62,10 @@ people:
       role: "Choreography"
       name: "Sylvia Manning"
       person_id: "102689"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Sylvia Manning"
+      person_id: "102689"
     - department: "design"
       role: "scenic designer"
       name: "Andrei Hudiakoff"
@@ -72,6 +76,14 @@ people:
       person_id: "4626"
     - department: "design"
       role: "Costume Design"
+      name: "Andrei Hudiakoff"
+      person_id: "4626"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Andrei Hudiakoff"
+      person_id: "4626"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Andrei Hudiakoff"
       person_id: "4626"
   producers:
@@ -192,6 +204,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Sylvia Manning |
 | Choreography | Sylvia Manning |
 | Director | Turner Bullock |
 | choreographer | Sylvia Manning |
@@ -202,7 +215,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Andrei Hudiakoff |
+| Costume Designer | Andrei Hudiakoff |
 | Scenic Design | Andrei Hudiakoff |
+| Scenic Designer | Andrei Hudiakoff |
 | scenic designer | Andrei Hudiakoff |
 
 ## Producing and Management
@@ -258,3 +273,4 @@ Flags: `no-cast`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-emperors-new-clothes-12085): opening-night credits, orchestra and understudies.

@@ -183,12 +183,20 @@ people:
       role: "Staging"
       name: "William B Friedlander"
       person_id: "110202"
+    - department: "direction"
+      role: "Director"
+      name: "William B Friedlander"
+      person_id: "110202"
     - department: "design"
       role: "scenic designer"
       name: "Karl O Amend"
       person_id: "61923"
     - department: "design"
       role: "Scenic Design"
+      name: "Karl O Amend"
+      person_id: "61923"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Karl O Amend"
       person_id: "61923"
   producers:
@@ -326,6 +334,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | William B Friedlander |
 | Staging | William B Friedlander |
 | director (staging) | William B Friedlander |
 
@@ -334,6 +343,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Karl O Amend |
+| Scenic Designer | Karl O Amend |
 | scenic designer | Karl O Amend |
 
 ## Producing and Management
@@ -388,3 +398,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/right-next-to-broadway-1395): opening-night credits, orchestra and understudies.

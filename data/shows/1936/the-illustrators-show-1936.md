@@ -437,6 +437,46 @@ people:
       role: "Sketches"
       name: "Kenneth Webb"
       person_id: "63474"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Harry Evans"
+      person_id: "43947"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Max Liebman"
+      person_id: "77361"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Hi Alexander"
+      person_id: "pbp-hialexander"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Frank Gabrielson"
+      person_id: "35470"
+    - department: "writing"
+      role: "Sketches by"
+      name: "David Lesan"
+      person_id: "21985"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Kenneth Webb"
+      person_id: "63474"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Donald Blackwell"
+      person_id: "24178"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Napie Moore"
+      person_id: "pbp-napiemoore"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Otto Soglow"
+      person_id: "86380"
+    - department: "writing"
+      role: "Sketches staged by"
+      name: "Allen Delano"
+      person_id: "3755"
     - department: "direction"
       role: "choreographer"
       name: "Carl Randall"
@@ -463,6 +503,14 @@ people:
       person_id: "6682"
     - department: "design"
       role: "Costume Design"
+      name: "Carl Sidney"
+      person_id: "14385"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Arne Lundborg"
+      person_id: "6682"
+    - department: "design"
+      role: "Costume Designer"
       name: "Carl Sidney"
       person_id: "14385"
   producers:
@@ -645,7 +693,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Carl Sidney |
+| Costume Designer | Carl Sidney |
 | Scenic Design | Arne Lundborg |
+| Scenic Designer | Arne Lundborg |
 | costume designer | Carl Sidney |
 | scenic designer | Arne Lundborg |
 
@@ -715,3 +765,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-illustrators-show-12063): opening-night credits, orchestra and understudies.

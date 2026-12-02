@@ -133,6 +133,10 @@ people:
       role: "Scenic Design"
       name: "Roger K Furse"
       person_id: "95403"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Roger K Furse"
+      person_id: "95403"
   producers:
     - role: "producer (in association with)"
       name: "George Jessel"
@@ -169,6 +173,15 @@ people:
       name: "Albert A Cohen"
       person_id: "1990"
     - role: "Press Representitive"
+      name: "Reuben Rabinovitch"
+      person_id: "92292"
+    - role: "Assistant Stage Manager"
+      name: "Betty Hare"
+      person_id: "10629"
+    - role: "General Press Representative"
+      name: "CP Greneker"
+      person_id: "13932"
+    - role: "Press Representative"
       name: "Reuben Rabinovitch"
       person_id: "92292"
   orchestra: []
@@ -304,6 +317,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Roger K Furse |
+| Scenic Designer | Roger K Furse |
 | scenic designer | Roger K Furse |
 
 ## Producing and Management
@@ -318,7 +332,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Betty Hare |
 | Company Manager | Albert A Cohen |
+| General Press Representative | CP Greneker |
+| Press Representative | Reuben Rabinovitch |
 | Press Representitive | Reuben Rabinovitch |
 | Stage Manager | John Dodsworth |
 | assistant stage manager | Betty Hare |
@@ -369,3 +386,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Spring Meeting (play)](https://en.wikipedia.org/wiki/Spring_Meeting_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/spring-meeting-11223): opening-night credits, orchestra and understudies.

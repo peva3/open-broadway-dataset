@@ -192,6 +192,12 @@ people:
     - role: "Press Representative"
       name: "David Powers"
       person_id: "22154"
+    - role: "General Press Representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
+    - role: "Press Representative"
+      name: "Harvey Sabinson"
+      person_id: "ibdbp-harveysabinson"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -417,8 +423,8 @@ No music credits recorded.
 | --- | --- |
 | Assistant Stage Manager | Steve Gravers |
 | General Manager | Irving Cooper |
-| General Press Representative | Karl N Bernstein |
-| Press Representative | David Powers, Harvey B Sabinson |
+| General Press Representative | Karl Bernstein, Karl N Bernstein |
+| Press Representative | David Powers, Harvey B Sabinson, Harvey Sabinson |
 | Production Stage Manager | Len Bedsow |
 | Stage Manager | Edward Julien |
 | assistant stage manager | Steve Gravers |
@@ -483,5 +489,6 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Hatful of Rain](https://en.wikipedia.org/wiki/A_Hatful_of_Rain) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-hatful-of-rain-2553): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

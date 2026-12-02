@@ -87,6 +87,10 @@ people:
       role: "composer"
       name: "Benjamin Britten"
       person_id: "9378"
+    - department: "music"
+      role: "Composer"
+      name: "Benjamin Britten"
+      person_id: "9378"
     - department: "writing"
       role: "playwright"
       name: "Max Catto"
@@ -109,6 +113,10 @@ people:
       person_id: "65915"
     - department: "design"
       role: "Scenic Design"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Lemuel Ayers"
       person_id: "65915"
   producers:
@@ -238,6 +246,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Benjamin Britten |
 | composer | Benjamin Britten |
 
 ## Direction and Choreography
@@ -252,6 +261,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Lemuel Ayers |
+| Scenic Designer | Lemuel Ayers |
 | scenic designer | Lemuel Ayers |
 
 ## Producing and Management
@@ -309,3 +319,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [They Walk Alone](https://en.wikipedia.org/wiki/They_Walk_Alone) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/they-walk-alone-1085): opening-night credits, orchestra and understudies.

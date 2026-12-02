@@ -134,6 +134,10 @@ people:
       role: "Staging"
       name: "George L Graves"
       person_id: "38985"
+    - department: "direction"
+      role: "Director"
+      name: "George L Graves"
+      person_id: "38985"
   producers:
     - role: "producer"
       name: "J J White"
@@ -262,6 +266,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George L Graves |
 | Staging | George L Graves |
 | director (staging) | George L Graves |
 
@@ -321,3 +326,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-house-of-doom-396112): opening-night credits, orchestra and understudies.

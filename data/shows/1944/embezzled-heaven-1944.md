@@ -250,6 +250,10 @@ people:
       role: "Staging"
       name: "B Iden Payne"
       person_id: "7928"
+    - department: "direction"
+      role: "Director"
+      name: "B Iden Payne"
+      person_id: "7928"
     - department: "design"
       role: "production designer"
       name: "Stewart Chaney"
@@ -288,6 +292,10 @@ people:
       person_id: "2953"
   orchestra:
     - instrument: "Costume Design for Miss Barrymore, Mr. Basserman, Miss Cerf and Papal Retinue"
+      performer: "Robert Davison"
+      person_id: "93965"
+      chair: null
+    - instrument: "Costumes for Miss Barrymore, Mr. Basserman, Miss Cerf and Papal Retinue designed by"
       performer: "Robert Davison"
       person_id: "93965"
       chair: null
@@ -424,6 +432,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | B Iden Payne |
 | Staging | B Iden Payne |
 | director (staging) | B Iden Payne |
 
@@ -458,6 +467,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design for Miss Barrymore, Mr. Basserman, Miss Cerf and Papal Retinue | Robert Davison |
+| Costumes for Miss Barrymore, Mr. Basserman, Miss Cerf and Papal Retinue designed by | Robert Davison |
 
 ## Other Credits
 
@@ -498,3 +508,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/embezzled-heaven-1592): opening-night credits, orchestra and understudies.

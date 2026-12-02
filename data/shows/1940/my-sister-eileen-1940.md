@@ -370,6 +370,10 @@ people:
       role: "Staging of Dance Sequences"
       name: "Paul Seymour"
       person_id: "87978"
+    - department: "direction"
+      role: "Director"
+      name: "George S Kaufman"
+      person_id: "39348"
     - department: "design"
       role: "lighting designer"
       name: "Al Alloy"
@@ -386,6 +390,14 @@ people:
       role: "Lighting Design"
       name: "Albert Alloy"
       person_id: "1997"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Al Alloy"
+      person_id: "1532"
   producers:
     - role: "producer"
       name: "Max Gordon"
@@ -448,6 +460,15 @@ people:
     - role: "Advertising"
       name: "Kevin Gray"
       person_id: "63640"
+    - role: "Stage Manager"
+      name: "David Pardoll"
+      person_id: "22121"
+    - role: "Press Representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
+    - role: "Associate Press Representative"
+      name: "Jack Charash"
+      person_id: "50134"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -610,6 +631,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George S Kaufman |
 | Staging | George S Kaufman |
 | Staging of Dance Sequences | Paul Seymour |
 | director (staging) | George S Kaufman |
@@ -619,7 +641,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Albert Alloy |
+| Lighting Designer | Al Alloy |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | lighting designer | Al Alloy |
 | scenic designer | Donald Oenslager |
 
@@ -636,11 +660,12 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Kevin Gray |
 | Assistant Stage Manager | Kurt Steinbart |
+| Associate Press Representative | Jack Charash |
 | Casting | Myra Hampton Streger |
 | Company Manager | Albert A Cohen |
 | General Manager | Ben A Boyar |
-| Press Representative | Jack Charash, Nat N Dorfman |
-| Stage Manager | Franklin Heller, Jack Charash |
+| Press Representative | Jack Charash, Nat Dorfman, Nat N Dorfman |
+| Stage Manager | David Pardoll, Franklin Heller, Jack Charash |
 | advertising | Kevin Gray |
 | assistant stage manager | Kurt Steinbart |
 | associate press representative | Jack Charash |
@@ -692,3 +717,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [My Sister Eileen (play)](https://en.wikipedia.org/wiki/My_Sister_Eileen_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/my-sister-eileen-1047): opening-night credits, orchestra and understudies.

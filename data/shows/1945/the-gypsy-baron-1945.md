@@ -93,6 +93,104 @@ people:
       start: null
       end: null
       note: null
+    - character: "Zsupan"
+      performer: "Stanley Carlson"
+      person_id: "100851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carnero"
+      performer: "Paul Dennis"
+      person_id: "87553"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Count Homonnay"
+      performer: "Carlton Gauld"
+      person_id: "14565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Solo Dancer"
+      performer: "Ruth Harris"
+      person_id: "97206"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ottokar"
+      performer: "Thomas Hayward"
+      person_id: "104526"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barinkay"
+      performer: "William Horne"
+      person_id: "110874"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Czipra"
+      performer: "Alice Howland"
+      person_id: "3315"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arsena"
+      performer: "Marjorie King"
+      person_id: "74424"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arsena"
+      performer: "Marguerite Piazza"
+      person_id: "73000"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carnero Alternate"
+      performer: "Emile Renan"
+      person_id: "30617"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Saffi"
+      performer: "Polyna Stoska"
+      person_id: "90328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Solo Dancer"
+      performer: "Tashamira"
+      person_id: "pbp-tashamira"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ottokar"
+      performer: "Arthur Ulisse"
+      person_id: "7353"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Czipra"
+      performer: "Elizabeth Wysor"
+      person_id: "29815"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -105,10 +203,34 @@ people:
       role: "Musical Director"
       name: "Julius Rudel"
       person_id: "61356"
+    - department: "music"
+      role: "Composer"
+      name: "Johann Strauss"
+      person_id: "ibdbp-johannstrauss"
+    - department: "music"
+      role: "Musical Director"
+      name: "Thomas Martin"
+      person_id: "104632"
+    - department: "music"
+      role: "Musical Director"
+      name: "Laszlo Halasz"
+      person_id: "64841"
     - department: "writing"
       role: "Adaptation into English"
       name: "George Mead"
       person_id: "39125"
+    - department: "writing"
+      role: "Original Viennese Libretto to \"Der Ziegeunerbaron\" by"
+      name: "Ignaz Schnitzer"
+      person_id: "pbp-ignazschnitzer"
+    - department: "writing"
+      role: "Original Viennese Libretto based on the story \"Saffi\" by"
+      name: "Mor Jokai"
+      person_id: "pbp-morjokai"
+    - department: "writing"
+      role: "First American Adaptation by"
+      name: "Sydney Rosenfeld"
+      person_id: "102571"
     - department: "direction"
       role: "choreographer"
       name: "Carl Randall"
@@ -125,6 +247,14 @@ people:
       role: "Choreographer"
       name: "Carl Randall"
       person_id: "14360"
+    - department: "direction"
+      role: "Director"
+      name: "William Wymetal"
+      person_id: "111734"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Helen Playova"
+      person_id: "45524"
     - department: "design"
       role: "scenic designer"
       name: "HA Condell"
@@ -133,7 +263,14 @@ people:
       role: "Scenic Design"
       name: "HA Condell"
       person_id: "42755"
-  producers: []
+    - department: "design"
+      role: "Scenic Designer"
+      name: "HA Condell"
+      person_id: "42755"
+  producers:
+    - role: "Producer"
+      name: "New York City Opera"
+      person_id: "pbp-newyorkcityopera"
   crew: []
   orchestra: []
   replacements: []
@@ -221,13 +358,27 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Arsena | Helen George |
+| Arsena | Marguerite Piazza |
+| Arsena | Marjorie King |
+| Barinkay | William Horne |
 | Barinkay | Gordon Dilworth |
 | Carnero | Hubert Norville |
+| Carnero | Paul Dennis |
+| Carnero Alternate | Emile Renan |
+| Count Homonnay | Carlton Gauld |
 | Count Homonnay | Grant Garnell |
+| Czipra | Elizabeth Wysor |
 | Czipra | Enid Szantho |
+| Czipra | Alice Howland |
+| Ottokar | Thomas Hayward |
 | Ottokar | John Harrold |
+| Ottokar | Arthur Ulisse |
 | Ottokar | Nathaniel Sprinzena |
 | Saffi | Brenda Lewis |
+| Saffi | Polyna Stoska |
+| Solo Dancer | Ruth Harris |
+| Solo Dancer | Tashamira |
+| Zsupan | Stanley Carlson |
 | Zsupan | George Lipton |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -248,14 +399,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Musical Director | Julius Rudel |
+| Composer | Johann Strauss |
+| Musical Director | Julius Rudel, Laszlo Halasz, Thomas Martin |
 | musical director | Julius Rudel |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
-| Choreographer | Carl Randall |
+| Choreographer | Carl Randall, Helen Playova |
+| Director | William Wymetal |
 | Staging | Leopold Sachse |
 | choreographer | Carl Randall |
 | director (staging) | Leopold Sachse |
@@ -265,11 +418,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | HA Condell |
+| Scenic Designer | HA Condell |
 | scenic designer | HA Condell |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | New York City Opera |
 
 ## Stage Crew
 
@@ -318,3 +474,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-gypsy-baron-472108): opening-night credits, orchestra and understudies.

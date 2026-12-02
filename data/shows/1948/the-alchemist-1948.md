@@ -216,6 +216,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "Deems Taylor"
+      person_id: "22783"
     - department: "writing"
       role: "playwright"
       name: "Ben Jonson"
@@ -230,6 +234,10 @@ people:
       person_id: "81929"
     - department: "direction"
       role: "Staging"
+      name: "Morton DaCosta"
+      person_id: "81930"
+    - department: "direction"
+      role: "Director"
       name: "Morton DaCosta"
       person_id: "81930"
     - department: "design"
@@ -250,6 +258,18 @@ people:
       person_id: "46539"
     - department: "design"
       role: "Costume Design"
+      name: "Emeline C Roche"
+      person_id: "30543"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Herbert Brodkin"
+      person_id: "46539"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Herbert Brodkin"
+      person_id: "46539"
+    - department: "design"
+      role: "Costume Designer"
       name: "Emeline C Roche"
       person_id: "30543"
   producers:
@@ -395,12 +415,15 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | Deems Taylor |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Morton DaCosta |
 | Staging | Morton DaCosta |
 | director (staging) | Morton Da Costa |
 
@@ -409,8 +432,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Emeline C Roche |
+| Costume Designer | Emeline C Roche |
 | Lighting Design | Herbert Brodkin |
+| Lighting Designer | Herbert Brodkin |
 | Scenic Design | Herbert Brodkin |
+| Scenic Designer | Herbert Brodkin |
 | costume designer | Emeline C Roche |
 | scenic designer | Herbert Brodkin |
 
@@ -471,3 +497,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Alchemist (play)](https://en.wikipedia.org/wiki/The_Alchemist_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-alchemist-474711): opening-night credits, orchestra and understudies.

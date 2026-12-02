@@ -164,6 +164,14 @@ people:
       role: "Costume Design"
       name: "Helene Pons"
       person_id: "45824"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Samuel Leve"
+      person_id: "98375"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Helene Pons"
+      person_id: "45824"
   producers:
     - role: "producer"
       name: "John Tuerk"
@@ -302,7 +310,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Helene Pons |
+| Costume Designer | Helene Pons |
 | Scenic Design | Samuel Leve |
+| Scenic Designer | Samuel Leve |
 | costume designer | Helene Pons |
 | scenic designer | Samuel Leve |
 
@@ -358,3 +368,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-distant-city-1109): opening-night credits, orchestra and understudies.

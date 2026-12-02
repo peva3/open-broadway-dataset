@@ -124,6 +124,10 @@ people:
       role: "Staging"
       name: "George Abbott"
       person_id: "38274"
+    - department: "direction"
+      role: "Director"
+      name: "George Abbott"
+      person_id: "38274"
     - department: "design"
       role: "scenic designer"
       name: "Cirker  Robbins"
@@ -140,12 +144,23 @@ people:
       role: "Costume Design"
       name: "Helene Pons"
       person_id: "45824"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Cirker  Robbins"
+      person_id: "18277"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Helene Pons"
+      person_id: "45824"
   producers:
     - role: "Producer"
       name: "George Abbott"
       person_id: "38274"
   crew:
     - role: "stage manager"
+      name: "Robert Griffith"
+      person_id: "94178"
+    - role: "Stage Manager"
       name: "Robert Griffith"
       person_id: "94178"
   orchestra: []
@@ -265,6 +280,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Abbott |
 | Staging | George Abbott |
 | director (staging) | George Abbott |
 
@@ -273,7 +289,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Helene Pons |
+| Costume Designer | Helene Pons |
 | Scenic Design | Cirker &amp; Robbins |
+| Scenic Designer | Cirker  Robbins |
 | costume designer | Helene Pons |
 | scenic designer | Cirker  Robbins |
 
@@ -287,6 +305,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Robert Griffith |
 | stage manager | Robert Griffith |
 
 ## Orchestra
@@ -329,3 +348,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-primrose-path-12403): opening-night credits, orchestra and understudies.

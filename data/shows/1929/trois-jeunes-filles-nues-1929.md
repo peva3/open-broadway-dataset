@@ -313,10 +313,30 @@ people:
       role: "Composer"
       name: "Raoul Moretti"
       person_id: "91408"
+    - department: "music"
+      role: "Lyricist"
+      name: "Yves Mirandeis"
+      person_id: "pbp-yvesmirandeis"
+    - department: "music"
+      role: "Lyricist"
+      name: "Albert Willemetz"
+      person_id: "2287"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Yves Mirandeis"
+      person_id: "pbp-yvesmirandeis"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Albert Willemetz"
+      person_id: "2287"
     - department: "direction"
       role: "director"
       name: "Pazzi-Preval"
       person_id: "82449"
+    - department: "direction"
+      role: "Director"
+      name: "Mr. Pazzi-Preval"
+      person_id: "pbp-mrpazzipreval"
     - department: "design"
       role: "scenic designer"
       name: "Emile Bertin"
@@ -331,6 +351,14 @@ people:
       person_id: "30604"
     - department: "design"
       role: "Costume Design"
+      name: "Max Weldy"
+      person_id: "77436"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Emile Bertin"
+      person_id: "30604"
+    - department: "design"
+      role: "Costume Designer"
       name: "Max Weldy"
       person_id: "77436"
   producers:
@@ -483,6 +511,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | Raoul Moretti |
+| Lyricist | Albert Willemetz, Yves Mirandeis |
 | Musical Director | J Clemande |
 | composer | Raoul Moretti |
 | lyricist | Albert Willemetz |
@@ -492,6 +521,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Mr. Pazzi-Preval |
 | director | Pazzi-Preval |
 
 ## Design
@@ -499,7 +529,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Max Weldy |
+| Costume Designer | Max Weldy |
 | Scenic Design | Emile Bertin |
+| Scenic Designer | Emile Bertin |
 | costume designer | Max Weldy |
 | scenic designer | Emile Bertin |
 
@@ -558,3 +590,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/trois-jeunes-filles-nues-10861): opening-night credits, orchestra and understudies.

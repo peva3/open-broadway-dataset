@@ -207,6 +207,18 @@ people:
       role: "Costume Design"
       name: "Noel Taylor"
       person_id: "85110"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Noel Taylor"
+      person_id: "85110"
   producers:
     - role: "producer"
       name: "Walter Fried"
@@ -248,6 +260,9 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
+    - role: "Stage Manager"
+      name: "James Gelb"
+      person_id: "51555"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -382,8 +397,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Noel Taylor |
+| Costume Designer | Noel Taylor |
 | Lighting Design | Ralph Alswang |
+| Lighting Designer | Ralph Alswang |
 | Scenic Design | Ralph Alswang |
+| Scenic Designer | Ralph Alswang |
 | costume designer | Noel Taylor |
 | scenic designer | Ralph Alswang |
 
@@ -402,7 +420,7 @@ No music credits recorded.
 | Assistant Stage Manager | Louis Criss, Norma Hayes |
 | Associate Press Representative | Martin Shwartz |
 | General Press Representative | Barry Hyams |
-| Stage Manager | James S Gelb |
+| Stage Manager | James Gelb, James S Gelb |
 | advertising | Lawrence Weiner And Associates |
 | assistant stage manager | Norma Hayes |
 | associate press representative | Martin Shwartz |
@@ -451,3 +469,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-ladies-of-the-corridor-2379): opening-night credits, orchestra and understudies.

@@ -135,6 +135,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Nadine Fesser"
+      performer: "Beatrice Arthur"
+      person_id: "8733"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -175,6 +182,18 @@ people:
       role: "Costume Design"
       name: "Frank Thompson"
       person_id: "36014"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Frank Thompson"
+      person_id: "36014"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
   producers:
     - role: "Producer"
       name: "Alfred De Liagre, Jr."
@@ -293,6 +312,7 @@ No pre-Broadway engagement recorded.
 | Mrs. Fawcett | Audrey Christie |
 | Mrs. Voorhees | Renee Roy |
 | Nadine Fesser | Bea Arthur |
+| Nadine Fesser | Beatrice Arthur |
 | Rip Voorhees | Sorrell Booke |
 | The Musician | Barry Newman |
 | The Waiter | Joe Silver |
@@ -328,8 +348,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Frank Thompson |
+| Costume Designer | Frank Thompson |
 | Lighting Design | Donald Oenslager |
+| Lighting Designer | Donald Oenslager |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | costume designer | Frank Thompson |
 | scenic designer | Donald Oenslager |
 
@@ -389,3 +412,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/natures-way-2647): opening-night credits, orchestra and understudies.

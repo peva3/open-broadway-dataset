@@ -119,6 +119,14 @@ people:
       role: "Writer"
       name: "Charles Bickford"
       person_id: "15980"
+    - department: "writing"
+      role: "Writer"
+      name: "Fred Ballard"
+      person_id: "ibdbp-fredballard"
+    - department: "writing"
+      role: "Writer"
+      name: "Charles A Bickford"
+      person_id: "15852"
     - department: "direction"
       role: "director"
       name: "Roy Walling"
@@ -316,3 +324,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-cyclone-lover-9808): opening-night credits, orchestra and understudies.

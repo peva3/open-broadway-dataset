@@ -212,6 +212,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Nina Sanduzzi"
+      performer: "Maggie Aldrich"
+      person_id: "71613"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -255,6 +261,18 @@ people:
       role: "Assistant Scenic Design"
       name: "Richard Casler"
       person_id: "92584"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Associate designer to Mr. Mielziner"
+      name: "John Harvey"
+      person_id: "57667"
   producers:
     - role: "producer"
       name: "Dore Schary"
@@ -520,6 +538,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Eugenio Cardinal Marotta; Monsignor Blaise Meredith | Ivor Francis | Understudy/Swing |
 | Father Anselmo | Maurice Shrog | Understudy/Swing |
 | Il Lupo | Win Forman | Understudy/Swing |
+| Nina Sanduzzi | Maggie Aldrich | Understudy/Swing |
 | Nina Sanduzzi | Margaret Aldrich | Understudy/Swing |
 | Paolo Sanduzzi | Steve Karmen | Understudy/Swing |
 | Signora Martino | Lynn Forman | Understudy/Swing |
@@ -549,8 +568,11 @@ No music credits recorded.
 | --- | --- |
 | Assistant Scenic Design | Richard Casler |
 | Associate Scenic Design | John Harvey |
+| Associate designer to Mr. Mielziner | John Harvey |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | assistant scenic designer | Richard Casler |
 | costume designer | Theoni V Aldredge |
 | scenic designer | Jo Mielziner |
@@ -634,4 +656,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-devils-advocate-2297): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

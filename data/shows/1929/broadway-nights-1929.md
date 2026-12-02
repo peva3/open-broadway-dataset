@@ -709,6 +709,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Boy"
+      performer: "Louis S. Delgado"
+      person_id: "ibdbp-louissdelgado"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Sultan's Dancers"
+      performer: "Dolores, Eddy and Douglas"
+      person_id: "ibdbp-doloreseddyanddouglas"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Gambler"
+      performer: "Archie Foulk"
+      person_id: "ibdbp-archiefoulk"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Three Baggage Men"
+      performer: "King, King & King"
+      person_id: "ibdbp-kingkingking"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -729,8 +757,24 @@ people:
       role: "Lyricist"
       name: "Moe Jaffe"
       person_id: "81458"
+    - department: "music"
+      role: "Composer"
+      name: "Sam Timberg"
+      person_id: "98217"
+    - department: "music"
+      role: "Composer"
+      name: "Lee David"
+      person_id: "65598"
+    - department: "music"
+      role: "Composer"
+      name: "Maurice Rubens"
+      person_id: "77218"
     - department: "writing"
       role: "bookwriter"
+      name: "Edgar Smith"
+      person_id: "26953"
+    - department: "writing"
+      role: "Book Writer"
       name: "Edgar Smith"
       person_id: "26953"
     - department: "direction"
@@ -753,6 +797,10 @@ people:
       role: "Choreographer"
       name: "Chester Hale"
       person_id: "17544"
+    - department: "direction"
+      role: "Director"
+      name: "Busby Berkeley"
+      person_id: "13591"
     - department: "design"
       role: "costume designer"
       name: "Ernest Schrapps"
@@ -773,6 +821,14 @@ people:
       role: "Costume Design"
       name: "Ernest Schrapps"
       person_id: "31577"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Barbier"
+      person_id: "pbp-barbier"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -780,6 +836,9 @@ people:
     - role: "Producer"
       name: "Messrs Shubert"
       person_id: "78339"
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
   crew: []
   orchestra: []
   replacements: []
@@ -875,6 +934,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Boots McAllister; Ensemble | Ruth Gormly |
+| Boy | Louis S. Delgado |
 | Doris Williams | Ethel Dunton |
 | Dr. Rockwell | Rockwell |
 | Dr. Rockwell | Dr. Rockwell |
@@ -966,8 +1026,11 @@ No pre-Broadway engagement recorded.
 | The Book Seller | Ray King |
 | The Composer | Hoyt Meredith |
 | The Gambler | Archie Foulke |
+| The Gambler | Archie Foulk |
 | The Girl Friend | Lillian Lane |
+| The Sultan's Dancers | Dolores, Eddy and Douglas |
 | Three Baggage Men | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Three Baggage Men | King, King & King |
 | Three Baggage Men | King, King and King |
 | Two Porters | Martin Brothers |
 | Wilbur Scrump | Harry Conley |
@@ -990,6 +1053,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Lee David, Maurice Rubens, Sam Timberg |
 | Lyricist | Moe Jaffe |
 | composer | Sam Timberg |
 | lyricist | Moe Jaffe |
@@ -1000,7 +1064,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Busby Berkeley, Chester Hale |
-| Director | Stanley Logan |
+| Director | Busby Berkeley, Stanley Logan |
 | choreographer | Chester Hale |
 | director | Stanley Logan |
 
@@ -1009,7 +1073,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ernest Schrapps, George Barbier |
+| Costume Designer | Barbier |
 | Scenic Design | Watson Barratt |
+| Scenic Designer | Watson Barratt |
 | costume designer | Ernest Schrapps |
 | scenic designer | Watson Barratt |
 
@@ -1017,7 +1083,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Messrs Shubert |
+| Producer | Messrs Shubert, Messrs. Shubert (Lee and J. J.) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -1071,3 +1137,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Broadway Nights](https://en.wikipedia.org/wiki/Broadway_Nights) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/broadway-nights-10912): opening-night credits, orchestra and understudies.

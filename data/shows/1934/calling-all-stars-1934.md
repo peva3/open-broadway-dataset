@@ -772,6 +772,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "\"He Just Beats a Tom Tom\" Dancer"
+      performer: "Peggy Taylor and Her Dancing Pirates"
+      person_id: "ibdbp-peggytaylorandherdancingpirates"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -802,6 +809,22 @@ people:
       person_id: "43127"
     - department: "music"
       role: "Music Orchestrations"
+      name: "Conrad Salinger"
+      person_id: "19510"
+    - department: "music"
+      role: "Composer"
+      name: "Harry Akst"
+      person_id: "43713"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lew Brown"
+      person_id: "66922"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "Orchestrator"
       name: "Conrad Salinger"
       person_id: "19510"
     - department: "writing"
@@ -838,6 +861,38 @@ people:
       person_id: "pbp-hiphilips"
     - department: "writing"
       role: "Director of Dialogue and Sketches"
+      name: "Thomas Mitchell"
+      person_id: "104661"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Lew Brown"
+      person_id: "66922"
+    - department: "writing"
+      role: "Sketches by"
+      name: "A. Dorian Otvos"
+      person_id: "pbp-adorianotvos"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Alan Baxter"
+      person_id: "90485"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Home Fickett"
+      person_id: "pbp-homefickett"
+    - department: "writing"
+      role: "Sketches by"
+      name: "William K Wells"
+      person_id: "110976"
+    - department: "writing"
+      role: "Sketches by"
+      name: "H.I. Philips"
+      person_id: "pbp-hiphilips"
+    - department: "writing"
+      role: "Dialogue and sketches directed by"
+      name: "Lew Brown"
+      person_id: "66922"
+    - department: "writing"
+      role: "Dialogue and sketches directed by"
       name: "Thomas Mitchell"
       person_id: "104661"
     - department: "direction"
@@ -989,6 +1044,7 @@ No pre-Broadway engagement recorded.
 | "Calling All Stars" Performer; Bride; Flossie, Playboy's wife; Mrs Atwater Wimbledon-Fuynals; Nurse; The Woman Scorned; Wife | Estelle Jayne |
 | "Calling All Stars" Performer; Patient; Yardsmore, the Butler | Harry McNaughton |
 | "He Just Beats a Tom Tom" Dancer | Peggy Taylor |
+| "He Just Beats a Tom Tom" Dancer | Peggy Taylor and Her Dancing Pirates |
 | "He Just Beats a Tom Tom" Dancer; "I've Nothing to Offer" Dancer; "Just Mention Joe" Dancer | Sara Mildred Strauss Dancers |
 | "He Just Beats a Tom Tom" Performer; "If It's Love" Performer; A Baby Wampus | Martha Raye |
 | "I Don't Want to Be President" Performer; "I'd Like to Dunk You in My Coffee" Performer; "If It's Love" Performer; "Thinking Out Loud" Performer | Jack Whiting |
@@ -1106,8 +1162,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Harry Akst |
+| Lyricist | Lew Brown |
 | Music Orchestrations | Conrad Salinger, Hans Spialek |
 | Musical Director | Al Goodman |
+| Orchestrator | Conrad Salinger, Hans Spialek |
 | composer | Harry Akst |
 | lyricist | Lew Brown |
 | musical director | Al Goodman |
@@ -1189,3 +1248,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Calling All Stars (1934 musical)](https://en.wikipedia.org/wiki/Calling_All_Stars_%281934_musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/calling-all-stars-10435): opening-night credits, orchestra and understudies.

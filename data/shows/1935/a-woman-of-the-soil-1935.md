@@ -90,12 +90,20 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "John Charles Brownell"
+      person_id: "57111"
     - department: "direction"
       role: "director (staging)"
       name: "John Cameron"
       person_id: "57064"
     - department: "direction"
       role: "Staging"
+      name: "John Cameron"
+      person_id: "57064"
+    - department: "direction"
+      role: "Director"
       name: "John Cameron"
       person_id: "57064"
     - department: "design"
@@ -227,6 +235,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Cameron |
 | Staging | John Cameron |
 | director (staging) | John Cameron |
 
@@ -288,3 +297,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-woman-of-the-soil-9726): opening-night credits, orchestra and understudies.

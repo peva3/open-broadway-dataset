@@ -38,10 +38,17 @@ people:
       role: "playwright"
       name: "Yvan Noe"
       person_id: "112360"
+    - department: "writing"
+      role: "Writer"
+      name: "Yvan Noe"
+      person_id: "112360"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "French Theatre of New York"
+      person_id: "pbp-frenchtheatreofnewyork"
   crew: []
   orchestra: []
   replacements: []
@@ -159,6 +166,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | French Theatre of New York |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -208,3 +216,4 @@ Flags: `no-cast`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/christian-12253): opening-night credits, orchestra and understudies.

@@ -128,6 +128,10 @@ people:
       role: "Scenic Design"
       name: "Frederick Fox"
       person_id: "36919"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Frederick Fox"
+      person_id: "36919"
   producers:
     - role: "producer"
       name: "Frank McCoy"
@@ -138,7 +142,16 @@ people:
     - role: "Producer"
       name: "Frank McCoy"
       person_id: "35745"
-  crew: []
+  crew:
+    - role: "Company Manager"
+      name: "Charles J Mulligan"
+      person_id: "16521"
+    - role: "Stage Manager"
+      name: "Joyce Sirola"
+      person_id: "60558"
+    - role: "Press Representative"
+      name: "Vince McKnight"
+      person_id: "107382"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -182,7 +195,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -265,6 +277,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Frederick Fox |
+| Scenic Designer | Frederick Fox |
 | scenic designer | Frederick Fox |
 
 ## Producing and Management
@@ -276,7 +289,11 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | Charles J Mulligan |
+| Press Representative | Vince McKnight |
+| Stage Manager | Joyce Sirola |
 
 ## Orchestra
 
@@ -307,7 +324,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -319,3 +335,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-goose-for-the-gander-1667): opening-night credits, orchestra and understudies.

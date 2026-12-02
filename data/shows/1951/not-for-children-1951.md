@@ -143,6 +143,10 @@ people:
       role: "composer"
       name: "Robert Emmett Dolan"
       person_id: "94059"
+    - department: "music"
+      role: "Composer"
+      name: "Robert Emmett Dolan"
+      person_id: "94059"
     - department: "writing"
       role: "playwright"
       name: "Elmer Rice"
@@ -165,6 +169,14 @@ people:
       person_id: "58457"
     - department: "design"
       role: "Costume Design"
+      name: "Mainbocher"
+      person_id: "pbp-mainbocher"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Root"
+      person_id: "58457"
+    - department: "design"
+      role: "Costume Designer"
       name: "Mainbocher"
       person_id: "pbp-mainbocher"
   producers:
@@ -307,6 +319,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Robert Emmett Dolan |
 | composer | Robert Emmett Dolan |
 
 ## Direction and Choreography
@@ -318,7 +331,9 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Mainbocher |
+| Costume Designer | Mainbocher |
 | Scenic Design | John Root |
+| Scenic Designer | John Root |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | John Root |
 
@@ -379,3 +394,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Not for Children](https://en.wikipedia.org/wiki/Not_for_Children) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/not-for-children-1918): opening-night credits, orchestra and understudies.

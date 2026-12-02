@@ -60,8 +60,16 @@ people:
       role: "Musical Director"
       name: "Emanuel Balaban"
       person_id: "30526"
+    - department: "music"
+      role: "Composer"
+      name: "Gian Carlo Menotti"
+      person_id: "40410"
     - department: "writing"
       role: "Libretto"
+      name: "Gian Carlo Menotti"
+      person_id: "40410"
+    - department: "writing"
+      role: "Libretto by"
       name: "Gian Carlo Menotti"
       person_id: "40410"
   producers:
@@ -210,6 +218,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Gian Carlo Menotti |
 | Musical Director | Emanuel Balaban |
 | lyricist | Gian Carlo Menotti |
 | musical director | Emanuel Balaban |
@@ -291,4 +300,5 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Telephone](https://en.wikipedia.org/wiki/The_Telephone) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-telephone-475876): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

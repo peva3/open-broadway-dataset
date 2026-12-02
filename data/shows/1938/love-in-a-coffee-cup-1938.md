@@ -38,6 +38,10 @@ people:
       role: "composer"
       name: "Johann Sebastian Bach"
       person_id: "56683"
+    - department: "music"
+      role: "Composer"
+      name: "Johann Sebastian Bach"
+      person_id: "56683"
     - department: "writing"
       role: "Book Adaptation"
       name: "Frederick Woodhouse"
@@ -165,6 +169,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Johann Sebastian Bach |
 | composer | Johann Sebastian Bach |
 
 ## Direction and Choreography
@@ -231,3 +236,4 @@ Flags: `no-cast`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/love-in-a-coffee-cup-10696): opening-night credits, orchestra and understudies.

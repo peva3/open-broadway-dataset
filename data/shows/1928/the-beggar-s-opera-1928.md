@@ -157,6 +157,10 @@ people:
       role: "lyricist"
       name: "John Gay"
       person_id: "57539"
+    - department: "writing"
+      role: "Book Writer"
+      name: "John Gay"
+      person_id: "57539"
   producers:
     - role: "producer (in association with)"
       name: "A L Jones"
@@ -173,6 +177,9 @@ people:
     - role: "Associated Producer"
       name: "Al Jones"
       person_id: "1610"
+    - role: "Producer"
+      name: "JC Duff"
+      person_id: "49870"
   crew: []
   orchestra: []
   replacements: []
@@ -319,7 +326,7 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Associated Producer | Al Jones, Morris Green |
-| Producer | James C Duff |
+| Producer | JC Duff, James C Duff |
 | producer | JC Duff |
 | producer (in association with) | A L Jones |
 
@@ -374,3 +381,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Beggar's Opera](https://en.wikipedia.org/wiki/The_Beggar%27s_Opera) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-beggars-opera-10615): opening-night credits, orchestra and understudies.

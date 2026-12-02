@@ -761,8 +761,24 @@ people:
       role: "Musical Director"
       name: "William Daly"
       person_id: "110464"
+    - department: "music"
+      role: "Composer"
+      name: "George Gershwin"
+      person_id: "38779"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ira Gershwin"
+      person_id: "48353"
+    - department: "music"
+      role: "Lyricist"
+      name: "Gus Kahn"
+      person_id: "42191"
     - department: "writing"
       role: "bookwriter"
+      name: "William Anthony McGuire"
+      person_id: "110182"
+    - department: "writing"
+      role: "Book Writer"
       name: "William Anthony McGuire"
       person_id: "110182"
     - department: "direction"
@@ -781,6 +797,10 @@ people:
       role: "Musical Staging"
       name: "Bobby Connolly"
       person_id: "12262"
+    - department: "direction"
+      role: "Director"
+      name: "William Anthony McGuire"
+      person_id: "110182"
     - department: "design"
       role: "costume designer"
       name: "John W Harkrider"
@@ -797,6 +817,14 @@ people:
       role: "Costume Design"
       name: "John Harkrider"
       person_id: "57660"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Joseph Urban"
+      person_id: "60074"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John W Harkrider"
+      person_id: "58758"
   producers:
     - role: "Producer"
       name: "Florenz Ziegfeld Jr."
@@ -1023,6 +1051,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | George Gershwin |
+| Lyricist | Gus Kahn, Ira Gershwin |
 | Musical Director | William Daly |
 | composer | George Gershwin |
 | composer (additional music) | W H Farrell |
@@ -1033,6 +1063,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | William Anthony McGuire |
 | Musical Staging | Bobby Connolly |
 | Staging | William Anthony McGuire |
 | choreographer (musical staging) | Bobby Connolly |
@@ -1043,7 +1074,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John Harkrider |
+| Costume Designer | John W Harkrider |
 | Scenic Design | Joseph Urban |
+| Scenic Designer | Joseph Urban |
 | costume designer | John W Harkrider |
 | scenic designer | Joseph Urban |
 
@@ -1110,3 +1143,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Show Girl (1929 musical)](https://en.wikipedia.org/wiki/Show_Girl_%281929_musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/show-girl-10910): opening-night credits, orchestra and understudies.

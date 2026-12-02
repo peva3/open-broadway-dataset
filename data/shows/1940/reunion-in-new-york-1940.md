@@ -239,6 +239,14 @@ people:
       role: "Musical Director"
       name: "George Heinz"
       person_id: "pbp-georgeheinz"
+    - department: "music"
+      role: "Lyricist"
+      name: "David Greggory"
+      person_id: "pbp-davidgreggory"
+    - department: "music"
+      role: "Lyricist"
+      name: "Berenece Kazounoff"
+      person_id: "pbp-berenecekazounoff"
     - department: "writing"
       role: "sketches"
       name: "Hans Lefebre"
@@ -259,6 +267,22 @@ people:
       role: "Sketches"
       name: "Hans Lefebre"
       person_id: "43115"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Carl Don"
+      person_id: "14259"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Richard Alma"
+      person_id: "pbp-richardalma"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Richard Holden"
+      person_id: "pbp-richardholden"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Hans Lefebre"
+      person_id: "43115"
     - department: "direction"
       role: "Staging"
       name: "Herbert Berghof"
@@ -271,12 +295,28 @@ people:
       role: "Choreographer"
       name: "Lotte Goslar"
       person_id: "68806"
+    - department: "direction"
+      role: "Director"
+      name: "Herbert Berghof"
+      person_id: "46528"
+    - department: "direction"
+      role: "Director"
+      name: "Ezra Stone"
+      person_id: "99419"
     - department: "design"
       role: "Scenic Design"
       name: "Harry Horner"
       person_id: "99427"
     - department: "design"
       role: "Costume Design"
+      name: "Lester Polakov"
+      person_id: "66863"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Harry Horner"
+      person_id: "99427"
+    - department: "design"
+      role: "Costume Designer"
       name: "Lester Polakov"
       person_id: "66863"
   producers:
@@ -438,6 +478,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Lyricist | Berenece Kazounoff, David Greggory |
 | Musical Director | George Heinz, Hans Herberth |
 | composer (additional) | Bert Silving |
 | lyricist (additional) | Dorothy Fields |
@@ -447,6 +488,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Lotte Goslar |
+| Director | Ezra Stone, Herbert Berghof |
 | Staging | Ezra Stone, Herbert Berghof |
 
 ## Design
@@ -454,7 +496,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lester Polakov |
+| Costume Designer | Lester Polakov |
 | Scenic Design | Harry Horner |
+| Scenic Designer | Harry Horner |
 
 ## Producing and Management
 
@@ -523,3 +567,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/reunion-in-new-york-13232): opening-night credits, orchestra and understudies.

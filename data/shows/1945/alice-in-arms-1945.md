@@ -182,6 +182,14 @@ people:
       role: "Lighting Design"
       name: "Frederick Fox"
       person_id: "36919"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Frederick Fox"
+      person_id: "36919"
   producers:
     - role: "producer"
       name: "Marie Louise Elkins"
@@ -192,7 +200,19 @@ people:
     - role: "Producer"
       name: "Marie Louise Elkins"
       person_id: "73579"
-  crew: []
+  crew:
+    - role: "Company Manager"
+      name: "Lawrence Farrell"
+      person_id: "65290"
+    - role: "Stage Manager"
+      name: "Al West"
+      person_id: "pbp-alwest"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Anne Woll"
+      person_id: "5946"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -236,7 +256,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -325,7 +344,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Frederick Fox |
+| Lighting Designer | Frederick Fox |
 | Scenic Design | Frederick Fox |
+| Scenic Designer | Frederick Fox |
 | lighting designer | Frederick Fox |
 
 ## Producing and Management
@@ -337,7 +358,11 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | Lawrence Farrell |
+| Press Representative | Anne Woll, Richard Maney |
+| Stage Manager | Al West |
 
 ## Orchestra
 
@@ -368,7 +393,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -380,3 +404,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/alice-in-arms-1670): opening-night credits, orchestra and understudies.

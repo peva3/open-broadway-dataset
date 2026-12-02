@@ -436,6 +436,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Zeppo Marx"
+      performer: "Miss Eugene Martin"
+      person_id: "ibdbp-misseugenemartin"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -444,8 +451,20 @@ people:
       role: "composer"
       name: "Leo Edwards"
       person_id: "66066"
+    - department: "music"
+      role: "Composer"
+      name: "Leo Edwards"
+      person_id: "66066"
+    - department: "music"
+      role: "Lyricist"
+      name: "Herman Timberg"
+      person_id: "46849"
     - department: "writing"
       role: "bookwriter"
+      name: "Herman Timberg"
+      person_id: "46849"
+    - department: "writing"
+      role: "Book Writer"
       name: "Herman Timberg"
       person_id: "46849"
     - department: "direction"
@@ -619,6 +638,7 @@ No pre-Broadway engagement recorded.
 | Sue | Audrey Burkes |
 | Vera Nulty | Pat Marshall |
 | Walter Winchell | Irving Freeman |
+| Zeppo Marx | Miss Eugene Martin |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -638,6 +658,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Leo Edwards |
+| Lyricist | Herman Timberg |
 | composer | Leo Edwards |
 
 ## Direction and Choreography
@@ -709,3 +731,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/youll-see-stars-1261): opening-night credits, orchestra and understudies.

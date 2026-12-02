@@ -217,6 +217,10 @@ people:
       role: "Musical Director"
       name: "Chauncey Northern"
       person_id: "17441"
+    - department: "music"
+      role: "Choral Director"
+      name: "Chauncey Northern"
+      person_id: "17441"
     - department: "writing"
       role: "playwright"
       name: "Dudley Nichols"
@@ -237,12 +241,20 @@ people:
       role: "Staging"
       name: "Melville Burke"
       person_id: "78147"
+    - department: "direction"
+      role: "Director"
+      name: "Melville Burke"
+      person_id: "78147"
     - department: "design"
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
     - department: "design"
       role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Watson Barratt"
       person_id: "109569"
   producers:
@@ -382,6 +394,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Choral Director | Chauncey Northern |
 | Musical Director | Chauncey Northern |
 | choral director | Chauncey Northern |
 
@@ -389,6 +402,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Melville Burke |
 | Staging | Melville Burke |
 | director (staging) | Melville Burke |
 
@@ -397,6 +411,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Watson Barratt |
+| Scenic Designer | Watson Barratt |
 | scenic designer | Watson Barratt |
 
 ## Producing and Management
@@ -451,3 +466,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/come-angel-band-12093): opening-night credits, orchestra and understudies.

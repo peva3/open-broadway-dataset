@@ -247,8 +247,28 @@ people:
       role: "Orchestration"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lorenz Hart"
+      person_id: "68556"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Musical Director"
+      name: "Alfred Goodman"
+      person_id: "2946"
     - department: "writing"
       role: "bookwriter"
+      name: "Herbert Fields"
+      person_id: "46593"
+    - department: "writing"
+      role: "Book Writer"
       name: "Herbert Fields"
       person_id: "46593"
     - department: "direction"
@@ -283,6 +303,14 @@ people:
       role: "Costume Design"
       name: "Charles LeMaire"
       person_id: "16631"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Charles LeMaire"
+      person_id: "16631"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
   producers:
     - role: "producer"
       name: "Laurence Schwab"
@@ -433,8 +461,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Musical Director | Al Goodman |
+| Composer | Richard Rodgers |
+| Lyricist | Lorenz Hart |
+| Musical Director | Al Goodman, Alfred Goodman |
 | Orchestration | Robert Russell Bennett |
+| Orchestrator | Robert Russell Bennett |
 | musical director | Alfred Goodman |
 | orchestrator | Robert Russell Bennett |
 
@@ -452,7 +483,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Charles LeMaire |
+| Costume Designer | Charles LeMaire |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | costume designer | Charles Le Maire |
 | scenic designer | Donald Oenslager |
 
@@ -513,3 +546,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [America's Sweetheart (musical)](https://en.wikipedia.org/wiki/America%27s_Sweetheart_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/americas-sweetheart-11318): opening-night credits, orchestra and understudies.

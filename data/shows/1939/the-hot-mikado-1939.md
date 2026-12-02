@@ -741,10 +741,22 @@ people:
       role: "bookwriter/lyricist"
       name: "William S Gilbert"
       person_id: "111432"
+    - department: "music"
+      role: "Composer"
+      name: "Sir Arthur Sullivan"
+      person_id: "pbp-sirarthursullivan"
+    - department: "music"
+      role: "Lyricist"
+      name: "W S Gilbert"
+      person_id: "108590"
     - department: "writing"
       role: "adaptation"
       name: "William Tracy"
       person_id: "111618"
+    - department: "writing"
+      role: "Book Writer"
+      name: "W S Gilbert"
+      person_id: "108590"
     - department: "direction"
       role: "director"
       name: "Hassard Short"
@@ -771,6 +783,14 @@ people:
       person_id: "83728"
     - department: "design"
       role: "Costume Design"
+      name: "Nat Karson"
+      person_id: "83728"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Nat Karson"
+      person_id: "83728"
+    - department: "design"
+      role: "Costume Designer"
       name: "Nat Karson"
       person_id: "83728"
   producers:
@@ -995,6 +1015,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Sir Arthur Sullivan |
+| Lyricist | W S Gilbert |
 | bookwriter/lyricist | William S Gilbert |
 | lyricist | W S Gilbert |
 
@@ -1012,7 +1034,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Nat Karson |
+| Costume Designer | Nat Karson |
 | Scenic Design | Nat Karson |
+| Scenic Designer | Nat Karson |
 | scenic designer | Nat Karson |
 
 ## Producing and Management
@@ -1073,3 +1097,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Hot Mikado](https://en.wikipedia.org/wiki/The_Hot_Mikado) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-hot-mikado-12440): opening-night credits, orchestra and understudies.

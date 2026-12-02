@@ -84,6 +84,10 @@ people:
       role: "Orchestrations"
       name: "Alexander Haas"
       person_id: "2634"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Alexander Haas"
+      person_id: "2634"
     - department: "writing"
       role: "playwright"
       name: "Dodie Smith"
@@ -100,6 +104,10 @@ people:
       role: "Staging"
       name: "Guthrie McClintic"
       person_id: "42299"
+    - department: "direction"
+      role: "Director"
+      name: "Guthrie McClintic"
+      person_id: "42299"
     - department: "design"
       role: "scenic designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -110,6 +118,14 @@ people:
       person_id: "pbp-motley"
     - department: "design"
       role: "Costume Design"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Costume Designer"
       name: "Motley"
       person_id: "pbp-motley"
   producers:
@@ -141,6 +157,9 @@ people:
     - role: "Press Representative"
       name: "Willard Keefe"
       person_id: "110103"
+    - role: "Company Manager"
+      name: "William Tisdale"
+      person_id: "111605"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -251,12 +270,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Orchestrations | Alexander Haas |
+| Orchestrator | Alexander Haas |
 | music arranger | Alexander Haas |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Guthrie McClintic |
 | Staging | Guthrie McClintic |
 | director (staging) | Guthrie McClintic |
 
@@ -265,7 +286,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Motley |
+| Costume Designer | Motley |
 | Scenic Design | Motley |
+| Scenic Designer | Motley |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
@@ -279,7 +302,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | William G Tisdale |
+| Company Manager | William G Tisdale, William Tisdale |
 | Press Representative | Willard Keefe |
 | Stage Manager | Edward P Dimond |
 | company manager | William Tisdale |
@@ -328,3 +351,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/lovers-and-friends-1364): opening-night credits, orchestra and understudies.

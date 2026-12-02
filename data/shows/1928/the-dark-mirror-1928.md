@@ -136,14 +136,25 @@ people:
       role: "playwright"
       name: "Irving Stone"
       person_id: "48808"
+    - department: "writing"
+      role: "Writer"
+      name: "Irving Stone"
+      person_id: "48808"
     - department: "direction"
       role: "director"
+      name: "Adele Gutman Nathan"
+      person_id: "993"
+    - department: "direction"
+      role: "Director"
       name: "Adele Gutman Nathan"
       person_id: "993"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Lenox Hill Players"
+      person_id: "pbp-thelenoxhillplayers"
   crew: []
   orchestra: []
   replacements: []
@@ -268,6 +279,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Adele Gutman Nathan |
 | director | Adele Gutman Nathan |
 
 ## Design
@@ -278,6 +290,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Lenox Hill Players |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -326,3 +339,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-dark-mirror-10773): opening-night credits, orchestra and understudies.

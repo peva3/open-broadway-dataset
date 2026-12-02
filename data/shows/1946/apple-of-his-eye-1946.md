@@ -175,6 +175,14 @@ people:
       role: "Costume Design"
       name: "Edward De Forrest"
       person_id: "27808"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Edward De Forrest"
+      person_id: "27808"
   producers:
     - role: "producer (in association with)"
       name: "Walter Huston"
@@ -207,6 +215,9 @@ people:
     - role: "Press Representative"
       name: "Dick Weaver"
       person_id: "23542"
+    - role: "General Manager"
+      name: "Ben Stein"
+      person_id: "ibdbp-benstein"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -354,7 +365,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Edward De Forrest |
+| Costume Designer | Edward De Forrest |
 | Scenic Design | Raymond Sovey |
+| Scenic Designer | Raymond Sovey |
 | costume designer | Edward De Forrest |
 | scenic designer | Raymond Sovey |
 
@@ -370,7 +383,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Ruth Storm |
-| General Manager | Ben F Stein |
+| General Manager | Ben F Stein, Ben Stein |
 | Press Representative | Dick Weaver |
 | Stage Manager | Herman Shapiro |
 | assistant stage manager | Ruth Storm |
@@ -425,4 +438,5 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/apple-of-his-eye-1770): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

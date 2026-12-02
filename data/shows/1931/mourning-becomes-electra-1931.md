@@ -197,6 +197,10 @@ people:
       role: "Staging"
       name: "Philip Moeller"
       person_id: "89798"
+    - department: "direction"
+      role: "Director"
+      name: "Philip Moeller"
+      person_id: "89798"
     - department: "design"
       role: "scenic designer"
       name: "Robert Edmond Jones"
@@ -207,6 +211,14 @@ people:
       person_id: "94044"
     - department: "design"
       role: "Costume Design"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
+    - department: "design"
+      role: "Costume Designer"
       name: "Robert Edmond Jones"
       person_id: "94044"
   producers:
@@ -353,6 +365,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Philip Moeller |
 | Staging | Philip Moeller |
 | director (staging) | Philip Moeller |
 
@@ -361,7 +374,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Robert Edmond Jones |
+| Costume Designer | Robert Edmond Jones |
 | Scenic Design | Robert Edmond Jones |
+| Scenic Designer | Robert Edmond Jones |
 | scenic designer | Robert Edmond Jones |
 
 ## Producing and Management
@@ -433,3 +448,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Mourning Becomes Electra](https://en.wikipedia.org/wiki/Mourning_Becomes_Electra) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/mourning-becomes-electra-11433): opening-night credits, orchestra and understudies.

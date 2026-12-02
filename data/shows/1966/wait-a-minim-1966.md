@@ -154,6 +154,26 @@ people:
       role: "Costume Design"
       name: "Heather Macdonald Rouse"
       person_id: "44876"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Leon Gluckman"
+      person_id: "66212"
+    - department: "design"
+      role: "Scenic Design and Execution by"
+      name: "Frank Rembach"
+      person_id: "35891"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Heather Macdonald Rouse"
+      person_id: "44876"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Frank Rembach"
+      person_id: "35891"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Leon Gluckman"
+      person_id: "66212"
   producers:
     - role: "producer"
       name: "Inc. Frank Productions"
@@ -353,9 +373,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Heather Macdonald Rouse |
+| Costume Designer | Heather Macdonald Rouse |
 | Lighting Design | Frank Rembach, Leon Gluckman |
+| Lighting Designer | Frank Rembach, Leon Gluckman |
 | Scenic Design | Leon Gluckman |
 | Scenic Design and Execution | Frank Rembach |
+| Scenic Design and Execution by | Frank Rembach |
+| Scenic Designer | Leon Gluckman |
 | costume designer | Heather Macdonald Rouse |
 | lighting designer | Frank Rembach |
 | scenic designer | Leon Gluckman |
@@ -435,4 +459,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Wait a Minim!](https://en.wikipedia.org/wiki/Wait_a_Minim%21) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/wait-a-minim-3130): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

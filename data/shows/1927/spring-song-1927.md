@@ -78,6 +78,10 @@ people:
       role: "Staging"
       name: "Gustav Blum"
       person_id: "42246"
+    - department: "direction"
+      role: "Director"
+      name: "Gustav Blum"
+      person_id: "42246"
   producers:
     - role: "Producer"
       name: "Gustav Blum"
@@ -196,6 +200,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gustav Blum |
 | Staging | Gustav Blum |
 | director (staging) | Gustav Blum |
 
@@ -255,3 +260,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/spring-song-10522): opening-night credits, orchestra and understudies.

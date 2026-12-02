@@ -150,6 +150,14 @@ people:
       role: "Costume Design"
       name: "Aline Bernstein"
       person_id: "3554"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Aline Bernstein"
+      person_id: "3554"
   producers:
     - role: "producer"
       name: "David Merrick"
@@ -292,7 +300,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Aline Bernstein |
+| Costume Designer | Aline Bernstein |
 | Scenic Design | Lemuel Ayers |
+| Scenic Designer | Lemuel Ayers |
 | costume designer | Aline Bernstein |
 | scenic designer | Lemuel Ayers |
 
@@ -348,3 +358,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-willow-and-i-1250): opening-night credits, orchestra and understudies.

@@ -131,6 +131,14 @@ people:
       role: "Staging"
       name: "Wheeler Dryden"
       person_id: "109782"
+    - department: "direction"
+      role: "Director"
+      name: "Giuseppe Sterni"
+      person_id: "40698"
+    - department: "direction"
+      role: "Director"
+      name: "Wheeler Dryden"
+      person_id: "109782"
   producers:
     - role: "producer"
       name: "Edward W Harris"
@@ -259,6 +267,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Giuseppe Sterni, Wheeler Dryden |
 | Staging | Giuseppe Sterni, Wheeler Dryden |
 | director (staging) | Giuseppe Sterni |
 
@@ -319,3 +328,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/oh-professor-9828): opening-night credits, orchestra and understudies.

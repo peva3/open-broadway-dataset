@@ -100,6 +100,10 @@ people:
       role: "Scenic Design"
       name: "Laurence Irving"
       person_id: "65128"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Laurence Irving"
+      person_id: "65128"
   producers:
     - role: "producer"
       name: "Gilbert Miller"
@@ -238,6 +242,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Laurence Irving |
+| Scenic Designer | Laurence Irving |
 | scenic designer | Laurence Irving |
 
 ## Producing and Management
@@ -292,3 +297,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [I Have Been Here Before](https://en.wikipedia.org/wiki/I_Have_Been_Here_Before) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/i-have-been-here-before-12389): opening-night credits, orchestra and understudies.

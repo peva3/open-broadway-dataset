@@ -128,6 +128,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Col. Derek Hamilton"
+      performer: "Henry Brooks"
+      person_id: "46026"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -150,6 +157,10 @@ people:
       person_id: "55758"
     - department: "direction"
       role: "Staging"
+      name: "Jo Graham"
+      person_id: "55758"
+    - department: "direction"
+      role: "Director"
       name: "Jo Graham"
       person_id: "55758"
   producers:
@@ -261,6 +272,7 @@ No pre-Broadway engagement recorded.
 | Bronson Hamilton | Charles Richman |
 | Charles Hamilton | Kendall Foster |
 | Col. Derek Hamilton | Alfred Brown |
+| Col. Derek Hamilton | Henry Brooks |
 | Derek Hamilton, II | David Morris |
 | Edwards | Johnnie Brewer |
 | Helen Hamilton | Enid Romany |
@@ -295,6 +307,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jo Graham |
 | Staging | Jo Graham |
 | director (staging) | Jo Graham |
 
@@ -355,3 +368,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [In the Best of Families](https://en.wikipedia.org/wiki/In_the_Best_of_Families) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/in-the-best-of-families-11314): opening-night credits, orchestra and understudies.

@@ -205,6 +205,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "The Bard of Loam"
+      performer: "Herbert Druce"
+      person_id: "ibdbp-herbertdruce"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -223,6 +230,10 @@ people:
       person_id: "111330"
     - department: "direction"
       role: "Staging"
+      name: "William Postance"
+      person_id: "111330"
+    - department: "direction"
+      role: "Director"
       name: "William Postance"
       person_id: "111330"
   producers:
@@ -355,6 +366,7 @@ No pre-Broadway engagement recorded.
 | Reverend John Treherne | J Colville Dunn |
 | Reverend John Treherne | JC Dunn |
 | The Bard of Loam | Hubert Druce |
+| The Bard of Loam | Herbert Druce |
 | Tompsett | William Dale |
 | Tweeny | Estelle Winwood |
 
@@ -380,6 +392,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | William Postance |
 | Staging | William Postance |
 | director (staging) | William Postance |
 
@@ -447,3 +460,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Admirable Crichton](https://en.wikipedia.org/wiki/The_Admirable_Crichton) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-admirable-crichton-11335): opening-night credits, orchestra and understudies.

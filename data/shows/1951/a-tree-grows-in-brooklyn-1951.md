@@ -564,10 +564,26 @@ people:
       role: "Musical Supervisor"
       name: "Jay Blackton"
       person_id: "53245"
+    - department: "music"
+      role: "Composer"
+      name: "Arthur Schwartz"
+      person_id: "7290"
+    - department: "music"
+      role: "Lyricist"
+      name: "Dorothy Fields"
+      person_id: "25071"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Betty Smith"
       person_id: "10815"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Betty Smith"
+      person_id: "10815"
+    - department: "writing"
+      role: "Book Writer"
+      name: "George Abbott"
+      person_id: "38274"
     - department: "direction"
       role: "director"
       name: "George Abbott"
@@ -610,6 +626,22 @@ people:
       person_id: "48549"
     - department: "design"
       role: "Wig Design"
+      name: "Alfred Barris"
+      person_id: "2867"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Wig Designer"
       name: "Alfred Barris"
       person_id: "2867"
   producers:
@@ -674,6 +706,9 @@ people:
     - role: "Press Representative"
       name: "Sol Jacobson"
       person_id: "100469"
+    - role: "Stage Manager"
+      name: "Terence Little"
+      person_id: "103420"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -925,6 +960,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Arthur Schwartz |
+| Lyricist | Dorothy Fields |
 | Musical Director | Max Goberman |
 | Musical Supervisor | Jay Blackton |
 | composer | Arthur Schwartz |
@@ -948,9 +985,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Irene Sharaff |
+| Costume Designer | Irene Sharaff |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | Wig Design | Alfred Barris |
+| Wig Designer | Alfred Barris |
 | scenic designer | Jo Mielziner |
 | wig designer | Alfred Barris |
 
@@ -971,7 +1012,7 @@ No guest appearances recorded.
 | General Manager | Charles Harris |
 | General Stage Manager | Robert E Griffith |
 | Press Representative | Frank Goodman, Henry Senber, Richard Maney, Sol Jacobson |
-| Stage Manager | Terence J. Little |
+| Stage Manager | Terence J. Little, Terence Little |
 | assistant stage manager | Kenneth Utt |
 | casting | Judith Abbott |
 | company manager | Joseph Harris |
@@ -1043,4 +1084,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Tree Grows in Brooklyn (musical)](https://en.wikipedia.org/wiki/A_Tree_Grows_in_Brooklyn_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-tree-grows-in-brooklyn-1940): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

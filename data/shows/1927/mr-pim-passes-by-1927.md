@@ -113,6 +113,10 @@ people:
       role: "Staging"
       name: "Philip Moeller"
       person_id: "89798"
+    - department: "direction"
+      role: "Director"
+      name: "Philip Moeller"
+      person_id: "89798"
   producers:
     - role: "producer"
       name: "Guild"
@@ -246,6 +250,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Philip Moeller |
 | Staging | Philip Moeller |
 | director (staging) | Philip Moeller |
 
@@ -305,3 +310,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Mr. Pim Passes By](https://en.wikipedia.org/wiki/Mr._Pim_Passes_By) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/mr-pim-passes-by-10283): opening-night credits, orchestra and understudies.

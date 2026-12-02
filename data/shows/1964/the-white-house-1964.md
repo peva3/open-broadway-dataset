@@ -194,6 +194,10 @@ people:
       role: "Director"
       name: "Henry Kaplan"
       person_id: "46213"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Nelle Nugent"
+      person_id: "84247"
     - department: "design"
       role: "scenic designer"
       name: "Ed Wittstein"
@@ -212,6 +216,18 @@ people:
       person_id: "26647"
     - department: "design"
       role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ed Wittstein"
+      person_id: "26647"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ed Wittstein"
+      person_id: "26647"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Jules Fisher"
       person_id: "60857"
   producers:
@@ -276,6 +292,9 @@ people:
     - role: "Advertising"
       name: "Ingram Ash"
       person_id: "48294"
+    - role: "Henry Miller's Theatre General Manager"
+      name: "George Banyai"
+      person_id: "38339"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -402,6 +421,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Nelle Nugent |
 | Director | Henry Kaplan |
 | assistant to the director | Nelle Nugent |
 | director | Henry Kaplan |
@@ -411,8 +431,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ed Wittstein |
+| Costume Designer | Ed Wittstein |
 | Lighting Design | Jules Fisher |
+| Lighting Designer | Jules Fisher |
 | Scenic Design | Ed Wittstein |
+| Scenic Designer | Ed Wittstein |
 | lighting designer | Jules Fisher |
 | scenic designer | Ed Wittstein |
 
@@ -432,6 +455,7 @@ No music credits recorded.
 | Company Manager | Richard Seader |
 | General Manager | George Banyai |
 | General Press Representative | Dorothy Ross |
+| Henry Miller's Theatre General Manager | George Banyai |
 | Press Assistant | Richard O'Brien |
 | Production Stage Manager | Warren Crane |
 | Stage Manager | Robert Crawley |
@@ -486,3 +510,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-white-house-3200): opening-night credits, orchestra and understudies.

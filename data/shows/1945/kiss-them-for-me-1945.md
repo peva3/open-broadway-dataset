@@ -198,6 +198,10 @@ people:
       role: "Scenic Design"
       name: "Frederick Fox"
       person_id: "36919"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Frederick Fox"
+      person_id: "36919"
   producers:
     - role: "producer"
       name: "John H Moses"
@@ -208,7 +212,19 @@ people:
     - role: "Producer"
       name: "Mark Hanna"
       person_id: "pbp-markhanna"
-  crew: []
+  crew:
+    - role: "Company Manager"
+      name: "Kermit Bloomgarden"
+      person_id: "63551"
+    - role: "Stage Manager"
+      name: "Lucia Victor"
+      person_id: "69772"
+    - role: "Press Representative"
+      name: "James D Proctor"
+      person_id: "51383"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -251,7 +267,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -352,6 +367,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Frederick Fox |
+| Scenic Designer | Frederick Fox |
 | scenic designer | Frederick Fox |
 
 ## Producing and Management
@@ -363,7 +379,11 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | Kermit Bloomgarden |
+| Press Representative | Frank Goodman, James D Proctor |
+| Stage Manager | Lucia Victor |
 
 ## Orchestra
 
@@ -396,7 +416,6 @@ The play, set in The St. Mark Hotel and a naval hospital in San Francisco, cente
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
@@ -408,3 +427,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Kiss Them for Me (play)](https://en.wikipedia.org/wiki/Kiss_Them_for_Me_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/kiss-them-for-me-1685): opening-night credits, orchestra and understudies.

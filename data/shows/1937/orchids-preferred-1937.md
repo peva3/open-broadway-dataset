@@ -317,10 +317,26 @@ people:
       role: "Orchestration"
       name: "Paul Sprosty"
       person_id: "88013"
+    - department: "music"
+      role: "Composer"
+      name: "Dave Stamper"
+      person_id: "21451"
+    - department: "music"
+      role: "Lyricist"
+      name: "Fred Herendeen"
+      person_id: "ibdbp-fredherendeen"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Paul Sprosty"
+      person_id: "88013"
     - department: "writing"
       role: "Source Material (\"Taxi Fare\")"
       name: "Frederick Herendeen"
       person_id: "36941"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Fred Herendeen"
+      person_id: "ibdbp-fredherendeen"
     - department: "direction"
       role: "director (staging)"
       name: "Alexander Leftwich"
@@ -337,6 +353,14 @@ people:
       role: "Choreography"
       name: "Robert Sanford"
       person_id: "94777"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Robert Sanford"
+      person_id: "94777"
+    - department: "direction"
+      role: "Director"
+      name: "Alexander Leftwich"
+      person_id: "2653"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -351,6 +375,14 @@ people:
       person_id: "36919"
     - department: "design"
       role: "Costume Design"
+      name: "Jenkins"
+      person_id: "82315"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Costume Designer"
       name: "Jenkins"
       person_id: "82315"
   producers:
@@ -502,8 +534,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Dave Stamper |
+| Lyricist | Fred Herendeen |
 | Musical Director | Louis Gress |
 | Orchestration | Paul Sprosty |
+| Orchestrator | Paul Sprosty |
 | bookwriter/lyricist | Frederick Herendeen |
 | composer (additional music) | Henry Russell |
 | musical director | Louis Gress |
@@ -513,7 +548,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Robert Sanford |
 | Choreography | Robert Sanford |
+| Director | Alexander Leftwich |
 | Staging | Alexander Leftwich |
 | choreographer | Robert Sanford |
 | director (staging) | Alexander Leftwich |
@@ -523,7 +560,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jenkins |
+| Costume Designer | Jenkins |
 | Scenic Design | Frederick Fox |
+| Scenic Designer | Frederick Fox |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Frederick Fox |
 
@@ -585,3 +624,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/orchids-preferred-12222): opening-night credits, orchestra and understudies.

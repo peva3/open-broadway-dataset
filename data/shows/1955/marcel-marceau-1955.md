@@ -91,6 +91,12 @@ people:
     - role: "Press Representative"
       name: "Robert Ganshaw"
       person_id: "94139"
+    - role: "General Press Representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
+    - role: "General Press Representative"
+      name: "Robert Ganshaw"
+      person_id: "94139"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -218,6 +224,7 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Company Manager | Richard Skinner |
+| General Press Representative | Ben Kornzweig, Robert Ganshaw |
 | Press Representative | Ben Kornzweig, Robert Ganshaw |
 | Production Stage Manager | Robert Woods |
 | production stage manager | Robert Woods |
@@ -264,3 +271,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/marcel-marceau-2529): opening-night credits, orchestra and understudies.

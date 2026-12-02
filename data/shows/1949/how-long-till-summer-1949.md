@@ -145,6 +145,10 @@ people:
       role: "Staging"
       name: "Herbert Rudley"
       person_id: "46709"
+    - department: "direction"
+      role: "Director"
+      name: "Herbert Rudley"
+      person_id: "46709"
     - department: "design"
       role: "costume designer"
       name: "Enid Smiley"
@@ -165,6 +169,18 @@ people:
       role: "Costume Design"
       name: "Enid Smiley"
       person_id: "31045"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Enid Smiley"
+      person_id: "31045"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
   producers:
     - role: "producer"
       name: "Edward M Gilbert"
@@ -302,6 +318,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Herbert Rudley |
 | Staging | Herbert Rudley |
 | director (staging) | Herbert Rudley |
 
@@ -310,8 +327,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Enid Smiley |
+| Costume Designer | Enid Smiley |
 | Lighting Design | Ralph Alswang |
+| Lighting Designer | Ralph Alswang |
 | Scenic Design | Ralph Alswang |
+| Scenic Designer | Ralph Alswang |
 | costume designer | Enid Smiley |
 | scenic designer | Ralph Alswang |
 
@@ -369,3 +389,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/how-long-till-summer-1849): opening-night credits, orchestra and understudies.

@@ -131,6 +131,9 @@ people:
     - role: "Producer"
       name: "Warner Brothers Theatre Ventures"
       person_id: "pbp-warnerbrotherstheatreventures"
+    - role: "Producer"
+      name: "Warner Brothers"
+      person_id: "109459"
   crew: []
   orchestra: []
   replacements: []
@@ -271,7 +274,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Warner Brothers Theatre Ventures |
+| Producer | Warner Brothers, Warner Brothers Theatre Ventures |
 | producer | Warner Brothers |
 
 ## Stage Crew
@@ -323,3 +326,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Jupiter Laughs](https://en.wikipedia.org/wiki/Jupiter_Laughs) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/jupiter-laughs-1010): opening-night credits, orchestra and understudies.

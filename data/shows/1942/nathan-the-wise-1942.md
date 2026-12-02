@@ -144,6 +144,18 @@ people:
       role: "Costume Design"
       name: "HA Condell"
       person_id: "42755"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Cleon Throckmorton"
+      person_id: "19001"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Rose Bogdanoff"
+      person_id: "96060"
+    - department: "design"
+      role: "Costume Designer"
+      name: "HA Condell"
+      person_id: "42755"
   producers:
     - role: "producer"
       name: "Erwin Piscator"
@@ -157,7 +169,19 @@ people:
     - role: "Producer"
       name: "Lee Shubert"
       person_id: "65730"
-  crew: []
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
+  crew:
+    - role: "Company Manager"
+      name: "J.J. Garrity"
+      person_id: "ibdbp-jjgarrity"
+    - role: "Stage Manager"
+      name: "Seymour Milbert"
+      person_id: "99384"
+    - role: "General Press Representative"
+      name: "CP Greneker"
+      person_id: "13932"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -200,7 +224,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -292,7 +315,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | HA Condell, Rose Bogdanoff |
+| Costume Designer | HA Condell, Rose Bogdanoff |
 | Scenic Design | Cleon Throckmorton |
+| Scenic Designer | Cleon Throckmorton |
 | costume designer | HA Condell |
 | scenic designer | Cleon Throckmorton |
 
@@ -300,12 +325,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Erwin Piscator, JJ Shubert, Lee Shubert |
+| Producer | Erwin Piscator, JJ Shubert, Lee Shubert, Messrs. Shubert (Lee and J. J.) |
 | producer | Erwin Piscator |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | J.J. Garrity |
+| General Press Representative | CP Greneker |
+| Stage Manager | Seymour Milbert |
 
 ## Orchestra
 
@@ -340,7 +369,6 @@ Records of the friar who once brought Recha to Nathan as a toddler finally revea
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
@@ -352,3 +380,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Nathan the Wise](https://en.wikipedia.org/wiki/Nathan_the_Wise) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/nathan-the-wise-1183): opening-night credits, orchestra and understudies.

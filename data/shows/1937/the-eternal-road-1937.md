@@ -1339,6 +1339,10 @@ people:
       role: "Conductor"
       name: "Harry Horner"
       person_id: "99427"
+    - department: "music"
+      role: "Composer"
+      name: "Kurt Weill"
+      person_id: "64241"
     - department: "writing"
       role: "playwright"
       name: "Franz Werfel"
@@ -1363,6 +1367,14 @@ people:
       role: "Choreography"
       name: "Benjamin Zemach"
       person_id: "9459"
+    - department: "direction"
+      role: "Director"
+      name: "Max Reinhardt"
+      person_id: "77388"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Benjamin Zemach"
+      person_id: "9459"
     - department: "design"
       role: "scenic designer"
       name: "Norman Bel Geddes"
@@ -1377,6 +1389,18 @@ people:
       person_id: "85359"
     - department: "design"
       role: "Lighting Design"
+      name: "Norman Bel Geddes"
+      person_id: "85359"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Norman Bel Geddes"
+      person_id: "85359"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Norman Bel Geddes"
+      person_id: "85359"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Norman Bel Geddes"
       person_id: "85359"
   producers:
@@ -1678,6 +1702,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Musical Director | Harry Horner |
+| Composer | Kurt Weill |
 | Conductor | Harry Horner |
 | Musical Director | Isaac Van Grove |
 | associate musical director | Harry Horner |
@@ -1688,7 +1713,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Benjamin Zemach |
 | Choreography | Benjamin Zemach |
+| Director | Max Reinhardt |
 | Staging | Max Reinhardt |
 | choreographer | Benjamin Zemach |
 | director (staging) | Max Reinhardt |
@@ -1698,8 +1725,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Norman Bel Geddes |
+| Costume Designer | Norman Bel Geddes |
 | Lighting Design | Norman Bel Geddes |
+| Lighting Designer | Norman Bel Geddes |
 | Scenic Design | Norman Bel Geddes |
+| Scenic Designer | Norman Bel Geddes |
 | scenic designer | Norman Bel Geddes |
 
 ## Producing and Management
@@ -1758,3 +1788,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-eternal-road-12181): opening-night credits, orchestra and understudies.

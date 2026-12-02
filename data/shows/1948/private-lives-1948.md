@@ -85,12 +85,20 @@ people:
       role: "Staging"
       name: "Martin Manulis"
       person_id: "75312"
+    - department: "direction"
+      role: "Director"
+      name: "Martin Manulis"
+      person_id: "75312"
     - department: "design"
       role: "scenic designer"
       name: "Charles Elson"
       person_id: "16252"
     - department: "design"
       role: "Scenic Design"
+      name: "Charles Elson"
+      person_id: "16252"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Charles Elson"
       person_id: "16252"
   producers:
@@ -336,6 +344,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Martin Manulis |
 | Staging | Martin Manulis |
 | director (staging) | Martin Manulis |
 
@@ -344,6 +353,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Charles Elson |
+| Scenic Designer | Charles Elson |
 | scenic designer | Charles Elson |
 
 ## Producing and Management
@@ -431,4 +441,5 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Private Lives](https://en.wikipedia.org/wiki/Private_Lives) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/private-lives-plymouth-theatre-vault-0000009635): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/private-lives-2025): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

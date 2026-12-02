@@ -569,6 +569,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Wynnsome Dancing Girl"
+      performer: "Dorothea Frank"
+      person_id: "24803"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -601,10 +608,46 @@ people:
       role: "Orchestration"
       name: "Hans Spialek"
       person_id: "43127"
+    - department: "music"
+      role: "Composer"
+      name: "Harry Warren"
+      person_id: "44499"
+    - department: "music"
+      role: "Lyricist"
+      name: "Mort Dixon"
+      person_id: "pbp-mortdixon"
+    - department: "music"
+      role: "Lyricist"
+      name: "Joe Young"
+      person_id: "ibdbp-joeyoung"
+    - department: "music"
+      role: "Musical Director"
+      name: "John McManus"
+      person_id: "58129"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Henry Sallinger"
+      person_id: "pbp-henrysallinger"
     - department: "writing"
       role: "bookwriter"
       name: "Ed Wynn"
       person_id: "26649"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Ed Wynn"
+      person_id: "26649"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Ed Preble"
+      person_id: "26616"
     - department: "direction"
       role: "choreographer"
       name: "Albertina Rasch"
@@ -621,6 +664,10 @@ people:
       role: "Choreographer"
       name: "Albertina Rasch"
       person_id: "2325"
+    - department: "direction"
+      role: "Director"
+      name: "Ed Wynn"
+      person_id: "26649"
     - department: "design"
       role: "lighting designer"
       name: "Clark Robinson"
@@ -635,6 +682,18 @@ people:
       person_id: "pbp-weld"
     - department: "design"
       role: "Lighting Design"
+      name: "Clark Robinson"
+      person_id: "18727"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Weld"
+      person_id: "pbp-weld"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Weld"
+      person_id: "pbp-weld"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Clark Robinson"
       person_id: "18727"
   producers:
@@ -666,6 +725,9 @@ people:
     - role: "Company Manager"
       name: "Fred R Zweifel"
       person_id: "36603"
+    - role: "Assistant Stage Manager"
+      name: "Al Barron"
+      person_id: "1536"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -807,6 +869,7 @@ No pre-Broadway engagement recorded.
 | Wynnsome Dancing Girl | Vivian Hall |
 | Wynnsome Dancing Girl | Betty Wright |
 | Wynnsome Dancing Girl | Billie Reynolds |
+| Wynnsome Dancing Girl | Dorothea Frank |
 | Wynnsome Dancing Girl | Dorothy Frank |
 | Wynnsome Dancing Girl | Elizabeth Turner |
 | Wynnsome Dancing Girl | Evelyn Paulson |
@@ -846,8 +909,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Musical Director | John L McManus |
+| Composer | Harry Warren |
+| Lyricist | Joe Young, Mort Dixon |
+| Musical Director | John L McManus, John McManus |
 | Orchestration | Hans Spialek, Henry Sallinger, Robert Russell Bennett |
+| Orchestrator | Hans Spialek, Henry Sallinger, Robert Russell Bennett |
 | lyricist | "i" Joe Young |
 | musical director | John McManus |
 | orchestrator | Hans Spialek |
@@ -857,6 +923,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Albertina Rasch |
+| Director | Ed Wynn |
 | Staging | Ed Wynn |
 | choreographer | Albertina Rasch |
 | director (staging) | Ed Wynn |
@@ -866,8 +933,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Weld |
+| Costume Designer | Weld |
 | Lighting Design | Clark Robinson |
+| Lighting Designer | Clark Robinson |
 | Scenic Design | Weld |
+| Scenic Designer | Weld |
 | lighting designer | Clark Robinson |
 
 ## Producing and Management
@@ -880,7 +950,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Stage Manager | Al Baron |
+| Assistant Stage Manager | Al Baron, Al Barron |
 | Business Manager | George A Florida |
 | Company Manager | Fred R Zweifel |
 | Stage Manager | William C Schrode |
@@ -935,3 +1005,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-laugh-parade-11437): opening-night credits, orchestra and understudies.

@@ -148,6 +148,10 @@ people:
       role: "Staging"
       name: "Ellen Van Volkenburg"
       person_id: "30021"
+    - department: "direction"
+      role: "Director"
+      name: "Ellen Van Volkenburg"
+      person_id: "30021"
     - department: "design"
       role: "costume designer"
       name: "Mary Merrill"
@@ -162,6 +166,14 @@ people:
       person_id: "98375"
     - department: "design"
       role: "Costume Design"
+      name: "Mary Merrill"
+      person_id: "76110"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Samuel Leve"
+      person_id: "98375"
+    - department: "design"
+      role: "Costume Designer"
       name: "Mary Merrill"
       person_id: "76110"
   producers:
@@ -294,6 +306,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Ellen Van Volkenburg |
 | Staging | Ellen Van Volkenburg |
 | director (staging) | Ellen Van Volkenburg |
 
@@ -302,7 +315,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Mary Merrill |
+| Costume Designer | Mary Merrill |
 | Scenic Design | Samuel Leve |
+| Scenic Designer | Samuel Leve |
 | costume designer | Mary Merrill |
 | scenic designer | Samuel Leve |
 
@@ -358,3 +373,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/tobias-and-the-angel-12236): opening-night credits, orchestra and understudies.

@@ -224,6 +224,14 @@ people:
       role: "Costume Design"
       name: "Kenn Barr"
       person_id: "63272"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ernest Glover"
+      person_id: "31497"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Kenn Barr"
+      person_id: "63272"
   producers:
     - role: "producer"
       name: "Howard Lang"
@@ -370,7 +378,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Kenn Barr |
+| Costume Designer | Kenn Barr |
 | Scenic Design | Ernest Glover |
+| Scenic Designer | Ernest Glover |
 | costume designer | Kenn Barr |
 | scenic designer | Ernest Glover |
 
@@ -426,3 +436,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-sun-field-1249): opening-night credits, orchestra and understudies.

@@ -503,6 +503,18 @@ people:
       role: "Orchestration"
       name: "Conrad Salinger"
       person_id: "19510"
+    - department: "music"
+      role: "Composer"
+      name: "John W Green"
+      person_id: "58757"
+    - department: "music"
+      role: "Lyricist"
+      name: "Edward Heyman"
+      person_id: "27969"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Conrad Salinger"
+      person_id: "19510"
     - department: "writing"
       role: "bookwriter"
       name: "Peter Arno"
@@ -511,12 +523,24 @@ people:
       role: "Scenery Sketches"
       name: "Peter Arno"
       person_id: "89000"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Peter Arno"
+      person_id: "89000"
+    - department: "writing"
+      role: "Scenery sketched by"
+      name: "Peter Arno"
+      person_id: "89000"
     - department: "direction"
       role: "director (staging)"
       name: "Edward Clarke Lilley"
       person_id: "27770"
     - department: "direction"
       role: "Staging"
+      name: "Edward Clarke Lilley"
+      person_id: "27770"
+    - department: "direction"
+      role: "Director"
       name: "Edward Clarke Lilley"
       person_id: "27770"
     - department: "design"
@@ -533,6 +557,14 @@ people:
       person_id: "20545"
     - department: "design"
       role: "Costume Design"
+      name: "Kiviette"
+      person_id: "pbp-kiviette"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Dale Stetson"
+      person_id: "20545"
+    - department: "design"
+      role: "Costume Designer"
       name: "Kiviette"
       person_id: "pbp-kiviette"
   producers:
@@ -710,8 +742,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | John W Green |
+| Lyricist | Edward Heyman |
 | Musical Director | Adolph Deutsch |
 | Orchestration | Conrad Salinger |
+| Orchestrator | Conrad Salinger |
 | composer | John W Green |
 | composer (additional music) | Richard Myers |
 | lyricist | Edward Heyman |
@@ -722,6 +757,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Edward Clarke Lilley |
 | Staging | Edward Clarke Lilley |
 | director (staging) | Edward Clarke Lilley |
 
@@ -730,7 +766,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Kiviette |
+| Costume Designer | Kiviette |
 | Scenic Design | Dale Stetson |
+| Scenic Designer | Dale Stetson |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Dale Stetson |
 
@@ -793,3 +831,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/here-goes-the-bride-10401): opening-night credits, orchestra and understudies.

@@ -95,12 +95,20 @@ people:
       role: "Staging"
       name: "Harry Hayden"
       person_id: "44040"
+    - department: "direction"
+      role: "Director"
+      name: "Harry Hayden"
+      person_id: "44040"
     - department: "design"
       role: "scenic designer"
       name: "Louis Bromberg"
       person_id: "69005"
     - department: "design"
       role: "Scenic Design"
+      name: "Louis Bromberg"
+      person_id: "69005"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Louis Bromberg"
       person_id: "69005"
   producers:
@@ -236,6 +244,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harry Hayden |
 | Staging | Harry Hayden |
 
 ## Design
@@ -243,6 +252,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Louis Bromberg |
+| Scenic Designer | Louis Bromberg |
 | scenic designer | Louis Bromberg |
 
 ## Producing and Management
@@ -300,3 +310,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/thirsty-soil-12190): opening-night credits, orchestra and understudies.

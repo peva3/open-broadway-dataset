@@ -87,6 +87,10 @@ people:
       role: "Writer"
       name: "Clare Boothe Luce"
       person_id: "18555"
+    - department: "writing"
+      role: "Writer"
+      name: "Clare Boothe Brokaw"
+      person_id: "ibdbp-clareboothebrokaw"
     - department: "direction"
       role: "director (staging)"
       name: "John Hayden"
@@ -95,12 +99,20 @@ people:
       role: "Staging"
       name: "John Hayden"
       person_id: "57677"
+    - department: "direction"
+      role: "Director"
+      name: "John Hayden"
+      person_id: "57677"
     - department: "design"
       role: "scenic designer"
       name: "P Dodd Ackerman"
       person_id: "86450"
     - department: "design"
       role: "Scenic Design"
+      name: "P Dodd Ackerman"
+      person_id: "86450"
+    - department: "design"
+      role: "Scenic Designer"
       name: "P Dodd Ackerman"
       person_id: "86450"
   producers:
@@ -118,7 +130,7 @@ people:
       person_id: "71769"
     - role: "Associated Producer"
       name: "A.H. Woods, Ltd."
-      person_id: "pbp-ahwoodsltd"
+      person_id: "ibdbp-ahwoodsltd"
   crew: []
   orchestra: []
   replacements: []
@@ -243,6 +255,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Hayden |
 | Staging | John Hayden |
 | director (staging) | John Hayden |
 
@@ -251,6 +264,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | P Dodd Ackerman |
+| Scenic Designer | P Dodd Ackerman |
 | scenic designer | P Dodd Ackerman |
 
 ## Producing and Management
@@ -308,3 +322,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Abide with Me (play)](https://en.wikipedia.org/wiki/Abide_with_Me_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/abide-with-me-12028): opening-night credits, orchestra and understudies.

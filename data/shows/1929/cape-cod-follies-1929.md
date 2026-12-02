@@ -269,8 +269,20 @@ people:
       role: "composer"
       name: "Alexander Fogarty"
       person_id: "2618"
+    - department: "music"
+      role: "Composer"
+      name: "Alexander Fogarty"
+      person_id: "2618"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stewart Baird"
+      person_id: "101742"
     - department: "writing"
       role: "bookwriter"
+      name: "Stewart Baird"
+      person_id: "101742"
+    - department: "writing"
+      role: "Book Writer"
       name: "Stewart Baird"
       person_id: "101742"
     - department: "direction"
@@ -299,6 +311,12 @@ people:
     - role: "Producer"
       name: "Messrs Shubert"
       person_id: "78339"
+    - role: "Producer"
+      name: "Cape Cod Playhouse"
+      person_id: "14158"
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
   crew: []
   orchestra: []
   replacements: []
@@ -437,6 +455,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Alexander Fogarty |
+| Lyricist | Stewart Baird |
 | composer | Alexander Fogarty |
 
 ## Direction and Choreography
@@ -456,7 +476,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Messrs Shubert |
+| Producer | Cape Cod Playhouse, Messrs Shubert, Messrs. Shubert (Lee and J. J.) |
 | Producers | Cape Cod Playhouse |
 | producer | Cape Cod Playhouse |
 
@@ -509,3 +529,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/cape-cod-follies-10925): opening-night credits, orchestra and understudies.

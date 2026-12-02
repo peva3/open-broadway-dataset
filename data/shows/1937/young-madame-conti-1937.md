@@ -264,12 +264,20 @@ people:
       role: "Staging"
       name: "Benn W Levy"
       person_id: "9463"
+    - department: "direction"
+      role: "Director"
+      name: "Benn W Levy"
+      person_id: "9463"
     - department: "design"
       role: "scenic designer"
       name: "Ernst Stern"
       person_id: "31668"
     - department: "design"
       role: "Scenic Design"
+      name: "Ernst Stern"
+      person_id: "31668"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Ernst Stern"
       person_id: "31668"
   producers:
@@ -418,6 +426,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Benn W Levy |
 | Staging | Benn W Levy |
 | director (staging) | Benn W Levy |
 
@@ -426,6 +435,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Ernst Stern |
+| Scenic Designer | Ernst Stern |
 | scenic designer | Ernst Stern |
 
 ## Producing and Management
@@ -480,3 +490,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/young-madame-conti-12213): opening-night credits, orchestra and understudies.

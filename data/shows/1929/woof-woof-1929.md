@@ -558,8 +558,28 @@ people:
       role: "Musical Director"
       name: "Ernest Cutting"
       person_id: "31476"
+    - department: "music"
+      role: "Composer"
+      name: "Edward Pola"
+      person_id: "28213"
+    - department: "music"
+      role: "Lyricist"
+      name: "Eddie Brandt"
+      person_id: "26695"
     - department: "writing"
       role: "bookwriter"
+      name: "Cyrus Wood"
+      person_id: "20291"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Estelle Hunt"
+      person_id: "31773"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Sam Summers"
+      person_id: "98213"
+    - department: "writing"
+      role: "Book Writer"
       name: "Cyrus Wood"
       person_id: "20291"
     - department: "direction"
@@ -602,6 +622,14 @@ people:
       role: "Costume Design"
       name: "Mabel Johnson"
       person_id: "71023"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Clark Robinson"
+      person_id: "18727"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Mabel Johnson"
+      person_id: "71023"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -612,6 +640,9 @@ people:
     - role: "Producer"
       name: "St John Ervine"
       person_id: "100727"
+    - role: "Producer"
+      name: "Demarest & Lohmuller, Inc."
+      person_id: "ibdbp-demarestlohmullerinc"
   crew: []
   orchestra: []
   replacements: []
@@ -789,6 +820,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Edward Pola |
+| Lyricist | Eddie Brandt |
 | Musical Director | Ernest Cutting |
 | composer | Edward Pola |
 | lyricist | Eddie Brandt |
@@ -811,7 +844,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Mabel Johnson |
+| Costume Designer | Mabel Johnson |
 | Scenic Design | Clark Robinson |
+| Scenic Designer | Clark Robinson |
 | costume designer | Mabel Johnson |
 | scenic designer | Clark Robinson |
 
@@ -819,7 +854,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Demarest &amp; Lohmuller, Inc, St John Ervine |
+| Producer | Demarest & Lohmuller, Inc., Demarest &amp; Lohmuller, Inc, St John Ervine |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -873,3 +908,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/woof-woof-11014): opening-night credits, orchestra and understudies.

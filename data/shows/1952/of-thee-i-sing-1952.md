@@ -581,8 +581,36 @@ people:
       role: "Musical Supervisor"
       name: "David Craig"
       person_id: "21641"
+    - department: "music"
+      role: "Composer"
+      name: "George Gershwin"
+      person_id: "38779"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ira Gershwin"
+      person_id: "48353"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Assistant to the Musical Director"
+      name: "John Morris"
+      person_id: "58197"
+    - department: "music"
+      role: "Assistant to the Orchestrator"
+      name: "Seymour Ginzler"
+      person_id: "99373"
     - department: "writing"
       role: "bookwriter"
+      name: "Morrie Ryskind"
+      person_id: "81837"
+    - department: "writing"
+      role: "Book Writer"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "writing"
+      role: "Book Writer"
       name: "Morrie Ryskind"
       person_id: "81837"
     - department: "direction"
@@ -609,6 +637,10 @@ people:
       role: "Musical Number and Ensemble Staging"
       name: "Jack Donohue"
       person_id: "50203"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Joan Mann"
+      person_id: "55969"
     - department: "design"
       role: "costume designer"
       name: "Irene Sharaff"
@@ -627,6 +659,18 @@ people:
       person_id: "48549"
     - department: "design"
       role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Albert Johnson"
+      person_id: "2129"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Peggy Clark"
       person_id: "88510"
   producers:
@@ -676,6 +720,15 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner"
       person_id: "65400"
+    - role: "Assistant Stage Manager"
+      name: "Tom Wells"
+      person_id: "105671"
+    - role: "Assistant Stage Manager"
+      name: "Jon Geyans"
+      person_id: "ibdbp-jongeyans"
+    - role: "Press Representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -892,9 +945,14 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Musical Director | John Morris |
 | Assistant Orchestrator | Seymour Ginzler |
+| Assistant to the Musical Director | John Morris |
+| Assistant to the Orchestrator | Seymour Ginzler |
+| Composer | George Gershwin |
+| Lyricist | Ira Gershwin |
 | Music Orchestrator | Don Walker |
 | Musical Director | Maurice Levine |
 | Musical Supervisor | David Craig |
+| Orchestrator | Don Walker |
 | assistant to the musical director | John Morris |
 | assistant to the orchestrator | Seymour Ginzler |
 | composer | George Gershwin |
@@ -906,6 +964,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant. to the Choreographer | Joan Mann |
 | Director | George S Kaufman |
 | Musical Number and Ensemble Staging | Jack Donohue |
 | Vocal Director | David Craig |
@@ -918,8 +977,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Irene Sharaff |
+| Costume Designer | Irene Sharaff |
 | Lighting Design | Peggy Clark |
+| Lighting Designer | Peggy Clark |
 | Scenic Design | Albert R Johnson |
+| Scenic Designer | Albert Johnson |
 | costume designer | Irene Sharaff |
 | lighting designer | Peggy Clark |
 
@@ -935,9 +997,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Lawrence Weiner |
+| Assistant Stage Manager | Jon Geyans, Tom Wells |
 | General Manager | Paul Groll |
 | General Stage Manager | Joseph Olney |
-| Press Representative | Irvin Dorfman, Nat N Dorfman |
+| Press Representative | Irvin Dorfman, Nat Dorfman, Nat N Dorfman |
 | Stage Manager | Jerry Adler |
 | advertising | Lawrence Weiner |
 | assistant stage manager | Tom Wells |
@@ -1012,4 +1075,5 @@ John and Mary settle down to business in the White House.  Her "desk," back-to-b
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Of Thee I Sing](https://en.wikipedia.org/wiki/Of_Thee_I_Sing) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/of-thee-i-sing-2326): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

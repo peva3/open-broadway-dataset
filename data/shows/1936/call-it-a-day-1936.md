@@ -177,6 +177,10 @@ people:
       role: "Scenic Design"
       name: "Lee Simonson"
       person_id: "65733"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lee Simonson"
+      person_id: "65733"
   producers:
     - role: "producer (in association with)"
       name: "Lee Ephraim"
@@ -190,6 +194,9 @@ people:
     - role: "Associated Producer"
       name: "Lee Ephraim"
       person_id: "65609"
+    - role: "Producer"
+      name: "Theatre Guild, Inc."
+      person_id: "ibdbp-theatreguildinc"
   crew:
     - role: "stage manager"
       name: "Leonard Loan"
@@ -353,6 +360,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Lee Simonson |
+| Scenic Designer | Lee Simonson |
 | scenic designer | Lee Simonson |
 
 ## Producing and Management
@@ -360,7 +368,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associated Producer | Lee Ephraim |
-| Producer | The Theatre Guild |
+| Producer | The Theatre Guild, Theatre Guild, Inc. |
 | producer | Inc. Theatre Guild |
 | producer (in association with) | Lee Ephraim |
 
@@ -416,3 +424,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Call It a Day (play)](https://en.wikipedia.org/wiki/Call_It_a_Day_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/call-it-a-day-12066): opening-night credits, orchestra and understudies.

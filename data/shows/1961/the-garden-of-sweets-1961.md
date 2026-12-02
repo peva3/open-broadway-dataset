@@ -157,6 +157,10 @@ people:
       role: "composer"
       name: "John Balamos"
       person_id: "56823"
+    - department: "music"
+      role: "Composer"
+      name: "John Balamos"
+      person_id: "56823"
     - department: "writing"
       role: "playwright"
       name: "Waldemar Hansen"
@@ -195,6 +199,18 @@ people:
       person_id: "87134"
     - department: "design"
       role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Tharon Musser"
       person_id: "103653"
   producers:
@@ -342,6 +358,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | John Balamos |
 | composer | John Balamos |
 
 ## Direction and Choreography
@@ -356,8 +373,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Patricia Zipprodt |
+| Costume Designer | Patricia Zipprodt |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | Boris Aronson |
+| Scenic Designer | Boris Aronson |
 | costume designer | Patricia Zipprodt |
 | lighting designer | Tharon Musser |
 | scenic designer | Boris Aronson |
@@ -422,3 +442,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-garden-of-sweets-2894): opening-night credits, orchestra and understudies.

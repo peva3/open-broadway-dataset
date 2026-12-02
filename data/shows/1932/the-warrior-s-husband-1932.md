@@ -291,7 +291,7 @@ people:
       note: null
     - character: "Amazon Huntress"
       performer: "Mary Stuart"
-      person_id: "pbp-marystuart"
+      person_id: "ibdbp-marystuart"
       billing: null
       start: null
       end: null

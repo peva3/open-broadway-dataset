@@ -235,6 +235,10 @@ people:
       role: "Adaptation"
       name: "Tomas Borras"
       person_id: "pbp-tomasborras"
+    - department: "writing"
+      role: "Writer"
+      name: "Calderón"
+      person_id: "ibdbp-calderon"
     - department: "direction"
       role: "director (staging)"
       name: "Alejandro Ulloa"
@@ -243,12 +247,20 @@ people:
       role: "Staging"
       name: "Alejandro Ulloa"
       person_id: "2416"
+    - department: "direction"
+      role: "Director"
+      name: "Alejandro Ulloa"
+      person_id: "2416"
     - department: "design"
       role: "scenic designer"
       name: "Ramon Batlle"
       person_id: "91241"
     - department: "design"
       role: "Scenic Design"
+      name: "Ramon Batlle"
+      person_id: "91241"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Ramon Batlle"
       person_id: "91241"
   producers:
@@ -399,6 +411,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alejandro Ulloa |
 | Staging | Alejandro Ulloa |
 | director (staging) | Alejandro Ulloa |
 
@@ -407,6 +420,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Ramon Batlle |
+| Scenic Designer | Ramon Batlle |
 | scenic designer | Ramon Batlle |
 
 ## Producing and Management
@@ -463,3 +477,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/el-alcalde-de-zalamea-13348): opening-night credits, orchestra and understudies.

@@ -119,6 +119,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Stage Assistant"
+      performer: "John Karlen"
+      person_id: "57860"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -128,6 +134,10 @@ people:
       person_id: "84064"
     - department: "music"
       role: "Incidental Music"
+      name: "Ned Rorem"
+      person_id: "84064"
+    - department: "music"
+      role: "Incidental music by"
       name: "Ned Rorem"
       person_id: "84064"
     - department: "writing"
@@ -166,6 +176,18 @@ people:
       role: "Lighting Design"
       name: "Martin Aronstein"
       person_id: "75210"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Rouben Ter Arutunian"
+      person_id: "96433"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Rouben Ter Arutunian"
+      person_id: "96433"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer"
       name: "David Merrick"
@@ -202,6 +224,9 @@ people:
       name: "Richard Maney"
       person_id: "92951"
     - role: "Press"
+      name: "Martin Schwartz"
+      person_id: "75354"
+    - role: "Press Representative"
       name: "Martin Schwartz"
       person_id: "75354"
   orchestra: []
@@ -312,6 +337,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Blackie | Laurinda Barrett | Understudy/Swing |
 | Christopher Flanders | Konrad Matthaei | Understudy/Swing |
 | Mrs. Goforth; Witch of Capri | Nancy Cushman | Understudy/Swing |
+| Stage Assistant | John Karlen | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -326,6 +352,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Ned Rorem |
+| Incidental music by | Ned Rorem |
 | composer (incidental music) | Ned Rorem |
 
 ## Direction and Choreography
@@ -340,8 +367,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Rouben Ter Arutunian |
+| Costume Designer | Rouben Ter Arutunian |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | Scenic Design | Rouben Ter Arutunian |
+| Scenic Designer | Rouben Ter Arutunian |
 | costume designer | Rouben Ter Arutunian |
 | lighting designer | Martin Aronstein |
 
@@ -357,7 +387,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Press | Martin Schwartz |
-| Press Representative | Harvey B Sabinson, Lee Solters, Richard Maney |
+| Press Representative | Harvey B Sabinson, Lee Solters, Martin Schwartz, Richard Maney |
 | Production Stage Manager | Kermit Kegley |
 | Stage Manager | George Hyland, John Karlen |
 | press representative | Lee Solters |
@@ -405,3 +435,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Milk Train Doesn't Stop Here Anymore](https://en.wikipedia.org/wiki/The_Milk_Train_Doesn%27t_Stop_Here_Anymore) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-milk-train-doesnt-stop-here-anymore-brooks-atkinson-theatre-vault-0000008063): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-milk-train-doesnt-stop-here-anymore-2805): opening-night credits, orchestra and understudies.

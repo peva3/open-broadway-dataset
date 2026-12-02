@@ -217,6 +217,26 @@ people:
       role: "Vocal Arrangements"
       name: "Herbert Greene"
       person_id: "46612"
+    - department: "music"
+      role: "Composer"
+      name: "Mischa Portnoff"
+      person_id: "pbp-mischaportnoff"
+    - department: "music"
+      role: "Composer"
+      name: "Wesley Portnoff"
+      person_id: "109756"
+    - department: "music"
+      role: "Lyricist"
+      name: "Donagh MacDonagh"
+      person_id: "24153"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Herbert Greene"
+      person_id: "46612"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Donagh MacDonagh"
+      person_id: "24153"
     - department: "direction"
       role: "choreographer"
       name: "Anna Sokolow"
@@ -233,6 +253,10 @@ people:
       role: "Choreographer"
       name: "Anna Sokolow"
       person_id: "5696"
+    - department: "direction"
+      role: "Director"
+      name: "Burgess Meredith"
+      person_id: "pbp-burgessmeredith"
     - department: "design"
       role: "scenic designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -245,6 +269,14 @@ people:
       role: "Costume Design"
       name: "Motley"
       person_id: "pbp-motley"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Motley"
+      person_id: "pbp-motley"
   producers:
     - role: "producer"
       name: "Leonard Sillman"
@@ -254,6 +286,9 @@ people:
       person_id: "66451"
   crew:
     - role: "stage manager"
+      name: "Monroe B Hack"
+      person_id: "81688"
+    - role: "Stage Manager"
       name: "Monroe B Hack"
       person_id: "81688"
   orchestra: []
@@ -386,9 +421,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Mischa Portnoff, Wesley Portnoff |
+| Lyricist | Donagh MacDonagh |
 | Musical Director | Franz Allers |
 | Orchestrator | Charles Cook, Rudolph Goehr |
 | Vocal Arrangements | Herbert Greene |
+| Vocal arrangements by | Herbert Greene |
 | composer | Wesley Portnoff |
 | lyricist | Donagh MacDonagh |
 | musical director | Franz Allers |
@@ -400,6 +438,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Anna Sokolow |
+| Director | Burgess Meredith |
 | Staging | Burgess Meredith |
 | choreographer | Anna Sokolow |
 | director (staging) | Meredith |
@@ -409,7 +448,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Motley |
+| Costume Designer | Motley |
 | Scenic Design | Motley |
+| Scenic Designer | Motley |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
@@ -423,6 +464,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Monroe B Hack |
 | stage manager | Monroe B Hack |
 
 ## Orchestra
@@ -482,4 +524,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/happy-as-larry-1851): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

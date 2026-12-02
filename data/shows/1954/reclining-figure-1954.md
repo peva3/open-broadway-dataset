@@ -150,6 +150,14 @@ people:
       role: "Lighting Design"
       name: "Frederick Fox"
       person_id: "36919"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Frederick Fox"
+      person_id: "36919"
   producers:
     - role: "producer"
       name: "Henry M Margolis"
@@ -200,6 +208,12 @@ people:
     - role: "Stage Manager"
       name: "Harry Davis"
       person_id: "43893"
+    - role: "General Manager"
+      name: "Phil Adler"
+      person_id: "89545"
+    - role: "Assistant Stage Manager"
+      name: "Frances Robinson"
+      person_id: "34801"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -346,7 +360,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Frederick Fox |
+| Lighting Designer | Frederick Fox |
 | Scenic Design | Frederick Fox |
+| Scenic Designer | Frederick Fox |
 | scenic designer | Frederick Fox |
 
 ## Producing and Management
@@ -361,7 +377,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Frances Robinson |
 | Company Manager | Joseph M Grossman |
+| General Manager | Phil Adler |
 | Press Assistant | Seymour Krawitz |
 | Press Representative | Frank Goodman, Richard Maney |
 | Stage Manager | Harry Davis, John Cornell |
@@ -417,3 +435,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Reclining Figure](https://en.wikipedia.org/wiki/Reclining_Figure) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/reclining-figure-2464): opening-night credits, orchestra and understudies.

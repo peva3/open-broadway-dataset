@@ -92,6 +92,10 @@ people:
       role: "Staging"
       name: "Louis Verneuil"
       person_id: "69299"
+    - department: "direction"
+      role: "Director"
+      name: "Louis Verneuil"
+      person_id: "69299"
     - department: "design"
       role: "costume designer"
       name: "Jean Louis"
@@ -108,6 +112,14 @@ people:
       role: "Costume Design"
       name: "Jean Louis"
       person_id: "53633"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jean Louis"
+      person_id: "53633"
   producers:
     - role: "producer"
       name: "Anthony Brady Farrell"
@@ -115,6 +127,9 @@ people:
     - role: "Producer"
       name: "Anthony B Farrell"
       person_id: "6123"
+    - role: "Producer"
+      name: "Anthony Brady Farrell"
+      person_id: "6133"
   crew: []
   orchestra: []
   replacements: []
@@ -256,6 +271,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Louis Verneuil |
 | Staging | Louis Verneuil |
 | director (staging) | Louis Verneuil |
 
@@ -264,7 +280,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jean Louis |
+| Costume Designer | Jean Louis |
 | Scenic Design | Ralph Alswang |
+| Scenic Designer | Ralph Alswang |
 | costume designer | Jean Louis |
 | scenic designer | Ralph Alswang |
 
@@ -272,7 +290,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Anthony B Farrell |
+| Producer | Anthony B Farrell, Anthony Brady Farrell |
 | producer | Anthony Brady Farrell |
 
 ## Stage Crew
@@ -332,4 +350,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/love-and-let-love-1967): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

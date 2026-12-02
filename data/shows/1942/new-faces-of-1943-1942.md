@@ -310,6 +310,14 @@ people:
       role: "Orchestrator"
       name: "Cornell Tamassey"
       person_id: "19832"
+    - department: "music"
+      role: "Lyricist"
+      name: "John Lund"
+      person_id: "58008"
+    - department: "music"
+      role: "Composer"
+      name: "Lee Wainer"
+      person_id: "65759"
     - department: "writing"
       role: "sketches"
       name: "JB Rosenberg"
@@ -328,6 +336,22 @@ people:
       person_id: "49864"
     - department: "writing"
       role: "Sketch Director"
+      name: "Lawrence Hurdle"
+      person_id: "65317"
+    - department: "writing"
+      role: "Book Writer"
+      name: "John Lund"
+      person_id: "58008"
+    - department: "writing"
+      role: "Additional sketches by"
+      name: "June Carroll"
+      person_id: "61393"
+    - department: "writing"
+      role: "Additional sketches by"
+      name: "JB Rosenberg"
+      person_id: "49864"
+    - department: "writing"
+      role: "Sketches directed by"
       name: "Lawrence Hurdle"
       person_id: "65317"
     - department: "direction"
@@ -358,6 +382,14 @@ people:
       role: "Costume Design"
       name: "Edward Gilbert"
       person_id: "27913"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Edward Gilbert"
+      person_id: "27913"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Edward Gilbert"
+      person_id: "27913"
   producers:
     - role: "assistant to the producer"
       name: "Deborah Coleman"
@@ -368,6 +400,9 @@ people:
     - role: "Producer"
       name: "Leonard Sillman"
       person_id: "66451"
+    - role: "Assistant to the Producer"
+      name: "Deborah Coleman"
+      person_id: "22672"
   crew:
     - role: "press representative"
       name: "James Davis"
@@ -533,6 +568,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Lee Wainer |
+| Lyricist | John Lund |
 | Orchestrator | Archey Bleyer, Cornell Tamassey, Frank Marks |
 | orchestrator | Cornell Tamassey |
 
@@ -549,13 +586,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Edward Gilbert |
+| Costume Designer | Edward Gilbert |
 | Scenic Design | Edward Gilbert |
+| Scenic Designer | Edward Gilbert |
 | scenic designer | Edward Gilbert |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Deborah Coleman |
 | Producer | Leonard Sillman |
 | assistant to the producer | Deborah Coleman |
 | producer | Leonard Sillman |
@@ -620,3 +660,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/new-faces-of-1943-1254): opening-night credits, orchestra and understudies.

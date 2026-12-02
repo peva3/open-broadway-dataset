@@ -285,6 +285,10 @@ people:
       role: "Choral Director"
       name: "Robert Shaw"
       person_id: "94803"
+    - department: "music"
+      role: "Composer"
+      name: "Georges Bizet"
+      person_id: "39646"
     - department: "writing"
       role: "source material (based on opera)"
       name: "Henri Meilhac"
@@ -305,6 +309,10 @@ people:
       role: "Libretto Director"
       name: "Charles Friedman"
       person_id: "16313"
+    - department: "writing"
+      role: "Libretto Directed By"
+      name: "Charles Friedman"
+      person_id: "16313"
     - department: "direction"
       role: "choreographer"
       name: "Eugene Loring"
@@ -321,6 +329,10 @@ people:
       role: "Choreographer"
       name: "Eugene Loring"
       person_id: "32387"
+    - department: "direction"
+      role: "Director"
+      name: "Hassard Short"
+      person_id: "44615"
     - department: "design"
       role: "scenic designer"
       name: "Howard Bay"
@@ -335,6 +347,14 @@ people:
       person_id: "47356"
     - department: "design"
       role: "Costume Design"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Designer"
       name: "Raoul Pène+Du+Bois"
       person_id: "91409"
   producers:
@@ -491,6 +511,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choral Director | Robert Shaw |
+| Composer | Georges Bizet |
 | Musical Director | David Mordecai |
 | choral director | "iii" Robert Shaw |
 | lyricist | Oscar Hammerstein II |
@@ -501,6 +522,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Eugene Loring |
+| Director | Hassard Short |
 | Staging | Hassard Short |
 | choreographer | Eugene Loring |
 | director (staging) | Hassard Short |
@@ -510,7 +532,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Raoul Pène+Du+Bois |
+| Costume Designer | Raoul Pène+Du+Bois |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 | costume designer | Raoul Pène+Du+Bois |
 | scenic designer | Howard Bay |
 
@@ -577,3 +601,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Carmen Jones](https://en.wikipedia.org/wiki/Carmen_Jones) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/carmen-jones-472235): opening-night credits, orchestra and understudies.

@@ -155,6 +155,10 @@ people:
       role: "Staging"
       name: "Harry Wagstaff Gribble"
       person_id: "44489"
+    - department: "direction"
+      role: "Director"
+      name: "Harry Wagstaff Gribble"
+      person_id: "44489"
     - department: "design"
       role: "scenic designer"
       name: "Frederick Fox"
@@ -171,6 +175,14 @@ people:
       role: "Costume Design"
       name: "Paul Du+Pont"
       person_id: "87569"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Paul Du+Pont"
+      person_id: "87569"
   producers:
     - role: "producer"
       name: "John Wildberg"
@@ -178,6 +190,9 @@ people:
     - role: "Producer"
       name: "John J Wildberg"
       person_id: "57825"
+    - role: "Producer"
+      name: "John Wildberg"
+      person_id: "58832"
   crew: []
   orchestra: []
   replacements: []
@@ -309,6 +324,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harry Wagstaff Gribble |
 | Staging | Harry Wagstaff Gribble |
 | director (staging) | Harry Wagstaff Gribble |
 
@@ -317,7 +333,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Paul Du+Pont |
+| Costume Designer | Paul Du+Pont |
 | Scenic Design | Frederick Fox |
+| Scenic Designer | Frederick Fox |
 | costume designer | Paul Du+Pont |
 | scenic designer | Frederick Fox |
 
@@ -325,7 +343,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | John J Wildberg |
+| Producer | John J Wildberg, John Wildberg |
 | producer | John Wildberg |
 
 ## Stage Crew
@@ -373,3 +391,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Anna Lucasta (play)](https://en.wikipedia.org/wiki/Anna_Lucasta_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/anna-lucasta-1563): opening-night credits, orchestra and understudies.

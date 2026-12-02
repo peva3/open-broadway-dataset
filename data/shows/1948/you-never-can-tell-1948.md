@@ -112,6 +112,10 @@ people:
       role: "Playwright"
       name: "George Bernard Shaw"
       person_id: "38378"
+    - department: "writing"
+      role: "Writer"
+      name: "George Bernard Shaw"
+      person_id: "38378"
     - department: "direction"
       role: "director"
       name: "Peter Ashmore"
@@ -130,6 +134,14 @@ people:
       person_id: "101745"
     - department: "design"
       role: "Costume Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Costume Designer"
       name: "Stewart Chaney"
       person_id: "101745"
   producers:
@@ -276,7 +288,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Stewart Chaney |
+| Costume Designer | Stewart Chaney |
 | Scenic Design | Stewart Chaney |
+| Scenic Designer | Stewart Chaney |
 | costume designer | Stewart Chaney |
 
 ## Producing and Management
@@ -336,3 +350,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [You Never Can Tell (play)](https://en.wikipedia.org/wiki/You_Never_Can_Tell_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/you-never-can-tell-1987): opening-night credits, orchestra and understudies.

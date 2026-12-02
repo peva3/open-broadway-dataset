@@ -305,7 +305,7 @@ people:
       person_id: "80"
     - role: "Producer"
       name: "New York City Drama Company"
-      person_id: "pbp-newyorkcitydramacompany"
+      person_id: "ibdbp-newyorkcitydramacompany"
   crew: []
   orchestra: []
   replacements: []

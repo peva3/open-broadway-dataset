@@ -755,8 +755,28 @@ people:
       role: "Orchestration"
       name: "Domenico Savino"
       person_id: "23862"
+    - department: "music"
+      role: "Composer"
+      name: "Burton Lane"
+      person_id: "13578"
+    - department: "music"
+      role: "Lyricist"
+      name: "Harold Adamson"
+      person_id: "43200"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Domenico Savino"
+      person_id: "23862"
     - department: "writing"
       role: "bookwriter"
+      name: "Eddie Welch"
+      person_id: "26830"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Ralph Spence"
+      person_id: "91186"
+    - department: "writing"
+      role: "Book Writer"
       name: "Eddie Welch"
       person_id: "26830"
     - department: "direction"
@@ -783,6 +803,10 @@ people:
       role: "Choreographer"
       name: "George Hale"
       person_id: "38857"
+    - department: "direction"
+      role: "Director"
+      name: "Edgar MacGregor"
+      person_id: "26928"
     - department: "design"
       role: "scenic designer"
       name: "Hugh Willoughby"
@@ -805,6 +829,22 @@ people:
       person_id: "47753"
     - department: "design"
       role: "Costume Design"
+      name: "Charles LeMaire"
+      person_id: "16631"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Vincente Minnelli"
+      person_id: "107491"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Hugh Willoughby"
+      person_id: "47753"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Vincente Minnelli"
+      person_id: "107491"
+    - department: "design"
+      role: "Costume Designer"
       name: "Charles LeMaire"
       person_id: "16631"
   producers:
@@ -1015,8 +1055,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Burton Lane |
+| Lyricist | Harold Adamson |
 | Musical Director | Ray Kavanaugh |
 | Orchestration | Domenico Savino |
+| Orchestrator | Domenico Savino |
 | composer | Burton Lane |
 | composer (additional music) | Vincent Rose |
 | lyricist | Harold Adamson |
@@ -1028,7 +1071,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | George Hale |
-| Director | Earl Carroll |
+| Director | Earl Carroll, Edgar MacGregor |
 | Staging | Edgar MacGregor |
 | choreographer | George Hale |
 | director | Earl Carroll |
@@ -1039,7 +1082,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Charles LeMaire, Vincente Minnelli |
+| Costume Designer | Charles LeMaire, Vincente Minnelli |
 | Scenic Design | Hugh Willoughby, Vincente Minnelli |
+| Scenic Designer | Hugh Willoughby, Vincente Minnelli |
 | scenic designer | Hugh Willoughby |
 | special effects designer | Teuber |
 
@@ -1103,3 +1148,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/earl-carrolls-vanities-1931-11400): opening-night credits, orchestra and understudies.

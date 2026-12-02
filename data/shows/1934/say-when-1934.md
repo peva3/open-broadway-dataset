@@ -441,6 +441,18 @@ people:
       role: "Orchestrator"
       name: "Conrad Salinger"
       person_id: "19510"
+    - department: "music"
+      role: "Composer"
+      name: "Ray Henderson"
+      person_id: "91535"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ted Koehler"
+      person_id: "103233"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Jack McGowan"
+      person_id: "50487"
     - department: "direction"
       role: "choreographer"
       name: "Russell Markert"
@@ -465,6 +477,14 @@ people:
       role: "Costume Design"
       name: "Charles LeMaire"
       person_id: "16631"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Clark Robinson"
+      person_id: "18727"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Charles LeMaire"
+      person_id: "16631"
   producers:
     - role: "Producer"
       name: "John McGowan"
@@ -472,6 +492,9 @@ people:
     - role: "Producer"
       name: "Ray Henderson"
       person_id: "91535"
+    - role: "Producer"
+      name: "Jack McGowan"
+      person_id: "50487"
   crew: []
   orchestra: []
   replacements: []
@@ -642,6 +665,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Ray Henderson |
+| Lyricist | Ted Koehler |
 | Musical Director | Max Meth |
 | Orchestrator | Conrad Salinger |
 
@@ -658,14 +683,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Charles LeMaire |
+| Costume Designer | Charles LeMaire |
 | Scenic Design | Clark Robinson |
+| Scenic Designer | Clark Robinson |
 | costume designer | Charles Le Maire |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | John McGowan, Ray Henderson |
+| Producer | Jack McGowan, John McGowan, Ray Henderson |
 
 ## Stage Crew
 
@@ -717,3 +744,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Say When (musical)](https://en.wikipedia.org/wiki/Say_When_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/say-when-10418): opening-night credits, orchestra and understudies.

@@ -99,6 +99,10 @@ people:
       role: "director (staging)"
       name: "Allan Dinehart"
       person_id: "3663"
+    - department: "direction"
+      role: "Director"
+      name: "Allan Dinehart"
+      person_id: "3663"
   producers:
     - role: "producer"
       name: "Joseph B Glick"
@@ -222,6 +226,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Allan Dinehart |
 | director (staging) | Allan Dinehart |
 
 ## Design
@@ -280,3 +285,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/queen-bee-10979): opening-night credits, orchestra and understudies.

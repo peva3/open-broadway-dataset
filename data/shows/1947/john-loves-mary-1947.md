@@ -129,6 +129,18 @@ people:
       role: "Costume Design"
       name: "Lucinda Ballard"
       person_id: "69975"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Frederick Fox"
+      person_id: "36919"
   producers:
     - role: "producer (in association with)"
       name: "Joshua Logan"
@@ -299,8 +311,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lucinda Ballard |
+| Costume Designer | Lucinda Ballard |
 | Lighting Design | Frederick Fox |
+| Lighting Designer | Frederick Fox |
 | Scenic Design | Frederick Fox |
+| Scenic Designer | Frederick Fox |
 | costume designer | Lucinda Ballard |
 | lighting designer | Frederick Fox |
 
@@ -365,4 +380,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [John Loves Mary](https://en.wikipedia.org/wiki/John_Loves_Mary) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/john-loves-mary-1514): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

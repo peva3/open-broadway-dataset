@@ -523,6 +523,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Gloria Thorpe"
+      performer: "Susan Lovell"
+      person_id: "102132"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -550,10 +556,42 @@ people:
       role: "Music Orchestrations"
       name: "Don Walker"
       person_id: "24133"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Adler"
+      person_id: "92460"
+    - department: "music"
+      role: "Composer"
+      name: "Jerry Ross"
+      person_id: "55013"
+    - department: "music"
+      role: "Lyricist"
+      name: "Richard Adler"
+      person_id: "92460"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jerry Ross"
+      person_id: "55013"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Musical Director"
+      name: "Hal Hastings"
+      person_id: "42898"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Douglass Wallop"
       person_id: "25773"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Douglass Wallop"
+      person_id: "25773"
+    - department: "writing"
+      role: "Book Writer"
+      name: "George Abbott"
+      person_id: "38274"
     - department: "direction"
       role: "choreographer"
       name: "Bob Fosse"
@@ -572,6 +610,10 @@ people:
       person_id: "38274"
     - department: "direction"
       role: "Asst. to the Choreographer"
+      name: "Zoya Leporska"
+      person_id: "112640"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
       name: "Zoya Leporska"
       person_id: "112640"
     - department: "design"
@@ -618,6 +660,26 @@ people:
       role: "Hair Styling for Miss Verdon"
       name: "Ronald Demann"
       person_id: "95743"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Harry Green"
+      person_id: "44003"
+    - department: "design"
+      role: "Assistant to the Designer"
+      name: "Klaus Holm"
+      person_id: "64071"
+    - department: "design"
+      role: "Assistant to the Designer"
+      name: "Hazel Roy"
+      person_id: "44804"
   producers:
     - role: "producer (in association with)"
       name: "Albert B Taylor"
@@ -637,6 +699,9 @@ people:
     - role: "Original Producer"
       name: "The Old Globe Theatre"
       person_id: "pbp-theoldglobetheatre"
+    - role: "Producer"
+      name: "Harold S Prince"
+      person_id: "43416"
   crew:
     - role: "casting"
       name: "Betty Wharton"
@@ -686,6 +751,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Electrician"
+      name: "Harry Green"
+      person_id: "44003"
+    - role: "Master Carpenter"
+      name: "Fred Feller"
+      person_id: "36397"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1023,6 +1094,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Applegate | Nathaniel Frey | Understudy/Swing |
 | Dancer; Van Buren | Al Lanti | Understudy/Swing |
 | Doris | Janie Janvier | Understudy/Swing |
+| Gloria Thorpe | Susan Lovell | Understudy/Swing |
 | Gloria Thorpe | Suzanne Lovell | Understudy/Swing |
 | Joe Boyd | Fred Bryan | Understudy/Swing |
 | Joe Hardy | Ralph Lowe | Understudy/Swing |
@@ -1053,8 +1125,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Jerry Ross, Richard Adler |
+| Lyricist | Jerry Ross, Richard Adler |
 | Music Orchestrations | Don Walker |
-| Musical Director | Harold Hastings |
+| Musical Director | Hal Hastings, Harold Hastings |
+| Orchestrator | Don Walker |
 | dance music arranger | Roger Adams |
 | lyricist | Jerry Ross |
 | musical director | Hal Hastings |
@@ -1064,6 +1139,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant. to the Choreographer | Zoya Leporska |
 | Asst. to the Choreographer | Zoya Leporska |
 | Director | George Abbott |
 | assistant to the choreographer | Zoya Leporska |
@@ -1074,12 +1150,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Designer | Hazel Roy, Klaus Holm |
 | Assistant to the Designer (Costumes) | Hazel Roy |
 | Assistant to the Designer (Scenery) | Klaus Holm |
 | Costume Design | William and Jean Eckart |
+| Costume Designer | William and Jean Eckart |
 | Hair Styling for Miss Verdon | Ronald Demann |
 | Scenic Design | William and Jean Eckart |
+| Scenic Designer | William and Jean Eckart |
 | Sound Design | Harry Green |
+| Sound Designer | Harry Green |
 | assistant to the designer (costumes) | Hazel Roy |
 | assistant to the designer (scenery) | Klaus Holm |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1091,7 +1171,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Original Producer | The Old Globe Theatre |
-| Producer | Frederick Brisson, Harold Prince, Robert E Griffith |
+| Producer | Frederick Brisson, Harold Prince, Harold S Prince, Robert E Griffith |
 | producer | Harold S Prince |
 | producer (in association with) | Albert B Taylor |
 
@@ -1102,7 +1182,9 @@ No guest appearances recorded.
 | Advertising | Serino Coyne |
 | Casting | Betty Wharton, Judith Abbott |
 | Company Manager | Richard Horner |
+| Electrician | Harry Green |
 | General Manager | Carl Fisher |
+| Master Carpenter | Fred Feller |
 | Press Representative | Howard Newman, Reuben Rabinovitch |
 | Stage Manager | Fred Hearn, James Hammerstein, Robert Evans |
 | casting | Betty Wharton |
@@ -1186,4 +1268,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Damn Yankees](https://en.wikipedia.org/wiki/Damn_Yankees) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/damn-yankees-46th-street-theatre-vault-0000003118): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/damn-yankees-2517): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

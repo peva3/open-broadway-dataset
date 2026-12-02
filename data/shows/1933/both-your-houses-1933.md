@@ -135,6 +135,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Miss McMurty"
+      performer: "Jane Seymour"
+      person_id: "pbp-janeseymour"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,18 +150,33 @@ people:
       role: "playwright"
       name: "Maxwell Anderson"
       person_id: "77521"
+    - department: "writing"
+      role: "Writer"
+      name: "Maxwell Anderson"
+      person_id: "77521"
     - department: "direction"
       role: "director (staging)"
+      name: "Worthington Miner"
+      person_id: "112130"
+    - department: "direction"
+      role: "Director"
       name: "Worthington Miner"
       person_id: "112130"
     - department: "design"
       role: "scenic designer"
       name: "Arthur P Segal"
       person_id: "7223"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Arthur P Segal"
+      person_id: "7223"
   producers:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew: []
   orchestra: []
   replacements: []
@@ -276,6 +298,7 @@ No pre-Broadway engagement recorded.
 | Marjorie Gray | Aleta Freel |
 | Mark | Oscar Polk |
 | Merton | John Butler |
+| Miss McMurty | Jane Seymour |
 | Peebles | Russell Collins |
 | Simeon Gray | Robert Strange |
 | Sneden | Jerome Cowan |
@@ -304,18 +327,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Worthington Miner |
 | director (staging) | Worthington Miner |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | Arthur P Segal |
 | scenic designer | Arthur P Segal |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Guild |
 | producer | Guild |
 
 ## Stage Crew
@@ -368,4 +394,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Both Your Houses](https://en.wikipedia.org/wiki/Both_Your_Houses) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/both-your-houses-11732): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

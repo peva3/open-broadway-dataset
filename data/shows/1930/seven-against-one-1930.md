@@ -226,6 +226,10 @@ people:
       role: "Scenic Design"
       name: "Lionel Gersten Field"
       person_id: "67942"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lionel Gersten Field"
+      person_id: "67942"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -377,6 +381,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Lionel Gersten Field |
+| Scenic Designer | Lionel Gersten Field |
 | scenic designer | Lionel Gersten Field |
 
 ## Producing and Management
@@ -434,3 +439,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/seven-against-one-9836): opening-night credits, orchestra and understudies.

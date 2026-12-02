@@ -162,6 +162,10 @@ people:
       role: "Staging"
       name: "Lillian Hellman"
       person_id: "67412"
+    - department: "direction"
+      role: "Director"
+      name: "Lillian Hellman"
+      person_id: "67412"
     - department: "design"
       role: "costume designer"
       name: "Anna Hill Johnstone"
@@ -186,6 +190,14 @@ people:
       role: "Assistant Scenic Design"
       name: "Ralph Holmes"
       person_id: "91084"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Anna Hill Johnstone"
+      person_id: "5570"
   producers:
     - role: "producer"
       name: "Kermit Bloomgarden"
@@ -358,6 +370,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Lillian Hellman |
 | Staging | Lillian Hellman |
 | director (staging) | Lillian Hellman |
 
@@ -367,7 +380,9 @@ No music credits recorded.
 | --- | --- |
 | Assistant Scenic Design | Ralph Holmes |
 | Costume Design | Anna Hill Johnstone |
+| Costume Designer | Anna Hill Johnstone |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 | assistant scenic designer | Ralph Holmes |
 | costume designer | Anna Hill Johnstone |
 | scenic designer | Howard Bay |
@@ -444,3 +459,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Children's Hour (play)](https://en.wikipedia.org/wiki/The_Children%27s_Hour_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-childrens-hour-2205): opening-night credits, orchestra and understudies.

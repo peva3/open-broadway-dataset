@@ -435,12 +435,20 @@ people:
       role: "Staging"
       name: "Arthur Lubin"
       person_id: "7154"
+    - department: "direction"
+      role: "Director"
+      name: "Arthur Lubin"
+      person_id: "7154"
     - department: "design"
       role: "scenic designer"
       name: "Arthur P Segal"
       person_id: "7223"
     - department: "design"
       role: "Scenic Design"
+      name: "Arthur P Segal"
+      person_id: "7223"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Arthur P Segal"
       person_id: "7223"
   producers:
@@ -614,6 +622,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arthur Lubin |
 | Staging | Arthur Lubin |
 | director (staging) | Arthur Lubin |
 
@@ -622,6 +631,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Arthur P Segal |
+| Scenic Designer | Arthur P Segal |
 | scenic designer | Arthur P Segal |
 
 ## Producing and Management
@@ -678,3 +688,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/her-man-of-wax-11766): opening-night credits, orchestra and understudies.

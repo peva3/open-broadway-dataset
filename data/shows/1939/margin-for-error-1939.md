@@ -129,6 +129,10 @@ people:
       role: "Writer"
       name: "Clare Boothe Luce"
       person_id: "18555"
+    - department: "writing"
+      role: "Writer"
+      name: "Clare Boothe"
+      person_id: "ibdbp-clareboothe"
     - department: "direction"
       role: "director"
       name: "Otto Preminger"
@@ -143,6 +147,10 @@ people:
       person_id: "24343"
     - department: "design"
       role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Donald Oenslager"
       person_id: "24343"
   producers:
@@ -321,6 +329,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management
@@ -389,3 +398,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Margin for Error (play)](https://en.wikipedia.org/wiki/Margin_for_Error_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/margin-for-error-13132): opening-night credits, orchestra and understudies.

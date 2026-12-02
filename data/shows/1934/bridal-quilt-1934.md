@@ -134,12 +134,20 @@ people:
       role: "Staging"
       name: "Tom Powers"
       person_id: "105570"
+    - department: "direction"
+      role: "Director"
+      name: "Tom Powers"
+      person_id: "105570"
     - department: "design"
       role: "scenic designer"
       name: "John Biddle Whitelaw"
       person_id: "56906"
     - department: "design"
       role: "Scenic Design"
+      name: "John Biddle Whitelaw"
+      person_id: "56906"
+    - department: "design"
+      role: "Scenic Designer"
       name: "John Biddle Whitelaw"
       person_id: "56906"
   producers:
@@ -270,6 +278,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Tom Powers |
 | Staging | Tom Powers |
 | director (staging) | Tom Powers |
 
@@ -278,6 +287,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | John Biddle Whitelaw |
+| Scenic Designer | John Biddle Whitelaw |
 | scenic designer | John Biddle Whitelaw |
 
 ## Producing and Management
@@ -332,3 +342,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/bridal-quilt-10691): opening-night credits, orchestra and understudies.

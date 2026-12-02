@@ -770,10 +770,34 @@ people:
       role: "Conductor"
       name: "Al Goodman"
       person_id: "1586"
+    - department: "music"
+      role: "Composer"
+      name: "Ray Henderson"
+      person_id: "91535"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lew Brown"
+      person_id: "66922"
+    - department: "music"
+      role: "Lyricist"
+      name: "BG DeSylva"
+      person_id: "7993"
+    - department: "music"
+      role: "Conductor"
+      name: "Alfred Goodman"
+      person_id: "2946"
     - department: "writing"
       role: "bookwriter"
       name: "Laurence Schwab"
       person_id: "65142"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Laurence Schwab"
+      person_id: "65142"
+    - department: "writing"
+      role: "Book Writer"
+      name: "BG DeSylva"
+      person_id: "7993"
     - department: "direction"
       role: "choreographer"
       name: "Bobby Connolly"
@@ -790,6 +814,10 @@ people:
       role: "Musical Number Staging"
       name: "Bobby Connolly"
       person_id: "12262"
+    - department: "direction"
+      role: "Technical Director"
+      name: "George Dunlap"
+      person_id: "38633"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
@@ -800,6 +828,14 @@ people:
       person_id: "24343"
     - department: "design"
       role: "Costume Design"
+      name: "Kiviette"
+      person_id: "pbp-kiviette"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Designer"
       name: "Kiviette"
       person_id: "pbp-kiviette"
   producers:
@@ -1054,7 +1090,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Conductor | Al Goodman |
+| Composer | Ray Henderson |
+| Conductor | Al Goodman, Alfred Goodman |
+| Lyricist | BG DeSylva, Lew Brown |
 | conductor | Alfred Goodman |
 
 ## Direction and Choreography
@@ -1062,6 +1100,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Musical Number Staging | Bobby Connolly |
+| Technical Director | George Dunlap |
 | choreographer | Bobby Connolly |
 | director (book direction) | Edgar MacGregor |
 | technical director | George Dunlap |
@@ -1071,7 +1110,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Kiviette |
+| Costume Designer | Kiviette |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management
@@ -1143,3 +1184,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Follow Thru (musical)](https://en.wikipedia.org/wiki/Follow_Thru_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/follow-thru-10824): opening-night credits, orchestra and understudies.

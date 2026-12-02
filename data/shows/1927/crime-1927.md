@@ -289,6 +289,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Inspector McGuinness"
+      performer: "E.F. Bostwick"
+      person_id: "ibdbp-efbostwick"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -423,6 +430,7 @@ No pre-Broadway engagement recorded.
 | Henry; Officer | Clifton Self |
 | Hortense | Barbara Barondess |
 | Inspector McGuinness | Elwood F Bostwick |
+| Inspector McGuinness | E.F. Bostwick |
 | Jimmy | Walter Powers |
 | Ken | Phillip M Sheridan |
 | Lieut. Tierney | Charles P Mather |
@@ -530,3 +538,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/crime-10244): opening-night credits, orchestra and understudies.

@@ -167,6 +167,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "George Couvreur"
+      person_id: "pbp-georgecouvreur"
     - department: "writing"
       role: "playwright"
       name: "George Bernard Shaw"
@@ -181,6 +185,10 @@ people:
       person_id: "98410"
     - department: "direction"
       role: "Staging"
+      name: "Samuel Rosen"
+      person_id: "98410"
+    - department: "direction"
+      role: "Director"
       name: "Samuel Rosen"
       person_id: "98410"
     - department: "design"
@@ -201,6 +209,18 @@ people:
       person_id: "88952"
     - department: "design"
       role: "Lighting Design"
+      name: "Feder"
+      person_id: "pbp-feder"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Manuel Essman"
+      person_id: "71914"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Perry Watkins"
+      person_id: "88952"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Feder"
       person_id: "pbp-feder"
   producers:
@@ -342,12 +362,15 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | George Couvreur |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Samuel Rosen |
 | Staging | Samuel Rosen |
 | director (staging) | Samuel Rosen |
 
@@ -356,8 +379,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Perry Watkins |
+| Costume Designer | Perry Watkins |
 | Lighting Design | Feder |
+| Lighting Designer | Feder |
 | Scenic Design | Manuel Essman |
+| Scenic Designer | Manuel Essman |
 | costume designer | Perry Watkins |
 | scenic designer | Manuel Essman |
 
@@ -416,3 +442,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Androcles and the Lion (play)](https://en.wikipedia.org/wiki/Androcles_and_the_Lion_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/androcles-and-the-lion-12461): opening-night credits, orchestra and understudies.

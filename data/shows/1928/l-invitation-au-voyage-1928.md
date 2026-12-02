@@ -99,6 +99,10 @@ people:
       role: "Staging"
       name: "Eva LeGallienne"
       person_id: "32624"
+    - department: "direction"
+      role: "Director"
+      name: "Eva LeGallienne"
+      person_id: "32624"
   producers:
     - role: "producer"
       name: "Civic Repertory Company"
@@ -106,6 +110,9 @@ people:
     - role: "Producer"
       name: "Civic Repertory Theatre, Inc."
       person_id: "pbp-civicrepertorytheatreinc"
+    - role: "Producer"
+      name: "Civic Repertory Company"
+      person_id: "18303"
   crew: []
   orchestra: []
   replacements: []
@@ -222,6 +229,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Eva LeGallienne |
 | Staging | Eva LeGallienne |
 | director (staging) | Eva Le Gallienne |
 
@@ -233,7 +241,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Civic Repertory Theatre, Inc. |
+| Producer | Civic Repertory Company, Civic Repertory Theatre, Inc. |
 | producer | Civic Repertory Company |
 
 ## Stage Crew
@@ -283,3 +291,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/linvitation-au-voyage-10734): opening-night credits, orchestra and understudies.

@@ -110,8 +110,16 @@ people:
       role: "Staging"
       name: "William B Friedlander"
       person_id: "110202"
+    - department: "direction"
+      role: "Director"
+      name: "William B Friedlander"
+      person_id: "110202"
     - department: "design"
       role: "scenic designer"
+      name: "Karl Amend"
+      person_id: "61876"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Karl Amend"
       person_id: "61876"
   producers:
@@ -235,6 +243,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | William B Friedlander |
 | Staging | William B Friedlander |
 | director (staging) | William B Friedlander |
 
@@ -242,6 +251,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | Karl Amend |
 | scenic designer | Karl Amend |
 
 ## Producing and Management
@@ -295,3 +305,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/under-glass-11783): opening-night credits, orchestra and understudies.

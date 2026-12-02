@@ -149,6 +149,10 @@ people:
       role: "Scenic Design"
       name: "Howard Bay"
       person_id: "47356"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Howard Bay"
+      person_id: "47356"
   producers:
     - role: "producer"
       name: "Frank Ross"
@@ -293,6 +297,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 | scenic designer | Howard Bay |
 
 ## Producing and Management
@@ -349,3 +354,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Man with Blond Hair](https://en.wikipedia.org/wiki/The_Man_with_Blond_Hair) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-man-with-blond-hair-1126): opening-night credits, orchestra and understudies.

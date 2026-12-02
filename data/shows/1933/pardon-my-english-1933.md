@@ -659,10 +659,34 @@ people:
       role: "Orchestration"
       name: "Adolph Deutsch"
       person_id: "1118"
+    - department: "music"
+      role: "Composer"
+      name: "George Gershwin"
+      person_id: "38779"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ira Gershwin"
+      person_id: "48353"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Orchestrator"
+      name: "William Daly"
+      person_id: "110464"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Adolph Deutsch"
+      person_id: "1118"
     - department: "writing"
       role: "bookwriter"
       name: "Morrie Ryskind"
       person_id: "81837"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Herbert Fields"
+      person_id: "46593"
     - department: "direction"
       role: "choreographer"
       name: "Georgie Hale"
@@ -697,6 +721,14 @@ people:
       person_id: "58811"
     - department: "design"
       role: "Costume Design"
+      name: "Robert Ten Eyck"
+      person_id: "94885"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Wenger"
+      person_id: "58811"
+    - department: "design"
+      role: "Costume Designer"
       name: "Robert Ten Eyck"
       person_id: "94885"
   producers:
@@ -906,8 +938,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | George Gershwin |
+| Lyricist | Ira Gershwin |
 | Musical Director | Earl Busby |
 | Orchestration | Adolph Deutsch, Robert Russell Bennett, William Daly |
+| Orchestrator | Adolph Deutsch, Robert Russell Bennett, William Daly |
 
 ## Direction and Choreography
 
@@ -925,7 +960,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Robert Ten Eyck |
+| Costume Designer | Robert Ten Eyck |
 | Scenic Design | John Wenger |
+| Scenic Designer | John Wenger |
 | costume designer | Robert Ten Eyck |
 
 ## Producing and Management
@@ -985,3 +1022,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Pardon My English](https://en.wikipedia.org/wiki/Pardon_My_English) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/pardon-my-english-11182): opening-night credits, orchestra and understudies.

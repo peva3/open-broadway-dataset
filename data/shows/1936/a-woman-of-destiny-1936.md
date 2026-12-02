@@ -269,18 +269,39 @@ people:
       role: "playwright"
       name: "Samuel Jesse Warshawsky"
       person_id: "98359"
+    - department: "writing"
+      role: "Writer"
+      name: "Samuel Jesse Warshawsky"
+      person_id: "98359"
     - department: "direction"
       role: "director (staging)"
+      name: "Edward Vail"
+      person_id: "28347"
+    - department: "direction"
+      role: "Director"
       name: "Edward Vail"
       person_id: "28347"
     - department: "design"
       role: "scenic designer"
       name: "Cleon Throckmorton"
       person_id: "19001"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Cleon Throckmorton"
+      person_id: "19001"
   producers:
     - role: "producer"
       name: "George L Miller"
       person_id: "38988"
+    - role: "Producer"
+      name: "Managers Try Out Theatre of the Federal Theatre Project of the WPA"
+      person_id: "ibdbp-managerstryouttheatreofthefederaltheatreprojectofthewpa"
+    - role: "Producer"
+      name: "George L Miller"
+      person_id: "38988"
+    - role: "Producer"
+      name: "Otto Metzger"
+      person_id: "86367"
   crew: []
   orchestra: []
   replacements: []
@@ -424,18 +445,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Edward Vail |
 | director (staging) | Edward Vail |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | Cleon Throckmorton |
 | scenic designer | Cleon Throckmorton |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | George L Miller, Managers Try Out Theatre of the Federal Theatre Project of the WPA, Otto Metzger |
 | producer | George L Miller |
 
 ## Stage Crew
@@ -484,3 +508,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-woman-of-destiny-12071): opening-night credits, orchestra and understudies.

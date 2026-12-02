@@ -143,6 +143,10 @@ people:
       role: "Writer"
       name: "Martha M Stanley"
       person_id: "75118"
+    - department: "writing"
+      role: "Writer"
+      name: "Martha Stanley"
+      person_id: "ibdbp-marthastanley"
     - department: "direction"
       role: "director"
       name: "Paul Edouard Martin"
@@ -151,6 +155,10 @@ people:
       role: "Director"
       name: "Paul E Martin"
       person_id: "87576"
+    - department: "direction"
+      role: "Director"
+      name: "Paul Edouard Martin"
+      person_id: "87579"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -282,7 +290,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Director | Paul E Martin |
+| Director | Paul E Martin, Paul Edouard Martin |
 | director | Paul Edouard Martin |
 
 ## Design
@@ -341,3 +349,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/let-and-sub-let-9812): opening-night credits, orchestra and understudies.

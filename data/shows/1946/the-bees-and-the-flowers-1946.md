@@ -151,6 +151,18 @@ people:
       role: "Costume Design"
       name: "Enid Gilbert"
       person_id: "31028"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Edward Gilbert"
+      person_id: "27913"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Enid Gilbert"
+      person_id: "31028"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Edward Gilbert"
+      person_id: "27913"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -286,8 +298,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Enid Gilbert |
+| Costume Designer | Enid Gilbert |
 | Lighting Design | Edward Gilbert |
+| Lighting Designer | Edward Gilbert |
 | Scenic Design | Edward Gilbert |
+| Scenic Designer | Edward Gilbert |
 | costume designer | Enid Gilbert |
 | scenic designer | Edward Gilbert |
 
@@ -343,3 +358,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-bees-and-the-flowers-1456): opening-night credits, orchestra and understudies.

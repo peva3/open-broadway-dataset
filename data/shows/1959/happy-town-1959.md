@@ -577,6 +577,14 @@ people:
       role: "Vocal Arrangements"
       name: "Samuel Krachmalnick"
       person_id: "98367"
+    - department: "music"
+      role: "Composer"
+      name: "Gordon Duffy"
+      person_id: "41270"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Samuel Krachmalnick"
+      person_id: "98367"
     - department: "writing"
       role: "adaptation"
       name: "Max Hampton"
@@ -617,6 +625,18 @@ people:
       role: "Lighting Design"
       name: "Paul Morrison"
       person_id: "87854"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Curt Nations"
+      person_id: "20116"
+    - department: "design"
+      role: "Costume Designer"
+      name: "J Michael Travis"
+      person_id: "49640"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Morrison"
+      person_id: "87854"
   producers:
     - role: "producer"
       name: "Mitchell May"
@@ -624,6 +644,9 @@ people:
     - role: "Producer"
       name: "B &amp; M Productions"
       person_id: "pbp-bampmproductions"
+    - role: "Producer"
+      name: "B & M Productions"
+      person_id: "ibdbp-bmproductions"
   crew:
     - role: "stage manager"
       name: "Jim Cavanaugh"
@@ -649,6 +672,9 @@ people:
     - role: "Press Representative"
       name: "Shirley Herz"
       person_id: "99918"
+    - role: "Production Stage Manager"
+      name: "Lawrence N Kasha"
+      person_id: "65359"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -855,10 +881,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Gordon Duffy |
 | Lyricist | Harry M Haldane |
 | Musical Director | Samuel Krachmalnick |
 | Orchestrator | Nicholas Carras |
 | Vocal Arrangements | Samuel Krachmalnick |
+| Vocal arrangements by | Samuel Krachmalnick |
 | composer | Gordon Duffy |
 | composer (additional music) | Paul Nassau |
 | composer/lyricist (additional) | Paul Nassau |
@@ -880,15 +908,18 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | J Michael Travis |
+| Costume Designer | J Michael Travis |
 | Lighting Design | Paul Morrison |
+| Lighting Designer | Paul Morrison |
 | Scenic Design | Curt Nations |
+| Scenic Designer | Curt Nations |
 | scenic designer | Curt Nations |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | B &amp; M Productions |
+| Producer | B & M Productions, B &amp; M Productions |
 | producer | Mitchell May |
 
 ## Stage Crew
@@ -897,7 +928,7 @@ No guest appearances recorded.
 | --- | --- |
 | General Manager | John Yorke |
 | Press Representative | Shirley Herz |
-| Production Stage Manager | Lawrence Kasha |
+| Production Stage Manager | Lawrence Kasha, Lawrence N Kasha |
 | Stage Manager | Donald L. Jackson, Jim Cavanaugh |
 | press representative | Shirley Herz |
 | production stage manager | Lawrence Kasha |
@@ -953,4 +984,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Happy Town](https://en.wikipedia.org/wiki/Happy_Town) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/happy-town-2751): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -131,6 +131,10 @@ people:
       role: "Staging"
       name: "J J White"
       person_id: "49553"
+    - department: "direction"
+      role: "Director"
+      name: "J J White"
+      person_id: "49553"
     - department: "design"
       role: "scenic designer"
       name: "Rollo Wayne"
@@ -143,6 +147,14 @@ people:
       role: "Scenic Design"
       name: "Rollo Wayne"
       person_id: "95554"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Rollo Wayne"
+      person_id: "95554"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Cleon Throckmorton"
+      person_id: "19001"
   producers:
     - role: "producer"
       name: "Otto Metzger"
@@ -152,7 +164,7 @@ people:
       person_id: "86367"
     - role: "Producer"
       name: "Managers Try Out Theatre of the Federal Theatre Project of the WPA"
-      person_id: "pbp-managerstryouttheatreofthefederaltheatreprojectofthewpa"
+      person_id: "ibdbp-managerstryouttheatreofthefederaltheatreprojectofthewpa"
   crew: []
   orchestra: []
   replacements: []
@@ -273,6 +285,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | J J White |
 | Staging | J J White |
 | director (staging) | J J White |
 
@@ -281,6 +294,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Cleon Throckmorton, Rollo Wayne |
+| Scenic Designer | Cleon Throckmorton, Rollo Wayne |
 | scenic designer | Rollo Wayne |
 
 ## Producing and Management
@@ -335,3 +349,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/in-heaven-and-earth-12077): opening-night credits, orchestra and understudies.

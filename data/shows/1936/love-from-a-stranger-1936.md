@@ -121,6 +121,10 @@ people:
       role: "Scenic Design"
       name: "Kate Drain Lawson"
       person_id: "62023"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Kate Drain Lawson"
+      person_id: "62023"
   producers:
     - role: "producer"
       name: "Alexander Yokel"
@@ -268,6 +272,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Kate Drain Lawson |
+| Scenic Designer | Kate Drain Lawson |
 | scenic designer | Kate Drain Lawson |
 
 ## Producing and Management
@@ -325,3 +330,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Love from a Stranger](https://en.wikipedia.org/wiki/Love_from_a_Stranger) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/love-from-a-stranger-12154): opening-night credits, orchestra and understudies.

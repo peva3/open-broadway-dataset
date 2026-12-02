@@ -110,6 +110,22 @@ people:
       role: "Lighting Design"
       name: "Herbert Senn"
       person_id: "46718"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Helen Pond"
+      person_id: "45525"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Herbert Senn"
+      person_id: "46718"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Helen Pond"
+      person_id: "45525"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Herbert Senn"
+      person_id: "46718"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -117,6 +133,9 @@ people:
     - role: "Producer"
       name: "Josephine Forrestal"
       person_id: "pbp-josephineforrestal"
+    - role: "Producer"
+      name: "Josephine Forrestal Productions, Inc."
+      person_id: "ibdbp-josephineforrestalproductionsinc"
   crew:
     - role: "press representative"
       name: "Diane Judge"
@@ -137,6 +156,9 @@ people:
       name: "Betty Lee Hunt"
       person_id: "10692"
     - role: "Press"
+      name: "Diane Judge"
+      person_id: "23385"
+    - role: "Press Representative"
       name: "Diane Judge"
       person_id: "23385"
   orchestra: []
@@ -257,14 +279,16 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Helen Pond, Herbert Senn |
+| Lighting Designer | Helen Pond, Herbert Senn |
 | Scenic Design | Helen Pond, Herbert Senn |
+| Scenic Designer | Helen Pond, Herbert Senn |
 | lighting designer | Herbert Senn |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Josephine Forrestal |
+| Producer | Josephine Forrestal, Josephine Forrestal Productions, Inc. |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -272,7 +296,7 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Press | Diane Judge |
-| Press Representative | Betty Lee Hunt |
+| Press Representative | Betty Lee Hunt, Diane Judge |
 | Production Stage Manager | Robert Linden |
 | Stage Manager | Michael Foley |
 | press representative | Diane Judge |
@@ -322,3 +346,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/double-dublin-3053): opening-night credits, orchestra and understudies.

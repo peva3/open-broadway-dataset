@@ -190,6 +190,10 @@ people:
       role: "Staging"
       name: "William Schorr"
       person_id: "111463"
+    - department: "direction"
+      role: "Director"
+      name: "William W Schorr"
+      person_id: "111656"
   producers:
     - role: "producer"
       name: "Tom Van Dycke"
@@ -334,6 +338,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | William W Schorr |
 | Staging | William Schorr |
 | director (staging) | William W Schorr |
 
@@ -400,3 +405,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Six Characters in Search of an Author](https://en.wikipedia.org/wiki/Six_Characters_in_Search_of_an_Author) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/six-characters-in-search-of-an-author-11353): opening-night credits, orchestra and understudies.

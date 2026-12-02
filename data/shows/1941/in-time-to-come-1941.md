@@ -201,6 +201,10 @@ people:
       role: "Staging"
       name: "Otto Preminger"
       person_id: "86374"
+    - department: "direction"
+      role: "Director"
+      name: "Otto Preminger"
+      person_id: "86374"
     - department: "design"
       role: "scenic designer"
       name: "Harry Horner"
@@ -217,6 +221,14 @@ people:
       role: "Costume Design"
       name: "John Koenig"
       person_id: "90520"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Harry Horner"
+      person_id: "99427"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John Koenig"
+      person_id: "90520"
   producers:
     - role: "producer"
       name: "Otto L Preminger"
@@ -224,6 +236,9 @@ people:
     - role: "Producer"
       name: "Otto Preminger"
       person_id: "86374"
+    - role: "Producer"
+      name: "Otto L Preminger"
+      person_id: "86361"
   crew: []
   orchestra: []
   replacements: []
@@ -354,6 +369,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Otto Preminger |
 | Staging | Otto Preminger |
 | director (staging) | Otto Preminger |
 
@@ -362,7 +378,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John Koenig |
+| Costume Designer | John Koenig |
 | Scenic Design | Harry Horner |
+| Scenic Designer | Harry Horner |
 | costume designer | John Koenig |
 | scenic designer | Harry Horner |
 
@@ -370,7 +388,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Otto Preminger |
+| Producer | Otto L Preminger, Otto Preminger |
 | producer | Otto L Preminger |
 
 ## Stage Crew
@@ -418,3 +436,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/in-time-to-come-1153): opening-night credits, orchestra and understudies.

@@ -155,6 +155,10 @@ people:
       role: "Staging"
       name: "Robert Henderson"
       person_id: "94239"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Henderson"
+      person_id: "94239"
     - department: "design"
       role: "scenic designer"
       name: "Karl Amend"
@@ -163,6 +167,10 @@ people:
       role: "Scenic Design"
       name: "Karl O Amend"
       person_id: "61923"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Karl Amend"
+      person_id: "61876"
   producers:
     - role: "Producer"
       name: "Robert Henderson"
@@ -298,6 +306,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Henderson |
 | Staging | Robert Henderson |
 | director (staging) | Robert Henderson |
 
@@ -306,6 +315,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Karl O Amend |
+| Scenic Designer | Karl Amend |
 | scenic designer | Karl Amend |
 
 ## Producing and Management
@@ -363,3 +373,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [When We Are Married](https://en.wikipedia.org/wiki/When_We_Are_Married) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/when-we-are-married-lyceum-theatre-vault-0000007213): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com/broadway-production/when-we-are-married-13218): opening-night credits, orchestra and understudies.

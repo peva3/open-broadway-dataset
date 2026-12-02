@@ -107,12 +107,20 @@ people:
       role: "Technical Director"
       name: "Kate Drain Lawson"
       person_id: "62023"
+    - department: "direction"
+      role: "Director"
+      name: "Auriol Lee"
+      person_id: "7767"
     - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
     - department: "design"
       role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Raymond Sovey"
       person_id: "91802"
   producers:
@@ -150,6 +158,9 @@ people:
     - role: "Press Representative"
       name: "Elise Chisholm"
       person_id: "29418"
+    - role: "Business Manager"
+      name: "JH Del Bondio"
+      person_id: "49908"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -274,6 +285,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Auriol Lee |
 | Staging | Auriol Lee |
 | Technical Director | Kate Drain Lawson |
 | director (staging) | Auriol Lee |
@@ -284,6 +296,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Raymond Sovey |
+| Scenic Designer | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
@@ -297,7 +310,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | John H. Del Bondio |
+| Business Manager | JH Del Bondio, John H. Del Bondio |
 | General Manager | Forrest C Haring |
 | Press Representative | Elise Chisholm |
 | Stage Manager | Joshua Logan |
@@ -352,3 +365,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Most of the Game](https://en.wikipedia.org/wiki/Most_of_the_Game) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/most-of-the-game-11995): opening-night credits, orchestra and understudies.

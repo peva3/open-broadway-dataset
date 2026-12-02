@@ -132,15 +132,29 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Nurse Logan"
+      performer: "Portia Johnson"
+      person_id: "90356"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Incidental music by"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
     - department: "writing"
       role: "playwright"
       name: "Arthur Miller"
       person_id: "7189"
     - department: "writing"
       role: "Playwright"
+      name: "Arthur Miller"
+      person_id: "7189"
+    - department: "writing"
+      role: "Writer"
       name: "Arthur Miller"
       person_id: "7189"
     - department: "direction"
@@ -237,6 +251,50 @@ people:
       person_id: "pbp-jeffcarlson"
     - department: "design"
       role: "Assistant Sound Designer"
+      name: "Catherine D Mardis"
+      person_id: "15353"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Arnone"
+      person_id: "56788"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Elizabeth Hope Clancy"
+      person_id: "29609"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Jesse Poleshuck"
+      person_id: "55127"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "David Kutos"
+      person_id: "21941"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Michael McDonald"
+      person_id: "78961"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Jane Cox"
+      person_id: "52524"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Jeff Carlson"
+      person_id: "pbp-jeffcarlson"
+    - department: "design"
+      role: "Assistant Sound Design"
       name: "Catherine D Mardis"
       person_id: "15353"
   producers:
@@ -343,6 +401,27 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "General Manager"
+      name: "Niko Associates, Inc. (Manny Kladitis, Founder and President)"
+      person_id: "ibdbp-nikoassociatesincmannykladitisfounderandpresident"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates, Inc."
+      person_id: "ibdbp-marvinakraussassociatesinc"
+    - role: "NYSF Casting"
+      name: "Jordan Thaler"
+      person_id: "59268"
+    - role: "NYSF Casting"
+      name: "Heidi Griffiths, C.S.A."
+      person_id: "ibdbp-heidigriffithscsa"
+    - role: "Press Representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "Mr. Stewart's wardrobe by"
+      name: "Brioni"
+      person_id: "pbp-brioni"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra:
     - instrument: "Chariman, The Shubert Organization"
       performer: "Gerald Schoenfeld"
@@ -355,6 +434,10 @@ people:
     - instrument: "Executive Vice President, The Shubert Organization"
       performer: "Robert E Wankel"
       person_id: "94036"
+      chair: null
+    - instrument: "Shubert Organization Creative Projects Director"
+      performer: "D.S. Moynihan"
+      person_id: "pbp-dsmoynihan"
       chair: null
   replacements: []
   guest_appearances: []
@@ -604,6 +687,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Bessie | Jennifer Piech | Understudy/Swing |
 | Hospital Staff/Dream Figure | Amy Ehrenberg | Understudy/Swing |
 | Leah; Theo | Sherry Skinker | Understudy/Swing |
+| Nurse Logan | Portia Johnson | Understudy/Swing |
 | Tom | Terry Layman | Understudy/Swing |
 
 ## Cast Replacements
@@ -616,7 +700,9 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Incidental music by | Dan Moses Schreier |
 
 ## Direction and Choreography
 
@@ -629,16 +715,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Michael McDonald |
 | Assistant Costume Designer | Michael McDonald |
+| Assistant Lighting Design | Jane Cox |
 | Assistant Lighting Designer | Jane Cox, Jean Paul Szczepanski |
+| Assistant Scenic Design | David Kutos |
 | Assistant Set Designer | David Kutos |
+| Assistant Sound Design | Catherine D Mardis, Jeff Carlson |
 | Assistant Sound Designer | Catherine D Mardis, Jeff Carlson |
+| Associate Scenic Design | Jesse Poleshuck |
 | Associate Set Designer | Jesse Poleshuck |
 | Costume Design | Elizabeth Hope Clancy |
+| Costume Designer | Elizabeth Hope Clancy |
 | Lighting Design | Brian MacDevitt |
+| Lighting Designer | Brian MacDevitt |
 | Scenic Design | John Arnone |
+| Scenic Designer | John Arnone |
 | Sound Design | Dan Moses Schreier |
+| Sound Designer | Dan Moses Schreier |
 | Wig Design | Paul Huntley |
+| Wig Designer | Paul Huntley |
 | assistant costume designer | Michael McDonald |
 | assistant lighting designer | Jane Cox |
 | assistant scenic designer | David Kutos |
@@ -664,14 +760,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Amy Ehrenberg |
 | Casting | Heidi Griffiths, Jordan Thaler, Pat McCorkle |
 | Company Manager | Erich Hamner |
-| General Manager | Carl Pasbjerg, Marvin A. Krauss Associates, Niko Companies, Ltd. |
+| General Manager | Carl Pasbjerg, Marvin A. Krauss Associates, Marvin A. Krauss Associates, Inc., Niko Associates, Inc. (Manny Kladitis, Founder and President), Niko Companies, Ltd. |
 | General Press Representative | Barlow Hartman |
 | Marketing | The Karpel Group |
-| Press Representative | Andy Shearer, John Barlow, Michael Hartman |
+| Mr. Stewart's wardrobe by | Brioni |
+| NYSF Casting | Heidi Griffiths, C.S.A., Jordan Thaler |
+| Press Representative | Andy Shearer, Barlow Hartman Public Relations, John Barlow, Michael Hartman |
 | Production Stage Manager | Erica Schwartz |
 | Stage Manager | Sally Jacobs |
 | advertising | Inc. Serino Coyne |
@@ -691,6 +789,7 @@ No music credits recorded.
 | Chariman, The Shubert Organization | Gerald Schoenfeld |
 | Executive Vice President, The Shubert Organization | Robert E Wankel |
 | President, The Shubert Organization | Phillip J. Smith |
+| Shubert Organization Creative Projects Director | D.S. Moynihan |
 
 ## Other Credits
 
@@ -760,6 +859,7 @@ Doubts linger about the crash having been an accident, and some characters start
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Ride Down Mt. Morgan](https://en.wikipedia.org/wiki/The_Ride_Down_Mt._Morgan) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-ride-down-mt-morgan-ambassador-theatre-vault-0000000974): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-ride-down-mt-morgan-12490): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -197,6 +197,10 @@ people:
       role: "Staging"
       name: "Harold Clurman"
       person_id: "43235"
+    - department: "direction"
+      role: "Director"
+      name: "Harold Clurman"
+      person_id: "43235"
     - department: "design"
       role: "costume designer"
       name: "Eleanore Goldsmith"
@@ -213,6 +217,14 @@ people:
       role: "Costume Design"
       name: "Eleanore Goldsmith"
       person_id: "29222"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Eleanor Goldsmith"
+      person_id: "29056"
   producers:
     - role: "producer (in association with)"
       name: "Richard W Krakauer"
@@ -381,6 +393,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harold Clurman |
 | Staging | Harold Clurman |
 | director (staging) | Harold Clurman |
 
@@ -389,7 +402,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Eleanore Goldsmith |
+| Costume Designer | Eleanor Goldsmith |
 | Scenic Design | Paul Morrison |
+| Scenic Designer | Paul Morrison |
 | costume designer | Eleanore Goldsmith |
 | scenic designer | Paul Morrison |
 
@@ -465,5 +480,6 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-young-and-fair-2041): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

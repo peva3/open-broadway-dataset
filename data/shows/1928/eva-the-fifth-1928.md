@@ -180,6 +180,10 @@ people:
       role: "Staging"
       name: "John Golden"
       person_id: "57569"
+    - department: "direction"
+      role: "Director"
+      name: "John Golden"
+      person_id: "57569"
   producers:
     - role: "producer"
       name: "Edgar Selwyn"
@@ -317,6 +321,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Golden |
 | Staging | John Golden |
 | director (staging) | John Golden |
 
@@ -376,3 +381,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/eva-the-fifth-10664): opening-night credits, orchestra and understudies.

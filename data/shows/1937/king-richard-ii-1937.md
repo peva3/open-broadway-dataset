@@ -373,6 +373,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Henry Percy Surnamed Hotspur, son to Northumberland"
+      performer: "Randolph Echols"
+      person_id: "91323"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thomas Mowbray Duke of Norfolk"
+      performer: "William Post Jr."
+      person_id: "111329"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -389,6 +403,10 @@ people:
       role: "Incidental Music"
       name: "Rupert Graves"
       person_id: "96876"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Herbert Menges"
+      person_id: "46674"
     - department: "writing"
       role: "playwright"
       name: "William Shakespeare"
@@ -409,6 +427,14 @@ people:
       role: "Staging"
       name: "Charles Alan"
       person_id: "15887"
+    - department: "direction"
+      role: "Director"
+      name: "Margaret Webster"
+      person_id: "72713"
+    - department: "direction"
+      role: "Director"
+      name: "Charles Alan"
+      person_id: "15887"
     - department: "design"
       role: "costume designer"
       name: "David Ffolkes"
@@ -421,6 +447,18 @@ people:
       role: "Scenic Design"
       name: "David Ffolkes"
       person_id: "21728"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Studio Alliance"
+      person_id: "101889"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David Ffolkes"
+      person_id: "21728"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Barris"
+      person_id: "ibdbp-barris"
   producers:
     - role: "producer"
       name: "Robinson Smith"
@@ -431,8 +469,30 @@ people:
     - role: "Producer"
       name: "Robinson Smith"
       person_id: "95207"
-  crew: []
-  orchestra: []
+  crew:
+    - role: "Company Manager"
+      name: "Philip Adler"
+      person_id: "89649"
+    - role: "General Stage Manager"
+      name: "Edward Dimond"
+      person_id: "ibdbp-edwarddimond"
+    - role: "Assistant Stage Manager"
+      name: "Lionel Ince"
+      person_id: "67913"
+    - role: "Assistant Stage Manager"
+      name: "Rhys Williams"
+      person_id: "92400"
+    - role: "Assistant Stage Manager"
+      name: "Philip Truex"
+      person_id: "89864"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+  orchestra:
+    - instrument: "Organist"
+      performer: "Virginia Oman"
+      person_id: "ibdbp-virginiaoman"
+      chair: null
   replacements:
     - role: "Replacement Performer"
       name: "Albert G Andrews"
@@ -494,8 +554,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -561,6 +619,7 @@ No pre-Broadway engagement recorded.
 | Groom of the King's Stable | Rhys Williams |
 | Henry Bolingbroke | Ian Keith |
 | Henry Percy | Randolph Edhols |
+| Henry Percy Surnamed Hotspur, son to Northumberland | Randolph Echols |
 | John of Gaunt | Augustin Duncan |
 | King Richard the Second | Maurice Evans |
 | Lady attending on the Queen | Betty Jenckes |
@@ -575,6 +634,7 @@ No pre-Broadway engagement recorded.
 | Sir Pierce of Exton | Donald Randolph |
 | Sir Pierce of Exton; Sir Stephen Scroop | Donald Randolph |
 | Thomas Mowbray | William Post |
+| Thomas Mowbray Duke of Norfolk | William Post Jr. |
 | Unnamed role | Sydney Smith |
 | Unnamed role | Wesley Addy |
 | Unnamed role | Winston O'Keefe |
@@ -612,12 +672,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Herbert Menges, Rupert Graves |
+| Incidental music by | Herbert Menges |
 | composer (incidental music) | Herbert Menges |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Charles Alan, Margaret Webster |
 | Staging | Charles Alan, Margaret Webster |
 | director (staging) | Margaret Webster |
 
@@ -626,7 +688,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | David Ffolkes |
+| Costume Designer | David Ffolkes |
 | Scenic Design | David Ffolkes |
+| Scenic Designer | Studio Alliance |
+| Wig Designer | Barris |
 | costume designer | David Ffolkes |
 
 ## Producing and Management
@@ -638,11 +703,18 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Lionel Ince, Philip Truex, Rhys Williams |
+| Company Manager | Philip Adler |
+| General Stage Manager | Edward Dimond |
+| Press Representative | Richard Maney |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Organist | Virginia Oman |
 
 ## Other Credits
 
@@ -668,8 +740,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -681,3 +751,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/king-richard-ii-12192): opening-night credits, orchestra and understudies.

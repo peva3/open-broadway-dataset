@@ -140,9 +140,21 @@ people:
     - department: "design"
       role: "Costume Design"
       name: "Castillo"
-      person_id: "pbp-castillo"
+      person_id: "ibdbp-castillo"
     - department: "design"
       role: "Lighting Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Messel"
+      person_id: "85981"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Castillo"
+      person_id: "ibdbp-castillo"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Ralph Alswang"
       person_id: "90994"
   producers:
@@ -192,6 +204,9 @@ people:
     - role: "Publicity Assistant"
       name: "Harvey B Sabinson"
       person_id: "44551"
+    - role: "Publicity Assistant"
+      name: "Harvey Sabinson"
+      person_id: "ibdbp-harveysabinson"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -375,8 +390,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Castillo |
+| Costume Designer | Castillo |
 | Lighting Design | Ralph Alswang |
+| Lighting Designer | Ralph Alswang |
 | Scenic Design | Oliver Messel |
+| Scenic Designer | Oliver Messel |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Ralph Alswang |
 | scenic designer | Oliver Messel |
@@ -398,7 +416,7 @@ No guest appearances recorded.
 | General Press Representative | Samuel J Friedman |
 | Press Representative | Lewis Harmon |
 | Production Stage Manager | Richard Bender |
-| Publicity Assistant | Harvey B Sabinson |
+| Publicity Assistant | Harvey B Sabinson, Harvey Sabinson |
 | Stage Manager | Edward McHugh |
 | assistant stage manager | Nick Reichardt |
 | company manager | D'Arcy Miller |
@@ -465,4 +483,5 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Play's the Thing](https://en.wikipedia.org/wiki/The_Play%27s_the_Thing) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-plays-the-thing-booth-theatre-vault-0000001764): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-plays-the-thing-1998): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

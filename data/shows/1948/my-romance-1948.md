@@ -352,8 +352,24 @@ people:
       role: "Orchestrations"
       name: "Don Walker"
       person_id: "24133"
+    - department: "music"
+      role: "Composer"
+      name: "Sigmund Romberg"
+      person_id: "100216"
+    - department: "music"
+      role: "Lyricist"
+      name: "Rowland Leigh"
+      person_id: "96455"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "writing"
       role: "bookwriter"
+      name: "Rowland Leigh"
+      person_id: "96455"
+    - department: "writing"
+      role: "Book Writer"
       name: "Rowland Leigh"
       person_id: "96455"
     - department: "direction"
@@ -372,6 +388,10 @@ people:
       role: "Choreographer"
       name: "Fredric N Kelly"
       person_id: "37124"
+    - department: "direction"
+      role: "Director"
+      name: "Rowland Leigh"
+      person_id: "96455"
     - department: "design"
       role: "costume designer"
       name: "Lou Eisele"
@@ -388,6 +408,14 @@ people:
       role: "Costume Design"
       name: "Lou Eisele"
       person_id: "68881"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lou Eisele"
+      person_id: "68881"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -395,6 +423,9 @@ people:
     - role: "Producer"
       name: "Messrs Shubert"
       person_id: "78339"
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
   crew:
     - role: "general press representative"
       name: "C P Greneker"
@@ -408,6 +439,12 @@ people:
     - role: "General Press Representative"
       name: "Claude Greneker"
       person_id: "pbp-claudegreneker"
+    - role: "Stage Manager"
+      name: "Charles Wood"
+      person_id: "17176"
+    - role: "General Press Representative"
+      name: "CP Greneker"
+      person_id: "13932"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -577,8 +614,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Sigmund Romberg |
+| Lyricist | Rowland Leigh |
 | Musical Director | Roland Fiore |
 | Orchestrations | Don Walker |
+| Orchestrator | Don Walker |
 | composer | Sigmund Romberg |
 | musical director | Roland Fiore |
 | orchestrator | Don Walker |
@@ -588,6 +628,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Fredric N Kelly |
+| Director | Rowland Leigh |
 | Staging | Rowland Leigh |
 | choreographer | Fredric N Kelly |
 | director (staging) | Rowland Leigh |
@@ -597,7 +638,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lou Eisele |
+| Costume Designer | Lou Eisele |
 | Scenic Design | Watson Barratt |
+| Scenic Designer | Watson Barratt |
 | costume designer | Lou Eisele |
 | scenic designer | Watson Barratt |
 
@@ -605,7 +648,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Messrs Shubert |
+| Producer | Messrs Shubert, Messrs. Shubert (Lee and J. J.) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -613,7 +656,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Company Manager | Edward Scanlon |
-| General Press Representative | Claude Greneker |
+| General Press Representative | CP Greneker, Claude Greneker |
+| Stage Manager | Charles Wood |
 | company manager | Edward Scanlon |
 | general press representative | C P Greneker |
 
@@ -672,4 +716,5 @@ No cast recordings, film or television adaptations recorded yet.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [My Romance (musical)](https://en.wikipedia.org/wiki/My_Romance_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/my-romance-2031): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

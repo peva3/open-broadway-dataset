@@ -101,12 +101,20 @@ people:
       role: "Writer"
       name: "John C Brownell"
       person_id: "57014"
+    - department: "writing"
+      role: "Writer"
+      name: "John Charles Brownell"
+      person_id: "57111"
     - department: "direction"
       role: "director (staging)"
       name: "Pauline Frederick"
       person_id: "88250"
     - department: "direction"
       role: "Staging"
+      name: "Pauline Frederick"
+      person_id: "88250"
+    - department: "direction"
+      role: "Director"
       name: "Pauline Frederick"
       person_id: "88250"
     - department: "design"
@@ -117,6 +125,10 @@ people:
       role: "Scenic Design"
       name: "Karl O Amend"
       person_id: "61923"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Karl Amend"
+      person_id: "61876"
   producers:
     - role: "producer"
       name: "Company"
@@ -242,6 +254,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Pauline Frederick |
 | Staging | Pauline Frederick |
 | director (staging) | Pauline Frederick |
 
@@ -250,6 +263,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Karl O Amend |
+| Scenic Designer | Karl Amend |
 | scenic designer | Karl Amend |
 
 ## Producing and Management
@@ -304,3 +318,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/her-majesty-the-widow-11887): opening-night credits, orchestra and understudies.

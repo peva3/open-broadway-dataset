@@ -790,6 +790,18 @@ people:
       role: "Orchestral and Choral Arrangements"
       name: "Arthur Kay"
       person_id: "7105"
+    - department: "music"
+      role: "Lyricist"
+      name: "Robert Wright"
+      person_id: "95018"
+    - department: "music"
+      role: "Lyricist"
+      name: "George Forrest"
+      person_id: "38737"
+    - department: "music"
+      role: "Orchestral and Choral Arrangements by"
+      name: "Arthur Kay"
+      person_id: "7105"
     - department: "writing"
       role: "source material (based on play)"
       name: "Homer Curran"
@@ -802,6 +814,18 @@ people:
       role: "Musical Adaptation"
       name: "Robert Wright"
       person_id: "95018"
+    - department: "writing"
+      role: "Musical Adaptation by"
+      name: "George Forrest"
+      person_id: "38737"
+    - department: "writing"
+      role: "Musical Adaptation by"
+      name: "Robert Wright"
+      person_id: "95018"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Milton Lazarus"
+      person_id: "80099"
     - department: "direction"
       role: "director (book direction)"
       name: "Charles K Freeman"
@@ -818,6 +842,10 @@ people:
       role: "Choreographer"
       name: "George Balanchine"
       person_id: "38332"
+    - department: "direction"
+      role: "Choreography and Singing Ensembles Staged by"
+      name: "George Balanchine"
+      person_id: "38332"
     - department: "design"
       role: "production designer"
       name: "Lemuel Ayers"
@@ -828,6 +856,14 @@ people:
       person_id: "93965"
     - department: "design"
       role: "Lighting Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Robert Davison"
+      person_id: "93965"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Howard Bay"
       person_id: "47356"
   producers:
@@ -860,6 +896,9 @@ people:
       name: "CP Greneker"
       person_id: "13932"
     - role: "Press Representative"
+      name: "Francis Robinson"
+      person_id: "35075"
+    - role: "Special Press Representative"
       name: "Francis Robinson"
       person_id: "35075"
   orchestra:
@@ -1182,8 +1221,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Conductor | Andre S Brummer |
+| Lyricist | George Forrest, Robert Wright |
 | Musical Director | Arthur Kay |
 | Orchestral and Choral Arrangements | Arthur Kay |
+| Orchestral and Choral Arrangements by | Arthur Kay |
 | composer/lyricist | Robert Wright |
 | conductor | Andre S Brummer |
 | lyricist | Robert Wright |
@@ -1194,6 +1235,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | George Balanchine |
+| Choreography and Singing Ensembles Staged by | George Balanchine |
 | Staging of Singing Ensembles | George Balanchine |
 | choreographer | George Balanchine |
 | director (book direction) | Charles K Freeman |
@@ -1203,7 +1245,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Robert Davison |
+| Costume Designer | Robert Davison |
 | Lighting Design | Howard Bay |
+| Lighting Designer | Howard Bay |
 | production designer | Lemuel Ayers |
 
 ## Producing and Management
@@ -1219,6 +1263,7 @@ No guest appearances recorded.
 | Company Manager | R Victor Leighton |
 | Press Representative | CP Greneker, Francis Robinson |
 | Production Manager | Peter Bronte |
+| Special Press Representative | Francis Robinson |
 | Stage Manager | Dan Brennan |
 | company manager | R Victor Leighton |
 | press representative | CP Greneker |
@@ -1275,3 +1320,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Song of Norway](https://en.wikipedia.org/wiki/Song_of_Norway) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/song-of-norway-1320): opening-night credits, orchestra and understudies.

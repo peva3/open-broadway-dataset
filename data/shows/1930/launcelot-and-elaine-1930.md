@@ -176,6 +176,9 @@ people:
     - role: "Producer"
       name: "Round Table Productions"
       person_id: "pbp-roundtableproductions"
+    - role: "Producer"
+      name: "Round Table Productions, Inc."
+      person_id: "ibdbp-roundtableproductionsinc"
   crew: []
   orchestra: []
   replacements: []
@@ -313,7 +316,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Round Table Productions |
+| Producer | Round Table Productions, Round Table Productions, Inc. |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -363,3 +366,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/launcelot-and-elaine-11070): opening-night credits, orchestra and understudies.

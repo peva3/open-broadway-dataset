@@ -373,6 +373,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Patroclus Hero"
+      performer: "Martin Keane"
+      person_id: "ibdbp-martinkeane"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Local Boy"
+      performer: "Bill Nuss"
+      person_id: "11230"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Miss Minerva Oliver"
       performer: "Helen Ahola"
@@ -407,6 +421,24 @@ people:
     - character: "Menelaus"
       performer: "Arthur Schoep"
       person_id: "7289"
+      covers: null
+      start: null
+      end: null
+    - character: "Helen, Lovey Mars, Mrs. Juniper"
+      performer: "Geraldine Viti"
+      person_id: "40017"
+      covers: null
+      start: null
+      end: null
+    - character: "Agamemnon"
+      performer: "Crandall Diehl"
+      person_id: "20013"
+      covers: null
+      start: null
+      end: null
+    - character: "Local Girl"
+      performer: "Tao Strong"
+      person_id: "103070"
       covers: null
       start: null
       end: null
@@ -449,12 +481,28 @@ people:
       role: "Music Orchestrator"
       name: "Hershy Kay"
       person_id: "46901"
+    - department: "music"
+      role: "Composer"
+      name: "Jerome Moross"
+      person_id: "54829"
+    - department: "music"
+      role: "Lyricist"
+      name: "John Latouche"
+      person_id: "57953"
+    - department: "writing"
+      role: "Book Writer"
+      name: "John Latouche"
+      person_id: "57953"
     - department: "direction"
       role: "Director"
       name: "Norman Lloyd"
       person_id: "85439"
     - department: "direction"
       role: "Choreographer"
+      name: "Hanya Holm"
+      person_id: "43141"
+    - department: "direction"
+      role: "Choreography and Musical Numbers Staged by"
       name: "Hanya Holm"
       person_id: "43141"
     - department: "design"
@@ -489,6 +537,26 @@ people:
       role: "Make-Up Design"
       name: "Ernest Adler"
       person_id: "31438"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Klaus Holm"
+      person_id: "64071"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Ernest Adler"
+      person_id: "31438"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Ernest Adler"
+      person_id: "31438"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -508,6 +576,9 @@ people:
     - role: "Producer"
       name: "Roger L Stevens"
       person_id: "95407"
+    - role: "Assistant to the Producer"
+      name: "Hope Abelson"
+      person_id: "47223"
   crew:
     - role: "general manager"
       name: "C Edwin Knill"
@@ -548,6 +619,9 @@ people:
     - role: "Press Representative"
       name: "Samuel J Friedman"
       person_id: "98353"
+    - role: "Company Stage Manager"
+      name: "Thelma Chandler"
+      person_id: "104016"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -759,6 +833,7 @@ No pre-Broadway engagement recorded.
 | Hector Charybdis | Jack Whiting |
 | Helen | Kaye Ballard |
 | Homer | Barton Mumaw |
+| Local Boy | Bill Nuss |
 | Local Boy | "i" Bob Gay |
 | Local Boy | Charles Post |
 | Local Boy | Arthur Schoep |
@@ -784,6 +859,7 @@ No pre-Broadway engagement recorded.
 | Nestor | Maurice Edwards |
 | Paris | Jonathan Lucas |
 | Patroclus | Larry Chelsi |
+| Patroclus Hero | Martin Keane |
 | Penelope | Priscilla Gillette |
 | Silas | Peter De+Mayo |
 | Theron | David Hooks |
@@ -796,6 +872,9 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Agamemnon | Crandall Diehl | Understudy/Swing |
+| Helen, Lovey Mars, Mrs. Juniper | Geraldine Viti | Understudy/Swing |
+| Local Girl | Tao Strong | Understudy/Swing |
 | Menelaus | Arthur Schoep | Understudy/Swing |
 | Miss Minerva Oliver | Helen Ahola | Understudy/Swing |
 | Mother Hare | Sara Bettis | Understudy/Swing |
@@ -830,6 +909,8 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Conductor | Ben Steinberg |
 | Assistant Musical Director | Julian Stein |
+| Composer | Jerome Moross |
+| Lyricist | John Latouche |
 | Music Orchestrations | Jerome Moross |
 | Music Orchestrator | Hershy Kay |
 | Musical Director | Hugh Ross |
@@ -843,6 +924,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Hanya Holm |
+| Choreography and Musical Numbers Staged by | Hanya Holm |
 | Director | Norman Lloyd |
 
 ## Design
@@ -850,10 +932,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Alvin Colt |
+| Costume Designer | Alvin Colt |
 | Hair Design | Ernest Adler |
+| Hair Designer | Ernest Adler |
 | Lighting Design | Klaus Holm |
+| Lighting Designer | Klaus Holm |
 | Make-Up Design | Ernest Adler |
+| Make-up Designer | Ernest Adler |
 | Scenic Design | William and Jean Eckart |
+| Scenic Designer | William and Jean Eckart |
 | lighting designer | Klaus Holm |
 | make-up designer | Ernest Adler |
 | scenic designer | William Eckart |
@@ -862,6 +949,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Hope Abelson |
 | Producer | Alfred De Liagre, Jr., Roger L Stevens |
 | assistant to the producer | Hope Abelson |
 | producer | The Phoenix Theatre |
@@ -874,6 +962,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Stage Manager | Dan Brennan, David Hooks, Ed Grace |
 | Company Manager | Thelma Chandler |
+| Company Stage Manager | Thelma Chandler |
 | General Manager | C Edwin Knill |
 | General Manager of the Phoenix Theatre | Carl Fisher |
 | Press Representative | Samuel J Friedman |
@@ -942,4 +1031,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-golden-apple-2451): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

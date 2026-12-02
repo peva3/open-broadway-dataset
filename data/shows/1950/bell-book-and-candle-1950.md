@@ -97,6 +97,14 @@ people:
       role: "Lighting Design"
       name: "George Jenkins"
       person_id: "38939"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "George Jenkins"
+      person_id: "38939"
   producers:
     - role: "producer"
       name: "Irene Mayer Selznick"
@@ -336,7 +344,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | George Jenkins |
+| Lighting Designer | George Jenkins |
 | Scenic Design | George Jenkins |
+| Scenic Designer | George Jenkins |
 | scenic designer | George Jenkins |
 
 ## Producing and Management
@@ -419,4 +429,5 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Bell, Book and Candle (play)](https://en.wikipedia.org/wiki/Bell%2C_Book_and_Candle_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/bell-book-and-candle-1885): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

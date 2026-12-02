@@ -136,6 +136,10 @@ people:
       role: "composer"
       name: "Wallingford Riegger"
       person_id: "108864"
+    - department: "music"
+      role: "Composer"
+      name: "Wallingford Riegger"
+      person_id: "108864"
     - department: "writing"
       role: "playwright"
       name: "Charles Weidman"
@@ -286,6 +290,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Wallingford Riegger |
 | composer | Wallingford Riegger |
 
 ## Direction and Choreography
@@ -353,3 +358,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/to-the-dance-12471): opening-night credits, orchestra and understudies.

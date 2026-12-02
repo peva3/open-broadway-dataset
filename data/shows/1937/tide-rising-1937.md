@@ -311,6 +311,10 @@ people:
       role: "Writer"
       name: "George Brewer"
       person_id: "38423"
+    - department: "writing"
+      role: "Writer"
+      name: "George Brewer, Jr."
+      person_id: "ibdbp-georgebrewerjr"
     - department: "direction"
       role: "director (staging)"
       name: "Arthur Sircom"
@@ -319,12 +323,20 @@ people:
       role: "Staging"
       name: "Arthur Sircom"
       person_id: "7309"
+    - department: "direction"
+      role: "Director"
+      name: "Arthur Sircom"
+      person_id: "7309"
     - department: "design"
       role: "scenic designer"
       name: "Hugh Willoughby"
       person_id: "47753"
     - department: "design"
       role: "Scenic Design"
+      name: "Hugh Willoughby"
+      person_id: "47753"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Hugh Willoughby"
       person_id: "47753"
   producers:
@@ -337,6 +349,9 @@ people:
     - role: "Producer"
       name: "Richard Myers"
       person_id: "92998"
+    - role: "Producer"
+      name: "Richardson Myers"
+      person_id: "93291"
   crew: []
   orchestra: []
   replacements: []
@@ -485,6 +500,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arthur Sircom |
 | Staging | Arthur Sircom |
 | director (staging) | Arthur Sircom |
 
@@ -493,13 +509,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Hugh Willoughby |
+| Scenic Designer | Hugh Willoughby |
 | scenic designer | Hugh Willoughby |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Richard Aldrich, Richard Myers |
+| Producer | Richard Aldrich, Richard Myers, Richardson Myers |
 | producer | Richardson Myers |
 
 ## Stage Crew
@@ -547,3 +564,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/tide-rising-12187): opening-night credits, orchestra and understudies.

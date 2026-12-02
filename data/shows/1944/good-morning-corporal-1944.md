@@ -96,6 +96,10 @@ people:
       role: "Staging"
       name: "William B Friedlander"
       person_id: "110202"
+    - department: "direction"
+      role: "Director"
+      name: "William B Friedlander"
+      person_id: "110202"
     - department: "design"
       role: "scenic designer"
       name: "Robert Barnhart"
@@ -104,11 +108,27 @@ people:
       role: "Scenic Design"
       name: "Robert Barnhart"
       person_id: "93741"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Barnhart"
+      person_id: "93741"
   producers:
     - role: "Producer"
       name: "William B Friedlander"
       person_id: "110202"
-  crew: []
+  crew:
+    - role: "Business Manager"
+      name: "Lee K Holland"
+      person_id: "65637"
+    - role: "Stage Manager"
+      name: "Otto Simetti"
+      person_id: "86379"
+    - role: "Press Representative"
+      name: "Harry Davies"
+      person_id: "43892"
+    - role: "Press Representative"
+      name: "Joe Phillips"
+      person_id: "56467"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -152,7 +172,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -223,6 +242,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | William B Friedlander |
 | Staging | William B Friedlander |
 | director (staging) | William B Friedlander |
 
@@ -231,6 +251,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Robert Barnhart |
+| Scenic Designer | Robert Barnhart |
 | scenic designer | Robert Barnhart |
 
 ## Producing and Management
@@ -241,7 +262,11 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Business Manager | Lee K Holland |
+| Press Representative | Harry Davies, Joe Phillips |
+| Stage Manager | Otto Simetti |
 
 ## Orchestra
 
@@ -272,7 +297,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -284,3 +308,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/good-morning-corporal-1319): opening-night credits, orchestra and understudies.

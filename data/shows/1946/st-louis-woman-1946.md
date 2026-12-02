@@ -242,6 +242,22 @@ people:
       role: "Musical Director"
       name: "Leon Leonardi"
       person_id: "66235"
+    - department: "music"
+      role: "Composer"
+      name: "Harold Arlen"
+      person_id: "43203"
+    - department: "music"
+      role: "Lyricist"
+      name: "Johnny Mercer"
+      person_id: "58958"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Arna Bontemps"
+      person_id: "pbp-arnabontemps"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Countee Cullen"
+      person_id: "pbp-counteecullen"
     - department: "direction"
       role: "Director"
       name: "Rouben Mamoulian"
@@ -260,6 +276,14 @@ people:
       person_id: "65915"
     - department: "design"
       role: "Costume Design"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - department: "design"
+      role: "Costume Designer"
       name: "Lemuel Ayers"
       person_id: "65915"
   producers:
@@ -407,6 +431,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Harold Arlen |
+| Lyricist | Johnny Mercer |
 | Musical Director | Leon Leonardi |
 
 ## Direction and Choreography
@@ -421,7 +447,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lemuel Ayers |
+| Costume Designer | Lemuel Ayers |
 | Scenic Design | Lemuel Ayers |
+| Scenic Designer | Lemuel Ayers |
 | costume designer | Lemuel Ayers |
 
 ## Producing and Management
@@ -484,3 +512,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [St. Louis Woman](https://en.wikipedia.org/wiki/St._Louis_Woman) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/st-louis-woman-1782): opening-night credits, orchestra and understudies.

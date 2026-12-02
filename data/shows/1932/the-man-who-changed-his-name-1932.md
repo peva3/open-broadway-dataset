@@ -99,6 +99,10 @@ people:
       role: "Staging"
       name: "Clifford Brooke"
       person_id: "19059"
+    - department: "direction"
+      role: "Director"
+      name: "Clifford Brooke"
+      person_id: "19059"
   producers:
     - role: "producer"
       name: "Edwal Productions Company"
@@ -231,6 +235,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Clifford Brooke |
 | Staging | Clifford Brooke |
 | director (staging) | Clifford Brooke |
 
@@ -291,3 +296,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Man Who Changed His Name (play)](https://en.wikipedia.org/wiki/The_Man_Who_Changed_His_Name_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-man-who-changed-his-name-11536): opening-night credits, orchestra and understudies.

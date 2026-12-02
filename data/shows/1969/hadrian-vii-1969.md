@@ -336,6 +336,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Dr. Talacryn, Father St. Albans"
+      performer: "Dan Hogan"
+      person_id: "20663"
+      covers: null
+      start: null
+      end: null
+    - character: "Ensemble"
+      performer: "John Holzman"
+      person_id: "57743"
+      covers: null
+      start: null
+      end: null
+    - character: "George Arthur Rose"
+      performer: "Dean Santoro"
+      person_id: "22592"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -375,6 +393,18 @@ people:
       role: "Lighting Design"
       name: "Lloyd Burlingame"
       person_id: "68218"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Fletcher"
+      person_id: "94108"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Robert Fletcher"
+      person_id: "94108"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Lloyd Burlingame"
+      person_id: "68218"
   producers:
     - role: "producer"
       name: "Charles Kasher"
@@ -388,6 +418,9 @@ people:
     - role: "Producer"
       name: "Charles Kasher"
       person_id: "16552"
+    - role: "Producer"
+      name: "Lester Osterman Productions (Lester Osterman, Richard Horner, Lawrence Kasha)"
+      person_id: "ibdbp-lesterostermanproductionslesterostermanrichardhornerlawrence"
   crew:
     - role: "production stage manager"
       name: "Ben Janney"
@@ -449,6 +482,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "John Holzman"
       person_id: "57743"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -711,9 +747,12 @@ Roles are alphabetical; the source does not preserve billing order.
 | Cardinal Berstein | Willam A Bush | Understudy/Swing |
 | Cardinal Ragna | Michael Stein | Understudy/Swing |
 | Dr. Courtleigh | Tom Gorman | Understudy/Swing |
+| Dr. Talacryn, Father St. Albans | Dan Hogan | Understudy/Swing |
 | Dr. Talacryn; Father St. Albans | John Hallow | Understudy/Swing |
+| Ensemble | John Holzman | Understudy/Swing |
 | Fr. William Rolfe | Roderick Cook | Understudy/Swing |
 | George Arthur Rose | Carl Jessop | Understudy/Swing |
+| George Arthur Rose | Dean Santoro | Understudy/Swing |
 | Jeremiah Sant, F.R.S. | Robert Hewitt | Understudy/Swing |
 | Rector of St. Andrew's College | Arthur Marlowe | Understudy/Swing |
 | The Cardinal-Archdeacon | Theodore Tenley | Understudy/Swing |
@@ -749,8 +788,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Robert Fletcher |
+| Costume Designer | Robert Fletcher |
 | Lighting Design | Lloyd Burlingame |
+| Lighting Designer | Lloyd Burlingame |
 | Scenic Design | Robert Fletcher |
+| Scenic Designer | Robert Fletcher |
 | costume designer | Robert Fletcher |
 | lighting designer | Lloyd Burlingame |
 
@@ -758,14 +800,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Bill Freedman, Charles Kasher, Lester Osterman Productions |
+| Producer | Bill Freedman, Charles Kasher, Lester Osterman Productions, Lester Osterman Productions (Lester Osterman, Richard Horner, Lawrence Kasha) |
 | producer | Charles Kasher |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash, The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, Ingram Ash, The Blaine Thompson Agency |
 | Assistant Stage Manager | Joe Hanrahan, John Holzman |
 | Company Manager | Leonard Soloway |
 | General Manager | Richard Horner |
@@ -837,5 +879,6 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/hadrian-vii-3447): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

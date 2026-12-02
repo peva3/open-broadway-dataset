@@ -118,6 +118,10 @@ people:
       role: "Scenic Design"
       name: "Stewart Chaney"
       person_id: "101745"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
   producers:
     - role: "Producer"
       name: "Guthrie McClintic"
@@ -256,6 +260,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Stewart Chaney |
+| Scenic Designer | Stewart Chaney |
 | scenic designer | Stewart Chaney |
 
 ## Producing and Management
@@ -310,3 +315,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Morning Star (play)](https://en.wikipedia.org/wiki/The_Morning_Star_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-morning-star-1216): opening-night credits, orchestra and understudies.

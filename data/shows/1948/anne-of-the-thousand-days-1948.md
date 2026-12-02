@@ -266,6 +266,10 @@ people:
       role: "Incidental Music"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Lehman Engel"
+      person_id: "65787"
     - department: "writing"
       role: "playwright"
       name: "Maxwell Anderson"
@@ -280,6 +284,10 @@ people:
       person_id: "42541"
     - department: "direction"
       role: "Staging"
+      name: "H C Potter"
+      person_id: "42541"
+    - department: "direction"
+      role: "Director"
       name: "H C Potter"
       person_id: "42541"
     - department: "design"
@@ -316,6 +324,30 @@ people:
       person_id: "77227"
     - department: "design"
       role: "Miss Redman's Make-up designed"
+      name: "William H Zauder"
+      person_id: "110783"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Miss Redman's Hairstyle by"
+      name: "Eugene Orosz"
+      person_id: "pbp-eugeneorosz"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Maurice Siederman"
+      person_id: "77227"
+    - department: "design"
+      role: "Miss Redman's Make-up designed by"
       name: "William H Zauder"
       person_id: "110783"
   producers:
@@ -610,12 +642,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Lehman Engel |
+| Incidental music by | Lehman Engel |
 | composer (incidental music) | Lehman Engel |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | H C Potter |
 | Staging | H C Potter |
 | director (staging) | H C Potter |
 
@@ -624,11 +658,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Motley |
+| Costume Designer | Motley |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Make-Up Design | Maurice Siederman |
+| Make-up Designer | Maurice Siederman |
 | Miss Redman's Hairstyle | Eugene Orosz |
+| Miss Redman's Hairstyle by | Eugene Orosz |
 | Miss Redman's Make-up designed | William H Zauder |
+| Miss Redman's Make-up designed by | William H Zauder |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Jo Mielziner |
 | make-up designer | Maurice Siederman |
@@ -728,5 +768,6 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Anne of the Thousand Days](https://en.wikipedia.org/wiki/Anne_of_the_Thousand_Days) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/anne-of-the-thousand-days-2045): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -793,6 +793,18 @@ people:
       role: "Orchestration"
       name: "Hans Spialek"
       person_id: "43127"
+    - department: "music"
+      role: "Composer"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "music"
+      role: "Lyricist"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
     - department: "writing"
       role: "source material (based on story)"
       name: "E Ray Goetz"
@@ -817,6 +829,14 @@ people:
       role: "Source Material"
       name: "E Ray Goetz"
       person_id: "26210"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Herbert Fields"
+      person_id: "46593"
+    - department: "writing"
+      role: "Scenic Design based on sketches by"
+      name: "Peter Arno"
+      person_id: "89000"
     - department: "direction"
       role: "choreographer (additional choreography)"
       name: "Fred Waring"
@@ -853,6 +873,22 @@ people:
       role: "Lighting Design"
       name: "Clark Robinson"
       person_id: "18727"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Dale Stetson"
+      person_id: "20545"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Peter Arno"
+      person_id: "89000"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Charles LeMaire"
+      person_id: "16631"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Clark Robinson"
+      person_id: "18727"
   producers:
     - role: "Producer"
       name: "E Ray Goetz"
@@ -882,6 +918,9 @@ people:
     - role: "Publicity Representative"
       name: "Marc Lachmann"
       person_id: "72021"
+    - role: "Assistant Stage Manager"
+      name: "Billy Culloo"
+      person_id: "11490"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1098,9 +1137,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Cole Porter |
 | Conductor | Max Meth |
+| Lyricist | Cole Porter |
 | Musical Director | Al Goodman |
 | Orchestration | Hans Spialek |
+| Orchestrator | Hans Spialek |
 | composer | Cole Porter |
 | conductor | Max Meth |
 | orchestrator | Hans Spialek |
@@ -1119,8 +1161,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Charles LeMaire, Peter Arno |
+| Costume Designer | Charles LeMaire, Peter Arno |
 | Lighting Design | Clark Robinson |
+| Lighting Designer | Clark Robinson |
 | Scenic Design | Dale Stetson |
+| Scenic Designer | Dale Stetson |
 | costume designer | Charles Le Maire |
 
 ## Producing and Management
@@ -1133,7 +1178,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Stage Manager | Ward Arnold, William Culloo |
+| Assistant Stage Manager | Billy Culloo, Ward Arnold, William Culloo |
 | Business Manager | Leon Spachner |
 | Publicity Representative | Marc Lachmann |
 | Stage Manager | Murray Jay Queen |
@@ -1189,3 +1234,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The New Yorkers](https://en.wikipedia.org/wiki/The_New_Yorkers) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-new-yorkers-11281): opening-night credits, orchestra and understudies.

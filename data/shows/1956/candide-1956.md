@@ -552,6 +552,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Cunegonde"
+      performer: "Margot Moser"
+      person_id: "72887"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -583,12 +589,40 @@ people:
       role: "Orchestrations"
       name: "Hershy Kay"
       person_id: "46901"
+    - department: "music"
+      role: "Composer"
+      name: "Leonard Bernstein"
+      person_id: "66345"
+    - department: "music"
+      role: "Lyricist"
+      name: "Richard Wilbur"
+      person_id: "93263"
+    - department: "music"
+      role: "Lyricist"
+      name: "John Latouche"
+      person_id: "57953"
+    - department: "music"
+      role: "Lyricist"
+      name: "Dorothy Parker"
+      person_id: "25317"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Leonard Bernstein"
+      person_id: "66345"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hershy Kay"
+      person_id: "46901"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - department: "writing"
       role: "bookwriter"
+      name: "Lillian Hellman"
+      person_id: "67412"
+    - department: "writing"
+      role: "Book Writer"
       name: "Lillian Hellman"
       person_id: "67412"
     - department: "direction"
@@ -615,6 +649,10 @@ people:
       role: "Choreographer"
       name: "Anna Sokolow"
       person_id: "5696"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Tom Brown"
+      person_id: "105311"
     - department: "design"
       role: "costume designer"
       name: "Irene Sharaff"
@@ -639,6 +677,22 @@ people:
       role: "Hair Design"
       name: "Ronald Demann"
       person_id: "95743"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Ronald Demann"
+      person_id: "95743"
   producers:
     - role: "producer"
       name: "Ethel Linder Reiner"
@@ -649,6 +703,9 @@ people:
     - role: "Producer"
       name: "Lester Osterman Jr."
       person_id: "66858"
+    - role: "Producer"
+      name: "Ethel Linder Reiner"
+      person_id: "32100"
   crew:
     - role: "press representative"
       name: "Howard Newman"
@@ -677,6 +734,9 @@ people:
     - role: "Press Representative"
       name: "Howard Newman"
       person_id: "47494"
+    - role: "Company Manager"
+      name: "Joseph Moss"
+      person_id: "59869"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -940,6 +1000,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Candide | Stanley Grover | Understudy/Swing |
 | Cunegonde | Margaret Moser | Understudy/Swing |
+| Cunegonde | Margot Moser | Understudy/Swing |
 | Governor | Tony Drake | Understudy/Swing |
 | Old Lady | Dorothy Krebill | Understudy/Swing |
 
@@ -955,8 +1016,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Leonard Bernstein |
+| Lyricist | Dorothy Parker, John Latouche, Richard Wilbur |
 | Musical Director | Samuel Krachmalnick |
 | Orchestrations | Hershy Kay, Leonard Bernstein |
+| Orchestrator | Hershy Kay, Leonard Bernstein |
 | composer | Leonard Bernstein |
 | lyricist | Richard Wilbur |
 | musical director | Samuel Krachmalnick |
@@ -966,6 +1030,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Tom Brown |
 | Choreographer | Anna Sokolow, Wallace Seibert |
 | Director | Tyrone Guthrie |
 | assistant to the director | Tom Brown |
@@ -977,9 +1042,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Irene Sharaff |
+| Costume Designer | Irene Sharaff |
 | Hair Design | Ronald Demann |
+| Hair Designer | Ronald Demann |
 | Lighting Design | Paul Morrison |
+| Lighting Designer | Paul Morrison |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | costume designer | Irene Sharaff |
 | hair designer | Ronald De Mann |
 
@@ -987,14 +1056,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Ethel Reiner, Lester Osterman Jr. |
+| Producer | Ethel Linder Reiner, Ethel Reiner, Lester Osterman Jr. |
 | producer | Ethel Linder Reiner |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Josseph Moss |
+| Company Manager | Joseph Moss, Josseph Moss |
 | Press Representative | Ben Washer, Howard Newman |
 | Production Stage Manager | Peter Zeisler |
 | Stage Manager | Jack Merigold, Joseph Bernard |
@@ -1065,4 +1134,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Candide (operetta)](https://en.wikipedia.org/wiki/Candide_%28operetta%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/candide-2591): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

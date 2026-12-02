@@ -204,6 +204,14 @@ people:
       role: "Staging"
       name: "Christopher Ede"
       person_id: "pbp-christopherede"
+    - department: "direction"
+      role: "Director"
+      name: "Donald Wolfit"
+      person_id: "24408"
+    - department: "direction"
+      role: "Director"
+      name: "Christopher Ede"
+      person_id: "pbp-christopherede"
     - department: "design"
       role: "scenic designer"
       name: "Donald Wolfit"
@@ -214,6 +222,14 @@ people:
       person_id: "24408"
     - department: "design"
       role: "Scenic Design"
+      name: "Eric Adeney"
+      person_id: "31098"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Wolfit"
+      person_id: "24408"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Eric Adeney"
       person_id: "31098"
   producers:
@@ -366,6 +382,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Christopher Ede, Donald Wolfit |
 | Staging | Christopher Ede, Donald Wolfit |
 
 ## Design
@@ -373,6 +390,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Donald Wolfit, Eric Adeney |
+| Scenic Designer | Donald Wolfit, Eric Adeney |
 | scenic designer | Donald Wolfit |
 
 ## Producing and Management
@@ -445,3 +463,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hamlet](https://en.wikipedia.org/wiki/Hamlet) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/hamlet-new-century-theatre-vault-0000006200): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/hamlet-1525): opening-night credits, orchestra and understudies.

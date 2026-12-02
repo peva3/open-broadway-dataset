@@ -129,6 +129,18 @@ people:
       role: "bookwriter/lyricist"
       name: "Harry B Smith"
       person_id: "43738"
+    - department: "music"
+      role: "Lyricist"
+      name: "Harry B Smith"
+      person_id: "43738"
+    - department: "music"
+      role: "Composer"
+      name: "Victor Herbert"
+      person_id: "107173"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Harry B Smith"
+      person_id: "43738"
     - department: "direction"
       role: "director (staging)"
       name: "Milton Aborn"
@@ -137,10 +149,17 @@ people:
       role: "Staging"
       name: "Milton Aborn"
       person_id: "80047"
+    - department: "direction"
+      role: "Director"
+      name: "Milton Aborn"
+      person_id: "80047"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Jolson Theatre Musical Comedy Company"
+      person_id: "pbp-jolsontheatremusicalcomedycompany"
   crew: []
   orchestra: []
   replacements: []
@@ -268,12 +287,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Victor Herbert |
+| Lyricist | Harry B Smith |
 | bookwriter/lyricist | Harry B Smith |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Milton Aborn |
 | Staging | Milton Aborn |
 | director (staging) | Milton Aborn |
 
@@ -285,6 +307,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Jolson Theatre Musical Comedy Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -343,3 +366,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Serenade](https://en.wikipedia.org/wiki/The_Serenade) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-serenade-11067): opening-night credits, orchestra and understudies.

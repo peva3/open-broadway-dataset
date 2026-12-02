@@ -789,10 +789,26 @@ people:
       role: "Musical Director"
       name: "Alfred Newman"
       person_id: "3020"
+    - department: "music"
+      role: "Composer"
+      name: "George Gershwin"
+      person_id: "38779"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ira Gershwin"
+      person_id: "48353"
     - department: "writing"
       role: "bookwriter"
       name: "Fred Thompson"
       person_id: "36666"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Fred Thompson"
+      person_id: "36666"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Paul Gerard Smith"
+      person_id: "87633"
     - department: "direction"
       role: "choreographer"
       name: "Bobby Connolly"
@@ -803,6 +819,10 @@ people:
       person_id: "26928"
     - department: "direction"
       role: "Staging"
+      name: "Edgar MacGregor"
+      person_id: "26928"
+    - department: "direction"
+      role: "Director"
       name: "Edgar MacGregor"
       person_id: "26928"
     - department: "design"
@@ -821,6 +841,10 @@ people:
       role: "Costume Designer"
       name: "Kiviette"
       person_id: "pbp-kiviette"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Wenger"
+      person_id: "58811"
   producers:
     - role: "producer"
       name: "Vinton Freedley"
@@ -1081,6 +1105,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | George Gershwin |
+| Lyricist | Ira Gershwin |
 | Musical Director | Alfred Newman |
 | composer | George Gershwin |
 | musical director | Alfred Newman |
@@ -1089,6 +1115,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Edgar MacGregor |
 | Staging | Edgar MacGregor |
 | choreographer | Bobby Connolly |
 | director (staging) | Edgar MacGregor |
@@ -1099,6 +1126,7 @@ No guest appearances recorded.
 | --- | --- |
 | Costume Designer | Kiviette |
 | Scenic Design | John Wenger |
+| Scenic Designer | John Wenger |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | John Wenger |
 
@@ -1170,3 +1198,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Funny Face (musical)](https://en.wikipedia.org/wiki/Funny_Face_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/funny-face-10498): opening-night credits, orchestra and understudies.

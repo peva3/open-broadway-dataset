@@ -704,6 +704,10 @@ people:
       role: "Assistant Choral Director"
       name: "Louvinia White"
       person_id: "69677"
+    - department: "music"
+      role: "Assistant Choral Dir"
+      name: "Louvinia White"
+      person_id: "69677"
     - department: "writing"
       role: "bookwriter"
       name: "Marc Connelly"
@@ -714,6 +718,10 @@ people:
       person_id: "71990"
     - department: "writing"
       role: "Suggested by Southern Sketches \"Ol' Man Adam an' His Chillun\""
+      name: "Roark Bradford"
+      person_id: "93576"
+    - department: "writing"
+      role: "Suggested by Southern Sketches \"Ol' Man Adam an' His Chillun\" by"
       name: "Roark Bradford"
       person_id: "93576"
     - department: "direction"
@@ -787,6 +795,12 @@ people:
     - role: "Press Representative"
       name: "Dick Williams"
       person_id: "23544"
+    - role: "General Manager"
+      name: "JH Del Bondio"
+      person_id: "49908"
+    - role: "Production Stage Manager"
+      name: "Ben D Kranz"
+      person_id: "9162"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1010,6 +1024,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choral Dir | Louvinia White |
 | Assistant Choral Director | Louvinia White |
 | Choral Director | Hall Johnson |
 | choral director | Hall Johnson |
@@ -1042,10 +1057,10 @@ No guest appearances recorded.
 | Assistant Stage Manager | Herman Magidson |
 | Casting | Lina Abarbanell |
 | Company Manager | Edward A Haas |
-| General Manager | John H. Del Bondio |
+| General Manager | JH Del Bondio, John H. Del Bondio |
 | General Press Representative | Tom Weatherly |
 | Press Representative | Dick Williams |
-| Production Stage Manager | Ben Kranz |
+| Production Stage Manager | Ben D Kranz, Ben Kranz |
 | Stage Manager | Charles Pratt Jr. |
 | assistant stage manager | Herman Magidson |
 | casting | Lina Abarbanell |
@@ -1111,4 +1126,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-green-pastures-1932): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

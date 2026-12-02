@@ -131,6 +131,10 @@ people:
       role: "Managing Director of the Helen Hayes Theatre"
       name: "Louis A Lotito"
       person_id: "68977"
+    - department: "direction"
+      role: "Director"
+      name: "Harold Clurman"
+      person_id: "43235"
     - department: "design"
       role: "scenic designer"
       name: "Ben Edwards"
@@ -151,6 +155,10 @@ people:
       role: "Assistant Costume Design"
       name: "Betty Coe Armstrong"
       person_id: "10540"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
   producers:
     - role: "producer (original producer)"
       name: "Robert Whitehead"
@@ -216,6 +224,12 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
+    - role: "General Manager"
+      name: "Oscar Olesen"
+      person_id: "86252"
+    - role: "Press Representative"
+      name: "Lila Glaser"
+      person_id: "67196"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -397,6 +411,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harold Clurman |
 | Managing Director of the Helen Hayes Theatre | Louis A Lotito |
 | Staging | Harold Clurman |
 | director (staging) | Harold Clurman |
@@ -408,6 +423,7 @@ No music credits recorded.
 | Assistant Costume Design | Betty Coe Armstrong |
 | Assistant Designer | Richard Burns |
 | Scenic Design | Ben Edwards |
+| Scenic Designer | Ben Edwards |
 | assistant costume designer | Betty Coe Armstrong |
 | scenic designer | Ben Edwards |
 
@@ -428,8 +444,8 @@ No music credits recorded.
 | Assistant Stage Manager | Norman Kean |
 | Casting | Terry Fay |
 | Company Manager | Thomas V Bodkin |
-| General Manager | Oscar E Olesen |
-| Press Representative | Barry Hyams, Bob Ullman, Lila Glaser King |
+| General Manager | Oscar E Olesen, Oscar Olesen |
+| Press Representative | Barry Hyams, Bob Ullman, Lila Glaser, Lila Glaser King |
 | Press Secretary | Edith L. Kean |
 | Production Stage Manager | Joseph Brownstone |
 | advertising | Lawrence Weiner And Associates |
@@ -487,4 +503,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Touch of the Poet](https://en.wikipedia.org/wiki/A_Touch_of_the_Poet) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-touch-of-the-poet-2695): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

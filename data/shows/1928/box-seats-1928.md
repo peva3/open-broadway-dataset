@@ -155,6 +155,10 @@ people:
       role: "Staging"
       name: "Edward Massey"
       person_id: "28119"
+    - department: "direction"
+      role: "Director"
+      name: "Edward Massey"
+      person_id: "28119"
   producers:
     - role: "producer"
       name: "Gordon M Leland"
@@ -286,6 +290,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Edward Massey |
 | Staging | Edward Massey |
 | director (staging) | Edward Massey |
 
@@ -345,3 +350,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/box-seats-10630): opening-night credits, orchestra and understudies.

@@ -650,6 +650,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Pappy Yokum"
+      performer: "Joe Calvan"
+      person_id: "56263"
+      covers: null
+      start: null
+      end: null
+    - character: "Marryin' Sam"
+      performer: "Jack Prince"
+      person_id: "50573"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -669,6 +681,18 @@ people:
       role: "Orchestrations"
       name: "Philip J Lang"
       person_id: "89751"
+    - department: "music"
+      role: "Composer"
+      name: "Gene de Paul"
+      person_id: "38062"
+    - department: "music"
+      role: "Lyricist"
+      name: "Johnny Mercer"
+      person_id: "58958"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Philip J Lang"
+      person_id: "89751"
     - department: "writing"
       role: "source material (based on characters)"
       name: "Al Capp"
@@ -677,6 +701,14 @@ people:
       role: "bookwriter"
       name: "Norman Panama"
       person_id: "85468"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Norman Panama"
+      person_id: "85468"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Melvin Frank"
+      person_id: "pbp-melvinfrank"
     - department: "direction"
       role: "director"
       name: "Michael Kidd"
@@ -713,6 +745,22 @@ people:
       role: "Costume Design"
       name: "Alvin Colt"
       person_id: "4089"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Stanley Simmons"
+      person_id: "100957"
   producers:
     - role: "producer"
       name: "Norman Panama"
@@ -778,6 +826,12 @@ people:
     - role: "Press Representative"
       name: "Thomas Barrows"
       person_id: "104351"
+    - role: "Production Stage Manager"
+      name: "Terence Little"
+      person_id: "103420"
+    - role: "Stage Manager"
+      name: "Lawrence N Kasha"
+      person_id: "65359"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1083,8 +1137,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Evil Eye Fleagle | Robert Karl | Understudy/Swing |
 | L'il Abner | James Hurst | Understudy/Swing |
 | Mammy Yokum | Hope Holiday | Understudy/Swing |
+| Marryin' Sam | Jack Prince | Understudy/Swing |
 | Marryin' Sam; Senator Phogbound | James J Jeffries | Understudy/Swing |
 | Pappy Yokum | Bob Barry | Understudy/Swing |
+| Pappy Yokum | Joe Calvan | Understudy/Swing |
 | Stupefyin' Jones | Lillian D'Honau | Understudy/Swing |
 
 ## Cast Replacements
@@ -1106,7 +1162,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Gene de Paul |
+| Lyricist | Johnny Mercer |
 | Orchestrations | Philip J Lang |
+| Orchestrator | Philip J Lang |
 | composer | Gene de Paul |
 | lyricist | Johnny Mercer |
 | orchestrator | Philip J Lang |
@@ -1123,9 +1182,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Stanley Simmons |
 | Costume Design | Alvin Colt |
+| Costume Designer | Alvin Colt |
 | Lighting Design | William and Jean Eckart |
+| Lighting Designer | William and Jean Eckart |
 | Scenic Design | William and Jean Eckart |
+| Scenic Designer | William and Jean Eckart |
 | assistant costume designer | Stanley Simmons |
 | costume designer | Alvin Colt |
 | lighting designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1147,8 +1210,8 @@ No guest appearances recorded.
 | General Press Representative | Harvey B Sabinson |
 | Press Assistant | BJ Westman |
 | Press Representative | Max Eisen, Thomas Barrows |
-| Production Stage Manager | Terence J. Little |
-| Stage Manager | Lawrence Kasha |
+| Production Stage Manager | Terence J. Little, Terence Little |
+| Stage Manager | Lawrence Kasha, Lawrence N Kasha |
 | advertising | Ingram Ash |
 | assistant stage manager | Lanier Davis |
 | general manager | Joseph Harris |
@@ -1235,5 +1298,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Li'l Abner (musical)](https://en.wikipedia.org/wiki/Li%27l_Abner_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/lil-abner-st-james-theatre-vault-0000004208): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/lil-abner-2585): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

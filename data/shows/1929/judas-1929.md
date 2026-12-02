@@ -194,6 +194,10 @@ people:
       role: "Staging"
       name: "Richard Boleslavsky"
       person_id: "92538"
+    - department: "direction"
+      role: "Director"
+      name: "Richard Boleslavsky"
+      person_id: "92538"
   producers:
     - role: "producer"
       name: "Dwight Deere Wiman"
@@ -342,6 +346,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Richard Boleslavsky |
 | Staging | Richard Boleslavsky |
 | director (staging) | Richard Boleslavsky |
 
@@ -402,3 +407,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Judas (play)](https://en.wikipedia.org/wiki/Judas_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/judas-10840): opening-night credits, orchestra and understudies.

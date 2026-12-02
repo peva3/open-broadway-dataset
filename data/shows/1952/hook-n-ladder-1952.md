@@ -114,6 +114,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mr. Gilkens"
+      performer: "Alan Hale, Jr."
+      person_id: "ibdbp-alanhalejr"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -138,6 +145,10 @@ people:
       role: "Staging"
       name: "Al Moritz"
       person_id: "1644"
+    - department: "direction"
+      role: "Director"
+      name: "Al Moritz"
+      person_id: "1644"
     - department: "design"
       role: "scenic designer"
       name: "Eldon Elder"
@@ -152,6 +163,14 @@ people:
       person_id: "28962"
     - department: "design"
       role: "Costume Design"
+      name: "Jerry Boxhorn"
+      person_id: "54893"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Eldon Elder"
+      person_id: "28962"
+    - department: "design"
+      role: "Costume Designer"
       name: "Jerry Boxhorn"
       person_id: "54893"
   producers:
@@ -258,6 +277,7 @@ No pre-Broadway engagement recorded.
 | Mayor Tiddle | Leland Stanford Harris |
 | Mr. Deaton | Humphrey Davis |
 | Mr. Gilkens | Allan Hale |
+| Mr. Gilkens | Alan Hale, Jr. |
 | Sam Ross | Judson Pratt |
 | Steve Barton | Charles Bang |
 | Ulysses | Guy Raymond |
@@ -284,6 +304,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Al Moritz |
 | Staging | Al Moritz |
 | director (staging) | Al Moritz |
 
@@ -292,7 +313,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jerry Boxhorn |
+| Costume Designer | Jerry Boxhorn |
 | Scenic Design | Eldon Elder |
+| Scenic Designer | Eldon Elder |
 | costume designer | Jerry Boxhorn |
 | scenic designer | Eldon Elder |
 
@@ -349,3 +372,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/hook-n-ladder-2066): opening-night credits, orchestra and understudies.

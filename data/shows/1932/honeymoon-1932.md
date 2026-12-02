@@ -96,12 +96,20 @@ people:
       role: "Staging"
       name: "Thomas Mitchell"
       person_id: "104661"
+    - department: "direction"
+      role: "Director"
+      name: "Thomas Mitchell"
+      person_id: "104661"
     - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
     - department: "design"
       role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Raymond Sovey"
       person_id: "91802"
   producers:
@@ -226,6 +234,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Thomas Mitchell |
 | Staging | Thomas Mitchell |
 | director (staging) | Thomas Mitchell |
 
@@ -234,6 +243,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Raymond Sovey |
+| Scenic Designer | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
@@ -288,3 +298,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/honeymoon-11547): opening-night credits, orchestra and understudies.

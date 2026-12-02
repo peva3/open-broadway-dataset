@@ -106,6 +106,10 @@ people:
       role: "Staging"
       name: "Edgar Selwyn"
       person_id: "26951"
+    - department: "direction"
+      role: "Director"
+      name: "Edgar Selwyn"
+      person_id: "26951"
   producers:
     - role: "Producer"
       name: "Edgar Selwyn"
@@ -236,6 +240,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Edgar Selwyn |
 | Staging | Edgar Selwyn |
 | director (staging) | Edgar Selwyn |
 
@@ -295,3 +300,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Other Men's Wives (play)](https://en.wikipedia.org/wiki/Other_Men%27s_Wives_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/other-mens-wives-10976): opening-night credits, orchestra and understudies.

@@ -531,7 +531,7 @@ people:
       chair: null
     - instrument: "Trombone"
       performer: "Patrick Hallaran"
-      person_id: "pbp-patrickhallaran"
+      person_id: "ibdbp-patrickhallaran"
       chair: null
     - instrument: "Trumpet"
       performer: "Matthew Peterson"

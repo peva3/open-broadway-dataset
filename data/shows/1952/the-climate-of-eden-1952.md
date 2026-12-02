@@ -196,6 +196,10 @@ people:
       role: "Incidental Music"
       name: "Trude Rittman"
       person_id: "106238"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Trude Rittman"
+      person_id: "106238"
     - department: "writing"
       role: "playwright"
       name: "Moss Hart"
@@ -210,6 +214,10 @@ people:
       person_id: "81986"
     - department: "direction"
       role: "Staging"
+      name: "Moss Hart"
+      person_id: "81986"
+    - department: "direction"
+      role: "Director"
       name: "Moss Hart"
       person_id: "81986"
     - department: "design"
@@ -236,6 +244,18 @@ people:
       role: "Lighting Design"
       name: "Jean Rosenthal"
       person_id: "53730"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Kenn Barr"
+      person_id: "63272"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "producer"
       name: "Joseph M Hyman"
@@ -246,7 +266,28 @@ people:
     - role: "Producer"
       name: "Bernard Hart"
       person_id: "9612"
-  crew: []
+  crew:
+    - role: "General Manager"
+      name: "Al Goldin"
+      person_id: "1585"
+    - role: "Stage Manager"
+      name: "Don Hershey"
+      person_id: "23990"
+    - role: "Stage Manager"
+      name: "Terence J. Little"
+      person_id: "pbp-terencejlittle"
+    - role: "Press Representative"
+      name: "Bill Doll"
+      person_id: "11105"
+    - role: "Press Representative"
+      name: "Stan Brody"
+      person_id: "ibdbp-stanbrody"
+    - role: "Press Representative"
+      name: "Robert Ganshaw"
+      person_id: "94139"
+    - role: "Press Representative"
+      name: "Robert Ullman"
+      person_id: "94916"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -335,7 +376,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -421,12 +461,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Trude Rittman |
+| Incidental music by | Trude Rittman |
 | composer (incidental music) | Trude Rittman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Moss Hart |
 | Staging | Moss Hart |
 | director (staging) | Moss Hart |
 
@@ -435,8 +477,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Kenn Barr |
+| Costume Designer | Kenn Barr |
 | Lighting Design | Jean Rosenthal |
+| Lighting Designer | Jean Rosenthal |
 | Scenic Design | Frederick Fox |
+| Scenic Designer | Frederick Fox |
 | costume designer | Kenn Barr |
 | lighting designer | Jean Rosenthal |
 | scenic designer | Frederick Fox |
@@ -450,7 +495,11 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| General Manager | Al Goldin |
+| Press Representative | Bill Doll, Robert Ganshaw, Robert Ullman, Stan Brody |
+| Stage Manager | Don Hershey, Terence J. Little |
 
 ## Orchestra
 
@@ -491,7 +540,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -502,4 +550,5 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-climate-of-eden-2354): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -113,12 +113,20 @@ people:
       role: "Staging"
       name: "Lionel Bevans"
       person_id: "67899"
+    - department: "direction"
+      role: "Director"
+      name: "Lionel Bevans"
+      person_id: "67899"
     - department: "design"
       role: "scenic designer"
       name: "Nicholas Yellenti"
       person_id: "84631"
     - department: "design"
       role: "Scenic Design"
+      name: "Nicholas Yellenti"
+      person_id: "84631"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Nicholas Yellenti"
       person_id: "84631"
   producers:
@@ -250,6 +258,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Lionel Bevans |
 | Staging | Lionel Bevans |
 | director (staging) | Lionel Bevans |
 
@@ -258,6 +267,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Nicholas Yellenti |
+| Scenic Designer | Nicholas Yellenti |
 | scenic designer | Nicholas Yellenti |
 
 ## Producing and Management
@@ -313,3 +323,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/absent-father-11648): opening-night credits, orchestra and understudies.

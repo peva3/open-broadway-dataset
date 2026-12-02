@@ -175,6 +175,18 @@ people:
       role: "Lighting Design"
       name: "Lloyd Burlingame"
       person_id: "68218"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Hayden Griffin"
+      person_id: "44671"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Hayden Griffin"
+      person_id: "44671"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Lloyd Burlingame"
+      person_id: "68218"
   producers:
     - role: "producer"
       name: "David Merrick"
@@ -336,8 +348,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Hayden Griffin |
+| Costume Designer | Hayden Griffin |
 | Lighting Design | Lloyd Burlingame |
+| Lighting Designer | Lloyd Burlingame |
 | Scenic Design | Hayden Griffin |
+| Scenic Designer | Hayden Griffin |
 | costume designer | Hayden Griffin |
 | lighting designer | Lloyd Burlingame |
 
@@ -399,3 +414,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/rockefeller-and-the-red-indians-3430): opening-night credits, orchestra and understudies.

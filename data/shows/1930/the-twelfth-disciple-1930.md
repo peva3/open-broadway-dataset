@@ -224,6 +224,18 @@ people:
       role: "Costume Design"
       name: "Mrs. George C. Smith"
       person_id: "pbp-mrsgeorgecsmith"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "F Ray Leimkuehler"
+      person_id: "33254"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Mrs. Ernest Sachs"
+      person_id: "pbp-mrsernestsachs"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Mrs. George C. Smith"
+      person_id: "pbp-mrsgeorgecsmith"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -378,7 +390,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Mrs. Ernest Sachs, Mrs. George C. Smith |
+| Costume Designer | Mrs. Ernest Sachs, Mrs. George C. Smith |
 | Scenic Design | F Ray Leimkuehler |
+| Scenic Designer | F Ray Leimkuehler |
 | costume designer | Ernest Sachs |
 | scenic designer | F Ray Leimkuehler |
 
@@ -439,3 +453,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-twelfth-disciple-9413): opening-night credits, orchestra and understudies.

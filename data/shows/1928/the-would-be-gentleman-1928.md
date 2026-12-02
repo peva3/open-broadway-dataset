@@ -304,6 +304,10 @@ people:
       role: "dance music arranger"
       name: "J Blake Scott"
       person_id: "49286"
+    - department: "music"
+      role: "Composer"
+      name: "Alfred C. Reynolds"
+      person_id: "pbp-alfredcreynolds"
     - department: "writing"
       role: "playwright"
       name: "Molière"
@@ -336,6 +340,14 @@ people:
       role: "Costume Design"
       name: "Aline Bernstein"
       person_id: "3554"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Aline Bernstein"
+      person_id: "3554"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Aline Bernstein"
+      person_id: "3554"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -362,6 +374,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Landon Herrick"
       person_id: "64569"
+    - role: "Business Manager"
+      name: "Caroline King Drum"
+      person_id: "14925"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -510,6 +525,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Alfred C. Reynolds |
 | dance music arranger | J Blake Scott |
 
 ## Direction and Choreography
@@ -524,7 +540,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Aline Bernstein |
+| Costume Designer | Aline Bernstein |
 | Scenic Design | Aline Bernstein |
+| Scenic Designer | Aline Bernstein |
 | scenic designer | Aline Bernstein |
 
 ## Producing and Management
@@ -539,6 +557,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Francoise Du Moulin, Landon Herrick |
+| Business Manager | Caroline King Drum |
 | Stage Manager | Walter Tupper Jones |
 | assistant stage manager | Francoise Du Moulin |
 | business manager | Caroline King Drum |
@@ -593,3 +612,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-would-be-gentleman-10727): opening-night credits, orchestra and understudies.

@@ -476,10 +476,46 @@ people:
       role: "Dance Music Arrangements"
       name: "Richard Pribor"
       person_id: "93057"
+    - department: "music"
+      role: "Composer"
+      name: "Hugh Martin"
+      person_id: "47705"
+    - department: "music"
+      role: "Lyricist"
+      name: "Hugh Martin"
+      person_id: "47705"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Hugh Martin"
+      person_id: "47705"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Phil Lang"
+      person_id: "89592"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Allan Small"
+      person_id: "3715"
+    - department: "music"
+      role: "Dance Music Arranged by"
+      name: "Richard Pribor"
+      person_id: "93057"
+    - department: "music"
+      role: "The Composer wishes to acknowledge the valuable assistance of"
+      name: "Jack Gray"
+      person_id: "50285"
     - department: "writing"
       role: "source material (based on play)"
       name: "Ferenc Molnár"
       person_id: "33674"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Preston Sturges"
+      person_id: "90392"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Abe Burrows"
+      person_id: "554"
     - department: "direction"
       role: "director"
       name: "John C Wilson"
@@ -492,6 +528,10 @@ people:
       role: "Choreographer"
       name: "Gower Champion"
       person_id: "41384"
+    - department: "direction"
+      role: "Director"
+      name: "John C Wilson"
+      person_id: "57054"
     - department: "design"
       role: "Scenic Design"
       name: "Raoul Pène+Du+Bois"
@@ -556,6 +596,9 @@ people:
     - role: "Advertising"
       name: "Ingram Ash"
       person_id: "48294"
+    - role: "Stage Manager"
+      name: "Neil Hartley"
+      person_id: "84128"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -765,11 +808,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Hugh Martin |
+| Dance Music Arranged by | Richard Pribor |
 | Dance Music Arrangements | Richard Pribor |
+| Lyricist | Hugh Martin |
 | Music Orchestrator | Allan Small |
 | Music orchestrator | Philip J Lang |
 | Musical Director | Milton Rosenstock |
+| Orchestrator | Allan Small, Phil Lang |
+| The Composer wishes to acknowledge the valuable assistance of | Jack Gray |
 | Vocal Arrangements | Hugh Martin |
+| Vocal arrangements by | Hugh Martin |
 | composer | Hugh Martin |
 | dance music arranger | Richard Pribor |
 
@@ -778,6 +827,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Gower Champion |
+| Director | John C Wilson |
 | Staging | John C Wilson |
 | director | John C Wilson |
 
@@ -803,7 +853,7 @@ No guest appearances recorded.
 | Company Manager | Paul Groll |
 | Press Representative | David Tebet, Willard Keefe |
 | Production Stage Manager | Archie Thompson, Archie Thomson |
-| Stage Manager | Neil C Hartley |
+| Stage Manager | Neil C Hartley, Neil Hartley |
 | advertising | Ingram Ash |
 | assistant stage manager | John Barry Ryan |
 | company manager | Paul Groll |
@@ -869,4 +919,5 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Make a Wish (musical)](https://en.wikipedia.org/wiki/Make_a_Wish_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/make-a-wish-1939): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

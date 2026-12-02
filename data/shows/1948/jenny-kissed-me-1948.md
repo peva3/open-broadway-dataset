@@ -142,6 +142,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mary Delaney"
+      performer: "Bette Howe"
+      person_id: "ibdbp-bettehowe"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -162,6 +169,10 @@ people:
       role: "Staging"
       name: "James Russo"
       person_id: "52109"
+    - department: "direction"
+      role: "Director"
+      name: "James Russo"
+      person_id: "52109"
     - department: "design"
       role: "costume designer"
       name: "Eleanore Goldsmith"
@@ -176,6 +187,14 @@ people:
       person_id: "90994"
     - department: "design"
       role: "Costume Design"
+      name: "Eleanore Goldsmith"
+      person_id: "29222"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Designer"
       name: "Eleanore Goldsmith"
       person_id: "29222"
   producers:
@@ -204,6 +223,9 @@ people:
     - role: "Press Representative"
       name: "Lewis Harmon"
       person_id: "67025"
+    - role: "General Manager"
+      name: "Charles Harris"
+      person_id: "16448"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -302,6 +324,7 @@ No pre-Broadway engagement recorded.
 | Jenny | Pamela Rivers |
 | Jo | Winnie Mae Martin |
 | Mary Delaney | Betty Howe |
+| Mary Delaney | Bette Howe |
 | Michael Saunders | Alan Baxter |
 | Michael Saunders | Alan Baxter |
 | Miss Stearns | Ruth Saville |
@@ -333,6 +356,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | James Russo |
 | Staging | James Russo |
 | director (staging) | James Russo |
 
@@ -341,7 +365,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Eleanore Goldsmith |
+| Costume Designer | Eleanore Goldsmith |
 | Scenic Design | Ralph Alswang |
+| Scenic Designer | Ralph Alswang |
 | costume designer | Eleanore Goldsmith |
 | scenic designer | Ralph Alswang |
 
@@ -357,6 +383,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Barnett Biro |
+| General Manager | Charles Harris |
 | General Press Representative | Samuel J Friedman |
 | Press Representative | Lewis Harmon |
 | Stage Manager | Richard Saunders |
@@ -415,4 +442,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/jenny-kissed-me-2048): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

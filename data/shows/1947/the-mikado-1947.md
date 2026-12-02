@@ -112,6 +112,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "Sir Arthur Sullivan"
+      person_id: "pbp-sirarthursullivan"
     - department: "writing"
       role: "librettist"
       name: "W S Gilbert"
@@ -124,12 +128,20 @@ people:
       role: "Libretto"
       name: "W S Gilbert"
       person_id: "108590"
+    - department: "writing"
+      role: "Writer"
+      name: "W S Gilbert"
+      person_id: "108590"
     - department: "direction"
       role: "director (staging)"
       name: "Anna Bethell"
       person_id: "5504"
     - department: "direction"
       role: "Staging"
+      name: "Anna Bethell"
+      person_id: "5504"
+    - department: "direction"
+      role: "Director"
       name: "Anna Bethell"
       person_id: "5504"
     - department: "design"
@@ -142,6 +154,14 @@ people:
       person_id: "16900"
     - department: "design"
       role: "Costume Design"
+      name: "Charles Ricketts"
+      person_id: "16900"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Charles Ricketts"
+      person_id: "16900"
+    - department: "design"
+      role: "Costume Designer"
       name: "Charles Ricketts"
       person_id: "16900"
   producers:
@@ -273,12 +293,15 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | Sir Arthur Sullivan |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Anna Bethell |
 | Staging | Anna Bethell |
 | director (staging) | Anna Bethell |
 
@@ -287,7 +310,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Charles Ricketts |
+| Costume Designer | Charles Ricketts |
 | Scenic Design | Charles Ricketts |
+| Scenic Designer | Charles Ricketts |
 | scenic designer | Charles Ricketts |
 
 ## Producing and Management
@@ -353,3 +378,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Mikado](https://en.wikipedia.org/wiki/The_Mikado) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-mikado-new-century-theatre-vault-0000006196): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-mikado-1628): opening-night credits, orchestra and understudies.

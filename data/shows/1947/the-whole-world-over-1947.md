@@ -100,6 +100,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dmitri Savelev"
+      performer: "Stephen Bekassy"
+      person_id: "ibdbp-stephenbekassy"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -134,6 +141,14 @@ people:
       person_id: "90994"
     - department: "design"
       role: "Costume Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Designer"
       name: "Ralph Alswang"
       person_id: "90994"
   producers:
@@ -237,6 +252,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Colonel Ivanov | Lou Polan |
+| Dmitri Savelev | Stephen Bekassy |
 | Feodor Vorontsov | Joseph Buloff |
 | Major Anna Orlov | Jo Van Fleet |
 | Nadya | Beatrice De Neergaard |
@@ -279,7 +295,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ralph Alswang |
+| Costume Designer | Ralph Alswang |
 | Scenic Design | Ralph Alswang |
+| Scenic Designer | Ralph Alswang |
 | costume designer | Ralph Alswang |
 
 ## Producing and Management
@@ -334,3 +352,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-whole-world-over-1538): opening-night credits, orchestra and understudies.

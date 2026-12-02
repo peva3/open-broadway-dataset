@@ -844,7 +844,7 @@ awards:
     result: "nominated"
     recipient: "Vanessa Williams"
     recipient_type: "person"
-    person_id: "106717"
+    person_id: "106718"
     productions:
       - "The Trip to Bountiful"
     production_ids:

@@ -155,12 +155,20 @@ people:
       role: "Staging"
       name: "George Kelly"
       person_id: "38959"
+    - department: "direction"
+      role: "Director"
+      name: "George Kelly"
+      person_id: "38959"
     - department: "design"
       role: "scenic designer"
       name: "Eleanor Farrington"
       person_id: "29038"
     - department: "design"
       role: "Scenic Design"
+      name: "Eleanor Farrington"
+      person_id: "29038"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Eleanor Farrington"
       person_id: "29038"
   producers:
@@ -173,7 +181,19 @@ people:
     - role: "Producer"
       name: "Barbara Payne"
       person_id: "8349"
-  crew: []
+  crew:
+    - role: "General Manager"
+      name: "William Tisdale"
+      person_id: "111605"
+    - role: "Company Manager"
+      name: "Carl Hunt"
+      person_id: "14301"
+    - role: "Stage Manager"
+      name: "Freeman Hammond"
+      person_id: "37135"
+    - role: "Press Representative"
+      name: "Helen Hoerle"
+      person_id: "45288"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -217,7 +237,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -297,6 +316,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Kelly |
 | Staging | George Kelly |
 | director (staging) | George Kelly |
 
@@ -305,6 +325,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Eleanor Farrington |
+| Scenic Designer | Eleanor Farrington |
 | scenic designer | Eleanor Farrington |
 
 ## Producing and Management
@@ -316,7 +337,12 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | Carl Hunt |
+| General Manager | William Tisdale |
+| Press Representative | Helen Hoerle |
+| Stage Manager | Freeman Hammond |
 
 ## Orchestra
 
@@ -347,7 +373,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -359,3 +384,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-deep-mrs-sykes-1684): opening-night credits, orchestra and understudies.

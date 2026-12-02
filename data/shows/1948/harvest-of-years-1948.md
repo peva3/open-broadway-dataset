@@ -113,6 +113,10 @@ people:
       role: "Director"
       name: "Arthur Beckhard"
       person_id: "pbp-arthurbeckhard"
+    - department: "direction"
+      role: "Director"
+      name: "Arthur J Beckhard"
+      person_id: "7085"
     - department: "design"
       role: "costume designer"
       name: "Peggy Morrison"
@@ -129,10 +133,21 @@ people:
       role: "Costume Design"
       name: "Peggy Morrison"
       person_id: "88638"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Peggy Morrison"
+      person_id: "88638"
   producers:
     - role: "Producer"
       name: "Arthur Beckhard"
       person_id: "pbp-arthurbeckhard"
+    - role: "Producer"
+      name: "Arthur J Beckhard"
+      person_id: "7085"
   crew: []
   orchestra: []
   replacements: []
@@ -251,7 +266,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Director | Arthur Beckhard |
+| Director | Arthur Beckhard, Arthur J Beckhard |
 | director (staging) | Arthur J Beckhard |
 
 ## Design
@@ -259,7 +274,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Peggy Morrison |
+| Costume Designer | Peggy Morrison |
 | Scenic Design | Raymond Sovey |
+| Scenic Designer | Raymond Sovey |
 | costume designer | Peggy Morrison |
 | scenic designer | Raymond Sovey |
 
@@ -267,7 +284,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Arthur Beckhard |
+| Producer | Arthur Beckhard, Arthur J Beckhard |
 
 ## Stage Crew
 
@@ -314,3 +331,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/harvest-of-years-1635): opening-night credits, orchestra and understudies.

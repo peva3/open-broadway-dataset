@@ -776,6 +776,30 @@ people:
       role: "Orchestrations"
       name: "Hans Spialek"
       person_id: "43127"
+    - department: "music"
+      role: "Lyricist"
+      name: "Edward Heyman"
+      person_id: "27969"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Myers"
+      person_id: "92998"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Edward Powell"
+      person_id: "28218"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Earl Carroll"
+      person_id: "26358"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Rufus King"
+      person_id: "96846"
     - department: "direction"
       role: "Director of Entire Production"
       name: "Earl Carroll"
@@ -784,6 +808,10 @@ people:
       role: "Dialogue Staging"
       name: "Burk Symon"
       person_id: "13491"
+    - department: "direction"
+      role: "Stage Director"
+      name: "Howard Deighton"
+      person_id: "47390"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -796,6 +824,14 @@ people:
       role: "Scenery Projections"
       name: "Max Teuber"
       person_id: "77424"
+    - department: "design"
+      role: "Scenery projections by"
+      name: "Max Teuber"
+      person_id: "77424"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Brymer"
+      person_id: "pbp-brymer"
   producers:
     - role: "producer"
       name: "Earl Carroll"
@@ -803,7 +839,16 @@ people:
     - role: "Producer"
       name: "Earl Carroll"
       person_id: "26358"
-  crew: []
+  crew:
+    - role: "General Manager"
+      name: "James H. Carroll"
+      person_id: "ibdbp-jameshcarroll"
+    - role: "Stage Manager"
+      name: "Jack Kelly"
+      person_id: "50376"
+    - role: "Press Representative"
+      name: "Milton Lazarus"
+      person_id: "80099"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -846,7 +891,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -1018,8 +1062,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Richard Myers |
+| Lyricist | Edward Heyman |
 | Musical Director | Ray Kavanaugh |
 | Orchestrations | Edward Powell, Hans Spialek |
+| Orchestrator | Edward Powell, Hans Spialek |
 | composer | Richard Myers |
 | composer (additional music) | Victor Young |
 | musical director | Ray Kavanaugh |
@@ -1031,13 +1078,16 @@ No guest appearances recorded.
 | --- | --- |
 | Dialogue Staging | Burk Symon |
 | Director of Entire Production | Earl Carroll |
+| Stage Director | Howard Deighton |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
 | Costume Design | Brymer |
+| Costume Designer | Brymer |
 | Scenery Projections | Max Teuber |
+| Scenery projections by | Max Teuber |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
@@ -1049,7 +1099,11 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| General Manager | James H. Carroll |
+| Press Representative | Milton Lazarus |
+| Stage Manager | Jack Kelly |
 
 ## Orchestra
 
@@ -1090,7 +1144,6 @@ The murders are solved just after the show ends. Just after that, Nancy, a prett
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
@@ -1102,3 +1155,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Murder at the Vanities](https://en.wikipedia.org/wiki/Murder_at_the_Vanities) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/murder-at-the-vanities-11753): opening-night credits, orchestra and understudies.

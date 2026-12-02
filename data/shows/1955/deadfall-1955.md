@@ -142,6 +142,10 @@ people:
       role: "Lighting Design"
       name: "Ralph Alswang"
       person_id: "90994"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
   producers:
     - role: "producer (in association with)"
       name: "Julius M Gordon"
@@ -324,6 +328,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Ralph Alswang |
+| Lighting Designer | Ralph Alswang |
 | lighting designer | Ralph Alswang |
 
 ## Producing and Management
@@ -389,3 +394,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Deadfall](https://en.wikipedia.org/wiki/Deadfall) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/deadfall-2547): opening-night credits, orchestra and understudies.

@@ -179,6 +179,10 @@ people:
       role: "Staging"
       name: "Eddie Dowling"
       person_id: "pbp-eddiedowling"
+    - department: "direction"
+      role: "Director"
+      name: "Eddie Dowling"
+      person_id: "pbp-eddiedowling"
     - department: "design"
       role: "costume designer"
       name: "Grace Houston"
@@ -199,6 +203,18 @@ people:
       role: "Costume Design"
       name: "Grace Houston"
       person_id: "41564"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Grace Houston"
+      person_id: "41564"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howard Bay"
+      person_id: "47356"
   producers:
     - role: "producer"
       name: "David J Wolper"
@@ -206,7 +222,19 @@ people:
     - role: "Producer"
       name: "David J Wolper"
       person_id: "21881"
-  crew: []
+  crew:
+    - role: "General Manager"
+      name: "Thomas V Bodkin"
+      person_id: "104784"
+    - role: "Company Manager"
+      name: "Al Lee"
+      person_id: "pbp-allee"
+    - role: "Stage Manager"
+      name: "Samuel Schlesinger"
+      person_id: "ibdbp-samuelschlesinger"
+    - role: "Press Representative"
+      name: "Bernard Simon"
+      person_id: "9686"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -250,7 +278,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -334,6 +361,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Eddie Dowling |
 | Staging | Eddie Dowling |
 
 ## Design
@@ -341,8 +369,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Grace Houston |
+| Costume Designer | Grace Houston |
 | Lighting Design | Howard Bay |
+| Lighting Designer | Howard Bay |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 | costume designer | Grace Houston |
 | scenic designer | Howard Bay |
 
@@ -355,7 +386,12 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | Al Lee |
+| General Manager | Thomas V Bodkin |
+| Press Representative | Bernard Simon |
+| Stage Manager | Samuel Schlesinger |
 
 ## Orchestra
 
@@ -386,7 +422,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -398,3 +433,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/men-to-the-sea-1580): opening-night credits, orchestra and understudies.

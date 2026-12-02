@@ -184,6 +184,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Katherine Dunhan Dancer"
+      performer: "Vanoye Aikens"
+      person_id: "106727"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -204,7 +211,16 @@ people:
     - role: "Producer"
       name: "Billy Rose"
       person_id: "pbp-billyrose"
-  crew: []
+  crew:
+    - role: "Company Manager"
+      name: "John Tuerk"
+      person_id: "58702"
+    - role: "General Stage Manager"
+      name: "Frank Hall"
+      person_id: "35527"
+    - role: "Stage Manager"
+      name: "George Hunter"
+      person_id: "38918"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -248,7 +264,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -290,6 +305,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Katherine Dunhan Dancer | Vanoye Aikens |
 | Performer | Talley Beatty |
 | Performer | Bettina Rosay |
 | Performer | William Archibald |
@@ -352,7 +368,11 @@ No design credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | John Tuerk |
+| General Stage Manager | Frank Hall |
+| Stage Manager | George Hunter |
 
 ## Orchestra
 
@@ -386,7 +406,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -398,3 +417,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/concert-varieties-1706): opening-night credits, orchestra and understudies.

@@ -114,6 +114,10 @@ people:
       role: "Scenic Design"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
   producers:
     - role: "producer"
       name: "Dwight Deere Wiman"
@@ -140,6 +144,9 @@ people:
     - role: "General Press Representative"
       name: "Robert MacGunigle"
       person_id: "94475"
+    - role: "Company Manager"
+      name: "JH Del Bondio"
+      person_id: "49908"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -273,6 +280,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Raymond Sovey |
+| Scenic Designer | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
@@ -286,7 +294,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | John H. Del Bondio |
+| Company Manager | JH Del Bondio, John H. Del Bondio |
 | General Manager | Forrest C Haring |
 | General Press Representative | Robert MacGunigle |
 | company manager | JH Del Bondio |
@@ -334,3 +342,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Vinegar Tree](https://en.wikipedia.org/wiki/The_Vinegar_Tree) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-vinegar-tree-11270): opening-night credits, orchestra and understudies.

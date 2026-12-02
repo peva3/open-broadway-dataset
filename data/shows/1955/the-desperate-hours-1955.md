@@ -162,6 +162,10 @@ people:
       role: "Staging"
       name: "Robert Montgomery"
       person_id: "94562"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Montgomery"
+      person_id: "94562"
     - department: "design"
       role: "lighting designer"
       name: "Howard Bay"
@@ -180,6 +184,18 @@ people:
       person_id: "47356"
     - department: "design"
       role: "Costume Design"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Designer"
       name: "Robert Randolph"
       person_id: "94704"
   producers:
@@ -247,6 +263,9 @@ people:
     - role: "Company Manager"
       name: "Joseph Cohne"
       person_id: "59493"
+    - role: "General Manager"
+      name: "SM Handelsman"
+      person_id: "97709"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -431,6 +450,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Montgomery |
 | Staging | Robert Montgomery |
 | director (staging) | Robert Montgomery |
 
@@ -439,8 +459,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Robert Randolph |
+| Costume Designer | Robert Randolph |
 | Lighting Design | Howard Bay |
+| Lighting Designer | Howard Bay |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 | costume designer | Robert Randolph |
 | lighting designer | Howard Bay |
 
@@ -458,7 +481,7 @@ No music credits recorded.
 | Advertising Representative | Fred Golden |
 | Assistant Stage Manager | Joe Bishop |
 | Company Manager | Joseph Cohne |
-| General Manager | Sam Handelsman |
+| General Manager | SM Handelsman, Sam Handelsman |
 | Press Associate | David Powers |
 | Press Representative | Marian Byram, Phyllis Perlman |
 | Production Manager | Clayre Ribner |
@@ -526,4 +549,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Desperate Hours (play)](https://en.wikipedia.org/wiki/The_Desperate_Hours_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-desperate-hours-2500): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

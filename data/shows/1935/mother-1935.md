@@ -220,6 +220,18 @@ people:
       role: "composer"
       name: "Alex North"
       person_id: "2530"
+    - department: "music"
+      role: "Composer"
+      name: "Hanns Eisler"
+      person_id: "43086"
+    - department: "music"
+      role: "Composer"
+      name: "Jerome Moross"
+      person_id: "54829"
+    - department: "music"
+      role: "Composer"
+      name: "Alex North"
+      person_id: "2530"
     - department: "writing"
       role: "playwright"
       name: "Bertolt Brecht"
@@ -236,12 +248,20 @@ people:
       role: "Staging"
       name: "Victor Wolfson"
       person_id: "107265"
+    - department: "direction"
+      role: "Director"
+      name: "Victor Wolfson"
+      person_id: "107265"
     - department: "design"
       role: "scenic designer"
       name: "Mordecai Gorelik"
       person_id: "81777"
     - department: "design"
       role: "Scenic Design"
+      name: "Mordecai Gorelik"
+      person_id: "81777"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Mordecai Gorelik"
       person_id: "81777"
   producers:
@@ -392,12 +412,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Alex North, Hanns Eisler, Jerome Moross |
 | composer | Alex North |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Victor Wolfson |
 | Staging | Victor Wolfson |
 | director (staging) | Victor Wolfson |
 
@@ -406,6 +428,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Mordecai Gorelik |
+| Scenic Designer | Mordecai Gorelik |
 | scenic designer | Mordecai Gorelik |
 
 ## Producing and Management
@@ -465,3 +488,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Mother (play)](https://en.wikipedia.org/wiki/Mother_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/mother-12026): opening-night credits, orchestra and understudies.

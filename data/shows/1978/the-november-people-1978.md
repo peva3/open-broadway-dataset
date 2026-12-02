@@ -217,8 +217,8 @@ people:
       name: "William Schelble"
       person_id: "111459"
     - role: "Advertising"
-      name: "Krone-Olim Advertising, Inc"
-      person_id: "pbp-kroneolimadvertisinginc"
+      name: "Krone-Olim Advertising, Inc."
+      person_id: "ibdbp-kroneolimadvertisinginc"
     - role: "General Manager"
       name: "Dorothy Olim Associates, Inc."
       person_id: "pbp-dorothyolimassociatesinc"
@@ -366,7 +366,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Krone-Olim Advertising, Inc |
+| Advertising | Krone-Olim Advertising, Inc. |
 | Casting | Elizabeth R Woodman |
 | Company Manager | Gail Bell |
 | General Manager | Dorothy Olim, Dorothy Olim Associates, Inc. |

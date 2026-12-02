@@ -106,6 +106,10 @@ people:
       role: "Director"
       name: "Robert W Lawrence"
       person_id: "94945"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Webb Lawrence"
+      person_id: "94974"
   producers:
     - role: "producer"
       name: "Ray Gallo"
@@ -231,7 +235,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Director | Robert W Lawrence |
+| Director | Robert W Lawrence, Robert Webb Lawrence |
 | director | Robert Webb Lawrence |
 
 ## Design
@@ -291,3 +295,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/perfectly-scandalous-11370): opening-night credits, orchestra and understudies.

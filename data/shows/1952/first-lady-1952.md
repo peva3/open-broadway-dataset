@@ -257,6 +257,10 @@ people:
       role: "Staging"
       name: "David Alexander"
       person_id: "21487"
+    - department: "direction"
+      role: "Director"
+      name: "David Alexander"
+      person_id: "21487"
     - department: "design"
       role: "costume designer"
       name: "Noel Taylor"
@@ -273,6 +277,14 @@ people:
       role: "Costume Design"
       name: "Noel Taylor"
       person_id: "85110"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Noel Taylor"
+      person_id: "85110"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -287,6 +299,21 @@ people:
     - role: "Stage Manager"
       name: "Leonard Auerbach"
       person_id: "66337"
+    - role: "Company Manager"
+      name: "Gilman Haskell"
+      person_id: "40570"
+    - role: "Stage Manager"
+      name: "Billy Matthews"
+      person_id: "11573"
+    - role: "Press Representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
+    - role: "Press Representative"
+      name: "Anne Sloper"
+      person_id: "5916"
+    - role: "Press Representative"
+      name: "David Powers"
+      person_id: "22154"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -437,6 +464,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | David Alexander |
 | Staging | David Alexander |
 | director (staging) | David Alexander |
 
@@ -445,7 +473,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Noel Taylor |
+| Costume Designer | Noel Taylor |
 | Scenic Design | Peter Larkin |
+| Scenic Designer | Peter Larkin |
 | costume designer | Noel Taylor |
 | scenic designer | Peter Larkin |
 
@@ -460,7 +490,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Stage Manager | Leonard Auerbach |
+| Company Manager | Gilman Haskell |
+| Press Representative | Anne Sloper, David Powers, Sol Jacobson |
+| Stage Manager | Billy Matthews, Leonard Auerbach |
 | stage manager | Leonard Auerbach |
 
 ## Orchestra
@@ -516,4 +548,5 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [First Lady (play)](https://en.wikipedia.org/wiki/First_Lady_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/first-lady-477633): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

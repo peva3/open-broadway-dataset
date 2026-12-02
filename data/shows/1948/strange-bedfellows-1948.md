@@ -211,6 +211,18 @@ people:
       role: "Costume Design"
       name: "Morton Haack"
       person_id: "81935"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Morton Haack"
+      person_id: "81935"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
   producers:
     - role: "producer"
       name: "Philip A Waxman"
@@ -404,8 +416,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Morton Haack |
+| Costume Designer | Morton Haack |
 | Lighting Design | Ralph Alswang |
+| Lighting Designer | Ralph Alswang |
 | Scenic Design | Ralph Alswang |
+| Scenic Designer | Ralph Alswang |
 | costume designer | Morton Haack |
 | scenic designer | Ralph Alswang |
 
@@ -478,4 +493,5 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Strange Bedfellows (play)](https://en.wikipedia.org/wiki/Strange_Bedfellows_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/strange-bedfellows-1638): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

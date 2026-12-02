@@ -113,6 +113,10 @@ people:
       role: "Director"
       name: "Chauncy Keim"
       person_id: "17446"
+    - department: "direction"
+      role: "Director"
+      name: "CW Keim"
+      person_id: "13943"
   producers:
     - role: "producer"
       name: "Inc. Forest Productions"
@@ -238,7 +242,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Director | Chauncy Keim |
+| Director | CW Keim, Chauncy Keim |
 | director | CW Keim |
 
 ## Design
@@ -297,3 +301,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-few-wild-oats-11513): opening-night credits, orchestra and understudies.

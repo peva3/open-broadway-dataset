@@ -131,12 +131,20 @@ people:
       role: "Staging"
       name: "Maurice Colbourne"
       person_id: "77121"
+    - department: "direction"
+      role: "Director"
+      name: "Maurice Colbourne"
+      person_id: "77121"
     - department: "design"
       role: "scenic designer"
       name: "David Homan"
       person_id: "21856"
     - department: "design"
       role: "Scenic Design"
+      name: "David Homan"
+      person_id: "21856"
+    - department: "design"
+      role: "Scenic Designer"
       name: "David Homan"
       person_id: "21856"
   producers:
@@ -269,6 +277,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Maurice Colbourne |
 | Staging | Maurice Colbourne |
 | director (staging) | Maurice Colbourne |
 
@@ -277,6 +286,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | David Homan |
+| Scenic Designer | David Homan |
 | scenic designer | David Homan |
 
 ## Producing and Management
@@ -331,3 +341,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/and-be-my-love-11824): opening-night credits, orchestra and understudies.

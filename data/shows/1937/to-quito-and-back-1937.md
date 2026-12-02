@@ -365,12 +365,20 @@ people:
       role: "Staging"
       name: "Philip Moeller"
       person_id: "89798"
+    - department: "direction"
+      role: "Director"
+      name: "Philip Moeller"
+      person_id: "89798"
     - department: "design"
       role: "scenic designer"
       name: "Aline Bernstein"
       person_id: "3554"
     - department: "design"
       role: "Scenic Design"
+      name: "Aline Bernstein"
+      person_id: "3554"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Aline Bernstein"
       person_id: "3554"
   producers:
@@ -541,6 +549,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Philip Moeller |
 | Staging | Philip Moeller |
 | director (staging) | Philip Moeller |
 
@@ -549,6 +558,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Aline Bernstein |
+| Scenic Designer | Aline Bernstein |
 | scenic designer | Aline Bernstein |
 
 ## Producing and Management
@@ -606,3 +616,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [To Quito and Back](https://en.wikipedia.org/wiki/To_Quito_and_Back) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/to-quito-and-back-12298): opening-night credits, orchestra and understudies.

@@ -180,6 +180,10 @@ people:
       role: "Director"
       name: "José Ferrer"
       person_id: "60417"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Edward Moser"
+      person_id: "28155"
     - department: "design"
       role: "scenic designer"
       name: "Boris Aronson"
@@ -194,6 +198,14 @@ people:
       person_id: "12475"
     - department: "design"
       role: "Costume Design"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Designer"
       name: "Lucinda Ballard"
       person_id: "69975"
   producers:
@@ -212,6 +224,12 @@ people:
     - role: "Producer"
       name: "Archie Thomson"
       person_id: "6488"
+    - role: "Producer"
+      name: "Saint Subber"
+      person_id: "ibdbp-saintsubber"
+    - role: "Assistant to the Producer"
+      name: "William Noffke"
+      person_id: "111244"
   crew:
     - role: "general manager"
       name: "Alexander H Cohen"
@@ -376,6 +394,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Edward Moser |
 | Director | José Ferrer |
 | assistant to the director | Edward Moser |
 | director | José Ferrer |
@@ -385,7 +404,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lucinda Ballard |
+| Costume Designer | Lucinda Ballard |
 | Scenic Design | Boris Aronson |
+| Scenic Designer | Boris Aronson |
 | costume designer | Lucinda Ballard |
 | scenic designer | Boris Aronson |
 
@@ -393,7 +414,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Archie Thomson, Arnold Saint Subber, Rita Allen |
+| Assistant to the Producer | William Noffke |
+| Producer | Archie Thomson, Arnold Saint Subber, Rita Allen, Saint Subber |
 | assistant to the producer | William Noffke |
 | producer | Archie Thomson |
 
@@ -456,3 +478,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/my-3-angels-2224): opening-night credits, orchestra and understudies.

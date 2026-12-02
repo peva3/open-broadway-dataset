@@ -135,6 +135,10 @@ people:
       role: "Scenic Design"
       name: "Louis Kennel"
       person_id: "69152"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Louis Kennel"
+      person_id: "69152"
   producers:
     - role: "producer"
       name: "Standish O'Neill"
@@ -272,6 +276,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Louis Kennel |
+| Scenic Designer | Louis Kennel |
 | scenic designer | Louis Kennel |
 
 ## Producing and Management
@@ -328,3 +333,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/moon-over-mulberry-street-lyceum-theatre-vault-0000007236): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/moon-over-mulberry-street-11978): opening-night credits, orchestra and understudies.

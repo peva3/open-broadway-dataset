@@ -422,6 +422,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dr. Ludwig \"Permanent Passion\""
+      performer: "Ernest Sharpe"
+      person_id: "31580"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -442,6 +449,46 @@ people:
       role: "Musical Director"
       name: "Sherry Magee"
       person_id: "99825"
+    - department: "music"
+      role: "Lyricist"
+      name: "Max Lief"
+      person_id: "77362"
+    - department: "music"
+      role: "Lyricist"
+      name: "Nathaniel Lief"
+      person_id: "83970"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ogden Nash"
+      person_id: "85683"
+    - department: "music"
+      role: "Lyricist"
+      name: "Malcolm McComb"
+      person_id: "pbp-malcolmmccomb"
+    - department: "music"
+      role: "Lyricist"
+      name: "Herman Hupfeld"
+      person_id: "pbp-hermanhupfeld"
+    - department: "music"
+      role: "Lyricist"
+      name: "Mann Holiner"
+      person_id: "71870"
+    - department: "music"
+      role: "Composer"
+      name: "Will Irwin"
+      person_id: "109984"
+    - department: "music"
+      role: "Composer"
+      name: "Michael H Cleary"
+      person_id: "78739"
+    - department: "music"
+      role: "Composer"
+      name: "Herman Hupfeld"
+      person_id: "pbp-hermanhupfeld"
+    - department: "music"
+      role: "Composer"
+      name: "Alberta Nichols"
+      person_id: "2317"
     - department: "writing"
       role: "playwright"
       name: "EB White"
@@ -478,6 +525,14 @@ people:
       role: "\"Majestic Hotel\" Writer"
       name: "Mildred Tolle"
       person_id: "79909"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Michael H Cleary"
+      person_id: "78739"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Ogden Nash"
+      person_id: "85683"
     - department: "direction"
       role: "director (staging)"
       name: "Alexander Leftwich"
@@ -494,6 +549,10 @@ people:
       role: "Choreographer"
       name: "Dave Gould"
       person_id: "21406"
+    - department: "direction"
+      role: "Director"
+      name: "Alexander Leftwich"
+      person_id: "2653"
     - department: "design"
       role: "costume designer (co-costume designer)"
       name: "Helene Pons"
@@ -516,6 +575,22 @@ people:
       person_id: "45824"
     - department: "design"
       role: "Costume Design"
+      name: "Mme. Berthe"
+      person_id: "pbp-mmeberthe"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Helene Pons"
+      person_id: "45824"
+    - department: "design"
+      role: "Costume Designer"
       name: "Mme. Berthe"
       person_id: "pbp-mmeberthe"
   producers:
@@ -661,6 +736,7 @@ No pre-Broadway engagement recorded.
 | "This Is Different, Dear" Performer | Mitzi Garner |
 | "Three Little Columnists" Performer | Erik Rhodes |
 | Candy Butcher | Ralph Sanford |
+| Dr. Ludwig "Permanent Passion" | Ernest Sharpe |
 | First Director | Jerry Norris |
 | Louisa | Ann Seymour |
 | Minsky's Maiden | Deniston Wilson |
@@ -689,6 +765,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Alberta Nichols, Herman Hupfeld, Michael H Cleary, Will Irwin |
+| Lyricist | Herman Hupfeld, Malcolm McComb, Mann Holiner, Max Lief, Nathaniel Lief, Ogden Nash |
 | Musical Director | Sherry Magee |
 | composer | Alberta Nichols |
 | lyricist | Ogden Nash |
@@ -699,6 +777,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Dave Gould |
+| Director | Alexander Leftwich |
 | Staging | Alexander Leftwich |
 | choreographer | Dave Gould |
 | director (staging) | Alexander Leftwich |
@@ -708,7 +787,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Helene Pons, Mme. Berthe |
+| Costume Designer | Helene Pons, Mme. Berthe |
 | Scenic Design | Jo Mielziner, Raymond Sovey |
+| Scenic Designer | Jo Mielziner, Raymond Sovey |
 | costume designer (co-costume designer) | Helene Pons |
 | scenic designer (co-scenic designer) | Raymond Sovey |
 
@@ -769,3 +850,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/hey-nonny-nonny-11602): opening-night credits, orchestra and understudies.

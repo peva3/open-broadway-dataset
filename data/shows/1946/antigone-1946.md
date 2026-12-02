@@ -158,12 +158,20 @@ people:
       role: "Adaptation"
       name: "Lewis Galantiere"
       person_id: "pbp-lewisgalantiere"
+    - department: "writing"
+      role: "Writer"
+      name: "Sophocles"
+      person_id: "pbp-sophocles"
     - department: "direction"
       role: "director (staging)"
       name: "Guthrie McClintic"
       person_id: "42299"
     - department: "direction"
       role: "Staging"
+      name: "Guthrie McClintic"
+      person_id: "42299"
+    - department: "direction"
+      role: "Director"
       name: "Guthrie McClintic"
       person_id: "42299"
     - department: "design"
@@ -180,6 +188,14 @@ people:
       person_id: "91802"
     - department: "design"
       role: "Costume Design"
+      name: "Valentina"
+      person_id: "pbp-valentina"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Costume Designer"
       name: "Valentina"
       person_id: "pbp-valentina"
   producers:
@@ -217,6 +233,9 @@ people:
     - role: "Press Representative"
       name: "Francis Robinson"
       person_id: "35075"
+    - role: "Company Manager"
+      name: "William Tisdale"
+      person_id: "111605"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -341,6 +360,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Guthrie McClintic |
 | Staging | Guthrie McClintic |
 | director (staging) | Guthrie McClintic |
 
@@ -349,7 +369,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Valentina |
+| Costume Designer | Valentina |
 | Scenic Design | Raymond Sovey |
+| Scenic Designer | Raymond Sovey |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Raymond Sovey |
 
@@ -365,7 +387,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | William G Tisdale |
+| Company Manager | William G Tisdale, William Tisdale |
 | General Manager | Gertrude Macy |
 | Press Representative | Francis Robinson |
 | Stage Manager | James Neilson |
@@ -422,3 +444,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/antigone-cort-theatre-vault-0000003578): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/antigone-1773): opening-night credits, orchestra and understudies.

@@ -393,8 +393,24 @@ people:
       role: "Music Orchestrations"
       name: "Charles Berton"
       person_id: "15977"
+    - department: "music"
+      role: "Composer"
+      name: "Ida Hoyt Chamberlain"
+      person_id: "48031"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ida Hoyt Chamberlain"
+      person_id: "48031"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Charles Berton"
+      person_id: "15977"
     - department: "writing"
       role: "bookwriter"
+      name: "Ida Hoyt Chamberlain"
+      person_id: "48031"
+    - department: "writing"
+      role: "Book Writer"
       name: "Ida Hoyt Chamberlain"
       person_id: "48031"
     - department: "direction"
@@ -437,6 +453,9 @@ people:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "American Allied Arts, Inc."
+      person_id: "ibdbp-americanalliedartsinc"
   crew: []
   orchestra: []
   replacements: []
@@ -591,8 +610,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Ida Hoyt Chamberlain |
+| Lyricist | Ida Hoyt Chamberlain |
 | Music Orchestrations | Charles Berton |
 | Musical Director | Charles Berton |
+| Orchestrator | Charles Berton |
 | composer (additional music) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | musical director | Charles Berton |
 
@@ -617,6 +639,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | American Allied Arts, Inc. |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -669,3 +692,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/enchanted-isle-10371): opening-night credits, orchestra and understudies.

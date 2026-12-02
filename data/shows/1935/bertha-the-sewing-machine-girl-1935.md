@@ -166,6 +166,10 @@ people:
       role: "Staging"
       name: "George Damroth"
       person_id: "38570"
+    - department: "direction"
+      role: "Director"
+      name: "George Damroth"
+      person_id: "38570"
     - department: "design"
       role: "costume designer"
       name: "Ilmar and Tames"
@@ -176,6 +180,14 @@ people:
       person_id: "48146"
     - department: "design"
       role: "Costume Design"
+      name: "Ilmar and Tames"
+      person_id: "48146"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ilmar and Tames"
+      person_id: "48146"
+    - department: "design"
+      role: "Costume Designer"
       name: "Ilmar and Tames"
       person_id: "48146"
   producers:
@@ -321,6 +333,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Damroth |
 | Staging | George Damroth |
 | director (staging) | George Damroth |
 
@@ -329,7 +342,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ilmar and Tames |
+| Costume Designer | Ilmar and Tames |
 | Scenic Design | Ilmar and Tames |
+| Scenic Designer | Ilmar and Tames |
 | costume designer | Ilmar and Tames |
 
 ## Producing and Management
@@ -385,3 +400,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Bertha, the Sewing Machine Girl](https://en.wikipedia.org/wiki/Bertha%2C_the_Sewing_Machine_Girl) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/bertha-the-sewing-machine-girl-12019): opening-night credits, orchestra and understudies.

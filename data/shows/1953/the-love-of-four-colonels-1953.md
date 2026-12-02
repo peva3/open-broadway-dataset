@@ -110,6 +110,10 @@ people:
       role: "Director"
       name: "Rex Harrison"
       person_id: "92321"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Peter Capell"
+      person_id: "89058"
     - department: "design"
       role: "costume designer"
       name: "Rolf Gerard"
@@ -120,6 +124,14 @@ people:
       person_id: "95537"
     - department: "design"
       role: "Costume Design"
+      name: "Rolf Gerard"
+      person_id: "95537"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Rolf Gerard"
+      person_id: "95537"
+    - department: "design"
+      role: "Costume Designer"
       name: "Rolf Gerard"
       person_id: "95537"
   producers:
@@ -175,6 +187,9 @@ people:
     - role: "Press Representative"
       name: "Irvin Dorfman"
       person_id: "48704"
+    - role: "Press Representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -328,6 +343,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Peter Capell |
 | Director | Rex Harrison |
 | assistant to the director | Peter Capell |
 | director | Rex Harrison |
@@ -337,7 +353,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Rolf Gerard |
+| Costume Designer | Rolf Gerard |
 | Scenic Design | Rolf Gerard |
+| Scenic Designer | Rolf Gerard |
 | costume designer | Rolf Gerard |
 
 ## Producing and Management
@@ -355,7 +373,7 @@ No music credits recorded.
 | Casting | Bettina Cerf |
 | Company Manager | Peter Davis |
 | General Manager | Chandos Sweet |
-| Press Representative | Irvin Dorfman, Nat N Dorfman |
+| Press Representative | Irvin Dorfman, Nat Dorfman, Nat N Dorfman |
 | Production Stage Manager | Karl Nielsen |
 | assistant stage manager | Haim Winant |
 | casting | Bettina Cerf |
@@ -427,5 +445,6 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Love of Four Colonels](https://en.wikipedia.org/wiki/The_Love_of_Four_Colonels) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-love-of-four-colonels-2208): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

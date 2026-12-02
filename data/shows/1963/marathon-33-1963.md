@@ -363,6 +363,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "Conrad Janis and His Tail Gate 5"
+      person_id: "ibdbp-conradjanisandhistailgate5"
     - department: "writing"
       role: "playwright"
       name: "June Havoc"
@@ -411,6 +415,18 @@ people:
       role: "Lighting Design"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "producer"
       name: "The Actors Studio"
@@ -443,6 +459,27 @@ people:
     - role: "Press"
       name: "Shirley Herz"
       person_id: "99918"
+    - role: "Assistant Stage Manager"
+      name: "Gordon Phillips"
+      person_id: "41339"
+    - role: "Assistant Stage Manager"
+      name: "John Strasberg"
+      person_id: "58617"
+    - role: "Press Representative"
+      name: "Bill Doll & Company, Inc."
+      person_id: "ibdbp-billdollcompanyinc"
+    - role: "Press Representative"
+      name: "Midori Tsuji"
+      person_id: "79523"
+    - role: "Press Representative"
+      name: "Shirley Herz"
+      person_id: "99918"
+    - role: "Advertising Representative"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "Advertising Representative"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -665,7 +702,9 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | Conrad Janis and His Tail Gate 5 |
 
 ## Direction and Choreography
 
@@ -681,8 +720,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Noel Taylor |
+| Costume Designer | Noel Taylor |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | Peter Larkin |
+| Scenic Designer | Peter Larkin |
 | costume designer | Noel Taylor |
 | lighting designer | Tharon Musser |
 | scenic designer | Peter Larkin |
@@ -698,8 +740,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising Representative | Blaine Thompson, Fred Golden |
+| Assistant Stage Manager | Gordon Phillips, John Strasberg |
 | Press | Midori Tsuji, Shirley Herz |
-| Press Representative | Bill Doll &amp; Company, Inc. |
+| Press Representative | Bill Doll & Company, Inc., Bill Doll &amp; Company, Inc., Midori Tsuji, Shirley Herz |
 | Production Stage Manager | Martin Fried |
 | Stage Manager | Bernard Pollack |
 | press representative | Midori Tsuji |
@@ -759,5 +803,6 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Marathon '33](https://en.wikipedia.org/wiki/Marathon_%2733) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/marathon-33-3051): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

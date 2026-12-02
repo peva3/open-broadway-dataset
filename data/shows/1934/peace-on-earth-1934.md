@@ -345,12 +345,20 @@ people:
       role: "Assistant Director"
       name: "Michael Blankfort"
       person_id: "78473"
+    - department: "direction"
+      role: "Director"
+      name: "Robert B Sinclair"
+      person_id: "93721"
     - department: "design"
       role: "scenic designer"
       name: "Cleon Throckmorton"
       person_id: "19001"
     - department: "design"
       role: "Scenic Design"
+      name: "Cleon Throckmorton"
+      person_id: "19001"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Cleon Throckmorton"
       person_id: "19001"
   producers:
@@ -511,6 +519,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Michael Blankfort |
+| Director | Robert B Sinclair |
 | Staging | Robert B Sinclair |
 | director (staging) | Robert B Sinclair |
 
@@ -519,6 +528,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Cleon Throckmorton |
+| Scenic Designer | Cleon Throckmorton |
 | scenic designer | Cleon Throckmorton |
 
 ## Producing and Management
@@ -573,3 +583,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/peace-on-earth-11856): opening-night credits, orchestra and understudies.

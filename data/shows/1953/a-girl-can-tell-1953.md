@@ -155,6 +155,10 @@ people:
       role: "Staging"
       name: "F Hugh Herbert"
       person_id: "33206"
+    - department: "direction"
+      role: "Director"
+      name: "F Hugh Herbert"
+      person_id: "33206"
     - department: "design"
       role: "costume designer"
       name: "Edith Lutyens"
@@ -171,6 +175,14 @@ people:
       role: "Costume Design"
       name: "Edith Lutyens"
       person_id: "27129"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Edith Lutyens"
+      person_id: "27129"
   producers:
     - role: "producer (in association with)"
       name: "Julius Fleischmann"
@@ -184,6 +196,9 @@ people:
     - role: "Producer"
       name: "Richard Meyers"
       person_id: "92984"
+    - role: "Producer"
+      name: "Richard Myers"
+      person_id: "92998"
   crew:
     - role: "general manager"
       name: "Chandos Sweet"
@@ -334,6 +349,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | F Hugh Herbert |
 | Staging | F Hugh Herbert |
 | director (staging) | F Hugh Herbert |
 
@@ -342,7 +358,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Edith Lutyens |
+| Costume Designer | Edith Lutyens |
 | Scenic Design | Stewart Chaney |
+| Scenic Designer | Stewart Chaney |
 | costume designer | Edith Lutyens |
 | scenic designer | Stewart Chaney |
 
@@ -350,7 +368,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Richard Aldrich, Richard Meyers |
+| Producer | Richard Aldrich, Richard Meyers, Richard Myers |
 | producer | Richard Meyers |
 | producer (in association with) | Julius Fleischmann |
 
@@ -412,3 +430,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-girl-can-tell-2381): opening-night credits, orchestra and understudies.

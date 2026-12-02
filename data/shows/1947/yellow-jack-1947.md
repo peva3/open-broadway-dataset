@@ -293,6 +293,10 @@ people:
       role: "Scenic Design"
       name: "Wolfgang Roth"
       person_id: "112085"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Wolfgang Roth"
+      person_id: "112085"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -300,6 +304,9 @@ people:
     - role: "Producer"
       name: "American Repertory Theater"
       person_id: "pbp-americanrepertorytheater"
+    - role: "Producer"
+      name: "The American Repertory Theatre"
+      person_id: "ibdbp-theamericanrepertorytheatre"
   crew: []
   orchestra: []
   replacements: []
@@ -461,13 +468,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Wolfgang Roth |
+| Scenic Designer | Wolfgang Roth |
 | scenic designer | Wolfgang Roth |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | American Repertory Theater |
+| Producer | American Repertory Theater, The American Repertory Theatre |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -519,3 +527,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Yellow Jack (play)](https://en.wikipedia.org/wiki/Yellow_Jack_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/yellow-jack-1526): opening-night credits, orchestra and understudies.

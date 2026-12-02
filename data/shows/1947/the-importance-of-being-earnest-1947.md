@@ -139,6 +139,10 @@ people:
       role: "Lighting Design"
       name: "William Conway"
       person_id: "110418"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "William Conway"
+      person_id: "110418"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. H.m. Tennent"
@@ -314,6 +318,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | William Conway |
+| Lighting Designer | William Conway |
 | lighting designer | William Conway |
 
 ## Producing and Management
@@ -383,3 +388,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Importance of Being Earnest](https://en.wikipedia.org/wiki/The_Importance_of_Being_Earnest) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-importance-of-being-earnest-royale-theatre-vault-0000010278): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-importance-of-being-earnest-1528): opening-night credits, orchestra and understudies.

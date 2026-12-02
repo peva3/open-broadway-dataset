@@ -171,10 +171,38 @@ people:
       role: "lyricist"
       name: "Donald Heywood"
       person_id: "24272"
+    - department: "music"
+      role: "Composer"
+      name: "Porter Grainger"
+      person_id: "90347"
+    - department: "music"
+      role: "Composer"
+      name: "Donald Heywood"
+      person_id: "24272"
+    - department: "music"
+      role: "Lyricist"
+      name: "Porter Grainger"
+      person_id: "90347"
+    - department: "music"
+      role: "Lyricist"
+      name: "Donald Heywood"
+      person_id: "24272"
     - department: "writing"
       role: "bookwriter"
       name: "Will Morrissey"
       person_id: "110018"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Ballard MacDonald"
+      person_id: "8091"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Will Morrissey"
+      person_id: "110018"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Edward Hurley"
+      person_id: "pbp-edwardhurley"
     - department: "direction"
       role: "director"
       name: "William Morrissey"
@@ -187,6 +215,10 @@ people:
       role: "Director"
       name: "Nat Cash"
       person_id: "83711"
+    - department: "direction"
+      role: "Director"
+      name: "William Morrissey"
+      person_id: "111207"
   producers:
     - role: "producer"
       name: "Max Rudnick"
@@ -325,13 +357,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Donald Heywood, Porter Grainger |
+| Lyricist | Donald Heywood, Porter Grainger |
 | lyricist | Donald Heywood |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
-| Director | Nat Cash, Will Morrissey |
+| Director | Nat Cash, Will Morrissey, William Morrissey |
 | director | William Morrissey |
 
 ## Design
@@ -394,3 +428,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hot Rhythm](https://en.wikipedia.org/wiki/Hot_Rhythm) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/hot-rhythm-11138): opening-night credits, orchestra and understudies.

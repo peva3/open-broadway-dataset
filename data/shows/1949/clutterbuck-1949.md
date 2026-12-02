@@ -115,6 +115,14 @@ people:
       role: "Make-Up Design"
       name: "Charles of the Ritz"
       person_id: "pbp-charlesoftheritz"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Samuel Leve"
+      person_id: "98375"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Charles of the Ritz"
+      person_id: "pbp-charlesoftheritz"
   producers:
     - role: "producer (in association with)"
       name: "David Merrick"
@@ -400,7 +408,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Make-Up Design | Charles of the Ritz |
+| Make-up Designer | Charles of the Ritz |
 | Scenic Design | Samuel Leve |
+| Scenic Designer | Samuel Leve |
 | make-up designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Samuel Leve |
 
@@ -482,4 +492,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/clutterbuck-1820): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

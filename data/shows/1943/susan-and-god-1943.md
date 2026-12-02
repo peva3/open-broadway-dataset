@@ -108,6 +108,10 @@ people:
       role: "playwright"
       name: "Rachel Crothers"
       person_id: "90835"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Rachel Crothers"
+      person_id: "90835"
     - department: "direction"
       role: "director (staging)"
       name: "Robert Burton"
@@ -116,12 +120,20 @@ people:
       role: "Staging"
       name: "Robert Burton"
       person_id: "93826"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Burton"
+      person_id: "93826"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
     - department: "design"
       role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Jo Mielziner"
       person_id: "55771"
   producers:
@@ -258,6 +270,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Burton |
 | Staging | Robert Burton |
 | director (staging) | Robert Burton |
 
@@ -266,6 +279,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
@@ -323,3 +337,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Susan and God](https://en.wikipedia.org/wiki/Susan_and_God) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/susan-and-god-470554): opening-night credits, orchestra and understudies.

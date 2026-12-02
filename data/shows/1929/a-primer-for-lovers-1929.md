@@ -113,6 +113,10 @@ people:
       role: "Staging"
       name: "William Adams"
       person_id: "110166"
+    - department: "direction"
+      role: "Director"
+      name: "William P Adams"
+      person_id: "111276"
   producers:
     - role: "producer"
       name: "Herman Gantvoort"
@@ -238,6 +242,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | William P Adams |
 | Staging | William Adams |
 | director (staging) | William P Adams |
 
@@ -297,3 +302,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-primer-for-lovers-10982): opening-night credits, orchestra and understudies.

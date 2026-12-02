@@ -143,6 +143,14 @@ people:
       role: "Lighting Design"
       name: "John McLain"
       person_id: "58126"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Stuart Wurtzel"
+      person_id: "101883"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John McLain"
+      person_id: "58126"
   producers:
     - role: "producer"
       name: "Jean Dalrymple"
@@ -305,7 +313,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | John McLain |
+| Lighting Designer | John McLain |
 | Scenic Design | Stuart Wurtzel |
+| Scenic Designer | Stuart Wurtzel |
 | lighting designer | John McLain |
 | scenic designer | Stuart Wurtzel |
 
@@ -368,3 +378,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Tiny Alice](https://en.wikipedia.org/wiki/Tiny_Alice) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/tiny-alice-3460): opening-night credits, orchestra and understudies.

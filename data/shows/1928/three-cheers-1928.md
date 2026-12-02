@@ -635,6 +635,22 @@ people:
       role: "Musical Director"
       name: "George Hirst"
       person_id: "38894"
+    - department: "music"
+      role: "Composer"
+      name: "Raymond Hubbell"
+      person_id: "91723"
+    - department: "music"
+      role: "Lyricist"
+      name: "Anne Caldwell"
+      person_id: "5786"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Anne Caldwell"
+      person_id: "5786"
+    - department: "writing"
+      role: "Book Writer"
+      name: "RH Burnside"
+      person_id: "90787"
     - department: "direction"
       role: "choreographer"
       name: "Mary Read"
@@ -655,6 +671,10 @@ people:
       role: "Choreographer"
       name: "Mary Read"
       person_id: "76199"
+    - department: "direction"
+      role: "Director"
+      name: "RH Burnside"
+      person_id: "90787"
     - department: "design"
       role: "costume designer"
       name: "Charles LeMaire"
@@ -673,6 +693,18 @@ people:
       person_id: "99682"
     - department: "design"
       role: "Costume Design"
+      name: "Charles LeMaire"
+      person_id: "16631"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Sheldon K Viele"
+      person_id: "99682"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Costume Designer"
       name: "Charles LeMaire"
       person_id: "16631"
   producers:
@@ -880,6 +912,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Raymond Hubbell |
+| Lyricist | Anne Caldwell |
 | Musical Director | George Hirst |
 | composer | Raymond Hubbell |
 | composer (additional music) | Leslie Sarony |
@@ -891,6 +925,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Dave Bennett, Mary Read |
+| Director | RH Burnside |
 | Staging | RH Burnside |
 | choreographer | Mary Read |
 | director (staging) | RH Burnside |
@@ -900,7 +935,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Charles LeMaire |
+| Costume Designer | Charles LeMaire |
 | Scenic Design | Raymond Sovey, Sheldon K Viele |
+| Scenic Designer | Raymond Sovey, Sheldon K Viele |
 | costume designer | Charles LeMaire |
 | scenic designer | Sheldon K Viele |
 
@@ -964,3 +1001,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Three Cheers](https://en.wikipedia.org/wiki/Three_Cheers) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/three-cheers-10744): opening-night credits, orchestra and understudies.

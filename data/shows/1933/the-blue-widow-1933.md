@@ -134,6 +134,10 @@ people:
       role: "Staging"
       name: "Harold Winston"
       person_id: "43483"
+    - department: "direction"
+      role: "Director"
+      name: "Harold Winston"
+      person_id: "43483"
   producers: []
   crew: []
   orchestra: []
@@ -256,6 +260,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harold Winston |
 | Staging | Harold Winston |
 | director (staging) | Harold Winston |
 
@@ -312,3 +317,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-blue-widow-7921): opening-night credits, orchestra and understudies.

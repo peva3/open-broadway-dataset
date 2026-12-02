@@ -449,6 +449,30 @@ people:
       role: "Orchestrations"
       name: "Lorenzo Calduel"
       person_id: "68561"
+    - department: "music"
+      role: "Composer"
+      name: "Eubie Blake"
+      person_id: "32298"
+    - department: "music"
+      role: "Composer"
+      name: "Milton Reddie"
+      person_id: "80125"
+    - department: "music"
+      role: "Lyricist"
+      name: "Milton Reddie"
+      person_id: "80125"
+    - department: "music"
+      role: "Lyricist"
+      name: "Cecil Mack"
+      person_id: "pbp-cecilmack"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Lorenzo Calduel"
+      person_id: "68561"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Cecil Mack"
+      person_id: "pbp-cecilmack"
     - department: "direction"
       role: "director (staging)"
       name: "Jack Mason"
@@ -459,6 +483,14 @@ people:
       person_id: "pbp-cecilmack"
     - department: "direction"
       role: "Staging"
+      name: "Jack Mason"
+      person_id: "50467"
+    - department: "direction"
+      role: "Director"
+      name: "Cecil Mack"
+      person_id: "pbp-cecilmack"
+    - department: "direction"
+      role: "Director"
       name: "Jack Mason"
       person_id: "50467"
     - department: "design"
@@ -483,6 +515,22 @@ people:
       person_id: "77486"
     - department: "design"
       role: "Costume Design"
+      name: "Alexander Jones"
+      person_id: "2645"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Walter Walden"
+      person_id: "109354"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Victor Zanoff"
+      person_id: "107269"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Maxine Jones"
+      person_id: "77486"
+    - department: "design"
+      role: "Costume Designer"
       name: "Alexander Jones"
       person_id: "2645"
   producers:
@@ -657,8 +705,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Eubie Blake, Milton Reddie |
+| Lyricist | Cecil Mack, Milton Reddie |
 | Musical Director | Lorenzo Calduel |
 | Orchestrations | Lorenzo Calduel |
+| Orchestrator | Lorenzo Calduel |
 | lyricist | Milton Reddie |
 | musical director | Lorenzo Calduel |
 
@@ -666,6 +717,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Cecil Mack, Jack Mason |
 | Staging | Cecil Mack, Jack Mason |
 | director (staging) | Jack Mason |
 
@@ -674,7 +726,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Alexander Jones, Maxine Jones |
+| Costume Designer | Alexander Jones, Maxine Jones |
 | Scenic Design | Victor Zanoff, Walter Walden |
+| Scenic Designer | Victor Zanoff, Walter Walden |
 | costume designer | Maxine Jones |
 | scenic designer | Victor Zanoff |
 
@@ -737,3 +791,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/swing-it-12351): opening-night credits, orchestra and understudies.

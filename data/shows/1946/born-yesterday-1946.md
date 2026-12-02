@@ -200,6 +200,14 @@ people:
       role: "Staging"
       name: "Garson Kanin"
       person_id: "37660"
+    - department: "direction"
+      role: "Director"
+      name: "Garson Kanin"
+      person_id: "37660"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Hal Gerson"
+      person_id: "42889"
     - department: "design"
       role: "assistant scenic designer"
       name: "Charles Elson"
@@ -220,6 +228,18 @@ people:
       role: "Costume Design"
       name: "Ruth Kanin"
       person_id: "97250"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ruth Kanin"
+      person_id: "97250"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Charles Elson"
+      person_id: "16252"
   producers:
     - role: "producer"
       name: "Max Gordon"
@@ -557,6 +577,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Hal Gerson |
+| Director | Garson Kanin |
 | Staging | Garson Kanin |
 | assistant to the director | Hal Gerson |
 | director (staging) | Garson Kanin |
@@ -565,8 +587,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Charles Elson |
 | Costume Design | Ruth Kanin |
+| Costume Designer | Ruth Kanin |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | assistant scenic designer | Charles Elson |
 | costume designer | Ruth Kanin |
 | scenic designer | Donald Oenslager |
@@ -649,5 +674,6 @@ An uncouth, corrupt rich junk dealer, Harry Brock, brings his showgirl mistress 
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Born Yesterday (play)](https://en.wikipedia.org/wiki/Born_Yesterday_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/born-yesterday-1768): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

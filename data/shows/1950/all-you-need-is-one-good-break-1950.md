@@ -257,6 +257,14 @@ people:
       role: "Staging"
       name: "J Edward Bromberg"
       person_id: "49387"
+    - department: "direction"
+      role: "Director"
+      name: "John Berry"
+      person_id: "pbp-johnberry"
+    - department: "direction"
+      role: "Director"
+      name: "J Edward Bromberg"
+      person_id: "49387"
     - department: "design"
       role: "costume designer"
       name: "Paul Du+Pont"
@@ -281,6 +289,18 @@ people:
       role: "Lighting Design"
       name: "Peggy Clark"
       person_id: "88510"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Samuel Leve"
+      person_id: "98375"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Paul Du+Pont"
+      person_id: "87569"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peggy Clark"
+      person_id: "88510"
   producers:
     - role: "producer (in association with)"
       name: "Jack Small"
@@ -301,6 +321,27 @@ people:
     - role: "Production Stage Manager"
       name: "Bernard Gersten"
       person_id: "9601"
+    - role: "General Manager"
+      name: "Harry Bloomfield"
+      person_id: "43772"
+    - role: "Company Manager"
+      name: "Norman Stein"
+      person_id: "85497"
+    - role: "Stage Manager"
+      name: "Alan Bandler"
+      person_id: "1755"
+    - role: "Assistant Stage Manager"
+      name: "Roy Hammerman"
+      person_id: "ibdbp-royhammerman"
+    - role: "Assistant Stage Manager"
+      name: "Charles Cooper"
+      person_id: "16115"
+    - role: "Assistant Stage Manager"
+      name: "Andy Ball"
+      person_id: "4857"
+    - role: "General Press Representative"
+      name: "Bill Doll"
+      person_id: "11105"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -458,6 +499,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | J Edward Bromberg, John Berry |
 | Staging | J Edward Bromberg, John Berry |
 | director (staging) | J Edward Bromberg |
 
@@ -466,8 +508,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Paul Du+Pont |
+| Costume Designer | Paul Du+Pont |
 | Lighting Design | Peggy Clark |
+| Lighting Designer | Peggy Clark |
 | Scenic Design | Samuel Leve |
+| Scenic Designer | Samuel Leve |
 | costume designer | Paul Du+Pont |
 | lighting designer | Peggy Clark |
 | scenic designer | Samuel Leve |
@@ -484,7 +529,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Andy Ball, Charles Cooper, Roy Hammerman |
+| Company Manager | Norman Stein |
+| General Manager | Harry Bloomfield |
+| General Press Representative | Bill Doll |
 | Production Stage Manager | Bernard Gersten |
+| Stage Manager | Alan Bandler |
 | production stage manager | Bernard Gersten |
 
 ## Orchestra
@@ -541,4 +591,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/all-you-need-is-one-good-break-1865): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

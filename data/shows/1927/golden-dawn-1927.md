@@ -855,10 +855,34 @@ people:
       role: "Musical Director"
       name: "Herbert P Stothart"
       person_id: "46684"
+    - department: "music"
+      role: "Composer"
+      name: "Emmerich Kalman"
+      person_id: "30940"
+    - department: "music"
+      role: "Composer"
+      name: "Herbert P Stothart"
+      person_id: "46684"
+    - department: "music"
+      role: "Lyricist"
+      name: "Otto Harbach"
+      person_id: "86350"
+    - department: "music"
+      role: "Lyricist"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
     - department: "writing"
       role: "bookwriter"
       name: "Otto Harbach"
       person_id: "86350"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Otto Harbach"
+      person_id: "86350"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
     - department: "direction"
       role: "choreographer"
       name: "Dave Bennett"
@@ -889,6 +913,14 @@ people:
       person_id: "60074"
     - department: "design"
       role: "Costume Design"
+      name: "Mark Mooring"
+      person_id: "74735"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Joseph Urban"
+      person_id: "60074"
+    - department: "design"
+      role: "Costume Designer"
       name: "Mark Mooring"
       person_id: "74735"
   producers:
@@ -1118,6 +1150,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Emmerich Kalman, Herbert P Stothart |
+| Lyricist | Oscar Hammerstein II, Otto Harbach |
 | Musical Director | Herbert P Stothart |
 | associate musical director | Mario Agnolucci |
 | composer | Herbert P Stothart |
@@ -1137,7 +1171,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Mark Mooring |
+| Costume Designer | Mark Mooring |
 | Scenic Design | Joseph Urban |
+| Scenic Designer | Joseph Urban |
 | costume designer | Mark Mooring |
 | scenic designer | Joseph Urban |
 
@@ -1197,3 +1233,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/golden-dawn-10507): opening-night credits, orchestra and understudies.

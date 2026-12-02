@@ -245,6 +245,18 @@ people:
       role: "Costume Design"
       name: "Ann Roth"
       person_id: "5403"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
   producers:
     - role: "associate producer"
       name: "Doris Kuller"
@@ -298,6 +310,9 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -446,8 +461,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Lighting Design | Will Steven Armstrong |
+| Lighting Designer | Will Steven Armstrong |
 | Scenic Design | Will Steven Armstrong |
+| Scenic Designer | Will Steven Armstrong |
 | costume designer | Ann Roth |
 | scenic designer | Will Steven Armstrong |
 
@@ -464,7 +482,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Advertising | Fred Golden, The Blaine Thompson Agency, The Blaine Thompson Company |
 | Company Manager | Peter Neufeld |
 | General Manager | Max Allentuck |
 | General Press Representative | The Mike Merrick Company |
@@ -518,3 +536,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Something Different (play)](https://en.wikipedia.org/wiki/Something_Different_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/something-different-3379): opening-night credits, orchestra and understudies.

@@ -198,6 +198,10 @@ people:
       role: "Staging"
       name: "Melville Burke"
       person_id: "78147"
+    - department: "direction"
+      role: "Director"
+      name: "Melville Burke"
+      person_id: "78147"
   producers:
     - role: "producer"
       name: "Lewis E Gensler"
@@ -335,6 +339,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Melville Burke |
 | Staging | Melville Burke |
 | director (staging) | Melville Burke |
 
@@ -395,3 +400,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/collision-11492): opening-night credits, orchestra and understudies.

@@ -145,6 +145,10 @@ people:
       role: "Staging"
       name: "William A. Brady, Jr."
       person_id: "pbp-williamabradyjr"
+    - department: "direction"
+      role: "Director"
+      name: "William A. Brady, Jr."
+      person_id: "pbp-williamabradyjr"
   producers:
     - role: "producer"
       name: "William A Brady"
@@ -282,6 +286,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | William A. Brady, Jr. |
 | Staging | William A. Brady, Jr. |
 | director (staging) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -342,3 +347,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Little Women (play)](https://en.wikipedia.org/wiki/Little_Women_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/little-women-11456): opening-night credits, orchestra and understudies.

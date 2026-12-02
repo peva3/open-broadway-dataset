@@ -393,6 +393,10 @@ people:
       role: "Staging"
       name: "José Ruben"
       person_id: "60423"
+    - department: "direction"
+      role: "Director"
+      name: "José Ruben"
+      person_id: "60423"
     - department: "design"
       role: "costume designer"
       name: "Helene Pons"
@@ -407,6 +411,14 @@ people:
       person_id: "109569"
     - department: "design"
       role: "Costume Design"
+      name: "Helene Pons"
+      person_id: "45824"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Designer"
       name: "Helene Pons"
       person_id: "45824"
   producers:
@@ -602,6 +614,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | José Ruben |
 | Staging | José Ruben |
 | director (staging) | José Ruben |
 
@@ -610,7 +623,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Helene Pons |
+| Costume Designer | Helene Pons |
 | Scenic Design | Watson Barratt |
+| Scenic Designer | Watson Barratt |
 | costume designer | Helene Pons |
 | scenic designer | Watson Barratt |
 
@@ -677,3 +692,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/madame-capet-11589): opening-night credits, orchestra and understudies.

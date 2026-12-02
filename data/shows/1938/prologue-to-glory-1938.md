@@ -469,6 +469,10 @@ people:
       role: "Incidental Music"
       name: "Hans Bruno Meyer"
       person_id: "43092"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Hans Bruno Meyer"
+      person_id: "43092"
     - department: "writing"
       role: "playwright"
       name: "Ellsworth Prouty Conkle"
@@ -483,6 +487,10 @@ people:
       person_id: "66044"
     - department: "direction"
       role: "Staging"
+      name: "Leo Bulgakov"
+      person_id: "66044"
+    - department: "direction"
+      role: "Director"
       name: "Leo Bulgakov"
       person_id: "66044"
     - department: "design"
@@ -503,6 +511,18 @@ people:
       person_id: "76110"
     - department: "design"
       role: "Lighting Design"
+      name: "Feder"
+      person_id: "pbp-feder"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Walter Walden"
+      person_id: "109354"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Mary Merrill"
+      person_id: "76110"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Feder"
       person_id: "pbp-feder"
   producers:
@@ -679,12 +699,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Hans Bruno Meyer |
+| Incidental music by | Hans Bruno Meyer |
 | composer (incidental music) | Hans Bruno Meyer |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Leo Bulgakov |
 | Staging | Leo Bulgakov |
 | director (staging) | Leo Bulgakov |
 
@@ -693,8 +715,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Mary Merrill |
+| Costume Designer | Mary Merrill |
 | Lighting Design | Feder |
+| Lighting Designer | Feder |
 | Scenic Design | Walter Walden |
+| Scenic Designer | Walter Walden |
 | costume designer | Mary Merrill |
 | scenic designer | Walter Walden |
 
@@ -753,3 +778,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/prologue-to-glory-12367): opening-night credits, orchestra and understudies.

@@ -212,6 +212,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "FBI Agent"
+      performer: "Ed Bordo"
+      person_id: "ibdbp-edbordo"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Judge Kaufman; Julius Rosenberg"
       performer: "Edwin Bordo"
@@ -246,6 +253,12 @@ people:
     - character: "Irving Saypol"
       performer: "Abe Vigoda"
       person_id: "576"
+      covers: null
+      start: null
+      end: null
+    - character: "Judge Kaufman, Julius Rosenberg"
+      performer: "Ed Bordo"
+      person_id: "ibdbp-edbordo"
       covers: null
       start: null
       end: null
@@ -300,6 +313,30 @@ people:
       role: "Projection Design"
       name: "Ken Isaacs"
       person_id: "pbp-kenisaacs"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Karl Eigsti"
+      person_id: "61887"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Sara Brook"
+      person_id: "98610"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Gary Harris"
+      person_id: "37712"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Ken Isaacs"
+      person_id: "pbp-kenisaacs"
+    - department: "design"
+      role: "Projection Consultant"
+      name: "Jules Fisher"
+      person_id: "60857"
   producers:
     - role: "producer"
       name: "Lee Guber"
@@ -420,6 +457,7 @@ No pre-Broadway engagement recorded.
 | David Greenglass | Jack Hollander |
 | Emanuel Bloch | James Whitmore |
 | Ethel Rosenberg | Anne Jackson |
+| FBI Agent | Ed Bordo |
 | FBI Agent; Man in the Street; Reporter | David Clarke |
 | FBI Agent; Man in the Street; Reporter | Allen Garfield |
 | Harry Gold | Phil Leeds |
@@ -451,6 +489,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Emanuel Bloch | David Clarke | Understudy/Swing |
 | Ethel Rosenberg; Ruth Greenglass; Tessie Greenglass | Sylvia Gassell | Understudy/Swing |
 | Irving Saypol | Abe Vigoda | Understudy/Swing |
+| Judge Kaufman, Julius Rosenberg | Ed Bordo | Understudy/Swing |
 | Judge Kaufman; Julius Rosenberg | Edwin Bordo | Understudy/Swing |
 | Roy Cohn | Charles Kindl | Understudy/Swing |
 
@@ -478,10 +517,16 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Sara Brook |
+| Costume Designer | Sara Brook |
 | Lighting Design | Jules Fisher |
+| Lighting Designer | Jules Fisher |
+| Projection Consultant | Jules Fisher |
 | Projection Design | Ken Isaacs |
+| Projection Designer | Ken Isaacs |
 | Scenic Design | Karl Eigsti |
+| Scenic Designer | Karl Eigsti |
 | Sound Design | Gary Harris |
+| Sound Designer | Gary Harris |
 | costume designer | Sara Brook |
 | lighting designer | Jules Fisher |
 | scenic designer | Karl Eigsti |
@@ -543,3 +588,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Inquest (play)](https://en.wikipedia.org/wiki/Inquest_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/inquest-3076): opening-night credits, orchestra and understudies.

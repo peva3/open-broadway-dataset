@@ -455,6 +455,30 @@ people:
       role: "Music Orchestrations"
       name: "Hans Spialek"
       person_id: "43127"
+    - department: "music"
+      role: "Lyricist"
+      name: "Dorothy Fields"
+      person_id: "25071"
+    - department: "music"
+      role: "Composer"
+      name: "Jimmy McHugh"
+      person_id: "55682"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Maurice DePackh"
+      person_id: "77127"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Stephen Jones"
+      person_id: "101302"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Fud Livingston"
+      person_id: "ibdbp-fudlivingston"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
     - department: "writing"
       role: "bookwriter"
       name: "Herbert Fields"
@@ -463,6 +487,10 @@ people:
       role: "Source Material (from the German farce)"
       name: "Frank Mandel"
       person_id: "35716"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Herbert Fields"
+      person_id: "46593"
     - department: "direction"
       role: "director (book staging)"
       name: "Alexander Leftwich"
@@ -491,6 +519,14 @@ people:
       role: "Costume Design"
       name: "Charles LeMaire"
       person_id: "16631"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Charles LeMaire"
+      person_id: "16631"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Hermann Rosse"
+      person_id: "46866"
   producers:
     - role: "producer"
       name: "Lew M Fields"
@@ -675,8 +711,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Jimmy McHugh |
 | Conductor | William G Moore |
+| Lyricist | Dorothy Fields |
 | Music Orchestrations | Fod Livingston, Hans Spialek, Maurice DePackh, Stephen Jones |
+| Orchestrator | Fud Livingston, Hans Spialek, Maurice DePackh, Stephen Jones |
 | composer | Jimmy McHugh |
 | conductor | William G Moore |
 | lyricist | Dorothy Fields |
@@ -695,7 +734,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Charles LeMaire |
+| Costume Designer | Charles LeMaire |
 | Scenic Design | Hermann Rosse |
+| Scenic Designer | Hermann Rosse |
 | costume designer | Charles Le Maire |
 | scenic designer | Hermann Rosse |
 
@@ -765,3 +806,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/hello-daddy-10814): opening-night credits, orchestra and understudies.

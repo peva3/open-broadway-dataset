@@ -121,6 +121,14 @@ people:
       role: "Costume Design"
       name: "Helene Pons"
       person_id: "45824"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Helene Pons"
+      person_id: "45824"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -131,6 +139,9 @@ people:
     - role: "Producer"
       name: "JJ Shubert"
       person_id: "49938"
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
   crew:
     - role: "stage manager"
       name: "Isham Keith"
@@ -259,7 +270,9 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Helene Pons |
+| Costume Designer | Helene Pons |
 | Scenic Design | Watson Barratt |
+| Scenic Designer | Watson Barratt |
 | costume designer | Helene Pons |
 | scenic designer | Watson Barratt |
 
@@ -267,7 +280,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | JJ Shubert, Lee Shubert |
+| Producer | JJ Shubert, Lee Shubert, Messrs. Shubert (Lee and J. J.) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -319,3 +332,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-golden-journey-12146): opening-night credits, orchestra and understudies.

@@ -234,8 +234,32 @@ people:
       role: "Vocal Arrangements"
       name: "Bobby Tucker"
       person_id: "12346"
+    - department: "music"
+      role: "Composer"
+      name: "Frederick Loewe"
+      person_id: "36975"
+    - department: "music"
+      role: "Lyricist"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Van Cleave"
+      person_id: "106666"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Bobby Tucker"
+      person_id: "12346"
     - department: "writing"
       role: "bookwriter"
+      name: "Arthur Pierson"
+      person_id: "7238"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
+    - department: "writing"
+      role: "Book Writer"
       name: "Arthur Pierson"
       person_id: "7238"
     - department: "direction"
@@ -286,6 +310,18 @@ people:
       role: "Lighting Design"
       name: "Albert Alloy"
       person_id: "1997"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Grace Houston"
+      person_id: "41564"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Al Alloy"
+      person_id: "1532"
   producers:
     - role: "producer"
       name: "Mark Warnow"
@@ -422,9 +458,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Frederick Loewe |
+| Lyricist | Alan Jay Lerner |
 | Musical Director | Will Irwin |
 | Orchestration | Van Cleave |
+| Orchestrator | Van Cleave |
 | Vocal Arrangements | Bobby Tucker |
+| Vocal arrangements by | Bobby Tucker |
 | composer | Frederick Loewe |
 | lyricist | Alan Jay Lerner |
 | musical director | Will Irwin |
@@ -446,8 +486,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Grace Houston |
+| Costume Designer | Grace Houston |
 | Lighting Design | Albert Alloy |
+| Lighting Designer | Al Alloy |
 | Scenic Design | Boris Aronson |
+| Scenic Designer | Boris Aronson |
 | costume designer | Grace Houston |
 | lighting designer | Al Alloy |
 | scenic designer | Boris Aronson |
@@ -508,3 +551,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/whats-up-1355): opening-night credits, orchestra and understudies.

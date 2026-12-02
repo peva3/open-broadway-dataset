@@ -106,6 +106,10 @@ people:
       role: "Staging"
       name: "Walter Greenough"
       person_id: "109084"
+    - department: "direction"
+      role: "Director"
+      name: "Walter Greenough"
+      person_id: "109084"
   producers:
     - role: "producer"
       name: "Preston Sturges"
@@ -238,6 +242,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Walter Greenough |
 | Staging | Walter Greenough |
 | director (staging) | Walter Greenough |
 
@@ -298,3 +303,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Guinea Pig (play)](https://en.wikipedia.org/wiki/The_Guinea_Pig_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-guinea-pig-10820): opening-night credits, orchestra and understudies.

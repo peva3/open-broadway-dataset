@@ -132,6 +132,18 @@ people:
       role: "Lighting Design"
       name: "Lloyd Burlingame"
       person_id: "68218"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "J Hutchinson Scott"
+      person_id: "49522"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Galanos Gowns"
+      person_id: "37540"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Lloyd Burlingame"
+      person_id: "68218"
   producers:
     - role: "producer"
       name: "Charles Forsyth"
@@ -286,8 +298,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Galanos Gowns |
+| Costume Designer | Galanos Gowns |
 | Lighting Design | Lloyd Burlingame |
+| Lighting Designer | Lloyd Burlingame |
 | Scenic Design | J Hutchinson Scott |
+| Scenic Designer | J Hutchinson Scott |
 | costume designer | Galanos Gowns |
 | lighting designer | Lloyd Burlingame |
 | scenic designer | J Hutchinson Scott |
@@ -350,3 +365,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-flip-side-3424): opening-night credits, orchestra and understudies.

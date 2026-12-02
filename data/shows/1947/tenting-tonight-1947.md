@@ -178,6 +178,14 @@ people:
       role: "Costume Design"
       name: "Robert Moore"
       person_id: "94564"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Root"
+      person_id: "58457"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Robert Moore"
+      person_id: "94564"
   producers:
     - role: "producer"
       name: "Saul Fischbein"
@@ -318,7 +326,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Robert Moore |
+| Costume Designer | Robert Moore |
 | Scenic Design | John Root |
+| Scenic Designer | John Root |
 | costume designer | Robert Moore |
 | scenic designer | John Root |
 
@@ -374,3 +384,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/tenting-tonight-1540): opening-night credits, orchestra and understudies.

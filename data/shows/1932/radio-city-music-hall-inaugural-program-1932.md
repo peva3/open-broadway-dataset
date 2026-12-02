@@ -121,15 +121,175 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dancers"
+      performer: "Berry Brothers"
+      person_id: "9807"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Night Club Revels"
+      performer: "Ray Bolger"
+      person_id: "91473"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Radio City Ballet Premiere Danseuse"
+      performer: "Patricia Bowman"
+      person_id: "86931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Escamillo \"Carmen\""
+      performer: "Desire Defrere"
+      person_id: "ibdbp-desiredefrere"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Night Club Revels"
+      performer: "Dorothy Fields"
+      person_id: "25071"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carmen \"Carmen\""
+      performer: "Coe Glade"
+      person_id: "19256"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Don Jose \"Carmen\""
+      performer: "Aroldo Lindi"
+      person_id: "ibdbp-aroldolindi"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Night Club Revels"
+      performer: "Jimmy McHugh"
+      person_id: "55682"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Night Club Revels"
+      performer: "Gertrude Niesen"
+      person_id: "40330"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First appearance in America"
+      performer: "Fraulein Vera Schwarz"
+      person_id: "ibdbp-frauleinveraschwarz"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oriental Risley Act"
+      performer: "The Kikutas"
+      person_id: "ibdbp-thekikutas"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Continental Aerialists"
+      performer: "The Wallendas"
+      person_id: "ibdbp-thewallendas"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Night Club Revels"
+      performer: "Josie Walton"
+      person_id: "ibdbp-josiewalton"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Night Club Revels"
+      performer: "Jules Walton"
+      person_id: "60895"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "music"
+      role: "Musical Director"
+      name: "Erno Rapee"
+      person_id: "31662"
+    - department: "music"
+      role: "Composer"
+      name: "Jimmy McHugh"
+      person_id: "55682"
+    - department: "music"
+      role: "Lyricist"
+      name: "Dorothy Fields"
+      person_id: "25071"
+    - department: "music"
+      role: "Arranger"
+      name: "Ferde Grofe"
+      person_id: "pbp-ferdegrofe"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Charles Previn"
+      person_id: "16852"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Joseph Littau"
+      person_id: "59774"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Macklin Morrow"
+      person_id: "71210"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Leonid Leonardi"
+      person_id: "ibdbp-leonidleonardi"
+    - department: "direction"
+      role: "Production Director"
+      name: "Leon Leonidoff"
+      person_id: "66236"
+    - department: "direction"
+      role: "choreography by"
+      name: "Harald Kreutzberg"
+      person_id: "43154"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Florence Rogge"
+      person_id: "34235"
+    - department: "direction"
+      role: "Director"
+      name: "Desire Defrere"
+      person_id: "ibdbp-desiredefrere"
+    - department: "direction"
+      role: "Art Director"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
+    - department: "direction"
+      role: "Associate Art Director"
+      name: "James Reynolds"
+      person_id: "52087"
   producers:
     - role: "producer"
       name: "Roxy Rothafel"
       person_id: "96473"
-  crew: []
+    - role: "Producer"
+      name: "Roxy Rothafel"
+      person_id: "96473"
+  crew:
+    - role: "Stage Manager"
+      name: "William Stern"
+      person_id: "111539"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -173,7 +333,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -215,6 +374,19 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Carmen "Carmen" | Coe Glade |
+| Continental Aerialists | The Wallendas |
+| Dancers | Berry Brothers |
+| Don Jose "Carmen" | Aroldo Lindi |
+| Escamillo "Carmen" | Desire Defrere |
+| First appearance in America | Fraulein Vera Schwarz |
+| Night Club Revels | Dorothy Fields |
+| Night Club Revels | Gertrude Niesen |
+| Night Club Revels | Jimmy McHugh |
+| Night Club Revels | Jules Walton |
+| Night Club Revels | Ray Bolger |
+| Night Club Revels | Josie Walton |
+| Oriental Risley Act | The Kikutas |
 | Performer | Taylor Holmes |
 | Performer | Titta Ruffo |
 | Performer | Weber  Fields |
@@ -228,6 +400,7 @@ No pre-Broadway engagement recorded.
 | Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Roxyettes |
 | Performer | Robert T Haines |
+| Radio City Ballet Premiere Danseuse | Patricia Bowman |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -245,11 +418,24 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Arranger | Ferde Grofe |
+| Associate Conductor | Charles Previn, Joseph Littau, Leonid Leonardi, Macklin Morrow |
+| Composer | Jimmy McHugh |
+| Lyricist | Dorothy Fields |
+| Musical Director | Erno Rapee |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Art Director | Robert Edmond Jones |
+| Associate Art Director | James Reynolds |
+| Choreographer | Florence Rogge |
+| Director | Desire Defrere |
+| Production Director | Leon Leonidoff |
+| choreography by | Harald Kreutzberg |
 
 ## Design
 
@@ -259,11 +445,14 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Roxy Rothafel |
 | producer | Roxy Rothafel |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Stage Manager | William Stern |
 
 ## Orchestra
 
@@ -294,7 +483,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -306,3 +494,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/radio-city-music-hall-inaugural-program-11551): opening-night credits, orchestra and understudies.

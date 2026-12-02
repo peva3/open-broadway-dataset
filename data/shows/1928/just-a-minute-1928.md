@@ -268,6 +268,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Orchestra"
+      performer: "Count Berni Vici and his Symphonic Girls"
+      person_id: "pbp-countberniviciandhissymphonicgirls"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pickings Club Orchestra"
+      performer: "Peek-A-Boo Jimmie and His Band"
+      person_id: "pbp-peekaboojimmieandhisband"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Specialty Dancers"
+      performer: "Thompson"
+      person_id: "112104"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -300,8 +321,28 @@ people:
       role: "Orchestration"
       name: "William G Moore"
       person_id: "110651"
+    - department: "music"
+      role: "Composer"
+      name: "Harry Archer"
+      person_id: "43723"
+    - department: "music"
+      role: "Lyricist"
+      name: "Walter O'Keefe"
+      person_id: "109234"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Claude MacArthur"
+      person_id: "18794"
+    - department: "music"
+      role: "Orchestrator"
+      name: "William G Moore"
+      person_id: "110651"
     - department: "writing"
       role: "bookwriter"
+      name: "H C Greene"
+      person_id: "42535"
+    - department: "writing"
+      role: "Book Writer"
       name: "H C Greene"
       person_id: "42535"
     - department: "direction"
@@ -330,6 +371,14 @@ people:
       person_id: "86450"
     - department: "design"
       role: "Costume Design"
+      name: "Mahieu"
+      person_id: "pbp-mahieu"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "P Dodd Ackerman"
+      person_id: "86450"
+    - department: "design"
+      role: "Costume Designer"
       name: "Mahieu"
       person_id: "pbp-mahieu"
   producers:
@@ -448,10 +497,13 @@ No pre-Broadway engagement recorded.
 | Miss Reynolds | Helen Lockhart |
 | Mr. O'Brien | Tommy Havel |
 | Mrs. Callahan | Madeline Grey |
+| Orchestra | Count Berni Vici and his Symphonic Girls |
 | Patricia Callahan | Helen Patterson |
+| Pickings Club Orchestra | Peek-A-Boo Jimmie and His Band |
 | Referee | Flavio Theodore |
 | Referee; Specialty Dancers | Flavio Theodore |
 | Soubrette | Maude Russell |
+| Specialty Dancers | Thompson |
 | Specialty Dancers | Ebony Steppers |
 | Specialty Dancers | Helen Howell |
 | Specialty Dancers | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -481,8 +533,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Harry Archer |
+| Lyricist | Walter O'Keefe |
 | Musical Director | Count Berni Vici |
 | Orchestration | Claude MacArthur, William G Moore |
+| Orchestrator | Claude MacArthur, William G Moore |
 | composer | Harry Archer |
 | lyricist | Walter O'Keefe |
 | musical director | Berni Vici |
@@ -501,7 +556,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Mahieu |
+| Costume Designer | Mahieu |
 | Scenic Design | P Dodd Ackerman |
+| Scenic Designer | P Dodd Ackerman |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | P Dodd Ackerman |
 
@@ -563,3 +620,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/just-a-minute-10739): opening-night credits, orchestra and understudies.

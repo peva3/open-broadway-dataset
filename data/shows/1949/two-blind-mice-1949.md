@@ -163,6 +163,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mailman"
+      performer: "Howard H Fischer"
+      person_id: "47422"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -183,6 +190,10 @@ people:
       role: "Staging"
       name: "Sam Spewack"
       person_id: "98206"
+    - department: "direction"
+      role: "Director"
+      name: "Sam Spewack"
+      person_id: "98206"
     - department: "design"
       role: "scenic designer"
       name: "Albert Johnson"
@@ -197,6 +208,14 @@ people:
       person_id: "2202"
     - department: "design"
       role: "Costume Design"
+      name: "Natalie Barth Walker"
+      person_id: "83782"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Albert Johnson"
+      person_id: "2129"
+    - department: "design"
+      role: "Costume Designer"
       name: "Natalie Barth Walker"
       person_id: "83782"
   producers:
@@ -375,6 +394,7 @@ No pre-Broadway engagement recorded.
 | Karen Norwood | Jan Sterling |
 | Lt. Colonel Robbins | Walter Brooke |
 | Mailman | Howard Fischer |
+| Mailman | Howard H Fischer |
 | Major John Groh | Raymond Bramley |
 | Miss Crystal Hower | Mabel Paige |
 | Miss Johnson | Jane Hoffman |
@@ -410,6 +430,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Sam Spewack |
 | Staging | Sam Spewack |
 | director (staging) | Sam Spewack |
 
@@ -418,7 +439,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Natalie Barth Walker |
+| Costume Designer | Natalie Barth Walker |
 | Scenic Design | Albert R Johnson |
+| Scenic Designer | Albert Johnson |
 | costume designer | Natalie Barth Walker |
 | scenic designer | Albert Johnson |
 
@@ -487,4 +510,5 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Two Blind Mice](https://en.wikipedia.org/wiki/Two_Blind_Mice) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com/broadway-production/two-blind-mice-1824): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

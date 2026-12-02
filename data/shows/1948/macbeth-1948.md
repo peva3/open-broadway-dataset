@@ -386,6 +386,10 @@ people:
       role: "Incidental Music"
       name: "Alan Bush"
       person_id: "1776"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Alan Bush"
+      person_id: "1776"
     - department: "writing"
       role: "playwright"
       name: "William Shakespeare"
@@ -394,12 +398,20 @@ people:
       role: "Playwright"
       name: "William Shakespeare"
       person_id: "111483"
+    - department: "writing"
+      role: "Writer"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "director (staging)"
       name: "Norris Houghton"
       person_id: "85540"
     - department: "direction"
       role: "Staging"
+      name: "Norris Houghton"
+      person_id: "85540"
+    - department: "direction"
+      role: "Director"
       name: "Norris Houghton"
       person_id: "85540"
     - department: "design"
@@ -412,6 +424,14 @@ people:
       person_id: "87981"
     - department: "design"
       role: "Costume Design"
+      name: "Paul Sherriff"
+      person_id: "87981"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Paul Sherriff"
+      person_id: "87981"
+    - department: "design"
+      role: "Costume Designer"
       name: "Paul Sherriff"
       person_id: "87981"
   producers:
@@ -616,6 +636,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Alan Bush |
+| Incidental music by | Alan Bush |
 | Musical Director | Lehman Engel |
 | composer (incidental music) | Alan Bush |
 | musical director | Lehman Engel |
@@ -624,6 +645,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Norris Houghton |
 | Staging | Norris Houghton |
 | director (staging) | Norris Houghton |
 
@@ -632,7 +654,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Paul Sherriff |
+| Costume Designer | Paul Sherriff |
 | Scenic Design | Paul Sherriff |
+| Scenic Designer | Paul Sherriff |
 | costume designer | Paul Sherriff |
 
 ## Producing and Management
@@ -713,5 +737,6 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Macbeth (1948 film)](https://en.wikipedia.org/wiki/Macbeth_%281948_film%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/macbeth-national-theatre-vault-0000002810): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/macbeth-1990): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -247,6 +247,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Kim"
+      performer: "Kim"
+      person_id: "ibdbp-kim"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -267,12 +274,20 @@ people:
       role: "Staging"
       name: "Guthrie McClintic"
       person_id: "42299"
+    - department: "direction"
+      role: "Director"
+      name: "Guthrie McClintic"
+      person_id: "42299"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
     - department: "design"
       role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Jo Mielziner"
       person_id: "55771"
   producers:
@@ -391,6 +406,7 @@ No pre-Broadway engagement recorded.
 | Harkness; Major Cartwright | Robert Shayne |
 | James Carroll | Barton MacLane |
 | Jesse W. Lazear | Robert Keith |
+| Kim | Kim |
 | Laboratory Assistant | Jock Munro |
 | Laboratory Assistant | Bernard Jukes |
 | Major Cartwright | Robert Shayne |
@@ -428,6 +444,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Guthrie McClintic |
 | Staging | Guthrie McClintic |
 | director (staging) | Guthrie McClintic |
 
@@ -436,6 +453,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
@@ -492,3 +510,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Yellow Jack (play)](https://en.wikipedia.org/wiki/Yellow_Jack_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/yellow-jack-11845): opening-night credits, orchestra and understudies.

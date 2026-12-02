@@ -93,6 +93,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dr. Margaret Ferris"
+      performer: "Barbara O'Neil"
+      person_id: "8345"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -111,6 +118,10 @@ people:
       person_id: "58457"
     - department: "design"
       role: "Scenic Design"
+      name: "John Root"
+      person_id: "58457"
+    - department: "design"
+      role: "Scenic Designer"
       name: "John Root"
       person_id: "58457"
   producers:
@@ -207,6 +218,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Celia | Eda Heinemann |
+| Dr. Margaret Ferris | Barbara O'Neil |
 | Dr. Margaret Ferris | Barbara O'Neill |
 | Dr. Stanley Bates | Judson Laire |
 | Dr. William Lathrop | Philip Ober |
@@ -243,6 +255,7 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | John Root |
+| Scenic Designer | John Root |
 | scenic designer | John Root |
 
 ## Producing and Management
@@ -300,3 +313,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/doctors-disagree-1373): opening-night credits, orchestra and understudies.

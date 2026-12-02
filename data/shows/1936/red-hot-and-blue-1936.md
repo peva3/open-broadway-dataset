@@ -583,6 +583,22 @@ people:
       role: "Musical Director"
       name: "Frank Tours"
       person_id: "36025"
+    - department: "music"
+      role: "Composer"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "music"
+      role: "Lyricist"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Howard Lindsay"
+      person_id: "47471"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Russel Crouse"
+      person_id: "96912"
     - department: "direction"
       role: "director"
       name: "Howard Lindsay"
@@ -595,12 +611,24 @@ people:
       role: "Choreographer"
       name: "George Hale"
       person_id: "38857"
+    - department: "direction"
+      role: "Director"
+      name: "Howard Lindsay"
+      person_id: "47471"
     - department: "design"
       role: "Scenic Design"
       name: "Donald Oenslager"
       person_id: "24343"
     - department: "design"
       role: "Costume Design"
+      name: "Constance Ripley"
+      person_id: "pbp-constanceripley"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Designer"
       name: "Constance Ripley"
       person_id: "pbp-constanceripley"
   producers:
@@ -788,6 +816,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Cole Porter |
+| Lyricist | Cole Porter |
 | Musical Director | Frank Tours |
 | lyricist | Cole Porter |
 | musical director | Frank Tours |
@@ -798,6 +828,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | George Hale |
+| Director | Howard Lindsay |
 | Staging | Howard Lindsay |
 | director | Howard Lindsay |
 
@@ -806,7 +837,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Constance Ripley |
+| Costume Designer | Constance Ripley |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 
 ## Producing and Management
 
@@ -864,3 +897,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/red-hot-and-blue-12157): opening-night credits, orchestra and understudies.

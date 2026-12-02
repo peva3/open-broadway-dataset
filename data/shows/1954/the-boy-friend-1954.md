@@ -369,6 +369,30 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Pierre"
+      performer: "Jimmy Alex"
+      person_id: "55634"
+      covers: null
+      start: null
+      end: null
+    - character: "Alphonse"
+      performer: "Mickey Calin"
+      person_id: "79477"
+      covers: null
+      start: null
+      end: null
+    - character: "Polly"
+      performer: "Helen Clayton"
+      person_id: "45083"
+      covers: null
+      start: null
+      end: null
+    - character: "Lord Brockhurst"
+      performer: "George Hall"
+      person_id: "38858"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -400,8 +424,28 @@ people:
       role: "Orchestrations"
       name: "Charles L Cooke"
       person_id: "16590"
+    - department: "music"
+      role: "Composer"
+      name: "Sandy Wilson"
+      person_id: "98564"
+    - department: "music"
+      role: "Lyricist"
+      name: "Sandy Wilson"
+      person_id: "98564"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Ted Royal"
+      person_id: "103270"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Charles L Cooke"
+      person_id: "16590"
     - department: "writing"
       role: "bookwriter"
+      name: "Sandy Wilson"
+      person_id: "98564"
+    - department: "writing"
+      role: "Book Writer"
       name: "Sandy Wilson"
       person_id: "98564"
     - department: "direction"
@@ -420,6 +464,10 @@ people:
       role: "Choreographer"
       name: "John Heawood"
       person_id: "57687"
+    - department: "direction"
+      role: "Director"
+      name: "Cy Feuer"
+      person_id: "20160"
     - department: "design"
       role: "hair designer"
       name: "Ron De Mann"
@@ -448,6 +496,18 @@ people:
       role: "Supervising Costume Designer"
       name: "Robert Mackintosh"
       person_id: "pbp-robertmackintosh"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Reginald Woolley"
+      person_id: "ibdbp-reginaldwoolley"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Reginald Woolley"
+      person_id: "ibdbp-reginaldwoolley"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Ron De Mann"
+      person_id: "95612"
   producers:
     - role: "producer"
       name: "Feuer  Martin"
@@ -464,6 +524,9 @@ people:
     - role: "Associate Producer"
       name: "Arthur Lewis"
       person_id: "7145"
+    - role: "Producer"
+      name: "Feuer  Martin"
+      person_id: "33736"
   crew:
     - role: "production stage manager"
       name: "David Kanter"
@@ -513,6 +576,9 @@ people:
     - role: "Stage Manager"
       name: "Herman Magidson"
       person_id: "46818"
+    - role: "General Press Representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -683,17 +749,21 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Alphonse | John Perri | Understudy/Swing |
+| Alphonse | Mickey Calin | Understudy/Swing |
 | Bobby Van Husen | Jerry Newby | Understudy/Swing |
 | Dulcie; Fay; Lolita; Maisie | Millicent Martin | Understudy/Swing |
 | Hortense | Marge Ellis | Understudy/Swing |
 | Lady Brockhurst | Phoebe Mackay | Understudy/Swing |
+| Lord Brockhurst | George Hall | Understudy/Swing |
 | Madame Dubonnet | Rose Ingraham | Understudy/Swing |
 | Marcel; Pepe | Buddy Schwab | Understudy/Swing |
 | Nancy | Lyn Connorty | Understudy/Swing |
 | Nancy | Berkley Marsh | Understudy/Swing |
 | Percival Browne | Leonard Ceeley | Understudy/Swing |
 | Pierre | Vincent Lynne | Understudy/Swing |
+| Pierre | Jimmy Alex | Understudy/Swing |
 | Polly | Deborah Remsen | Understudy/Swing |
+| Polly | Helen Clayton | Understudy/Swing |
 | Tony | Douglas Deane | Understudy/Swing |
 
 ## Cast Replacements
@@ -713,9 +783,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Sandy Wilson |
 | Conductor | Paul McGrane |
+| Lyricist | Sandy Wilson |
 | Musical Director | Anton Coppola |
 | Orchestrations | Charles L Cooke, Ted Royal |
+| Orchestrator | Charles L Cooke, Ted Royal |
 | conductor | Paul McGrane |
 | musical director | Anton Coppola |
 | orchestrator | Ted Royal |
@@ -725,7 +798,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | John Heawood |
-| Director | Vida Hope |
+| Director | Cy Feuer, Vida Hope |
 | choreographer | John Heawood |
 | director | Vida Hope |
 
@@ -734,8 +807,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Reginald Wooley |
+| Costume Designer | Reginald Woolley |
 | Hair Design | Ronald Demann |
+| Hair Designer | Ron De Mann |
 | Scenic Design | Reginald Wooley |
+| Scenic Designer | Reginald Woolley |
 | Supervising Costume Designer | Robert Mackintosh |
 | Supervising Lighting Designer | Feder |
 | Supervising Scenic Designer | Feder |
@@ -746,7 +822,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Arthur Lewis, Monty Shaff |
-| Producer | Feuer &amp; Martin |
+| Producer | Feuer  Martin, Feuer &amp; Martin |
 | associate producer | Monty Shaff |
 | producer | Feuer  Martin |
 
@@ -757,7 +833,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | Marge Ellis |
 | Casting | Ira Bernstein |
 | Company Manager | Michael Goldreyer |
-| General Press Representative | Karl N Bernstein |
+| General Press Representative | Karl Bernstein, Karl N Bernstein |
 | Press Representative | Harvey B Sabinson, Robert Ganshaw |
 | Production Stage Manager | David Kanter, Ira Bernstein |
 | Stage Manager | Charles Pratt Jr., Herman Magidson |
@@ -830,4 +906,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Boy Friend (musical)](https://en.wikipedia.org/wiki/The_Boy_Friend_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-boy-friend-royale-theatre-vault-0000010246): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-boy-friend-2460): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -296,6 +296,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dancer"
+      performer: "Casse Jaeger"
+      person_id: "ibdbp-cassejaeger"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -308,6 +315,22 @@ people:
       role: "Musical Director"
       name: "Leon Leonardi"
       person_id: "66235"
+    - department: "music"
+      role: "Composer"
+      name: "Sammy Fain"
+      person_id: "98276"
+    - department: "music"
+      role: "Lyricist"
+      name: "George Marion Jr."
+      person_id: "39092"
+    - department: "music"
+      role: "Vocal and Choral Arrangements by"
+      name: "Leon Leonardi"
+      person_id: "66235"
+    - department: "writing"
+      role: "Book Writer"
+      name: "George Marion Jr."
+      person_id: "39092"
     - department: "direction"
       role: "director"
       name: "José Ruben"
@@ -324,6 +347,10 @@ people:
       role: "Choreographer"
       name: "Robert Sidney"
       person_id: "99439"
+    - department: "direction"
+      role: "Assistant Dance Director"
+      name: "Ted Cappy"
+      person_id: "103185"
     - department: "design"
       role: "scenic designer"
       name: "Edward Gilbert"
@@ -340,6 +367,14 @@ people:
       role: "Costume Design"
       name: "Kenn Barr"
       person_id: "63272"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Edward Gilbert"
+      person_id: "27913"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Kenn Barr"
+      person_id: "63272"
   producers:
     - role: "producer"
       name: "William Cahn"
@@ -347,7 +382,22 @@ people:
     - role: "Producer"
       name: "William Cahn"
       person_id: "110344"
-  crew: []
+  crew:
+    - role: "Company Manager"
+      name: "Harold C. Jacoby"
+      person_id: "ibdbp-haroldcjacoby"
+    - role: "Production Stage Manager"
+      name: "John Effrat"
+      person_id: "57372"
+    - role: "Assistant Stage Manager"
+      name: "Steven Gethers"
+      person_id: "101650"
+    - role: "Assistant Stage Manager"
+      name: "Charles Conaway"
+      person_id: "16107"
+    - role: "Press Representative"
+      name: "Ivan Black"
+      person_id: "49096"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -391,7 +441,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -457,6 +506,7 @@ No pre-Broadway engagement recorded.
 | Dancer | Pat Marlowe |
 | Dancer | Priscilla Callan |
 | Dancer | Rodney Strong |
+| Dancer | Casse Jaeger |
 | Dodo | Estelle Sloan |
 | Leary | Frank Marlowe |
 | Lionel | Harry Fleer |
@@ -490,13 +540,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Sammy Fain |
+| Lyricist | George Marion Jr. |
 | Musical Director | Leon Leonardi |
+| Vocal and Choral Arrangements by | Leon Leonardi |
 | musical director | Leon Leonardi |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Dance Director | Ted Cappy |
 | Choreographer | Robert Sidney |
 | Director | José Ruben |
 | choreographer | Robert Sidney |
@@ -507,7 +561,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Kenn Barr |
+| Costume Designer | Kenn Barr |
 | Scenic Design | Edward Gilbert |
+| Scenic Designer | Edward Gilbert |
 | costume designer | Kenn Barr |
 | scenic designer | Edward Gilbert |
 
@@ -520,7 +576,12 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Charles Conaway, Steven Gethers |
+| Company Manager | Harold C. Jacoby |
+| Press Representative | Ivan Black |
+| Production Stage Manager | John Effrat |
 
 ## Orchestra
 
@@ -557,7 +618,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -569,3 +629,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/toplitzky-of-notre-dame-1499): opening-night credits, orchestra and understudies.

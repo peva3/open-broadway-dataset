@@ -127,12 +127,20 @@ people:
       role: "Staging"
       name: "AH Van Buren"
       person_id: "407"
+    - department: "direction"
+      role: "Director"
+      name: "AH Van Buren"
+      person_id: "407"
     - department: "design"
       role: "scenic designer"
       name: "Robert Barnhart"
       person_id: "93741"
     - department: "design"
       role: "Scenic Design"
+      name: "Robert Barnhart"
+      person_id: "93741"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Robert Barnhart"
       person_id: "93741"
   producers:
@@ -142,6 +150,9 @@ people:
     - role: "Producer"
       name: "Ben F Stein"
       person_id: "9173"
+    - role: "Producer"
+      name: "Ben Stein"
+      person_id: "ibdbp-benstein"
   crew: []
   orchestra: []
   replacements: []
@@ -262,6 +273,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | AH Van Buren |
 | Staging | AH Van Buren |
 | director (staging) | AH Van Buren |
 
@@ -270,13 +282,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Robert Barnhart |
+| Scenic Designer | Robert Barnhart |
 | scenic designer | Robert Barnhart |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Ben F Stein |
+| Producer | Ben F Stein, Ben Stein |
 | producer | Ben F Stein |
 
 ## Stage Crew
@@ -324,3 +337,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/invitation-to-a-murder-11881): opening-night credits, orchestra and understudies.

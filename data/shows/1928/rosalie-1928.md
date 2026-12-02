@@ -700,6 +700,58 @@ people:
       role: "Vocal Arrangements"
       name: "Arthur Johnston"
       person_id: "7101"
+    - department: "music"
+      role: "Composer"
+      name: "George Gershwin"
+      person_id: "38779"
+    - department: "music"
+      role: "Composer"
+      name: "Sigmund Romberg"
+      person_id: "100216"
+    - department: "music"
+      role: "Lyricist"
+      name: "P G Wodehouse"
+      person_id: "86454"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ira Gershwin"
+      person_id: "48353"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Arthur Johnston"
+      person_id: "7101"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Emil Gerstenberger"
+      person_id: "30584"
+    - department: "music"
+      role: "Orchestrator"
+      name: "William Daly"
+      person_id: "110464"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Maurice DePackh"
+      person_id: "77127"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Max Steiner"
+      person_id: "77421"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hilding Anderson"
+      person_id: "47050"
+    - department: "writing"
+      role: "Book Writer"
+      name: "William Anthony McGuire"
+      person_id: "110182"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Guy Bolton"
+      person_id: "42312"
     - department: "direction"
       role: "choreographer"
       name: "Seymour Felix"
@@ -728,6 +780,14 @@ people:
       role: "Costume Design"
       name: "John Harkrider"
       person_id: "57660"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John W Harkrider"
+      person_id: "58758"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Joseph Urban"
+      person_id: "60074"
   producers:
     - role: "producer"
       name: "Florenz Ziegfeld Jr."
@@ -938,8 +998,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | George Gershwin, Sigmund Romberg |
+| Lyricist | Ira Gershwin, P G Wodehouse |
 | Music Orchestrations | Emil Gerstenberger, Hans Spialek, Hilding Anderson, Maurice DePackh, Max Steiner, William Daly |
+| Orchestrator | Emil Gerstenberger, Hans Spialek, Hilding Anderson, Maurice DePackh, Max Steiner, William Daly |
 | Vocal Arrangements | Arthur Johnston |
+| Vocal arrangements by | Arthur Johnston |
 | orchestrator | Max Steiner |
 | vocal music arranger | Arthur Johnston |
 
@@ -956,7 +1020,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John Harkrider |
+| Costume Designer | John W Harkrider |
 | Scenic Design | Joseph Urban |
+| Scenic Designer | Joseph Urban |
 | costume designer | John W Harkrider |
 | scenic designer | Joseph Urban |
 
@@ -1019,3 +1085,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Rosalie (musical)](https://en.wikipedia.org/wiki/Rosalie_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/rosalie-10548): opening-night credits, orchestra and understudies.

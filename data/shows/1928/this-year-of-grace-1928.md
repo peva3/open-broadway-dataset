@@ -465,6 +465,18 @@ people:
       role: "Choreography"
       name: "Max Rivers"
       person_id: "77392"
+    - department: "direction"
+      role: "Director"
+      name: "Frank Collins"
+      person_id: "35312"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Max Rivers"
+      person_id: "77392"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Tilly Losch"
+      person_id: "104919"
     - department: "design"
       role: "costume designer"
       name: "Doris Zinkeisen"
@@ -513,6 +525,46 @@ people:
       role: "Costume Design"
       name: "Doris Zinkeisen"
       person_id: "24776"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Oliver Messel"
+      person_id: "85981"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Gladys E Calthrop"
+      person_id: "40763"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Doris Zinkeisen"
+      person_id: "24776"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Idare et Cie"
+      person_id: "pbp-idareetcie"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Norman Hartnell"
+      person_id: "pbp-normanhartnell"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Gaston Zanel"
+      person_id: "pbp-gastonzanel"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Messel"
+      person_id: "85981"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Gladys E Calthrop"
+      person_id: "40763"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Marc Henri"
+      person_id: "72006"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Laverdet"
+      person_id: "pbp-laverdet"
   producers:
     - role: "producer"
       name: "Arch Selwyn"
@@ -698,7 +750,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Max Rivers, Tilly Losch |
 | Choreography | Max Rivers, Tillie Losch |
+| Director | Frank Collins |
 | Staging | Frank J Collins |
 | choreographer | Max Rivers |
 | director (staging) | Frank Collins |
@@ -708,7 +762,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Doris Zinkeisen, Gaston Zanel, Gladys E Calthrop, Idare et Cie, Norman Hartnell, Oliver Messel |
+| Costume Designer | Doris Zinkeisen, Gaston Zanel, Gladys E Calthrop, Idare et Cie, Norman Hartnell, Oliver Messel |
 | Scenic Design | Gladys E Calthrop, Laverdet, Marc Henri, Oliver Messel |
+| Scenic Designer | Gladys E Calthrop, Laverdet, Marc Henri, Oliver Messel |
 | costume designer | Doris Zinkeisen |
 | scenic designer | Oliver Messel |
 
@@ -771,3 +827,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [This Year of Grace](https://en.wikipedia.org/wiki/This_Year_of_Grace) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/this-year-of-grace-10767): opening-night credits, orchestra and understudies.

@@ -162,6 +162,10 @@ people:
       role: "Staging"
       name: "Zeke Colvan"
       person_id: "112538"
+    - department: "direction"
+      role: "Director"
+      name: "Zeke Colvan"
+      person_id: "112538"
   producers:
     - role: "producer"
       name: "Stanley Sharpe"
@@ -294,6 +298,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Zeke Colvan |
 | Staging | Zeke Colvan |
 | director (staging) | Zeke Colvan |
 
@@ -353,3 +358,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/companys-coming-11355): opening-night credits, orchestra and understudies.

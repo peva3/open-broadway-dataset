@@ -42,6 +42,10 @@ people:
       role: "Incidental Music"
       name: "Clair Leonard"
       person_id: "18314"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Clair Leonard"
+      person_id: "18314"
     - department: "writing"
       role: "playwright"
       name: "W H Auden"
@@ -65,6 +69,9 @@ people:
     - role: "Producer"
       name: "Poetic Division of the WPA Federal Theatre Project"
       person_id: "pbp-poeticdivisionofthewpafederaltheatreproject"
+    - role: "Producer"
+      name: "Federal Theatre Project of The WPA"
+      person_id: "pbp-federaltheatreprojectofthewpa"
   crew: []
   orchestra: []
   replacements: []
@@ -170,6 +177,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Clair Leonard |
+| Incidental music by | Clair Leonard |
 | composer (incidental music) | Clair Leonard |
 
 ## Direction and Choreography
@@ -187,7 +195,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Poetic Division of the WPA Federal Theatre Project |
+| Producer | Federal Theatre Project of The WPA, Poetic Division of the WPA Federal Theatre Project |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -236,3 +244,4 @@ Flags: `no-cast`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-dance-of-death-12084): opening-night credits, orchestra and understudies.

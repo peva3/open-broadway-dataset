@@ -315,6 +315,10 @@ people:
       role: "Incidental Music"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Lehman Engel"
+      person_id: "65787"
     - department: "writing"
       role: "playwright"
       name: "William Shakespeare"
@@ -331,6 +335,10 @@ people:
       role: "Staging"
       name: "Margaret Webster"
       person_id: "72713"
+    - department: "direction"
+      role: "Director"
+      name: "Margaret Webster"
+      person_id: "72713"
     - department: "design"
       role: "costume designer"
       name: "Lemuel Ayers"
@@ -345,6 +353,14 @@ people:
       person_id: "98375"
     - department: "design"
       role: "Costume Design"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Samuel Leve"
+      person_id: "98375"
+    - department: "design"
+      role: "Costume Designer"
       name: "Lemuel Ayers"
       person_id: "65915"
   producers:
@@ -394,6 +410,9 @@ people:
     - role: "Press Representative"
       name: "Richard Maney"
       person_id: "92951"
+    - role: "Stage Manager"
+      name: "Paul A Foley"
+      person_id: "87405"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -536,12 +555,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Lehman Engel |
+| Incidental music by | Lehman Engel |
 | composer (incidental music) | Lehman Engel |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Margaret Webster |
 | Staging | Margaret Webster |
 | director (staging) | Margaret Webster |
 
@@ -550,7 +571,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lemuel Ayers |
+| Costume Designer | Lemuel Ayers |
 | Scenic Design | Samuel Leve |
+| Scenic Designer | Samuel Leve |
 | costume designer | Lemuel Ayers |
 | scenic designer | Samuel Leve |
 
@@ -570,7 +593,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | Thelma Chandler, Walter Williams |
 | Business Manager | Edgar Runkle |
 | Press Representative | Richard Maney, Sol Jacobson |
-| Stage Manager | Paul Foley |
+| Stage Manager | Paul A Foley, Paul Foley |
 | assistant stage manager | Walter Williams |
 | business manager | Edgar Runkle |
 | press representative | Richard Maney |
@@ -620,3 +643,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/macbeth-national-theatre-vault-0000013252): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/macbeth-1130): opening-night credits, orchestra and understudies.

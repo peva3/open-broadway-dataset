@@ -152,6 +152,10 @@ people:
       role: "Staging"
       name: "Mortimer Offner"
       person_id: "81919"
+    - department: "direction"
+      role: "Director"
+      name: "Mortimer Offner"
+      person_id: "81919"
     - department: "design"
       role: "scenic designer"
       name: "Frederick Fox"
@@ -162,6 +166,14 @@ people:
       person_id: "36919"
     - department: "design"
       role: "Lighting Design"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Frederick Fox"
       person_id: "36919"
   producers:
@@ -177,7 +189,22 @@ people:
     - role: "Producer"
       name: "Don Hershey"
       person_id: "23990"
-  crew: []
+  crew:
+    - role: "General Manager"
+      name: "Elias Goldin"
+      person_id: "29311"
+    - role: "Stage Manager"
+      name: "Terence Little"
+      person_id: "103420"
+    - role: "Stage Manager"
+      name: "Irving Murray"
+      person_id: "48788"
+    - role: "Press Representative"
+      name: "Bill Doll"
+      person_id: "11105"
+    - role: "Press Representative"
+      name: "Robert Ullman"
+      person_id: "94916"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -220,7 +247,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -307,6 +333,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Mortimer Offner |
 | Staging | Mortimer Offner |
 | director (staging) | Mortimer Offner |
 
@@ -315,7 +342,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Frederick Fox |
+| Lighting Designer | Frederick Fox |
 | Scenic Design | Frederick Fox |
+| Scenic Designer | Frederick Fox |
 | scenic designer | Frederick Fox |
 
 ## Producing and Management
@@ -328,7 +357,11 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| General Manager | Elias Goldin |
+| Press Representative | Bill Doll, Robert Ullman |
+| Stage Manager | Irving Murray, Terence Little |
 
 ## Orchestra
 
@@ -363,7 +396,6 @@ A nimble-witted producer, living on credit with several actors in a Broadway hot
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
@@ -375,3 +407,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Room Service (play)](https://en.wikipedia.org/wiki/Room_Service_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/room-service-2227): opening-night credits, orchestra and understudies.

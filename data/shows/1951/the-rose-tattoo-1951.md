@@ -210,6 +210,10 @@ people:
       role: "Incidental Music"
       name: "David Diamond"
       person_id: "21671"
+    - department: "music"
+      role: "Incidental music by"
+      name: "David Diamond"
+      person_id: "21671"
     - department: "writing"
       role: "playwright"
       name: "Tennessee Williams"
@@ -224,6 +228,10 @@ people:
       person_id: "20996"
     - department: "direction"
       role: "Staging"
+      name: "Daniel Mann"
+      person_id: "20996"
+    - department: "direction"
+      role: "Director"
       name: "Daniel Mann"
       person_id: "20996"
     - department: "design"
@@ -248,6 +256,18 @@ people:
       person_id: "96060"
     - department: "design"
       role: "Lighting Design"
+      name: "Charles Elson"
+      person_id: "16252"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Rose Bogdanoff"
+      person_id: "96060"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Charles Elson"
       person_id: "16252"
   producers:
@@ -542,12 +562,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | David Diamond |
+| Incidental music by | David Diamond |
 | composer (incidental music) | David Diamond |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Daniel Mann |
 | Staging | Daniel Mann |
 | director (staging) | Daniel Mann |
 
@@ -556,8 +578,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Rose Bogdanoff |
+| Costume Designer | Rose Bogdanoff |
 | Lighting Design | Charles Elson |
+| Lighting Designer | Charles Elson |
 | Scenic Design | Boris Aronson |
+| Scenic Designer | Boris Aronson |
 | costume designer | Rose Bogdanoff |
 | lighting designer | Charles Elson |
 | scenic designer | Boris Aronson |
@@ -643,5 +668,6 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Rose Tattoo](https://en.wikipedia.org/wiki/The_Rose_Tattoo) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-rose-tattoo-martin-beck-theatre-vault-0000008282): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-rose-tattoo-1912): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

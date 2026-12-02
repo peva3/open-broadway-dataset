@@ -300,6 +300,42 @@ people:
       role: "Orchestration"
       name: "Hans Spialek"
       person_id: "43127"
+    - department: "music"
+      role: "Composer"
+      name: "Alexander Fogarty"
+      person_id: "2618"
+    - department: "music"
+      role: "Composer"
+      name: "Irvin Graham"
+      person_id: "48707"
+    - department: "music"
+      role: "Composer"
+      name: "Joseph Meyer"
+      person_id: "99436"
+    - department: "music"
+      role: "Lyricist"
+      name: "June Sillman"
+      person_id: "61504"
+    - department: "music"
+      role: "Lyricist"
+      name: "Edwin Gilbert"
+      person_id: "28487"
+    - department: "music"
+      role: "Lyricist"
+      name: "Bickley Reichner"
+      person_id: "11004"
+    - department: "music"
+      role: "Lyricist"
+      name: "Edward Heyman"
+      person_id: "27969"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "Orchestrator"
+      name: "David Raksin"
+      person_id: "22177"
     - department: "writing"
       role: "bookwriter"
       name: "Everett Marcy"
@@ -316,6 +352,18 @@ people:
       role: "Sketches"
       name: "Everett Marcy"
       person_id: "33068"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Mindret Lord"
+      person_id: "pbp-mindretlord"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Everett Marcy"
+      person_id: "33068"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Edwin Gilbert"
+      person_id: "28487"
     - department: "direction"
       role: "director (staging)"
       name: "Leonard Sillman"
@@ -332,6 +380,14 @@ people:
       role: "Choreography"
       name: "Ned McGurn"
       person_id: "84053"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Ned McGurn"
+      person_id: "84053"
+    - department: "direction"
+      role: "Director"
+      name: "Leonard Sillman"
+      person_id: "66451"
     - department: "design"
       role: "scenic designer"
       name: "Stewart Chaney"
@@ -342,6 +398,14 @@ people:
       person_id: "101745"
     - department: "design"
       role: "Costume Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Costume Designer"
       name: "Stewart Chaney"
       person_id: "101745"
   producers:
@@ -513,8 +577,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Alexander Fogarty, Irvin Graham, Joseph Meyer |
+| Lyricist | Bickley Reichner, Edward Heyman, Edwin Gilbert, June Sillman |
 | Musical Director | Ray Kavanaugh |
 | Orchestration | David Raksin, Hans Spialek |
+| Orchestrator | David Raksin, Hans Spialek |
 | composer | Joseph Meyer |
 | lyricist | June Sillman |
 | musical director | Ray Kavanaugh |
@@ -524,7 +591,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Ned McGurn |
 | Choreography | Ned McGurn |
+| Director | Leonard Sillman |
 | Staging | Leonard Sillman |
 | choreographer | Ned McGurn |
 | director (staging) | Leonard Sillman |
@@ -534,7 +603,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Stewart Chaney |
+| Costume Designer | Stewart Chaney |
 | Scenic Design | Stewart Chaney |
+| Scenic Designer | Stewart Chaney |
 | scenic designer | Stewart Chaney |
 
 ## Producing and Management
@@ -603,3 +674,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/new-faces-of-1936-12125): opening-night credits, orchestra and understudies.

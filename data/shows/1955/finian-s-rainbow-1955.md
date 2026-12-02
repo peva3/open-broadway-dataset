@@ -499,10 +499,38 @@ people:
       role: "Music Orchestrations"
       name: "Don Walker"
       person_id: "24133"
+    - department: "music"
+      role: "Lyricist"
+      name: "EY Harburg"
+      person_id: "26327"
+    - department: "music"
+      role: "Composer"
+      name: "Burton Lane"
+      person_id: "13578"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Conductor"
+      name: "Julius Rudel"
+      person_id: "61356"
     - department: "writing"
       role: "adaptation"
       name: "\"US\" Charlotte Moore"
       person_id: "17353"
+    - department: "writing"
+      role: "Book Writer"
+      name: "EY Harburg"
+      person_id: "26327"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Fred Saidy"
+      person_id: "36625"
     - department: "direction"
       role: "choreographer (original choreography)"
       name: "Michael Kidd"
@@ -527,6 +555,14 @@ people:
       role: "Based the original choreography"
       name: "Michael Kidd"
       person_id: "78848"
+    - department: "direction"
+      role: "Director"
+      name: "William Hammerstein"
+      person_id: "110796"
+    - department: "direction"
+      role: "Based the original choreography by"
+      name: "Michael Kidd"
+      person_id: "78848"
     - department: "design"
       role: "costume designer"
       name: "Alvin Colt"
@@ -541,6 +577,14 @@ people:
       person_id: "47356"
     - department: "design"
       role: "Costume Design"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Designer"
       name: "Alvin Colt"
       person_id: "4089"
   producers:
@@ -754,8 +798,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Burton Lane |
+| Conductor | Julius Rudel |
+| Lyricist | EY Harburg |
 | Music Orchestrations | Don Walker, Robert Russell Bennett |
 | Musical Director | Frederick Dvonch |
+| Orchestrator | Don Walker, Robert Russell Bennett |
 | conductor | Julius Rudel |
 | musical director | Frederick Dvonch |
 | orchestrator | Don Walker |
@@ -765,7 +813,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Based the original choreography | Michael Kidd |
+| Based the original choreography by | Michael Kidd |
 | Choreographer | Onna White |
+| Director | William Hammerstein |
 | Staging | William Hammerstein |
 | choreographer | Onna White |
 | choreographer (original choreography) | Michael Kidd |
@@ -776,7 +826,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Alvin Colt |
+| Costume Designer | Alvin Colt |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 | costume designer | Alvin Colt |
 | scenic designer | Howard Bay |
 
@@ -857,4 +909,5 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Finian's Rainbow](https://en.wikipedia.org/wiki/Finian%27s_Rainbow) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/finians-rainbow-city-center-vault-0000013634): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/finians-rainbow-13511): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -155,6 +155,10 @@ people:
       role: "Staging"
       name: "Arthur Sircom"
       person_id: "7309"
+    - department: "direction"
+      role: "Director"
+      name: "Arthur Sircom"
+      person_id: "7309"
   producers:
     - role: "producer"
       name: "Ltd. Snarks"
@@ -162,6 +166,9 @@ people:
     - role: "Producer"
       name: "The Snarks"
       person_id: "103919"
+    - role: "Producer"
+      name: "Snarks, Ltd."
+      person_id: "ibdbp-snarksltd"
   crew: []
   orchestra: []
   replacements: []
@@ -286,6 +293,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arthur Sircom |
 | Staging | Arthur Sircom |
 | director (staging) | Arthur Sircom |
 
@@ -297,7 +305,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | The Snarks |
+| Producer | Snarks, Ltd., The Snarks |
 | producer | Ltd. Snarks |
 
 ## Stage Crew
@@ -345,3 +353,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-new-york-idea-11745): opening-night credits, orchestra and understudies.

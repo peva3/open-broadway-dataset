@@ -119,6 +119,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "James Tyrone, Jr."
+      performer: "Lon Clark"
+      person_id: "68461"
+      covers: null
+      start: null
+      end: null
+    - character: "Edmund Tyrone"
+      performer: "Richard Rust"
+      person_id: "pbp-richardrust"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -134,6 +146,10 @@ people:
       role: "Director"
       name: "José Quintero"
       person_id: "60421"
+    - department: "direction"
+      role: "Managing Director for the Helen Hayes Theatre"
+      name: "Louis A Lotito"
+      person_id: "68977"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -156,6 +172,18 @@ people:
       person_id: "pbp-motley"
     - department: "design"
       role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Tharon Musser"
       person_id: "103653"
   producers:
@@ -510,8 +538,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Cathleen; Mary Cavan Tyrone | Ruth Nelson | Understudy/Swing |
+| Edmund Tyrone | Richard Rust | Understudy/Swing |
 | Edmund Tyrone; James Tyrone, Jr. | Albert Morgenstern | Understudy/Swing |
 | James Tyrone | Ford Rainey | Understudy/Swing |
+| James Tyrone, Jr. | Lon Clark | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -533,14 +563,18 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Director | José Quintero |
+| Managing Director for the Helen Hayes Theatre | Louis A Lotito |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
 | Costume Design | Motley |
+| Costume Designer | Motley |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | David Hays |
+| Scenic Designer | David Hays |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Tharon Musser |
 | scenic designer | David Hays |
@@ -633,5 +667,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Long Day's Journey into Night](https://en.wikipedia.org/wiki/Long_Day%27s_Journey_into_Night) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/long-days-journey-into-night-helen-hayes-theatre-vault-0000004510): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/long-days-journey-into-night-2579): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

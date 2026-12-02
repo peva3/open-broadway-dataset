@@ -135,6 +135,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Bob"
+      performer: "Robert Noe"
+      person_id: "ibdbp-robertnoe"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -169,6 +176,14 @@ people:
       person_id: "111243"
     - department: "design"
       role: "Costume Design"
+      name: "Janice Walker"
+      person_id: "53007"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William Noel Saulter"
+      person_id: "111243"
+    - department: "design"
+      role: "Costume Designer"
       name: "Janice Walker"
       person_id: "53007"
   producers:
@@ -266,6 +281,7 @@ No pre-Broadway engagement recorded.
 | (Mama) Gilbert | Suzanne Jackson |
 | Barney | Grey Stafford |
 | Bob | Robert Noeltner |
+| Bob | Robert Noe |
 | Dwight Waring | Valentine |
 | Dwight Waring | Wm. Valentine |
 | Ferris Delmar | Robert Carleton |
@@ -309,7 +325,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Janice Walker |
+| Costume Designer | Janice Walker |
 | Scenic Design | William Noel Saulter |
+| Scenic Designer | William Noel Saulter |
 | costume designer | Janice Walker |
 | scenic designer | William Noel Saulter |
 
@@ -366,3 +384,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/make-yourself-at-home-ethel-barrymore-theatre-vault-0000004408): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/make-yourself-at-home-1723): opening-night credits, orchestra and understudies.

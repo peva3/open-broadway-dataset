@@ -954,6 +954,36 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Mr. Coates"
+      performer: "Bob Horen"
+      person_id: "12032"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Jefferson"
+      performer: "Ruby Greene Aspinall"
+      person_id: "96727"
+      covers: null
+      start: null
+      end: null
+    - character: "Cap'n Dan"
+      performer: "Ned Beatty"
+      person_id: "84030"
+      covers: null
+      start: null
+      end: null
+    - character: "An African Student"
+      performer: "John Byrd"
+      person_id: "57009"
+      covers: null
+      start: null
+      end: null
+    - character: "Sir William Griswold, Ragosy"
+      performer: "Ted Tiller"
+      person_id: "103296"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -967,6 +997,10 @@ people:
       person_id: "54963"
     - department: "music"
       role: "Choral Supervision and Arrangements"
+      name: "Howard A Roberts"
+      person_id: "47344"
+    - department: "music"
+      role: "Choral Supervision and Arrangements by"
       name: "Howard A Roberts"
       person_id: "47344"
     - department: "writing"
@@ -1015,6 +1049,22 @@ people:
       person_id: "57561"
     - department: "design"
       role: "Hair Design"
+      name: "Dorman Allison"
+      person_id: "24782"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David Toser"
+      person_id: "22355"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Gleason"
+      person_id: "57561"
+    - department: "design"
+      role: "Hair Designer"
       name: "Dorman Allison"
       person_id: "24782"
   producers:
@@ -1485,9 +1535,11 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | A Distinguished Negro | Thomas Anderson | Understudy/Swing |
+| An African Student | John Byrd | Understudy/Swing |
 | Barker | Dave Brown | Understudy/Swing |
 | Blackface; Goldie; Trainer | George Harris II | Understudy/Swing |
 | Brady; Klossowski | Sean J Walsh | Understudy/Swing |
+| Cap'n Dan | Ned Beatty | Understudy/Swing |
 | Clara | Glory Van Scott | Understudy/Swing |
 | Cuban Boy | Donald Girard | Understudy/Swing |
 | Deacon | Philip Lindsay | Understudy/Swing |
@@ -1496,14 +1548,17 @@ Roles are alphabetical; the source does not preserve billing order.
 | Government Agent | Tom Ellis | Understudy/Swing |
 | Jack Jefferson | J A Preston | Understudy/Swing |
 | Mr. Cameron (D.A.) | Burke Byrnes | Understudy/Swing |
+| Mr. Coates | Bob Horen | Understudy/Swing |
 | Mr. Coates | Robert Horen | Understudy/Swing |
 | Mr. Dixon | Michael Prince | Understudy/Swing |
 | Mrs. Bachman; Mrs. Kimball | Christine Thomas | Understudy/Swing |
+| Mrs. Jefferson | Ruby Greene Aspinall | Understudy/Swing |
 | Paco | Luis Espinosa | Understudy/Swing |
 | Pastor | Garwood Perkins | Understudy/Swing |
 | Pop Weaver; Promoter | Lance Cunard | Understudy/Swing |
 | Rudy | Richard Pittman | Understudy/Swing |
 | Scipio | David Connell | Understudy/Swing |
+| Sir William Griswold, Ragosy | Ted Tiller | Understudy/Swing |
 | Smitty | Ed Lauter | Understudy/Swing |
 | Tick | Jerry Laws | Understudy/Swing |
 
@@ -1531,6 +1586,7 @@ No guest appearances recorded.
 | --- | --- |
 | Choral Leader | Jerry Laws |
 | Choral Supervision and Arrangements | Howard A Roberts |
+| Choral Supervision and Arrangements by | Howard A Roberts |
 | music arranger | Charles Gross |
 
 ## Direction and Choreography
@@ -1545,9 +1601,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | David Toser |
+| Costume Designer | David Toser |
 | Hair Design | Dorman Allison |
+| Hair Designer | Dorman Allison |
 | Lighting Design | John Gleason |
+| Lighting Designer | John Gleason |
 | Scenic Design | Robin Wagner |
+| Scenic Designer | Robin Wagner |
 | costume designer | David Toser |
 | hair designer | Dorman Allison |
 | lighting designer | John Gleason |
@@ -1639,5 +1699,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Great White Hope](https://en.wikipedia.org/wiki/The_Great_White_Hope) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-great-white-hope-alvin-theatre-vault-0000000886): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-great-white-hope-3417): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

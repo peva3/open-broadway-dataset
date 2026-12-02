@@ -173,6 +173,10 @@ people:
       role: "Staging"
       name: "Clyde North"
       person_id: "19220"
+    - department: "direction"
+      role: "Director"
+      name: "Clyde North"
+      person_id: "19220"
     - department: "design"
       role: "scenic designer"
       name: "Cirker  Robbins"
@@ -181,6 +185,10 @@ people:
       role: "Scenic Design"
       name: "Cirker &amp; Robbins"
       person_id: "pbp-cirkeramprobbins"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Cirker  Robbins"
+      person_id: "18277"
   producers:
     - role: "producer"
       name: "Juliana Morgan"
@@ -314,6 +322,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Clyde North |
 | Staging | Clyde North |
 | director (staging) | Clyde North |
 
@@ -322,6 +331,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Cirker &amp; Robbins |
+| Scenic Designer | Cirker  Robbins |
 | scenic designer | Cirker  Robbins |
 
 ## Producing and Management
@@ -376,3 +386,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/all-editions-9747): opening-night credits, orchestra and understudies.

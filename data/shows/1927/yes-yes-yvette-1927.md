@@ -141,10 +141,34 @@ people:
       role: "Musical Director"
       name: "Ben M Jerome"
       person_id: "9250"
+    - department: "music"
+      role: "Composer"
+      name: "Philip Charig"
+      person_id: "89687"
+    - department: "music"
+      role: "Composer"
+      name: "Ben Jerome"
+      person_id: "9223"
+    - department: "music"
+      role: "Lyricist"
+      name: "Irving Caesar"
+      person_id: "48728"
+    - department: "music"
+      role: "Musical Director"
+      name: "Ben Jerome"
+      person_id: "9223"
     - department: "writing"
       role: "Source Material (from a story)"
       name: "Frederic S. Isham"
       person_id: "pbp-fredericsisham"
+    - department: "writing"
+      role: "Book Writer"
+      name: "James Montgomery"
+      person_id: "51930"
+    - department: "writing"
+      role: "Book Writer"
+      name: "William Carey Duncan"
+      person_id: "110361"
     - department: "direction"
       role: "director (staging)"
       name: "H H Frazee"
@@ -161,6 +185,10 @@ people:
       role: "Choreographer"
       name: "Sammy Lee"
       person_id: "98282"
+    - department: "direction"
+      role: "Director"
+      name: "H H Frazee"
+      person_id: "42604"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -175,6 +203,14 @@ people:
       person_id: "86450"
     - department: "design"
       role: "Costume Design"
+      name: "Milgrims"
+      person_id: "pbp-milgrims"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "P Dodd Ackerman"
+      person_id: "86450"
+    - department: "design"
+      role: "Costume Designer"
       name: "Milgrims"
       person_id: "pbp-milgrims"
   producers:
@@ -306,7 +342,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Musical Director | Ben M Jerome |
+| Composer | Ben Jerome, Philip Charig |
+| Lyricist | Irving Caesar |
+| Musical Director | Ben Jerome, Ben M Jerome |
 | composer | Philip Charig |
 | lyricist | Irving Caesar |
 | musical director | Ben Jerome |
@@ -316,6 +354,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Sammy Lee |
+| Director | H H Frazee |
 | Staging | H H Frazee |
 | choreographer | Sammy Lee |
 | director (staging) | H H Frazee |
@@ -325,7 +364,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Milgrims |
+| Costume Designer | Milgrims |
 | Scenic Design | P Dodd Ackerman |
+| Scenic Designer | P Dodd Ackerman |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | P Dodd Ackerman |
 
@@ -385,3 +426,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Yes, Yes, Yvette](https://en.wikipedia.org/wiki/Yes%2C_Yes%2C_Yvette) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/yes-yes-yvette-10460): opening-night credits, orchestra and understudies.

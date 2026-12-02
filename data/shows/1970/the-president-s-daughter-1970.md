@@ -127,8 +127,20 @@ people:
       role: "Musical Director"
       name: "Murray Rumshinsky"
       person_id: "83060"
+    - department: "music"
+      role: "Composer"
+      name: "Murray Rumshinsky"
+      person_id: "83060"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jacob Jacobs"
+      person_id: "50878"
     - department: "writing"
       role: "bookwriter"
+      name: "H Kalmanov"
+      person_id: "42635"
+    - department: "writing"
+      role: "Book Writer"
       name: "H Kalmanov"
       person_id: "42635"
     - department: "direction"
@@ -149,6 +161,10 @@ people:
       person_id: "45940"
     - department: "design"
       role: "Scenic Design"
+      name: "Barry Arnold"
+      person_id: "8507"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Barry Arnold"
       person_id: "8507"
   producers:
@@ -180,6 +196,9 @@ people:
     - role: "Press Representative"
       name: "William Mercur"
       person_id: "111172"
+    - role: "Press Representative"
+      name: "Joseph R Burstin"
+      person_id: "59935"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -293,6 +312,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Murray Rumshinsky |
+| Lyricist | Jacob Jacobs |
 | Musical Director | Murray Rumshinsky |
 | composer | Murray Rumshinsky |
 | lyricist | Jacob Jacobs |
@@ -312,6 +333,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Barry Arnold |
+| Scenic Designer | Barry Arnold |
 
 ## Producing and Management
 
@@ -325,7 +347,7 @@ No guest appearances recorded.
 | --- | --- |
 | Company Manager | Rose Goldstein |
 | General Manager | Joseph R Burstin |
-| Press Representative | William Mercur |
+| Press Representative | Joseph R Burstin, William Mercur |
 | Stage Manager | Mordecai Yachson |
 | company manager | Rose Goldstein |
 | general manager | Joseph R Burstin |
@@ -376,3 +398,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-presidents-daughter-3094): opening-night credits, orchestra and understudies.

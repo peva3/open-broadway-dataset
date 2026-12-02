@@ -158,6 +158,10 @@ people:
       role: "Musical Director"
       name: "James Sample"
       person_id: "52124"
+    - department: "music"
+      role: "Composer"
+      name: "Friedrich Von Flotow"
+      person_id: "37183"
     - department: "writing"
       role: "librettist"
       name: "Friedrich Von Flotow"
@@ -174,12 +178,24 @@ people:
       role: "Adaptation for American Stage"
       name: "Ann Ronell"
       person_id: "5400"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Friedrich Von Flotow"
+      person_id: "37183"
+    - department: "writing"
+      role: "Libretto by"
+      name: "Friedrich Von Flotow"
+      person_id: "37183"
     - department: "direction"
       role: "director (staging)"
       name: "Hans Wolmut"
       person_id: "43134"
     - department: "direction"
       role: "Staging"
+      name: "Hans Wolmut"
+      person_id: "43134"
+    - department: "direction"
+      role: "Director"
       name: "Hans Wolmut"
       person_id: "43134"
   producers:
@@ -310,6 +326,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Friedrich Von Flotow |
 | Musical Director | James Sample, Laszlo Halasz |
 | musical director | James Sample |
 
@@ -317,6 +334,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Hans Wolmut |
 | Staging | Hans Wolmut |
 | director (staging) | Hans Wolmut |
 
@@ -379,3 +397,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/martha-470649): opening-night credits, orchestra and understudies.

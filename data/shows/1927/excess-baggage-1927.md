@@ -289,9 +289,17 @@ people:
       name: "Maison Simone"
       person_id: "71716"
     - department: "design"
+      role: "Scenic Designer"
+      name: "P Dodd Ackerman"
+      person_id: "86450"
+    - department: "design"
       role: "Costume Designer"
       name: "Jenkins"
       person_id: "82315"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Maison Simone"
+      person_id: "71716"
     - department: "design"
       role: "Costume Designer"
       name: "Mahieu"
@@ -303,6 +311,9 @@ people:
     - role: "Producer"
       name: "Barbour, Crimmins &amp; Bryant"
       person_id: "pbp-barbourcrimminsampbryant"
+    - role: "Producer"
+      name: "Barbour, Crimmins & Bryant"
+      person_id: "ibdbp-barbourcrimminsbryant"
   crew: []
   orchestra: []
   replacements: []
@@ -456,8 +467,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jenkins, Mahieu, Maison Simone |
-| Costume Designer | Jenkins, Mahieu |
+| Costume Designer | Jenkins, Mahieu, Maison Simone |
 | Scenic Design | P Dodd Ackerman |
+| Scenic Designer | P Dodd Ackerman |
 | costume designer | Maison Simone |
 | scenic designer | P Dodd Ackerman |
 
@@ -465,7 +477,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Barbour, Crimmins &amp; Bryant |
+| Producer | Barbour, Crimmins & Bryant, Barbour, Crimmins &amp; Bryant |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -518,3 +530,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/excess-baggage-10534): opening-night credits, orchestra and understudies.

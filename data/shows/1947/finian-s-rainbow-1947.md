@@ -689,6 +689,60 @@ people:
       covers: null
       start: null
       end: null
+    - character: "1st Geologist"
+      performer: "George Charles"
+      person_id: "38511"
+      covers: null
+      start: null
+      end: null
+    - character: "Og, 1st Geologist"
+      performer: "Charles J. Davis"
+      person_id: "pbp-charlesjdavis"
+      covers: null
+      start: null
+      end: null
+    - character: "Honey Lou, Henry"
+      performer: "James Grimes"
+      person_id: "pbp-jamesgrimes"
+      covers: null
+      start: null
+      end: null
+    - character: "5th Sharecropper"
+      performer: "Sheila Guyse"
+      person_id: "99632"
+      covers: null
+      start: null
+      end: null
+    - character: "Sharon McLonergan"
+      performer: "Kitty Kallen"
+      person_id: "ibdbp-kittykallen"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Robust"
+      performer: "Brayton Lewis"
+      person_id: "12693"
+      covers: null
+      start: null
+      end: null
+    - character: "3rd Sharecropper"
+      performer: "Bertha Powell"
+      person_id: "10025"
+      covers: null
+      start: null
+      end: null
+    - character: "1st Sharecropper, 2nd Sharecropper, Mr. Shears, 1st Deputy"
+      performer: "Thomas Reider"
+      person_id: "104725"
+      covers: null
+      start: null
+      end: null
+    - character: "Og"
+      performer: "Philip Truex"
+      person_id: "89864"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -744,10 +798,38 @@ people:
       role: "Assistant Vocal Arrangements"
       name: "Ray Charles"
       person_id: "91480"
+    - department: "music"
+      role: "Composer"
+      name: "Burton Lane"
+      person_id: "13578"
+    - department: "music"
+      role: "Lyricist"
+      name: "EY Harburg"
+      person_id: "26327"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Lyn Murray"
+      person_id: "70363"
     - department: "writing"
       role: "adaptation"
       name: "\"US\" Charlotte Moore"
       person_id: "17353"
+    - department: "writing"
+      role: "Book Writer"
+      name: "EY Harburg"
+      person_id: "26327"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Fred Saidy"
+      person_id: "36625"
     - department: "direction"
       role: "director"
       name: "Bretaigne Windust"
@@ -768,6 +850,10 @@ people:
       role: "Choreographer"
       name: "Michael Kidd"
       person_id: "78848"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Rosette Plesser"
+      person_id: "96325"
     - department: "design"
       role: "costume designer"
       name: "Eleanore Goldsmith"
@@ -784,6 +870,18 @@ people:
       role: "Costume Design"
       name: "Eleanore Goldsmith"
       person_id: "29222"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Eleanor Goldsmith"
+      person_id: "29056"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer"
       name: "Lee Sabinson"
@@ -849,6 +947,15 @@ people:
     - role: "Press Assistant"
       name: "Harvey B Sabinson"
       person_id: "44551"
+    - role: "Production Stage Manager"
+      name: "James Gelb"
+      person_id: "51555"
+    - role: "Press Representative"
+      name: "Theodore Goldsmith"
+      person_id: "104138"
+    - role: "Press Assistant"
+      name: "Harvey Sabinson"
+      person_id: "ibdbp-harveysabinson"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1358,9 +1465,18 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | 1st Deputy; 1st Sharecropper; 2nd Sharecropper; Mr. Shears | Charles Dayton | Understudy/Swing |
+| 1st Geologist | George Charles | Understudy/Swing |
 | 1st Passion Pilgrim Gospeleer; 3rd Passion Pilgrim Gospeleer; John | Coyal McMahan | Understudy/Swing |
+| 1st Sharecropper, 2nd Sharecropper, Mr. Shears, 1st Deputy | Thomas Reider | Understudy/Swing |
 | 2nd Geologist; Howard | Theodore Hines | Understudy/Swing |
+| 3rd Sharecropper | Bertha Powell | Understudy/Swing |
+| 5th Sharecropper | Sheila Guyse | Understudy/Swing |
 | Buzz Collins; Senator Billboard Rawkins | Arthur Tell | Understudy/Swing |
+| Honey Lou, Henry | James Grimes | Understudy/Swing |
+| Mr. Robust | Brayton Lewis | Understudy/Swing |
+| Og | Philip Truex | Understudy/Swing |
+| Og, 1st Geologist | Charles J. Davis | Understudy/Swing |
+| Sharon McLonergan | Kitty Kallen | Understudy/Swing |
 | Sheriff | Royal Dano | Understudy/Swing |
 | Susan Mahoney | Eleanore Gregory | Understudy/Swing |
 | Woody Mahoney | Larry Stewart | Understudy/Swing |
@@ -1418,10 +1534,14 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Vocal Arrangements | Ray Charles |
 | Associate Conductor | Joseph Benavente |
+| Composer | Burton Lane |
 | Conductor | Max Meth, Milton Rosenstock |
+| Lyricist | EY Harburg |
 | Musical Director | Milton Rosenstock |
 | Orchestrations | Don Walker, Robert Russell Bennett |
+| Orchestrator | Don Walker, Robert Russell Bennett |
 | Vocal Arrangements | Lyn Murray |
+| Vocal arrangements by | Lyn Murray |
 | associate conductor | Joseph Benavente |
 | conductor | Milton Rosenstock |
 | dance music arranger | Trude Rittman |
@@ -1432,6 +1552,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Rosette Plesser |
 | Choreographer | Michael Kidd |
 | Director | Bretaigne Windust |
 | assistant to the director | Rosette Plesser |
@@ -1443,8 +1564,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Eleanore Goldsmith |
+| Costume Designer | Eleanor Goldsmith |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | Eleanore Goldsmith |
 
 ## Producing and Management
@@ -1463,9 +1587,9 @@ No guest appearances recorded.
 | Company Manager | Michael Goldreyer |
 | General Manager | Charles Harris |
 | General Press Representative | Samuel J Friedman |
-| Press Assistant | Harvey B Sabinson |
-| Press Representative | Ted Goldsmith |
-| Production Stage Manager | James S Gelb |
+| Press Assistant | Harvey B Sabinson, Harvey Sabinson |
+| Press Representative | Ted Goldsmith, Theodore Goldsmith |
+| Production Stage Manager | James Gelb, James S Gelb |
 | Stage Manager | James Russo |
 | assistant general manager | Joseph Harris |
 | assistant stage manager | George Charles |
@@ -1556,6 +1680,7 @@ The sharecroppers begin unpacking extravagant gifts to themselves from their new
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Finian's Rainbow](https://en.wikipedia.org/wiki/Finian%27s_Rainbow) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/finians-rainbow-46th-street-theatre-vault-0000013170): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/finians-rainbow-1507): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

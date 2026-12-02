@@ -120,6 +120,10 @@ people:
       role: "Incidental Music"
       name: "Herbert Menges"
       person_id: "46674"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Herbert Menges"
+      person_id: "46674"
     - department: "writing"
       role: "playwright"
       name: "Christopher Fry"
@@ -146,6 +150,10 @@ people:
       person_id: "95381"
     - department: "design"
       role: "Costume Design"
+      name: "Mildred Trebor"
+      person_id: "79910"
+    - department: "design"
+      role: "Costume Designer"
       name: "Mildred Trebor"
       person_id: "79910"
   producers:
@@ -201,6 +209,9 @@ people:
     - role: "Press Associate"
       name: "Madelin Blitzstein"
       person_id: "71285"
+    - role: "Assistant Stage Manager"
+      name: "Haim Winant"
+      person_id: "42852"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -392,6 +403,7 @@ No guest appearances recorded.
 | --- | --- |
 | Conductor | Gene Marki |
 | Incidental Music | Herbert Menges |
+| Incidental music by | Herbert Menges |
 | composer (incidental music) | Herbert Menges |
 | conductor | Gene Marki |
 
@@ -407,6 +419,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Mildred Trebor |
+| Costume Designer | Mildred Trebor |
 | costume designer | Mildred Trebor |
 | production designer | Roger Furse |
 
@@ -422,6 +435,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Haim Winant |
 | Business Manager | Edward Choate |
 | Casting | Bettina Cerf |
 | Press Associate | Madelin Blitzstein |
@@ -501,5 +515,6 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Venus Observed](https://en.wikipedia.org/wiki/Venus_Observed) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/venus-observed-2177): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

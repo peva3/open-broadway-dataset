@@ -606,10 +606,26 @@ people:
       role: "Musical Director"
       name: "Milton Rosenstock"
       person_id: "80129"
+    - department: "music"
+      role: "Composer"
+      name: "Irving Berlin"
+      person_id: "48723"
+    - department: "music"
+      role: "Lyricist"
+      name: "Irving Berlin"
+      person_id: "48723"
     - department: "writing"
       role: "bookwriter"
       name: "Jack Mendelsohn"
       person_id: "90511"
+    - department: "writing"
+      role: "Book Writer"
+      name: "James McColl"
+      person_id: "51885"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Irving Berlin"
+      person_id: "48723"
     - department: "direction"
       role: "Director"
       name: "Ezra Stone"
@@ -622,6 +638,18 @@ people:
       role: "Choreographer"
       name: "Robert Sidney"
       person_id: "99439"
+    - department: "direction"
+      role: "Director"
+      name: "Sgt. Ezra Stone"
+      person_id: "ibdbp-sgtezrastone"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Cpl. Nelson Barclift"
+      person_id: "ibdbp-cplnelsonbarclift"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Sgt. Robert Sidney"
+      person_id: "ibdbp-sgtrobertsidney"
     - department: "design"
       role: "scenic designer"
       name: "John Koenig"
@@ -634,6 +662,14 @@ people:
       role: "Costume Design"
       name: "John Koenig"
       person_id: "90520"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Pvt. John Koenig"
+      person_id: "ibdbp-pvtjohnkoenig"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Pvt. John Koenig"
+      person_id: "ibdbp-pvtjohnkoenig"
   producers:
     - role: "Producer"
       name: "Uncle Sam"
@@ -831,6 +867,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Irving Berlin |
+| Lyricist | Irving Berlin |
 | Musical Director | Milton Rosenstock |
 | composer | Irving Berlin |
 | musical director | Milton Rosenstock |
@@ -839,15 +877,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Choreographer | Nelson Barclift, Robert Sidney |
-| Director | Ezra Stone |
+| Choreographer | Cpl. Nelson Barclift, Nelson Barclift, Robert Sidney, Sgt. Robert Sidney |
+| Director | Ezra Stone, Sgt. Ezra Stone |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
 | Costume Design | John Koenig |
+| Costume Designer | Pvt. John Koenig |
 | Scenic Design | John Koenig |
+| Scenic Designer | Pvt. John Koenig |
 | scenic designer | John Koenig |
 
 ## Producing and Management
@@ -913,3 +953,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [This Is the Army](https://en.wikipedia.org/wiki/This_Is_the_Army) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/this-is-the-army-1208): opening-night credits, orchestra and understudies.

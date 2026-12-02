@@ -278,6 +278,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Barry, T.M.P.M.I.T.W., Bruce"
+      performer: "Andrew C Call"
+      person_id: "4665"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -333,6 +339,26 @@ people:
       role: "Vocal Arrangements"
       name: "Stephen Oremus"
       person_id: "101358"
+    - department: "music"
+      role: "Composer"
+      name: "Tom Kitt"
+      person_id: "105470"
+    - department: "music"
+      role: "Lyricist"
+      name: "Amanda Green"
+      person_id: "4179"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Tom Kitt"
+      person_id: "105470"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Alex Lacamoire"
+      person_id: "2509"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Stephen Oremus"
+      person_id: "101358"
     - department: "writing"
       role: "bookwriter"
       name: "David Lindsay Abaire"
@@ -345,6 +371,10 @@ people:
       role: "source material (based on motion picture)"
       name: "Touchstone Pictures"
       person_id: "106030"
+    - department: "writing"
+      role: "Book Writer"
+      name: "David Lindsay Abaire"
+      person_id: "21994"
     - department: "direction"
       role: "choreographer"
       name: "Christopher Gattelli"
@@ -509,6 +539,78 @@ people:
       role: "Assistant Wig Designer"
       name: "Leah J Loukas"
       person_id: "65498"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Anna Louizos"
+      person_id: "5609"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theresa Squire"
+      person_id: "104267"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Designer"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Donyale Werle"
+      person_id: "24510"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Todd Potter"
+      person_id: "105247"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Heather Dunbar"
+      person_id: "44852"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "John Demous"
+      person_id: "57259"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Sten Severson"
+      person_id: "101103"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Eric Lewis Beauzay"
+      person_id: "pbp-ericlewisbeauzay"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Court Watson"
+      person_id: "19887"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Amanda Bujak"
+      person_id: "4169"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Amelia Dombrowski"
+      person_id: "4252"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Chris Rumery"
+      person_id: "pbp-chrisrumery"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Lisa Zinni"
+      person_id: "68067"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Anthony Pearson"
+      person_id: "6235"
+    - department: "design"
+      role: "Assistant Wig Design"
+      name: "Leah Loukas"
+      person_id: "65503"
   producers:
     - role: "producer"
       name: "JAM Theatricals"
@@ -601,6 +703,21 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Stage Manager"
+      name: "Thomas Gates"
+      person_id: "104480"
+    - role: "Assistant Stage Manager"
+      name: "Timothy Semon"
+      person_id: "105099"
+    - role: "Press Representative"
+      name: "Sam+Rudy+Media+Relations"
+      person_id: "98185"
+    - role: "Marketing"
+      name: "Scott A Moore"
+      person_id: "98924"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "violin"
       performer: "Antoine Silverman"
@@ -835,6 +952,7 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Barry, T.M.P.M.I.T.W., Bruce | Andrew C Call | Understudy/Swing |
 | Barry; Rob | Matt Caplan | Understudy/Swing |
 | Bruce; Barry; T.M.P.M.I.T.W. | Andrew Call | Understudy/Swing |
 | Charlie; Jackie; Laura; Liz; Marie LaSalle | Caren Lyn Manuel | Understudy/Swing |
@@ -861,11 +979,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Matt Gallagher |
+| Composer | Tom Kitt |
 | Conductor | Adam Ben David |
+| Lyricist | Amanda Green |
 | Musical Director | Adam Ben David |
 | Musical Supervisor | Alex Lacamoire |
 | Orchestrations | Alex Lacamoire, Tom Kitt |
+| Orchestrator | Alex Lacamoire, Tom Kitt |
 | Vocal Arrangements | Stephen Oremus |
+| Vocal arrangements by | Stephen Oremus |
 | associate conductor | Matt Gallagher |
 | composer | Tom Kitt |
 | conductor | Adam Ben David |
@@ -891,19 +1013,32 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Amanda Bujak, Amelia Dombrowski, Chris Rumery, Lisa Zinni |
 | Assistant Costume Designer | Amanda Bujak, Amelia Dombrowski, Chris Rumery, Lisa Zinni |
+| Assistant Lighting Design | Anthony Pearson |
 | Assistant Lighting Designer | Anthony Pearson |
+| Assistant Scenic Design | Court Watson, Eric Lewis Beauzay |
 | Assistant Scenic Designer | Court Watson, Eric Lewis Beauzay |
+| Assistant Sound Design | Sten Severson |
 | Assistant Sound Designer | Sten Severson |
+| Assistant Wig Design | Leah Loukas |
 | Assistant Wig Designer | Leah J Loukas |
+| Associate Costume Design | Heather Dunbar |
 | Associate Costume Designer | Heather Dunbar |
+| Associate Lighting Design | John Demous |
 | Associate Lighting Designer | John Demous |
+| Associate Scenic Design | Donyale Werle, Todd Potter |
 | Associate Scenic Designer | Donyale Werle, Todd Potter |
 | Costume Design | Theresa Squire |
+| Costume Designer | Theresa Squire |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Scenic Design | Anna Louizos |
+| Scenic Designer | Anna Louizos |
 | Sound Design | ACME Sound Partners |
+| Sound Designer | ACME Sound Partners |
 | Wig Design | Charles G LaPointe |
+| Wig Designer | Charles G LaPointe |
 | assistant costume designer | Lisa Zinni |
 | assistant lighting designer | Anthony Pearson |
 | assistant scenic designer | Court Watson |
@@ -932,15 +1067,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Stage Manager | Timothy R Semon |
+| Advertising | SPOTCo, Inc., SpotCo |
+| Assistant Stage Manager | Timothy R Semon, Timothy Semon |
 | Associate General Manager | R Erin Craig |
 | Casting | Telsey + Company |
 | Company Manager | Brig Berney |
 | General Manager | John S Corker |
 | General Press Representative | Dale R. Heller, Robert Lasko, Sam+Rudy+Media+Relations |
+| Marketing | Scott A Moore |
+| Press Representative | Sam+Rudy+Media+Relations |
 | Production Stage Manager | Steven Beckler |
-| Stage Manager | Thomas J Gates |
+| Stage Manager | Thomas Gates, Thomas J Gates |
 | advertising | Inc. Spotco |
 | assistant stage manager | Timothy Semon |
 | associate general manager | R Erin Craig |
@@ -1045,5 +1182,6 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [High Fidelity (musical)](https://en.wikipedia.org/wiki/High_Fidelity_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/high-fidelity-446878): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

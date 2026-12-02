@@ -122,8 +122,15 @@ people:
       role: "playwright"
       name: "Stephen Sanford"
       person_id: "101395"
+    - department: "writing"
+      role: "Writer"
+      name: "Stephen Sanford"
+      person_id: "101395"
   producers:
     - role: "producer"
+      name: "Paul Gilmore"
+      person_id: "87641"
+    - role: "Producer"
       name: "Paul Gilmore"
       person_id: "87641"
   crew: []
@@ -256,6 +263,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Paul Gilmore |
 | producer | Paul Gilmore |
 
 ## Stage Crew
@@ -304,3 +312,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/man-crazy-11607): opening-night credits, orchestra and understudies.

@@ -252,6 +252,10 @@ people:
       role: "Choreographer"
       name: "Ned McGurn"
       person_id: "84053"
+    - department: "direction"
+      role: "Director"
+      name: "Frank Merlin"
+      person_id: "35770"
     - department: "design"
       role: "costume designer"
       name: "Alfred Stern"
@@ -266,6 +270,14 @@ people:
       person_id: "61923"
     - department: "design"
       role: "Costume Design"
+      name: "Alfred Stern"
+      person_id: "3059"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Karl O Amend"
+      person_id: "61923"
+    - department: "design"
+      role: "Costume Designer"
       name: "Alfred Stern"
       person_id: "3059"
   producers:
@@ -414,6 +426,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Ned McGurn |
+| Director | Frank Merlin |
 | Staging | Frank Merlin |
 | choreographer | Ned McGurn |
 | director (staging) | Frank Merlin |
@@ -423,7 +436,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Alfred Stern |
+| Costume Designer | Alfred Stern |
 | Scenic Design | Karl O Amend |
+| Scenic Designer | Karl O Amend |
 | costume designer | Alfred Stern |
 | scenic designer | Karl O Amend |
 
@@ -481,3 +496,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/i-must-love-someone-12426): opening-night credits, orchestra and understudies.

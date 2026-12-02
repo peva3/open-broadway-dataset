@@ -127,12 +127,20 @@ people:
       role: "Staging"
       name: "Jules Pfeiffer"
       person_id: "60883"
+    - department: "direction"
+      role: "Director"
+      name: "Jules Pfeiffer"
+      person_id: "60883"
     - department: "design"
       role: "scenic designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - department: "design"
       role: "Scenic Design"
+      name: "Johanson"
+      person_id: "pbp-johanson"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Johanson"
       person_id: "pbp-johanson"
   producers:
@@ -262,6 +270,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jules Pfeiffer |
 | Staging | Jules Pfeiffer |
 | director (staging) | Jules Pfeiffer |
 
@@ -270,6 +279,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Johanson |
+| Scenic Designer | Johanson |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
@@ -323,3 +333,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/maid-in-the-ozarks-1450): opening-night credits, orchestra and understudies.

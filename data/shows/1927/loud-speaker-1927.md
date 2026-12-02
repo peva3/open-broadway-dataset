@@ -150,6 +150,10 @@ people:
       role: "playwright"
       name: "John Howard Lawson"
       person_id: "57756"
+    - department: "writing"
+      role: "Writer"
+      name: "John Howard Lawson"
+      person_id: "57756"
     - department: "direction"
       role: "director (staging)"
       name: "Harry Wagstaff Gribble"
@@ -160,6 +164,9 @@ people:
       person_id: "44489"
   producers:
     - role: "producer"
+      name: "New Playwrights Theatre"
+      person_id: "84485"
+    - role: "Producer"
       name: "New Playwrights Theatre"
       person_id: "84485"
   crew: []
@@ -307,6 +314,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | New Playwrights Theatre |
 | producer | New Playwrights Theatre |
 
 ## Stage Crew
@@ -356,3 +364,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Loud Speaker](https://en.wikipedia.org/wiki/Loud_Speaker) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/loud-speaker-10250): opening-night credits, orchestra and understudies.

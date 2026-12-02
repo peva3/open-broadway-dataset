@@ -709,8 +709,28 @@ people:
       role: "Orchestration"
       name: "Hans Spialek"
       person_id: "43127"
+    - department: "music"
+      role: "Composer"
+      name: "Sigmund Romberg"
+      person_id: "100216"
+    - department: "music"
+      role: "Lyricist"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
     - department: "writing"
       role: "bookwriter"
+      name: "Frank Mandel"
+      person_id: "35716"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "writing"
+      role: "Book Writer"
       name: "Frank Mandel"
       person_id: "35716"
     - department: "direction"
@@ -725,6 +745,10 @@ people:
       role: "Dance Staging"
       name: "Bobby Connolly"
       person_id: "12262"
+    - department: "direction"
+      role: "Director"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
     - department: "design"
       role: "costume designer"
       name: "Charles Le Maire"
@@ -739,6 +763,14 @@ people:
       person_id: "24343"
     - department: "design"
       role: "Costume Design"
+      name: "Charles LeMaire"
+      person_id: "16631"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Designer"
       name: "Charles LeMaire"
       person_id: "16631"
   producers:
@@ -949,8 +981,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Sigmund Romberg |
+| Lyricist | Oscar Hammerstein II |
 | Musical Director | Oscar Bradley |
 | Orchestration | Hans Spialek |
+| Orchestrator | Hans Spialek |
 | composer | Sigmund Romberg |
 | lyricist | Oscar Hammerstein II |
 | musical director | Oscar Bradley |
@@ -961,6 +996,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Dance Staging | Bobby Connolly |
+| Director | Oscar Hammerstein II |
 | Staging | Oscar Hammerstein II |
 | director (staging) | Oscar Hammerstein II |
 
@@ -969,7 +1005,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Charles LeMaire |
+| Costume Designer | Charles LeMaire |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | costume designer | Charles Le Maire |
 | scenic designer | Donald Oenslager |
 
@@ -1031,3 +1069,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/east-wind-11434): opening-night credits, orchestra and understudies.

@@ -99,12 +99,20 @@ people:
       role: "Staging"
       name: "Melville Burke"
       person_id: "78147"
+    - department: "direction"
+      role: "Director"
+      name: "Melville Burke"
+      person_id: "78147"
     - department: "design"
       role: "scenic designer"
       name: "Rollo Wayne"
       person_id: "95554"
     - department: "design"
       role: "Scenic Design"
+      name: "Rollo Wayne"
+      person_id: "95554"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Rollo Wayne"
       person_id: "95554"
   producers:
@@ -230,6 +238,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Melville Burke |
 | Staging | Melville Burke |
 | director (staging) | Melville Burke |
 
@@ -238,6 +247,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Rollo Wayne |
+| Scenic Designer | Rollo Wayne |
 | scenic designer | Rollo Wayne |
 
 ## Producing and Management
@@ -292,3 +302,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-perfect-marriage-11675): opening-night credits, orchestra and understudies.

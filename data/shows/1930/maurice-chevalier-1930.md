@@ -52,6 +52,9 @@ people:
     - role: "Producer"
       name: "Charles Dillingham"
       person_id: "16177"
+    - role: "Producer"
+      name: "Charles B Dillingham"
+      person_id: "15925"
   crew: []
   orchestra: []
   replacements: []
@@ -182,7 +185,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Charles Dillingham |
+| Producer | Charles B Dillingham, Charles Dillingham |
 | producer | Charles Dillingham |
 
 ## Stage Crew
@@ -231,3 +234,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Maurice Chevalier](https://en.wikipedia.org/wiki/Maurice_Chevalier) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/maurice-chevalier-7905): opening-night credits, orchestra and understudies.

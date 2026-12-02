@@ -121,6 +121,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mr. Fish"
+      performer: "Harry J(ay) Marks"
+      person_id: "ibdbp-harryjaymarks"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -129,14 +136,25 @@ people:
       role: "playwright"
       name: "F Scott Fitzgerald"
       person_id: "33276"
+    - department: "writing"
+      role: "Writer"
+      name: "F Scott Fitzgerald"
+      person_id: "33276"
     - department: "direction"
       role: "director (staging)"
+      name: "Lee Strasberg"
+      person_id: "65741"
+    - department: "direction"
+      role: "Director"
       name: "Lee Strasberg"
       person_id: "65741"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Lenox Hill Players"
+      person_id: "pbp-thelenoxhillplayers"
   crew: []
   orchestra: []
   replacements: []
@@ -242,6 +260,7 @@ No pre-Broadway engagement recorded.
 | Jerry Frost | Jerome Seplow |
 | Judge Fossile | David Kerman |
 | Mr. Fish | "ay" Harry J Marks |
+| Mr. Fish | Harry J(ay) Marks |
 | Senator | Harold Smith |
 | Snooks | Mitchell Padraic Marcus |
 
@@ -267,6 +286,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Lee Strasberg |
 | director (staging) | Lee Strasberg |
 
 ## Design
@@ -277,6 +297,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Lenox Hill Players |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -325,3 +346,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Vegetable](https://en.wikipedia.org/wiki/The_Vegetable) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-vegetable-10885): opening-night credits, orchestra and understudies.

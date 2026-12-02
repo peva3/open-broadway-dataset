@@ -274,6 +274,10 @@ people:
       role: "Staging"
       name: "George Abbott"
       person_id: "38274"
+    - department: "direction"
+      role: "Director"
+      name: "George Abbott"
+      person_id: "38274"
   producers:
     - role: "producer"
       name: "H S Kraft"
@@ -435,6 +439,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Abbott |
 | Staging | George Abbott |
 | director (staging) | George Abbott |
 
@@ -495,3 +500,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Gentlemen of the Press (play)](https://en.wikipedia.org/wiki/Gentlemen_of_the_Press_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/gentlemen-of-the-press-10662): opening-night credits, orchestra and understudies.

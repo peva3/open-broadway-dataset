@@ -107,6 +107,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Max Granada"
+      performer: "Paul Henreid"
+      person_id: "87686"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -131,6 +138,10 @@ people:
       role: "Staging"
       name: "Albert Marre"
       person_id: "2158"
+    - department: "direction"
+      role: "Director"
+      name: "Albert Marre"
+      person_id: "2158"
     - department: "design"
       role: "costume designer"
       name: "Noel Taylor"
@@ -151,6 +162,18 @@ people:
       role: "Costume Design"
       name: "Noel Taylor"
       person_id: "85110"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert O'Hearn"
+      person_id: "94613"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Robert O'Hearn"
+      person_id: "94613"
   producers:
     - role: "producer (in association with)"
       name: "Felix Brentano"
@@ -174,6 +197,12 @@ people:
     - role: "Stage Manager"
       name: "Richard Baldridge"
       person_id: "92488"
+    - role: "Production Stage Manager"
+      name: "James Gelb"
+      person_id: "51555"
+    - role: "Press Representative"
+      name: "Arthur Cantor"
+      person_id: "6901"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -264,6 +293,7 @@ No pre-Broadway engagement recorded.
 | Joe Foster | Pat Hingle |
 | Joey Foster | Abbott Lee Ruskin |
 | Martova | Luba Malina |
+| Max Granada | Paul Henreid |
 | Max Granada | Paul Henried |
 | Ruby | Patricia Englund |
 | Sally Ann Peters | Betty Field |
@@ -292,6 +322,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Albert Marre |
 | Staging | Albert Marre |
 | director (staging) | Albert Marre |
 
@@ -300,8 +331,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Noel Taylor |
+| Costume Designer | Noel Taylor |
 | Lighting Design | Robert O'Hearn |
+| Lighting Designer | Robert O'Hearn |
 | Scenic Design | Robert O'Hearn |
+| Scenic Designer | Robert O'Hearn |
 | costume designer | Noel Taylor |
 | lighting designer | Robert O'Hearn |
 
@@ -317,7 +351,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Production Stage Manager | James S Gelb |
+| Press Representative | Arthur Cantor |
+| Production Stage Manager | James Gelb, James S Gelb |
 | Stage Manager | Richard Baldridge |
 | production stage manager | James Gelb |
 | stage manager | Richard Baldridge |
@@ -364,3 +399,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/festival-2494): opening-night credits, orchestra and understudies.

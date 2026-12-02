@@ -176,6 +176,10 @@ people:
       role: "Staging"
       name: "Lem Ward"
       person_id: "65910"
+    - department: "direction"
+      role: "Director"
+      name: "Lem Ward"
+      person_id: "65910"
     - department: "design"
       role: "scenic designer"
       name: "Howard Bay"
@@ -194,6 +198,18 @@ people:
       person_id: "88510"
     - department: "design"
       role: "Lighting Design"
+      name: "Moe Hack"
+      person_id: "81456"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Moe Hack"
       person_id: "81456"
   producers:
@@ -237,6 +253,9 @@ people:
     - role: "Press Representative"
       name: "James D Proctor"
       person_id: "51383"
+    - role: "Press Representative"
+      name: "J D Proctor"
+      person_id: "49351"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -362,6 +381,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Lem Ward |
 | Staging | Lem Ward |
 | director (staging) | Lem Ward |
 
@@ -370,8 +390,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Peggy Clark |
+| Costume Designer | Peggy Clark |
 | Lighting Design | Moe Hack |
+| Lighting Designer | Moe Hack |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 | costume designer | Peggy Clark |
 | scenic designer | Howard Bay |
 
@@ -389,7 +412,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | General Manager | Milton Baron |
-| Press Representative | James D Proctor, Peggy Phillips |
+| Press Representative | J D Proctor, James D Proctor, Peggy Phillips |
 | Production Stage Manager | Moe Hack |
 | Stage Manager | Robert F Simon |
 | general manager | Milton Baron |
@@ -441,3 +464,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/uncle-harry-1197): opening-night credits, orchestra and understudies.

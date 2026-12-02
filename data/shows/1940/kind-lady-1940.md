@@ -160,6 +160,10 @@ people:
       role: "Scenic Design"
       name: "Watson Barratt"
       person_id: "109569"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Watson Barratt"
+      person_id: "109569"
   producers:
     - role: "producer"
       name: "William A Brady"
@@ -306,6 +310,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Watson Barratt |
+| Scenic Designer | Watson Barratt |
 | scenic designer | Watson Barratt |
 
 ## Producing and Management
@@ -361,3 +366,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Kind Lady (play)](https://en.wikipedia.org/wiki/Kind_Lady_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/kind-lady-1009): opening-night credits, orchestra and understudies.

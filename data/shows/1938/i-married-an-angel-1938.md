@@ -568,6 +568,18 @@ people:
       role: "Music Orchestrations"
       name: "Hans Spialek"
       person_id: "43127"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lorenz Hart"
+      person_id: "68556"
     - department: "writing"
       role: "source material (based on play)"
       name: "Johann Vaszary"
@@ -576,6 +588,14 @@ people:
       role: "Source Material (from a Hungarian Play)"
       name: "Johann Vaszary"
       person_id: "56687"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Lorenz Hart"
+      person_id: "68556"
     - department: "direction"
       role: "choreographer"
       name: "George Balanchine"
@@ -592,6 +612,10 @@ people:
       role: "Choreographer"
       name: "George Balanchine"
       person_id: "38332"
+    - department: "direction"
+      role: "Director"
+      name: "Joshua Logan"
+      person_id: "60363"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
@@ -612,6 +636,18 @@ people:
       role: "Costume Design"
       name: "John Hambleton"
       person_id: "57643"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John Hambleton"
+      person_id: "57643"
+    - department: "design"
+      role: "Assistant to Dwight Deere Wiman"
+      name: "Lina Abarbanell"
+      person_id: "67695"
   producers:
     - role: "producer"
       name: "Dwight Deere Wiman"
@@ -650,6 +686,21 @@ people:
     - role: "Business Manager"
       name: "John H. Del Bondio"
       person_id: "pbp-johnhdelbondio"
+    - role: "Business Manager"
+      name: "JH Del Bondio"
+      person_id: "49908"
+    - role: "Assistant Stage Manager"
+      name: "Edward Brinkman"
+      person_id: "27723"
+    - role: "Assistant Stage Manager"
+      name: "Elwell Cobb"
+      person_id: "30499"
+    - role: "Press Representative"
+      name: "James Proctor"
+      person_id: "52038"
+    - role: "Assistant Press Representative"
+      name: "Howard Newman"
+      person_id: "47494"
   orchestra:
     - instrument: "harp"
       performer: "Casper Reardon"
@@ -841,8 +892,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Richard Rodgers |
+| Lyricist | Lorenz Hart |
 | Music Orchestrations | Hans Spialek |
 | Musical Director | Gene Salzer |
+| Orchestrator | Hans Spialek |
 | musical director | Gene Salzer |
 | orchestrator | Hans Spialek |
 
@@ -851,6 +905,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | George Balanchine |
+| Director | Joshua Logan |
 | Staging | Joshua Logan |
 | choreographer | George Balanchine |
 | director (staging) | Joshua Logan |
@@ -859,8 +914,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Dwight Deere Wiman | Lina Abarbanell |
 | Costume Design | John Hambleton |
+| Costume Designer | John Hambleton |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | assistant to dwight deere wiman | Lina Abarbanell |
 | costume designer | John Hambleton |
 | scenic designer | Jo Mielziner |
@@ -876,9 +934,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Stage Manager | Edward Brinkmann |
-| Business Manager | John H. Del Bondio |
+| Assistant Press Representative | Howard Newman |
+| Assistant Stage Manager | Edward Brinkman, Edward Brinkmann, Elwell Cobb |
+| Business Manager | JH Del Bondio, John H. Del Bondio |
 | General Manager | Forrest C Haring |
+| Press Representative | James Proctor |
 | Stage Manager | Edward Mendelsohn |
 | assistant press representative | Howard Newman |
 | assistant stage manager | Elwell Cobb |
@@ -936,3 +996,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [I Married an Angel](https://en.wikipedia.org/wiki/I_Married_an_Angel) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/i-married-an-angel-12349): opening-night credits, orchestra and understudies.

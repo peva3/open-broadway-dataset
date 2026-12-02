@@ -176,6 +176,10 @@ people:
       role: "Staging"
       name: "Edwin R Wolfe"
       person_id: "28566"
+    - department: "direction"
+      role: "Director"
+      name: "Edwin R Wolfe"
+      person_id: "28566"
   producers:
     - role: "producer"
       name: "George H Brennan"
@@ -310,6 +314,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Edwin R Wolfe |
 | Staging | Edwin R Wolfe |
 | director (staging) | Edwin R Wolfe |
 
@@ -369,3 +374,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://ibdb.com/broadway-production/mongolia-10536): opening-night credits, orchestra and understudies.

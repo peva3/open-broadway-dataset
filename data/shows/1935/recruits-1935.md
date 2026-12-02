@@ -325,6 +325,10 @@ people:
       role: "composer"
       name: "Ben Yomen"
       person_id: "9345"
+    - department: "music"
+      role: "Composer"
+      name: "Ben Yomen"
+      person_id: "9345"
     - department: "writing"
       role: "playwright"
       name: "L Resnick"
@@ -349,12 +353,20 @@ people:
       role: "Choreographer"
       name: "Lily Mailman"
       person_id: "67660"
+    - department: "direction"
+      role: "Director"
+      name: "Benno Schneider"
+      person_id: "9491"
     - department: "design"
       role: "scenic designer"
       name: "M Solotaroff"
       person_id: "70822"
     - department: "design"
       role: "Scenic Design"
+      name: "M Solotaroff"
+      person_id: "70822"
+    - department: "design"
+      role: "Scenic Designer"
       name: "M Solotaroff"
       person_id: "70822"
   producers:
@@ -510,6 +522,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Ben Yomen |
 | composer | Ben Yomen |
 
 ## Direction and Choreography
@@ -517,6 +530,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Lily Mailman |
+| Director | Benno Schneider |
 | Staging | Benno Schneider |
 | choreographer | Lily Mailman |
 | director (staging) | Benno Schneider |
@@ -526,6 +540,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | M Solotaroff |
+| Scenic Designer | M Solotaroff |
 | scenic designer | M Solotaroff |
 
 ## Producing and Management
@@ -582,3 +597,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/recruits-9736): opening-night credits, orchestra and understudies.

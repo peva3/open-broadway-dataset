@@ -176,6 +176,10 @@ people:
       role: "Staging"
       name: "Jo Graham"
       person_id: "55758"
+    - department: "direction"
+      role: "Director"
+      name: "Jo Graham"
+      person_id: "55758"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -310,6 +314,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jo Graham |
 | Staging | Jo Graham |
 | director (staging) | Jo Graham |
 
@@ -369,3 +374,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/virtues-bed-11103): opening-night credits, orchestra and understudies.

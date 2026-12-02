@@ -126,6 +126,10 @@ people:
       role: "Playwright"
       name: "Horton Foote"
       person_id: "47331"
+    - department: "writing"
+      role: "Writer"
+      name: "Horton Foote"
+      person_id: "47331"
     - department: "direction"
       role: "director"
       name: "Vincent J Donehue"
@@ -156,6 +160,18 @@ people:
       person_id: "96060"
     - department: "design"
       role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Otis Riggs"
+      person_id: "86319"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Rose Bogdanoff"
+      person_id: "96060"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Peggy Clark"
       person_id: "88510"
   producers:
@@ -205,6 +221,9 @@ people:
     - role: "Press Representative"
       name: "Irvin Dorfman"
       person_id: "48704"
+    - role: "General Press Representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -376,8 +395,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Rose Bogdanoff |
+| Costume Designer | Rose Bogdanoff |
 | Lighting Design | Peggy Clark |
+| Lighting Designer | Peggy Clark |
 | Scenic Design | Otis Riggs |
+| Scenic Designer | Otis Riggs |
 | costume designer | Rose Bogdanoff |
 | lighting designer | Peggy Clark |
 | scenic designer | Otis Riggs |
@@ -395,7 +417,7 @@ No music credits recorded.
 | --- | --- |
 | Company Manager | Richard Skinner |
 | General Manager | Peter Davis |
-| General Press Representative | Nat N Dorfman |
+| General Press Representative | Nat Dorfman, Nat N Dorfman |
 | Press Representative | Irvin Dorfman |
 | Production Stage Manager | Henry Weinstein |
 | Stage Manager | David Clive |
@@ -457,5 +479,6 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Trip to Bountiful (play)](https://en.wikipedia.org/wiki/The_Trip_to_Bountiful_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-trip-to-bountiful-henry-millers-theatre-vault-0000013495): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-trip-to-bountiful-2383): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

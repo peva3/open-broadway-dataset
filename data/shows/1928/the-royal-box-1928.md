@@ -166,10 +166,17 @@ people:
       role: "Director"
       name: "Walter Whiteside"
       person_id: "109366"
+    - department: "direction"
+      role: "Director"
+      name: "Walker Whiteside"
+      person_id: "108803"
   producers:
     - role: "Producer"
       name: "Walter Whiteside"
       person_id: "109366"
+    - role: "Producer"
+      name: "Walker Whiteside"
+      person_id: "108803"
   crew: []
   orchestra: []
   replacements: []
@@ -295,7 +302,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Director | Walter Whiteside |
+| Director | Walker Whiteside, Walter Whiteside |
 | director | Walter Whiteside |
 
 ## Design
@@ -306,7 +313,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Walter Whiteside |
+| Producer | Walker Whiteside, Walter Whiteside |
 
 ## Stage Crew
 
@@ -353,3 +360,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-royal-box-10784): opening-night credits, orchestra and understudies.

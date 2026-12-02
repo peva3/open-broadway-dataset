@@ -508,6 +508,14 @@ people:
       role: "Incidental Music"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Milton Lusk"
+      person_id: "80105"
+    - department: "music"
+      role: "Incidental music by"
+      name: "A Lehman Engel"
+      person_id: "266"
     - department: "writing"
       role: "playwright"
       name: "Sean O'Casey"
@@ -532,6 +540,10 @@ people:
       role: "Choreographer"
       name: "Elsa Findlay"
       person_id: "30235"
+    - department: "direction"
+      role: "Director"
+      name: "Melvyn Douglas"
+      person_id: "78186"
     - department: "design"
       role: "scenic designer"
       name: "James Reynolds"
@@ -722,6 +734,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Lehman Engel, Milton Lusk |
+| Incidental music by | A Lehman Engel, Milton Lusk |
 | composer (incidental music) | Milton Lusk |
 
 ## Direction and Choreography
@@ -729,6 +742,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Elsa Findlay |
+| Director | Melvyn Douglas |
 | Staging | Melvyn Douglas |
 | choreographer | Elsa Findlay |
 | director (staging) | Melvyn Douglas |
@@ -792,3 +806,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/within-the-gates-11925): opening-night credits, orchestra and understudies.

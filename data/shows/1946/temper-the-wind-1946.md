@@ -145,6 +145,10 @@ people:
       role: "Staging"
       name: "Reginald Denham"
       person_id: "92035"
+    - department: "direction"
+      role: "Director"
+      name: "Reginald Denham"
+      person_id: "92035"
     - department: "design"
       role: "costume designer"
       name: "Anna Hill Johnstone"
@@ -159,6 +163,14 @@ people:
       person_id: "91802"
     - department: "design"
       role: "Costume Design"
+      name: "Anna Hill Johnstone"
+      person_id: "5570"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Costume Designer"
       name: "Anna Hill Johnstone"
       person_id: "5570"
   producers:
@@ -293,6 +305,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Reginald Denham |
 | Staging | Reginald Denham |
 | director (staging) | Reginald Denham |
 
@@ -301,7 +314,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Anna Hill Johnstone |
+| Costume Designer | Anna Hill Johnstone |
 | Scenic Design | Raymond Sovey |
+| Scenic Designer | Raymond Sovey |
 | costume designer | Anna Hill Johnstone |
 | scenic designer | Raymond Sovey |
 
@@ -357,3 +372,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/temper-the-wind-1500): opening-night credits, orchestra and understudies.

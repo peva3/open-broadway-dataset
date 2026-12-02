@@ -106,6 +106,10 @@ people:
       role: "Staging"
       name: "Shepard Traube"
       person_id: "99749"
+    - department: "direction"
+      role: "Director"
+      name: "Shepard Traube"
+      person_id: "99749"
     - department: "design"
       role: "costume designer"
       name: "Lemuel Ayers"
@@ -120,6 +124,18 @@ people:
       person_id: "65915"
     - department: "design"
       role: "Lighting Design"
+      name: "Feder"
+      person_id: "pbp-feder"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Feder"
       person_id: "pbp-feder"
   producers:
@@ -169,6 +185,12 @@ people:
     - role: "Press Representative"
       name: "Arthur J Levy"
       person_id: "7089"
+    - role: "Assistant Stage Manager"
+      name: "Allan Frank"
+      person_id: "3668"
+    - role: "Press Representative"
+      name: "J D Proctor"
+      person_id: "49351"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -296,6 +318,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Shepard Traube |
 | Staging | Shepard Traube |
 | director (staging) | Shepard Traube |
 
@@ -304,8 +327,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lemuel Ayers |
+| Costume Designer | Lemuel Ayers |
 | Lighting Design | Feder |
+| Lighting Designer | Feder |
 | Scenic Design | Lemuel Ayers |
+| Scenic Designer | Lemuel Ayers |
 | costume designer | Lemuel Ayers |
 
 ## Producing and Management
@@ -320,10 +346,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Stage Manager | Lester Austin |
+| Assistant Stage Manager | Allan Frank, Lester Austin |
 | Company Manager | George Zorn |
 | General Manager | Leonard Field, Mack Hilliard |
-| Press Representative | Arthur J Levy, Peggy Phillips |
+| Press Representative | Arthur J Levy, J D Proctor, Peggy Phillips |
 | Stage Manager | Arthur Ebbets |
 | assistant stage manager | Allan Frank |
 | company manager | George Zorn |
@@ -378,3 +404,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Angel Street](https://en.wikipedia.org/wiki/Angel_Street) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/angel-street-john-golden-theatre-vault-0000008490): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/angel-street-1145): opening-night credits, orchestra and understudies.

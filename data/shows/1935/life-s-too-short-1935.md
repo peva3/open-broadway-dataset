@@ -159,12 +159,20 @@ people:
       role: "Staging"
       name: "Jed Harris"
       person_id: "54127"
+    - department: "direction"
+      role: "Director"
+      name: "Jed Harris"
+      person_id: "54127"
     - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
     - department: "design"
       role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Raymond Sovey"
       person_id: "91802"
   producers:
@@ -295,6 +303,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jed Harris |
 | Staging | Jed Harris |
 | director (staging) | Jed Harris |
 
@@ -303,6 +312,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Raymond Sovey |
+| Scenic Designer | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
@@ -356,3 +366,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/lifes-too-short-11986): opening-night credits, orchestra and understudies.

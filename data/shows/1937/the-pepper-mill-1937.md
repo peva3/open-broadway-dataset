@@ -94,6 +94,26 @@ people:
       role: "composer"
       name: "Herbert Murril"
       person_id: "46680"
+    - department: "music"
+      role: "Composer"
+      name: "Magnus Henning"
+      person_id: "pbp-magnushenning"
+    - department: "music"
+      role: "Composer"
+      name: "Aaron Copland"
+      person_id: "pbp-aaroncopland"
+    - department: "music"
+      role: "Composer"
+      name: "Peter Kreuder"
+      person_id: "pbp-peterkreuder"
+    - department: "music"
+      role: "Composer"
+      name: "Herbert Murril"
+      person_id: "46680"
+    - department: "music"
+      role: "Composer"
+      name: "Werner Kruse"
+      person_id: "pbp-wernerkruse"
     - department: "writing"
       role: "bookwriter"
       name: "Ernst Toller"
@@ -106,6 +126,26 @@ people:
       role: "Book Adaptation"
       name: "John Latouche"
       person_id: "57953"
+    - department: "writing"
+      role: "Book Writer"
+      name: "W H Auden"
+      person_id: "108434"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Klaus Mann"
+      person_id: "pbp-klausmann"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Erich Muhsam"
+      person_id: "pbp-erichmuhsam"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Ernst Toller"
+      person_id: "31669"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Erica Mann"
+      person_id: "31304"
     - department: "direction"
       role: "director"
       name: "Therese Giehse"
@@ -120,6 +160,10 @@ people:
       person_id: "6329"
     - department: "design"
       role: "Scenic Design"
+      name: "Anton Refregier"
+      person_id: "6329"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Anton Refregier"
       person_id: "6329"
   producers:
@@ -249,6 +293,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Aaron Copland, Herbert Murril, Magnus Henning, Peter Kreuder, Werner Kruse |
 | composer | Herbert Murril |
 
 ## Direction and Choreography
@@ -263,6 +308,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Anton Refregier |
+| Scenic Designer | Anton Refregier |
 | scenic designer | Anton Refregier |
 
 ## Producing and Management
@@ -323,3 +369,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-pepper-mill-12179): opening-night credits, orchestra and understudies.

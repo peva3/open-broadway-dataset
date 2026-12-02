@@ -266,6 +266,10 @@ people:
       role: "Playwright"
       name: "Sophie Treadwell"
       person_id: "100630"
+    - department: "writing"
+      role: "Writer"
+      name: "Sophie Treadwell"
+      person_id: "100630"
     - department: "direction"
       role: "director"
       name: "Arthur Hopkins"
@@ -499,3 +503,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Machinal](https://en.wikipedia.org/wiki/Machinal) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/machinal-plymouth-theatre-vault-0000009690): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/machinal-10670): opening-night credits, orchestra and understudies.

@@ -165,6 +165,10 @@ people:
       role: "Staging"
       name: "Maurice Colbourne"
       person_id: "77121"
+    - department: "direction"
+      role: "Director"
+      name: "Maurice Colbourne"
+      person_id: "77121"
   producers:
     - role: "producer (in association with)"
       name: "Barry Jones"
@@ -309,6 +313,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Maurice Colbourne |
 | Staging | Maurice Colbourne |
 
 ## Design
@@ -373,3 +378,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Geneva (play)](https://en.wikipedia.org/wiki/Geneva_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/geneva-13228): opening-night credits, orchestra and understudies.

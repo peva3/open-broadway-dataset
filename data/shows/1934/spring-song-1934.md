@@ -166,6 +166,10 @@ people:
       role: "Staging"
       name: "Edward Sobol"
       person_id: "28304"
+    - department: "direction"
+      role: "Director"
+      name: "Eddie Sobol"
+      person_id: "26822"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
@@ -306,6 +310,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Eddie Sobol |
 | Staging | Edward Sobol |
 | director (staging) | Eddie Sobol |
 
@@ -368,3 +373,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/spring-song-9816): opening-night credits, orchestra and understudies.

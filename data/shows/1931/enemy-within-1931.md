@@ -180,6 +180,10 @@ people:
       role: "Staging"
       name: "Roy Walling"
       person_id: "96647"
+    - department: "direction"
+      role: "Director"
+      name: "Roy Walling"
+      person_id: "96647"
   producers:
     - role: "Producer"
       name: "Roy Walling"
@@ -312,6 +316,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Roy Walling |
 | Staging | Roy Walling |
 | director (staging) | Roy Walling |
 
@@ -371,3 +376,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/enemy-within-11414): opening-night credits, orchestra and understudies.

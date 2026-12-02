@@ -113,12 +113,20 @@ people:
       role: "Staging"
       name: "Reginald Denham"
       person_id: "92035"
+    - department: "direction"
+      role: "Director"
+      name: "Reginald Denham"
+      person_id: "92035"
     - department: "design"
       role: "scenic designer"
       name: "John Root"
       person_id: "58457"
     - department: "design"
       role: "Scenic Design"
+      name: "John Root"
+      person_id: "58457"
+    - department: "design"
+      role: "Scenic Designer"
       name: "John Root"
       person_id: "58457"
   producers:
@@ -276,6 +284,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Reginald Denham |
 | Staging | Reginald Denham |
 | director (staging) | Reginald Denham |
 
@@ -284,6 +293,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | John Root |
+| Scenic Designer | John Root |
 | scenic designer | John Root |
 
 ## Producing and Management
@@ -350,3 +360,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Nine Girls](https://en.wikipedia.org/wiki/Nine_Girls) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/nine-girls-1264): opening-night credits, orchestra and understudies.

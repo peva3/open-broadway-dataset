@@ -274,12 +274,20 @@ people:
       role: "Staging"
       name: "Lee Strasberg"
       person_id: "65741"
+    - department: "direction"
+      role: "Director"
+      name: "Lee Strasberg"
+      person_id: "65741"
     - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
     - department: "design"
       role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Raymond Sovey"
       person_id: "91802"
   producers:
@@ -430,6 +438,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Lee Strasberg |
 | Staging | Lee Strasberg |
 | director (staging) | Lee Strasberg |
 
@@ -438,6 +447,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Raymond Sovey |
+| Scenic Designer | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
@@ -492,3 +502,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/dance-night-12390): opening-night credits, orchestra and understudies.

@@ -1061,6 +1061,38 @@ people:
       role: "Orchestration"
       name: "Will Vodery"
       person_id: "110058"
+    - department: "music"
+      role: "Composer"
+      name: "Vernon Duke"
+      person_id: "106998"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ira Gershwin"
+      person_id: "48353"
+    - department: "music"
+      role: "Musical Director"
+      name: "John McManus"
+      person_id: "58129"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "Additional Orchestrations by"
+      name: "Conrad Sallinger"
+      person_id: "pbp-conradsallinger"
+    - department: "music"
+      role: "Additional Orchestrations by"
+      name: "Russell Bennett"
+      person_id: "96925"
+    - department: "music"
+      role: "Additional Orchestrations by"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Additional Orchestrations by"
+      name: "Bill Vodery"
+      person_id: "ibdbp-billvodery"
     - department: "writing"
       role: "bookwriter"
       name: "David Freeman"
@@ -1071,6 +1103,18 @@ people:
       person_id: "27770"
     - department: "writing"
       role: "Sketch Director"
+      name: "Edward D Dowling"
+      person_id: "27799"
+    - department: "writing"
+      role: "Sketches by"
+      name: "David Freeman"
+      person_id: "21743"
+    - department: "writing"
+      role: "Sketches directed by"
+      name: "Edward Clarke Lilley"
+      person_id: "27770"
+    - department: "writing"
+      role: "Sketches directed by"
       name: "Edward D Dowling"
       person_id: "27799"
     - department: "direction"
@@ -1125,6 +1169,14 @@ people:
       role: "Additional Costume Design"
       name: "Jane Quinn"
       person_id: "52721"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Vincente Minnelli"
+      person_id: "107491"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Vincente Minnelli"
+      person_id: "107491"
   producers:
     - role: "producer"
       name: "Billie Burke Ziegfeld"
@@ -1138,6 +1190,9 @@ people:
     - role: "Producer"
       name: "JJ Shubert"
       person_id: "49938"
+    - role: "Producer"
+      name: "Billie Burke Ziegfeld"
+      person_id: "11350"
   crew:
     - role: "stage manager"
       name: "Archie Thomson"
@@ -1169,6 +1224,9 @@ people:
     - role: "Press Representative"
       name: "Claude Greneker"
       person_id: "pbp-claudegreneker"
+    - role: "Press Representative"
+      name: "CP Greneker"
+      person_id: "13932"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1711,8 +1769,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Musical Director | John L McManus |
+| Additional Orchestrations by | Bill Vodery, Conrad Sallinger, Don Walker, Russell Bennett |
+| Composer | Vernon Duke |
+| Lyricist | Ira Gershwin |
+| Musical Director | John L McManus, John McManus |
 | Orchestration | Conrad Sallinger, Don Walker, Hans Spialek, Robert Russell Bennett, Will Vodery |
+| Orchestrator | Hans Spialek |
 | composer (additional music) | Harold Spina |
 | musical director | John McManus |
 | orchestrator | Hans Spialek |
@@ -1735,14 +1797,16 @@ No guest appearances recorded.
 | --- | --- |
 | Additional Costume Design | Billi Livingston, Jane Quinn, Raoul Pène+Du+Bois |
 | Costume Design | Vincente Minnelli |
+| Costume Designer | Vincente Minnelli |
 | Scenic Design | Vincente Minnelli |
+| Scenic Designer | Vincente Minnelli |
 | scenic designer | Vincente Minnelli |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Billie Burke, JJ Shubert, Lee Shubert |
+| Producer | Billie Burke, Billie Burke Ziegfeld, JJ Shubert, Lee Shubert |
 | producer | Billie Burke Ziegfeld |
 
 ## Stage Crew
@@ -1752,7 +1816,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | Dave Weinstein |
 | Company Manager | JM Johnstone |
 | General Manager | John Shubert |
-| Press Representative | Claude Greneker |
+| Press Representative | CP Greneker, Claude Greneker |
 | Stage Manager | Archie Thomson |
 | assistant stage manager | Dave Weinstein |
 | company manager | JM Johnstone |
@@ -1810,3 +1874,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Ziegfeld Follies of 1936](https://en.wikipedia.org/wiki/Ziegfeld_Follies_of_1936) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/ziegfeld-follies-of-1936-winter-garden-theatre-vault-0000011613): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/ziegfeld-follies-of-1936-12145): opening-night credits, orchestra and understudies.

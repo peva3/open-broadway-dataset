@@ -99,12 +99,20 @@ people:
       role: "Staging"
       name: "Cedric Hardwicke"
       person_id: "100346"
+    - department: "direction"
+      role: "Director"
+      name: "Cedric Hardwicke"
+      person_id: "100346"
     - department: "design"
       role: "lighting designer"
       name: "Donald Oenslager"
       person_id: "24343"
     - department: "design"
       role: "Lighting Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Donald Oenslager"
       person_id: "24343"
   producers:
@@ -114,7 +122,25 @@ people:
     - role: "Producer"
       name: "Gilbert Miller"
       person_id: "40491"
-  crew: []
+  crew:
+    - role: "Company Manager"
+      name: "George Banyai"
+      person_id: "38339"
+    - role: "Stage Manager"
+      name: "John Effrat"
+      person_id: "57372"
+    - role: "Stage Manager"
+      name: "Eugene Stuckmann"
+      person_id: "32454"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Press Representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -158,7 +184,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -230,6 +255,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Cedric Hardwicke |
 | Staging | Cedric Hardwicke |
 | director (staging) | Cedric Hardwicke |
 
@@ -238,6 +264,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Donald Oenslager |
+| Lighting Designer | Donald Oenslager |
 | lighting designer | Donald Oenslager |
 
 ## Producing and Management
@@ -248,7 +275,11 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | George Banyai |
+| Press Representative | Ben Kornzweig, Frank Goodman, Richard Maney |
+| Stage Manager | Eugene Stuckmann, John Effrat |
 
 ## Orchestra
 
@@ -281,7 +312,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -293,3 +323,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/horses-in-midstream-2226): opening-night credits, orchestra and understudies.

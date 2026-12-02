@@ -45,6 +45,10 @@ people:
       role: "composer"
       name: "Elliott Jacoby"
       person_id: "30075"
+    - department: "music"
+      role: "Composer"
+      name: "Elliott Jacoby"
+      person_id: "30075"
     - department: "writing"
       role: "playwright"
       name: "Cornelia Otis Skinner"
@@ -67,6 +71,14 @@ people:
       person_id: "24343"
     - department: "design"
       role: "Costume Design"
+      name: "Helene Pons"
+      person_id: "45824"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Designer"
       name: "Helene Pons"
       person_id: "45824"
   producers:
@@ -182,6 +194,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Elliott Jacoby |
 | composer | Elliott Jacoby |
 
 ## Direction and Choreography
@@ -193,7 +206,9 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Helene Pons |
+| Costume Designer | Helene Pons |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | costume designer | Helene Pons |
 | scenic designer | Donald Oenslager |
 
@@ -252,3 +267,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/edna-his-wife-12327): opening-night credits, orchestra and understudies.

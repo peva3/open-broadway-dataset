@@ -134,6 +134,18 @@ people:
       role: "Costume Design"
       name: "Ellen Goldsborough"
       person_id: "29932"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ellen Goldsborough"
+      person_id: "29932"
   producers:
     - role: "producer"
       name: "Gertrude Macy"
@@ -470,8 +482,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ellen Goldsborough |
+| Costume Designer | Ellen Goldsborough |
 | Lighting Design | Boris Aronson |
+| Lighting Designer | Boris Aronson |
 | Scenic Design | Boris Aronson |
+| Scenic Designer | Boris Aronson |
 | costume designer | Ellen Goldsborough |
 | lighting designer | Boris Aronson |
 
@@ -564,6 +579,7 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [I Am a Camera](https://en.wikipedia.org/wiki/I_Am_a_Camera) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/i-am-a-camera-1978): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

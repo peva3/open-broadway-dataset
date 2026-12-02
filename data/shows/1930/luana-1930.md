@@ -736,10 +736,26 @@ people:
       role: "Orchestration"
       name: "Joseph Meyer"
       person_id: "99436"
+    - department: "music"
+      role: "Composer"
+      name: "Rudolf Friml"
+      person_id: "96776"
+    - department: "music"
+      role: "Lyricist"
+      name: "J Keirn Brennan"
+      person_id: "49571"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Joseph Meyer"
+      person_id: "99436"
     - department: "writing"
       role: "Source Material (\"The Bird of Paradise\")"
       name: "Richard Walton Tully"
       person_id: "93238"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Howard Emmett Rogers"
+      person_id: "47399"
     - department: "direction"
       role: "choreographer"
       name: "Earl Lindsey"
@@ -756,6 +772,14 @@ people:
       role: "Choreography"
       name: "Earl Lindsey"
       person_id: "26406"
+    - department: "direction"
+      role: "Director"
+      name: "Howard Emmett Rogers"
+      person_id: "47399"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Earl Lindsey"
+      person_id: "26406"
     - department: "design"
       role: "costume designer"
       name: "Charles LeMaire"
@@ -770,6 +794,14 @@ people:
       person_id: "pbp-cirkeramprobbins"
     - department: "design"
       role: "Costume Design"
+      name: "Charles LeMaire"
+      person_id: "16631"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Cirker  Robbins"
+      person_id: "18277"
+    - department: "design"
+      role: "Costume Designer"
       name: "Charles LeMaire"
       person_id: "16631"
   producers:
@@ -1000,8 +1032,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Rudolf Friml |
+| Lyricist | J Keirn Brennan |
 | Musical Director | Ivan Rudisill |
 | Orchestration | Joseph Meyer |
+| Orchestrator | Joseph Meyer |
 | musical director | Ivan Rudisill |
 | orchestrator | Joseph Meyer |
 
@@ -1009,7 +1044,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Earl Lindsey |
 | Choreography | Earl Lindsey |
+| Director | Howard Emmett Rogers |
 | Staging | Howard Emmett Rogers |
 | choreographer | Earl Lindsey |
 | director (staging) | Howard Emmett Rogers |
@@ -1019,7 +1056,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Charles LeMaire |
+| Costume Designer | Charles LeMaire |
 | Scenic Design | Cirker &amp; Robbins |
+| Scenic Designer | Cirker  Robbins |
 | costume designer | Charles LeMaire |
 | scenic designer | Cirker  Robbins |
 
@@ -1081,3 +1120,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Luana](https://en.wikipedia.org/wiki/Luana) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/luana-9437): opening-night credits, orchestra and understudies.

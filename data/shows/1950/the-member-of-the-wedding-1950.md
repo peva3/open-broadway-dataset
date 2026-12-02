@@ -184,6 +184,18 @@ people:
       role: "Lighting Design"
       name: "Lester Polakov"
       person_id: "66863"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lester Polakov"
+      person_id: "66863"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lester Polakov"
+      person_id: "66863"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Lester Polakov"
+      person_id: "66863"
   producers:
     - role: "producer"
       name: "Robert Whitehead"
@@ -243,6 +255,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Louis Peterson"
       person_id: "69224"
+    - role: "Company Manager"
+      name: "Thomas Bodkin"
+      person_id: "104362"
   orchestra:
     - instrument: "Trumpet Player"
       performer: "Bill Robbins"
@@ -525,8 +540,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lester Polakov |
+| Costume Designer | Lester Polakov |
 | Lighting Design | Lester Polakov |
+| Lighting Designer | Lester Polakov |
 | Scenic Design | Lester Polakov |
+| Scenic Designer | Lester Polakov |
 | lighting designer | Lester Polakov |
 
 ## Producing and Management
@@ -543,7 +561,7 @@ No music credits recorded.
 | Assistant Stage Manager | Howard Fischer, Louis Peterson |
 | Associate Press Representative | Robert Hector |
 | Casting | Terry Fay |
-| Company Manager | Thomas V Bodkin |
+| Company Manager | Thomas Bodkin, Thomas V Bodkin |
 | Press Representative | Barry Hyams |
 | Stage Manager | Howard Fischer, Jus Addiss, Lester Polakov |
 | assistant stage manager | Louis Peterson |
@@ -613,5 +631,6 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-member-of-the-wedding-1850): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

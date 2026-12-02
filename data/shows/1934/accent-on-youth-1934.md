@@ -120,6 +120,10 @@ people:
       role: "Staging"
       name: "Benn W Levy"
       person_id: "9463"
+    - department: "direction"
+      role: "Director"
+      name: "Benn W Levy"
+      person_id: "9463"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
@@ -264,6 +268,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Benn W Levy |
 | Staging | Benn W Levy |
 | director (staging) | Benn W Levy |
 
@@ -328,3 +333,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Accent on Youth (play)](https://en.wikipedia.org/wiki/Accent_on_Youth_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/accent-on-youth-11191): opening-night credits, orchestra and understudies.

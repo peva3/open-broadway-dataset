@@ -116,6 +116,10 @@ people:
       role: "Staging"
       name: "Eddie Dowling"
       person_id: "pbp-eddiedowling"
+    - department: "direction"
+      role: "Director"
+      name: "Eddie Dowling"
+      person_id: "pbp-eddiedowling"
     - department: "design"
       role: "costume designer"
       name: "Mordi Gassner"
@@ -126,6 +130,14 @@ people:
       person_id: "81782"
     - department: "design"
       role: "Costume Design"
+      name: "Mordi Gassner"
+      person_id: "81782"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Mordi Gassner"
+      person_id: "81782"
+    - department: "design"
+      role: "Costume Designer"
       name: "Mordi Gassner"
       person_id: "81782"
   producers:
@@ -257,6 +269,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Eddie Dowling |
 | Staging | Eddie Dowling |
 
 ## Design
@@ -264,7 +277,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Mordi Gassner |
+| Costume Designer | Mordi Gassner |
 | Scenic Design | Mordi Gassner |
+| Scenic Designer | Mordi Gassner |
 | costume designer | Mordi Gassner |
 
 ## Producing and Management
@@ -319,3 +334,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/minnie-and-mr-williams-2033): opening-night credits, orchestra and understudies.

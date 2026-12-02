@@ -86,6 +86,10 @@ people:
       role: "Incidental Music"
       name: "Mark Lawrence"
       person_id: "74701"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Mark Lawrence"
+      person_id: "74701"
     - department: "writing"
       role: "playwright"
       name: "Bill Manhoff"
@@ -142,6 +146,22 @@ people:
       role: "Assistant Designer"
       name: "Chris Thee"
       person_id: "pbp-christhee"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Anatole Kovarsky"
+      person_id: "pbp-anatolekovarsky"
   producers:
     - role: "producer"
       name: "Philip Rose"
@@ -186,6 +206,9 @@ people:
     - role: "Advertising"
       name: "Ingram Ash"
       person_id: "48294"
+    - role: "Miss Sand's wardrobe by"
+      name: "Hannah Troy, Inc."
+      person_id: "pbp-hannahtroyinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -319,6 +342,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Mark Lawrence |
+| Incidental music by | Mark Lawrence |
 | composer (incidental music) | Mark Lawrence |
 | music arranger | Mark L Productions |
 
@@ -336,9 +360,13 @@ No guest appearances recorded.
 | Assistant Designer | Chris Thee, Jack Lindsay |
 | Associate Designer | Paul Trautvetter |
 | Costume Design | Florence Klotz |
+| Costume Designer | Florence Klotz |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Projection Design | Anatole Kovarsky |
+| Projection Designer | Anatole Kovarsky |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | associate designer | Paul Trautvetter |
 | costume designer | Florence Klotz |
 | lighting designer | Jo Mielziner |
@@ -357,6 +385,7 @@ No guest appearances recorded.
 | Advertising | Ingram Ash |
 | General Manager | Walter Fried |
 | Miss Sand's wardrobe | Hannah Troy, Inc. |
+| Miss Sand's wardrobe by | Hannah Troy, Inc. |
 | Press Representative | Merle Debuskey, Seymour Krawitz |
 | Production Stage Manager | Leonard Auerbach |
 | advertising | Ingram Ash |
@@ -416,4 +445,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Owl and the Pussycat (film)](https://en.wikipedia.org/wiki/The_Owl_and_the_Pussycat_%28film%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-owl-and-the-pussycat-2835): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

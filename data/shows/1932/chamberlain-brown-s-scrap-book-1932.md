@@ -634,6 +634,10 @@ people:
       role: "Sketches"
       name: "Chamberlain Brown"
       person_id: "15789"
+    - department: "writing"
+      role: "Sketched by"
+      name: "Chamberlain Brown"
+      person_id: "15789"
     - department: "direction"
       role: "director (staging)"
       name: "Charles Schofield"
@@ -644,6 +648,14 @@ people:
       person_id: "16958"
     - department: "direction"
       role: "Staging"
+      name: "Robert Lively"
+      person_id: "94431"
+    - department: "direction"
+      role: "Director"
+      name: "Charles Schofield"
+      person_id: "16958"
+    - department: "direction"
+      role: "Director"
       name: "Robert Lively"
       person_id: "94431"
   producers:
@@ -848,6 +860,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Charles Schofield, Robert Lively |
 | Staging | Charles Schofield, Robert Lively |
 | director (staging) | Charles Schofield |
 
@@ -929,3 +942,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/chamberlain-browns-scrap-book-11613): opening-night credits, orchestra and understudies.

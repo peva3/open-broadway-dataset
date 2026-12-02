@@ -262,8 +262,20 @@ people:
       role: "composer"
       name: "Chakrband Bhumibol"
       person_id: "90405"
+    - department: "music"
+      role: "Composer"
+      name: "Prince Chakrband Bhumibol"
+      person_id: "pbp-princechakrbandbhumibol"
+    - department: "music"
+      role: "Lyricist"
+      name: "Prince Chakrband Bhumibol"
+      person_id: "pbp-princechakrbandbhumibol"
     - department: "writing"
       role: "bookwriter"
+      name: "Bobby Clark"
+      person_id: "12259"
+    - department: "writing"
+      role: "Book Writer"
       name: "Bobby Clark"
       person_id: "12259"
     - department: "direction"
@@ -300,6 +312,14 @@ people:
       person_id: "47356"
     - department: "design"
       role: "Costume Design"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Designer"
       name: "Irene Sharaff"
       person_id: "48549"
   producers:
@@ -458,6 +478,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Prince Chakrband Bhumibol |
+| Lyricist | Prince Chakrband Bhumibol |
 | composer | Chakrband Bhumibol |
 
 ## Direction and Choreography
@@ -474,7 +496,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Irene Sharaff |
+| Costume Designer | Irene Sharaff |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 | costume designer | Irene Sharaff |
 | scenic designer | Howard Bay |
 
@@ -536,3 +560,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Michael Todd's Peep Show](https://en.wikipedia.org/wiki/Michael_Todd%27s_Peep_Show) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/michael-todds-peep-show-2149): opening-night credits, orchestra and understudies.

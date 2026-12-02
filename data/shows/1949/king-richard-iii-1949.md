@@ -198,6 +198,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Henry Stafford Duke of Buckingham"
+      performer: "Philip Bourneuf"
+      person_id: "90534"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -206,16 +213,35 @@ people:
       role: "playwright"
       name: "William Shakespeare"
       person_id: "111483"
+    - department: "writing"
+      role: "Writer"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "director"
+      name: "Richard Barr"
+      person_id: "92496"
+    - department: "direction"
+      role: "Director"
       name: "Richard Barr"
       person_id: "92496"
     - department: "design"
       role: "scenic designer"
       name: "Richard Whorf"
       person_id: "93261"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Richard Whorf"
+      person_id: "93261"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Richard Whorf"
+      person_id: "93261"
   producers:
     - role: "producer"
+      name: "Herman Levin"
+      person_id: "46811"
+    - role: "Producer"
       name: "Herman Levin"
       person_id: "46811"
   crew:
@@ -231,6 +257,21 @@ people:
     - role: "press representative"
       name: "Richard Maney"
       person_id: "92951"
+    - role: "Business Manager"
+      name: "Irving Cooper"
+      person_id: "48733"
+    - role: "Stage Manager"
+      name: "Joseph Leon"
+      person_id: "59762"
+    - role: "Assistant Stage Manager"
+      name: "Charles Nahabedian"
+      person_id: "16776"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -323,6 +364,7 @@ No pre-Broadway engagement recorded.
 | Elizabeth | Polly Rowles |
 | George, Duke of Clarence | Will Kuluva |
 | Henry Stafford | Philip Bourneuf |
+| Henry Stafford Duke of Buckingham | Philip Bourneuf |
 | Henry Tudor | Michael Sivy |
 | Lady Anne | Frances Reid |
 | Lady Margaret Plantagenet | Grace Coppin |
@@ -362,24 +404,32 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Richard Barr |
 | director | Richard Barr |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | Richard Whorf |
+| Scenic Designer | Richard Whorf |
 | scenic designer | Richard Whorf |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Herman Levin |
 | producer | Herman Levin |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Charles Nahabedian |
+| Business Manager | Irving Cooper |
+| Press Representative | Frank Goodman, Richard Maney |
+| Stage Manager | Joseph Leon |
 | assistant stage manager | Charles Nahabedian |
 | business manager | Irving Cooper |
 | press representative | Richard Maney |
@@ -430,3 +480,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/king-richard-iii-2109): opening-night credits, orchestra and understudies.

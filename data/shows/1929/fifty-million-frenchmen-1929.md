@@ -795,10 +795,22 @@ people:
       role: "Musical Director"
       name: "Gene Salzer"
       person_id: "38032"
+    - department: "music"
+      role: "Composer"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "music"
+      role: "Lyricist"
+      name: "Cole Porter"
+      person_id: "19271"
     - department: "writing"
       role: "bookwriter"
       name: "Herbert Fields"
       person_id: "46592"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Herbert Fields"
+      person_id: "46593"
     - department: "direction"
       role: "director"
       name: "Edgar M Woolley"
@@ -815,6 +827,10 @@ people:
       role: "Director"
       name: "Monty Woolley"
       person_id: "81761"
+    - department: "direction"
+      role: "Director"
+      name: "Edgar M Woolley"
+      person_id: "26927"
     - department: "design"
       role: "costume designer"
       name: "James Reynolds"
@@ -833,6 +849,18 @@ people:
       person_id: "13092"
     - department: "design"
       role: "Costume Design"
+      name: "James Reynolds"
+      person_id: "52087"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Norman Bel Geddes"
+      person_id: "85359"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Brooks Costume Company"
+      person_id: "13092"
+    - department: "design"
+      role: "Costume Designer"
       name: "James Reynolds"
       person_id: "52087"
   producers:
@@ -1061,6 +1089,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Cole Porter |
+| Lyricist | Cole Porter |
 | Musical Director | Gene Salzer |
 | composer | Cole Porter |
 | musical director | Gene Salzer |
@@ -1070,7 +1100,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Larry Ceballos |
-| Director | Monty Woolley |
+| Director | Edgar M Woolley, Monty Woolley |
 | choreographer | Larry Ceballos |
 | director | Edgar M Woolley |
 
@@ -1079,7 +1109,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Brooks Costume Company, James Reynolds |
+| Costume Designer | Brooks Costume Company, James Reynolds |
 | Scenic Design | Norman Bel Geddes |
+| Scenic Designer | Norman Bel Geddes |
 | costume designer | James Reynolds |
 | scenic designer | Norman Bel Geddes |
 
@@ -1143,3 +1175,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Fifty Million Frenchmen](https://en.wikipedia.org/wiki/Fifty_Million_Frenchmen) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/fifty-million-frenchmen-10995): opening-night credits, orchestra and understudies.

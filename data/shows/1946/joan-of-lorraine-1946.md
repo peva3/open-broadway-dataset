@@ -206,6 +206,10 @@ people:
       role: "playwright"
       name: "Maxwell Anderson"
       person_id: "77521"
+    - department: "writing"
+      role: "Writer"
+      name: "Maxwell Anderson"
+      person_id: "77521"
     - department: "direction"
       role: "director"
       name: "Margo Jones"
@@ -228,6 +232,18 @@ people:
       person_id: "65733"
     - department: "design"
       role: "Lighting Design"
+      name: "Lee Simonson"
+      person_id: "65733"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lee Simonson"
+      person_id: "65733"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lee Simonson"
+      person_id: "65733"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Lee Simonson"
       person_id: "65733"
   producers:
@@ -445,8 +461,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lee Simonson |
+| Costume Designer | Lee Simonson |
 | Lighting Design | Lee Simonson |
+| Lighting Designer | Lee Simonson |
 | Scenic Design | Lee Simonson |
+| Scenic Designer | Lee Simonson |
 | lighting designer | Lee Simonson |
 
 ## Producing and Management
@@ -519,4 +538,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Joan of Lorraine](https://en.wikipedia.org/wiki/Joan_of_Lorraine) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/joan-of-lorraine-1483): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

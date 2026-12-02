@@ -145,12 +145,20 @@ people:
       role: "Staging"
       name: "Sidney Salkow"
       person_id: "100161"
+    - department: "direction"
+      role: "Director"
+      name: "Sidney Salkow"
+      person_id: "100161"
     - department: "design"
       role: "scenic designer"
       name: "Arthur P Segal"
       person_id: "7223"
     - department: "design"
       role: "Scenic Design"
+      name: "Arthur P Segal"
+      person_id: "7223"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Arthur P Segal"
       person_id: "7223"
   producers:
@@ -160,6 +168,9 @@ people:
     - role: "Producer"
       name: "Ray Golden"
       person_id: "91521"
+    - role: "Producer"
+      name: "Raymond Golden"
+      person_id: "91707"
   crew: []
   orchestra: []
   replacements: []
@@ -282,6 +293,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Sidney Salkow |
 | Staging | Sidney Salkow |
 | director (staging) | Sidney Salkow |
 
@@ -290,13 +302,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Arthur P Segal |
+| Scenic Designer | Arthur P Segal |
 | scenic designer | Arthur P Segal |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Ray Golden |
+| Producer | Ray Golden, Raymond Golden |
 | producer | Raymond Golden |
 
 ## Stage Crew
@@ -344,3 +357,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-skys-the-limit-10434): opening-night credits, orchestra and understudies.

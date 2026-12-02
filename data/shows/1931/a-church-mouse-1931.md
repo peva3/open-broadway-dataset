@@ -98,6 +98,10 @@ people:
       role: "Writer"
       name: "Ladislaus Fodor"
       person_id: "pbp-ladislausfodor"
+    - department: "writing"
+      role: "Writer"
+      name: "Ladislas Fodor"
+      person_id: "ibdbp-ladislasfodor"
     - department: "direction"
       role: "director (staging)"
       name: "Melville Burke"
@@ -106,12 +110,20 @@ people:
       role: "Staging"
       name: "Melville Burke"
       person_id: "78147"
+    - department: "direction"
+      role: "Director"
+      name: "Melville Burke"
+      person_id: "78147"
     - department: "design"
       role: "scenic designer"
       name: "Livingston Platt"
       person_id: "68124"
     - department: "design"
       role: "Scenic Design"
+      name: "Livingston Platt"
+      person_id: "68124"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Livingston Platt"
       person_id: "68124"
   producers:
@@ -238,6 +250,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Melville Burke |
 | Staging | Melville Burke |
 | director (staging) | Melville Burke |
 
@@ -246,6 +259,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Livingston Platt |
+| Scenic Designer | Livingston Platt |
 | scenic designer | Livingston Platt |
 
 ## Producing and Management
@@ -300,3 +314,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-church-mouse-11422): opening-night credits, orchestra and understudies.

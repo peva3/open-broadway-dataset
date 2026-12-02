@@ -105,6 +105,10 @@ people:
       role: "Writer"
       name: "Davis Snow"
       person_id: "22468"
+    - department: "direction"
+      role: "Publicity Director"
+      name: "Joseph Heidt"
+      person_id: "90523"
     - department: "design"
       role: "scenic designer"
       name: "Eldon Elder"
@@ -121,6 +125,18 @@ people:
       role: "Costume Design"
       name: "Ruth Morley"
       person_id: "97332"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Eldon Elder"
+      person_id: "28962"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ruth Morley"
+      person_id: "97332"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Eldon Elder"
+      person_id: "28962"
   producers:
     - role: "producer"
       name: "Tait Buell"
@@ -135,6 +151,12 @@ people:
     - role: "Stage Manager"
       name: "Gene Parlowin"
       person_id: "38010"
+    - role: "Company Manager"
+      name: "Hal Grossman"
+      person_id: "42893"
+    - role: "Production Stage Manager"
+      name: "Willis E. Gould"
+      person_id: "ibdbp-willisegould"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -249,14 +271,19 @@ No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Publicity Director | Joseph Heidt |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
 | Costume Design | Ruth Morley |
+| Costume Designer | Ruth Morley |
+| Lighting Designer | Eldon Elder |
 | Scenic Design | Eldon Elder |
+| Scenic Designer | Eldon Elder |
 | costume designer | Ruth Morley |
 | scenic designer | Eldon Elder |
 
@@ -271,6 +298,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Hal Grossman |
+| Production Stage Manager | Willis E. Gould |
 | Stage Manager | Gene Parlowin |
 | stage manager | Gene Parlowin |
 
@@ -314,3 +343,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-long-days-1941): opening-night credits, orchestra and understudies.

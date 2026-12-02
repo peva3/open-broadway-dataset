@@ -134,6 +134,10 @@ people:
       role: "Staging"
       name: "Harry Wagstaff Gribble"
       person_id: "44489"
+    - department: "direction"
+      role: "Director"
+      name: "Harry Wagstaff Gribble"
+      person_id: "44489"
   producers:
     - role: "producer"
       name: "William Powell"
@@ -141,6 +145,9 @@ people:
     - role: "Producer"
       name: "William H Powell"
       person_id: "110767"
+    - role: "Producer"
+      name: "William Powell"
+      person_id: "111331"
   crew: []
   orchestra: []
   replacements: []
@@ -262,6 +269,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harry Wagstaff Gribble |
 | Staging | Harry Wagstaff Gribble |
 | director (staging) | Harry Wagstaff Gribble |
 
@@ -273,7 +281,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | William H Powell |
+| Producer | William H Powell, William Powell |
 | producer | William Powell |
 
 ## Stage Crew
@@ -321,3 +329,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/revolt-10764): opening-night credits, orchestra and understudies.

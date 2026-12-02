@@ -427,6 +427,18 @@ people:
       role: "Costume Design"
       name: "Paul Du+Pont"
       person_id: "87569"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William De Forest"
+      person_id: "110480"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Paul Du+Pont"
+      person_id: "87569"
   producers:
     - role: "producer"
       name: "Albert H Rosen"
@@ -614,7 +626,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Paul Du+Pont |
+| Costume Designer | Paul Du+Pont |
 | Scenic Design | Ben Edwards, William De Forest |
+| Scenic Designer | Ben Edwards, William De Forest |
 | costume designer | Paul Du+Pont |
 | scenic designer | William De Forest |
 
@@ -673,3 +687,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Diamond Lil (play)](https://en.wikipedia.org/wiki/Diamond_Lil_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/diamond-lil-2107): opening-night credits, orchestra and understudies.

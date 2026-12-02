@@ -79,6 +79,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Elvira"
+      performer: "Leonora Corbett"
+      person_id: "66519"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edith"
+      performer: "Jacqueline Clarke"
+      person_id: "50938"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Bradman"
+      performer: "Phyllis Joyce"
+      person_id: "90061"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -99,6 +120,10 @@ people:
       role: "Staging"
       name: "John C Wilson"
       person_id: "57054"
+    - department: "direction"
+      role: "Director"
+      name: "John C Wilson"
+      person_id: "57054"
     - department: "design"
       role: "scenic designer"
       name: "Stewart Chaney"
@@ -107,11 +132,34 @@ people:
       role: "Scenic Design"
       name: "Stewart Chaney"
       person_id: "101745"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Wigs by"
+      name: "Alfred Barris"
+      person_id: "2867"
   producers:
     - role: "Producer"
       name: "John C Wilson"
       person_id: "57054"
-  crew: []
+  crew:
+    - role: "General Manager"
+      name: "C W Hobbs"
+      person_id: "13858"
+    - role: "Company Manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "Stage Manager"
+      name: "Ward Bishop"
+      person_id: "109429"
+    - role: "Assistant Stage Manager"
+      name: "Robert Calley"
+      person_id: "93844"
+    - role: "Press Representative"
+      name: "Willard Keefe"
+      person_id: "110103"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -154,7 +202,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -208,9 +255,12 @@ No pre-Broadway engagement recorded.
 | Charles | Clifton Webb |
 | Doctor Bradman | Philip Tonge |
 | Edith | Doreen Lang |
+| Edith | Jacqueline Clarke |
 | Elvira | Haila Stoddard |
+| Elvira | Leonora Corbett |
 | Madame Arcati | Mildred Natwick |
 | Mrs. Bradman | Valerie Cossart |
+| Mrs. Bradman | Phyllis Joyce |
 | Ruth | Peggy Wood |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -235,6 +285,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John C Wilson |
 | Staging | John C Wilson |
 | director (staging) | John C Wilson |
 
@@ -243,6 +294,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Stewart Chaney |
+| Scenic Designer | Stewart Chaney |
+| Wigs by | Alfred Barris |
 | scenic designer | Stewart Chaney |
 
 ## Producing and Management
@@ -253,7 +306,13 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Robert Calley |
+| Company Manager | C Edwin Knill |
+| General Manager | C W Hobbs |
+| Press Representative | Willard Keefe |
+| Stage Manager | Ward Bishop |
 
 ## Orchestra
 
@@ -288,7 +347,6 @@ Ruth's ghost immediately comes back for revenge on Elvira, and though Charles ca
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
@@ -301,3 +359,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Blithe Spirit (play)](https://en.wikipedia.org/wiki/Blithe_Spirit_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/blithe-spirit-morosco-theatre-vault-0000002453): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/blithe-spirit-1127): opening-night credits, orchestra and understudies.

@@ -79,6 +79,69 @@ people:
       start: null
       end: null
       note: null
+    - character: "Canio"
+      performer: "Norbert Ardelli"
+      person_id: "85239"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nedda"
+      performer: "Natalie Bodanya"
+      person_id: "83787"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tonio"
+      performer: "John DeSurra"
+      person_id: "57252"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beppo"
+      performer: "Romolo Di Spirito"
+      person_id: "95592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nedda"
+      performer: "Irma Gonzalez"
+      person_id: "48667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Silvio"
+      performer: "Eduardo Rael"
+      person_id: "27625"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Canio"
+      performer: "Eric Rowton"
+      person_id: "31239"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beppo"
+      performer: "Arthur Ulisse"
+      person_id: "7353"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tonio"
+      performer: "Jess Walters"
+      person_id: "55091"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -99,8 +162,16 @@ people:
       role: "Musical Director"
       name: "Julius Rudel"
       person_id: "61356"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jean Morel"
+      person_id: "53677"
     - department: "writing"
       role: "Libretto"
+      name: "Ruggiero Leoncavallo"
+      person_id: "96856"
+    - department: "writing"
+      role: "Writer"
       name: "Ruggiero Leoncavallo"
       person_id: "96856"
     - department: "direction"
@@ -111,6 +182,10 @@ people:
       role: "Staging"
       name: "Eugene S Bryden"
       person_id: "32433"
+    - department: "direction"
+      role: "Director"
+      name: "William Wymetal"
+      person_id: "111734"
     - department: "design"
       role: "scenic designer"
       name: "Richard Rychtarik"
@@ -206,13 +281,22 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Beppo | Arthur Ulisse |
 | Beppo | Nathaniel Sprinzena |
+| Beppo | Romolo Di Spirito |
+| Canio | Eric Rowton |
 | Canio | John Dudley |
+| Canio | Norbert Ardelli |
 | Canio | Rafael La Gares |
 | Canio | Rafael Lagares |
 | Nedda | Helen George |
+| Nedda | Irma Gonzalez |
+| Nedda | Natalie Bodanya |
+| Silvio | Eduardo Rael |
 | Silvio | Gordon Dilworth |
 | Tonio | Todd Duncan |
+| Tonio | Jess Walters |
+| Tonio | John DeSurra |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -232,7 +316,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Musical Director | Julius Rudel, Laszlo Halasz |
+| Musical Director | Jean Morel, Julius Rudel, Laszlo Halasz |
 | composer | Ruggiero Leoncavallo |
 | musical director | Julius Rudel |
 
@@ -240,6 +324,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | William Wymetal |
 | Staging | Eugene S Bryden |
 | director (staging) | Eugene S Bryden |
 
@@ -301,3 +386,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/pagliacci-471125): opening-night credits, orchestra and understudies.

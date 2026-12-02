@@ -445,8 +445,20 @@ people:
       role: "Musical Director"
       name: "Stanley Bennett"
       person_id: "100845"
+    - department: "music"
+      role: "Composer"
+      name: "J C Johnson"
+      person_id: "49300"
+    - department: "music"
+      role: "Lyricist"
+      name: "J C Johnson"
+      person_id: "49300"
     - department: "writing"
       role: "bookwriter"
+      name: "Garland Howard"
+      person_id: "37611"
+    - department: "writing"
+      role: "Book Writer"
       name: "Garland Howard"
       person_id: "37611"
     - department: "direction"
@@ -465,6 +477,10 @@ people:
       role: "Choreography"
       name: "Speedy Smith"
       person_id: "100665"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Speedy Smith"
+      person_id: "100665"
     - department: "design"
       role: "costume designer"
       name: "Hilda Farnham"
@@ -475,6 +491,14 @@ people:
       person_id: "19001"
     - department: "design"
       role: "Costume Design"
+      name: "Hilda Farnham"
+      person_id: "46985"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Cleon Throckmorton"
+      person_id: "19001"
+    - department: "design"
+      role: "Costume Designer"
       name: "Hilda Farnham"
       person_id: "46985"
   producers:
@@ -646,6 +670,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | J C Johnson |
+| Lyricist | J C Johnson |
 | Musical Director | Stanley Bennett |
 | composer | J C Johnson |
 | musical director | Stanley Bennett |
@@ -654,7 +680,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Choreographer | Lawrence Deas |
+| Choreographer | Lawrence Deas, Speedy Smith |
 | Choreography | Speedy Smith |
 | Director | Cleon Throckmorton |
 | choreographer | Speedy Smith |
@@ -664,7 +690,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Hilda Farnham |
+| Costume Designer | Hilda Farnham |
 | Scenic Design | Cleon Throckmorton |
+| Scenic Designer | Cleon Throckmorton |
 | costume designer | Hilda Farnham |
 
 ## Producing and Management
@@ -724,3 +752,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/change-your-luck-11126): opening-night credits, orchestra and understudies.

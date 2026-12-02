@@ -45,6 +45,14 @@ people:
       role: "composer"
       name: "Aaron Copeland"
       person_id: "463"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Aaron Copland"
+      person_id: "pbp-aaroncopland"
+    - department: "writing"
+      role: "Writer"
+      name: "Irwin Shaw"
+      person_id: "48841"
   producers: []
   crew: []
   orchestra: []
@@ -165,6 +173,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Incidental music by | Aaron Copland |
 | composer | Aaron Copeland |
 
 ## Direction and Choreography
@@ -227,3 +236,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Quiet City](https://en.wikipedia.org/wiki/Quiet_City) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/quiet-city-13378): opening-night credits, orchestra and understudies.

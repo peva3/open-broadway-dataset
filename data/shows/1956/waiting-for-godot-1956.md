@@ -122,6 +122,14 @@ people:
       role: "Costume Design"
       name: "Stanley Simmons"
       person_id: "100957"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Louis Kennel"
+      person_id: "69152"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Stanley Simmons"
+      person_id: "100957"
   producers:
     - role: "producer (by arrangement with)"
       name: "Independent Plays Limited"
@@ -154,6 +162,9 @@ people:
     - role: "General Press Representative"
       name: "Seymour Krawitz"
       person_id: "99379"
+    - role: "General Manager"
+      name: "Ben Boyar"
+      person_id: "9147"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -285,7 +296,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Stanley Simmons |
+| Costume Designer | Stanley Simmons |
 | Scenic Design | Louis Kennel |
+| Scenic Designer | Louis Kennel |
 | costume designer | Stanley Simmons |
 | scenic designer | Louis Kennel |
 
@@ -301,7 +314,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Ben A Boyar |
+| General Manager | Ben A Boyar, Ben Boyar |
 | General Press Representative | Betty Lee Hunt, Bill Doll, Martin Shwartz, Seymour Krawitz |
 | Stage Manager | Oliver K Berg |
 | assistant stage manager | Oliver K Berg |
@@ -356,3 +369,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Waiting for Godot](https://en.wikipedia.org/wiki/Waiting_for_Godot) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/waiting-for-godot-john-golden-theatre-vault-0000008463): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/waiting-for-godot-2412): opening-night credits, orchestra and understudies.

@@ -127,12 +127,20 @@ people:
       role: "Staging"
       name: "Rose Franken"
       person_id: "96105"
+    - department: "direction"
+      role: "Director"
+      name: "Rose Franken"
+      person_id: "96105"
     - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
     - department: "design"
       role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Raymond Sovey"
       person_id: "91802"
   producers:
@@ -275,6 +283,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Rose Franken |
 | Staging | Rose Franken |
 | director (staging) | Rose Franken |
 
@@ -283,6 +292,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Raymond Sovey |
+| Scenic Designer | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
@@ -340,3 +350,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Outrageous Fortune (play)](https://en.wikipedia.org/wiki/Outrageous_Fortune_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/outrageous-fortune-1351): opening-night credits, orchestra and understudies.

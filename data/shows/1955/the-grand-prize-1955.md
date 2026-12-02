@@ -93,7 +93,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Green, George"
+      performer: "Perry Bruskin"
+      person_id: "88929"
+      covers: null
+      start: null
+      end: null
+    - character: "Lucille Cotton"
+      performer: "Gaye Jordan"
+      person_id: "37839"
+      covers: null
+      start: null
+      end: null
+    - character: "Robert Meredith, Edward Martin, John Condon Mitchell"
+      performer: "John Newland"
+      person_id: "58235"
+      covers: null
+      start: null
+      end: null
+    - character: "Kate Wilson"
+      performer: "Nancy Wickwire"
+      person_id: "83620"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -113,6 +137,10 @@ people:
       role: "Staging"
       name: "Shepard Traube"
       person_id: "99749"
+    - department: "direction"
+      role: "Director"
+      name: "Shepard Traube"
+      person_id: "99749"
     - department: "design"
       role: "scenic designer"
       name: "Pat Campbell"
@@ -123,6 +151,14 @@ people:
       person_id: "86771"
     - department: "design"
       role: "Lighting Design"
+      name: "Pat Campbell"
+      person_id: "86771"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Pat Campbell"
+      person_id: "86771"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Pat Campbell"
       person_id: "86771"
   producers:
@@ -139,6 +175,18 @@ people:
     - role: "Stage Manager"
       name: "Bill Ross"
       person_id: "11259"
+    - role: "General Manager"
+      name: "JH Del Bondio"
+      person_id: "49908"
+    - role: "Press Representative"
+      name: "George Ross"
+      person_id: "39330"
+    - role: "Press Associate"
+      name: "Madi Blitzstein"
+      person_id: "71472"
+    - role: "Advertising Consultant"
+      name: "Ingram Ash"
+      person_id: "48294"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -175,12 +223,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -237,7 +283,12 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Green, George | Perry Bruskin | Understudy/Swing |
+| Kate Wilson | Nancy Wickwire | Understudy/Swing |
+| Lucille Cotton | Gaye Jordan | Understudy/Swing |
+| Robert Meredith, Edward Martin, John Condon Mitchell | John Newland | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -255,6 +306,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Shepard Traube |
 | Staging | Shepard Traube |
 | director (staging) | Shepard Traube |
 
@@ -263,7 +315,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Pat Campbell |
+| Lighting Designer | Pat Campbell |
 | Scenic Design | Pat Campbell |
+| Scenic Designer | Pat Campbell |
 | scenic designer | Pat Campbell |
 
 ## Producing and Management
@@ -276,6 +330,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising Consultant | Ingram Ash |
+| General Manager | JH Del Bondio |
+| Press Associate | Madi Blitzstein |
+| Press Representative | George Ross |
 | Stage Manager | Bill Ross, Perry Bruskin |
 | stage manager | Bill Ross |
 
@@ -308,7 +366,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -316,8 +373,9 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-grand-prize-2495): opening-night credits, orchestra and understudies.

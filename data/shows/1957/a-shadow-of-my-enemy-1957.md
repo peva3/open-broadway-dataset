@@ -172,6 +172,10 @@ people:
       role: "Conductor"
       name: "Noah Greenberg"
       person_id: "85055"
+    - department: "music"
+      role: "Composer"
+      name: "Seymour Barab"
+      person_id: "99367"
     - department: "writing"
       role: "playwright"
       name: "Sol Stein"
@@ -200,6 +204,14 @@ people:
       role: "Lighting Design"
       name: "Donald Oenslager"
       person_id: "24343"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
   producers:
     - role: "assistant to the producer"
       name: "Michael Shurtleff"
@@ -210,6 +222,9 @@ people:
     - role: "Producer"
       name: "Nick Mayo"
       person_id: "84690"
+    - role: "Assistant to the Producer"
+      name: "Michael Shurtleff"
+      person_id: "79177"
   crew:
     - role: "press representative"
       name: "Bernard Simon"
@@ -238,6 +253,9 @@ people:
     - role: "Press Representative"
       name: "Bernard Simon"
       person_id: "9686"
+    - role: "Press Representative"
+      name: "Harvey Sabinson"
+      person_id: "ibdbp-harveysabinson"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -359,6 +377,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Seymour Barab |
 | Conductor | Noah Greenberg |
 | composer | Seymour Barab |
 | conductor | Noah Greenberg |
@@ -375,13 +394,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Donald Oenslager |
+| Lighting Designer | Donald Oenslager |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | lighting designer | Donald Oenslager |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Michael Shurtleff |
 | Producer | Nick Mayo |
 | assistant to the producer | Michael Shurtleff |
 | producer | "ii" Nick Mayo |
@@ -392,7 +414,7 @@ No guest appearances recorded.
 | --- | --- |
 | Company Manager | Joe Roth |
 | General Manager | Morris Jacobs |
-| Press Representative | Bernard Simon, David Powers, Harvey B Sabinson |
+| Press Representative | Bernard Simon, David Powers, Harvey B Sabinson, Harvey Sabinson |
 | Production Stage Manager | Ross Bowman |
 | Stage Manager | Allan Frank |
 | press representative | Bernard Simon |
@@ -440,3 +462,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-shadow-of-my-enemy-2663): opening-night credits, orchestra and understudies.

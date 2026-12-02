@@ -124,12 +124,20 @@ people:
       role: "Staging"
       name: "Frederick Stanhope"
       person_id: "37057"
+    - department: "direction"
+      role: "Director"
+      name: "Frederick Stanhope"
+      person_id: "37057"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
     - department: "design"
       role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Jo Mielziner"
       person_id: "55771"
   producers:
@@ -164,6 +172,9 @@ people:
     - role: "Press Representative"
       name: "John Peter Toohey"
       person_id: "58333"
+    - role: "Stage Manager"
+      name: "John Sola"
+      person_id: "58574"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -281,6 +292,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Frederick Stanhope |
 | Staging | Frederick Stanhope |
 | director (staging) | Frederick Stanhope |
 
@@ -289,6 +301,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
@@ -305,6 +318,7 @@ No music credits recorded.
 | Company Manager | Howard Smith |
 | General Manager | Forrest C Haring |
 | Press Representative | John Peter Toohey |
+| Stage Manager | John Sola |
 | company manager | Howard Smith |
 | general manager | Forrest C Haring |
 | press representative | John Peter Toohey |
@@ -350,3 +364,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/jenny-10950): opening-night credits, orchestra and understudies.

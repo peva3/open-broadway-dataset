@@ -127,6 +127,10 @@ people:
       role: "Staging"
       name: "John C Wilson"
       person_id: "57054"
+    - department: "direction"
+      role: "Director"
+      name: "John C Wilson"
+      person_id: "57054"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
@@ -141,6 +145,18 @@ people:
       person_id: "24343"
     - department: "design"
       role: "Costume Design"
+      name: "Sylvia Saal"
+      person_id: "102714"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Castillo"
+      person_id: "ibdbp-castillo"
+    - department: "design"
+      role: "Costume Designer"
       name: "Sylvia Saal"
       person_id: "102714"
   producers:
@@ -276,6 +292,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John C Wilson |
 | Staging | John C Wilson |
 | director (staging) | John C Wilson |
 
@@ -284,7 +301,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Sylvia Saal |
+| Costume Designer | Castillo, Sylvia Saal |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | costume designer | Sylvia Saal |
 | scenic designer | Donald Oenslager |
 
@@ -339,3 +358,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Present Laughter](https://en.wikipedia.org/wiki/Present_Laughter) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com/broadway-production/present-laughter-1473): opening-night credits, orchestra and understudies.

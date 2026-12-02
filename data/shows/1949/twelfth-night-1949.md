@@ -197,6 +197,10 @@ people:
       role: "Playwright"
       name: "William Shakespeare"
       person_id: "111483"
+    - department: "writing"
+      role: "Writer"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "director"
       name: "Valentine Windt"
@@ -215,6 +219,14 @@ people:
       person_id: "69152"
     - department: "design"
       role: "Costume Design"
+      name: "Louis Kennel"
+      person_id: "69152"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Louis Kennel"
+      person_id: "69152"
+    - department: "design"
+      role: "Costume Designer"
       name: "Louis Kennel"
       person_id: "69152"
   producers:
@@ -413,7 +425,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Louis Kennel |
+| Costume Designer | Louis Kennel |
 | Scenic Design | Louis Kennel |
+| Scenic Designer | Louis Kennel |
 | scenic designer | Louis Kennel |
 
 ## Producing and Management
@@ -502,4 +516,5 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Twelfth Night](https://en.wikipedia.org/wiki/Twelfth_Night) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/twelfth-night-empire-theatre-vault-0000003951): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/twelfth-night-2117): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

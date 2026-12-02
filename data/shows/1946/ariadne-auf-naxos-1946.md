@@ -178,6 +178,10 @@ people:
       role: "composer"
       name: "Richard Strauss"
       person_id: "93176"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Strauss"
+      person_id: "93176"
     - department: "writing"
       role: "librettist"
       name: "Hugo Von Hofmannstahl"
@@ -186,12 +190,20 @@ people:
       role: "Libretto"
       name: "Hugo Von Hofmannstahl"
       person_id: "47782"
+    - department: "writing"
+      role: "Libretto by"
+      name: "Hugo Von Hofmannstahl"
+      person_id: "47782"
     - department: "direction"
       role: "director (staging)"
       name: "Leopold Sachse"
       person_id: "66569"
     - department: "direction"
       role: "Staging"
+      name: "Leopold Sachse"
+      person_id: "66569"
+    - department: "direction"
+      role: "Director"
       name: "Leopold Sachse"
       person_id: "66569"
     - department: "design"
@@ -208,6 +220,14 @@ people:
       person_id: "42755"
     - department: "design"
       role: "Costume Design"
+      name: "Paul Engel"
+      person_id: "87585"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "HA Condell"
+      person_id: "42755"
+    - department: "design"
+      role: "Costume Designer"
       name: "Paul Engel"
       person_id: "87585"
   producers:
@@ -342,12 +362,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Richard Strauss |
 | composer | Richard Strauss |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Leopold Sachse |
 | Staging | Leopold Sachse |
 | director (staging) | Leopold Sachse |
 
@@ -356,7 +378,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Paul Engel |
+| Costume Designer | Paul Engel |
 | Scenic Design | HA Condell |
+| Scenic Designer | HA Condell |
 | costume designer | Paul Engel |
 | scenic designer | HA Condell |
 
@@ -418,3 +442,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/ariadne-auf-naxos-city-center-vault-0000013536): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/ariadne-auf-naxos-473532): opening-night credits, orchestra and understudies.

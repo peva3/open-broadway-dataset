@@ -113,6 +113,10 @@ people:
       role: "Staging"
       name: "J J White"
       person_id: "49553"
+    - department: "direction"
+      role: "Director"
+      name: "J J White"
+      person_id: "49553"
   producers:
     - role: "producer"
       name: "Hale Francisco"
@@ -238,6 +242,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | J J White |
 | Staging | J J White |
 | director (staging) | J J White |
 
@@ -297,3 +302,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/angeline-moves-in-11532): opening-night credits, orchestra and understudies.

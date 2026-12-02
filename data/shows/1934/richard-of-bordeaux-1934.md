@@ -213,6 +213,10 @@ people:
       role: "Writer"
       name: "Elizabeth Mackintosh"
       person_id: "pbp-elizabethmackintosh"
+    - department: "writing"
+      role: "Writer"
+      name: "Gordon Daviot"
+      person_id: "ibdbp-gordondaviot"
     - department: "direction"
       role: "director (staging)"
       name: "William Mollison"
@@ -221,12 +225,20 @@ people:
       role: "Staging"
       name: "William Mollison"
       person_id: "111192"
+    - department: "direction"
+      role: "Director"
+      name: "William Mollison"
+      person_id: "111192"
     - department: "design"
       role: "scenic designer"
       name: "P Dodd Ackerman"
       person_id: "86450"
     - department: "design"
       role: "Scenic Design"
+      name: "P Dodd Ackerman"
+      person_id: "86450"
+    - department: "design"
+      role: "Scenic Designer"
       name: "P Dodd Ackerman"
       person_id: "86450"
   producers:
@@ -379,6 +391,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | William Mollison |
 | Staging | William Mollison |
 | director (staging) | William Mollison |
 
@@ -387,6 +400,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | P Dodd Ackerman |
+| Scenic Designer | P Dodd Ackerman |
 | scenic designer | P Dodd Ackerman |
 
 ## Producing and Management
@@ -441,3 +455,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Richard of Bordeaux](https://en.wikipedia.org/wiki/Richard_of_Bordeaux) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/richard-of-bordeaux-11836): opening-night credits, orchestra and understudies.

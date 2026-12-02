@@ -250,6 +250,10 @@ people:
       role: "Staging"
       name: "José Ferrer"
       person_id: "60417"
+    - department: "direction"
+      role: "Director"
+      name: "Joseph Kramm"
+      person_id: "59738"
     - department: "design"
       role: "costume designer"
       name: "Emeline Roche"
@@ -270,6 +274,18 @@ people:
       role: "Costume Design"
       name: "Emeline C Roche"
       person_id: "30543"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Emeline Roche"
+      person_id: "30546"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -432,6 +448,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joseph Kramm |
 | Staging | Joseph Kramm, José Ferrer |
 | director (staging) | Joseph Kramm |
 
@@ -440,8 +457,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Emeline C Roche |
+| Costume Designer | Emeline Roche |
 | Lighting Design | Howard Bay |
+| Lighting Designer | Howard Bay |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 | costume designer | Emeline Roche |
 | lighting designer | Howard Bay |
 
@@ -507,3 +527,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Shrike (play)](https://en.wikipedia.org/wiki/The_Shrike_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-shrike-477847): opening-night credits, orchestra and understudies.

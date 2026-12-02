@@ -93,6 +93,10 @@ people:
       role: "Scenic Designer"
       name: "Nicholas Yellenti"
       person_id: "84631"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Yellenti"
+      person_id: "ibdbp-yellenti"
   producers:
     - role: "Producer"
       name: "Gustav Blum"
@@ -255,7 +259,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Scenic Designer | Nicholas Yellenti |
+| Scenic Designer | Nicholas Yellenti, Yellenti |
 | scenic designer | Nicholas Yellenti |
 
 ## Producing and Management
@@ -320,3 +324,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Her First Affaire](https://en.wikipedia.org/wiki/Her_First_Affaire) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/her-first-affaire-10352): opening-night credits, orchestra and understudies.

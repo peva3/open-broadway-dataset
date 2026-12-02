@@ -383,12 +383,20 @@ people:
       role: "Choral Director"
       name: "Eva Jessye"
       person_id: "32612"
+    - department: "music"
+      role: "Composer"
+      name: "Virgil Thomson"
+      person_id: "107771"
     - department: "writing"
       role: "libretto"
       name: "Gertrude Stein"
       person_id: "40371"
     - department: "writing"
       role: "Libretto"
+      name: "Gertrude Stein"
+      person_id: "40371"
+    - department: "writing"
+      role: "Libretto by"
       name: "Gertrude Stein"
       person_id: "40371"
     - department: "direction"
@@ -427,6 +435,26 @@ people:
       role: "Costume Design"
       name: "Kate Drain Lawson"
       person_id: "62023"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Florine Stettheimer"
+      person_id: "34357"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Kate Drain Lawson"
+      person_id: "62023"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Florine Stettheimer"
+      person_id: "34357"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Kate Drain Lawson"
+      person_id: "62023"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Abe Feder"
+      person_id: "99410"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -600,6 +628,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choral Director | Eva Jessye |
+| Composer | Virgil Thomson |
 | Musical Director | Alexander Smallens |
 | choral director | Eva Jessye |
 | composer | Virgil Thomson |
@@ -618,7 +647,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Florine Stettheimer, Kate Drain Lawson |
+| Costume Designer | Florine Stettheimer, Kate Drain Lawson |
+| Lighting Designer | Abe Feder |
 | Scenic Design | Florine Stettheimer, Kate Drain Lawson |
+| Scenic Designer | Florine Stettheimer, Kate Drain Lawson |
 | lighting designer | Abe Feder |
 | scenic designer | Florine Stettheimer |
 
@@ -683,3 +715,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/four-saints-in-three-acts-44th-street-theatre-vault-0000011452): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/four-saints-in-three-acts-11839): opening-night credits, orchestra and understudies.

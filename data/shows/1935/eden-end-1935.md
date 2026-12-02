@@ -99,12 +99,20 @@ people:
       role: "Staging"
       name: "Auriol Lee"
       person_id: "7767"
+    - department: "direction"
+      role: "Director"
+      name: "Auriol Lee"
+      person_id: "7767"
     - department: "design"
       role: "scenic designer"
       name: "Kate Drain Lawson"
       person_id: "62023"
     - department: "design"
       role: "Scenic Design"
+      name: "Kate Drain Lawson"
+      person_id: "62023"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Kate Drain Lawson"
       person_id: "62023"
   producers:
@@ -237,6 +245,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Auriol Lee |
 | Staging | Auriol Lee |
 | director (staging) | Auriol Lee |
 
@@ -245,6 +254,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Kate Drain Lawson |
+| Scenic Designer | Kate Drain Lawson |
 | scenic designer | Kate Drain Lawson |
 
 ## Producing and Management
@@ -307,3 +317,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Eden End](https://en.wikipedia.org/wiki/Eden_End) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/eden-end-12005): opening-night credits, orchestra and understudies.

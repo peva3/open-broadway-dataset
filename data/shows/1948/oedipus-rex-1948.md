@@ -71,6 +71,10 @@ people:
       role: "Director"
       name: "Tyrone Guthrie"
       person_id: "106367"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Sebba"
+      person_id: "ibdbp-sebba"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -213,7 +217,9 @@ No music credits recorded.
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Scenic Designer | Sebba |
 
 ## Producing and Management
 
@@ -279,3 +285,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Oedipus Rex](https://en.wikipedia.org/wiki/Oedipus_Rex) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/oedipus-rex-2010): opening-night credits, orchestra and understudies.

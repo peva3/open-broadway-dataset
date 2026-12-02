@@ -276,6 +276,14 @@ people:
       role: "Costume Design"
       name: "Aline Bernstein"
       person_id: "3554"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Aline Bernstein"
+      person_id: "3554"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Aline Bernstein"
+      person_id: "3554"
   producers:
     - role: "producer"
       name: "Lars Nordenson"
@@ -443,7 +451,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Aline Bernstein |
+| Costume Designer | Aline Bernstein |
 | Scenic Design | Aline Bernstein |
+| Scenic Designer | Aline Bernstein |
 | costume designer | Aline Bernstein |
 
 ## Producing and Management
@@ -503,3 +513,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [An Enemy of the People](https://en.wikipedia.org/wiki/An_Enemy_of_the_People) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/an-enemy-of-the-people-broadhurst-theatre-vault-0000002089): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/an-enemy-of-the-people-1901): opening-night credits, orchestra and understudies.

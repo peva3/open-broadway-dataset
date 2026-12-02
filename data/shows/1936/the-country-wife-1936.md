@@ -247,6 +247,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Inge Hardison"
+      person_id: "48281"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -267,12 +274,20 @@ people:
       role: "Staging"
       name: "Gilbert Miller"
       person_id: "40491"
+    - department: "direction"
+      role: "Director"
+      name: "Gilbert Miller"
+      person_id: "40491"
     - department: "design"
       role: "scenic designer"
       name: "Oliver Messel"
       person_id: "85981"
     - department: "design"
       role: "Scenic Design"
+      name: "Oliver Messel"
+      person_id: "85981"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Oliver Messel"
       person_id: "85981"
   producers:
@@ -393,6 +408,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Flora Campbell |
 | Ensemble | Frances Greet |
 | Ensemble | Alice Thompson |
+| Ensemble | Inge Hardison |
 | Ensemble | Lewis Sealy |
 | Ensemble | Linda Lee |
 | Ensemble | Reginald Stanborough |
@@ -436,6 +452,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gilbert Miller |
 | Staging | Gilbert Miller |
 | director (staging) | Gilbert Miller |
 
@@ -444,6 +461,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Oliver Messel |
+| Scenic Designer | Oliver Messel |
 | scenic designer | Oliver Messel |
 
 ## Producing and Management
@@ -500,3 +518,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Country Wife](https://en.wikipedia.org/wiki/The_Country_Wife) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-country-wife-12178): opening-night credits, orchestra and understudies.

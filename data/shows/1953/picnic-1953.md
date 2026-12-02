@@ -155,6 +155,18 @@ people:
       role: "Costume Design"
       name: "Mildred Trebor"
       person_id: "79910"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Mildred Trebor"
+      person_id: "79910"
   producers:
     - role: "Producer"
       name: "Joshua Logan"
@@ -205,6 +217,9 @@ people:
     - role: "Company Manager"
       name: "Peter Davis"
       person_id: "89097"
+    - role: "Company Manager"
+      name: "James Miller"
+      person_id: "51920"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -443,8 +458,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Mildred Trebor |
+| Costume Designer | Mildred Trebor |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | Mildred Trebor |
 | lighting designer | Jo Mielziner |
 
@@ -458,7 +476,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | James S Miller, Peter Davis |
+| Company Manager | James Miller, James S Miller, Peter Davis |
 | Master Electrician | John Davis |
 | Press Assistant | Betty Lee Hunt |
 | Press Representative | Abner D Klipstein, Leo Freedman |
@@ -529,5 +547,6 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Picnic (play)](https://en.wikipedia.org/wiki/Picnic_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/picnic-music-box-theatre-vault-0000002643): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/picnic-2220): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

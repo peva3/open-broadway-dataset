@@ -162,6 +162,10 @@ people:
       role: "Director"
       name: "Guthrie McClintic"
       person_id: "42299"
+    - department: "direction"
+      role: "ANTA Theatre Managing Director"
+      name: "Louis A Lotito"
+      person_id: "68977"
     - department: "design"
       role: "hair designer"
       name: "Alfred Barris"
@@ -178,6 +182,18 @@ people:
       role: "Costume Design"
       name: "Oliver Messel"
       person_id: "85981"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Messel"
+      person_id: "85981"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Oliver Messel"
+      person_id: "85981"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Barris"
+      person_id: "ibdbp-barris"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. H.m. Tennent"
@@ -380,6 +396,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| ANTA Theatre Managing Director | Louis A Lotito |
 | Director | Guthrie McClintic |
 | director | Guthrie McClintic |
 
@@ -388,7 +405,10 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Oliver Messel |
+| Costume Designer | Oliver Messel |
+| Hair Designer | Barris |
 | Scenic Design | Oliver Messel |
+| Scenic Designer | Oliver Messel |
 | costume designer | Oliver Messel |
 | hair designer | Alfred Barris |
 
@@ -468,4 +488,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Dark Is Light Enough](https://en.wikipedia.org/wiki/The_Dark_Is_Light_Enough) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-dark-is-light-enough-2503): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

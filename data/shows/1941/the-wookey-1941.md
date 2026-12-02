@@ -219,6 +219,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mrs. Wookey"
+      performer: "Norah Howard"
+      person_id: "85231"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -239,6 +246,10 @@ people:
       role: "Staging"
       name: "Robert B Sinclair"
       person_id: "93721"
+    - department: "direction"
+      role: "Director"
+      name: "Robert B Sinclair"
+      person_id: "93721"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
@@ -249,6 +260,14 @@ people:
       person_id: "55771"
     - department: "design"
       role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Jo Mielziner"
       person_id: "55771"
   producers:
@@ -388,6 +407,7 @@ No pre-Broadway engagement recorded.
 | Mr. Archibald | Byron Russell |
 | Mr. Wookey | Edmund Gwenn |
 | Mrs. Wookey | Nora Howard |
+| Mrs. Wookey | Norah Howard |
 | Navvie | John Tervor |
 | Navvie | Milton Blumenthal |
 | Primrose Wookey | Heather Angel |
@@ -426,6 +446,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert B Sinclair |
 | Staging | Robert B Sinclair |
 | director (staging) | Robert B Sinclair |
 
@@ -434,7 +455,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
@@ -500,3 +523,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-wookey-1105): opening-night credits, orchestra and understudies.

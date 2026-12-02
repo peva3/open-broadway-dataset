@@ -142,6 +142,10 @@ people:
       role: "Scenic Design"
       name: "Gladys E Calthrop"
       person_id: "40763"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Gladys E Calthrop"
+      person_id: "40763"
   producers:
     - role: "producer"
       name: "Alfred Lunt"
@@ -152,6 +156,9 @@ people:
     - role: "Producer"
       name: "Alfred Lunt"
       person_id: "3008"
+    - role: "Producer"
+      name: "Lynn Fontanne"
+      person_id: "70432"
   crew: []
   orchestra: []
   replacements: []
@@ -289,13 +296,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Gladys E Calthrop |
+| Scenic Designer | Gladys E Calthrop |
 | scenic designer | Gladys E Calthrop |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Alfred Lunt, Noel Coward |
+| Producer | Alfred Lunt, Lynn Fontanne, Noel Coward |
 | producer | Alfred Lunt |
 
 ## Stage Crew
@@ -360,3 +368,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Design for Living](https://en.wikipedia.org/wiki/Design_for_Living) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/design-for-living-11185): opening-night credits, orchestra and understudies.

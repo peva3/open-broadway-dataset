@@ -120,6 +120,18 @@ people:
       role: "Costume Design"
       name: "Mainbocher"
       person_id: "pbp-mainbocher"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Mainbocher"
+      person_id: "pbp-mainbocher"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "Producer"
       name: "Joshua Logan"
@@ -292,8 +304,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Mainbocher |
+| Costume Designer | Mainbocher |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Jo Mielziner |
 
@@ -362,3 +377,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Kind Sir](https://en.wikipedia.org/wiki/Kind_Sir) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/kind-sir-2384): opening-night credits, orchestra and understudies.

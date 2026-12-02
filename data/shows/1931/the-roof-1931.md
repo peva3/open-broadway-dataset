@@ -163,6 +163,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Gustave"
+      performer: "Edouard Laroche"
+      person_id: "27603"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -181,6 +188,10 @@ people:
       person_id: "16485"
     - department: "direction"
       role: "Staging"
+      name: "Charles Hopkins"
+      person_id: "82668"
+    - department: "direction"
+      role: "Director"
       name: "Charles Hopkins"
       person_id: "82668"
   producers:
@@ -283,6 +294,7 @@ No pre-Broadway engagement recorded.
 | Evelyn Lennox | Charlotte Walker |
 | Froba | Hajop Boyajian |
 | Gustave | Edouard La Roche |
+| Gustave | Edouard Laroche |
 | Gustave | Edward La Roche |
 | Henry Lennox | Vernon Steele |
 | Major Moulteney | William Sauter |
@@ -315,6 +327,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Charles Hopkins |
 | Staging | Charles Hopkins |
 | director (staging) | Charles Hopkins |
 
@@ -373,3 +386,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-roof-11435): opening-night credits, orchestra and understudies.

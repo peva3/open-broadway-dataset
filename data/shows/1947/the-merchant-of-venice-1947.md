@@ -183,12 +183,20 @@ people:
       role: "Staging"
       name: "Donald Wolfit"
       person_id: "24408"
+    - department: "direction"
+      role: "Director"
+      name: "Donald Wolfit"
+      person_id: "24408"
     - department: "design"
       role: "costume designer"
       name: "Sheila Harris Jackson"
       person_id: "99635"
     - department: "design"
       role: "Costume Design"
+      name: "Sheila Jackson"
+      person_id: "pbp-sheilajackson"
+    - department: "design"
+      role: "Costume Designer"
       name: "Sheila Jackson"
       person_id: "pbp-sheilajackson"
   producers:
@@ -338,6 +346,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Donald Wolfit |
 | Staging | Donald Wolfit |
 | director (staging) | Donald Wolfit |
 
@@ -346,6 +355,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Sheila Jackson |
+| Costume Designer | Sheila Jackson |
 | costume designer | Sheila Harris Jackson |
 
 ## Producing and Management
@@ -410,3 +420,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Merchant of Venice](https://en.wikipedia.org/wiki/The_Merchant_of_Venice) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-merchant-of-venice-1520): opening-night credits, orchestra and understudies.

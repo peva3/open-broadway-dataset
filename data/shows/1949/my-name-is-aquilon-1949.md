@@ -132,7 +132,7 @@ people:
     - department: "design"
       role: "Costume Design"
       name: "Castillo"
-      person_id: "pbp-castillo"
+      person_id: "ibdbp-castillo"
   producers:
     - role: "producer"
       name: "Guild"

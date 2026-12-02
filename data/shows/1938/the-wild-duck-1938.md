@@ -132,6 +132,14 @@ people:
       role: "Scenic Design"
       name: "Edward Sundquist"
       person_id: "28322"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Harry L. Abbott"
+      person_id: "pbp-harrylabbott"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Edward Sundquist"
+      person_id: "28322"
   producers:
     - role: "producer"
       name: "Henry B Forbes"
@@ -274,6 +282,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Edward Sundquist, Harry L. Abbott |
+| Scenic Designer | Edward Sundquist, Harry L. Abbott |
 | scenic designer | Edward Sundquist |
 
 ## Producing and Management
@@ -333,3 +342,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Wild Duck](https://en.wikipedia.org/wiki/The_Wild_Duck) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-wild-duck-7950): opening-night credits, orchestra and understudies.

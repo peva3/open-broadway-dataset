@@ -138,6 +138,10 @@ people:
       role: "Staging"
       name: "Joshua Logan"
       person_id: "60363"
+    - department: "direction"
+      role: "Director"
+      name: "Joshua Logan"
+      person_id: "60363"
     - department: "design"
       role: "costume designer"
       name: "John Koenig"
@@ -148,6 +152,14 @@ people:
       person_id: "90520"
     - department: "design"
       role: "Costume Design"
+      name: "John Koenig"
+      person_id: "90520"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Koenig"
+      person_id: "90520"
+    - department: "design"
+      role: "Costume Designer"
       name: "John Koenig"
       person_id: "90520"
   producers:
@@ -319,6 +331,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joshua Logan |
 | Staging | Joshua Logan |
 | director (staging) | Joshua Logan |
 | orchestra director | Morris Stonzek |
@@ -328,7 +341,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John Koenig |
+| Costume Designer | John Koenig |
 | Scenic Design | John Koenig |
+| Scenic Designer | John Koenig |
 | costume designer | John Koenig |
 
 ## Producing and Management
@@ -406,3 +421,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Charley's Aunt](https://en.wikipedia.org/wiki/Charley%27s_Aunt) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/charleys-aunt-1067): opening-night credits, orchestra and understudies.

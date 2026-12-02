@@ -148,6 +148,10 @@ people:
       role: "Staging"
       name: "Anne Nichols"
       person_id: "5889"
+    - department: "direction"
+      role: "Director"
+      name: "Anne Nichols"
+      person_id: "5889"
     - department: "design"
       role: "costume designer"
       name: "Paul Morrison"
@@ -158,6 +162,14 @@ people:
       person_id: "87854"
     - department: "design"
       role: "Costume Design"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Costume Designer"
       name: "Paul Morrison"
       person_id: "87854"
   producers:
@@ -302,6 +314,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Anne Nichols |
 | Staging | Anne Nichols |
 | director (staging) | Anne Nichols |
 
@@ -310,7 +323,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Paul Morrison |
+| Costume Designer | Paul Morrison |
 | Scenic Design | Paul Morrison |
+| Scenic Designer | Paul Morrison |
 | costume designer | Paul Morrison |
 
 ## Producing and Management
@@ -374,3 +389,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Abie's Irish Rose](https://en.wikipedia.org/wiki/Abie%27s_Irish_Rose) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/abies-irish-rose-2477): opening-night credits, orchestra and understudies.

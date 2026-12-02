@@ -397,6 +397,18 @@ people:
       role: "Orchestration"
       name: "Arthur Knowlton"
       person_id: "7116"
+    - department: "music"
+      role: "Composer"
+      name: "Alexander Hill"
+      person_id: "2639"
+    - department: "music"
+      role: "Lyricist"
+      name: "Alexander Hill"
+      person_id: "2639"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Arthur Knowlton"
+      person_id: "7116"
     - department: "writing"
       role: "bookwriter"
       name: "Eileen Nutter"
@@ -405,6 +417,10 @@ people:
       role: "Source Material (the play \"In Old Kentucky\")"
       name: "Charles T Dazey"
       person_id: "17032"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Eileen Nutter"
+      person_id: "28788"
     - department: "direction"
       role: "Dance and Ensemble Staging"
       name: "Carey and Davis"
@@ -415,6 +431,10 @@ people:
       person_id: "80"
     - department: "design"
       role: "Costume Design"
+      name: "Brooks"
+      person_id: "82660"
+    - department: "design"
+      role: "Costume Designer"
       name: "Brooks"
       person_id: "82660"
   producers:
@@ -578,8 +598,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Alexander Hill |
+| Lyricist | Alexander Hill |
 | Musical Director | Jimmie Davis |
 | Orchestration | Arthur Knowlton |
+| Orchestrator | Arthur Knowlton |
 | composer | Alexander Hill |
 | musical director | Jimmie Davis |
 | orchestrator | Arthur Knowlton |
@@ -595,6 +618,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Brooks |
+| Costume Designer | Brooks |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
@@ -654,3 +678,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/hummin-sam-11748): opening-night credits, orchestra and understudies.

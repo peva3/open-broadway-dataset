@@ -848,6 +848,34 @@ people:
       role: "Music Orchestrations"
       name: "David Raksin"
       person_id: "22177"
+    - department: "music"
+      role: "Composer"
+      name: "Jerome Moross"
+      person_id: "54829"
+    - department: "music"
+      role: "Lyricist"
+      name: "Paul Peters"
+      person_id: "pbp-paulpeters"
+    - department: "music"
+      role: "Lyricist"
+      name: "George Sklar"
+      person_id: "39412"
+    - department: "music"
+      role: "Lyricist"
+      name: "Kyle Crichton"
+      person_id: "64259"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Orchestrator"
+      name: "David Raksin"
+      person_id: "22177"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Jerome Moross"
+      person_id: "54829"
     - department: "writing"
       role: "bookwriter"
       name: "George Sklar"
@@ -888,6 +916,42 @@ people:
       role: "Additional Sketches"
       name: "Turner Bullock"
       person_id: "106318"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Paul Peters"
+      person_id: "pbp-paulpeters"
+    - department: "writing"
+      role: "Sketches by"
+      name: "George Sklar"
+      person_id: "39412"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Frank Gabrielson"
+      person_id: "35470"
+    - department: "writing"
+      role: "Sketches by"
+      name: "David Lesan"
+      person_id: "21985"
+    - department: "writing"
+      role: "Additional Sketches by"
+      name: "Kyle Crichton"
+      person_id: "64259"
+    - department: "writing"
+      role: "Additional Sketches by"
+      name: "Michael Blankfort"
+      person_id: "78473"
+    - department: "writing"
+      role: "Additional Sketches by"
+      name: "Alan Baxter"
+      person_id: "90485"
+    - department: "writing"
+      role: "Additional Sketches by"
+      name: "Harold Johnsrud"
+      person_id: "43331"
+    - department: "writing"
+      role: "Additional Sketches by"
+      name: "Turner Bullock"
+      person_id: "106318"
     - department: "design"
       role: "scenic designer"
       name: "Lee Simonson"
@@ -916,6 +980,26 @@ people:
       role: "Costume Design"
       name: "Billi Livingston"
       person_id: "11334"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lee Simonson"
+      person_id: "65733"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Constance Ripley"
+      person_id: "pbp-constanceripley"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Billi Livingston"
+      person_id: "11334"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lee Simonson"
+      person_id: "65733"
   producers:
     - role: "producer"
       name: "Guild"
@@ -1150,8 +1234,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Jerome Moross |
+| Lyricist | George Sklar, Kyle Crichton, Paul Peters |
 | Music Orchestrations | David Raksin, Robert Russell Bennett |
-| Orchestrator | Conrad Salinger |
+| Orchestrator | Conrad Salinger, David Raksin, Jerome Moross, Robert Russell Bennett |
 | orchestrator | Conrad Salinger |
 
 ## Direction and Choreography
@@ -1163,7 +1249,9 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Billi Livingston, Constance Ripley, Irene Sharaff, Lee Simonson |
+| Costume Designer | Billi Livingston, Constance Ripley, Irene Sharaff, Lee Simonson |
 | Scenic Design | Lee Simonson |
+| Scenic Designer | Lee Simonson |
 | costume designer | Thomas Dennis Williams |
 | scenic designer | Lee Simonson |
 
@@ -1229,3 +1317,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Parade (musical)](https://en.wikipedia.org/wiki/Parade_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/parade-11569): opening-night credits, orchestra and understudies.

@@ -422,6 +422,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Bob Jefferson"
+      performer: "Bill Berrian"
+      person_id: "11041"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Maggie Flynn"
       performer: "Marilyn Child"
@@ -478,6 +485,38 @@ people:
       role: "Vocal Arrangements"
       name: "John Lesko"
       person_id: "57977"
+    - department: "music"
+      role: "Composer"
+      name: "Hugo Peretti"
+      person_id: "47775"
+    - department: "music"
+      role: "Composer"
+      name: "Luigi Creatore"
+      person_id: "pbp-luigicreatore"
+    - department: "music"
+      role: "Composer"
+      name: "George David Weiss"
+      person_id: "38578"
+    - department: "music"
+      role: "Lyricist"
+      name: "Hugo Peretti"
+      person_id: "47775"
+    - department: "music"
+      role: "Lyricist"
+      name: "Luigi Creatore"
+      person_id: "pbp-luigicreatore"
+    - department: "music"
+      role: "Lyricist"
+      name: "George David Weiss"
+      person_id: "38578"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "John Lesko"
+      person_id: "57977"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Philip J Lang"
+      person_id: "89751"
     - department: "writing"
       role: "bookwriter"
       name: "Hugo Peretti"
@@ -490,6 +529,18 @@ people:
       role: "bookwriter (additional)"
       name: "Morton Da Costa"
       person_id: "81929"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Hugo Peretti"
+      person_id: "47775"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Luigi Creatore"
+      person_id: "pbp-luigicreatore"
+    - department: "writing"
+      role: "Book Writer"
+      name: "George David Weiss"
+      person_id: "38578"
     - department: "direction"
       role: "choreographer"
       name: "Brian Macdonald"
@@ -532,6 +583,22 @@ people:
       person_id: "103653"
     - department: "design"
       role: "Hair Design"
+      name: "Ronald Demann"
+      person_id: "95743"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Costume Designer"
+      name: "W Robert LaVine"
+      person_id: "108582"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Hair Designer"
       name: "Ronald Demann"
       person_id: "95743"
   producers:
@@ -590,6 +657,12 @@ people:
     - role: "Press Representative"
       name: "Lee Solters"
       person_id: "65735"
+    - role: "General Manager"
+      name: "Joseph P Harris"
+      person_id: "59899"
+    - role: "Production Stage Manager"
+      name: "Terence Little"
+      person_id: "103420"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -708,6 +781,7 @@ No pre-Broadway engagement recorded.
 | Bellini | Robert Mandan |
 | Bellini; Gen. Parkinton | Robert Mandan |
 | Bob Jefferson | Bill Barrian |
+| Bob Jefferson | Bill Berrian |
 | Capt. Piedmont | Charles Rule |
 | Capt. Piedmont; Carter; Fireman | Charles Rule |
 | Chrysanthemum | Cheri Welles |
@@ -777,9 +851,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | George David Weiss, Hugo Peretti, Luigi Creatore |
+| Lyricist | George David Weiss, Hugo Peretti, Luigi Creatore |
 | Music Orchestrations | Philip J Lang |
 | Musical Director | John Lesko |
+| Orchestrator | Philip J Lang |
 | Vocal Arrangements | John Lesko |
+| Vocal arrangements by | John Lesko |
 | bookwriter/composer/lyricist | George David Weiss |
 | dance music arranger | Trude Rittman |
 | musical director | John Lesko |
@@ -798,9 +876,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | W Robert LaVine |
+| Costume Designer | W Robert LaVine |
 | Hair Design | Ronald Demann |
+| Hair Designer | Ronald Demann |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | William and Jean Eckart |
+| Scenic Designer | William and Jean Eckart |
 | costume designer | W Robert LaVine |
 | hair designer | Ronald Demann |
 | lighting designer | Tharon Musser |
@@ -821,9 +903,9 @@ No guest appearances recorded.
 | Assistant Stage Manager | Nick Malekos |
 | Casting | Paul Phillips |
 | Company Manager | Seth L Schapiro |
-| General Manager | Joseph Harris |
+| General Manager | Joseph Harris, Joseph P Harris |
 | Press Representative | Harvey B Sabinson, Lee Solters |
-| Production Stage Manager | Terence J. Little |
+| Production Stage Manager | Terence J. Little, Terence Little |
 | Stage Manager | Lee Murray |
 | assistant stage manager | Nick Malekos |
 | casting | Paul Phillips |
@@ -886,4 +968,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Maggie Flynn](https://en.wikipedia.org/wiki/Maggie_Flynn) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/maggie-flynn-3429): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

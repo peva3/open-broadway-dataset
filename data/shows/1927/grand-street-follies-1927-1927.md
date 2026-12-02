@@ -263,8 +263,20 @@ people:
       role: "Musical Director"
       name: "Howard Barlow"
       person_id: "47355"
+    - department: "music"
+      role: "Composer"
+      name: "Max Ewing"
+      person_id: "77323"
+    - department: "music"
+      role: "Lyricist"
+      name: "Agnes Morgan"
+      person_id: "1355"
     - department: "writing"
       role: "bookwriter"
+      name: "Agnes Morgan"
+      person_id: "1355"
+    - department: "writing"
+      role: "Book Writer"
       name: "Agnes Morgan"
       person_id: "1355"
     - department: "direction"
@@ -303,10 +315,17 @@ people:
       role: "Costume Designer"
       name: "Aline Bernstein"
       person_id: "3554"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Aline Bernstein"
+      person_id: "3554"
   producers:
     - role: "Producer"
       name: "Playhouse Repertory Co"
       person_id: "90250"
+    - role: "Producer"
+      name: "The Neighborhood Playhouse"
+      person_id: "103853"
   crew: []
   orchestra: []
   replacements: []
@@ -443,6 +462,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Max Ewing |
+| Lyricist | Agnes Morgan |
 | Musical Director | Howard Barlow |
 | composer | Max Ewing |
 | musical director | Howard Barlow |
@@ -462,13 +483,14 @@ No guest appearances recorded.
 | Costume Design | Aline Bernstein |
 | Costume Designer | Aline Bernstein |
 | Scenic Design | Aline Bernstein |
+| Scenic Designer | Aline Bernstein |
 | scenic designer | Aline Bernstein |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Playhouse Repertory Co |
+| Producer | Playhouse Repertory Co, The Neighborhood Playhouse |
 
 ## Stage Crew
 
@@ -520,3 +542,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/grand-street-follies-1927-10325): opening-night credits, orchestra and understudies.

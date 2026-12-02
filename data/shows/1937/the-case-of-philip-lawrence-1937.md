@@ -295,8 +295,16 @@ people:
       role: "Director"
       name: "J Augustus Smith"
       person_id: "49264"
+    - department: "direction"
+      role: "Director"
+      name: "J A Smith"
+      person_id: "49234"
     - department: "design"
       role: "Scenic Design"
+      name: "Negro Theatre Unit of the Federal Theatre Project of the WPA"
+      person_id: "pbp-negrotheatreunitofthefederaltheatreprojectofthewpa"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Negro Theatre Unit of the Federal Theatre Project of the WPA"
       person_id: "pbp-negrotheatreunitofthefederaltheatreprojectofthewpa"
   producers:
@@ -450,7 +458,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Director | J Augustus Smith |
+| Director | J A Smith, J Augustus Smith |
 | director (staging) | J A Smith |
 
 ## Design
@@ -458,6 +466,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Negro Theatre Unit of the Federal Theatre Project of the WPA |
+| Scenic Designer | Negro Theatre Unit of the Federal Theatre Project of the WPA |
 
 ## Producing and Management
 
@@ -511,3 +520,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-case-of-philip-lawrence-11576): opening-night credits, orchestra and understudies.

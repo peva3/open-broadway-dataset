@@ -113,6 +113,10 @@ people:
       role: "Staging"
       name: "Frank McCoy"
       person_id: "35745"
+    - department: "direction"
+      role: "Director"
+      name: "Frank McCoy"
+      person_id: "35745"
   producers:
     - role: "producer"
       name: "Jules J Leventhal"
@@ -238,6 +242,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Frank McCoy |
 | Staging | Frank McCoy |
 | director (staging) | Frank McCoy |
 
@@ -297,3 +302,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/on-call-10772): opening-night credits, orchestra and understudies.

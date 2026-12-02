@@ -261,6 +261,125 @@ people:
       start: null
       end: null
       note: null
+    - character: "Margherita"
+      performer: "Marie Adels"
+      person_id: "73305"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gherardi"
+      performer: "Dallas Anderson"
+      person_id: "20553"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Giotti"
+      performer: "Anthony Andre"
+      person_id: "ibdbp-anthonyandre"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pompilia"
+      performer: "Edith Barrett"
+      person_id: "27003"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Salvatore"
+      performer: "Howard Claney"
+      person_id: "47379"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Melchior"
+      performer: "Marcel Dill"
+      person_id: "72076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scalchi"
+      performer: "Robert Peyton Gibbs"
+      person_id: "94662"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard at Castelnuovo"
+      performer: "Tom Gomez"
+      person_id: "105409"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pope Innocent XII"
+      performer: "Stanley Howlett"
+      person_id: "100897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marinetta"
+      performer: "Eudora Hunner"
+      person_id: "32299"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Violante Comparini"
+      performer: "Suzanne Jackson"
+      person_id: "102348"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tommati"
+      performer: "Hart Jenks"
+      person_id: "44535"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Venturini"
+      performer: "PJ Kelly"
+      person_id: "86510"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peppina"
+      performer: "Grania O'Malley"
+      person_id: "41800"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Innkeeper at Castelnuovo"
+      performer: "William H Sams"
+      person_id: "110773"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Innkeeper's Servant"
+      performer: "Albert West"
+      person_id: "2283"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pietro Comparini"
+      performer: "J P Wilson"
+      person_id: "49675"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -387,30 +506,47 @@ No pre-Broadway engagement recorded.
 | Duchess | Isabel S Hill |
 | Duchess | Isabel Stuart Hill |
 | Gherardi | Charles Quigley |
+| Gherardi | Dallas Anderson |
 | Giotti | Joseph Milton |
+| Giotti | Anthony Andre |
 | Governor of Arezzo | C Norman Hammond |
+| Guard at Castelnuovo | Tom Gomez |
 | Guard at Castelnuovo | Eric Wetherly |
 | Guido Franceschini | Ernest Rowan |
 | Innkeeper at Castelnuovo | Thomas Gomez |
+| Innkeeper at Castelnuovo | William H Sams |
 | Innkeeper at Castelnuovo | S Thomas Gomez |
+| Innkeeper's Servant | Albert West |
 | Innkeeper's Servant | Le Roi Operti |
 | Innkeeper's Servant | LeRoi Operti |
 | Margherita | Mabel Moore |
+| Margherita | Marie Adels |
+| Marinetta | Eudora Hunner |
 | Marinetta | Evelyn Goodrich |
 | Marinetta; Duchess | Evelyn Goodrich |
 | Melchior | Stephen Irving |
+| Melchior | Marcel Dill |
 | Messenger | William Thornton |
 | Montini | Jan Lindermann |
+| Peppina | Grania O'Malley |
 | Peppina | Anna Lubow |
 | Peppina | Anne Lubow |
 | Pietro Comparini | Franklin Salisbury |
+| Pietro Comparini | J P Wilson |
+| Pompilia | Edith Barrett |
 | Pompilia | Ingeborg Torrup |
+| Pope Innocent XII | Stanley Howlett |
 | Pope Innocent XII | William Sauter |
+| Salvatore | Howard Claney |
 | Salvatore | Robert C Schnitzer |
 | Scalchi | Gordon Hart |
+| Scalchi | Robert Peyton Gibbs |
 | Tommati | Gage Bennett |
+| Tommati | Hart Jenks |
 | Venturini | Lou Polan |
 | Venturini | Louis Polan |
+| Venturini | PJ Kelly |
+| Violante Comparini | Suzanne Jackson |
 | Violante Comparini | Caroline Meade |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -493,3 +629,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/caponsacchi-10149): opening-night credits, orchestra and understudies.

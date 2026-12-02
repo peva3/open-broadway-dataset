@@ -527,6 +527,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Broadway debut"
+      performer: "Earle Hyman"
+      person_id: "26475"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -541,6 +548,10 @@ people:
       person_id: "42977"
     - department: "music"
       role: "Musical Director"
+      name: "Hall Johnson"
+      person_id: "42977"
+    - department: "music"
+      role: "Composer"
       name: "Hall Johnson"
       person_id: "42977"
     - department: "writing"
@@ -563,6 +574,10 @@ people:
       role: "Choreography"
       name: "Felicia Sorel"
       person_id: "33588"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Felicia Sorel"
+      person_id: "33588"
     - department: "design"
       role: "scenic designer"
       name: "Perry Watkins"
@@ -573,6 +588,14 @@ people:
       person_id: "88952"
     - department: "design"
       role: "Costume Design"
+      name: "Perry Watkins"
+      person_id: "88952"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Perry Watkins"
+      person_id: "88952"
+    - department: "design"
+      role: "Costume Designer"
       name: "Perry Watkins"
       person_id: "88952"
   producers:
@@ -688,6 +711,7 @@ No pre-Broadway engagement recorded.
 | Bessiola Hicks | Miriam Burton |
 | Bessiola Hicks; Pilgrim Choir | Miriam Burton |
 | Blind Man | Clarence Harris |
+| Broadway debut | Earle Hyman |
 | Brother Absalom Brown | Roger Alford |
 | Brother Absalom Brown; Novitiate | Roger Alford |
 | Brother Bartholomew Little; Novitiate | Wardell Saunders |
@@ -774,6 +798,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Hall Johnson |
 | Musical Director | Hall Johnson |
 | composer | Hall Johnson |
 | musical director | Hall Johnson |
@@ -782,6 +807,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Felicia Sorel |
 | Choreography | Felicia Sorel |
 | Director | Clarence Muse |
 | choreographer | Felicia Sorel |
@@ -792,7 +818,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Perry Watkins |
+| Costume Designer | Perry Watkins |
 | Scenic Design | Perry Watkins |
+| Scenic Designer | Perry Watkins |
 | scenic designer | Perry Watkins |
 
 ## Producing and Management
@@ -853,3 +881,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Run, Little Chillun](https://en.wikipedia.org/wiki/Run%2C_Little_Chillun) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/run-little-chillun-1303): opening-night credits, orchestra and understudies.

@@ -124,6 +124,10 @@ people:
       role: "Staging"
       name: "Robert Milton"
       person_id: "94552"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Milton"
+      person_id: "94552"
     - department: "design"
       role: "scenic designer"
       name: "Robert Edmond Jones"
@@ -265,6 +269,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Milton |
 | Staging | Robert Milton |
 | director (staging) | Robert Milton |
 
@@ -327,3 +332,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Dark Victory (play)](https://en.wikipedia.org/wiki/Dark_Victory_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/dark-victory-10417): opening-night credits, orchestra and understudies.

@@ -127,6 +127,10 @@ people:
       role: "Staging"
       name: "George Fawcett"
       person_id: "38709"
+    - department: "direction"
+      role: "Director"
+      name: "George Fawcett"
+      person_id: "38709"
   producers:
     - role: "Producer"
       name: "George Fawcett"
@@ -252,6 +256,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Fawcett |
 | Staging | George Fawcett |
 | director (staging) | George Fawcett |
 
@@ -311,3 +316,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/peacock-11641): opening-night credits, orchestra and understudies.

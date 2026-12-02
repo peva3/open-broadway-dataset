@@ -167,6 +167,10 @@ people:
       role: "Scenic Design"
       name: "Cirker &amp; Robbins"
       person_id: "pbp-cirkeramprobbins"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Cirker  Robbins"
+      person_id: "18277"
   producers:
     - role: "producer"
       name: "Lucia Victor"
@@ -314,6 +318,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Cirker &amp; Robbins |
+| Scenic Designer | Cirker  Robbins |
 | scenic designer | Cirker  Robbins |
 
 ## Producing and Management
@@ -369,3 +374,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Boy Meets Girl (play)](https://en.wikipedia.org/wiki/Boy_Meets_Girl_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/boy-meets-girl-broadway-48th-street-theatre-1943): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/boy-meets-girl-1297): opening-night credits, orchestra and understudies.

@@ -148,6 +148,18 @@ people:
       role: "Costume Design"
       name: "Noel Taylor"
       person_id: "85110"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David Hays"
+      person_id: "21829"
   producers:
     - role: "associate producer"
       name: "Manuel Seff"
@@ -164,6 +176,9 @@ people:
     - role: "Associate Producer"
       name: "Manuel Seff"
       person_id: "71931"
+    - role: "Producer"
+      name: "Saint Subber"
+      person_id: "ibdbp-saintsubber"
   crew:
     - role: "press representative"
       name: "Bob Ullman"
@@ -210,6 +225,9 @@ people:
     - role: "Advertising"
       name: "Ingram Ash"
       person_id: "48294"
+    - role: "Production Stage Manager"
+      name: "Mortimer Halpern"
+      person_id: "81912"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -341,8 +359,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Noel Taylor |
+| Costume Designer | Noel Taylor |
 | Lighting Design | David Hays |
+| Lighting Designer | David Hays |
 | Scenic Design | David Hays |
+| Scenic Designer | David Hays |
 | costume designer | Noel Taylor |
 | scenic designer | David Hays |
 
@@ -351,7 +372,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Frank Prince, Manuel Seff |
-| Producer | Arnold Saint Subber |
+| Producer | Arnold Saint Subber, Saint Subber |
 | associate producer | Manuel Seff |
 | producer | Subber |
 
@@ -365,7 +386,7 @@ No music credits recorded.
 | General Manager | C Edwin Knill |
 | General Press Representative | Harvey B Sabinson, Lee Solters |
 | Press Representative | Bob Ullman |
-| Production Stage Manager | Mortimer V Halpern |
+| Production Stage Manager | Mortimer Halpern, Mortimer V Halpern |
 | advertising | Ingram Ash |
 | assistant stage manager | Tom Leith |
 | company manager | Helen Richards |
@@ -416,3 +437,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Dr. Cook's Garden](https://en.wikipedia.org/wiki/Dr._Cook%27s_Garden) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/dr-cooks-garden-2949): opening-night credits, orchestra and understudies.

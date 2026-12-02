@@ -142,6 +142,10 @@ people:
       role: "Scenic Design"
       name: "Lemuel Ayers"
       person_id: "65915"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lemuel Ayers"
+      person_id: "65915"
   producers:
     - role: "producer"
       name: "Gilbert Miller"
@@ -278,6 +282,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Lemuel Ayers |
+| Scenic Designer | Lemuel Ayers |
 | scenic designer | Lemuel Ayers |
 
 ## Producing and Management
@@ -332,3 +337,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/lifeline-1247): opening-night credits, orchestra and understudies.

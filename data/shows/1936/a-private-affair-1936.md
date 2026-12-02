@@ -134,12 +134,20 @@ people:
       role: "Staging"
       name: "Albert Bannister"
       person_id: "2009"
+    - department: "direction"
+      role: "Director"
+      name: "Albert Bannister"
+      person_id: "2009"
     - department: "design"
       role: "scenic designer"
       name: "Studios"
       person_id: "106436"
     - department: "design"
       role: "Scenic Design"
+      name: "United Studios"
+      person_id: "pbp-unitedstudios"
+    - department: "design"
+      role: "Scenic Designer"
       name: "United Studios"
       person_id: "pbp-unitedstudios"
   producers:
@@ -267,6 +275,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Albert Bannister |
 | Staging | Albert Bannister |
 | director (staging) | Albert Bannister |
 
@@ -275,6 +284,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | United Studios |
+| Scenic Designer | United Studios |
 | scenic designer | Studios |
 
 ## Producing and Management
@@ -328,3 +338,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-private-affair-12124): opening-night credits, orchestra and understudies.

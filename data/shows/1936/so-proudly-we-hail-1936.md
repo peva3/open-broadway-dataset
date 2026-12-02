@@ -197,12 +197,20 @@ people:
       role: "Staging"
       name: "Anton Bundsmann"
       person_id: "6314"
+    - department: "direction"
+      role: "Director"
+      name: "Anton Bundsmann"
+      person_id: "6314"
     - department: "design"
       role: "scenic designer"
       name: "John Root"
       person_id: "58457"
     - department: "design"
       role: "Scenic Design"
+      name: "John Root"
+      person_id: "58457"
+    - department: "design"
+      role: "Scenic Designer"
       name: "John Root"
       person_id: "58457"
   producers:
@@ -357,6 +365,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Anton Bundsmann |
 | Staging | Anton Bundsmann |
 | director (staging) | Anton Bundsmann |
 
@@ -365,6 +374,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | John Root |
+| Scenic Designer | John Root |
 | scenic designer | John Root |
 
 ## Producing and Management
@@ -426,3 +436,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [So Proudly We Hail!](https://en.wikipedia.org/wiki/So_Proudly_We_Hail%21) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/so-proudly-we-hail-12151): opening-night credits, orchestra and understudies.

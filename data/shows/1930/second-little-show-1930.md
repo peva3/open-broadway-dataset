@@ -168,8 +168,20 @@ people:
       role: "lyricist"
       name: "Howard Dietz"
       person_id: "47391"
+    - department: "music"
+      role: "Composer"
+      name: "Arthur Schwartz"
+      person_id: "7290"
+    - department: "music"
+      role: "Lyricist"
+      name: "Howard Dietz"
+      person_id: "47391"
     - department: "writing"
       role: "bookwriter"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
+    - department: "writing"
+      role: "Book Writer"
       name: "Dwight Deere Wiman"
       person_id: "25974"
     - department: "direction"
@@ -327,6 +339,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Arthur Schwartz |
+| Lyricist | Howard Dietz |
 | composer | Arthur Schwartz |
 | lyricist | Howard Dietz |
 
@@ -399,3 +413,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/second-little-show-11143): opening-night credits, orchestra and understudies.

@@ -134,12 +134,20 @@ people:
       role: "playwright"
       name: "Theodore Burt Sayre"
       person_id: "104123"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Marcel Prevost"
+      person_id: "pbp-marcelprevost"
     - department: "direction"
       role: "director (staging)"
       name: "José Ruben"
       person_id: "60423"
     - department: "direction"
       role: "Staging"
+      name: "José Ruben"
+      person_id: "60423"
+    - department: "direction"
+      role: "Director"
       name: "José Ruben"
       person_id: "60423"
   producers:
@@ -274,6 +282,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | José Ruben |
 | Staging | José Ruben |
 | director (staging) | José Ruben |
 
@@ -335,3 +344,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/manon-lescaut-471058): opening-night credits, orchestra and understudies.

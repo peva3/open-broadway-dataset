@@ -155,6 +155,10 @@ people:
       role: "Staging"
       name: "Michael Gordon"
       person_id: "78712"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Gordon"
+      person_id: "78712"
     - department: "design"
       role: "costume designer"
       name: "Noel Taylor"
@@ -169,6 +173,14 @@ people:
       person_id: "91802"
     - department: "design"
       role: "Costume Design"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Costume Designer"
       name: "Noel Taylor"
       person_id: "85110"
   producers:
@@ -206,6 +218,9 @@ people:
     - role: "Publicity Assistant"
       name: "Betty Lee Hunt"
       person_id: "10692"
+    - role: "Stage Manager"
+      name: "Del Hughes"
+      person_id: "22821"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -352,6 +367,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Michael Gordon |
 | Staging | Michael Gordon |
 | director (staging) | Michael Gordon |
 
@@ -360,7 +376,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Noel Taylor |
+| Costume Designer | Noel Taylor |
 | Scenic Design | Raymond Sovey |
+| Scenic Designer | Raymond Sovey |
 | costume designer | Noel Taylor |
 | scenic designer | Raymond Sovey |
 
@@ -381,6 +399,7 @@ No music credits recorded.
 | Press Representative | Leo Freedman, Merle Debuskey |
 | Production Stage Manager | Del Hughes |
 | Publicity Assistant | Betty Lee Hunt |
+| Stage Manager | Del Hughes |
 | stage manager | Del Hughes |
 
 ## Orchestra
@@ -436,4 +455,5 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [One Bright Day (play)](https://en.wikipedia.org/wiki/One_Bright_Day_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/one-bright-day-2186): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

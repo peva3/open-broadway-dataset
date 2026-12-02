@@ -569,6 +569,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Mary Grace Van Noy"
+      person_id: "pbp-marygracevannoy"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -597,8 +604,32 @@ people:
       role: "Orchestration"
       name: "Frank Tours"
       person_id: "36025"
+    - department: "music"
+      role: "Lyricist"
+      name: "Irving Berlin"
+      person_id: "48723"
+    - department: "music"
+      role: "Composer"
+      name: "Irving Berlin"
+      person_id: "48723"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Frank Tours"
+      person_id: "36025"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Maurice DePackh"
+      person_id: "77127"
     - department: "writing"
       role: "bookwriter"
+      name: "Moss Hart"
+      person_id: "81986"
+    - department: "writing"
+      role: "Book Writer"
       name: "Moss Hart"
       person_id: "81986"
     - department: "direction"
@@ -625,6 +656,10 @@ people:
       role: "Choreographer"
       name: "Albertina Rasch"
       person_id: "2325"
+    - department: "direction"
+      role: "Director"
+      name: "Hassard Short"
+      person_id: "44615"
     - department: "design"
       role: "scenic designer"
       name: "Albert R Johnson"
@@ -639,6 +674,18 @@ people:
       person_id: "pbp-kiviette"
     - department: "design"
       role: "Costume Design"
+      name: "Weld"
+      person_id: "pbp-weld"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Kiviette"
+      person_id: "pbp-kiviette"
+    - department: "design"
+      role: "Costume Designer"
       name: "Weld"
       person_id: "pbp-weld"
   producers:
@@ -783,6 +830,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Nancy Dolan |
 | Ensemble | Pat O'Keefe |
 | Ensemble | Phil King |
+| Ensemble | Mary Grace Van Noy |
 | Girl | Teddy West |
 | Girl | Betty Lee |
 | Girl | Wilma Roeloff |
@@ -837,8 +885,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Irving Berlin |
+| Lyricist | Irving Berlin |
 | Musical Director | Frank Tours |
 | Orchestration | Frank Tours, Maurice DePackh, Robert Russell Bennett |
+| Orchestrator | Frank Tours, Maurice DePackh, Robert Russell Bennett |
 | composer | Irving Berlin |
 | orchestrator | Frank Tours |
 
@@ -847,7 +898,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Albertina Rasch |
-| Director | George S Kaufman |
+| Director | George S Kaufman, Hassard Short |
 | Staging | Hassard Short |
 | choreographer | Albertina Rasch |
 | director | George S Kaufman |
@@ -858,7 +909,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Kiviette, Weld |
+| Costume Designer | Kiviette, Weld |
 | Scenic Design | Albert R Johnson |
+| Scenic Designer | Albert R Johnson |
 | scenic designer | Albert R Johnson |
 
 ## Producing and Management
@@ -945,3 +998,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Face the Music (musical)](https://en.wikipedia.org/wiki/Face_the_Music_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/face-the-music-11494): opening-night credits, orchestra and understudies.

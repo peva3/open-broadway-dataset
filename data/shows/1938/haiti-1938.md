@@ -273,6 +273,10 @@ people:
       role: "Incidental Music"
       name: "Leonard De Paur"
       person_id: "87"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Leonard De Paur"
+      person_id: "87"
     - department: "writing"
       role: "playwright"
       name: "William Du Bois"
@@ -289,6 +293,10 @@ people:
       role: "Staging"
       name: "Maurice Clark"
       person_id: "77119"
+    - department: "direction"
+      role: "Director"
+      name: "Maurice Clark"
+      person_id: "77119"
     - department: "design"
       role: "costume designer"
       name: "James Cochran"
@@ -303,6 +311,14 @@ people:
       person_id: "88952"
     - department: "design"
       role: "Costume Design"
+      name: "James Cochran"
+      person_id: "51340"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Perry Watkins"
+      person_id: "88952"
+    - department: "design"
+      role: "Costume Designer"
       name: "James Cochran"
       person_id: "51340"
   producers:
@@ -454,12 +470,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Leonard De Paur |
+| Incidental music by | Leonard De Paur |
 | composer (incidental music) | Leonard De Paur |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Maurice Clark |
 | Staging | Maurice Clark |
 | director (staging) | Maurice Clark |
 
@@ -468,7 +486,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | James Cochran |
+| Costume Designer | James Cochran |
 | Scenic Design | Perry Watkins |
+| Scenic Designer | Perry Watkins |
 | costume designer | James Cochran |
 | scenic designer | Perry Watkins |
 
@@ -524,3 +544,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/haiti-12366): opening-night credits, orchestra and understudies.

@@ -178,12 +178,20 @@ people:
       role: "Composer"
       name: "Walter G. Samuels"
       person_id: "pbp-waltergsamuels"
+    - department: "music"
+      role: "Lyricist"
+      name: "Morrie Ryskind"
+      person_id: "81837"
     - department: "direction"
       role: "director (staging)"
       name: "Ned Wayburn"
       person_id: "84070"
     - department: "direction"
       role: "Staging"
+      name: "Ned Wayburn"
+      person_id: "84070"
+    - department: "direction"
+      role: "Director"
       name: "Ned Wayburn"
       person_id: "84070"
   producers:
@@ -316,11 +324,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | Walter G. Samuels |
+| Lyricist | Morrie Ryskind |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Ned Wayburn |
 | Staging | Ned Wayburn |
 | director (staging) | Ned Wayburn |
 
@@ -381,3 +391,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/ned-wayburns-gambols-10833): opening-night credits, orchestra and understudies.

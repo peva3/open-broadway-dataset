@@ -140,6 +140,14 @@ people:
       role: "Costume Design"
       name: "Paul Du+Pont"
       person_id: "87569"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "May Callas"
+      person_id: "77585"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Paul Du+Pont"
+      person_id: "87569"
   producers:
     - role: "producer (in association with)"
       name: "Harriett Ames"
@@ -311,7 +319,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Paul Du+Pont |
+| Costume Designer | Paul Du+Pont |
 | Scenic Design | May Callas |
+| Scenic Designer | May Callas |
 | costume designer | Paul Du+Pont |
 | scenic designer | May Callas |
 
@@ -387,4 +397,5 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Lady from the Sea](https://en.wikipedia.org/wiki/The_Lady_from_the_Sea) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-lady-from-the-sea-2154): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

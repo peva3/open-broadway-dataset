@@ -170,12 +170,40 @@ people:
       role: "Composer"
       name: "Martha Caples"
       person_id: "pbp-marthacaples"
+    - department: "music"
+      role: "Composer"
+      name: "Warburton Guilbert"
+      person_id: "109424"
+    - department: "music"
+      role: "Composer"
+      name: "James Shelton"
+      person_id: "52147"
+    - department: "music"
+      role: "Composer"
+      name: "Morgan Lewis"
+      person_id: "81801"
+    - department: "music"
+      role: "Lyricist"
+      name: "Viola Brothers Shore"
+      person_id: "107532"
+    - department: "music"
+      role: "Lyricist"
+      name: "Nancy Hamilton"
+      person_id: "83492"
+    - department: "music"
+      role: "Lyricist"
+      name: "June Sillman"
+      person_id: "61504"
     - department: "writing"
       role: "bookwriter"
       name: "Leonard Sillman"
       person_id: "66451"
     - department: "writing"
       role: "sketches"
+      name: "Leonard Sillman"
+      person_id: "66451"
+    - department: "writing"
+      role: "Book Writer"
       name: "Leonard Sillman"
       person_id: "66451"
     - department: "direction"
@@ -186,8 +214,16 @@ people:
       role: "Staging"
       name: "Elsie Janis"
       person_id: "30367"
+    - department: "direction"
+      role: "Director"
+      name: "Elsie Janis"
+      person_id: "30367"
     - department: "design"
       role: "Scenic Design"
+      name: "Sergei Soudeikine"
+      person_id: "99304"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Sergei Soudeikine"
       person_id: "99304"
   producers:
@@ -316,7 +352,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Composer | Donald Honrath, Martha Caples |
+| Composer | Donald Honrath, James Shelton, Martha Caples, Morgan Lewis, Warburton Guilbert |
+| Lyricist | June Sillman, Nancy Hamilton, Viola Brothers Shore |
 | composer | James Shelton |
 | lyricist | Viola Brothers Shore |
 
@@ -324,6 +361,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Elsie Janis |
 | Staging | Elsie Janis |
 | director (staging) | Elsie Janis |
 
@@ -332,6 +370,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Sergei Soudeikine |
+| Scenic Designer | Sergei Soudeikine |
 
 ## Producing and Management
 
@@ -390,3 +429,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/new-faces-of-1934-11849): opening-night credits, orchestra and understudies.

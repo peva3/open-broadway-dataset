@@ -106,12 +106,20 @@ people:
       role: "Staging"
       name: "Preston Clark"
       person_id: "90382"
+    - department: "direction"
+      role: "Director"
+      name: "Preston Clark"
+      person_id: "90382"
     - department: "design"
       role: "scenic designer"
       name: "Jensen Studios"
       person_id: "54683"
     - department: "design"
       role: "Scenic Design"
+      name: "Jensen Studios"
+      person_id: "54683"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Jensen Studios"
       person_id: "54683"
   producers:
@@ -238,6 +246,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Preston Clark |
 | Staging | Preston Clark |
 | director (staging) | Preston Clark |
 
@@ -246,6 +255,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Jensen Studios |
+| Scenic Designer | Jensen Studios |
 | scenic designer | Jensen Studios |
 
 ## Producing and Management
@@ -300,3 +310,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/elizabeth-sleeps-out-12120): opening-night credits, orchestra and understudies.

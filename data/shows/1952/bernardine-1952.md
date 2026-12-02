@@ -210,6 +210,18 @@ people:
       role: "Costume Design"
       name: "Noel Taylor"
       person_id: "85110"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Robert Lloyd"
+      person_id: "58444"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Robert Lloyd"
+      person_id: "58444"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Noel Taylor"
+      person_id: "85110"
   producers:
     - role: "producer"
       name: "Irving L Jacobs"
@@ -466,8 +478,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Noel Taylor |
+| Costume Designer | Noel Taylor |
 | Lighting Design | John Robert Lloyd |
+| Lighting Designer | John Robert Lloyd |
 | Scenic Design | John Robert Lloyd |
+| Scenic Designer | John Robert Lloyd |
 | costume designer | Noel Taylor |
 | lighting designer | John Robert Lloyd |
 
@@ -552,5 +567,6 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Bernardine (play)](https://en.wikipedia.org/wiki/Bernardine_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/bernardine-2343): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

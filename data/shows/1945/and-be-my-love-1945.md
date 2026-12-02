@@ -127,12 +127,20 @@ people:
       role: "Staging"
       name: "Arthur Beckhard"
       person_id: "pbp-arthurbeckhard"
+    - department: "direction"
+      role: "Director"
+      name: "Arthur J Beckhard"
+      person_id: "7085"
     - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
     - department: "design"
       role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Raymond Sovey"
       person_id: "91802"
   producers:
@@ -142,7 +150,22 @@ people:
     - role: "Producer"
       name: "Arthur Beckhard"
       person_id: "pbp-arthurbeckhard"
-  crew: []
+    - role: "Producer"
+      name: "Arthur J Beckhard"
+      person_id: "7085"
+  crew:
+    - role: "General Manager"
+      name: "Howard Levi"
+      person_id: "ibdbp-howardlevi"
+    - role: "Company Manager"
+      name: "Hugo Schaaf"
+      person_id: "47779"
+    - role: "Stage Manager"
+      name: "Henri Caubisens"
+      person_id: "45897"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -186,7 +209,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -262,6 +284,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arthur J Beckhard |
 | Staging | Arthur Beckhard |
 | director (staging) | Arthur J Beckhard |
 
@@ -270,18 +293,24 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Raymond Sovey |
+| Scenic Designer | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Arthur Beckhard |
+| Producer | Arthur Beckhard, Arthur J Beckhard |
 | producer (in association with) | Victor Hugo Vidal |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | Hugo Schaaf |
+| General Manager | Howard Levi |
+| Press Representative | Frank Goodman |
+| Stage Manager | Henri Caubisens |
 
 ## Orchestra
 
@@ -314,7 +343,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -326,3 +354,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/and-be-my-love-1676): opening-night credits, orchestra and understudies.

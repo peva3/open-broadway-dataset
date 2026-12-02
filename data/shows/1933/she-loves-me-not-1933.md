@@ -240,6 +240,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "A. Augustus McNeal of New York"
+      performer: "Charles D Brown"
+      person_id: "16136"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -268,12 +275,20 @@ people:
       role: "Staging"
       name: "Howard Lindsay"
       person_id: "47471"
+    - department: "direction"
+      role: "Director"
+      name: "Howard Lindsay"
+      person_id: "47471"
     - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
     - department: "design"
       role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Raymond Sovey"
       person_id: "91802"
   producers:
@@ -286,7 +301,28 @@ people:
     - role: "Producer"
       name: "Tom Weatherly"
       person_id: "105669"
-  crew: []
+  crew:
+    - role: "General Manager"
+      name: "Forrest C Haring"
+      person_id: "34433"
+    - role: "Company Manager"
+      name: "JH Del Bondio"
+      person_id: "49908"
+    - role: "Stage Manager"
+      name: "Randall O'Neill"
+      person_id: "91300"
+    - role: "Associate Stage Manager"
+      name: "Robert Bentzen"
+      person_id: "93763"
+    - role: "Associate Stage Manager"
+      name: "Andy Anderson"
+      person_id: "4854"
+    - role: "Associate Stage Manager"
+      name: "Delancey Cleveland"
+      person_id: "22829"
+    - role: "Press Representative"
+      name: "Elise Chisholm"
+      person_id: "29418"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -330,7 +366,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -380,6 +415,7 @@ No pre-Broadway engagement recorded.
 | A Stenographer | Gerrie Worthing |
 | A Stenographer | Helen Buck |
 | A. Augustus McNeal | Charles O Brown |
+| A. Augustus McNeal of New York | Charles D Brown |
 | Assistant Camera Man | Delancey Cleveland |
 | Assistant Camera Man | Andy Anderson |
 | Baldy O'Mara | Jack Byrne |
@@ -428,6 +464,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Howard Lindsay |
 | Staging | Howard Lindsay |
 | director (staging) | Howard Lindsay |
 
@@ -436,6 +473,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Raymond Sovey |
+| Scenic Designer | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
@@ -447,7 +485,13 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Associate Stage Manager | Andy Anderson, Delancey Cleveland, Robert Bentzen |
+| Company Manager | JH Del Bondio |
+| General Manager | Forrest C Haring |
+| Press Representative | Elise Chisholm |
+| Stage Manager | Randall O'Neill |
 
 ## Orchestra
 
@@ -480,7 +524,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -492,3 +535,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/she-loves-me-not-11792): opening-night credits, orchestra and understudies.

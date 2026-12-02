@@ -106,6 +106,10 @@ people:
       role: "Staging"
       name: "Edward Mendelsohn"
       person_id: "28137"
+    - department: "direction"
+      role: "Director"
+      name: "Edward Mendelsohn"
+      person_id: "28137"
     - department: "design"
       role: "scenic designer"
       name: "William H Mensching"
@@ -239,6 +243,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Edward Mendelsohn |
 | Staging | Edward Mendelsohn |
 | director (staging) | Edward Mendelsohn |
 
@@ -300,3 +305,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/good-bye-please-11927): opening-night credits, orchestra and understudies.

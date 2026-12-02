@@ -261,6 +261,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dancer"
+      performer: "Diana Sinclair"
+      person_id: "23321"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -271,6 +278,10 @@ people:
       person_id: "111483"
     - department: "writing"
       role: "Playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Writer"
       name: "William Shakespeare"
       person_id: "111483"
     - department: "direction"
@@ -317,6 +328,26 @@ people:
       role: "Make-Up Design"
       name: "Charles of the Ritz"
       person_id: "pbp-charlesoftheritz"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Moe Hack"
+      person_id: "81456"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Charles of the Ritz"
+      person_id: "pbp-charlesoftheritz"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Alfred Barris"
+      person_id: "2867"
   producers:
     - role: "producer"
       name: "Margaret Webster"
@@ -486,6 +517,7 @@ No pre-Broadway engagement recorded.
 | Boatswain; Mariners, Shapes and Spirits | Stephen Elliott |
 | Caliban | Canada Lee |
 | Caliban; Caliban | Canada Lee |
+| Dancer | Diana Sinclair |
 | Dancer; Mariners, Shapes and Spirits | Diane Sinclair |
 | Ferdinand | Vito Christi |
 | Gonzalo | Paul Leyssac |
@@ -547,10 +579,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Motley |
+| Costume Designer | Motley |
 | Lighting Design | Moe Hack |
+| Lighting Designer | Moe Hack |
 | Make-Up Design | Charles of the Ritz |
+| Make-up Designer | Charles of the Ritz |
 | Scenic Design | Motley |
+| Scenic Designer | Motley |
 | Wig Design | Alfred Barris |
+| Wig Designer | Alfred Barris |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Moe Hack |
 | make-up designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -641,3 +678,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Tempest](https://en.wikipedia.org/wiki/The_Tempest) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-tempest-alvin-theatre-vault-0000000933): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-tempest-1668): opening-night credits, orchestra and understudies.

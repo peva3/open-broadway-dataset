@@ -72,6 +72,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Brandt"
+      performer: "Royal C. Stout"
+      person_id: "pbp-royalcstout"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -80,12 +87,23 @@ people:
       role: "playwright"
       name: "Vincent Lawrence"
       person_id: "107440"
+    - department: "writing"
+      role: "Writer"
+      name: "Vincent Lawrence"
+      person_id: "107440"
     - department: "direction"
       role: "director"
       name: "Vincent Lawrence"
       person_id: "107440"
+    - department: "direction"
+      role: "Director"
+      name: "Vincent Lawrence"
+      person_id: "107440"
   producers:
     - role: "producer"
+      name: "Philip Goodman"
+      person_id: "89726"
+    - role: "Producer"
       name: "Philip Goodman"
       person_id: "89726"
   crew: []
@@ -176,6 +194,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Bill Minot | Edward Leiter |
 | Brandt | C. Stout |
+| Brandt | Royal C. Stout |
 | Ethel Mills | Katherine Wilson |
 | Helen Robinson | Peggy Allenby |
 | Jack Mills | Frank Morgan |
@@ -203,6 +222,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Vincent Lawrence |
 | director | Vincent Lawrence |
 
 ## Design
@@ -213,6 +233,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Philip Goodman |
 | producer | Philip Goodman |
 
 ## Stage Crew
@@ -260,3 +281,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/among-the-married-10943): opening-night credits, orchestra and understudies.

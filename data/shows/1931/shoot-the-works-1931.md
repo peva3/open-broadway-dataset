@@ -562,6 +562,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "\"I Want to Chisel in on Your Heart\" (reprise)"
+      performer: "Lela Manor"
+      person_id: "ibdbp-lelamanor"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -590,6 +597,150 @@ people:
       role: "Orchestration"
       name: "King Ross"
       person_id: "pbp-kingross"
+    - department: "music"
+      role: "Composer"
+      name: "Michael H Cleary"
+      person_id: "78739"
+    - department: "music"
+      role: "Composer"
+      name: "Philip Chagrig"
+      person_id: "pbp-philipchagrig"
+    - department: "music"
+      role: "Composer"
+      name: "Jay Gorney"
+      person_id: "53280"
+    - department: "music"
+      role: "Composer"
+      name: "Robert Stolz"
+      person_id: "94853"
+    - department: "music"
+      role: "Composer"
+      name: "Jimmy McHugh"
+      person_id: "55682"
+    - department: "music"
+      role: "Composer"
+      name: "Irving Berlin"
+      person_id: "48723"
+    - department: "music"
+      role: "Composer"
+      name: "Ann Ronell"
+      person_id: "5400"
+    - department: "music"
+      role: "Composer"
+      name: "Vernon Duke"
+      person_id: "106998"
+    - department: "music"
+      role: "Composer"
+      name: "Joseph Meyer"
+      person_id: "99436"
+    - department: "music"
+      role: "Composer"
+      name: "Alexander Williams"
+      person_id: "2722"
+    - department: "music"
+      role: "Composer"
+      name: "Herbert Goode"
+      person_id: "46607"
+    - department: "music"
+      role: "Composer"
+      name: "Muriel Pollock"
+      person_id: "82978"
+    - department: "music"
+      role: "Lyricist"
+      name: "Armin Robinson"
+      person_id: "pbp-arminrobinson"
+    - department: "music"
+      role: "Lyricist"
+      name: "Leo Robin"
+      person_id: "66134"
+    - department: "music"
+      role: "Lyricist"
+      name: "Dorothy Fields"
+      person_id: "25071"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ira Gershwin"
+      person_id: "48353"
+    - department: "music"
+      role: "Lyricist"
+      name: "Irving Berlin"
+      person_id: "48723"
+    - department: "music"
+      role: "Lyricist"
+      name: "EY Harburg"
+      person_id: "26327"
+    - department: "music"
+      role: "Lyricist"
+      name: "Max Lief"
+      person_id: "77362"
+    - department: "music"
+      role: "Lyricist"
+      name: "Nathaniel Lief"
+      person_id: "83970"
+    - department: "music"
+      role: "Lyricist"
+      name: "Walter Reisch"
+      person_id: "pbp-walterreisch"
+    - department: "music"
+      role: "Lyricist"
+      name: "Alexander Williams"
+      person_id: "2722"
+    - department: "music"
+      role: "Lyricist"
+      name: "Muriel Pollock"
+      person_id: "82978"
+    - department: "music"
+      role: "Lyricist"
+      name: "Joe Young"
+      person_id: "ibdbp-joeyoung"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Frank E Barry"
+      person_id: "35409"
+    - department: "music"
+      role: "Orchestrator"
+      name: "King Ross"
+      person_id: "pbp-kingross"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Heywood Broun"
+      person_id: "46935"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Peter Arno"
+      person_id: "89000"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Sig Herzig"
+      person_id: "ibdbp-sigherzig"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Dorothy Parker"
+      person_id: "25317"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Nunnally Johnson"
+      person_id: "85575"
+    - department: "writing"
+      role: "Book Writer"
+      name: "EB White"
+      person_id: "26266"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Milton Lazarus"
+      person_id: "80099"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Jack Hazzard"
+      person_id: "50323"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Edward J McNamara"
+      person_id: "28006"
+    - department: "writing"
+      role: "Book Writer"
+      name: "H I Phillips"
+      person_id: "42624"
     - department: "direction"
       role: "director (dialogue director)"
       name: "Theodore Hammerstein"
@@ -616,6 +767,22 @@ people:
       person_id: "16631"
     - department: "design"
       role: "Costume Design"
+      name: "Kiviette"
+      person_id: "pbp-kiviette"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Henry Dreyfuss"
+      person_id: "46095"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Henry Dreyfuss"
+      person_id: "46095"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Charles LeMaire"
+      person_id: "16631"
+    - department: "design"
+      role: "Costume Designer"
       name: "Kiviette"
       person_id: "pbp-kiviette"
   producers:
@@ -728,6 +895,7 @@ No pre-Broadway engagement recorded.
 | "I Want to Chisel in on Your Heart" | "ii" Julie Johnson |
 | "I Want to Chisel in on Your Heart" (reprise) | Lela Manors |
 | "I Want to Chisel in on Your Heart" (reprise) | Lila Manor |
+| "I Want to Chisel in on Your Heart" (reprise) | Lela Manor |
 | "I Want to Chisel in on Your Heart" (reprise); In the Dressing Room; Man about Town; Opening | Heywood Broun |
 | "Muchacha" | Frances Nevins |
 | "Shoulders" | Taylor Gordon |
@@ -812,8 +980,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Alexander Williams, Ann Ronell, Herbert Goode, Irving Berlin, Jay Gorney, Jimmy McHugh, Joseph Meyer, Michael H Cleary, Muriel Pollock, Philip Chagrig, Robert Stolz, Vernon Duke |
+| Lyricist | Alexander Williams, Armin Robinson, Dorothy Fields, EY Harburg, Ira Gershwin, Irving Berlin, Joe Young, Leo Robin, Max Lief, Muriel Pollock, Nathaniel Lief, Walter Reisch |
 | Musical Director | Harry Archer |
 | Orchestration | Frank E Barry, King Ross |
+| Orchestrator | Frank E Barry, King Ross |
 | composer | Alexander Williams |
 | musical director | Harry Archer |
 | orchestrator | Ross |
@@ -829,8 +1000,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Charles LeMaire, Kiviette |
+| Costume Designer | Charles LeMaire, Kiviette |
 | Lighting Design | Henry Dreyfuss |
+| Lighting Designer | Henry Dreyfuss |
 | Scenic Design | Henry Dreyfuss |
+| Scenic Designer | Henry Dreyfuss |
 | costume designer | Charles LeMaire |
 | scenic designer | Henry Dreyfuss |
 
@@ -894,3 +1068,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/shoot-the-works-11391): opening-night credits, orchestra and understudies.

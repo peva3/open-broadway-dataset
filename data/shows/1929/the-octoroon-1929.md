@@ -176,6 +176,10 @@ people:
       role: "Staging"
       name: "Frank Hatch"
       person_id: "35546"
+    - department: "direction"
+      role: "Director"
+      name: "Frank Hatch"
+      person_id: "35546"
   producers:
     - role: "producer"
       name: "John Leffler"
@@ -321,6 +325,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Frank Hatch |
 | Staging | Frank Hatch |
 | director (staging) | Frank Hatch |
 
@@ -393,3 +398,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Octoroon](https://en.wikipedia.org/wiki/The_Octoroon) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-octoroon-10866): opening-night credits, orchestra and understudies.

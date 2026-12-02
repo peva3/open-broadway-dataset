@@ -215,12 +215,24 @@ people:
       role: "Staging"
       name: "Joan Hathaway"
       person_id: "55924"
+    - department: "direction"
+      role: "Director"
+      name: "Julius Evans"
+      person_id: "61339"
+    - department: "direction"
+      role: "Director"
+      name: "Joan Hathaway"
+      person_id: "55924"
     - department: "design"
       role: "scenic designer"
       name: "Cleon Throckmorton"
       person_id: "19001"
     - department: "design"
       role: "Scenic Design"
+      name: "Cleon Throckmorton"
+      person_id: "19001"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Cleon Throckmorton"
       person_id: "19001"
   producers:
@@ -363,6 +375,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joan Hathaway, Julius Evans |
 | Staging | Joan Hathaway, Julius Evans |
 | director (staging) | Joan Hathaway |
 
@@ -371,6 +384,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Cleon Throckmorton |
+| Scenic Designer | Cleon Throckmorton |
 | scenic designer | Cleon Throckmorton |
 
 ## Producing and Management
@@ -426,3 +440,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/searching-for-the-sun-12094): opening-night credits, orchestra and understudies.

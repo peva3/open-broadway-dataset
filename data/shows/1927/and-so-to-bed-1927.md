@@ -162,6 +162,10 @@ people:
       role: "Director"
       name: "James Bernard Fagan"
       person_id: "51217"
+    - department: "direction"
+      role: "Director"
+      name: "James B Fagan"
+      person_id: "51172"
   producers:
     - role: "producer"
       name: "Lee Shubert"
@@ -172,6 +176,9 @@ people:
     - role: "Producer"
       name: "Lee Shubert"
       person_id: "65730"
+    - role: "Producer"
+      name: "James B Fagan"
+      person_id: "51172"
   crew: []
   orchestra: []
   replacements: []
@@ -311,7 +318,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Director | James Bernard Fagan |
+| Director | James B Fagan, James Bernard Fagan |
 | director | James B Fagan |
 
 ## Design
@@ -322,7 +329,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | James Bernard Fagan, Lee Shubert |
+| Producer | James B Fagan, James Bernard Fagan, Lee Shubert |
 | producer | Lee Shubert |
 
 ## Stage Crew
@@ -371,3 +378,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [And So To Bed](https://en.wikipedia.org/wiki/And_So_To_Bed) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/and-so-to-bed-10485): opening-night credits, orchestra and understudies.

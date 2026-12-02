@@ -234,6 +234,10 @@ people:
       role: "Lighting Design"
       name: "Robert Edmond Jones"
       person_id: "94044"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -244,6 +248,9 @@ people:
     - role: "Producer"
       name: "The Theatre Guild"
       person_id: "pbp-thetheatreguild"
+    - role: "Associate Producer"
+      name: "Armina Marshall"
+      person_id: "6666"
   crew:
     - role: "stage manager"
       name: "Buford Armitage"
@@ -260,6 +267,9 @@ people:
     - role: "Press Representative"
       name: "Phil Stevenson"
       person_id: "89632"
+    - role: "Company Manager"
+      name: "Dixie French"
+      person_id: "23655"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -427,12 +437,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Robert Edmond Jones |
+| Lighting Designer | Robert Edmond Jones |
 | production designer | Robert Edmond Jones |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Armina Marshall |
 | Producer | The Theatre Guild |
 | associate producer | Armina Marshall |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -441,6 +453,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Dixie French |
 | Press Representative | Phil Stevenson |
 | Stage Manager | Buford Armitage |
 | company manager | Dixie French |
@@ -499,4 +512,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Iceman Cometh](https://en.wikipedia.org/wiki/The_Iceman_Cometh) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-iceman-cometh-1463): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

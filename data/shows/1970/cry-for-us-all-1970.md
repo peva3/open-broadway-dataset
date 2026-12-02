@@ -285,6 +285,22 @@ people:
       role: "Musical Supervisor"
       name: "Sam Pottle"
       person_id: "98174"
+    - department: "music"
+      role: "Composer"
+      name: "Mitch Leigh"
+      person_id: "81171"
+    - department: "music"
+      role: "Lyricist"
+      name: "Phyllis Robinson"
+      person_id: "90102"
+    - department: "music"
+      role: "Lyricist"
+      name: "William Alfred"
+      person_id: "110172"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Carlyle Hall"
+      person_id: "14588"
     - department: "writing"
       role: "bookwriter"
       name: "Albert Marre"
@@ -293,6 +309,14 @@ people:
       role: "source material (based on play)"
       name: "William Alfred"
       person_id: "110172"
+    - department: "writing"
+      role: "Book Writer"
+      name: "William Alfred"
+      person_id: "110172"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Albert Marre"
+      person_id: "2158"
     - department: "direction"
       role: "director"
       name: "Albert Marre"
@@ -329,6 +353,18 @@ people:
       role: "Costume Design"
       name: "Robert Fletcher"
       person_id: "94108"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Robert Fletcher"
+      person_id: "94108"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howard Bay"
+      person_id: "47356"
   producers:
     - role: "producer (in association with)"
       name: "Gerald Goldsmith"
@@ -538,9 +574,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Mitch Leigh |
+| Lyricist | Phyllis Robinson, William Alfred |
 | Music Orchestrations | Carlyle Hall |
 | Musical Director | Herbert Grossman |
 | Musical Supervisor | Sam Pottle |
+| Orchestrator | Carlyle Hall |
 | composer | Mitch Leigh |
 | lyricist | Phyllis Robinson |
 | musical director | Herbert Grossman |
@@ -561,8 +600,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Robert Fletcher |
+| Costume Designer | Robert Fletcher |
 | Lighting Design | Howard Bay |
+| Lighting Designer | Howard Bay |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 | costume designer | Robert Fletcher |
 | lighting designer | Howard Bay |
 
@@ -637,4 +679,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Cry For Us All](https://en.wikipedia.org/wiki/Cry_For_Us_All) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/cry-for-us-all-3522): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

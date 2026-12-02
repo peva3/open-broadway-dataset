@@ -217,6 +217,10 @@ people:
       role: "Incidental Music"
       name: "Richard Cumming"
       person_id: "92634"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Richard Cumming"
+      person_id: "92634"
     - department: "writing"
       role: "playwright"
       name: "Roland van Zandt"
@@ -261,6 +265,18 @@ people:
       role: "Lighting Design"
       name: "Roger Morgan"
       person_id: "95434"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Eugene Lee"
+      person_id: "32381"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John Lohmeyer"
+      person_id: "57996"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Roger Morgan"
+      person_id: "95434"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -274,6 +290,12 @@ people:
     - role: "Producer"
       name: "Trinity Square Repertory Company"
       person_id: "pbp-trinitysquarerepertorycompany"
+    - role: "Producer"
+      name: "ANTA"
+      person_id: "ibdbp-anta"
+    - role: "Producer"
+      name: "Trinity Square Repertory Company (Adrian Hall, Director)"
+      person_id: "ibdbp-trinitysquarerepertorycompanyadrianhalldirector"
   crew:
     - role: "general manager"
       name: "James Walsh"
@@ -419,6 +441,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Richard Cumming |
+| Incidental music by | Richard Cumming |
 | composer (incidental music) | Richard Cumming |
 
 ## Direction and Choreography
@@ -434,8 +457,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John Lohmeyer |
+| Costume Designer | John Lohmeyer |
 | Lighting Design | Roger Morgan |
+| Lighting Designer | Roger Morgan |
 | Scenic Design | Eugene Lee |
+| Scenic Designer | Eugene Lee |
 | costume designer | John Lohmeyer |
 | lighting designer | Roger Morgan |
 | scenic designer | Eugene Lee |
@@ -445,7 +471,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Alfred De Liagre, Jr. |
-| Producer | The American National Theatre and Academy, Trinity Square Repertory Company |
+| Producer | ANTA, The American National Theatre and Academy, Trinity Square Repertory Company, Trinity Square Repertory Company (Adrian Hall, Director) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -497,3 +523,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/wilson-in-the-promise-land-3083): opening-night credits, orchestra and understudies.

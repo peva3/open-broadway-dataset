@@ -313,6 +313,9 @@ people:
     - role: "Producer"
       name: "ACT Theatre"
       person_id: "pbp-acttheatre"
+    - role: "Producer"
+      name: "Contemporary Theatre, Inc."
+      person_id: "ibdbp-contemporarytheatreinc"
   crew: []
   orchestra: []
   replacements: []
@@ -469,7 +472,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | ACT Theatre |
+| Producer | ACT Theatre, Contemporary Theatre, Inc. |
 | producer | Inc. Contemporary Theatre |
 
 ## Stage Crew
@@ -517,3 +520,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/killers-10606): opening-night credits, orchestra and understudies.

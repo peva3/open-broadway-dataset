@@ -225,6 +225,10 @@ people:
       role: "Staging"
       name: "Cyril Ritchard"
       person_id: "20275"
+    - department: "direction"
+      role: "Director"
+      name: "Cyril Ritchard"
+      person_id: "20275"
     - department: "design"
       role: "costume designer"
       name: "Cecil Beaton"
@@ -251,6 +255,22 @@ people:
       person_id: "91802"
     - department: "design"
       role: "Hair Design"
+      name: "Ernest Adler"
+      person_id: "31438"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Cecil Beaton"
+      person_id: "15567"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Cecil Beaton"
+      person_id: "15567"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Hair Designer"
       name: "Ernest Adler"
       person_id: "31438"
   producers:
@@ -463,6 +483,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Cyril Ritchard |
 | Staging | Cyril Ritchard |
 | director (staging) | Cyril Ritchard |
 
@@ -471,9 +492,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Cecil Beaton |
+| Costume Designer | Cecil Beaton |
 | Hair Design | Ernest Adler |
+| Hair Designer | Ernest Adler |
 | Lighting Design | Raymond Sovey |
+| Lighting Designer | Raymond Sovey |
 | Scenic Design | Cecil Beaton |
+| Scenic Designer | Cecil Beaton |
 | costume designer | Cecil Beaton |
 | hair designer | Ernest Adler |
 | lighting designer | Raymond Sovey |
@@ -556,4 +581,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Look After Lulu!](https://en.wikipedia.org/wiki/Look_After_Lulu%21) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/look-after-lulu-2079): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

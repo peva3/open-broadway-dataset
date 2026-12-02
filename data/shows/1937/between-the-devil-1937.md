@@ -324,6 +324,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "A Debonair"
+      performer: "Harold Voeth"
+      person_id: "43462"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -364,6 +371,42 @@ people:
       role: "Orchestrations"
       name: "Hans Spialek"
       person_id: "43127"
+    - department: "music"
+      role: "Lyricist"
+      name: "Howard Dietz"
+      person_id: "47391"
+    - department: "music"
+      role: "Composer"
+      name: "Arthur Schwartz"
+      person_id: "7290"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Ardon Cornwell"
+      person_id: "pbp-ardoncornwell"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Phil Wall"
+      person_id: "89636"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Conrad Salinger"
+      person_id: "19510"
+    - department: "music"
+      role: "Conductor"
+      name: "Don Bryan"
+      person_id: "ibdbp-donbryan"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Don Voorhees"
+      person_id: "24131"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Howard Dietz"
+      person_id: "47391"
     - department: "direction"
       role: "director (book staging)"
       name: "John Hayden"
@@ -392,6 +435,14 @@ people:
       role: "Costume Design"
       name: "Kiviette"
       person_id: "pbp-kiviette"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Kiviette"
+      person_id: "pbp-kiviette"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -399,7 +450,22 @@ people:
     - role: "Producer"
       name: "Messrs Shubert"
       person_id: "78339"
-  crew: []
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
+  crew:
+    - role: "General Manager"
+      name: "John Shubert"
+      person_id: "58555"
+    - role: "Stage Manager"
+      name: "Fred DeCordova"
+      person_id: "36376"
+    - role: "Assistant Stage Manager"
+      name: "Milton Stern"
+      person_id: "80149"
+    - role: "Assistant Stage Manager"
+      name: "David Weinstein"
+      person_id: "ibdbp-davidweinstein"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -442,7 +508,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -493,6 +558,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Debonair | Harold Voeth |
 | Annabelle Scott | Vilma Ebsen |
 | Bartender | Vernon Hammer |
 | Bartender | Ward Tallman |
@@ -554,8 +620,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Arthur Schwartz |
+| Conductor | Don Bryan |
+| Lyricist | Howard Dietz |
 | Musical Director | Don Voorhees |
+| Musical Supervisor | Don Voorhees |
 | Orchestrations | Ardon Cornwell, Conrad Salinger, Hans Spialek, Phil Wall |
+| Orchestrator | Ardon Cornwell, Conrad Salinger, Hans Spialek, Phil Wall |
 | conductor | Donald Bryan |
 | lyricist | Howard Dietz |
 | musical director | Don Voorhees |
@@ -574,7 +645,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Kiviette |
+| Costume Designer | Kiviette |
 | Scenic Design | Albert R Johnson |
+| Scenic Designer | Albert R Johnson |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Albert R Johnson |
 
@@ -582,12 +655,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Messrs Shubert |
+| Producer | Messrs Shubert, Messrs. Shubert (Lee and J. J.) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | David Weinstein, Milton Stern |
+| General Manager | John Shubert |
+| Stage Manager | Fred DeCordova |
 
 ## Orchestra
 
@@ -624,7 +701,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
@@ -637,3 +713,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Between the Devil](https://en.wikipedia.org/wiki/Between_the_Devil) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/between-the-devil-12333): opening-night credits, orchestra and understudies.

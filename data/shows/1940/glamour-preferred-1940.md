@@ -170,6 +170,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Kerry Eldridge"
+      performer: "Glenn Langan"
+      person_id: "ibdbp-glennlangan"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -196,6 +203,10 @@ people:
       person_id: "58457"
     - department: "design"
       role: "Scenic Design"
+      name: "John Root"
+      person_id: "58457"
+    - department: "design"
+      role: "Scenic Designer"
       name: "John Root"
       person_id: "58457"
   producers:
@@ -300,6 +311,7 @@ No pre-Broadway engagement recorded.
 | Jeff Potter | Lex Lindsay |
 | Karl Reinbeck | Henry Levin |
 | Kerry Eldridge | Glen Langan |
+| Kerry Eldridge | Glenn Langan |
 | Lady Bonita Towyn | Betty Lawford |
 | Loula | Elsie Mae Gordon |
 | Lynn Eldridge | Flora Campbell |
@@ -341,6 +353,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | John Root |
+| Scenic Designer | John Root |
 | scenic designer | John Root |
 
 ## Producing and Management
@@ -395,3 +408,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/glamour-preferred-1033): opening-night credits, orchestra and understudies.

@@ -114,6 +114,10 @@ people:
       role: "Scenic Design"
       name: "Albert A Ostrander"
       person_id: "1992"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Albert A Ostrander"
+      person_id: "1992"
   producers:
     - role: "Producer"
       name: "Edward Stirling"
@@ -243,6 +247,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Albert A Ostrander |
+| Scenic Designer | Albert A Ostrander |
 | scenic designer | Albert A Ostrander |
 
 ## Producing and Management
@@ -298,3 +303,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/where-theres-a-will-12417): opening-night credits, orchestra and understudies.

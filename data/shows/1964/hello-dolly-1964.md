@@ -716,6 +716,228 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Mrs. Dolly Gallagher Levi"
+      performer: "Marie Bryant"
+      person_id: "73366"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Dolly Gallagher Levi"
+      performer: "Thelma Carpenter"
+      person_id: "104015"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Dolly Gallagher Levi"
+      performer: "Bibi Osterwald"
+      person_id: "11000"
+      covers: null
+      start: null
+      end: null
+    - character: "Rudolph"
+      performer: "Guy Allen"
+      person_id: "42304"
+      covers: null
+      start: null
+      end: null
+    - character: "Horace Vandergelder"
+      performer: "Thomas Anderson"
+      person_id: "104339"
+      covers: null
+      start: null
+      end: null
+    - character: "Cornelius Hackl"
+      performer: "Nate Barnett"
+      person_id: "83883"
+      covers: null
+      start: null
+      end: null
+    - character: "Minnie Fay"
+      performer: "Marki Bey"
+      person_id: "74860"
+      covers: null
+      start: null
+      end: null
+    - character: "Horace Vandergelder"
+      performer: "George Blackwell"
+      person_id: "38387"
+      covers: null
+      start: null
+      end: null
+    - character: "Ermengarde"
+      performer: "Edloe R. Brown"
+      person_id: "ibdbp-edloerbrown"
+      covers: null
+      start: null
+      end: null
+    - character: "Horace Vandergelder"
+      performer: "Walter P Brown"
+      person_id: "109239"
+      covers: null
+      start: null
+      end: null
+    - character: "Minnie Fay"
+      performer: "Leu Camacho"
+      person_id: "pbp-leucamacho"
+      covers: null
+      start: null
+      end: null
+    - character: "Ambrose Kemper"
+      performer: "Donald Coleman"
+      person_id: "24206"
+      covers: null
+      start: null
+      end: null
+    - character: "Irene Molloy"
+      performer: "Joyce Dahl"
+      person_id: "pbp-joycedahl"
+      covers: null
+      start: null
+      end: null
+    - character: "Cornelius Hackl"
+      performer: "Clifton Davis"
+      person_id: "19128"
+      covers: null
+      start: null
+      end: null
+    - character: "Barnaby Tucker"
+      performer: "Ronald Dennis"
+      person_id: "95744"
+      covers: null
+      start: null
+      end: null
+    - character: "Ermengarde"
+      performer: "Merle Derby"
+      person_id: "pbp-merlederby"
+      covers: null
+      start: null
+      end: null
+    - character: "Cornelius Hackl"
+      performer: "Eugene Edwards"
+      person_id: "32344"
+      covers: null
+      start: null
+      end: null
+    - character: "Ambrose Kemper"
+      performer: "David Evans"
+      person_id: "21713"
+      covers: null
+      start: null
+      end: null
+    - character: "Barnaby Tucker"
+      performer: "Larry Ferrell"
+      person_id: "pbp-larryferrell"
+      covers: null
+      start: null
+      end: null
+    - character: "Cornelius Hackl, Ambrose Kemper"
+      performer: "Gene GeBauer"
+      person_id: "37947"
+      covers: null
+      start: null
+      end: null
+    - character: "Barnaby Tucker"
+      performer: "Olon Godare"
+      person_id: "pbp-olongodare"
+      covers: null
+      start: null
+      end: null
+    - character: "Barnaby Tucker"
+      performer: "Joe Helms"
+      person_id: "56342"
+      covers: null
+      start: null
+      end: null
+    - character: "Cornelius Hackl"
+      performer: "Richard Hermany"
+      person_id: "92814"
+      covers: null
+      start: null
+      end: null
+    - character: "Irene Molloy"
+      performer: "Ernestine Jackson"
+      person_id: "31617"
+      covers: null
+      start: null
+      end: null
+    - character: "Judge"
+      performer: "Don Jay"
+      person_id: "23996"
+      covers: null
+      start: null
+      end: null
+    - character: "Judge"
+      performer: "Keith Kaldenberg"
+      person_id: "62989"
+      covers: null
+      start: null
+      end: null
+    - character: "Barnaby Tucker"
+      performer: "J. David Kirby"
+      person_id: "pbp-jdavidkirby"
+      covers: null
+      start: null
+      end: null
+    - character: "Ernestina"
+      performer: "Laverne Ligon"
+      person_id: "pbp-laverneligon"
+      covers: null
+      start: null
+      end: null
+    - character: "Ermengarde"
+      performer: "Debra Lyman"
+      person_id: "22736"
+      covers: null
+      start: null
+      end: null
+    - character: "Rudolph, Judge"
+      performer: "Ed Mastin"
+      person_id: "pbp-edmastin"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Dolly Gallagher Levi"
+      performer: "Novella Nelson"
+      person_id: "85563"
+      covers: null
+      start: null
+      end: null
+    - character: "Ermengarde"
+      performer: "Patti Pappathatos"
+      person_id: "87360"
+      covers: null
+      start: null
+      end: null
+    - character: "Ernestina"
+      performer: "Yolanda Poropat"
+      person_id: "112292"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Rose"
+      performer: "Ellie Rogers"
+      person_id: "pbp-ellierogers"
+      covers: null
+      start: null
+      end: null
+    - character: "Minnie Fay"
+      performer: "Bonnie Schon"
+      person_id: "12446"
+      covers: null
+      start: null
+      end: null
+    - character: "Irene Molloy"
+      performer: "Saundra Sharp"
+      person_id: "pbp-saundrasharp"
+      covers: null
+      start: null
+      end: null
+    - character: "Judge, Rudolph"
+      performer: "E B Smith"
+      person_id: "26040"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -759,6 +981,26 @@ people:
       role: "Vocal Arrangements"
       name: "Shepard Coleman"
       person_id: "99747"
+    - department: "music"
+      role: "Composer"
+      name: "Jerry Herman"
+      person_id: "54944"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jerry Herman"
+      person_id: "54944"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Shepard Coleman"
+      person_id: "99747"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Dance and incidental music arranged by"
+      name: "Peter Howard"
+      person_id: "89231"
     - department: "writing"
       role: "bookwriter"
       name: "Michael Stewart"
@@ -767,6 +1009,10 @@ people:
       role: "source material (based on play)"
       name: "Thornton Wilder"
       person_id: "104851"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Michael Stewart"
+      person_id: "79207"
     - department: "direction"
       role: "director/choreographer"
       name: "Gower Champion"
@@ -823,6 +1069,22 @@ people:
       role: "Sound Design"
       name: "Charles Bellin"
       person_id: "15966"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Freddy Wittop"
+      person_id: "36774"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Robert Maybaum"
+      person_id: "94508"
   producers:
     - role: "producer"
       name: "David Merrick"
@@ -918,6 +1180,9 @@ people:
     - role: "Press Representative"
       name: "David Powers"
       person_id: "22154"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1949,15 +2214,52 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Ambrose Kemper | David Evans | Understudy/Swing |
+| Ambrose Kemper | Donald Coleman | Understudy/Swing |
 | Ambrose Kemper; Cornelius Hackl | Charles Karel | Understudy/Swing |
+| Barnaby Tucker | Joe Helms | Understudy/Swing |
 | Barnaby Tucker | John Mineo | Understudy/Swing |
+| Barnaby Tucker | Ronald Dennis | Understudy/Swing |
+| Barnaby Tucker | J. David Kirby | Understudy/Swing |
+| Barnaby Tucker | Larry Ferrell | Understudy/Swing |
+| Barnaby Tucker | Olon Godare | Understudy/Swing |
+| Cornelius Hackl | Clifton Davis | Understudy/Swing |
+| Cornelius Hackl | Eugene Edwards | Understudy/Swing |
+| Cornelius Hackl | Nate Barnett | Understudy/Swing |
+| Cornelius Hackl | Richard Hermany | Understudy/Swing |
+| Cornelius Hackl, Ambrose Kemper | Gene GeBauer | Understudy/Swing |
+| Ermengarde | Debra Lyman | Understudy/Swing |
+| Ermengarde | Patti Pappathatos | Understudy/Swing |
+| Ermengarde | Edloe R. Brown | Understudy/Swing |
+| Ermengarde | Merle Derby | Understudy/Swing |
+| Ernestina | Yolanda Poropat | Understudy/Swing |
 | Ernestina | Amelia Haas | Understudy/Swing |
+| Ernestina | Laverne Ligon | Understudy/Swing |
+| Horace Vandergelder | Thomas Anderson | Understudy/Swing |
+| Horace Vandergelder | Walter P Brown | Understudy/Swing |
+| Horace Vandergelder | George Blackwell | Understudy/Swing |
 | Horace Vandergelder | Gordon Connell | Understudy/Swing |
+| Irene Molloy | Ernestine Jackson | Understudy/Swing |
 | Irene Molloy | Mary Ann Snow | Understudy/Swing |
+| Irene Molloy | Joyce Dahl | Understudy/Swing |
+| Irene Molloy | Saundra Sharp | Understudy/Swing |
+| Judge | Don Jay | Understudy/Swing |
+| Judge | Keith Kaldenberg | Understudy/Swing |
 | Judge | Michael Quinn | Understudy/Swing |
+| Judge, Rudolph | E B Smith | Understudy/Swing |
+| Minnie Fay | Bonnie Schon | Understudy/Swing |
+| Minnie Fay | Marki Bey | Understudy/Swing |
 | Minnie Fay | Barbara Sharma | Understudy/Swing |
+| Minnie Fay | Leu Camacho | Understudy/Swing |
+| Mrs. Dolly Gallagher Levi | Thelma Carpenter | Understudy/Swing |
+| Mrs. Dolly Gallagher Levi | Bibi Osterwald | Understudy/Swing |
 | Mrs. Dolly Gallagher Levi | Joanne Worley | Understudy/Swing |
+| Mrs. Dolly Gallagher Levi | Marie Bryant | Understudy/Swing |
+| Mrs. Dolly Gallagher Levi | Novella Nelson | Understudy/Swing |
 | Mrs. Rose | Jamie Thomas | Understudy/Swing |
+| Mrs. Rose | Ellie Rogers | Understudy/Swing |
+| Rudolph | Guy Allen | Understudy/Swing |
+| Rudolph, Judge | Ed Mastin | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -2118,10 +2420,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Jerry Herman |
 | Dance and Incidental Music Arrangements | Peter Howard |
+| Dance and incidental music arranged by | Peter Howard |
+| Lyricist | Jerry Herman |
 | Musical Director | Peter Howard, Saul Schechtman, Shepard Coleman |
 | Orchestrations | Philip J Lang |
+| Orchestrator | Philip J Lang |
 | Vocal Arrangements | Shepard Coleman |
+| Vocal arrangements by | Shepard Coleman |
 | composer/lyricist (additional) | Charles Strouse |
 | lyricist | Jerry Herman |
 | orchestrator | Philip J Lang |
@@ -2142,9 +2449,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Freddy Wittop |
+| Costume Designer | Freddy Wittop |
 | Lighting Design | Jean Rosenthal |
+| Lighting Designer | Jean Rosenthal |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | Sound Design | Charles Bellin, Robert Maybaum |
+| Sound Designer | Robert Maybaum |
 | costume designer | Freddy Wittop |
 | lighting designer | Jean Rosenthal |
 | scenic designer | Oliver Smith |
@@ -2161,6 +2472,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
 | Advertising Representative | Fred Golden |
 | Assistant Stage Manager | David Hartman, E B Smith, Walter P Brown |
 | Casting | Joel Thurm, Mitchell Erickson |
@@ -2272,5 +2584,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hello, Dolly! (musical)](https://en.wikipedia.org/wiki/Hello%2C_Dolly%21_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/hello-dolly-st-james-theatre-vault-0000004200): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/hello-dolly-2810): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

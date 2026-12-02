@@ -670,6 +670,34 @@ people:
       role: "Orchestration"
       name: "Hans Spialek"
       person_id: "43127"
+    - department: "music"
+      role: "Composer"
+      name: "Hugh Martin"
+      person_id: "47705"
+    - department: "music"
+      role: "Composer"
+      name: "Ralph Blane"
+      person_id: "91008"
+    - department: "music"
+      role: "Lyricist"
+      name: "Hugh Martin"
+      person_id: "47705"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ralph Blane"
+      person_id: "91008"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "writing"
+      role: "Book Writer"
+      name: "John Cecil Holm"
+      person_id: "57104"
     - department: "direction"
       role: "choreographer"
       name: "Gene Kelly"
@@ -680,6 +708,10 @@ people:
       person_id: "38274"
     - department: "direction"
       role: "Choreography"
+      name: "Gene Kelly"
+      person_id: "37970"
+    - department: "direction"
+      role: "Choreographer"
       name: "Gene Kelly"
       person_id: "37970"
     - department: "design"
@@ -700,6 +732,18 @@ people:
       person_id: "55771"
     - department: "design"
       role: "Costume Design"
+      name: "Miles White"
+      person_id: "79944"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
       name: "Miles White"
       person_id: "79944"
   producers:
@@ -911,8 +955,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Hugh Martin, Ralph Blane |
 | Conductor | Archey Bleyer |
+| Lyricist | Hugh Martin, Ralph Blane |
 | Orchestration | Don Walker, Hans Spialek |
+| Orchestrator | Don Walker, Hans Spialek |
 | conductor | Archey Bleyer |
 | orchestrator | Don Walker |
 
@@ -920,6 +967,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Gene Kelly |
 | Choreography | Gene Kelly |
 | Director | George Abbott |
 | choreographer | Gene Kelly |
@@ -929,8 +977,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Miles White |
+| Costume Designer | Miles White |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | Miles White |
 | lighting designer | Jo Mielziner |
 
@@ -992,3 +1043,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Best Foot Forward (musical)](https://en.wikipedia.org/wiki/Best_Foot_Forward_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/best-foot-forward-1113): opening-night credits, orchestra and understudies.

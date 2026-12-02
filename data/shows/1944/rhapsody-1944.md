@@ -387,12 +387,28 @@ people:
       role: "Composer"
       name: "Fritz Kreisler"
       person_id: "37202"
+    - department: "music"
+      role: "Lyricist"
+      name: "John Latouche"
+      person_id: "57953"
     - department: "writing"
       role: "bookwriter"
       name: "Arnold Sundgaard"
       person_id: "6748"
     - department: "writing"
       role: "Source Material"
+      name: "A. N. Nagler"
+      person_id: "pbp-annagler"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Leonard Louis Levinson"
+      person_id: "pbp-leonardlouislevinson"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Arnold Sundgaard"
+      person_id: "6748"
+    - department: "writing"
+      role: "Based on an original story by"
       name: "A. N. Nagler"
       person_id: "pbp-annagler"
     - department: "direction"
@@ -431,6 +447,18 @@ people:
       role: "Lighting Design"
       name: "Stanley McCandless"
       person_id: "100921"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Frank Bevan"
+      person_id: "35223"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Stanley McCandless"
+      person_id: "100921"
   producers:
     - role: "producer"
       name: "Blevins Davis"
@@ -441,7 +469,16 @@ people:
     - role: "Producer"
       name: "Blevins Davis"
       person_id: "11894"
-  crew: []
+  crew:
+    - role: "Stage Manager"
+      name: "Alan Attwater"
+      person_id: "1752"
+    - role: "Stage Manager"
+      name: "Art Mayberry"
+      person_id: "pbp-artmayberry"
+    - role: "Press Representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -485,7 +522,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -594,6 +630,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | Fritz Kreisler |
+| Lyricist | John Latouche |
 | Musical Director | Fritz Mahler |
 | composer | Fritz Kreisler |
 | lyricist | John La Touche |
@@ -613,8 +650,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Frank Bevan |
+| Costume Designer | Frank Bevan |
 | Lighting Design | Stanley McCandless |
+| Lighting Designer | Stanley McCandless |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | costume designer | Frank Bevan |
 | lighting designer | Stanley McCandless |
 | scenic designer | Oliver Smith |
@@ -629,7 +669,10 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Press Representative | Karl Bernstein |
+| Stage Manager | Alan Attwater, Art Mayberry |
 
 ## Orchestra
 
@@ -666,7 +709,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -678,3 +720,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/rhapsody-1600): opening-night credits, orchestra and understudies.

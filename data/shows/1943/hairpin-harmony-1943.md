@@ -168,8 +168,24 @@ people:
       role: "Orchestration"
       name: "Arthur Norris"
       person_id: "7206"
+    - department: "music"
+      role: "Composer"
+      name: "Harold Orlob"
+      person_id: "43392"
+    - department: "music"
+      role: "Lyricist"
+      name: "Harold Orlob"
+      person_id: "43392"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Arthur Norris"
+      person_id: "7206"
     - department: "writing"
       role: "bookwriter"
+      name: "Harold Orlob"
+      person_id: "43392"
+    - department: "writing"
+      role: "Book Writer"
       name: "Harold Orlob"
       person_id: "43392"
     - department: "direction"
@@ -202,6 +218,18 @@ people:
       person_id: "pbp-mahieu"
     - department: "design"
       role: "Lighting Design"
+      name: "Jeannette Hackett"
+      person_id: "54082"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Mahieu"
+      person_id: "pbp-mahieu"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Jeannette Hackett"
       person_id: "54082"
   producers:
@@ -409,7 +437,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Harold Orlob |
+| Lyricist | Harold Orlob |
 | Orchestration | Arthur Norris |
+| Orchestrator | Arthur Norris |
 | orchestrator | Arthur Norris |
 
 ## Direction and Choreography
@@ -424,8 +455,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Mahieu |
+| Costume Designer | Mahieu |
 | Lighting Design | Jeannette Hackett |
+| Lighting Designer | Jeannette Hackett |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Jeannette Hackett |
 | scenic designer | Donald Oenslager |
@@ -504,3 +538,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/hairpin-harmony-1339): opening-night credits, orchestra and understudies.

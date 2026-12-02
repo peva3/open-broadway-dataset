@@ -208,12 +208,20 @@ people:
       role: "Staging"
       name: "George Abbott"
       person_id: "38274"
+    - department: "direction"
+      role: "Director"
+      name: "George Abbott"
+      person_id: "38274"
     - department: "design"
       role: "scenic designer"
       name: "Arne Lundborg"
       person_id: "6682"
     - department: "design"
       role: "Scenic Design"
+      name: "Arne Lundborg"
+      person_id: "6682"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Arne Lundborg"
       person_id: "6682"
   producers:
@@ -359,6 +367,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Abbott |
 | Staging | George Abbott |
 | director (staging) | George Abbott |
 
@@ -367,6 +376,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Arne Lundborg |
+| Scenic Designer | Arne Lundborg |
 | scenic designer | Arne Lundborg |
 
 ## Producing and Management
@@ -421,3 +431,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Boy Meets Girl (play)](https://en.wikipedia.org/wiki/Boy_Meets_Girl_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/boy-meets-girl-cort-theatre-vault-0000003613): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/boy-meets-girl-12033): opening-night credits, orchestra and understudies.

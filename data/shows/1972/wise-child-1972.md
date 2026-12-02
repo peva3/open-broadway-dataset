@@ -141,6 +141,18 @@ people:
       role: "Lighting Design"
       name: "Neil Peter Jampolis"
       person_id: "84161"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
   producers:
     - role: "producer"
       name: "Paul Alter"
@@ -164,6 +176,9 @@ people:
     - role: "Press Representative"
       name: "Milly Schoenbaum"
       person_id: "80027"
+    - role: "Production Stage Manager"
+      name: "Robert Vandergriff"
+      person_id: "94924"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -311,8 +326,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Lighting Design | Neil Peter Jampolis |
+| Lighting Designer | Neil Peter Jampolis |
 | Scenic Design | Peter Larkin |
+| Scenic Designer | Peter Larkin |
 | costume designer | Jane Greenwood |
 | lighting designer | Neil Peter Jampolis |
 | scenic designer | Peter Larkin |
@@ -329,6 +347,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Press Representative | Max Eisen, Milly Schoenbaum |
+| Production Stage Manager | Robert Vandergriff |
 | Stage Manager | Robert Vandergriff |
 | press representative | Milly Schoenbaum |
 | production stage manager | Robert Vandergriff |
@@ -376,4 +395,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Wise Child](https://en.wikipedia.org/wiki/Wise_Child) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/wise-child-3639): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -394,6 +394,209 @@ people:
       start: null
       end: null
       note: null
+    - character: "\"So I Married The Girl\" Singer"
+      performer: "Lili Damita"
+      person_id: "67219"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Smyler All's Wet That Ends Wet"
+      performer: "Betty Kean"
+      person_id: "10672"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"The Waltz That Brought You Back To Me\" Singer"
+      performer: "Helen Arnold"
+      person_id: "44978"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Birds of a Feather\" Dancer"
+      performer: "Vivian Fay"
+      person_id: "108147"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Third Suspect"
+      performer: "Barre Hill"
+      person_id: "8485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George White's Dancing Beauty"
+      performer: "Joanna Allen"
+      person_id: "56076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George White's Dancing Beauty"
+      performer: "Hazel Boffinger"
+      person_id: "44712"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George White's Dancing Beauty"
+      performer: "Betty Collette"
+      person_id: "10544"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George White's Dancing Beauty"
+      performer: "Gay Delys"
+      person_id: "37826"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George White's Dancing Beauty"
+      performer: "Helen Dongan"
+      person_id: "45137"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George White's Dancing Beauty"
+      performer: "Ruth Doran"
+      person_id: "97129"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George White's Dancing Beauty"
+      performer: "Alice Jordan"
+      person_id: "3325"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George White's Dancing Beauty"
+      performer: "Sunny Kest"
+      person_id: "101996"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George White's Dancing Beauty"
+      performer: "Hilda Knight"
+      person_id: "47002"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George White's Dancing Beauty"
+      performer: "Renee Landeau"
+      person_id: "92205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George White's Dancing Beauty"
+      performer: "Ethel Lawrence"
+      person_id: "32094"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George White's Dancing Beauty"
+      performer: "Lila Manors"
+      person_id: "67205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George White's Dancing Beauty"
+      performer: "Joy Marsh"
+      person_id: "60459"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George White's Dancing Beauty"
+      performer: "Pam McAvoy"
+      person_id: "86600"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George White's Dancing Beauty"
+      performer: "Peggy Moseley"
+      person_id: "88639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George White's Dancing Beauty"
+      performer: "Evelyn Neilson"
+      person_id: "32963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George White's Dancing Beauty"
+      performer: "Evelyn Nichols"
+      person_id: "32967"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George White's Dancing Beauty"
+      performer: "Vivian Porter"
+      person_id: "108198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George White's Dancing Beauty"
+      performer: "Peggy Ring"
+      person_id: "88674"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George White's Dancing Beauty"
+      performer: "Paula Sands"
+      person_id: "88176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George White's Dancing Beauty"
+      performer: "Alma Saunders"
+      person_id: "3971"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George White's Dancing Beauty"
+      performer: "Edwina Steel"
+      person_id: "28621"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George White's Dancing Beauty"
+      performer: "Maria Steel"
+      person_id: "73153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George White's Dancing Beauty"
+      performer: "Peggy Van Oden"
+      person_id: "88714"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -418,10 +621,34 @@ people:
       role: "Orchestration"
       name: "Maurice DePackh"
       person_id: "77127"
+    - department: "music"
+      role: "Composer"
+      name: "Irving Caesar"
+      person_id: "48728"
+    - department: "music"
+      role: "Composer"
+      name: "Harold Arlen"
+      person_id: "43203"
+    - department: "music"
+      role: "Lyricist"
+      name: "Irving Caesar"
+      person_id: "48728"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Maurice DePackh"
+      person_id: "77127"
     - department: "writing"
       role: "sketches"
       name: "George White"
       person_id: "39604"
+    - department: "writing"
+      role: "Book Writer"
+      name: "George White"
+      person_id: "39604"
+    - department: "writing"
+      role: "Book Writer"
+      name: "William K Wells"
+      person_id: "110976"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Russell Markert"
@@ -442,6 +669,10 @@ people:
       role: "Musical Staging"
       name: "Russell Markert"
       person_id: "96977"
+    - department: "direction"
+      role: "Director"
+      name: "George White"
+      person_id: "39604"
     - department: "design"
       role: "scenic designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -462,6 +693,18 @@ people:
       role: "Costume Design"
       name: "Kiviette"
       person_id: "pbp-kiviette"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Charles LeMaire"
+      person_id: "16631"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Kiviette"
+      person_id: "pbp-kiviette"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Dazian"
+      person_id: "ibdbp-dazian"
   producers:
     - role: "producer"
       name: "George White"
@@ -476,6 +719,9 @@ people:
     - role: "General Manager"
       name: "Al Lee"
       person_id: "pbp-allee"
+    - role: "General Stage Manager"
+      name: "Joseph Vitale"
+      person_id: "60081"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -660,6 +906,35 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| "Birds of a Feather" Dancer | Vivian Fay |
+| "So I Married The Girl" Singer | Lili Damita |
+| "The Waltz That Brought You Back To Me" Singer | Helen Arnold |
+| A Third Suspect | Barre Hill |
+| George White's Dancing Beauty | Sunny Kest |
+| George White's Dancing Beauty | Betty Collette |
+| George White's Dancing Beauty | Vivian Porter |
+| George White's Dancing Beauty | Edwina Steel |
+| George White's Dancing Beauty | Ethel Lawrence |
+| George White's Dancing Beauty | Evelyn Neilson |
+| George White's Dancing Beauty | Evelyn Nichols |
+| George White's Dancing Beauty | Alice Jordan |
+| George White's Dancing Beauty | Gay Delys |
+| George White's Dancing Beauty | Alma Saunders |
+| George White's Dancing Beauty | Hazel Boffinger |
+| George White's Dancing Beauty | Helen Dongan |
+| George White's Dancing Beauty | Hilda Knight |
+| George White's Dancing Beauty | Joanna Allen |
+| George White's Dancing Beauty | Joy Marsh |
+| George White's Dancing Beauty | Lila Manors |
+| George White's Dancing Beauty | Maria Steel |
+| George White's Dancing Beauty | Pam McAvoy |
+| George White's Dancing Beauty | Paula Sands |
+| George White's Dancing Beauty | Peggy Moseley |
+| George White's Dancing Beauty | Peggy Ring |
+| George White's Dancing Beauty | Peggy Van Oden |
+| George White's Dancing Beauty | Renee Landeau |
+| George White's Dancing Beauty | Ruth Doran |
+| Mrs. Smyler All's Wet That Ends Wet | Betty Kean |
 | Performer | Betty Allen |
 | Performer | Thomas Phillips |
 | Performer | Tom Patricola |
@@ -757,8 +1032,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Harold Arlen, Irving Caesar |
+| Lyricist | Irving Caesar |
 | Musical Director | Al Goodman |
 | Orchestration | Maurice DePackh |
+| Orchestrator | Maurice DePackh |
 | lyricist | Irving Caesar |
 | musical director | Al Goodman |
 | orchestrator | Maurice DePackh |
@@ -768,6 +1046,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Dance Staging | Russell Markert |
+| Director | George White |
 | Musical Staging | Russell Markert |
 | Publicity Director | Nat N Dorfman |
 | Staging | George White |
@@ -778,7 +1057,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Charles LeMaire, Kiviette |
+| Costume Designer | Charles LeMaire, Kiviette |
 | Scenic Design | Dazian's, Inc. |
+| Scenic Designer | Dazian |
 | costume designer | Charles LeMaire |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -794,6 +1075,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | General Manager | Al Lee |
+| General Stage Manager | Joseph Vitale |
 | Stage Manager | Joseph Vitale |
 
 ## Orchestra
@@ -881,3 +1163,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/george-whites-music-hall-varieties-1932-11684): opening-night credits, orchestra and understudies.

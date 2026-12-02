@@ -210,6 +210,10 @@ people:
       role: "Incidental Music"
       name: "Tibor Serly"
       person_id: "104881"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Tibor Serly"
+      person_id: "104881"
     - department: "writing"
       role: "Playwright"
       name: "Euripides"
@@ -218,6 +222,10 @@ people:
       role: "Book Adaptation"
       name: "Robinson Jeffers"
       person_id: "95203"
+    - department: "writing"
+      role: "Writer"
+      name: "Euripides"
+      person_id: "pbp-euripides"
     - department: "direction"
       role: "director"
       name: "John Gielgud"
@@ -230,6 +238,10 @@ people:
       role: "Director"
       name: "John Gielgud"
       person_id: "100351"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Paul Morrison"
+      person_id: "87854"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -249,9 +261,21 @@ people:
     - department: "design"
       role: "Costume Design"
       name: "Castillo"
-      person_id: "pbp-castillo"
+      person_id: "ibdbp-castillo"
     - department: "design"
       role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Castillo"
+      person_id: "ibdbp-castillo"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Peggy Clark"
       person_id: "88510"
   producers:
@@ -461,12 +485,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Tibor Serly |
+| Incidental music by | Tibor Serly |
 | composer (incidental music) | Tibor Serly |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Paul Morrison |
 | Director | John Gielgud |
 | assistant to the director | Paul Morrison |
 | director | John Gielgud |
@@ -476,8 +502,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Castillo |
+| Costume Designer | Castillo |
 | Lighting Design | Peggy Clark |
+| Lighting Designer | Peggy Clark |
 | Scenic Design | Ben Edwards |
+| Scenic Designer | Ben Edwards |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Peggy Clark |
 | scenic designer | Ben Edwards |
@@ -562,4 +591,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Medea (play)](https://en.wikipedia.org/wiki/Medea_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/medea-1789): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

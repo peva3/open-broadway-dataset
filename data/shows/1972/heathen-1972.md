@@ -321,6 +321,34 @@ people:
       role: "Vocal Arrangements"
       name: "Mel Marvin"
       person_id: "78018"
+    - department: "music"
+      role: "Composer"
+      name: "Eaton Magoon Jr."
+      person_id: "26501"
+    - department: "music"
+      role: "Lyricist"
+      name: "Eaton Magoon Jr."
+      person_id: "26501"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Larry Fallon"
+      person_id: "64689"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Mel Marvin"
+      person_id: "78018"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Mel Marvin"
+      person_id: "78018"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Sir Robert Helpmann"
+      person_id: "ibdbp-sirroberthelpmann"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Eaton Magoon Jr."
+      person_id: "26501"
     - department: "direction"
       role: "associate choreographer"
       name: "Dan Siretta"
@@ -389,6 +417,26 @@ people:
       role: "Associate Costume Design"
       name: "Hugh Sherrer"
       person_id: "47731"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jack Brown"
+      person_id: "50103"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bruce Harrow"
+      person_id: "13181"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Sullivan"
+      person_id: "88034"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Ted Azar"
+      person_id: "103171"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Ted Azar"
+      person_id: "103171"
   producers:
     - role: "producer"
       name: "Leonard J Goldberg"
@@ -448,6 +496,9 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner"
       person_id: "65400"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -586,11 +637,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Eaton Magoon Jr. |
 | Incidental Music | Mel Marvin |
+| Incidental music by | Mel Marvin |
+| Lyricist | Eaton Magoon Jr. |
 | Music Orchestrations | Larry Fallon |
 | Musical Director | Clay Fullum |
 | Musical Supervisor | Mel Marvin |
+| Orchestrator | Larry Fallon |
 | Vocal Arrangements | Mel Marvin |
+| Vocal arrangements by | Mel Marvin |
 | composer (incidental music) | Mel Marvin |
 | musical director | Clay Fullum |
 | orchestrator | Larry Fallon |
@@ -612,10 +668,15 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Costume Design | Hugh Sherrer |
 | Costume Design | Bruce Harrow |
+| Costume Designer | Bruce Harrow |
 | Hair Design | Ted Azar |
+| Hair Designer | Ted Azar |
 | Lighting Design | Paul Sullivan |
+| Lighting Designer | Paul Sullivan |
 | Make-Up Design | Ted Azar |
+| Make-up Designer | Ted Azar |
 | Scenic Design | Jack Brown |
+| Scenic Designer | Jack Brown |
 | associate costume designer | Hugh Sherrer |
 | costume designer | Bruce Harrow |
 | lighting designer | Paul Sullivan |
@@ -634,7 +695,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Hy Jacobs, Lawrence Weiner |
+| Advertising | Hy Jacobs, Lawrence Weiner, Lawrence Weiner And Associates |
 | Assistant Stage Manager | Karen Kristin |
 | General Manager | Sherman Gross |
 | General Press Representative | Max Eisen |
@@ -696,3 +757,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/heathen-3545): opening-night credits, orchestra and understudies.

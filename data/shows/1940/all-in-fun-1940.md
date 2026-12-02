@@ -725,6 +725,30 @@ people:
       role: "Vocal Arrangements"
       name: "Pembroke Davenport"
       person_id: "88741"
+    - department: "music"
+      role: "Composer"
+      name: "Baldwin Bergersen"
+      person_id: "8086"
+    - department: "music"
+      role: "Composer"
+      name: "John Rox"
+      person_id: "pbp-johnrox"
+    - department: "music"
+      role: "Composer"
+      name: "June Sillman"
+      person_id: "61504"
+    - department: "music"
+      role: "Lyricist"
+      name: "June Sillman"
+      person_id: "61504"
+    - department: "music"
+      role: "Lyricist"
+      name: "John Rox"
+      person_id: "pbp-johnrox"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Pembroke Davenport"
+      person_id: "88741"
     - department: "writing"
       role: "bookwriter"
       name: "Charles Sherman"
@@ -739,6 +763,18 @@ people:
       person_id: "16977"
     - department: "writing"
       role: "Sketches"
+      name: "Everett Marcy"
+      person_id: "33068"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Virginia Faulkner"
+      person_id: "pbp-virginiafaulkner"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Charles Sherman"
+      person_id: "16977"
+    - department: "writing"
+      role: "Sketches by"
       name: "Everett Marcy"
       person_id: "33068"
     - department: "direction"
@@ -773,6 +809,14 @@ people:
       role: "Stage Director"
       name: "Edward Mendelsohn"
       person_id: "28137"
+    - department: "direction"
+      role: "Director"
+      name: "Leonard Sillman"
+      person_id: "66451"
+    - department: "direction"
+      role: "A Matter of Principle Director"
+      name: "Edward Clarke Lilley"
+      person_id: "27770"
     - department: "design"
       role: "costume designer"
       name: "Irene Sharaff"
@@ -783,6 +827,14 @@ people:
       person_id: "27913"
     - department: "design"
       role: "Costume Design"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Edward Gilbert"
+      person_id: "27913"
+    - department: "design"
+      role: "Costume Designer"
       name: "Irene Sharaff"
       person_id: "48549"
   producers:
@@ -823,6 +875,9 @@ people:
     - role: "Associate Press Representative"
       name: "Alfred H Tamarin"
       person_id: "2953"
+    - role: "General Press Representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1020,8 +1075,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Stuart Ross |
+| Composer | Baldwin Bergersen, John Rox, June Sillman |
 | Conductor | Ray Kavanaugh |
+| Lyricist | John Rox, June Sillman |
 | Vocal Arrangements | Pembroke Davenport |
+| Vocal arrangements by | Pembroke Davenport |
 | composer | S K Russel |
 | composer (additional music) | S K Russel |
 | conductor | Ray Kavanaugh |
@@ -1034,7 +1092,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| A Matter of Principle Director | Edward Clarke Lilley |
 | Choreographer | Marjery Fielding |
+| Director | Leonard Sillman |
 | Orchestra Director | Ray Kavanaugh |
 | Stage Director | Edward Mendelsohn |
 | Staging | Leonard Sillman |
@@ -1048,7 +1108,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Irene Sharaff |
+| Costume Designer | Irene Sharaff |
 | Scenic Design | Edward Gilbert |
+| Scenic Designer | Edward Gilbert |
 | costume designer | Irene Sharaff |
 
 ## Producing and Management
@@ -1064,7 +1126,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | David Beale, Frank Milton |
 | Associate Press Representative | Alfred H Tamarin |
 | General Manager | Joseph Goldin |
-| General Press Representative | Karl N Bernstein |
+| General Press Representative | Karl Bernstein, Karl N Bernstein |
 | Production Manager | Blanche Lederer |
 | assistant stage manager | Frank Milton |
 | associate press representative | Alfred H Tamarin |
@@ -1126,3 +1188,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/all-in-fun-1049): opening-night credits, orchestra and understudies.

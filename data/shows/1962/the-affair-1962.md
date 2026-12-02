@@ -220,6 +220,18 @@ people:
       role: "Costume Design"
       name: "Ramse Mostoller"
       person_id: "91267"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Eldon Elder"
+      person_id: "28962"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ramse Mostoller"
+      person_id: "91267"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Eldon Elder"
+      person_id: "28962"
   producers:
     - role: "producer"
       name: "Henry Sherek"
@@ -395,8 +407,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ramse Mostoller |
+| Costume Designer | Ramse Mostoller |
 | Lighting Design | Eldon Elder |
+| Lighting Designer | Eldon Elder |
 | Scenic Design | Eldon Elder |
+| Scenic Designer | Eldon Elder |
 | costume designer | Ramse Mostoller |
 | scenic designer | Eldon Elder |
 
@@ -458,3 +473,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Affair (play)](https://en.wikipedia.org/wiki/The_Affair_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-affair-2785): opening-night credits, orchestra and understudies.

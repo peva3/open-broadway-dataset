@@ -219,7 +219,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Georgina Allerton"
+      performer: "Helen Marcy"
+      person_id: "45414"
+      covers: null
+      start: null
+      end: null
+    - character: "Miriam Allerton Lucas, Arabella"
+      performer: "Gaynelle Nixon"
+      person_id: "37859"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -259,6 +271,18 @@ people:
       role: "Costume Design"
       name: "Mainbocher"
       person_id: "pbp-mainbocher"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Mainbocher"
+      person_id: "pbp-mainbocher"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -345,11 +369,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -433,7 +455,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Georgina Allerton | Helen Marcy | Understudy/Swing |
+| Miriam Allerton Lucas, Arabella | Gaynelle Nixon | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -459,8 +484,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Mainbocher |
+| Costume Designer | Mainbocher |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Jo Mielziner |
 
@@ -520,16 +548,16 @@ Clark returns to the bookstore to take Georgie to dinner at Emilio's, a modest "
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Dream Girl (play)](https://en.wikipedia.org/wiki/Dream_Girl_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/dream-girl-1752): opening-night credits, orchestra and understudies.

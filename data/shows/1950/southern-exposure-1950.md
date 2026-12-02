@@ -225,6 +225,10 @@ people:
       role: "Staging"
       name: "Margo Jones"
       person_id: "72855"
+    - department: "direction"
+      role: "Director"
+      name: "Margo Jones"
+      person_id: "72855"
     - department: "design"
       role: "scenic designer"
       name: "Frederick Fox"
@@ -239,6 +243,14 @@ people:
       person_id: "36919"
     - department: "design"
       role: "Costume Design"
+      name: "Kenn Barr"
+      person_id: "63272"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Costume Designer"
       name: "Kenn Barr"
       person_id: "63272"
   producers:
@@ -431,6 +443,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Margo Jones |
 | Staging | Margo Jones |
 | director (staging) | Margo Jones |
 
@@ -439,7 +452,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Kenn Barr |
+| Costume Designer | Kenn Barr |
 | Scenic Design | Frederick Fox |
+| Scenic Designer | Frederick Fox |
 | costume designer | Kenn Barr |
 | scenic designer | Frederick Fox |
 
@@ -514,5 +529,6 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Southern Exposure](https://en.wikipedia.org/wiki/Southern_Exposure) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/southern-exposure-2159): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

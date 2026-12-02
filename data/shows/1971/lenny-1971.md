@@ -312,6 +312,78 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Juan, Primitive Drummer, Cop"
+      performer: "Marker Bloomst"
+      person_id: "74856"
+      covers: null
+      start: null
+      end: null
+    - character: "Cop, Witch Doctor, Chinese Waiter, Bishop, Piano, Lenny's Lawyer, Eichman, Judges, Sherman Hart, General, Vampire Priest, Plainclothesman, Mr. Wollenstein, Photographer, Clubowner, Lenny's Father, Ike, Blah, blah Judge, D.A."
+      performer: "Ernie Furtado"
+      person_id: "31642"
+      covers: null
+      start: null
+      end: null
+    - character: "Trumpet, Nod Out, Saxophone, Clarinet, Flute"
+      performer: "John Gordon"
+      person_id: "57574"
+      covers: null
+      start: null
+      end: null
+    - character: "Mema, Stripper, Lucille, R.C. Lady, Matron, Southern Lady, Singer, Mrs. Hart, Secretary, Girl Without I.D. Card"
+      performer: "Paula Kauffman"
+      person_id: "88140"
+      covers: null
+      start: null
+      end: null
+    - character: "Trombone, Nod Out, Bass, \"Life\" Reporter, Cop, Arty, Igor, Hitler, Southern Gentleman, Photographer, Ernie, Interviewer"
+      performer: "Victor Lipari"
+      person_id: "107199"
+      covers: null
+      start: null
+      end: null
+    - character: "Juan, Primitive Drummer, Cop"
+      performer: "Frank Marino"
+      person_id: "35723"
+      covers: null
+      start: null
+      end: null
+    - character: "Rusty, Girl in Wheel Chair"
+      performer: "Mary Mendum"
+      person_id: "pbp-marymendum"
+      covers: null
+      start: null
+      end: null
+    - character: "Mema, Stripper, Lucille, Sister Theophane, R.C. Lady, Southern Lady, Matron, Mrs. Hart, Girl Without I.D. Card, Secretary, Singer"
+      performer: "Penelope Milford"
+      person_id: "88754"
+      covers: null
+      start: null
+      end: null
+    - character: "Clubowner, Primitive Father, Lenny's Father, Ike, Blah, blah Judge, D.A., Photographer"
+      performer: "Robert Molock"
+      person_id: "94559"
+      covers: null
+      start: null
+      end: null
+    - character: "Lenny Bruce"
+      performer: "Ted Schwartz"
+      person_id: "103274"
+      covers: null
+      start: null
+      end: null
+    - character: "Lenny Bruce"
+      performer: "Frank Spieser"
+      person_id: "pbp-frankspieser"
+      covers: null
+      start: null
+      end: null
+    - character: "D.A., Clubowner, Lenny's Father, Ike, Blah, blah Judge, Photographer"
+      performer: "James Wigfall"
+      person_id: "52301"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -321,6 +393,10 @@ people:
       person_id: "105542"
     - department: "music"
       role: "Incidental Music"
+      name: "Tom O'Horgan"
+      person_id: "105542"
+    - department: "music"
+      role: "Incidental music by"
       name: "Tom O'Horgan"
       person_id: "105542"
     - department: "writing"
@@ -359,6 +435,18 @@ people:
       role: "Lighting Design"
       name: "Jules Fisher"
       person_id: "60857"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Randy Barcelo"
+      person_id: "91349"
   producers:
     - role: "executive producer"
       name: "Ivor David Balding"
@@ -439,8 +527,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Victor Lipari"
       person_id: "107199"
+    - role: "Brooks Atkinson General Manager"
+      name: "Elizabeth I McCann"
+      person_id: "29619"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra:
     - instrument: "assistant to mr. o'horgan"
+      performer: "Harvey Milk"
+      person_id: "44588"
+      chair: null
+    - instrument: "Assistant to Mr. O'Horgan"
       performer: "Harvey Milk"
       person_id: "44588"
       chair: null
@@ -724,10 +822,22 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Arty; Hitler; Igor; Photographer; Southern Gentleman | Paul Lieber | Understudy/Swing |
 | Bishop; Blah, blah Judge; Chinese Waiter; Clubowner; Cop; D.A.; Ike; Lenny's Father; Photographer; Primitive Father; Sophie Tucker; Witch Doctor | Warren Meyers | Understudy/Swing |
+| Clubowner, Primitive Father, Lenny's Father, Ike, Blah, blah Judge, D.A., Photographer | Robert Molock | Understudy/Swing |
+| Cop, Witch Doctor, Chinese Waiter, Bishop, Piano, Lenny's Lawyer, Eichman, Judges, Sherman Hart, General, Vampire Priest, Plainclothesman, Mr. Wollenstein, Photographer, Clubowner, Lenny's Father, Ike, Blah, blah Judge, D.A. | Ernie Furtado | Understudy/Swing |
+| D.A., Clubowner, Lenny's Father, Ike, Blah, blah Judge, Photographer | James Wigfall | Understudy/Swing |
 | General; Judges; Mr. Wollenstein; Photographer; Plainclothesman; Sherman Hart; Vampire Priest | Robert Weil | Understudy/Swing |
 | Girl Without I.D. Card; Gypsy Woman; Mrs. Hart; Phone Operator; Primitve Mother; Sally; Secretary; Singer; Stripper | Jeannette Ertelt | Understudy/Swing |
+| Juan, Primitive Drummer, Cop | Frank Marino | Understudy/Swing |
+| Juan, Primitive Drummer, Cop | Marker Bloomst | Understudy/Swing |
+| Lenny Bruce | Ted Schwartz | Understudy/Swing |
 | Lenny Bruce | Johnny Armen | Understudy/Swing |
+| Lenny Bruce | Frank Spieser | Understudy/Swing |
 | Lucille; Matron; Mema; R.C. Lady; Rusty; Sister Theophane; Southern Lady; Stripper | Melody Santangelo | Understudy/Swing |
+| Mema, Stripper, Lucille, R.C. Lady, Matron, Southern Lady, Singer, Mrs. Hart, Secretary, Girl Without I.D. Card | Paula Kauffman | Understudy/Swing |
+| Mema, Stripper, Lucille, Sister Theophane, R.C. Lady, Southern Lady, Matron, Mrs. Hart, Girl Without I.D. Card, Secretary, Singer | Penelope Milford | Understudy/Swing |
+| Rusty, Girl in Wheel Chair | Mary Mendum | Understudy/Swing |
+| Trombone, Nod Out, Bass, "Life" Reporter, Cop, Arty, Igor, Hitler, Southern Gentleman, Photographer, Ernie, Interviewer | Victor Lipari | Understudy/Swing |
+| Trumpet, Nod Out, Saxophone, Clarinet, Flute | John Gordon | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -760,6 +870,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Tom O'Horgan |
+| Incidental music by | Tom O'Horgan |
 | composer (incidental music) | Tom O'Horgan |
 
 ## Direction and Choreography
@@ -773,8 +884,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Randy Barcelo |
+| Costume Designer | Randy Barcelo |
 | Lighting Design | Jules Fisher |
+| Lighting Designer | Jules Fisher |
 | Scenic Design | Robin Wagner |
+| Scenic Designer | Robin Wagner |
 | costume designer | Randy Barcelo |
 | lighting designer | Jules Fisher |
 | scenic designer | Robin Wagner |
@@ -792,8 +906,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, Fred Golden, The Blaine Thompson Agency |
 | Assistant Stage Manager | Victor Lipari |
+| Brooks Atkinson General Manager | Elizabeth I McCann |
 | First Assistant Stage Manager | Frank Marino |
 | General Manager | James Walsh |
 | General Press Representative | Gifford / Wallace, Inc. |
@@ -813,6 +928,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. O'Horgan | Harvey Milk |
 | assistant to mr. o'horgan | Harvey Milk |
 
 ## Other Credits
@@ -864,5 +980,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Lenny (play)](https://en.wikipedia.org/wiki/Lenny_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/lenny-3608): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

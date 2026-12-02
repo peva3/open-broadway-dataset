@@ -164,6 +164,14 @@ people:
       role: "Costume Design"
       name: "Peggy Clark"
       person_id: "88510"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Peggy Clark"
+      person_id: "88510"
   producers:
     - role: "producer"
       name: "William Cahn"
@@ -302,7 +310,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Peggy Clark |
+| Costume Designer | Peggy Clark |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 | costume designer | Peggy Clark |
 | scenic designer | Howard Bay |
 
@@ -358,3 +368,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/devils-galore-1722): opening-night credits, orchestra and understudies.

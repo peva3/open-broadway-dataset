@@ -358,8 +358,28 @@ people:
       role: "Musical Director"
       name: "Carlton Kelsey"
       person_id: "14566"
+    - department: "music"
+      role: "Composer"
+      name: "Frank H Grey"
+      person_id: "35522"
+    - department: "music"
+      role: "Lyricist"
+      name: "Earle Crooker"
+      person_id: "26470"
+    - department: "music"
+      role: "Lyricist"
+      name: "McElbert Moore"
+      person_id: "77912"
     - department: "writing"
       role: "bookwriter"
+      name: "McElbert Moore"
+      person_id: "77912"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Vincent Lawrence"
+      person_id: "107440"
+    - department: "writing"
+      role: "Book Writer"
       name: "McElbert Moore"
       person_id: "77912"
     - department: "direction"
@@ -385,7 +405,7 @@ people:
     - department: "design"
       role: "Costume Designer"
       name: "Mme. Josette"
-      person_id: "bww-mmejosette"
+      person_id: "ibdbp-mmejosette"
   producers:
     - role: "producer"
       name: "Murray Phillips"
@@ -542,6 +562,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Frank H Grey |
+| Lyricist | Earle Crooker, McElbert Moore |
 | Musical Director | Carlton Kelsey |
 | composer | Frank H Grey |
 | composer (additional music) | Ethelberta Hasbrook |
@@ -622,3 +644,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/happy-10512): opening-night credits, orchestra and understudies.

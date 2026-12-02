@@ -458,6 +458,10 @@ people:
       role: "composer"
       name: "Chemjo Vinaver"
       person_id: "17464"
+    - department: "music"
+      role: "Composer"
+      name: "Chemjo Vinaver"
+      person_id: "17464"
     - department: "writing"
       role: "playwright"
       name: "Stefan Zweig"
@@ -482,12 +486,20 @@ people:
       role: "Choreographer"
       name: "Felicia Sorel"
       person_id: "33588"
+    - department: "direction"
+      role: "Director"
+      name: "C Worthington Miner"
+      person_id: "13876"
     - department: "design"
       role: "scenic designer"
       name: "Harry Horner"
       person_id: "44060"
     - department: "design"
       role: "Scenic Design"
+      name: "Harry Horner"
+      person_id: "99427"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Harry Horner"
       person_id: "99427"
   producers:
@@ -662,6 +674,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Chemjo Vinaver |
 | composer | Chemjo Vinaver |
 
 ## Direction and Choreography
@@ -669,6 +682,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Felicia Sorel |
+| Director | C Worthington Miner |
 | Staging | Worthington Miner |
 | choreographer | Felicia Sorel |
 | director (staging) | C Worthington Miner |
@@ -678,6 +692,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Harry Horner |
+| Scenic Designer | Harry Horner |
 | scenic designer | Harry Horner |
 
 ## Producing and Management
@@ -736,3 +751,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/jeremiah-12424): opening-night credits, orchestra and understudies.

@@ -84,6 +84,10 @@ people:
       role: "Incidental Music"
       name: "Paul Bowles"
       person_id: "87470"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Paul Bowles"
+      person_id: "87470"
     - department: "writing"
       role: "playwright"
       name: "Milton Lewis"
@@ -108,6 +112,10 @@ people:
       role: "scenic designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Motley"
+      person_id: "pbp-motley"
   producers:
     - role: "producer"
       name: "George Abbott"
@@ -227,6 +235,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Paul Bowles |
+| Incidental music by | Paul Bowles |
 | composer (incidental music) | Paul Bowles |
 
 ## Direction and Choreography
@@ -240,6 +249,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | Motley |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
@@ -294,3 +304,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-dancer-1446): opening-night credits, orchestra and understudies.

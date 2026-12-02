@@ -135,6 +135,10 @@ people:
       role: "Scenic Design"
       name: "Michael Weight"
       person_id: "79283"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Michael Weight"
+      person_id: "79283"
   producers:
     - role: "producer"
       name: "John C Wilson"
@@ -344,6 +348,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Michael Weight |
+| Scenic Designer | Michael Weight |
 | scenic designer | Michael Weight |
 
 ## Producing and Management
@@ -418,5 +423,6 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Winslow Boy](https://en.wikipedia.org/wiki/The_Winslow_Boy) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-winslow-boy-1792): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

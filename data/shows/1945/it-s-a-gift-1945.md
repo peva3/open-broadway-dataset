@@ -256,12 +256,20 @@ people:
       role: "Writer"
       name: "A. Dorian Otvos"
       person_id: "pbp-adorianotvos"
+    - department: "writing"
+      role: "Writer"
+      name: "Dorian Otvos"
+      person_id: "ibdbp-dorianotvos"
     - department: "direction"
       role: "director (staging)"
       name: "Robert Henderson"
       person_id: "94239"
     - department: "direction"
       role: "Staging"
+      name: "Robert Henderson"
+      person_id: "94239"
+    - department: "direction"
+      role: "Director"
       name: "Robert Henderson"
       person_id: "94239"
     - department: "design"
@@ -278,6 +286,14 @@ people:
       person_id: "98375"
     - department: "design"
       role: "Costume Design"
+      name: "Rose Bogdanoff"
+      person_id: "96060"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Samuel Leve"
+      person_id: "98375"
+    - department: "design"
+      role: "Costume Designer"
       name: "Rose Bogdanoff"
       person_id: "96060"
   producers:
@@ -452,6 +468,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Henderson |
 | Staging | Robert Henderson |
 | director (staging) | Robert Henderson |
 
@@ -460,7 +477,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Rose Bogdanoff |
+| Costume Designer | Rose Bogdanoff |
 | Scenic Design | Samuel Leve |
+| Scenic Designer | Samuel Leve |
 | costume designer | Rose Bogdanoff |
 | scenic designer | Samuel Leve |
 
@@ -524,3 +543,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/its-a-gift-1678): opening-night credits, orchestra and understudies.

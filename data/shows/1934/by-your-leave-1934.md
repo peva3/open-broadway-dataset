@@ -131,12 +131,20 @@ people:
       role: "Staging"
       name: "Alfred De Liagre, Jr."
       person_id: "pbp-alfreddeliagrejr"
+    - department: "direction"
+      role: "Director"
+      name: "Alfred De Liagre, Jr."
+      person_id: "pbp-alfreddeliagrejr"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
     - department: "design"
       role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Jo Mielziner"
       person_id: "55771"
   producers:
@@ -276,6 +284,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alfred De Liagre, Jr. |
 | Staging | Alfred De Liagre, Jr. |
 | director (staging) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -284,6 +293,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
@@ -342,3 +352,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [By Your Leave](https://en.wikipedia.org/wiki/By_Your_Leave) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/by-your-leave-11828): opening-night credits, orchestra and understudies.

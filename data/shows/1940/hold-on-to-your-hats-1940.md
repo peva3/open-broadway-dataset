@@ -503,6 +503,30 @@ people:
       role: "Vocal Arrangements"
       name: "Joseph J Lilley"
       person_id: "59689"
+    - department: "music"
+      role: "Composer"
+      name: "Burton Lane"
+      person_id: "13578"
+    - department: "music"
+      role: "Lyricist"
+      name: "EY Harburg"
+      person_id: "26327"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Joseph J Lilley"
+      person_id: "59689"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Guy Bolton"
+      person_id: "42312"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Matt Brooks"
+      person_id: "76556"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Eddie Davis"
+      person_id: "26719"
     - department: "direction"
       role: "choreographer"
       name: "Catherine Littlefield"
@@ -519,6 +543,10 @@ people:
       role: "Choreographer"
       name: "Catherine Littlefield"
       person_id: "15412"
+    - department: "direction"
+      role: "Director"
+      name: "Edgar J MacGregor"
+      person_id: "26915"
     - department: "design"
       role: "scenic designer"
       name: "Raoul Pène+Du+Bois"
@@ -535,6 +563,10 @@ people:
       role: "Lighting Design"
       name: "Feder"
       person_id: "pbp-feder"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Feder"
+      person_id: "pbp-feder"
   producers:
     - role: "producer"
       name: "George Hale"
@@ -548,6 +580,9 @@ people:
     - role: "Producer"
       name: "Messrs Shubert"
       person_id: "78339"
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
   crew: []
   orchestra: []
   replacements: []
@@ -724,8 +759,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Burton Lane |
+| Lyricist | EY Harburg |
 | Musical Director | Al Goodman |
 | Vocal Arrangements | Joseph J Lilley |
+| Vocal arrangements by | Joseph J Lilley |
 | composer | Burton Lane |
 | lyricist | EY Harburg |
 | music arranger | Hans Spialek |
@@ -737,7 +775,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Catherine Littlefield |
-| Director | Edgar MacGregor |
+| Director | Edgar J MacGregor, Edgar MacGregor |
 | choreographer | Catherine Littlefield |
 | director | Edgar J MacGregor |
 
@@ -747,6 +785,7 @@ No guest appearances recorded.
 | --- | --- |
 | Costume Design | Raoul Pène+Du+Bois |
 | Lighting Design | Feder |
+| Lighting Designer | Feder |
 | Scenic Design | Raoul Pène+Du+Bois |
 | scenic designer | Raoul Pène+Du+Bois |
 
@@ -754,7 +793,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Al Jolson, George Hale, Messrs Shubert |
+| Producer | Al Jolson, George Hale, Messrs Shubert, Messrs. Shubert (Lee and J. J.) |
 | producer | George Hale |
 
 ## Stage Crew
@@ -808,3 +847,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hold On to Your Hats](https://en.wikipedia.org/wiki/Hold_On_to_Your_Hats) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/hold-on-to-your-hats-1013): opening-night credits, orchestra and understudies.

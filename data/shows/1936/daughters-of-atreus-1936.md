@@ -372,6 +372,10 @@ people:
       role: "Staging"
       name: "Frederic McConnell"
       person_id: "36818"
+    - department: "direction"
+      role: "Director"
+      name: "Frederic McConnell"
+      person_id: "36818"
     - department: "design"
       role: "costume designer"
       name: "James Reynolds"
@@ -386,6 +390,14 @@ people:
       person_id: "55771"
     - department: "design"
       role: "Costume Design"
+      name: "James Reynolds"
+      person_id: "52087"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
       name: "James Reynolds"
       person_id: "52087"
   producers:
@@ -550,6 +562,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Frederic McConnell |
 | Staging | Frederic McConnell |
 | director (staging) | Frederic McConnell |
 
@@ -558,7 +571,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | James Reynolds |
+| Costume Designer | James Reynolds |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | James Reynolds |
 | scenic designer | Jo Mielziner |
 
@@ -614,3 +629,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/daughters-of-atreus-11208): opening-night credits, orchestra and understudies.

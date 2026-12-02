@@ -246,6 +246,10 @@ people:
       role: "Staging"
       name: "Sam Forrest"
       person_id: "98082"
+    - department: "direction"
+      role: "Director"
+      name: "Sam Forrest"
+      person_id: "98082"
     - department: "design"
       role: "scenic designer"
       name: "W Oden Waller"
@@ -254,6 +258,10 @@ people:
       role: "Scenic Design"
       name: "William Oden Waller"
       person_id: "111263"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "W Oden Waller"
+      person_id: "108560"
   producers:
     - role: "producer"
       name: "The Players"
@@ -406,6 +414,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Sam Forrest |
 | Staging | Sam Forrest |
 | director (staging) | Sam Forrest |
 
@@ -414,6 +423,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | William Oden Waller |
+| Scenic Designer | W Oden Waller |
 | scenic designer | W Oden Waller |
 
 ## Producing and Management
@@ -469,3 +479,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The County Chairman (play)](https://en.wikipedia.org/wiki/The_County_Chairman_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-county-chairman-12126): opening-night credits, orchestra and understudies.

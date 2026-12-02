@@ -506,6 +506,18 @@ people:
       role: "Orchestration"
       name: "William Challis"
       person_id: "110376"
+    - department: "music"
+      role: "Lyricist"
+      name: "Edward Eliscu"
+      person_id: "27841"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hilding Anderson"
+      person_id: "47050"
+    - department: "music"
+      role: "Orchestrator"
+      name: "William Challis"
+      person_id: "110376"
     - department: "writing"
       role: "Writer"
       name: "Franz Lehár"
@@ -522,6 +534,18 @@ people:
       role: "American Adaptation"
       name: "Edward Eliscu"
       person_id: "27841"
+    - department: "writing"
+      role: "American adaptation by"
+      name: "Edward Eliscu"
+      person_id: "27841"
+    - department: "writing"
+      role: "Original German Libretto to \"Frederike\" by"
+      name: "Ludwig Herzer"
+      person_id: "pbp-ludwigherzer"
+    - department: "writing"
+      role: "Original German Libretto to \"Frederike\" by"
+      name: "Fritz Löhner Beda"
+      person_id: "37204"
     - department: "direction"
       role: "choreographer"
       name: "Chester Hale"
@@ -538,6 +562,14 @@ people:
       role: "Choreography"
       name: "Chester Hale"
       person_id: "17544"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Chester Hale"
+      person_id: "17544"
+    - department: "direction"
+      role: "Director"
+      name: "Hassard Short"
+      person_id: "44615"
     - department: "design"
       role: "scenic designer"
       name: "Watson Barratt"
@@ -554,6 +586,14 @@ people:
       role: "Costume Design"
       name: "William Weaver"
       person_id: "111687"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Weaver"
+      person_id: "111687"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -564,6 +604,9 @@ people:
     - role: "Producer"
       name: "JJ Shubert"
       person_id: "49938"
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
   crew: []
   orchestra: []
   replacements:
@@ -739,8 +782,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Lyricist | Edward Eliscu |
 | Musical Director | Hilding Anderson |
 | Orchestration | Hilding Anderson, William Challis |
+| Orchestrator | Hilding Anderson, William Challis |
 | composer | Franz Lehár |
 | lyricist | Fritz Löhner Beda |
 | orchestrator | William Challis |
@@ -749,7 +794,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Chester Hale |
 | Choreography | Chester Hale |
+| Director | Hassard Short |
 | Staging | Hassard Short |
 | choreographer | Chester Hale |
 | director (staging) | Hassard Short |
@@ -759,7 +806,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | William Weaver |
+| Costume Designer | William Weaver |
 | Scenic Design | Watson Barratt |
+| Scenic Designer | Watson Barratt |
 | costume designer | William Weaver |
 | scenic designer | Watson Barratt |
 
@@ -767,7 +816,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | JJ Shubert, Lee Shubert |
+| Producer | JJ Shubert, Lee Shubert, Messrs. Shubert (Lee and J. J.) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -820,3 +869,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/frederika-12191): opening-night credits, orchestra and understudies.

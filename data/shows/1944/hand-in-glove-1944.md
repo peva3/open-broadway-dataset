@@ -168,6 +168,14 @@ people:
       role: "Costume Design"
       name: "Robert Davison"
       person_id: "93965"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Samuel Leve"
+      person_id: "98375"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Robert Davison"
+      person_id: "93965"
   producers:
     - role: "producer"
       name: "Arthur Edison"
@@ -175,7 +183,19 @@ people:
     - role: "Producer"
       name: "Arthur Edison"
       person_id: "6970"
-  crew: []
+  crew:
+    - role: "Company Manager"
+      name: "Carl Abraham"
+      person_id: "14213"
+    - role: "Stage Manager"
+      name: "Charles J. Parsons"
+      person_id: "ibdbp-charlesjparsons"
+    - role: "Press Representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
+    - role: "Press Representative"
+      name: "Thomas Barrows"
+      person_id: "104351"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -219,7 +239,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -306,7 +325,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Robert Davison |
+| Costume Designer | Robert Davison |
 | Scenic Design | Samuel Leve |
+| Scenic Designer | Samuel Leve |
 | costume designer | Robert Davison |
 | scenic designer | Samuel Leve |
 
@@ -319,7 +340,11 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | Carl Abraham |
+| Press Representative | Karl N Bernstein, Thomas Barrows |
+| Stage Manager | Charles J. Parsons |
 
 ## Orchestra
 
@@ -352,7 +377,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -364,3 +388,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/hand-in-glove-1602): opening-night credits, orchestra and understudies.

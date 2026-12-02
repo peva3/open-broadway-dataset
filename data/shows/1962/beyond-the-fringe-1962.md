@@ -99,6 +99,22 @@ people:
       role: "bookwriter"
       name: "Dudley Moore"
       person_id: "25888"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Alan Bennett"
+      person_id: "1761"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Peter Cook"
+      person_id: "89076"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Dudley Moore"
+      person_id: "25888"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Jonathan Miller"
+      person_id: "59170"
     - department: "direction"
       role: "director (staging)"
       name: "Alexander H Cohen"
@@ -121,6 +137,14 @@ people:
       person_id: "58866"
     - department: "design"
       role: "Lighting Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Wyckham"
+      person_id: "58866"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Ralph Alswang"
       person_id: "90994"
   producers:
@@ -191,6 +215,15 @@ people:
     - role: "Press Assistant"
       name: "Robin Rudd"
       person_id: "95174"
+    - role: "General Press Representative"
+      name: "David Rothenberg"
+      person_id: "22220"
+    - role: "Casting"
+      name: "Warren McClane"
+      person_id: "109528"
+    - role: "Master Electrician"
+      name: "Milton Smith"
+      person_id: "80145"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -232,7 +265,7 @@ awards:
     result: "nominated"
     recipient: "Milton Smith"
     recipient_type: "person"
-    person_id: null
+    person_id: "80145"
     productions:
       - "Beyond the Fringe"
     production_ids:
@@ -408,7 +441,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Ralph Alswang |
+| Lighting Designer | Ralph Alswang |
 | Scenic Design | John Wyckham |
+| Scenic Designer | John Wyckham |
 | lighting designer | Ralph Alswang |
 
 ## Producing and Management
@@ -426,10 +461,11 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Ingram Ash |
 | Assistant Stage Manager | Brendan Burke, Hugh Alexander |
-| Casting | G Warren McClane |
+| Casting | G Warren McClane, Warren McClane |
 | Company Manager | Seymour Herscher |
 | General Manager | Roy A Somlyo |
-| General Press Representative | David P Rothenberg |
+| General Press Representative | David P Rothenberg, David Rothenberg |
+| Master Electrician | Milton Smith |
 | Press Assistant | Michael Alpert, Robin Rudd |
 | Production Stage Manager | Alan Hall |
 | advertising | Ingram Ash |
@@ -499,5 +535,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Beyond the Fringe](https://en.wikipedia.org/wiki/Beyond_the_Fringe) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/beyond-the-fringe-2927): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

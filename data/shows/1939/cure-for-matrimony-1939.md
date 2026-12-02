@@ -148,6 +148,10 @@ people:
       role: "Staging"
       name: "Ad Karns"
       person_id: "645"
+    - department: "direction"
+      role: "Director"
+      name: "Ad Karns"
+      person_id: "645"
     - department: "design"
       role: "costume designer"
       name: "Dolaro Belasco"
@@ -162,6 +166,14 @@ people:
       person_id: "78144"
     - department: "design"
       role: "Costume Design"
+      name: "Dolaro Belasco"
+      person_id: "23710"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Melville Bernstein"
+      person_id: "78144"
+    - department: "design"
+      role: "Costume Designer"
       name: "Dolaro Belasco"
       person_id: "23710"
   producers:
@@ -294,6 +306,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Ad Karns |
 | Staging | Ad Karns |
 | director (staging) | Ad Karns |
 
@@ -302,7 +315,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Dolaro Belasco |
+| Costume Designer | Dolaro Belasco |
 | Scenic Design | Melville Bernstein |
+| Scenic Designer | Melville Bernstein |
 | costume designer | Dolaro Belasco |
 | scenic designer | Melville Bernstein |
 
@@ -358,3 +373,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/cure-for-matrimony-13196): opening-night credits, orchestra and understudies.

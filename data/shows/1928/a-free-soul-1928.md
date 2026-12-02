@@ -278,6 +278,10 @@ people:
       role: "Staging"
       name: "George Cukor"
       person_id: "38559"
+    - department: "direction"
+      role: "Director"
+      name: "George Cukor"
+      person_id: "38559"
   producers:
     - role: "producer"
       name: "William A Brady"
@@ -426,6 +430,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Cukor |
 | Staging | George Cukor |
 | director (staging) | George Cukor |
 
@@ -485,3 +490,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-free-soul-10551): opening-night credits, orchestra and understudies.

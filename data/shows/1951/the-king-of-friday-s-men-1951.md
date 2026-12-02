@@ -107,6 +107,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Singer"
+      performer: "Norman Barrs"
+      person_id: "85358"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Mary O'Fallon"
+      person_id: "76153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Hannah O'Leary"
+      person_id: "43074"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -119,6 +140,10 @@ people:
       role: "Writer"
       name: "Michael J Molloy"
       person_id: "78795"
+    - department: "direction"
+      role: "Director"
+      name: "David Alexander"
+      person_id: "21487"
     - department: "design"
       role: "costume designer"
       name: "Stewart Chaney"
@@ -135,6 +160,18 @@ people:
       role: "Lighting Design"
       name: "Stewart Chaney"
       person_id: "101745"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
   producers:
     - role: "producer"
       name: "Michael Grace"
@@ -149,6 +186,18 @@ people:
     - role: "Stage Manager"
       name: "Windsor Lewis"
       person_id: "111919"
+    - role: "Company Manager"
+      name: "Clarence Taylor"
+      person_id: "18657"
+    - role: "Stage Manager"
+      name: "John Drew Devereaux"
+      person_id: "57310"
+    - role: "Press Representative"
+      name: "Phyllis Perlman"
+      person_id: "90091"
+    - role: "Press Representative"
+      name: "Marian Byram"
+      person_id: "pbp-marianbyram"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -250,6 +299,9 @@ No pre-Broadway engagement recorded.
 | Murty | John Drew Devereaux |
 | Owen Fennigan | Mac McLeod |
 | Rory Commons | Sean McClory |
+| Singer | Hannah O'Leary |
+| Singer | Mary O'Fallon |
+| Singer | Norman Barrs |
 | Una Brehony | Maggie McNamara |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -272,15 +324,20 @@ No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | David Alexander |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
 | Costume Design | Stewart Chaney |
+| Costume Designer | Stewart Chaney |
 | Lighting Design | Stewart Chaney |
+| Lighting Designer | Stewart Chaney |
 | Scenic Design | Stewart Chaney |
+| Scenic Designer | Stewart Chaney |
 | costume designer | Stewart Chaney |
 
 ## Producing and Management
@@ -294,7 +351,9 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Stage Manager | Windsor Lewis |
+| Company Manager | Clarence Taylor |
+| Press Representative | Marian Byram, Phyllis Perlman |
+| Stage Manager | John Drew Devereaux, Windsor Lewis |
 | stage manager | Windsor Lewis |
 
 ## Orchestra
@@ -338,3 +397,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The King of Friday's Men](https://en.wikipedia.org/wiki/The_King_of_Friday%27s_Men) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-king-of-fridays-men-1925): opening-night credits, orchestra and understudies.

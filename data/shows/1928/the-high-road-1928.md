@@ -134,6 +134,10 @@ people:
       role: "Staging"
       name: "Frederick Lonsdale"
       person_id: "36976"
+    - department: "direction"
+      role: "Director"
+      name: "Frederick Lonsdale"
+      person_id: "36976"
   producers:
     - role: "producer"
       name: "Charles Dillingham"
@@ -272,6 +276,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Frederick Lonsdale |
 | Staging | Frederick Lonsdale |
 | director (staging) | Frederick Lonsdale |
 
@@ -333,3 +338,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The High Road (play)](https://en.wikipedia.org/wiki/The_High_Road_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-high-road-10671): opening-night credits, orchestra and understudies.

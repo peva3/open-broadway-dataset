@@ -272,6 +272,14 @@ people:
       role: "Costume Design"
       name: "Robert Van Rosen"
       person_id: "94923"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Van Rosen"
+      person_id: "94923"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Robert Van Rosen"
+      person_id: "94923"
   producers:
     - role: "producer"
       name: "Frederick W Ayer"
@@ -428,7 +436,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Robert Van Rosen |
+| Costume Designer | Robert Van Rosen |
 | Scenic Design | Robert Van Rosen |
+| Scenic Designer | Robert Van Rosen |
 | costume designer | Robert Van Rosen |
 
 ## Producing and Management
@@ -486,3 +496,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/empress-of-destiny-7939): opening-night credits, orchestra and understudies.

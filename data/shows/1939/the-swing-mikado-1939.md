@@ -729,6 +729,14 @@ people:
       role: "Orchestrations"
       name: "Charles Levy"
       person_id: "pbp-charleslevy"
+    - department: "music"
+      role: "Composer"
+      name: "Sir Arthur Sullivan"
+      person_id: "pbp-sirarthursullivan"
+    - department: "music"
+      role: "Lyricist"
+      name: "W S Gilbert"
+      person_id: "108590"
     - department: "writing"
       role: "Lyrics Adaptation"
       name: "Harry Minturn"
@@ -761,6 +769,14 @@ people:
       role: "Choreographer"
       name: "Hazel Davis"
       person_id: "44739"
+    - department: "direction"
+      role: "Vocal Director"
+      name: "Viola Hill"
+      person_id: "pbp-violahill"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Hazel Davis"
+      person_id: "44739"
     - department: "design"
       role: "scenic designer"
       name: "Clive A Rickabaugh"
@@ -783,6 +799,18 @@ people:
       person_id: "58360"
     - department: "design"
       role: "Lighting Design"
+      name: "Oscar Ryan"
+      person_id: "86263"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Clive A Rickabaugh"
+      person_id: "19181"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John Pratt"
+      person_id: "58360"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Oscar Ryan"
       person_id: "86263"
   producers:
@@ -1020,7 +1048,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Sir Arthur Sullivan |
 | Conductor | Edward Wurtzebach |
+| Lyricist | W S Gilbert |
 | Musical Director | Viola Hill |
 | Orchestrations | Charles Levy |
 | composer | Arthur Sullivan |
@@ -1031,9 +1061,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Hazel Davis |
 | Choreographer | Hazel Davis, Sammy Dyer |
 | Director | Harry Minturn |
 | Staging | Harry Minturn |
+| Vocal Director | Viola Hill |
 | assistant choreographer | Hazel Davis |
 | choreographer | Sammy Dyer |
 | director (staging) | Harry Minturn |
@@ -1043,8 +1075,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John Pratt |
+| Costume Designer | John Pratt |
 | Lighting Design | Oscar Ryan |
+| Lighting Designer | Oscar Ryan |
 | Scenic Design | Clive A Rickabaugh |
+| Scenic Designer | Clive A Rickabaugh |
 | costume designer | John Pratt |
 | lighting designer | Oscar Ryan |
 | scenic designer | Clive A Rickabaugh |
@@ -1113,3 +1148,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Swing Mikado](https://en.wikipedia.org/wiki/The_Swing_Mikado) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-swing-mikado-12463): opening-night credits, orchestra and understudies.

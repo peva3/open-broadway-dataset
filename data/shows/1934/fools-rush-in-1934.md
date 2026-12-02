@@ -177,6 +177,30 @@ people:
       role: "Sketches"
       name: "Viola Brothers Shore"
       person_id: "107532"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Norman Zeno"
+      person_id: "85531"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Will Irwin"
+      person_id: "109984"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Viola Brothers Shore"
+      person_id: "107532"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Richard Whorf"
+      person_id: "93261"
+    - department: "writing"
+      role: "Book Writer"
+      name: "June Sillman"
+      person_id: "61504"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Richard Lewine"
+      person_id: "92920"
     - department: "direction"
       role: "choreographer"
       name: "Edwin Strawbridge"
@@ -197,6 +221,10 @@ people:
       role: "Choreographer"
       name: "Arthur Bradley"
       person_id: "pbp-arthurbradley"
+    - department: "direction"
+      role: "Director"
+      name: "Leonard Sillman"
+      person_id: "66451"
     - department: "design"
       role: "scenic designer"
       name: "Russell Patterson"
@@ -364,6 +392,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Arthur Bradley, Edwin Strawbridge |
+| Director | Leonard Sillman |
 | Staging | Leonard Sillman |
 | choreographer | Edwin Strawbridge |
 | director (staging) | Leonard Sillman |
@@ -431,3 +460,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Fools Rush In](https://en.wikipedia.org/wiki/Fools_Rush_In) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/fools-rush-in-11189): opening-night credits, orchestra and understudies.

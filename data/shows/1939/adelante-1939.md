@@ -157,6 +157,10 @@ people:
       role: "composer"
       name: "Genevieve Pitot"
       person_id: "38123"
+    - department: "music"
+      role: "Composer"
+      name: "Genevieve Pitot"
+      person_id: "38123"
     - department: "writing"
       role: "playwright"
       name: "Bob Whittington"
@@ -191,6 +195,18 @@ people:
       person_id: "2645"
     - department: "design"
       role: "Lighting Design"
+      name: "Harry Peters"
+      person_id: "44298"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Alexander Jones"
+      person_id: "2645"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Alexander Jones"
+      person_id: "2645"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Harry Peters"
       person_id: "44298"
   producers:
@@ -322,6 +338,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Genevieve Pitot |
 | composer | Genevieve Pitot |
 
 ## Direction and Choreography
@@ -333,8 +350,11 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Alexander Jones |
+| Costume Designer | Alexander Jones |
 | Lighting Design | Harry Peters |
+| Lighting Designer | Harry Peters |
 | Scenic Design | Alexander Jones |
+| Scenic Designer | Alexander Jones |
 | costume designer | Alexander Jones |
 | lighting designer | Harry Peters |
 
@@ -392,3 +412,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/adelante-12474): opening-night credits, orchestra and understudies.

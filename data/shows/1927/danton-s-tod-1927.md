@@ -283,8 +283,15 @@ people:
       role: "playwright"
       name: "Georg Buchner"
       person_id: "38236"
+    - department: "writing"
+      role: "Writer"
+      name: "Georg Buchner"
+      person_id: "38236"
   producers:
     - role: "producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
+    - role: "Producer"
       name: "Gilbert Miller"
       person_id: "40491"
   crew: []
@@ -440,6 +447,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Gilbert Miller |
 | producer | Gilbert Miller |
 
 ## Stage Crew
@@ -488,3 +496,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/dantons-tod-10521): opening-night credits, orchestra and understudies.

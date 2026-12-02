@@ -458,6 +458,36 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Ronnie Lee"
+      person_id: "95868"
+      covers: null
+      start: null
+      end: null
+    - character: "Liza"
+      performer: "Suzanne Luckey"
+      person_id: "102359"
+      covers: null
+      start: null
+      end: null
+    - character: "Indian"
+      performer: "Carle Erbele"
+      person_id: "14444"
+      covers: null
+      start: null
+      end: null
+    - character: "Tinkerbell"
+      performer: "John Morris"
+      person_id: "58197"
+      covers: null
+      start: null
+      end: null
+    - character: "Lost Boy"
+      performer: "John Smith"
+      person_id: "58571"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -505,6 +535,26 @@ people:
       role: "Incidental Music"
       name: "Trude Rittman"
       person_id: "106238"
+    - department: "music"
+      role: "Lyricist"
+      name: "Carolyn Leigh"
+      person_id: "15036"
+    - department: "music"
+      role: "Composer"
+      name: "Mark Charlap"
+      person_id: "74601"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Elmer Bernstein"
+      person_id: "30145"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Trude Rittman"
+      person_id: "106238"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Albert Sendrey"
+      person_id: "2238"
     - department: "writing"
       role: "bookwriter"
       name: "James M Barrie"
@@ -537,6 +587,14 @@ people:
       role: "Technical Director"
       name: "Richard Rodda"
       person_id: "93092"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Mary Hunter"
+      person_id: "75890"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Robert Tucker"
+      person_id: "94909"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -559,6 +617,18 @@ people:
       person_id: "pbp-motley"
     - department: "design"
       role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Peggy Clark"
       person_id: "88510"
   producers:
@@ -862,12 +932,17 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Captain Hook; Mr. Darling | John Holland | Understudy/Swing |
 | Crocodile | Ronald S Lee | Understudy/Swing |
+| Indian | Carle Erbele | Understudy/Swing |
 | Indian | George Loke | Understudy/Swing |
 | Jane; Wendy Darling | Heller Halliday | Understudy/Swing |
 | Liza | Susan Luckey | Understudy/Swing |
+| Liza | Suzanne Luckey | Understudy/Swing |
+| Lost Boy | John Smith | Understudy/Swing |
 | Mr. Smee | Robert Piper | Understudy/Swing |
 | Mrs. Darling | Ann Connolly | Understudy/Swing |
 | Pirate | Robert Tucker | Understudy/Swing |
+| Tinkerbell | John Morris | Understudy/Swing |
+| Understudy/Swing | Ronnie Lee | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -893,9 +968,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Mark Charlap |
 | Conductor | Louis Adrian |
 | Incidental Music | Elmer Bernstein, Trude Rittman |
+| Incidental music by | Elmer Bernstein, Trude Rittman |
+| Lyricist | Carolyn Leigh |
 | Orchestrations | Albert Sendrey |
+| Orchestrator | Albert Sendrey |
 | composer | Mark Charlap |
 | composer (additional music) | Jule Styne |
 | composer (additional) | Jule Styne |
@@ -908,6 +987,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Mary Hunter |
+| Assistant. to the Choreographer | Robert Tucker |
 | Choreographer | Jerome Robbins |
 | Director | Jerome Robbins |
 | Technical Director | Richard Rodda |
@@ -921,8 +1002,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Motley |
+| Costume Designer | Motley |
 | Lighting Design | Peggy Clark |
+| Lighting Designer | Peggy Clark |
 | Scenic Design | Peter Larkin |
+| Scenic Designer | Peter Larkin |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Peggy Clark |
 | scenic designer | Peter Larkin |
@@ -1025,4 +1109,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Peter Pan (1954 musical)](https://en.wikipedia.org/wiki/Peter_Pan_%281954_musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/peter-pan-winter-garden-theatre-vault-0000011589): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/peter-pan-2470): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

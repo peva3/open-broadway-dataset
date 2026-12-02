@@ -133,12 +133,20 @@ people:
       role: "Writer"
       name: "Gertrude Tokonogy"
       person_id: "40380"
+    - department: "writing"
+      role: "Writer"
+      name: "Gertrude Tonkonogy"
+      person_id: "ibdbp-gertrudetonkonogy"
     - department: "direction"
       role: "director (staging)"
       name: "George S Kaufman"
       person_id: "39348"
     - department: "direction"
       role: "Staging"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "direction"
+      role: "Director"
       name: "George S Kaufman"
       person_id: "39348"
     - department: "design"
@@ -161,6 +169,18 @@ people:
       role: "Costume Design"
       name: "John Derro"
       person_id: "57264"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John Derro"
+      person_id: "57264"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
   producers:
     - role: "producer"
       name: "Max Gordon"
@@ -290,6 +310,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George S Kaufman |
 | Staging | George S Kaufman |
 | director (staging) | George S Kaufman |
 
@@ -298,8 +319,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John Derro |
+| Costume Designer | John Derro |
 | Lighting Design | Donald Oenslager |
+| Lighting Designer | Donald Oenslager |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | costume designer | John Derro |
 | scenic designer | Donald Oenslager |
 
@@ -357,3 +381,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/town-house-2022): opening-night credits, orchestra and understudies.

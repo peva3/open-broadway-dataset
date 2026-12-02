@@ -149,6 +149,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dick Lawrence"
+      performer: "Charles Colby"
+      person_id: "16099"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -179,6 +186,14 @@ people:
       person_id: "66098"
     - department: "design"
       role: "Lighting Design"
+      name: "Leo Kerz"
+      person_id: "66098"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Leo Kerz"
+      person_id: "66098"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Leo Kerz"
       person_id: "66098"
   producers:
@@ -276,6 +291,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Bob Lawrence | Alfred Garr |
 | Deedee Warren | Peggy Romano |
+| Dick Lawrence | Charles Colby |
 | Dick Lawrence | Robert White |
 | Edward Lawrence | Herschel Bentley |
 | Emily Bland | Jean Pugsley |
@@ -322,7 +338,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Leo Kerz |
+| Lighting Designer | Leo Kerz |
 | Scenic Design | Leo Kerz |
+| Scenic Designer | Leo Kerz |
 | scenic designer | Leo Kerz |
 
 ## Producing and Management
@@ -377,3 +395,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/for-heavens-sake-mother-2038): opening-night credits, orchestra and understudies.

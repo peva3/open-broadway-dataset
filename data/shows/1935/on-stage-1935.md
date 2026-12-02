@@ -94,6 +94,10 @@ people:
       role: "Writer"
       name: "Benjamin M. Kaye"
       person_id: "pbp-benjaminmkaye"
+    - department: "writing"
+      role: "Writer"
+      name: "B. M. Kaye"
+      person_id: "ibdbp-bmkaye"
     - department: "direction"
       role: "director (staging)"
       name: "Robert Ross"
@@ -102,12 +106,20 @@ people:
       role: "Staging"
       name: "Robert Ross"
       person_id: "94755"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Ross"
+      person_id: "94755"
     - department: "design"
       role: "scenic designer"
       name: "G Bradford Ashworth"
       person_id: "37272"
     - department: "design"
       role: "Scenic Design"
+      name: "G Bradford Ashworth"
+      person_id: "37272"
+    - department: "design"
+      role: "Scenic Designer"
       name: "G Bradford Ashworth"
       person_id: "37272"
   producers:
@@ -234,6 +246,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Ross |
 | Staging | Robert Ross |
 | director (staging) | Robert Ross |
 
@@ -242,6 +255,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | G Bradford Ashworth |
+| Scenic Designer | G Bradford Ashworth |
 | scenic designer | G Bradford Ashworth |
 
 ## Producing and Management
@@ -296,3 +310,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/on-stage-12013): opening-night credits, orchestra and understudies.

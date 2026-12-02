@@ -199,6 +199,10 @@ people:
       role: "composer"
       name: "Paul Bowles"
       person_id: "87470"
+    - department: "music"
+      role: "Composer"
+      name: "Paul Bowles"
+      person_id: "87470"
     - department: "writing"
       role: "playwright"
       name: "Thomas Job"
@@ -229,6 +233,14 @@ people:
       person_id: "24343"
     - department: "design"
       role: "Costume Design"
+      name: "Rose Bogdanoff"
+      person_id: "96060"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Designer"
       name: "Rose Bogdanoff"
       person_id: "96060"
   producers:
@@ -376,6 +388,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Paul Bowles |
 | composer | Paul Bowles |
 
 ## Direction and Choreography
@@ -390,7 +403,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Rose Bogdanoff |
+| Costume Designer | Rose Bogdanoff |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | costume designer | Rose Bogdanoff |
 | scenic designer | Donald Oenslager |
 
@@ -452,3 +467,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Land's End (play)](https://en.wikipedia.org/wiki/Land%27s_End_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/lands-end-1491): opening-night credits, orchestra and understudies.

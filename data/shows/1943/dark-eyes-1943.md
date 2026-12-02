@@ -134,12 +134,20 @@ people:
       role: "Staging"
       name: "Jed Harris"
       person_id: "54127"
+    - department: "direction"
+      role: "Director"
+      name: "Jed Harris"
+      person_id: "54127"
     - department: "design"
       role: "scenic designer"
       name: "Stewart Chaney"
       person_id: "101745"
     - department: "design"
       role: "Scenic Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Stewart Chaney"
       person_id: "101745"
   producers:
@@ -300,6 +308,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jed Harris |
 | Staging | Jed Harris |
 | director (staging) | Jed Harris |
 
@@ -308,6 +317,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Stewart Chaney |
+| Scenic Designer | Stewart Chaney |
 | scenic designer | Stewart Chaney |
 
 ## Producing and Management
@@ -380,3 +390,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Dark Eyes (play)](https://en.wikipedia.org/wiki/Dark_Eyes_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/dark-eyes-1265): opening-night credits, orchestra and understudies.

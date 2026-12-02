@@ -326,12 +326,32 @@ people:
       role: "Musical Director"
       name: "Lou Forman"
       person_id: "68885"
+    - department: "music"
+      role: "Composer"
+      name: "Marjery Fielding"
+      person_id: "74303"
+    - department: "music"
+      role: "Composer"
+      name: "Charles Barnes"
+      person_id: "15949"
+    - department: "music"
+      role: "Lyricist"
+      name: "Marjery Fielding"
+      person_id: "74303"
+    - department: "music"
+      role: "Lyricist"
+      name: "Charles Barnes"
+      person_id: "15949"
     - department: "direction"
       role: "choreographer"
       name: "Marjery Fielding"
       person_id: "74303"
     - department: "direction"
       role: "Choreography"
+      name: "Marjery Fielding"
+      person_id: "74303"
+    - department: "direction"
+      role: "Choreographer"
       name: "Marjery Fielding"
       person_id: "74303"
   producers:
@@ -496,6 +516,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Charles Barnes, Marjery Fielding |
+| Lyricist | Charles Barnes, Marjery Fielding |
 | Musical Director | Lou Forman |
 | lyricist | Marjery Fielding |
 | musical director | Lou Forman |
@@ -504,6 +526,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Marjery Fielding |
 | Choreography | Marjery Fielding |
 | choreographer | Marjery Fielding |
 
@@ -570,3 +593,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/priorities-of-1942-1181): opening-night credits, orchestra and understudies.

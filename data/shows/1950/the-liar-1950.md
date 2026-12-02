@@ -261,10 +261,34 @@ people:
       role: "Orchestrations"
       name: "Ben Ludlow"
       person_id: "9247"
+    - department: "music"
+      role: "Composer"
+      name: "John Mundy"
+      person_id: "58212"
+    - department: "music"
+      role: "Lyricist"
+      name: "Edward Eager"
+      person_id: "27836"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Lehman Engel"
+      person_id: "65787"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Ben Ludlow"
+      person_id: "9247"
     - department: "writing"
       role: "source material (based on book)"
       name: "Carlo Goldoni"
       person_id: "14478"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Alfred Drake"
+      person_id: "2918"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Edward Eager"
+      person_id: "27836"
     - department: "direction"
       role: "choreographer"
       name: "Hanya Holm"
@@ -309,6 +333,18 @@ people:
       role: "Costume Design"
       name: "Motley"
       person_id: "pbp-motley"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
   producers:
     - role: "producer"
       name: "Dorothy Willard"
@@ -319,6 +355,9 @@ people:
     - role: "Producer"
       name: "Thomas Hammond"
       person_id: "104516"
+    - role: "Assistant to the Producer"
+      name: "David Graham"
+      person_id: "21787"
   crew:
     - role: "casting"
       name: "David Graham"
@@ -326,6 +365,9 @@ people:
     - role: "Casting"
       name: "David Graham"
       person_id: "21787"
+    - role: "General Stage Manager"
+      name: "John E Sola"
+      person_id: "57357"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -471,8 +513,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | John Mundy |
+| Lyricist | Edward Eager |
 | Musical Director | Lehman Engel |
 | Orchestrations | Ben Ludlow, Lehman Engel |
+| Orchestrator | Ben Ludlow, Lehman Engel |
 | composer | John Mundy |
 | lyricist | Edward Eager |
 | orchestrator | Ben Ludlow |
@@ -493,8 +538,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Motley |
+| Costume Designer | Motley |
 | Lighting Design | Donald Oenslager |
+| Lighting Designer | Donald Oenslager |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Donald Oenslager |
 
@@ -502,6 +550,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | David Graham |
 | Producer | Dorothy Willard, Thomas Hammond |
 | producer | Dorothy Willard |
 
@@ -510,6 +559,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Casting | David Graham |
+| General Stage Manager | John E Sola |
 | casting | David Graham |
 
 ## Orchestra
@@ -569,4 +619,5 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Liar (musical)](https://en.wikipedia.org/wiki/The_Liar_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-liar-2146): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

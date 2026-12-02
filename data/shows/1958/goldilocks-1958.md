@@ -546,7 +546,7 @@ people:
     - department: "design"
       role: "Costume Design"
       name: "Castillo"
-      person_id: "pbp-castillo"
+      person_id: "ibdbp-castillo"
     - department: "design"
       role: "Lighting Design"
       name: "Feder"
@@ -558,7 +558,7 @@ people:
     - department: "design"
       role: "Costume Designer"
       name: "Castillo"
-      person_id: "pbp-castillo"
+      person_id: "ibdbp-castillo"
     - department: "design"
       role: "Lighting Designer"
       name: "Feder"
@@ -767,7 +767,7 @@ awards:
     result: "nominated"
     recipient: "Castillo"
     recipient_type: "person"
-    person_id: "pbp-castillo"
+    person_id: "ibdbp-castillo"
     productions:
       - "Goldilocks"
     production_ids:

@@ -261,6 +261,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Disc Jockey"
+      performer: "Frankie (Downbeat) Brown"
+      person_id: "ibdbp-frankiedownbeatbrown"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Juanita"
       performer: "Billie Allen"
@@ -363,6 +370,14 @@ people:
       role: "Director"
       name: "Burgess Meredith"
       person_id: "pbp-burgessmeredith"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Ira Cirker"
+      person_id: "48352"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Talley Beatty"
+      person_id: "102963"
     - department: "design"
       role: "sound designer"
       name: "Ferris Goodson"
@@ -373,6 +388,14 @@ people:
       person_id: "pbp-feder"
     - department: "design"
       role: "Sound Design"
+      name: "Ferris Goodson"
+      person_id: "33728"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Feder"
+      person_id: "pbp-feder"
+    - department: "design"
+      role: "Sound Designer"
       name: "Ferris Goodson"
       person_id: "33728"
   producers:
@@ -452,6 +475,9 @@ people:
     - role: "Advertising"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "Press Assistant"
+      name: "Stanley F. Kaminsky"
+      person_id: "pbp-stanleyfkaminsky"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -562,6 +588,7 @@ No pre-Broadway engagement recorded.
 | Counsel for the Beareaved | Otis Young |
 | Counsel for the Beareaved; Ken | Otis Young |
 | Court Stenographer; Townsperson | Pat Corley |
+| Disc Jockey | Frankie (Downbeat) Brown |
 | Disc Jockey; Drummer | Frankie |
 | Drummer | "Downbeat" Frankie Brown |
 | Ellis | Joe Don Baker |
@@ -628,6 +655,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Ira Cirker, Talley Beatty |
 | Director | Burgess Meredith |
 | assistant to the director | Ira Cirker |
 | director | Meredith |
@@ -637,7 +665,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Feder |
+| Lighting Designer | Feder |
 | Sound Design | Ferris Goodson |
+| Sound Designer | Ferris Goodson |
 | sound designer | Ferris Goodson |
 
 ## Producing and Management
@@ -659,7 +689,7 @@ No music credits recorded.
 | Company Manager | Eugene V Wolsk |
 | General Manager | Arthur Waxman |
 | General Press Representative | Samuel Lurie |
-| Press Assistant | Stanley F Kamkinsky |
+| Press Assistant | Stanley F Kamkinsky, Stanley F. Kaminsky |
 | Press Representative | Judith S Davidson |
 | Production Stage Manager | John Strasberg |
 | Stage Manager | Martin Gold |
@@ -733,4 +763,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Blues for Mister Charlie](https://en.wikipedia.org/wiki/Blues_for_Mister_Charlie) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/blues-for-mister-charlie-3197): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

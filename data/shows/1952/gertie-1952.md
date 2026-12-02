@@ -99,6 +99,10 @@ people:
       role: "Staging"
       name: "Herman Shumlin"
       person_id: "46845"
+    - department: "direction"
+      role: "Director"
+      name: "Herman Shumlin"
+      person_id: "46845"
     - department: "design"
       role: "scenic designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -113,6 +117,14 @@ people:
       person_id: "pbp-williamandjeaneckart"
     - department: "design"
       role: "Costume Design"
+      name: "Hazel Roy"
+      person_id: "44804"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Costume Designer"
       name: "Hazel Roy"
       person_id: "44804"
   producers:
@@ -246,6 +258,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Herman Shumlin |
 | Staging | Herman Shumlin |
 | director (staging) | Herman Shumlin |
 
@@ -254,7 +267,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Hazel Roy |
+| Costume Designer | Hazel Roy |
 | Scenic Design | William and Jean Eckart |
+| Scenic Designer | William and Jean Eckart |
 | costume designer | Hazel Roy |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -323,4 +338,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/gertie-2173): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

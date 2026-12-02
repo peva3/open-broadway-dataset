@@ -102,12 +102,24 @@ people:
       role: "Playwright"
       name: "Arnaud D'Usseau"
       person_id: "pbp-arnauddusseau"
+    - department: "writing"
+      role: "Writer"
+      name: "James Gow"
+      person_id: "51572"
+    - department: "writing"
+      role: "Writer"
+      name: "Arnaud D'Usseau"
+      person_id: "pbp-arnauddusseau"
     - department: "direction"
       role: "director (staging)"
       name: "Benn W Levy"
       person_id: "9463"
     - department: "direction"
       role: "Staging"
+      name: "Benn W Levy"
+      person_id: "9463"
+    - department: "direction"
+      role: "Director"
       name: "Benn W Levy"
       person_id: "9463"
     - department: "design"
@@ -124,6 +136,14 @@ people:
       person_id: "90994"
     - department: "design"
       role: "Costume Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Designer"
       name: "Ben Edwards"
       person_id: "9169"
   producers:
@@ -285,6 +305,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Benn W Levy |
 | Staging | Benn W Levy |
 | director (staging) | Benn W Levy |
 
@@ -293,7 +314,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ben Edwards |
+| Costume Designer | Ben Edwards |
 | Scenic Design | Ralph Alswang |
+| Scenic Designer | Ralph Alswang |
 | costume designer | Ben Edwards |
 | scenic designer | Ralph Alswang |
 
@@ -374,4 +397,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/legend-of-sarah-1870): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

@@ -393,12 +393,20 @@ people:
       role: "Staging"
       name: "Felix Brentano"
       person_id: "33602"
+    - department: "direction"
+      role: "Director"
+      name: "Felix Brentano"
+      person_id: "33602"
     - department: "design"
       role: "scenic designer"
       name: "Eugene B Dunkel"
       person_id: "32307"
     - department: "design"
       role: "Scenic Design"
+      name: "Eugene B Dunkel"
+      person_id: "32307"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Eugene B Dunkel"
       person_id: "32307"
   producers:
@@ -566,6 +574,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Felix Brentano |
 | Staging | Felix Brentano |
 | director (staging) | Felix Brentano |
 
@@ -574,6 +583,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Eugene B Dunkel |
+| Scenic Designer | Eugene B Dunkel |
 | scenic designer | Eugene B Dunkel |
 
 ## Producing and Management
@@ -628,3 +638,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-man-who-killed-lincoln-13225): opening-night credits, orchestra and understudies.

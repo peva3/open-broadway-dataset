@@ -68,6 +68,10 @@ people:
       role: "Incidental Music"
       name: "Christoph Willibald Gluck"
       person_id: "pbp-christophwillibaldgluck"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Ludwig van+Beethoven"
+      person_id: "70097"
     - department: "direction"
       role: "Director"
       name: "Al Webster"
@@ -184,6 +188,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Christoph Willibald Gluck, Frédéric Chopin, Ludwig van+Beethoven, Modest Mussorgsky |
+| Incidental music by | Ludwig van+Beethoven |
 | lyricist | Hiram Sherman |
 
 ## Direction and Choreography
@@ -250,3 +255,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/mums-the-word-1038): opening-night credits, orchestra and understudies.

@@ -232,12 +232,20 @@ people:
       role: "Staging"
       name: "Donald Lamotte Hathway"
       person_id: "24296"
+    - department: "direction"
+      role: "Director"
+      name: "Donald Lamotte Hathway"
+      person_id: "24296"
     - department: "design"
       role: "scenic designer"
       name: "Bernard Brooks"
       person_id: "9570"
     - department: "design"
       role: "Scenic Design"
+      name: "Bernard Brooks"
+      person_id: "9570"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Bernard Brooks"
       person_id: "9570"
   producers:
@@ -247,6 +255,9 @@ people:
     - role: "Producer"
       name: "Provincetown Playhouse Guild Association"
       person_id: "pbp-provincetownplayhouseguildassociation"
+    - role: "Producer"
+      name: "Provincetown Playhouse"
+      person_id: "90458"
   crew: []
   orchestra: []
   replacements: []
@@ -382,6 +393,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Donald Lamotte Hathway |
 | Staging | Donald Lamotte Hathway |
 | director (staging) | Donald Lamotte Hathway |
 
@@ -390,13 +402,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Bernard Brooks |
+| Scenic Designer | Bernard Brooks |
 | scenic designer | Bernard Brooks |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Provincetown Playhouse Guild Association |
+| Producer | Provincetown Playhouse, Provincetown Playhouse Guild Association |
 | producer | Provincetown Playhouse |
 
 ## Stage Crew
@@ -444,3 +457,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/fantasia-11705): opening-night credits, orchestra and understudies.

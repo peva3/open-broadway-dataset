@@ -105,12 +105,32 @@ people:
       role: "composer"
       name: "Richard Wagner"
       person_id: "93232"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Wagner"
+      person_id: "93232"
+    - department: "music"
+      role: "Musical Director"
+      name: "Laszlo Halasz"
+      person_id: "64841"
+    - department: "writing"
+      role: "Libretto by"
+      name: "Richard Wagner"
+      person_id: "93232"
     - department: "direction"
       role: "director (staging)"
       name: "Sally Stanfield"
       person_id: "97988"
+    - department: "direction"
+      role: "Director"
+      name: "Sally Stanfield"
+      person_id: "97988"
     - department: "design"
       role: "scenic designer"
+      name: "Richard Rychtarik"
+      person_id: "93107"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Richard Rychtarik"
       person_id: "93107"
   producers: []
@@ -228,6 +248,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Richard Wagner |
+| Musical Director | Laszlo Halasz |
 | composer | Richard Wagner |
 | musical director | Laszlo Halasz |
 
@@ -235,12 +257,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Sally Stanfield |
 | director (staging) | Sally Stanfield |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | Richard Rychtarik |
 | scenic designer | Richard Rychtarik |
 
 ## Producing and Management
@@ -292,3 +316,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://ibdb.com/broadway-production/flying-dutchman-472394): opening-night credits, orchestra and understudies.

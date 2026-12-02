@@ -58,6 +58,111 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dancing Willie"
+      performer: "Paul Godkin"
+      person_id: "87643"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Willie"
+      performer: "Robert Lenn"
+      person_id: "94407"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cocaine Lil"
+      performer: "Sono Osato"
+      person_id: "100576"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Cecile Bergman"
+      person_id: "15634"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Nora Bristow"
+      person_id: "ibdbp-norabristow"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Mary Ann Cousins"
+      person_id: "ibdbp-maryanncousins"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Richard Goltra"
+      person_id: "ibdbp-richardgoltra"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Jack Warren Konzal"
+      person_id: "pbp-jackwarrenkonzal"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Sondra Lipton"
+      person_id: "100514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Iona McKenzie"
+      person_id: "48325"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "James Nygren"
+      person_id: "51984"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Rosa Rolland"
+      person_id: "ibdbp-rosarolland"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Walter Stane"
+      person_id: "109318"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "William Weaver"
+      person_id: "111687"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Charles Yongue"
+      person_id: "ibdbp-charlesyongue"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -70,7 +175,26 @@ people:
       role: "lyricist"
       name: "John Latouche"
       person_id: "57953"
-  producers: []
+    - department: "music"
+      role: "Lyricist"
+      name: "John Latouche"
+      person_id: "57953"
+    - department: "music"
+      role: "Composer"
+      name: "Jerome Moross"
+      person_id: "54829"
+    - department: "direction"
+      role: "Director"
+      name: "Mary Hunter"
+      person_id: "75890"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Paul Godkin"
+      person_id: "87643"
+  producers:
+    - role: "Producer"
+      name: "Nat Karson"
+      person_id: "83728"
   crew: []
   orchestra: []
   replacements: []
@@ -157,10 +281,25 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Cocaine Lil | Sono Osato |
+| Dancer | Sondra Lipton |
+| Dancer | Walter Stane |
+| Dancer | William Weaver |
+| Dancer | Cecile Bergman |
+| Dancer | Iona McKenzie |
+| Dancer | James Nygren |
+| Dancer | Charles Yongue |
+| Dancer | Mary Ann Cousins |
+| Dancer | Nora Bristow |
+| Dancer | Richard Goltra |
+| Dancer | Rosa Rolland |
+| Dancer | Jack Warren Konzal |
+| Dancing Willie | Paul Godkin |
 | Performer | Theodore Uppman |
 | Performer | Betty Abbott |
 | Performer | Buddy Cole Trio |
 | Performer | Jerry Duane |
+| Singing Willie | Robert Lenn |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -180,12 +319,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Jerome Moross |
+| Lyricist | John Latouche |
 | composer | Jerome Moross |
 | lyricist | John Latouche |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Choreographer | Paul Godkin |
+| Director | Mary Hunter |
 
 ## Design
 
@@ -193,7 +337,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Nat Karson |
 
 ## Stage Crew
 
@@ -240,3 +386,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/ballet-ballads-2004): opening-night credits, orchestra and understudies.

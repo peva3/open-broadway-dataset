@@ -91,12 +91,20 @@ people:
       role: "Playwright"
       name: "William McCleery"
       person_id: "111143"
+    - department: "writing"
+      role: "Writer"
+      name: "William McCleery"
+      person_id: "111143"
     - department: "design"
       role: "scenic designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - department: "design"
       role: "Scenic Design"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Motley"
       person_id: "pbp-motley"
   producers:
@@ -109,7 +117,16 @@ people:
     - role: "Producer"
       name: "Marc Connelly"
       person_id: "71990"
-  crew: []
+  crew:
+    - role: "Company Manager"
+      name: "James Troup"
+      person_id: "52232"
+    - role: "Stage Manager"
+      name: "BD Kranz"
+      person_id: "7987"
+    - role: "Press Representative"
+      name: "Jean Dalrymple"
+      person_id: "53503"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -153,7 +170,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -230,6 +246,7 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Motley |
+| Scenic Designer | Motley |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
@@ -241,7 +258,11 @@ No direction and choreography credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | James Troup |
+| Press Representative | Jean Dalrymple |
+| Stage Manager | BD Kranz |
 
 ## Orchestra
 
@@ -272,7 +293,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -284,3 +304,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/hope-for-the-best-1672): opening-night credits, orchestra and understudies.

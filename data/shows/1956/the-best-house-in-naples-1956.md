@@ -114,7 +114,37 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Domenico Soriano"
+      performer: "Alan Furlan"
+      person_id: "1821"
+      covers: null
+      start: null
+      end: null
+    - character: "Linda, Lucia, Mario"
+      performer: "Carol Hebald"
+      person_id: "14737"
+      covers: null
+      start: null
+      end: null
+    - character: "Filomena Marturano, Rosalia"
+      performer: "Margot Lassner"
+      person_id: "72882"
+      covers: null
+      start: null
+      end: null
+    - character: "Counsellor Nocella, Ricardo, Umberto, Antonio"
+      performer: "George Lenz"
+      person_id: "39027"
+      covers: null
+      start: null
+      end: null
+    - character: "Alfredo, Father Bonno"
+      performer: "Burton Mallory"
+      person_id: "13581"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -126,12 +156,32 @@ people:
       role: "composer (incidental music)"
       name: "George Bassman"
       person_id: "38349"
+    - department: "music"
+      role: "Incidental music by"
+      name: "George Bassman"
+      person_id: "38349"
+    - department: "music"
+      role: "Lyricist"
+      name: "Benny Davis"
+      person_id: "9495"
     - department: "writing"
       role: "playwright"
       name: "Eduardo De Filippo"
       person_id: "27620"
+    - department: "writing"
+      role: "Writer"
+      name: "Eduardo De Filippo"
+      person_id: "27620"
     - department: "direction"
       role: "assistant to the director"
+      name: "Michael Shurtleff"
+      person_id: "79177"
+    - department: "direction"
+      role: "Director"
+      name: "Nick Mayo"
+      person_id: "84690"
+    - department: "direction"
+      role: "Assistant to the Director"
       name: "Michael Shurtleff"
       person_id: "79177"
     - department: "design"
@@ -142,10 +192,25 @@ people:
       role: "scenic designer"
       name: "Ralph Alswang"
       person_id: "90994"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jerry Boxhorn"
+      person_id: "54893"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
   producers:
     - role: "producer"
       name: "\"ii\" Nick Mayo"
       person_id: "84691"
+    - role: "Producer"
+      name: "Nick Mayo"
+      person_id: "84690"
   crew:
     - role: "press representative"
       name: "Bernard Simon"
@@ -159,6 +224,24 @@ people:
     - role: "production stage manager"
       name: "Ross Bowman"
       person_id: "96385"
+    - role: "Company Manager"
+      name: "Joe Roth"
+      person_id: "56498"
+    - role: "Production Stage Manager"
+      name: "Ross Bowman"
+      person_id: "96385"
+    - role: "Assistant Stage Manager"
+      name: "George Lenz"
+      person_id: "39027"
+    - role: "General Press Representative"
+      name: "Harvey Sabinson"
+      person_id: "ibdbp-harveysabinson"
+    - role: "Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "Press Representative"
+      name: "Bernard Simon"
+      person_id: "9686"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -195,12 +278,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -260,7 +341,13 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alfredo, Father Bonno | Burton Mallory | Understudy/Swing |
+| Counsellor Nocella, Ricardo, Umberto, Antonio | George Lenz | Understudy/Swing |
+| Domenico Soriano | Alan Furlan | Understudy/Swing |
+| Filomena Marturano, Rosalia | Margot Lassner | Understudy/Swing |
+| Linda, Lucia, Mario | Carol Hebald | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -274,6 +361,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Incidental music by | George Bassman |
+| Lyricist | Benny Davis |
 | composer (incidental music) | George Bassman |
 | lyricist | Benny Davis |
 
@@ -281,12 +370,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Michael Shurtleff |
+| Director | Nick Mayo |
 | assistant to the director | Michael Shurtleff |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | Jerry Boxhorn |
+| Lighting Designer | Ralph Alswang |
+| Scenic Designer | Ralph Alswang |
 | costume designer | Jerry Boxhorn |
 | scenic designer | Ralph Alswang |
 
@@ -294,12 +388,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Nick Mayo |
 | producer | "ii" Nick Mayo |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | George Lenz |
+| Company Manager | Joe Roth |
+| General Press Representative | Harvey Sabinson |
+| Press Representative | Bernard Simon, Max Eisen |
+| Production Stage Manager | Ross Bowman |
 | assistant stage manager | George Lenz |
 | general press representative | Harvey B Sabinson |
 | press representative | Bernard Simon |
@@ -332,7 +432,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -340,8 +439,9 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-best-house-in-naples-2574): opening-night credits, orchestra and understudies.

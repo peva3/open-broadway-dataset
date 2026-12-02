@@ -180,12 +180,20 @@ people:
       role: "Staging"
       name: "William Schorr"
       person_id: "111463"
+    - department: "direction"
+      role: "Director"
+      name: "William Schorr"
+      person_id: "111463"
     - department: "design"
       role: "scenic designer"
       name: "S Syrjala"
       person_id: "97679"
     - department: "design"
       role: "Scenic Design"
+      name: "S Syrjala"
+      person_id: "97679"
+    - department: "design"
+      role: "Scenic Designer"
       name: "S Syrjala"
       person_id: "97679"
   producers:
@@ -322,6 +330,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | William Schorr |
 | Staging | William Schorr |
 | director (staging) | William Schorr |
 
@@ -330,6 +339,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | S Syrjala |
+| Scenic Designer | S Syrjala |
 | scenic designer | S Syrjala |
 
 ## Producing and Management
@@ -384,3 +394,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/stork-mad-12156): opening-night credits, orchestra and understudies.

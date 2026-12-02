@@ -259,6 +259,10 @@ people:
       role: "Scenic Design"
       name: "Cleon Throckmorton"
       person_id: "19001"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Cleon Throckmorton"
+      person_id: "19001"
   producers:
     - role: "Producer"
       name: "Arthur Hopkins"
@@ -424,6 +428,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Cleon Throckmorton |
+| Scenic Designer | Cleon Throckmorton |
 | scenic designer | Cleon Throckmorton |
 
 ## Producing and Management
@@ -481,3 +486,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Burlesque (play)](https://en.wikipedia.org/wiki/Burlesque_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/burlesque-10354): opening-night credits, orchestra and understudies.

@@ -282,8 +282,28 @@ people:
       role: "Orchestrations"
       name: "Hans Spialek"
       person_id: "43127"
+    - department: "music"
+      role: "Lyricist"
+      name: "Frederick Herendeen"
+      person_id: "36941"
+    - department: "music"
+      role: "Composer"
+      name: "Edward A Horan"
+      person_id: "27642"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
     - department: "writing"
       role: "bookwriter"
+      name: "Frederick Herendeen"
+      person_id: "36941"
+    - department: "writing"
+      role: "Book Writer"
       name: "Frederick Herendeen"
       person_id: "36941"
     - department: "direction"
@@ -302,6 +322,10 @@ people:
       role: "Choreographer"
       name: "Theodore Adolphus"
       person_id: "104110"
+    - department: "direction"
+      role: "Director"
+      name: "José Ruben"
+      person_id: "60423"
     - department: "design"
       role: "scenic designer"
       name: "Herbert Ward"
@@ -320,6 +344,18 @@ people:
       person_id: "109099"
     - department: "design"
       role: "Costume Design"
+      name: "John Booth Jr."
+      person_id: "56931"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Herbert Ward"
+      person_id: "46750"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Walter Harvey"
+      person_id: "109099"
+    - department: "design"
+      role: "Costume Designer"
       name: "John Booth Jr."
       person_id: "56931"
   producers:
@@ -480,8 +516,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Edward A Horan |
+| Lyricist | Frederick Herendeen |
 | Musical Director | Oscar Bradley |
 | Orchestrations | Hans Spialek, Robert Russell Bennett |
+| Orchestrator | Hans Spialek, Robert Russell Bennett |
 | composer | Edward A Horan |
 | musical director | Oscar Bradley |
 | orchestrator | Hans Spialek |
@@ -491,6 +530,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Theodore Adolphus |
+| Director | José Ruben |
 | Staging | José Ruben |
 | choreographer | Theodore Adolphus |
 | director (staging) | José Ruben |
@@ -500,7 +540,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John Booth Jr. |
+| Costume Designer | John Booth Jr. |
 | Scenic Design | Herbert Ward, Walter Harvey |
+| Scenic Designer | Herbert Ward, Walter Harvey |
 | costume designer | John Booth Jr. |
 | scenic designer | Herbert Ward |
 
@@ -565,3 +607,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [All the King's Horses (film)](https://en.wikipedia.org/wiki/All_the_King%27s_Horses_%28film%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/all-the-kings-horses-11552): opening-night credits, orchestra and understudies.

@@ -176,6 +176,10 @@ people:
       role: "Staging"
       name: "Jed Harris"
       person_id: "54127"
+    - department: "direction"
+      role: "Director"
+      name: "Jed Harris"
+      person_id: "54127"
     - department: "design"
       role: "costume designer"
       name: "Joseph Fretwell III"
@@ -190,6 +194,14 @@ people:
       person_id: "91802"
     - department: "design"
       role: "Costume Design"
+      name: "Joseph Fretwell III"
+      person_id: "59602"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Costume Designer"
       name: "Joseph Fretwell III"
       person_id: "59602"
   producers:
@@ -381,6 +393,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jed Harris |
 | Staging | Jed Harris |
 | director (staging) | Jed Harris |
 
@@ -389,7 +402,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Joseph Fretwell III |
+| Costume Designer | Joseph Fretwell III |
 | Scenic Design | Raymond Sovey |
+| Scenic Designer | Raymond Sovey |
 | costume designer | Joseph Fretwell III |
 | scenic designer | Raymond Sovey |
 
@@ -465,5 +480,6 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Traitor (play)](https://en.wikipedia.org/wiki/The_Traitor_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-traitor-1828): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

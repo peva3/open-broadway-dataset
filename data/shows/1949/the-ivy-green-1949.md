@@ -152,6 +152,14 @@ people:
       role: "Staging"
       name: "Richard Barr"
       person_id: "92496"
+    - department: "direction"
+      role: "Director"
+      name: "Roy Hargrave"
+      person_id: "96546"
+    - department: "direction"
+      role: "Director"
+      name: "Richard Barr"
+      person_id: "92496"
     - department: "design"
       role: "scenic designer"
       name: "Stewart Chaney"
@@ -162,6 +170,14 @@ people:
       person_id: "101745"
     - department: "design"
       role: "Costume Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Costume Designer"
       name: "Stewart Chaney"
       person_id: "101745"
   producers:
@@ -300,6 +316,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Richard Barr, Roy Hargrave |
 | Staging | Richard Barr, Roy Hargrave |
 | director (staging) | Roy Hargrave |
 
@@ -308,7 +325,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Stewart Chaney |
+| Costume Designer | Stewart Chaney |
 | Scenic Design | Stewart Chaney |
+| Scenic Designer | Stewart Chaney |
 | scenic designer | Stewart Chaney |
 
 ## Producing and Management
@@ -375,4 +394,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-ivy-green-1829): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

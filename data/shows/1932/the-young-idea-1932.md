@@ -155,6 +155,10 @@ people:
       role: "Director"
       name: "Eugene Lockhart"
       person_id: "32386"
+    - department: "direction"
+      role: "Director"
+      name: "Gene Lockhart"
+      person_id: "37981"
   producers:
     - role: "producer"
       name: "The Snarks"
@@ -294,7 +298,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Director | Eugene Lockhart |
+| Director | Eugene Lockhart, Gene Lockhart |
 | director | Gene Lockhart |
 
 ## Design
@@ -368,3 +372,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Young Idea](https://en.wikipedia.org/wiki/The_Young_Idea) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-young-idea-11512): opening-night credits, orchestra and understudies.

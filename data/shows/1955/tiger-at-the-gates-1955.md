@@ -252,6 +252,10 @@ people:
       role: "Composer"
       name: "Lennox Berkeley"
       person_id: "65972"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Lennox Berkeley"
+      person_id: "65972"
     - department: "writing"
       role: "playwright"
       name: "Jean Giraudoux"
@@ -292,6 +296,14 @@ people:
       role: "New York Production Supervising Designer"
       name: "Paul Morrison"
       person_id: "87854"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Loudon Sainthill"
+      person_id: "68960"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Loudon Sainthill"
+      person_id: "68960"
   producers:
     - role: "producer (in association with)"
       name: "Henry M Margolis"
@@ -357,6 +369,12 @@ people:
     - role: "Press Representative"
       name: "David Powers"
       person_id: "22154"
+    - role: "Production Stage Manager"
+      name: "James Gelb"
+      person_id: "51555"
+    - role: "Press Representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -605,6 +623,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | Lennox Berkeley |
+| Incidental music by | Lennox Berkeley |
 | composer (incidental music) | Lennox Berkeley |
 
 ## Direction and Choreography
@@ -621,8 +640,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Loudon Sainthill |
+| Costume Designer | Loudon Sainthill |
 | New York Production Supervising Designer | Paul Morrison |
 | Scenic Design | Loudon Sainthill |
+| Scenic Designer | Loudon Sainthill |
 | scenic designer | Loudon Sainthill |
 
 ## Producing and Management
@@ -643,8 +664,8 @@ No guest appearances recorded.
 | Assistant Stage Manager | Joanne Taylor |
 | Business Manager | Victor Samrock |
 | Company Manager | George Oshrin, Morry Efron |
-| Press Representative | David Powers, Harvey B Sabinson, Karl N Bernstein |
-| Production Stage Manager | James S Gelb |
+| Press Representative | David Powers, Harvey B Sabinson, Karl Bernstein, Karl N Bernstein |
+| Production Stage Manager | James Gelb, James S Gelb |
 | Stage Manager | Louis Criss |
 | assistant stage manager | Joanne Taylor |
 | business manager | Victor Samrock |
@@ -711,5 +732,6 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/tiger-at-the-gates-2530): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

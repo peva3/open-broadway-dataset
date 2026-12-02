@@ -106,6 +106,10 @@ people:
       role: "Staging"
       name: "Melville Burke"
       person_id: "78147"
+    - department: "direction"
+      role: "Director"
+      name: "Melville Burke"
+      person_id: "78147"
     - department: "design"
       role: "costume designer"
       name: "Ernest Schraps"
@@ -130,6 +134,18 @@ people:
       role: "Lighting Design"
       name: "Leo Kerz"
       person_id: "66098"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Leo Kerz"
+      person_id: "66098"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ernest Schraps"
+      person_id: "31578"
   producers:
     - role: "associate producer"
       name: "Harry Lambert"
@@ -143,6 +159,9 @@ people:
     - role: "Associate Producer"
       name: "Harry Lambart"
       person_id: "44154"
+    - role: "Associate Producer"
+      name: "Harry Lambert"
+      person_id: "44155"
   crew: []
   orchestra: []
   replacements: []
@@ -260,6 +279,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Melville Burke |
 | Staging | Melville Burke |
 | director (staging) | Melville Burke |
 
@@ -268,8 +288,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ernest Schraps |
+| Costume Designer | Ernest Schraps |
 | Lighting Design | Leo Kerz |
+| Lighting Designer | Leo Kerz |
 | Scenic Design | Watson Barratt |
+| Scenic Designer | Watson Barratt |
 | costume designer | Ernest Schraps |
 | lighting designer | Leo Kerz |
 | scenic designer | Watson Barratt |
@@ -278,7 +301,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Harry Lambart |
+| Associate Producer | Harry Lambart, Harry Lambert |
 | Producer | Sam Nasser |
 | associate producer | Harry Lambert |
 | producer | Sam Nasser |
@@ -328,3 +351,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/little-a-1509): opening-night credits, orchestra and understudies.

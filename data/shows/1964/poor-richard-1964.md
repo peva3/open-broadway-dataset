@@ -152,6 +152,18 @@ people:
       role: "Lighting Design"
       name: "Peggy Clark"
       person_id: "88510"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peggy Clark"
+      person_id: "88510"
   producers:
     - role: "producer"
       name: "Inc. Stevens Productions"
@@ -208,6 +220,9 @@ people:
     - role: "Press Assistant"
       name: "Stanley F Kamkinsky"
       person_id: "100866"
+    - role: "Press Assistant"
+      name: "Stanley F. Kaminsky"
+      person_id: "pbp-stanleyfkaminsky"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -350,8 +365,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Lighting Design | Peggy Clark |
+| Lighting Designer | Peggy Clark |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Peggy Clark |
 | scenic designer | Oliver Smith |
@@ -372,7 +390,7 @@ No music credits recorded.
 | Casting | Terry Fay |
 | Company Manager | Ben Rosenberg |
 | General Press Representative | Samuel Lurie, Warren Pincus |
-| Press Assistant | Stanley F Kamkinsky |
+| Press Assistant | Stanley F Kamkinsky, Stanley F. Kaminsky |
 | Production Stage Manager | John Drew Devereaux |
 | Stage Manager | Wayne Carson |
 | casting | Terry Fay |
@@ -429,4 +447,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/poor-richard-2842): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

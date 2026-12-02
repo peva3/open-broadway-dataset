@@ -194,6 +194,10 @@ people:
       role: "Staging"
       name: "Robert Leonard"
       person_id: "94409"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Leonard"
+      person_id: "94409"
     - department: "design"
       role: "scenic designer"
       name: "Karl Amend"
@@ -202,6 +206,10 @@ people:
       role: "Scenic Designer"
       name: "Karl O Amend"
       person_id: "61923"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Karl Amend"
+      person_id: "61876"
   producers:
     - role: "producer"
       name: "Inc. United Players"
@@ -350,6 +358,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Leonard |
 | Staging | Robert Leonard |
 | director (staging) | Robert Leonard |
 
@@ -357,7 +366,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Scenic Designer | Karl O Amend |
+| Scenic Designer | Karl Amend, Karl O Amend |
 | scenic designer | Karl Amend |
 
 ## Producing and Management
@@ -414,3 +423,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Potash and Perlmutter (play)](https://en.wikipedia.org/wiki/Potash_and_Perlmutter_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/potash-and-perlmutter-1935-9732): opening-night credits, orchestra and understudies.

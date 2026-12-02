@@ -498,10 +498,54 @@ people:
       role: "Vocal Arrangements"
       name: "Jane Pickens"
       person_id: "52719"
+    - department: "music"
+      role: "Composer"
+      name: "James Hanley"
+      person_id: "51617"
+    - department: "music"
+      role: "Composer"
+      name: "Henry Sullivan"
+      person_id: "46406"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ballard MacDonald"
+      person_id: "8091"
+    - department: "music"
+      role: "Lyricist"
+      name: "Earle Crooker"
+      person_id: "26470"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Conrad Salinger"
+      person_id: "19510"
+    - department: "music"
+      role: "Orchestrator"
+      name: "David Raksin"
+      person_id: "22177"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Jane Pickens"
+      person_id: "52719"
     - department: "writing"
       role: "bookwriter"
       name: "H I Phillips"
       person_id: "42624"
+    - department: "writing"
+      role: "Book Writer"
+      name: "H I Phillips"
+      person_id: "42624"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Harold Atteridge"
+      person_id: "43205"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Alan Baxter"
+      person_id: "90485"
     - department: "direction"
       role: "director"
       name: "Edward Clarke Lilley"
@@ -526,6 +570,10 @@ people:
       role: "Choreographer"
       name: "Robert Alton"
       person_id: "93688"
+    - department: "direction"
+      role: "Director"
+      name: "John Murray Anderson"
+      person_id: "58216"
     - department: "design"
       role: "costume designer"
       name: "James Reynolds"
@@ -562,6 +610,18 @@ people:
       role: "Costume Design"
       name: "James Morcom"
       person_id: "51935"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ted Weidhaas"
+      person_id: "103304"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Reynolds"
+      person_id: "52087"
+    - department: "design"
+      role: "Costume Designer"
+      name: "James Reynolds"
+      person_id: "52087"
   producers:
     - role: "Producer"
       name: "Eddie Dowling"
@@ -740,9 +800,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Henry Sullivan, James Hanley |
+| Lyricist | Ballard MacDonald, Earle Crooker |
 | Music Orchestrations | Conrad Salinger, David Raksin, Hans Spialek |
 | Musical Director | Gene Salzer |
+| Orchestrator | Conrad Salinger, David Raksin, Hans Spialek |
 | Vocal Arrangements | Jane Pickens |
+| Vocal arrangements by | Jane Pickens |
 | composer | Henry Sullivan |
 | composer (additional music) | Gerald Marks |
 | lyricist | Ballard MacDonald |
@@ -755,7 +819,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Robert Alton |
-| Director | Edward Clarke Lilley |
+| Director | Edward Clarke Lilley, John Murray Anderson |
 | Staging | John Murray Anderson |
 | choreographer | Robert Alton |
 | director | Edward Clarke Lilley |
@@ -766,7 +830,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | James Morcom, James Reynolds, Raoul Pène+Du+Bois, Thomas Becher |
+| Costume Designer | James Reynolds |
 | Scenic Design | James Reynolds, Raoul Pène+Du+Bois, Ted Weidhaas |
+| Scenic Designer | James Reynolds, Ted Weidhaas |
 | costume designer | James Reynolds |
 | scenic designer | Ted Weidhaas |
 
@@ -830,3 +896,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Thumbs Up! (musical)](https://en.wikipedia.org/wiki/Thumbs_Up%21_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/thumbs-up-11195): opening-night credits, orchestra and understudies.

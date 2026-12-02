@@ -228,6 +228,14 @@ people:
       role: "Musical Director"
       name: "Robert Hood Bowers"
       person_id: "94257"
+    - department: "music"
+      role: "Composer"
+      name: "Robert Hood Bowers"
+      person_id: "94257"
+    - department: "music"
+      role: "Lyricist"
+      name: "Francis DeWill"
+      person_id: "34987"
     - department: "writing"
       role: "bookwriter"
       name: "Francis DeWill"
@@ -236,6 +244,10 @@ people:
       role: "Source Material (from \"The Importance of Being Ernest\")"
       name: "Oscar Wilde"
       person_id: "86278"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Francis DeWill"
+      person_id: "34987"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Ralph Riggs"
@@ -252,6 +264,10 @@ people:
       role: "Musical Staging"
       name: "Ralph Riggs"
       person_id: "91162"
+    - department: "direction"
+      role: "Director"
+      name: "William J Wilson"
+      person_id: "110943"
     - department: "design"
       role: "costume designer"
       name: "Nesor Costume Company"
@@ -266,6 +282,14 @@ people:
       person_id: "109099"
     - department: "design"
       role: "Costume Design"
+      name: "Nesor Costume Company"
+      person_id: "84425"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Walter Harvey"
+      person_id: "109099"
+    - department: "design"
+      role: "Costume Designer"
       name: "Nesor Costume Company"
       person_id: "84425"
   producers:
@@ -406,6 +430,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Robert Hood Bowers |
+| Lyricist | Francis DeWill |
 | Musical Director | Robert Hood Bowers |
 | composer | Robert Hood Bowers |
 | musical director | Robert Hood Bowers |
@@ -414,6 +440,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | William J Wilson |
 | Musical Staging | Ralph Riggs |
 | Staging | William J Wilson |
 | choreographer (musical staging) | Ralph Riggs |
@@ -424,7 +451,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Nesor Costume Company |
+| Costume Designer | Nesor Costume Company |
 | Scenic Design | Walter Harvey |
+| Scenic Designer | Walter Harvey |
 | costume designer | Nesor Costume Company |
 | scenic designer | Walter Harvey |
 
@@ -484,3 +513,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/oh-ernest-10318): opening-night credits, orchestra and understudies.

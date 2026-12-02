@@ -222,12 +222,20 @@ people:
       role: "Staging"
       name: "Melville Burke"
       person_id: "78147"
+    - department: "direction"
+      role: "Director"
+      name: "Melville Burke"
+      person_id: "78147"
     - department: "design"
       role: "scenic designer"
       name: "S Syrjala"
       person_id: "97679"
     - department: "design"
       role: "Scenic Design"
+      name: "S Syrjala"
+      person_id: "97679"
+    - department: "design"
+      role: "Scenic Designer"
       name: "S Syrjala"
       person_id: "97679"
   producers:
@@ -378,6 +386,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Melville Burke |
 | Staging | Melville Burke |
 | director (staging) | Melville Burke |
 
@@ -386,6 +395,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | S Syrjala |
+| Scenic Designer | S Syrjala |
 | scenic designer | S Syrjala |
 
 ## Producing and Management
@@ -441,3 +451,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Remember the Day](https://en.wikipedia.org/wiki/Remember_the_Day) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/remember-the-day-11990): opening-night credits, orchestra and understudies.

@@ -92,6 +92,10 @@ people:
       role: "Musical Director"
       name: "Victor Trucco"
       person_id: "107255"
+    - department: "music"
+      role: "Composer"
+      name: "Ruggiero Leoncavallo"
+      person_id: "96856"
     - department: "writing"
       role: "Libretto"
       name: "Giovanni Targioni Tozzetti"
@@ -100,6 +104,10 @@ people:
       role: "Libretto"
       name: "Guido Menasci"
       person_id: "pbp-guidomenasci"
+    - department: "writing"
+      role: "Libretto by"
+      name: "Ruggiero Leoncavallo"
+      person_id: "96856"
     - department: "direction"
       role: "choreographer"
       name: "Lucien Prideaux"
@@ -244,6 +252,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Ruggiero Leoncavallo |
 | Musical Director | Anton Coppola, Victor Trucco |
 | composer | Ruggiero Leoncavallo |
 | musical director | Victor Trucco |
@@ -317,3 +326,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/pagliacci-473458): opening-night credits, orchestra and understudies.

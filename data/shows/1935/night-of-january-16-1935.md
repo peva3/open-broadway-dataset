@@ -183,12 +183,20 @@ people:
       role: "Staging"
       name: "John Hayden"
       person_id: "57677"
+    - department: "direction"
+      role: "Director"
+      name: "John Hayden"
+      person_id: "57677"
     - department: "design"
       role: "scenic designer"
       name: "Herbert Moore"
       person_id: "46677"
     - department: "design"
       role: "Scenic Design"
+      name: "Herbert Moore"
+      person_id: "46677"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Herbert Moore"
       person_id: "46677"
   producers:
@@ -198,6 +206,9 @@ people:
     - role: "Producer"
       name: "A H Woods"
       person_id: "211"
+    - role: "Producer"
+      name: "A.H. Woods, Ltd."
+      person_id: "ibdbp-ahwoodsltd"
   crew: []
   orchestra: []
   replacements: []
@@ -334,6 +345,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Hayden |
 | Staging | John Hayden |
 | director (staging) | John Hayden |
 
@@ -342,13 +354,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Herbert Moore |
+| Scenic Designer | Herbert Moore |
 | scenic designer | Herbert Moore |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | A H Woods |
+| Producer | A H Woods, A.H. Woods, Ltd. |
 | producer | Ltd. A.h. Woods |
 
 ## Stage Crew
@@ -400,3 +413,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Night of January 16th](https://en.wikipedia.org/wiki/Night_of_January_16th) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/night-of-january-16-11983): opening-night credits, orchestra and understudies.

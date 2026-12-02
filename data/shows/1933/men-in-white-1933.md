@@ -233,10 +233,21 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dr. Otis Shorty"
+      performer: "Bob Lewis"
+      person_id: "ibdbp-boblewis"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Sidney S Kingsley"
+      person_id: "100159"
     - department: "direction"
       role: "director"
       name: "Lee Strasberg"
@@ -253,6 +264,10 @@ people:
       role: "Scenic Design"
       name: "Mordecai Gorelik"
       person_id: "81777"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Mordecai Gorelik"
+      person_id: "81777"
   producers:
     - role: "producer"
       name: "James R Ullman"
@@ -266,6 +281,9 @@ people:
     - role: "Producer"
       name: "James R Ullman"
       person_id: "52056"
+    - role: "Producer"
+      name: "The Group Theatre"
+      person_id: "ibdbp-thegrouptheatre"
   crew:
     - role: "stage manager"
       name: "Elia Kazan"
@@ -459,6 +477,7 @@ No pre-Broadway engagement recorded.
 | Dr. McCabe | Grover Burgess |
 | Dr. Michaelson | William Challee |
 | Dr. Otis | Robert Lewis |
+| Dr. Otis Shorty | Bob Lewis |
 | Dr. Vitale | Herbert Ratner |
 | Dr. Wren | Sanford Meisner |
 | Dr. Wren; Mr. Smith | Sanford Meisner |
@@ -516,13 +535,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Mordecai Gorelik |
+| Scenic Designer | Mordecai Gorelik |
 | scenic designer | Mordecai Gorelik |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | James R Ullman, Sidney Harmon, The Group Theatre Company |
+| Producer | James R Ullman, Sidney Harmon, The Group Theatre, The Group Theatre Company |
 | producer | James R Ullman |
 
 ## Stage Crew
@@ -587,4 +607,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Men in White (play)](https://en.wikipedia.org/wiki/Men_in_White_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/men-in-white-11758): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

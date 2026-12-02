@@ -93,6 +93,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Martin Vellabrook"
+      performer: "Glenn Langan"
+      person_id: "ibdbp-glennlangan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Nubian"
+      performer: "Earl Jones"
+      person_id: "ibdbp-earljones"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -117,6 +131,10 @@ people:
       role: "Staging"
       name: "George S Kaufman"
       person_id: "39348"
+    - department: "direction"
+      role: "Director"
+      name: "George S Kaufman"
+      person_id: "39348"
     - department: "design"
       role: "lighting designer"
       name: "Albert R Johnson"
@@ -135,6 +153,18 @@ people:
       person_id: "2202"
     - department: "design"
       role: "Costume Design"
+      name: "Kathleen Ankers"
+      person_id: "62435"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Costume Designer"
       name: "Kathleen Ankers"
       person_id: "62435"
   producers:
@@ -178,6 +208,9 @@ people:
     - role: "Associate Press Representative"
       name: "Irvin Dorfman"
       person_id: "48704"
+    - role: "Press Representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -268,8 +301,10 @@ No pre-Broadway engagement recorded.
 | Judge Patterson | Reynolds Evans |
 | Lucy Bascomb | Margaret Hamilton |
 | Martin Vellabrook | Glen Langan |
+| Martin Vellabrook | Glenn Langan |
 | Millie | Vera Fuller Mellish |
 | Mrs. Cornelius | Ruth McDevitt |
+| Second Nubian | Earl Jones |
 | Sinclair Heybore | Walter Matthau |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -294,6 +329,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George S Kaufman |
 | Staging | George S Kaufman |
 | director (staging) | George S Kaufman |
 
@@ -302,8 +338,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Kathleen Ankers |
+| Costume Designer | Kathleen Ankers |
 | Lighting Design | Albert R Johnson |
+| Lighting Designer | Albert R Johnson |
 | Scenic Design | Albert R Johnson |
+| Scenic Designer | Albert R Johnson |
 | costume designer | Kathleen Ankers |
 | lighting designer | Albert R Johnson |
 
@@ -321,7 +360,7 @@ No music credits recorded.
 | Assistant Stage Manager | Donald Keyes |
 | Associate Press Representative | Irvin Dorfman |
 | General Manager | Paul Groll |
-| Press Representative | Nat N Dorfman |
+| Press Representative | Nat Dorfman, Nat N Dorfman |
 | Stage Manager | Joseph Olney |
 | assistant stage manager | Donald Keyes |
 | associate press representative | Irvin Dorfman |
@@ -372,3 +411,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/fancy-meeting-you-again-2169): opening-night credits, orchestra and understudies.

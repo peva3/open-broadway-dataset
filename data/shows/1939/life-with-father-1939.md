@@ -404,6 +404,10 @@ people:
       role: "Production Director"
       name: "AH Van Buren"
       person_id: "407"
+    - department: "direction"
+      role: "Director"
+      name: "Bretaigne Windust"
+      person_id: "12773"
     - department: "design"
       role: "scenic designer"
       name: "Stewart Chaney"
@@ -414,6 +418,14 @@ people:
       person_id: "101745"
     - department: "design"
       role: "Costume Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Costume Designer"
       name: "Stewart Chaney"
       person_id: "101745"
   producers:
@@ -628,6 +640,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Bretaigne Windust |
 | Production Director | AH Van Buren |
 | Staging | Bretaigne Windust |
 | director (staging) | Bretaigne Windust |
@@ -638,7 +651,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Stewart Chaney |
+| Costume Designer | Stewart Chaney |
 | Scenic Design | Stewart Chaney |
+| Scenic Designer | Stewart Chaney |
 | scenic designer | Stewart Chaney |
 
 ## Producing and Management
@@ -710,3 +725,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Life with Father](https://en.wikipedia.org/wiki/Life_with_Father) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/life-with-father-1720): opening-night credits, orchestra and understudies.

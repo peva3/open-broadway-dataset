@@ -505,6 +505,22 @@ people:
       role: "Conductor"
       name: "David Mendoza"
       person_id: "22056"
+    - department: "music"
+      role: "Composer"
+      name: "James Littlefield"
+      person_id: "51820"
+    - department: "music"
+      role: "Composer"
+      name: "John Fortis"
+      person_id: "pbp-johnfortis"
+    - department: "music"
+      role: "Lyricist"
+      name: "James Littlefield"
+      person_id: "51820"
+    - department: "music"
+      role: "Lyricist"
+      name: "John Fortis"
+      person_id: "pbp-johnfortis"
     - department: "direction"
       role: "director"
       name: "Arthur M Wirtz"
@@ -537,6 +553,18 @@ people:
       role: "Assistant Choreographer"
       name: "Dorothie Littlefield"
       person_id: "24829"
+    - department: "direction"
+      role: "Director"
+      name: "Catherine Littlefield"
+      person_id: "15412"
+    - department: "direction"
+      role: "Director"
+      name: "Arthur M Wirtz"
+      person_id: "7161"
+    - department: "direction"
+      role: "Director"
+      name: "William H Burke"
+      person_id: "110730"
     - department: "design"
       role: "costume designer"
       name: "Billy Livingston"
@@ -563,6 +591,22 @@ people:
       person_id: "11564"
     - department: "design"
       role: "Lighting Design"
+      name: "Eugene Braun"
+      person_id: "32321"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Edward Gilbert"
+      person_id: "27913"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lou Eisele"
+      person_id: "68881"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Billy Livingston"
+      person_id: "11564"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Eugene Braun"
       person_id: "32321"
   producers:
@@ -753,7 +797,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | James Littlefield, John Fortis |
 | Conductor | David Mendoza |
+| Lyricist | James Littlefield, John Fortis |
 | conductor | David Mendoza |
 | lyricist | James Littlefield |
 | music arranger | Paul Van Loan |
@@ -764,6 +810,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Choreographer | Dorothie Littlefield |
 | Choreographer | Catherine Littlefield |
+| Director | Arthur M Wirtz, Catherine Littlefield, William H Burke |
 | Production Director | William H Burke |
 | Staging | Catherine Littlefield |
 | assistant choreographer | Dorothie Littlefield |
@@ -776,8 +823,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Billy Livingston, Lou Eisele |
+| Costume Designer | Billy Livingston, Lou Eisele |
 | Lighting Design | Eugene Braun |
+| Lighting Designer | Eugene Braun |
 | Scenic Design | Edward Gilbert |
+| Scenic Designer | Edward Gilbert |
 | costume designer | Billy Livingston |
 | lighting designer | Eugene Braun |
 | scenic designer | Edward Gilbert |
@@ -842,3 +892,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/icetime-1447): opening-night credits, orchestra and understudies.

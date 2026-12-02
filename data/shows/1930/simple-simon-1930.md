@@ -394,10 +394,33 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sal"
+      performer: "Ruth Etting"
+      person_id: "97142"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lorenz Hart"
+      person_id: "68556"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Ed Wynn"
+      person_id: "26649"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Guy Bolton"
+      person_id: "42312"
     - department: "direction"
       role: "choreographer"
       name: "Seymour Felix"
@@ -570,6 +593,7 @@ No pre-Broadway engagement recorded.
 | Puss in Boots | Patsy O'Day |
 | Red Riding Hood | Helen Walsh |
 | Sal | Lee Morse |
+| Sal | Ruth Etting |
 | Simon | Ed Wynn |
 | Snow Queen | Pirkko Ahlquist |
 | Spoon | Neva Lynn |
@@ -601,7 +625,10 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | Richard Rodgers |
+| Lyricist | Lorenz Hart |
 
 ## Direction and Choreography
 
@@ -673,3 +700,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Simple Simon (musical)](https://en.wikipedia.org/wiki/Simple_Simon_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/simple-simon-11057): opening-night credits, orchestra and understudies.

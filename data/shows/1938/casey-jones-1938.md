@@ -148,12 +148,20 @@ people:
       role: "Staging"
       name: "Elia Kazan"
       person_id: "29305"
+    - department: "direction"
+      role: "Director"
+      name: "Elia Kazan"
+      person_id: "29305"
     - department: "design"
       role: "scenic designer"
       name: "Mordecai Gorelik"
       person_id: "81777"
     - department: "design"
       role: "Scenic Design"
+      name: "Mordecai Gorelik"
+      person_id: "81777"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Mordecai Gorelik"
       person_id: "81777"
   producers:
@@ -163,6 +171,9 @@ people:
     - role: "Producer"
       name: "The Group Theatre Company"
       person_id: "pbp-thegrouptheatrecompany"
+    - role: "Producer"
+      name: "The Group Theatre"
+      person_id: "ibdbp-thegrouptheatre"
   crew: []
   orchestra: []
   replacements: []
@@ -286,6 +297,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Elia Kazan |
 | Staging | Elia Kazan |
 | director (staging) | Elia Kazan |
 
@@ -294,13 +306,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Mordecai Gorelik |
+| Scenic Designer | Mordecai Gorelik |
 | scenic designer | Mordecai Gorelik |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | The Group Theatre Company |
+| Producer | The Group Theatre, The Group Theatre Company |
 | producer | Theatre |
 
 ## Stage Crew
@@ -348,3 +361,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/casey-jones-10447): opening-night credits, orchestra and understudies.

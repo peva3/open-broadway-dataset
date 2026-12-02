@@ -262,6 +262,10 @@ people:
       role: "Writer"
       name: "Joseph O Kesselring"
       person_id: "59893"
+    - department: "writing"
+      role: "Writer"
+      name: "Joseph Kesselring"
+      person_id: "ibdbp-josephkesselring"
     - department: "direction"
       role: "director (staging)"
       name: "Bretaigne Windust"
@@ -274,12 +278,20 @@ people:
       role: "General Stage Director"
       name: "Walter Wagner"
       person_id: "109352"
+    - department: "direction"
+      role: "Director"
+      name: "Bretaigne Windust"
+      person_id: "12773"
     - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
     - department: "design"
       role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Raymond Sovey"
       person_id: "91802"
   producers:
@@ -332,6 +344,9 @@ people:
     - role: "General Manager"
       name: "Herman Bernstein"
       person_id: "46776"
+    - role: "Electrician"
+      name: "Sam McIntosh"
+      person_id: "ibdbp-sammcintosh"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -480,6 +495,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Bretaigne Windust |
 | General Stage Director | Walter Wagner |
 | Staging | Bretaigne Windust |
 | director (staging) | Bretaigne Windust |
@@ -489,6 +505,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Raymond Sovey |
+| Scenic Designer | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
@@ -503,6 +520,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Gordon Peters, Margaret Joyce |
+| Electrician | Sam McIntosh |
 | General Manager | Carl Fisher, Herman Bernstein |
 | Press Representative | Peggy Phillips, Richard Maney, Ted Goldsmith |
 | Stage Manager | Jean Sincere, Walter Wagner |
@@ -559,3 +577,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Arsenic and Old Lace (play)](https://en.wikipedia.org/wiki/Arsenic_and_Old_Lace_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/arsenic-and-old-lace-fulton-theatre-vault-0000004543): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/arsenic-and-old-lace-1056): opening-night credits, orchestra and understudies.

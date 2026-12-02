@@ -2410,6 +2410,510 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Mrs. Alan Baxter"
+      person_id: "ibdbp-mrsalanbaxter"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major Halper"
+      performer: "Pvt. Alan Baxter"
+      person_id: "ibdbp-pvtalanbaxter"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Minister"
+      performer: "Pvt. Richard Beach"
+      person_id: "ibdbp-pvtrichardbeach"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel Blakely"
+      performer: "2nd Lt. Donald Beddoe"
+      person_id: "ibdbp-2ndltdonaldbeddoe"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lt. Jules Hudson"
+      performer: "Pvt. Whitner Bissell"
+      person_id: "ibdbp-pvtwhitnerbissell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pfc. Kenneth Black"
+      person_id: "ibdbp-pfckennethblack"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pvt. Ramon Blackburn"
+      person_id: "ibdbp-pvtramonblackburn"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pvt. Royce Blackburn"
+      person_id: "ibdbp-pvtroyceblackburn"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel Gibney"
+      performer: "Pvt. Philip Bourneuf"
+      person_id: "ibdbp-pvtphilipbourneuf"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Whitey"
+      performer: "Pvt. Red Buttons"
+      person_id: "ibdbp-pvtredbuttons"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pfc. Thomas Charlesworth"
+      person_id: "ibdbp-pfcthomascharlesworth"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gordon Cantrell"
+      performer: "Cpl. Ira Cirker"
+      person_id: "ibdbp-cpliracirker"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor Baker"
+      performer: "Pvt. Lee J. Cobb"
+      person_id: "ibdbp-pvtleejcobb"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pvt. Alfred Cocozza"
+      person_id: "ibdbp-pvtalfredcocozza"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Allan Ross"
+      performer: "Cpl. Mark Daniels"
+      person_id: "ibdbp-cplmarkdaniels"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David Michaelson"
+      performer: "Pfc. Thomas Dillon"
+      person_id: "ibdbp-pfcthomasdillon"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Cpl. Milton Douglas"
+      person_id: "ibdbp-cplmiltondouglas"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sid Marshall"
+      performer: "Sgt. David Durston"
+      person_id: "ibdbp-sgtdaviddurston"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "2nd Lt. Frank Egan"
+      person_id: "ibdbp-2ndltfrankegan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eddie Borden"
+      performer: "Pfc. Kenneth Forbes"
+      person_id: "ibdbp-pfckennethforbes"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pvt. John Ford"
+      person_id: "ibdbp-pvtjohnford"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pvt. John Forsythe"
+      person_id: "ibdbp-pvtjohnforsythe"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gordon Williams"
+      performer: "Pvt. Hayes Gordon"
+      person_id: "ibdbp-pvthayesgordon"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sgt. Thomas Grace"
+      person_id: "ibdbp-sgtthomasgrace"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leo Nadler"
+      performer: "Pfc. Donald Hanmer"
+      person_id: "ibdbp-pfcdonaldhanmer"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lt. Stevens"
+      performer: "Pvt. Michael Harvey"
+      person_id: "ibdbp-pvtmichaelharvey"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "O'Brien"
+      performer: "S/Sgt. Peter Lind Hayes"
+      person_id: "ibdbp-ssgtpeterlindhayes"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pfc. Pitt Herbert"
+      person_id: "ibdbp-pfcpittherbert"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frankie Davis"
+      performer: "Pvt. Dick Hogan"
+      person_id: "ibdbp-pvtdickhogan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pvt. James Keogan"
+      person_id: "ibdbp-pvtjameskeogan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pvt. Alfred Kunz"
+      person_id: "ibdbp-pvtalfredkunz"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bob Chapman"
+      performer: "Pvt. Stuart Langley"
+      person_id: "ibdbp-pvtstuartlangley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Cpl. James Larmore"
+      person_id: "ibdbp-cpljameslarmore"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter Clark"
+      performer: "Pvt. Harry Lewis"
+      person_id: "ibdbp-pvtharrylewis"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adams"
+      performer: "Pvt. Karl Malden"
+      person_id: "ibdbp-pvtkarlmalden"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Russ Coleman"
+      performer: "Sgt. Zeke Manners"
+      person_id: "ibdbp-sgtzekemanners"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major Burke"
+      performer: "Pvt. William Marshall"
+      person_id: "ibdbp-pvtwilliammarshall"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ronny Meade"
+      performer: "Sgt. Kevin McCarthy"
+      person_id: "ibdbp-sgtkevinmccarthy"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fred Kelly"
+      performer: "Pfc. Ray McDonald"
+      person_id: "ibdbp-pfcraymcdonald"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain McIntyre"
+      performer: "Cpl. Gary Merrill"
+      person_id: "ibdbp-cplgarymerrill"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Grills"
+      performer: "Sgt. Joseph Meyer"
+      person_id: "ibdbp-sgtjosephmeyer"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lt. Sperry"
+      performer: "Sgt. Ray Middleton"
+      person_id: "ibdbp-sgtraymiddleton"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pvt. Robert Nash"
+      person_id: "ibdbp-pvtrobertnash"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lt. Johnson"
+      performer: "1st Lt. William Neil"
+      person_id: "ibdbp-1stltwilliamneil"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bobby Grills"
+      performer: "Pvt. Barry Nelson"
+      person_id: "ibdbp-pvtbarrynelson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Irving Miller"
+      performer: "Pfc. Edmond O'Brien"
+      person_id: "ibdbp-pfcedmondobrien"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel Ross"
+      performer: "Pvt. Damian O'Flynn"
+      person_id: "ibdbp-pvtdamianoflynn"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barker"
+      performer: "Pvt. George Petrie"
+      person_id: "ibdbp-pvtgeorgepetrie"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paul Conway"
+      performer: "Pvt. Jack Powell Jr."
+      person_id: "ibdbp-pvtjackpowelljr"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pvt. James Rafferty"
+      person_id: "ibdbp-pvtjamesrafferty"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Cpl. Earl Redding"
+      person_id: "ibdbp-cplearlredding"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jerry Ellison"
+      performer: "Pvt. Walter Reed"
+      person_id: "ibdbp-pvtwalterreed"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mrs. George Reeves"
+      person_id: "ibdbp-mrsgeorgereeves"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lt. Thompson"
+      performer: "Sgt. George Reeves"
+      person_id: "ibdbp-sgtgeorgereeves"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mark Walton"
+      performer: "Cpl. Don Richards"
+      person_id: "ibdbp-cpldonrichards"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Elkton"
+      performer: "Pvt. Grant Richards"
+      person_id: "ibdbp-pvtgrantrichards"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gleason"
+      performer: "Pfc. Martin Ritt"
+      person_id: "ibdbp-pfcmartinritt"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Glenn Barrows"
+      performer: "Pvt. Archie Robbins"
+      person_id: "ibdbp-pvtarchierobbins"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pfc. Robert Rose"
+      person_id: "ibdbp-pfcrobertrose"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Gardner"
+      performer: "Pfc. Anthony Ross"
+      person_id: "ibdbp-pfcanthonyross"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pfc. Arthur Ross"
+      person_id: "ibdbp-pfcarthurross"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Speer"
+      performer: "Pvt. Henry Rowland"
+      person_id: "ibdbp-pvthenryrowland"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Milhauser"
+      performer: "Pvt. Alfred Ryder"
+      person_id: "ibdbp-pvtalfredryder"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam Preston"
+      performer: "Pvt. Henry Slate"
+      person_id: "ibdbp-pvthenryslate"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry Preston"
+      performer: "Pvt. Jack Slate"
+      person_id: "ibdbp-pvtjackslate"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pvt. Claude Stroud"
+      person_id: "ibdbp-pvtclaudestroud"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant Casey"
+      performer: "Pvt. Elliot Sullivan"
+      person_id: "ibdbp-pvtelliotsullivan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Danny (Pinky) Scariano"
+      performer: "Pvt. Don Taylor"
+      person_id: "ibdbp-pvtdontaylor"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corporal Regan"
+      performer: "Pvt. John Tyers"
+      person_id: "ibdbp-pvtjohntyers"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pfc. Kenneth Utt"
+      person_id: "ibdbp-pfckennethutt"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim Gardner"
+      performer: "Sgt. Robert Willey"
+      person_id: "ibdbp-sgtrobertwilley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pvt. Jack Williams"
+      person_id: "ibdbp-pvtjackwilliams"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -2470,6 +2974,18 @@ people:
       role: "Incidental Music"
       name: "David Rose"
       person_id: "69708"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Sgt. David Rose"
+      person_id: "ibdbp-sgtdavidrose"
+    - department: "music"
+      role: "Choral Director"
+      name: "2nd Lt. Leonard de Paur"
+      person_id: "ibdbp-2ndltleonarddepaur"
+    - department: "music"
+      role: "Conductor"
+      name: "Sgt. David Rose"
+      person_id: "ibdbp-sgtdavidrose"
     - department: "writing"
       role: "bookwriter"
       name: "Moss Hart"
@@ -2498,6 +3014,10 @@ people:
       role: "Executive Director of the Army Air Forces Show"
       name: "Lt. Col. Dudley S. Dean"
       person_id: "pbp-ltcoldudleysdean"
+    - department: "direction"
+      role: "Publicity Director"
+      name: "Sgt. Bill Doll"
+      person_id: "ibdbp-sgtbilldoll"
     - department: "design"
       role: "assistant lighting designer"
       name: "SSgt Ralph Alswang"
@@ -2530,6 +3050,22 @@ people:
       role: "Assistant Lighting Design"
       name: "Ralph Alswang"
       person_id: "90994"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Sgt. Harry Horner"
+      person_id: "ibdbp-sgtharryhorner"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Sgt. Howard Shoup"
+      person_id: "pbp-sgthowardshoup"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Sgt. Abe Feder"
+      person_id: "ibdbp-sgtabefeder"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "SSgt Ralph Alswang"
+      person_id: "97719"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -2610,6 +3146,30 @@ people:
     - role: "Press Representative"
       name: "Abner D Klipstein"
       person_id: "598"
+    - role: "Production Manager"
+      name: "1st Lt. Irving P. Lazar"
+      person_id: "ibdbp-1stltirvingplazar"
+    - role: "Stage Manager"
+      name: "Pvt. Jerome Whyte"
+      person_id: "ibdbp-pvtjeromewhyte"
+    - role: "1st Assistant Stage Manager"
+      name: "Sgt. Charles Atkin"
+      person_id: "ibdbp-sgtcharlesatkin"
+    - role: "Assistant Stage Manager"
+      name: "Pvt. Herman Kantor"
+      person_id: "ibdbp-pvthermankantor"
+    - role: "Assistant Stage Manager"
+      name: "Cpl. Emery Battis"
+      person_id: "ibdbp-cplemerybattis"
+    - role: "Assistant Stage Manager"
+      name: "Pfc. Grant Gaither"
+      person_id: "ibdbp-pfcgrantgaither"
+    - role: "General Press Representative"
+      name: "Pvt. Joseph Heidt"
+      person_id: "ibdbp-pvtjosephheidt"
+    - role: "Press Representative"
+      name: "Cpl. Abner D. Klipstein"
+      person_id: "ibdbp-cplabnerdklipstein"
   orchestra:
     - instrument: "assistant to sgt. harry horner"
       performer: "John Blankenchip"
@@ -2618,6 +3178,14 @@ people:
     - instrument: "Technical Assistant to Sgt. Harry Horner"
       performer: "Robert Rowe Paddock"
       person_id: "89534"
+      chair: null
+    - instrument: "Technical assistant to Sgt. Harry Horner"
+      performer: "Pfc. Robert Rowe Paddock"
+      person_id: "ibdbp-pfcrobertrowepaddock"
+      chair: null
+    - instrument: "Assistant to Sgt. Harry Horner"
+      performer: "Pfc. John Blankenchip"
+      person_id: "ibdbp-pfcjohnblankenchip"
       chair: null
   replacements: []
   guest_appearances: []
@@ -2704,20 +3272,28 @@ No pre-Broadway engagement recorded.
 | A. L. Simpson | Gilbert Frye |
 | A. L. Simpson | Sgt. Gilbert Frye |
 | Adams | Karl Malden |
+| Adams | Pvt. Karl Malden |
 | Al Black | SSgt Danny Scholl |
 | Al Black; Choral Group | Danny Scholl |
 | Allan Ross | Mark Daniels |
 | Allan Ross | Marc Daniels |
+| Allan Ross | Cpl. Mark Daniels |
 | Barker | George Petrie |
+| Barker | Pvt. George Petrie |
 | Bob Chapman | Stuart Langley |
+| Bob Chapman | Pvt. Stuart Langley |
 | Bob Chapman; Choral Group | Stuart Langley |
 | Bobby Grills | Barry Nelson |
+| Bobby Grills | Pvt. Barry Nelson |
 | Captain Elkton | Grant Richards |
+| Captain Elkton | Pvt. Grant Richards |
 | Captain McIntyre | Gary Merrill |
 | Captain McIntyre | Gary Merrill |
+| Captain McIntyre | Cpl. Gary Merrill |
 | Captain Payne | Edward Ashley |
 | Captain Payne | Cpl. Edward Ashley |
 | Captain Speer | Henry Rowland |
+| Captain Speer | Pvt. Henry Rowland |
 | Chaplain | Cpl. Fred Cotton |
 | Charles Jordan | Raye Bidwell |
 | Charles Jordan | Capt. Raye Bidwell |
@@ -2788,24 +3364,32 @@ No pre-Broadway engagement recorded.
 | Choral Group; Ensemble | Sgt. Salvatore Randazzo |
 | Choral Group; Ensemble | Sgt. Wilbur Sheibels |
 | Colonel Blakely | Donald Beddoe |
+| Colonel Blakely | 2nd Lt. Donald Beddoe |
 | Colonel Blakely | Don Beddoe |
 | Colonel Gibney | Philip Bourneuf |
+| Colonel Gibney | Pvt. Philip Bourneuf |
 | Colonel Ross | Damian O'Flynn |
+| Colonel Ross | Pvt. Damian O'Flynn |
 | Corporal Regan | John Tyers |
+| Corporal Regan | Pvt. John Tyers |
 | Corporal Regan; Choral Group | John Tyers |
 | Danny (Pinky) Scariano | Don Taylor |
+| Danny (Pinky) Scariano | Pvt. Don Taylor |
 | Dave Anderson | Rune Hultman |
 | Dave Anderson | Sgt. Rune Hultman |
 | David Michaelson | Tom Dillon |
 | David Michaelson | Thomas Dillon |
+| David Michaelson | Pfc. Thomas Dillon |
 | Dick Talbert | David Calvin |
 | Dick Talbert | Sgt. David Calvin |
 | Doctor Baker | Lee J Cobb |
+| Doctor Baker | Pvt. Lee J. Cobb |
 | Dorothy Ross | Phyllis Avery |
 | Ed Ried | Pvt. Kent  Morrison |
 | Ed Slater | Frank Kane |
 | Ed Slater | Sgt. Frank Kane |
 | Eddie Borden | Kenneth Forbes |
+| Eddie Borden | Pfc. Kenneth Forbes |
 | Ensemble | T5 Jay Hyde |
 | Ensemble | Thomas Grace |
 | Ensemble | David Sureck |
@@ -2908,6 +3492,30 @@ No pre-Broadway engagement recorded.
 | Ensemble | Thomas Grace |
 | Ensemble | Wilbur Sheibels |
 | Ensemble | Shirley Chambers |
+| Ensemble | 2nd Lt. Frank Egan |
+| Ensemble | Cpl. Earl Redding |
+| Ensemble | Cpl. James Larmore |
+| Ensemble | Cpl. Milton Douglas |
+| Ensemble | Mrs. Alan Baxter |
+| Ensemble | Mrs. George Reeves |
+| Ensemble | Pfc. Arthur Ross |
+| Ensemble | Pfc. Kenneth Black |
+| Ensemble | Pfc. Kenneth Utt |
+| Ensemble | Pfc. Pitt Herbert |
+| Ensemble | Pfc. Robert Rose |
+| Ensemble | Pfc. Thomas Charlesworth |
+| Ensemble | Pvt. Alfred Cocozza |
+| Ensemble | Pvt. Alfred Kunz |
+| Ensemble | Pvt. Claude Stroud |
+| Ensemble | Pvt. Jack Williams |
+| Ensemble | Pvt. James Keogan |
+| Ensemble | Pvt. James Rafferty |
+| Ensemble | Pvt. John Ford |
+| Ensemble | Pvt. John Forsythe |
+| Ensemble | Pvt. Ramon Blackburn |
+| Ensemble | Pvt. Robert Nash |
+| Ensemble | Pvt. Royce Blackburn |
+| Ensemble | Sgt. Thomas Grace |
 | Ensemble | 1st Lt. Carroll C. Riddle |
 | Ensemble | Cpl. David Sureck |
 | Ensemble | Cpl. Frederick Sullivan |
@@ -2965,82 +3573,114 @@ No pre-Broadway engagement recorded.
 | Ensemble | Sgt. Howard Cranford |
 | Ensemble | Sgt. Jerome Zimmerman |
 | Frankie Davis | Dick Hogan |
+| Frankie Davis | Pvt. Dick Hogan |
 | Fred Cassidy | Bert Hicks |
 | Fred Cassidy | Pvt. Bert Hicks |
 | Fred Kelly | Ray Mcdonald |
 | Fred Kelly | Ray McDonald |
+| Fred Kelly | Pfc. Ray McDonald |
 | George Morse | Ray Merrill |
 | George Morse | Pvt. Ray Merrill |
 | Gilbert Paxton | Pvt. John R. Kearney |
 | Gleason | Martin Ritt |
+| Gleason | Pfc. Martin Ritt |
 | Glenn Barrows | Archie Robbins |
 | Glenn Barrows | Archie Robbins |
+| Glenn Barrows | Pvt. Archie Robbins |
 | Gordon Cantrell | Ira Cirker |
 | Gordon Cantrell | Ira Cirker |
+| Gordon Cantrell | Cpl. Ira Cirker |
+| Gordon Williams | Pvt. Hayes Gordon |
 | Gordon Williams; Choral Group; Ensemble | Hayes Gordon |
 | Harry Preston | Jack Slate |
+| Harry Preston | Pvt. Jack Slate |
 | Helen | Elisabeth Fraser |
 | Henry Larsen | John Elliott |
 | Henry Larsen | Pvt. John Elliott |
 | Irving Miller | Edmond O'Brien |
+| Irving Miller | Pfc. Edmond O'Brien |
 | Jack Browning | Barry Mitchell |
 | Jack Browning | Pvt. Barry Mitchell |
 | Jane | Jean McCoy |
 | Jerry Ellison | Walter Reed |
+| Jerry Ellison | Pvt. Walter Reed |
 | Jim Gardner | Robert Willey |
+| Jim Gardner | Sgt. Robert Willey |
 | Lee | Victor Young |
 | Lee | Sgt. Victor Young |
 | Leo Nadler | Don Hanmer |
+| Leo Nadler | Pfc. Donald Hanmer |
 | Lt. Johnson | William Neil |
+| Lt. Johnson | 1st Lt. William Neil |
 | Lt. Jules Hudson | Whitner Bissell |
 | Lt. Jules Hudson | Whitner Bissell |
+| Lt. Jules Hudson | Pvt. Whitner Bissell |
 | Lt. McCarthy | Paul Kaye |
 | Lt. McCarthy | Pvt. Paul Kaye |
 | Lt. Rayburn | 1st Lt. George Hoffmann |
 | Lt. Reynolds | Gilbert Herman |
 | Lt. Sperry | Ray Middleton |
+| Lt. Sperry | Sgt. Ray Middleton |
 | Lt. Stevens | Michael Harvey |
+| Lt. Stevens | Pvt. Michael Harvey |
 | Lt. Thompson | George Reeves |
+| Lt. Thompson | Sgt. George Reeves |
 | Mack Hall | Edward Mcmahon |
 | Mack Hall | Pfc. Edward McMahon |
 | Major Burke | William Marshall |
+| Major Burke | Pvt. William Marshall |
 | Major Halper | Alan Baxter |
+| Major Halper | Pvt. Alan Baxter |
+| Mark Walton | Cpl. Don Richards |
 | Mark Walton; Choral Group | Donald Richards |
 | Miguel Lopez | SSgt Sascha Brastoff |
 | Milhauser | Alfred Ryder |
+| Milhauser | Pvt. Alfred Ryder |
 | Milton Benson | Michael Duane |
 | Milton Benson | Pvt. Michael Duane |
 | Miss Aldridge | Mary Cooper |
 | Mr. Gardner | Anthony Ross |
+| Mr. Gardner | Pfc. Anthony Ross |
 | Mr. Grills | Joseph Meyer |
+| Mr. Grills | Sgt. Joseph Meyer |
 | Mrs. Gardner | Laura Pierpont |
 | Mrs. Grills | Genevieve Frizzell |
 | Mrs. Ross | Virginia Hammond |
 | Nick Bush | Pvt. Cy  Perkins |
 | O'Brien | Peter Lind Hayes |
+| O'Brien | S/Sgt. Peter Lind Hayes |
 | Paul Conway | Jack Powell |
+| Paul Conway | Pvt. Jack Powell Jr. |
 | Peter Clark | Harry Lewis |
+| Peter Clark | Pvt. Harry Lewis |
 | Radio Announcer | John Ademy |
 | Radio Announcer; Choral Group | Sgt. John Ademy |
 | Ronny Meade | Kevin Mccarthy |
+| Ronny Meade | Sgt. Kevin McCarthy |
 | Russ Coleman | Zeke Manners |
+| Russ Coleman | Sgt. Zeke Manners |
 | Russell Chandler; Ensemble | Cpl. Russell  W. Drewes |
 | Ruth | Olive Deering |
 | Sally | Mary Lenhardt |
 | Sam Preston | Henry Slate |
+| Sam Preston | Pvt. Henry Slate |
 | Sergeant Casey | Elliot Sullivan |
+| Sergeant Casey | Pvt. Elliot Sullivan |
 | Sergeant Everett | Edward Reardon |
 | Sergeant Everett | Sgt. Edward Reardon |
 | Sid Green | Cpl. Jerry Hilliard Adler |
 | Sid Marshall | David Durston |
+| Sid Marshall | Sgt. David Durston |
 | Sid Marshall; Choral Group | David Durston |
 | The Mayor | Sidney Bassler |
 | The Mayor | Capt. Sidney Bassler |
 | The Minister | Richard Beach |
 | The Minister | Richard Beach |
+| The Minister | Pvt. Richard Beach |
 | Tommy Gregg | William Nash |
 | Tommy Gregg | Pvt. William Nash |
 | Whitey | Red Buttons |
+| Whitey | Pvt. Red Buttons |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -3061,10 +3701,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Musical Director | Norman Leyden |
-| Choral Director | Leonard De Paur |
+| Choral Director | 2nd Lt. Leonard de Paur, Leonard De Paur |
 | Composer | Carmen Dragon, Franz Gruber, Joseph Mohr, Robert Crawford |
-| Conductor | David Rose |
+| Conductor | David Rose, Sgt. David Rose |
 | Incidental Music | David Rose |
+| Incidental music by | Sgt. David Rose |
 | assistant musical director | MSgt Norman Leyden |
 | choral director | Leonard De Paur |
 | conductor | David Rose |
@@ -3078,7 +3719,7 @@ No guest appearances recorded.
 | --- | --- |
 | Director | Moss Hart |
 | Executive Director of the Army Air Forces Show | Lt. Col. Dudley S. Dean |
-| Publicity Director | Bill Doll |
+| Publicity Director | Bill Doll, Sgt. Bill Doll |
 | director | Moss Hart |
 | publicity director | Bill Doll |
 
@@ -3086,10 +3727,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Ralph Alswang |
+| Assistant Lighting Design | Ralph Alswang, SSgt Ralph Alswang |
 | Costume Design | Sgt. Howard Shoup |
+| Costume Designer | Sgt. Howard Shoup |
 | Lighting Design | Abe Feder |
+| Lighting Designer | Sgt. Abe Feder |
 | Scenic Design | Harry Horner |
+| Scenic Designer | Sgt. Harry Horner |
 | assistant lighting designer | SSgt Ralph Alswang |
 | costume designer | Howard Shoup |
 | lighting designer | Abe Feder |
@@ -3106,15 +3750,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| 1st Assistant Stage Manager | Charles Atkin |
+| 1st Assistant Stage Manager | Charles Atkin, Sgt. Charles Atkin |
 | 1st assistant stage manager | Charles Atkin |
 | Assistant Company Manager | Paul Vroom |
-| Assistant Stage Manager | Emery Battis, Gant Gaither, Herman Kantor, Pvt. Alfred Ashley, Pvt. Alfred Moscowitz, Pvt. Martin Mellon, Pvt. Russell Hinchliffe, Sgt. Irving Pincus |
+| Assistant Stage Manager | Cpl. Emery Battis, Emery Battis, Gant Gaither, Herman Kantor, Pfc. Grant Gaither, Pvt. Alfred Ashley, Pvt. Alfred Moscowitz, Pvt. Herman Kantor, Pvt. Martin Mellon, Pvt. Russell Hinchliffe, Sgt. Irving Pincus |
 | Company Manager | Sgt. Sidney Goldman |
-| General Press Representative | Joseph Heidt |
-| Press Representative | Abner D Klipstein |
-| Production Manager | 1st. Lt. Benjamin Landis, Irving Paul Lazar |
-| Stage Manager | Jerome Whyte |
+| General Press Representative | Joseph Heidt, Pvt. Joseph Heidt |
+| Press Representative | Abner D Klipstein, Cpl. Abner D. Klipstein |
+| Production Manager | 1st Lt. Irving P. Lazar, 1st. Lt. Benjamin Landis, Irving Paul Lazar |
+| Stage Manager | Jerome Whyte, Pvt. Jerome Whyte |
 | assistant company manager | Paul Vroom |
 | assistant stage manager | Irving Pincus |
 | company manager | Sidney Goldman |
@@ -3127,7 +3771,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Sgt. Harry Horner | Pfc. John Blankenchip |
 | Technical Assistant to Sgt. Harry Horner | Robert Rowe Paddock |
+| Technical assistant to Sgt. Harry Horner | Pfc. Robert Rowe Paddock |
 | assistant to sgt. harry horner | John Blankenchip |
 
 ## Other Credits
@@ -3171,3 +3817,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/winged-victory-1360): opening-night credits, orchestra and understudies.

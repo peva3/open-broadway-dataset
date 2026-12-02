@@ -123,6 +123,9 @@ people:
     - role: "Press Representative"
       name: "Harvey B Sabinson"
       person_id: "44551"
+    - role: "General Press Representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -298,7 +301,7 @@ No design credits recorded.
 | --- | --- |
 | Business Manager | Edward Choate |
 | Company Manager | Helen Richards |
-| General Press Representative | Karl N Bernstein |
+| General Press Representative | Karl Bernstein, Karl N Bernstein |
 | Press Representative | Harvey B Sabinson |
 | Stage Manager | Robert Gist |
 | business manager | Edward Choate |
@@ -368,5 +371,6 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/don-juan-in-hell-2058): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

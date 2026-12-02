@@ -156,7 +156,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Maxine Faulk"
+      performer: "Madeleine Sherwood"
+      person_id: "71277"
+      covers: null
+      start: null
+      end: null
+    - character: "The Reverend T. Lawrence Shannon"
+      performer: "Jon Cypher"
+      person_id: "59020"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Judith Fellowes, Charlotte Goodall"
+      performer: "Adrienne Hazzard"
+      person_id: "1223"
+      covers: null
+      start: null
+      end: null
+    - character: "Hannah Jelkes"
+      performer: "Patricia Roe"
+      person_id: "87104"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -198,6 +222,18 @@ people:
       person_id: "85110"
     - department: "design"
       role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Jean Rosenthal"
       person_id: "53730"
   producers:
@@ -363,10 +399,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -445,7 +479,12 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Hannah Jelkes | Patricia Roe | Understudy/Swing |
+| Maxine Faulk | Madeleine Sherwood | Understudy/Swing |
+| Miss Judith Fellowes, Charlotte Goodall | Adrienne Hazzard | Understudy/Swing |
+| The Reverend T. Lawrence Shannon | Jon Cypher | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -477,8 +516,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Noel Taylor |
+| Costume Designer | Noel Taylor |
 | Lighting Design | Jean Rosenthal |
+| Lighting Designer | Jean Rosenthal |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | costume designer | Noel Taylor |
 | lighting designer | Jean Rosenthal |
 | scenic designer | Oliver Smith |
@@ -546,18 +588,18 @@ A defrocked clergyman encounters inside disturbances amid outside disturbances a
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Night of the Iguana](https://en.wikipedia.org/wiki/The_Night_of_the_Iguana) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/the-night-of-the-iguana-royale-theatre-vault-0000010235): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-night-of-the-iguana-2911): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

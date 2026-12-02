@@ -105,12 +105,20 @@ people:
       role: "Writer"
       name: "Agnes Morgan"
       person_id: "1355"
+    - department: "writing"
+      role: "Writer"
+      name: "Cutler Hatch"
+      person_id: "20154"
     - department: "direction"
       role: "director (staging)"
       name: "Agnes Morgan"
       person_id: "1355"
     - department: "direction"
       role: "Staging"
+      name: "Agnes Morgan"
+      person_id: "1355"
+    - department: "direction"
+      role: "Director"
       name: "Agnes Morgan"
       person_id: "1355"
   producers:
@@ -249,6 +257,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Agnes Morgan |
 | Staging | Agnes Morgan |
 | director (staging) | Agnes Morgan |
 
@@ -310,3 +319,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [If Love Were All](https://en.wikipedia.org/wiki/If_Love_Were_All) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/if-love-were-all-10413): opening-night credits, orchestra and understudies.

@@ -192,6 +192,18 @@ people:
       role: "Costume Design"
       name: "Ruth Morley"
       person_id: "97332"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Eldon Elder"
+      person_id: "28962"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ruth Morley"
+      person_id: "97332"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Eldon Elder"
+      person_id: "28962"
   producers:
     - role: "producer"
       name: "Thomas Noyes"
@@ -356,7 +368,10 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ruth Morley |
+| Costume Designer | Ruth Morley |
+| Lighting Designer | Eldon Elder |
 | Scenic Design | Eldon Elder |
+| Scenic Designer | Eldon Elder |
 | costume designer | Ruth Morley |
 | scenic designer | Eldon Elder |
 
@@ -420,3 +435,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Take a Giant Step](https://en.wikipedia.org/wiki/Take_a_Giant_Step) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/take-a-giant-step-2370): opening-night credits, orchestra and understudies.

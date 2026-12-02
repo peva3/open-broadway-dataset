@@ -90,6 +90,14 @@ people:
       role: "Costume Design"
       name: "David Ffolkes"
       person_id: "21728"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "HA Condell"
+      person_id: "42755"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David Ffolkes"
+      person_id: "21728"
   producers:
     - role: "producer"
       name: "Harald Bromley"
@@ -103,6 +111,9 @@ people:
     - role: "Producer"
       name: "George W Brandt"
       person_id: "39535"
+    - role: "Producer"
+      name: "George Brandt"
+      person_id: "38414"
   crew:
     - role: "stage manager"
       name: "James Hagerman"
@@ -241,7 +252,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | David Ffolkes |
+| Costume Designer | David Ffolkes |
 | Scenic Design | HA Condell |
+| Scenic Designer | HA Condell |
 | costume designer | David Ffolkes |
 | scenic designer | HA Condell |
 
@@ -249,7 +262,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | George W Brandt, Harald Bromley |
+| Producer | George Brandt, George W Brandt, Harald Bromley |
 | producer | Harald Bromley |
 | producer (in association with) | Richard Doscher |
 
@@ -316,4 +329,5 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Springtime for Henry](https://en.wikipedia.org/wiki/Springtime_for_Henry) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/springtime-for-henry-1931): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

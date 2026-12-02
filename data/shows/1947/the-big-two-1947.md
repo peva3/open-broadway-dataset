@@ -210,6 +210,18 @@ people:
       role: "Costume Design"
       name: "Bianca Stroock"
       person_id: "10996"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bianca Stroock"
+      person_id: "10996"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer (by arrangement with)"
       name: "David Bramson"
@@ -359,8 +371,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Bianca Stroock |
+| Costume Designer | Bianca Stroock |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | Bianca Stroock |
 | lighting designer | Jo Mielziner |
 
@@ -419,3 +434,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-big-two-1505): opening-night credits, orchestra and understudies.

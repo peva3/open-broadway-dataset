@@ -191,6 +191,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Inspector Bucket"
+      performer: "Herbert Druce"
+      person_id: "ibdbp-herbertdruce"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -213,6 +220,10 @@ people:
       person_id: "72274"
     - department: "direction"
       role: "Staging"
+      name: "Margaret Anglin"
+      person_id: "72274"
+    - department: "direction"
+      role: "Director"
       name: "Margaret Anglin"
       person_id: "72274"
   producers:
@@ -321,6 +332,7 @@ No pre-Broadway engagement recorded.
 | Hortense | Margaret Anglin |
 | Hortense; Lady Dedlock | Margaret Anglin |
 | Inspector Bucket | Hubert Druce |
+| Inspector Bucket | Herbert Druce |
 | Jahn Jarndyce | Thomas Holding |
 | James | William Evill |
 | Jo | Charles Cromer |
@@ -357,6 +369,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Margaret Anglin |
 | Staging | Margaret Anglin |
 | director (staging) | Margaret Anglin |
 
@@ -416,3 +429,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/lady-dedlock-10817): opening-night credits, orchestra and understudies.

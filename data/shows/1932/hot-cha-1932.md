@@ -743,6 +743,18 @@ people:
       role: "Orchestration"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "music"
+      role: "Composer"
+      name: "Ray Henderson"
+      person_id: "91535"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lew Brown"
+      person_id: "66922"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
     - department: "writing"
       role: "bookwriter"
       name: "HS Kraft"
@@ -751,6 +763,22 @@ people:
       role: "Source Material"
       name: "HS Kraft"
       person_id: "42821"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Mark Hellinger"
+      person_id: "74661"
+    - department: "writing"
+      role: "Book Writer"
+      name: "HS Kraft"
+      person_id: "42821"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Ray Henderson"
+      person_id: "91535"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Lew Brown"
+      person_id: "66922"
     - department: "direction"
       role: "choreographer"
       name: "Bobby Connolly"
@@ -779,6 +807,14 @@ people:
       role: "Technical Director"
       name: "TB MacDonald"
       person_id: "102868"
+    - department: "direction"
+      role: "Director"
+      name: "Edgar McGregor"
+      person_id: "26932"
+    - department: "direction"
+      role: "Director"
+      name: "Edward Clarke Lilley"
+      person_id: "27770"
     - department: "design"
       role: "costume designer"
       name: "Charles LeMaire"
@@ -793,6 +829,14 @@ people:
       person_id: "60074"
     - department: "design"
       role: "Costume Design"
+      name: "Charles LeMaire"
+      person_id: "16631"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Joseph Urban"
+      person_id: "60074"
+    - department: "design"
+      role: "Costume Designer"
       name: "Charles LeMaire"
       person_id: "16631"
   producers:
@@ -1006,8 +1050,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Ray Henderson |
+| Lyricist | Lew Brown |
 | Musical Director | Al Goodman |
 | Orchestration | Robert Russell Bennett |
+| Orchestrator | Robert Russell Bennett |
 | musical director | Al Goodman |
 | orchestrator | Robert Russell Bennett |
 
@@ -1016,6 +1063,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Bobby Connolly |
+| Director | Edgar McGregor, Edward Clarke Lilley |
 | Staging | Edgar MacGregor, Edward Clarke Lilley |
 | Technical Director | TB MacDonald |
 | choreographer | Bobby Connolly |
@@ -1027,7 +1075,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Charles LeMaire |
+| Costume Designer | Charles LeMaire |
 | Scenic Design | Joseph Urban |
+| Scenic Designer | Joseph Urban |
 | costume designer | Charles LeMaire |
 | scenic designer | Joseph Urban |
 
@@ -1087,3 +1137,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/hot-cha-11509): opening-night credits, orchestra and understudies.

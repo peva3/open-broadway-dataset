@@ -126,6 +126,10 @@ people:
       role: "Playwright"
       name: "Sophocles"
       person_id: "pbp-sophocles"
+    - department: "writing"
+      role: "Writer"
+      name: "Sophocles"
+      person_id: "pbp-sophocles"
     - department: "direction"
       role: "Director"
       name: "James Light"
@@ -146,6 +150,12 @@ people:
     - role: "Producer"
       name: "Joel Schenker"
       person_id: "56611"
+    - role: "Producer"
+      name: "Joel W Schenker"
+      person_id: "56628"
+    - role: "Producer"
+      name: "Henry G. Alsberg"
+      person_id: "ibdbp-henrygalsberg"
   crew:
     - role: "Company Manager"
       name: "M Eleanor Fitzgerald"
@@ -291,7 +301,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Harry G. Alsberg, James Light, Joel Schenker, Readers Theater Inc |
+| Producer | Harry G. Alsberg, Henry G. Alsberg, James Light, Joel Schenker, Joel W Schenker, Readers Theater Inc |
 | producer | Joel W Schenker |
 
 ## Stage Crew
@@ -351,3 +361,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Oedipus Rex](https://en.wikipedia.org/wiki/Oedipus_Rex) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/oedipus-rex-1753): opening-night credits, orchestra and understudies.

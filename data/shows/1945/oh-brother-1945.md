@@ -156,6 +156,10 @@ people:
       role: "Scenic Design"
       name: "Samuel Leve"
       person_id: "98375"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Samuel Leve"
+      person_id: "98375"
   producers:
     - role: "producer"
       name: "Peter Warren"
@@ -297,6 +301,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Samuel Leve |
+| Scenic Designer | Samuel Leve |
 | scenic designer | Samuel Leve |
 
 ## Producing and Management
@@ -351,3 +356,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/oh-brother-1713): opening-night credits, orchestra and understudies.

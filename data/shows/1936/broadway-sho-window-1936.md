@@ -366,12 +366,28 @@ people:
       role: "Orchestration"
       name: "Arthur Gutman"
       person_id: "7037"
+    - department: "music"
+      role: "Lyricist"
+      name: "Eugene Conrad"
+      person_id: "32331"
+    - department: "music"
+      role: "Composer"
+      name: "Gus Edwards"
+      person_id: "42180"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Arthur Gutman"
+      person_id: "7037"
     - department: "writing"
       role: "bookwriter"
       name: "Eugene Conrad"
       person_id: "32331"
     - department: "writing"
       role: "Sketches"
+      name: "Eugene Conrad"
+      person_id: "32331"
+    - department: "writing"
+      role: "Sketches by"
       name: "Eugene Conrad"
       person_id: "32331"
     - department: "direction"
@@ -390,6 +406,14 @@ people:
       role: "Choreography"
       name: "Bill Powers"
       person_id: "11244"
+    - department: "direction"
+      role: "Director"
+      name: "Gus Edwards"
+      person_id: "42180"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Bill Powers"
+      person_id: "11244"
     - department: "design"
       role: "scenic designer"
       name: "Clark Robinson"
@@ -404,6 +428,14 @@ people:
       person_id: "18727"
     - department: "design"
       role: "Costume Design"
+      name: "William Weaver"
+      person_id: "111687"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Clark Robinson"
+      person_id: "18727"
+    - department: "design"
+      role: "Costume Designer"
       name: "William Weaver"
       person_id: "111687"
   producers:
@@ -560,7 +592,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Gus Edwards |
+| Lyricist | Eugene Conrad |
 | Orchestration | Arthur Gutman |
+| Orchestrator | Arthur Gutman |
 | composer | Gus Edwards |
 | composer (additional music) | Richard Lewine |
 | orchestrator | Arthur Gutman |
@@ -569,7 +604,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Bill Powers |
 | Choreography | Bill Powers |
+| Director | Gus Edwards |
 | Staging | Gus Edwards |
 | choreographer | Bill Powers |
 | director (staging) | Gus Edwards |
@@ -579,7 +616,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | William Weaver |
+| Costume Designer | William Weaver |
 | Scenic Design | Clark Robinson |
+| Scenic Designer | Clark Robinson |
 | costume designer | William Weaver |
 | scenic designer | Clark Robinson |
 
@@ -639,3 +678,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/broadway-sho-window-12115): opening-night credits, orchestra and understudies.

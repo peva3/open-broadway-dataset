@@ -241,6 +241,10 @@ people:
       role: "composer"
       name: "Lorenzo Fuller"
       person_id: "68563"
+    - department: "music"
+      role: "Composer"
+      name: "Lorenzo Fuller"
+      person_id: "68563"
     - department: "writing"
       role: "playwright"
       name: "Halstead Welles"
@@ -277,6 +281,18 @@ people:
       role: "Costume Design"
       name: "Mildred Sutherland"
       person_id: "79897"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lawrence Goldwasser"
+      person_id: "65299"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Mildred Sutherland"
+      person_id: "79897"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Lawrence Goldwasser"
+      person_id: "65299"
   producers:
     - role: "producer"
       name: "Cheryl Crawford"
@@ -293,6 +309,9 @@ people:
     - role: "Producer"
       name: "T Edward Hambleton"
       person_id: "102772"
+    - role: "Producer"
+      name: "ANTA"
+      person_id: "ibdbp-anta"
   crew: []
   orchestra: []
   replacements: []
@@ -427,6 +446,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Lorenzo Fuller |
 | composer | Lorenzo Fuller |
 
 ## Direction and Choreography
@@ -441,8 +461,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Mildred Sutherland |
+| Costume Designer | Mildred Sutherland |
 | Lighting Design | Lawrence L Goldwasser |
+| Lighting Designer | Lawrence Goldwasser |
 | Scenic Design | Lawrence L Goldwasser |
+| Scenic Designer | Lawrence Goldwasser |
 | costume designer | Mildred Sutherland |
 | scenic designer | Lawrence Goldwasser |
 
@@ -450,7 +473,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Cheryl Crawford, T Edward Hambleton, The American National Theatre and Academy, The Experimental Theatre, Inc. |
+| Producer | ANTA, Cheryl Crawford, T Edward Hambleton, The American National Theatre and Academy, The Experimental Theatre, Inc. |
 | producer | Cheryl Crawford |
 
 ## Stage Crew
@@ -501,3 +524,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-temporary-island-1986): opening-night credits, orchestra and understudies.

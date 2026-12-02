@@ -545,6 +545,10 @@ people:
       role: "Lyricist"
       name: "Paul Kerby"
       person_id: "87749"
+    - department: "music"
+      role: "Composer"
+      name: "Johann Strauss"
+      person_id: "ibdbp-johannstrauss"
     - department: "writing"
       role: "Source Material"
       name: "Max Reinhardt"
@@ -589,6 +593,18 @@ people:
       role: "Lighting Design"
       name: "Jean Rosenthal"
       person_id: "53730"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ladislas Czettel"
+      person_id: "64494"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -630,6 +646,12 @@ people:
     - role: "Press Representative"
       name: "Thomas Barrows"
       person_id: "104351"
+    - role: "Stage Manager"
+      name: "Larry Bolton"
+      person_id: "64652"
+    - role: "Press Representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -814,6 +836,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Johann Strauss |
 | Conductor | EW Korngold |
 | Lyricist | Paul Kerby |
 | conductor | EW Korngold |
@@ -833,8 +856,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ladislas Czettel |
+| Costume Designer | Ladislas Czettel |
 | Lighting Design | Jean Rosenthal |
+| Lighting Designer | Jean Rosenthal |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | costume designer | Ladislas Czettel |
 | lighting designer | Jean Rosenthal |
 | scenic designer | Oliver Smith |
@@ -854,8 +880,8 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Stage Manager | Paul Feigay |
 | Company Manager | Alan Attwater |
-| Press Representative | Karl N Bernstein, Thomas Barrows |
-| Stage Manager | Lawrence Bolton |
+| Press Representative | Karl Bernstein, Karl N Bernstein, Thomas Barrows |
+| Stage Manager | Larry Bolton, Lawrence Bolton |
 | associate stage manager | Paul Feigay |
 | company manager | Alan Attwater |
 | press representative | Karl Bernstein |
@@ -906,3 +932,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/rosalinda-1235): opening-night credits, orchestra and understudies.

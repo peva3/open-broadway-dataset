@@ -200,6 +200,18 @@ people:
       role: "Lighting Design"
       name: "Pat Simmons"
       person_id: "86866"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Richard David"
+      person_id: "92642"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ross B Young"
+      person_id: "96381"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Pat Simmons"
+      person_id: "86866"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -216,6 +228,9 @@ people:
     - role: "Original Producer"
       name: "Meadow Brook Theater"
       person_id: "pbp-meadowbrooktheater"
+    - role: "Producer"
+      name: "ANTA"
+      person_id: "ibdbp-anta"
   crew:
     - role: "Stage Manager"
       name: "Leon Leake"
@@ -374,8 +389,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ross B Young |
+| Costume Designer | Ross B Young |
 | Lighting Design | Pat Simmons |
+| Lighting Designer | Pat Simmons |
 | Scenic Design | Richard David |
+| Scenic Designer | Richard David |
 | costume designer | Ross B Young |
 | lighting designer | Pat Simmons |
 | scenic designer | Richard David |
@@ -386,7 +404,7 @@ No music credits recorded.
 | --- | --- |
 | ANTA Executive Producer | Alfred De Liagre, Jr. |
 | Original Producer | Meadow Brook Theater |
-| Producer | The American National Theatre and Academy |
+| Producer | ANTA, The American National Theatre and Academy |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -444,3 +462,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Cherry Orchard](https://en.wikipedia.org/wiki/The_Cherry_Orchard) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-cherry-orchard-anta-playhouse-vault-0000005270): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-cherry-orchard-3079): opening-night credits, orchestra and understudies.

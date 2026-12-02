@@ -171,6 +171,10 @@ people:
       role: "Incidental Music"
       name: "John Addison"
       person_id: "56740"
+    - department: "music"
+      role: "Incidental music by"
+      name: "John Addison"
+      person_id: "56740"
     - department: "writing"
       role: "playwright"
       name: "John Osborne"
@@ -209,6 +213,18 @@ people:
       person_id: "18573"
     - department: "design"
       role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Alan Tagg"
+      person_id: "1944"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Clare Jeffrey"
+      person_id: "18573"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Tharon Musser"
       person_id: "103653"
   producers:
@@ -276,6 +292,15 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Production Stage Manager"
+      name: "Neil Hartley"
+      person_id: "84128"
+    - role: "General Press Representative"
+      name: "Harvey Sabinson"
+      person_id: "ibdbp-harveysabinson"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -451,6 +476,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | John Addison |
+| Incidental music by | John Addison |
 | Musical Director | Gershon Kingsley |
 | composer (incidental music) | John Addison |
 | musical director | Gershon Kingsley |
@@ -467,8 +493,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Clare Jeffrey |
+| Costume Designer | Clare Jeffrey |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | Alan Tagg |
+| Scenic Designer | Alan Tagg |
 | costume designer | Clare Jeffrey |
 | lighting designer | Tharon Musser |
 | scenic designer | Alan Tagg |
@@ -485,12 +514,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, Fred Golden, The Blaine Thompson Agency |
 | Company Manager | Vince McKnight |
 | General Manager | Jack Schlissel |
-| General Press Representative | Harvey B Sabinson |
+| General Press Representative | Harvey B Sabinson, Harvey Sabinson |
 | Press Representative | Lewis Harmon, Sol Jacobson |
-| Production Stage Manager | Neil C Hartley |
+| Production Stage Manager | Neil C Hartley, Neil Hartley |
 | Stage Manager | Ben Janney, Don Wilson, Roland Bull |
 | advertising | Fred Golden |
 | company manager | Vince McKnight |
@@ -552,4 +581,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Entertainer (play)](https://en.wikipedia.org/wiki/The_Entertainer_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-entertainer-2674): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

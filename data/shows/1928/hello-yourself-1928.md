@@ -555,6 +555,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Wallace Royce"
+      person_id: "ibdbp-wallaceroyce"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -575,8 +582,20 @@ people:
       role: "Musical Director"
       name: "Paul Martin"
       person_id: "87816"
+    - department: "music"
+      role: "Lyricist"
+      name: "Leo Robin"
+      person_id: "66134"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Myers"
+      person_id: "92998"
     - department: "writing"
       role: "bookwriter"
+      name: "Walter De Leon"
+      person_id: "109008"
+    - department: "writing"
+      role: "Book Writer"
       name: "Walter De Leon"
       person_id: "109008"
     - department: "direction"
@@ -595,6 +614,10 @@ people:
       role: "Choreographer"
       name: "Dave Gould"
       person_id: "21406"
+    - department: "direction"
+      role: "Director"
+      name: "Clarke Silvernail"
+      person_id: "18740"
     - department: "design"
       role: "costume designer"
       name: "Jack L Lipshutz"
@@ -613,6 +636,18 @@ people:
       person_id: "16631"
     - department: "design"
       role: "Costume Design"
+      name: "Jack L Lipshutz"
+      person_id: "50396"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "P Dodd Ackerman"
+      person_id: "86450"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Charles LeMaire"
+      person_id: "16631"
+    - department: "design"
+      role: "Costume Designer"
       name: "Jack L Lipshutz"
       person_id: "50396"
   producers:
@@ -772,6 +807,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Patsy O'Day |
 | Ensemble | Paul Mertz |
 | Ensemble | Ruth Collins |
+| Ensemble | Wallace Royce |
 | Ensemble | Fred C. Buck, Jr. |
 | Fred | Fred Waring |
 | Isabel Manning | Peggy Hoover |
@@ -802,6 +838,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Richard Myers |
+| Lyricist | Leo Robin |
 | Musical Director | Paul Martin |
 | lyricist | Leo Robin |
 | music arranger | Paul Mertz |
@@ -812,6 +850,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Dave Gould |
+| Director | Clarke Silvernail |
 | Staging | Clarke Silvernail |
 | choreographer | Dave Gould |
 | director (staging) | Clarke Silvernail |
@@ -821,7 +860,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Charles LeMaire, Jack L Lipshutz |
+| Costume Designer | Charles LeMaire, Jack L Lipshutz |
 | Scenic Design | P Dodd Ackerman |
+| Scenic Designer | P Dodd Ackerman |
 | costume designer | Jack L Lipshutz |
 | scenic designer | P Dodd Ackerman |
 
@@ -884,3 +925,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/hello-yourself-10761): opening-night credits, orchestra and understudies.

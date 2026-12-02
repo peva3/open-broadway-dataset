@@ -173,6 +173,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Joel Harford"
+      performer: "John O'Leary"
+      person_id: "58258"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -216,6 +222,18 @@ people:
       role: "Lighting Design"
       name: "John Harvey"
       person_id: "57667"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Harvey"
+      person_id: "57667"
   producers:
     - role: "producer"
       name: "Elliot Martin"
@@ -254,6 +272,9 @@ people:
     - role: "General Press Representative"
       name: "Nat N Dorfman"
       person_id: "83740"
+    - role: "General Press Representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -412,6 +433,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Benjamin Tenard | Vincent Dowling | Understudy/Swing |
 | Deborah; Sara | Jacqueline Brookes | Understudy/Swing |
 | Jamie Cregan; Joel Harford | William Goodwin | Understudy/Swing |
+| Joel Harford | John O'Leary | Understudy/Swing |
 | Mickey Maloy; Nicholas Gadsby | Alfred Hinckley | Understudy/Swing |
 | Simon Harford | Lawrence Linville | Understudy/Swing |
 
@@ -442,8 +464,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Lighting Design | John Harvey |
+| Lighting Designer | John Harvey |
 | Scenic Design | Ben Edwards |
+| Scenic Designer | Ben Edwards |
 | costume designer | Jane Greenwood |
 | lighting designer | John Harvey |
 | scenic designer | Ben Edwards |
@@ -461,7 +486,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | General Manager | Al Goldin |
-| General Press Representative | Irvin Dorfman, Nat N Dorfman |
+| General Press Representative | Irvin Dorfman, Nat Dorfman, Nat N Dorfman |
 | Production Stage Manager | William Weaver |
 | Stage Manager | Alfred Hinckley |
 | general manager | Al Goldin |
@@ -519,4 +544,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [More Stately Mansions](https://en.wikipedia.org/wiki/More_Stately_Mansions) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/more-stately-mansions-3373): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

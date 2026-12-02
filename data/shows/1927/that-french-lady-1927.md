@@ -110,6 +110,10 @@ people:
       role: "Staging"
       name: "Louis Mann"
       person_id: "69186"
+    - department: "direction"
+      role: "Director"
+      name: "Louis Mann"
+      person_id: "69186"
   producers:
     - role: "producer"
       name: "A L Jones"
@@ -245,6 +249,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Louis Mann |
 | Staging | Louis Mann |
 | director (staging) | Louis Mann |
 
@@ -307,3 +312,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [That French Lady](https://en.wikipedia.org/wiki/That_French_Lady) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/that-french-lady-ritz-theatre-vault-0000003046): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/that-french-lady-10257): opening-night credits, orchestra and understudies.

@@ -112,6 +112,18 @@ people:
       role: "Costume Design"
       name: "Bianca Stroock"
       person_id: "10996"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bianca Stroock"
+      person_id: "10996"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
   producers:
     - role: "producer"
       name: "Guild"
@@ -242,8 +254,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Bianca Stroock |
+| Costume Designer | Bianca Stroock |
 | Lighting Design | Donald Oenslager |
+| Lighting Designer | Donald Oenslager |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | costume designer | Bianca Stroock |
 | scenic designer | Donald Oenslager |
 
@@ -302,3 +317,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-fatal-weakness-1484): opening-night credits, orchestra and understudies.

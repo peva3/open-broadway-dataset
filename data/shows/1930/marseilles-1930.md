@@ -149,6 +149,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Escartefigue"
+      performer: "Herbert Druce"
+      person_id: "ibdbp-herbertdruce"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -171,6 +178,10 @@ people:
       person_id: "40491"
     - department: "direction"
       role: "Staging"
+      name: "Gilbert Miller"
+      person_id: "40491"
+    - department: "direction"
+      role: "Director"
       name: "Gilbert Miller"
       person_id: "40491"
   producers:
@@ -280,6 +291,7 @@ No pre-Broadway engagement recorded.
 | Cesar | Dudley Digges |
 | Engineer of Ferryboat | Theodore Fetter |
 | Escartefigue | Hubert Druce |
+| Escartefigue | Herbert Druce |
 | Fanny | Frances Torchiana |
 | Honorine | Alison Skipworth |
 | Marius | Alexander Kirkland |
@@ -311,6 +323,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gilbert Miller |
 | Staging | Gilbert Miller |
 | director (staging) | Gilbert Miller |
 
@@ -370,3 +383,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Marseilles (play)](https://en.wikipedia.org/wiki/Marseilles_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/marseilles-11264): opening-night credits, orchestra and understudies.

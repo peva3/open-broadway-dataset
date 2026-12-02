@@ -361,3 +361,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Synthetic Sin](https://en.wikipedia.org/wiki/Synthetic_Sin) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/synthetic-sin-10468): opening-night credits, orchestra and understudies.

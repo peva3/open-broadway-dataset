@@ -91,6 +91,10 @@ people:
       role: "Incidental Music"
       name: "Albert Hague"
       person_id: "2098"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Albert Hague"
+      person_id: "2098"
     - department: "writing"
       role: "playwright"
       name: "Robert Anderson"
@@ -105,6 +109,10 @@ people:
       person_id: "1926"
     - department: "direction"
       role: "Staging"
+      name: "Alan Schneider"
+      person_id: "1926"
+    - department: "direction"
+      role: "Director"
       name: "Alan Schneider"
       person_id: "1926"
     - department: "design"
@@ -127,6 +135,18 @@ people:
       role: "Lighting Design"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Anna Hill Johnstone"
+      person_id: "5570"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -262,12 +282,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Albert Hague |
+| Incidental music by | Albert Hague |
 | composer (incidental music) | Albert Hague |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Alan Schneider |
 | Staging | Alan Schneider |
 | director (staging) | Alan Schneider |
 
@@ -276,8 +298,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Anna Hill Johnstone |
+| Costume Designer | Anna Hill Johnstone |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | Anna Hill Johnstone |
 | scenic designer | Jo Mielziner |
 
@@ -338,3 +363,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [All Summer Long (play)](https://en.wikipedia.org/wiki/All_Summer_Long_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/all-summer-long-2459): opening-night credits, orchestra and understudies.

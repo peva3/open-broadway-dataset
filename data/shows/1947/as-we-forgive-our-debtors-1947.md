@@ -164,6 +164,18 @@ people:
       role: "Lighting Design"
       name: "Herbert Brodkin"
       person_id: "46539"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Carl Kent"
+      person_id: "14318"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Carl Kent"
+      person_id: "14318"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Herbert Brodkin"
+      person_id: "46539"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -307,8 +319,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Carl Kent |
+| Costume Designer | Carl Kent |
 | Lighting Design | Herbert Brodkin |
+| Lighting Designer | Herbert Brodkin |
 | Scenic Design | Carl Kent |
+| Scenic Designer | Carl Kent |
 | costume designer | Carl Kent |
 | lighting designer | Herbert Brodkin |
 
@@ -368,3 +383,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/as-we-forgive-our-debtors-1531): opening-night credits, orchestra and understudies.

@@ -71,12 +71,20 @@ people:
       role: "Staging"
       name: "Curtis Cooksey"
       person_id: "20129"
+    - department: "direction"
+      role: "Director"
+      name: "Curtis Cooksey"
+      person_id: "20129"
     - department: "design"
       role: "scenic designer"
       name: "O L Raineri"
       person_id: "85613"
     - department: "design"
       role: "Scenic Design"
+      name: "O L Raineri"
+      person_id: "85613"
+    - department: "design"
+      role: "Scenic Designer"
       name: "O L Raineri"
       person_id: "85613"
   producers:
@@ -201,6 +209,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Curtis Cooksey |
 | Staging | Curtis Cooksey |
 | director (staging) | Curtis Cooksey |
 
@@ -209,6 +218,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | O L Raineri |
+| Scenic Designer | O L Raineri |
 | scenic designer | O L Raineri |
 
 ## Producing and Management
@@ -263,3 +273,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-bough-breaks-12317): opening-night credits, orchestra and understudies.

@@ -148,6 +148,10 @@ people:
       role: "Staging"
       name: "Robert Milton"
       person_id: "94552"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Milton"
+      person_id: "94552"
     - department: "design"
       role: "scenic designer"
       name: "John Koenig"
@@ -158,6 +162,14 @@ people:
       person_id: "90520"
     - department: "design"
       role: "Lighting Design"
+      name: "Feder"
+      person_id: "pbp-feder"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Koenig"
+      person_id: "90520"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Feder"
       person_id: "pbp-feder"
   producers:
@@ -310,6 +322,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Milton |
 | Staging | Robert Milton |
 | director (staging) | Robert Milton |
 
@@ -318,7 +331,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Feder |
+| Lighting Designer | Feder |
 | Scenic Design | John Koenig |
+| Scenic Designer | John Koenig |
 | scenic designer | John Koenig |
 
 ## Producing and Management
@@ -378,3 +393,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/here-come-the-clowns-11222): opening-night credits, orchestra and understudies.

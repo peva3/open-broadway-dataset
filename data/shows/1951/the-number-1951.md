@@ -134,6 +134,10 @@ people:
       role: "Staging"
       name: "George Abbott"
       person_id: "38274"
+    - department: "direction"
+      role: "Director"
+      name: "George Abbott"
+      person_id: "38274"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -148,6 +152,14 @@ people:
       person_id: "90994"
     - department: "design"
       role: "Costume Design"
+      name: "Jocelyn"
+      person_id: "pbp-jocelyn"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Designer"
       name: "Jocelyn"
       person_id: "pbp-jocelyn"
   producers:
@@ -167,6 +179,9 @@ people:
     - role: "Stage Manager"
       name: "Robert E Griffith"
       person_id: "94023"
+    - role: "Stage Manager"
+      name: "Robert Griffith"
+      person_id: "94178"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -349,6 +364,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Abbott |
 | Staging | George Abbott |
 | director (staging) | George Abbott |
 
@@ -357,7 +373,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jocelyn |
+| Costume Designer | Jocelyn |
 | Scenic Design | Ralph Alswang |
+| Scenic Designer | Ralph Alswang |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Ralph Alswang |
 
@@ -372,7 +390,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Stage Manager | Robert E Griffith |
+| Stage Manager | Robert E Griffith, Robert Griffith |
 | stage manager | Robert Griffith |
 
 ## Orchestra
@@ -432,5 +450,6 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-number-1970): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

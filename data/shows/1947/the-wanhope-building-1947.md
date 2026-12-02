@@ -314,6 +314,14 @@ people:
       role: "Lighting Design"
       name: "Wolfgang Roth"
       person_id: "112085"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Wolfgang Roth"
+      person_id: "112085"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Wolfgang Roth"
+      person_id: "112085"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -324,6 +332,9 @@ people:
     - role: "Original Producer"
       name: "The Experimental Theatre, Inc."
       person_id: "pbp-theexperimentaltheatreinc"
+    - role: "Producer"
+      name: "Theatre Incorporated"
+      person_id: "pbp-theatreincorporated"
   crew: []
   orchestra: []
   replacements: []
@@ -494,7 +505,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Wolfgang Roth |
+| Lighting Designer | Wolfgang Roth |
 | Scenic Design | Wolfgang Roth |
+| Scenic Designer | Wolfgang Roth |
 | scenic designer | Wolfgang Roth |
 
 ## Producing and Management
@@ -502,6 +515,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Original Producer | The Experimental Theatre, Inc. |
+| Producer | Theatre Incorporated |
 | producer | Incorporated |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -557,4 +571,5 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-wanhope-building-1516): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -515,6 +515,10 @@ people:
       role: "Incidental Music"
       name: "Harry Brant"
       person_id: "43787"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Harry Brant"
+      person_id: "43787"
     - department: "writing"
       role: "playwright"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -543,6 +547,10 @@ people:
       role: "Choreographer"
       name: "Felicia Sorel"
       person_id: "33588"
+    - department: "direction"
+      role: "Director"
+      name: "James Light"
+      person_id: "51810"
     - department: "design"
       role: "lighting designer"
       name: "Ralph Alswang"
@@ -563,6 +571,18 @@ people:
       role: "Costume Design"
       name: "Rose Bogdanoff"
       person_id: "96060"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Rose Bogdanoff"
+      person_id: "96060"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
   producers:
     - role: "producer"
       name: "James Light"
@@ -754,6 +774,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Harry Brant |
+| Incidental music by | Harry Brant |
 | composer (incidental music) | Harry Brant |
 | composer/lyricist | Peter Link |
 
@@ -762,6 +783,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Felicia Sorel |
+| Director | James Light |
 | Staging | James Light |
 | choreographer | Felicia Sorel |
 
@@ -770,8 +792,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Rose Bogdanoff |
+| Costume Designer | Rose Bogdanoff |
 | Lighting Design | Ralph Alswang |
+| Lighting Designer | Ralph Alswang |
 | Scenic Design | Ralph Alswang |
+| Scenic Designer | Ralph Alswang |
 | costume designer | Rose Bogdanoff |
 | lighting designer | Ralph Alswang |
 
@@ -842,3 +867,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Lysistrata](https://en.wikipedia.org/wiki/Lysistrata) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/lysistrata-1468): opening-night credits, orchestra and understudies.

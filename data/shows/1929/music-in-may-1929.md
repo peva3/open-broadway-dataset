@@ -583,6 +583,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "El Thompson"
+      person_id: "pbp-elthompson"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -615,6 +622,18 @@ people:
       role: "Orchestration"
       name: "Emil Gerstenberger"
       person_id: "30584"
+    - department: "music"
+      role: "Composer"
+      name: "Emile Berte"
+      person_id: "30603"
+    - department: "music"
+      role: "Composer"
+      name: "Maury Rubens"
+      person_id: "77275"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Emil Gerstenberger"
+      person_id: "30584"
     - department: "writing"
       role: "bookwriter"
       name: "Fanny Todd Mitchell"
@@ -627,6 +646,10 @@ people:
       role: "Source Material"
       name: "Heinz Merley"
       person_id: "pbp-heinzmerley"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Fanny Todd Mitchell"
+      person_id: "33465"
     - department: "direction"
       role: "choreographer"
       name: "Chester Hale"
@@ -647,6 +670,10 @@ people:
       role: "Choreographer"
       name: "Chester Hale"
       person_id: "17544"
+    - department: "direction"
+      role: "Director"
+      name: "Lou Morton"
+      person_id: "68916"
     - department: "design"
       role: "costume designer"
       name: "Ernest Schrapps"
@@ -667,6 +694,18 @@ people:
       role: "Costume Design"
       name: "Ernest Schrapps"
       person_id: "31577"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ernest Schrapps"
+      person_id: "31577"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Orry Kelly"
+      person_id: "86174"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -677,6 +716,9 @@ people:
     - role: "Producer"
       name: "JJ Shubert"
       person_id: "49938"
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
   crew: []
   orchestra: []
   replacements: []
@@ -828,6 +870,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Robert Stevens |
 | Ensemble | Rolande Poucel |
 | Ensemble | Sally Ritz |
+| Ensemble | El Thompson |
 | Footman | Herman Hertel |
 | Hans | Joseph Toner |
 | Karl von Dorn | Greek Evans |
@@ -861,9 +904,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Emile Berte, Maury Rubens |
 | Lyricist | J Keirn Brennan |
 | Musical Director | Ivan Rudisill |
 | Orchestration | Emil Gerstenberger |
+| Orchestrator | Emil Gerstenberger |
 | composer | Emile Berte |
 | lyricist | J Keirn Brennan |
 | musical director | Ivan Rudisill |
@@ -874,7 +919,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Chester Hale |
-| Director | Lew Morton, Stanley Logan |
+| Director | Lew Morton, Lou Morton, Stanley Logan |
 | choreographer | Chester Hale |
 | director | Lou Morton |
 
@@ -883,7 +928,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ernest Schrapps, Orry Kelly |
+| Costume Designer | Ernest Schrapps, Orry Kelly |
 | Scenic Design | Watson Barratt |
+| Scenic Designer | Watson Barratt |
 | costume designer | Ernest Schrapps |
 | scenic designer | Watson Barratt |
 
@@ -891,7 +938,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | JJ Shubert, Lee Shubert |
+| Producer | JJ Shubert, Lee Shubert, Messrs. Shubert (Lee and J. J.) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -966,3 +1013,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/music-in-may-10877): opening-night credits, orchestra and understudies.

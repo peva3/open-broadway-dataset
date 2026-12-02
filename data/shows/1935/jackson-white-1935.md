@@ -120,6 +120,10 @@ people:
       role: "Staging"
       name: "David Arnold Balch"
       person_id: "21503"
+    - department: "direction"
+      role: "Director"
+      name: "David Balch"
+      person_id: "21517"
   producers:
     - role: "producer"
       name: "A Lawton McElhone"
@@ -246,6 +250,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | David Balch |
 | Staging | David Arnold Balch |
 | director (staging) | David Balch |
 
@@ -305,3 +310,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/jackson-white-9737): opening-night credits, orchestra and understudies.

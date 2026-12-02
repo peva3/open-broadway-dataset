@@ -174,12 +174,20 @@ people:
       role: "Staging"
       name: "AH Van Buren"
       person_id: "407"
+    - department: "direction"
+      role: "Director"
+      name: "AH Van Buren"
+      person_id: "407"
     - department: "design"
       role: "scenic designer"
       name: "Robert Edmond Jones"
       person_id: "94044"
     - department: "design"
       role: "Scenic Design"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Robert Edmond Jones"
       person_id: "94044"
   producers:
@@ -314,6 +322,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | AH Van Buren |
 | Staging | AH Van Buren |
 | director (staging) | AH Van Buren |
 
@@ -322,6 +331,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Robert Edmond Jones |
+| Scenic Designer | Robert Edmond Jones |
 | scenic designer | Robert Edmond Jones |
 
 ## Producing and Management
@@ -376,3 +386,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/nine-pine-street-9693): opening-night credits, orchestra and understudies.

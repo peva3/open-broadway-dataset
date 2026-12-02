@@ -163,6 +163,10 @@ people:
       role: "Scenic Design"
       name: "Boris Aronson"
       person_id: "12475"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Boris Aronson"
+      person_id: "12475"
   producers:
     - role: "producer"
       name: "Theatre"
@@ -170,6 +174,9 @@ people:
     - role: "Producer"
       name: "The Group Theatre Company"
       person_id: "pbp-thegrouptheatrecompany"
+    - role: "Producer"
+      name: "The Group Theatre"
+      person_id: "ibdbp-thegrouptheatre"
   crew:
     - role: "press representative"
       name: "Emmanuel Eisenberg"
@@ -343,13 +350,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Boris Aronson |
+| Scenic Designer | Boris Aronson |
 | scenic designer | Boris Aronson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | The Group Theatre Company |
+| Producer | The Group Theatre, The Group Theatre Company |
 | producer | Theatre |
 
 ## Stage Crew
@@ -411,3 +419,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-gentle-people-12404): opening-night credits, orchestra and understudies.

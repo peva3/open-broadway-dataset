@@ -138,6 +138,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Anne Rogers, Julia Wilson, Elizabeth Clochessy"
+      performer: "Ludie Claire"
+      person_id: "70072"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -161,12 +167,20 @@ people:
       role: "Staging"
       name: "Shepard Traube"
       person_id: "99749"
+    - department: "direction"
+      role: "Director"
+      name: "Shepard Traube"
+      person_id: "99749"
     - department: "design"
       role: "scenic designer"
       name: "Samuel Leve"
       person_id: "98375"
     - department: "design"
       role: "Scenic Design"
+      name: "Samuel Leve"
+      person_id: "98375"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Samuel Leve"
       person_id: "98375"
   producers:
@@ -289,6 +303,7 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Anne Rogers, Julia Wilson, Elizabeth Clochessy | Ludie Claire | Understudy/Swing |
 | Anne Rogers; Elizabeth Clochessy; Julia Wilson | Ludi Claire | Understudy/Swing |
 | Arthur Westlake | Fred Eisley | Understudy/Swing |
 | Bellman | Jim Stevenson | Understudy/Swing |
@@ -311,6 +326,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Shepard Traube |
 | Staging | Shepard Traube |
 | director (staging) | Shepard Traube |
 
@@ -319,6 +335,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Samuel Leve |
+| Scenic Designer | Samuel Leve |
 | scenic designer | Samuel Leve |
 
 ## Producing and Management
@@ -374,3 +391,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/goodbye-again-2413): opening-night credits, orchestra and understudies.

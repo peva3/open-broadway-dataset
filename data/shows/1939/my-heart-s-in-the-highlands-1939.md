@@ -192,6 +192,10 @@ people:
       role: "composer"
       name: "Paul Bowles"
       person_id: "87470"
+    - department: "music"
+      role: "Composer"
+      name: "Paul Bowles"
+      person_id: "87470"
     - department: "writing"
       role: "playwright"
       name: "William Saroyan"
@@ -208,6 +212,10 @@ people:
       role: "Staging"
       name: "Robert Lewis"
       person_id: "94419"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Lewis"
+      person_id: "94419"
     - department: "design"
       role: "scenic designer"
       name: "Herbert Andrews"
@@ -218,6 +226,14 @@ people:
       person_id: "46516"
     - department: "design"
       role: "Costume Design"
+      name: "Herbert Andrews"
+      person_id: "46516"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Herbert Andrews"
+      person_id: "46516"
+    - department: "design"
+      role: "Costume Designer"
       name: "Herbert Andrews"
       person_id: "46516"
   producers:
@@ -354,12 +370,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Paul Bowles |
 | composer | Paul Bowles |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Lewis |
 | Staging | Robert Lewis |
 | director (staging) | Robert Lewis |
 
@@ -368,7 +386,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Herbert Andrews |
+| Costume Designer | Herbert Andrews |
 | Scenic Design | Herbert Andrews |
+| Scenic Designer | Herbert Andrews |
 | scenic designer | Herbert Andrews |
 
 ## Producing and Management
@@ -425,3 +445,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/my-hearts-in-the-highlands-12444): opening-night credits, orchestra and understudies.

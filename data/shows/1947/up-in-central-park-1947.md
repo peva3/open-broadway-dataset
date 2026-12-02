@@ -299,6 +299,14 @@ people:
       role: "Music Orchestrations"
       name: "Don Walker"
       person_id: "24133"
+    - department: "music"
+      role: "Composer"
+      name: "Sigmund Romberg"
+      person_id: "100216"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "writing"
       role: "bookwriter"
       name: "Herbert Fields"
@@ -331,6 +339,10 @@ people:
       role: "Choreographer"
       name: "Helen Tamaris"
       person_id: "45631"
+    - department: "direction"
+      role: "Director"
+      name: "Sammy Lambert"
+      person_id: "98280"
     - department: "design"
       role: "costume designer"
       name: "Ernest Schraps"
@@ -353,6 +365,22 @@ people:
       person_id: "41564"
     - department: "design"
       role: "Costume Design"
+      name: "Ernest Schraps"
+      person_id: "31578"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Grace Houston"
+      person_id: "41564"
+    - department: "design"
+      role: "Costume Designer"
       name: "Ernest Schraps"
       person_id: "31578"
   producers:
@@ -513,8 +541,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Sigmund Romberg |
 | Music Orchestrations | Don Walker |
 | Musical Director | William Parson |
+| Orchestrator | Don Walker |
 | lyricist | Dorothy Fields |
 | musical director | William Parson |
 | orchestrator | Don Walker |
@@ -524,7 +554,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Helen Tamaris |
-| Director | John Kennedy |
+| Director | John Kennedy, Sammy Lambert |
 | Staging | Sammy Lambert |
 | choreographer | Helen Tamaris |
 | director (staging) | Sammy Lambert |
@@ -534,8 +564,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ernest Schraps, Grace Houston |
+| Costume Designer | Ernest Schraps, Grace Houston |
 | Lighting Design | Howard Bay |
+| Lighting Designer | Howard Bay |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 | costume designer | Ernest Schraps |
 | lighting designer | Howard Bay |
 
@@ -594,3 +627,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Up in Central Park](https://en.wikipedia.org/wiki/Up_in_Central_Park) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/up-in-central-park-473592): opening-night credits, orchestra and understudies.

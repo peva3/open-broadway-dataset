@@ -180,6 +180,14 @@ people:
       role: "Lighting Design"
       name: "Robert Edmond Jones"
       person_id: "94044"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -348,7 +356,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Robert Edmond Jones |
+| Lighting Designer | Robert Edmond Jones |
 | Scenic Design | Robert Edmond Jones |
+| Scenic Designer | Robert Edmond Jones |
 | scenic designer | Robert Edmond Jones |
 
 ## Producing and Management
@@ -411,3 +421,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Philadelphia Story (play)](https://en.wikipedia.org/wiki/The_Philadelphia_Story_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-philadelphia-story-12441): opening-night credits, orchestra and understudies.

@@ -197,12 +197,20 @@ people:
       role: "Staging"
       name: "John Hayden"
       person_id: "57677"
+    - department: "direction"
+      role: "Director"
+      name: "John Hayden"
+      person_id: "57677"
     - department: "design"
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
     - department: "design"
       role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Watson Barratt"
       person_id: "109569"
   producers:
@@ -342,6 +350,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Hayden |
 | Staging | John Hayden |
 | director (staging) | John Hayden |
 
@@ -350,6 +359,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Watson Barratt |
+| Scenic Designer | Watson Barratt |
 | scenic designer | Watson Barratt |
 
 ## Producing and Management
@@ -404,3 +414,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/knock-on-wood-11572): opening-night credits, orchestra and understudies.

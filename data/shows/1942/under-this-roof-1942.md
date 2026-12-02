@@ -121,6 +121,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Cornelia Warren"
+      performer: "Barbara O'Neil"
+      person_id: "8345"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -151,6 +158,14 @@ people:
       person_id: "88952"
     - department: "design"
       role: "Costume Design"
+      name: "Ernest Shrapps"
+      person_id: "31583"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Perry Watkins"
+      person_id: "88952"
+    - department: "design"
+      role: "Costume Designer"
       name: "Ernest Shrapps"
       person_id: "31583"
   producers:
@@ -259,6 +274,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Abner Warren | George L Spaulding |
+| Cornelia Warren | Barbara O'Neil |
 | Cornelia Warren | Barbara O'Neill |
 | David Warren | John Draper |
 | Eileen O'Shaughnessy | Alexandra Brackett |
@@ -301,7 +317,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ernest Shrapps |
+| Costume Designer | Ernest Shrapps |
 | Scenic Design | Perry Watkins |
+| Scenic Designer | Perry Watkins |
 | costume designer | Ernest Shrapps |
 | scenic designer | Perry Watkins |
 
@@ -358,3 +376,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Under This Roof](https://en.wikipedia.org/wiki/Under_This_Roof) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/under-this-roof-1174): opening-night credits, orchestra and understudies.

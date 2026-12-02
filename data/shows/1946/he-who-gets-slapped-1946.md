@@ -328,6 +328,14 @@ people:
       role: "Costume Design"
       name: "Motley"
       person_id: "pbp-motley"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Motley"
+      person_id: "pbp-motley"
   producers:
     - role: "producer"
       name: "Guild"
@@ -348,6 +356,9 @@ people:
     - role: "Company Manager"
       name: "John Yorke"
       person_id: "58876"
+    - role: "Stage Manager"
+      name: "Jus Addiss"
+      person_id: "61551"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -509,7 +520,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Motley |
+| Costume Designer | Motley |
 | Scenic Design | Motley |
+| Scenic Designer | Motley |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
@@ -525,7 +538,7 @@ No music credits recorded.
 | --- | --- |
 | Assistant Stage Manager | June Webster, Stephen Alexander |
 | Company Manager | John Yorke |
-| Stage Manager | Pvt. Juss Addiss |
+| Stage Manager | Jus Addiss, Pvt. Juss Addiss |
 
 ## Orchestra
 
@@ -571,3 +584,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [He Who Gets Slapped](https://en.wikipedia.org/wiki/He_Who_Gets_Slapped) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/he-who-gets-slapped-1779): opening-night credits, orchestra and understudies.

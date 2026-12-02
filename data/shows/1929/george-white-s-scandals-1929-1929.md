@@ -586,6 +586,38 @@ people:
       role: "Orchestrations"
       name: "Maurice DePackh"
       person_id: "77127"
+    - department: "music"
+      role: "Composer"
+      name: "Cliff Friend"
+      person_id: "19032"
+    - department: "music"
+      role: "Composer"
+      name: "George White"
+      person_id: "39604"
+    - department: "music"
+      role: "Lyricist"
+      name: "Cliff Friend"
+      person_id: "19032"
+    - department: "music"
+      role: "Lyricist"
+      name: "George White"
+      person_id: "39604"
+    - department: "music"
+      role: "Lyricist"
+      name: "Irving Caesar"
+      person_id: "48728"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Maurice DePackh"
+      person_id: "77127"
+    - department: "writing"
+      role: "Book Writer"
+      name: "William K Wells"
+      person_id: "110976"
+    - department: "writing"
+      role: "Book Writer"
+      name: "George White"
+      person_id: "39604"
     - department: "direction"
       role: "choreographer"
       name: "Florence Wilson"
@@ -614,6 +646,14 @@ people:
       role: "Art Director"
       name: "Gustave Weidhaus"
       person_id: "42286"
+    - department: "direction"
+      role: "Director"
+      name: "George White"
+      person_id: "39604"
+    - department: "direction"
+      role: "Assistant Art Director"
+      name: "William Oden Waller"
+      person_id: "111263"
     - department: "design"
       role: "costume designer"
       name: "Max Weldy"
@@ -640,6 +680,34 @@ people:
       person_id: "16631"
     - department: "design"
       role: "Costume Design"
+      name: "Brooks Costume Company"
+      person_id: "13092"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Max Weldy"
+      person_id: "77436"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Erté"
+      person_id: "pbp-erte"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Schneider Anderson Company"
+      person_id: "98909"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Cora MacGeachy"
+      person_id: "19689"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Orry Kelly"
+      person_id: "86174"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Charles LeMaire"
+      person_id: "16631"
+    - department: "design"
+      role: "Costume Designer"
       name: "Brooks Costume Company"
       person_id: "13092"
   producers:
@@ -836,8 +904,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Cliff Friend, George White |
+| Lyricist | Cliff Friend, George White, Irving Caesar |
 | Musical Director | William Daly |
 | Orchestrations | Maurice DePackh |
+| Orchestrator | Maurice DePackh |
 | composer | George White |
 | musical director | William Daly |
 | orchestrator | Maurice DePackh |
@@ -847,7 +918,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Art Director | Gustave Weidhaus |
+| Assistant Art Director | William Oden Waller |
 | Choreographer | Florence Wilson, Merriel Abbott |
+| Director | George White |
 | Staging | George White |
 | art director | Gustave Weidhaus |
 | choreographer | Florence Wilson |
@@ -858,6 +931,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Brooks Costume Company, Charles LeMaire, Cora MacGeachy, Max Weldy, Orry Kelly, Schneider Anderson Company |
+| Costume Designer | Brooks Costume Company, Charles LeMaire, Cora MacGeachy, Erté, Max Weldy, Orry Kelly, Schneider Anderson Company |
 | costume designer | Max Weldy |
 
 ## Producing and Management
@@ -918,3 +992,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [George White's Scandals](https://en.wikipedia.org/wiki/George_White%27s_Scandals) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/george-whites-scandals-1929-10930): opening-night credits, orchestra and understudies.

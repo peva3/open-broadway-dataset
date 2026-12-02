@@ -126,6 +126,10 @@ people:
       role: "Scenic Design"
       name: "Donald F Jensen"
       person_id: "24236"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald F Jensen"
+      person_id: "24236"
   producers:
     - role: "producer"
       name: "Cornelius Productions"
@@ -281,6 +285,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Donald F Jensen |
+| Scenic Designer | Donald F Jensen |
 | scenic designer | Donald F Jensen |
 
 ## Producing and Management
@@ -341,3 +346,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-sunday-man-3199): opening-night credits, orchestra and understudies.

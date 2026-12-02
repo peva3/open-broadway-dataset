@@ -772,8 +772,36 @@ people:
       role: "Orchestration"
       name: "Hans Spialek"
       person_id: "43127"
+    - department: "music"
+      role: "Composer"
+      name: "Lewis E Gensler"
+      person_id: "67013"
+    - department: "music"
+      role: "Lyricist"
+      name: "Owen Murphy"
+      person_id: "86427"
+    - department: "music"
+      role: "Lyricist"
+      name: "Robert A Simon"
+      person_id: "93670"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
     - department: "writing"
       role: "bookwriter"
+      name: "Morrie Ryskind"
+      person_id: "81837"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Russel Crouse"
+      person_id: "96912"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "writing"
+      role: "Book Writer"
       name: "Morrie Ryskind"
       person_id: "81837"
     - department: "direction"
@@ -812,6 +840,10 @@ people:
       role: "Assistant Choreographer"
       name: "Boots McKenna"
       person_id: "12468"
+    - department: "direction"
+      role: "Director"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
     - department: "design"
       role: "scenic designer"
       name: "Henry Dreyfuss"
@@ -826,6 +858,14 @@ people:
       person_id: "46095"
     - department: "design"
       role: "Costume Design"
+      name: "Russell Patterson"
+      person_id: "96987"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Henry Dreyfuss"
+      person_id: "46095"
+    - department: "design"
+      role: "Costume Designer"
       name: "Russell Patterson"
       person_id: "96987"
   producers:
@@ -1045,8 +1085,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Lewis E Gensler |
+| Lyricist | Owen Murphy, Robert A Simon |
 | Musical Director | Gene Salzer |
 | Orchestration | Hans Spialek |
+| Orchestrator | Hans Spialek |
 | composer | Lewis E Gensler |
 | lyricist | Robert A Simon |
 | musical director | Gene Salzer |
@@ -1059,7 +1102,7 @@ No guest appearances recorded.
 | Assistant Choreographer | Boots McKenna |
 | Ballet Staging | Tillie Losch |
 | Choreographer | Dave Gould |
-| Director | Frank McCoy |
+| Director | Frank McCoy, Oscar Hammerstein II |
 | Staging | Oscar Hammerstein II |
 | assistant choreographer | Boots McKenna |
 | choreographer | Dave Gould |
@@ -1071,7 +1114,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Russell Patterson |
+| Costume Designer | Russell Patterson |
 | Scenic Design | Henry Dreyfuss |
+| Scenic Designer | Henry Dreyfuss |
 | costume designer | Russell Patterson |
 | scenic designer | Henry Dreyfuss |
 
@@ -1131,3 +1176,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-gangs-all-here-11324): opening-night credits, orchestra and understudies.

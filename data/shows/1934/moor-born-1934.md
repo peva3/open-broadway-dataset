@@ -141,12 +141,20 @@ people:
       role: "Staging"
       name: "Melvyn Douglas"
       person_id: "78186"
+    - department: "direction"
+      role: "Director"
+      name: "Melvyn Douglas"
+      person_id: "78186"
     - department: "design"
       role: "scenic designer"
       name: "Louis Kennel"
       person_id: "69152"
     - department: "design"
       role: "Scenic Design"
+      name: "Louis Kennel"
+      person_id: "69152"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Louis Kennel"
       person_id: "69152"
   producers:
@@ -281,6 +289,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Melvyn Douglas |
 | Staging | Melvyn Douglas |
 | director (staging) | Melvyn Douglas |
 
@@ -289,6 +298,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Louis Kennel |
+| Scenic Designer | Louis Kennel |
 | scenic designer | Louis Kennel |
 
 ## Producing and Management
@@ -343,3 +353,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/moor-born-11858): opening-night credits, orchestra and understudies.

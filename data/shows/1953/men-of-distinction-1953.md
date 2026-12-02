@@ -183,6 +183,10 @@ people:
       role: "Staging"
       name: "Martin Gabel"
       person_id: "75255"
+    - department: "direction"
+      role: "Director"
+      name: "Martin Gabel"
+      person_id: "75255"
     - department: "design"
       role: "costume designer"
       name: "David Ffolkes"
@@ -193,6 +197,14 @@ people:
       person_id: "21728"
     - department: "design"
       role: "Costume Design"
+      name: "David Ffolkes"
+      person_id: "21728"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Ffolkes"
+      person_id: "21728"
+    - department: "design"
+      role: "Costume Designer"
       name: "David Ffolkes"
       person_id: "21728"
   producers:
@@ -233,6 +245,9 @@ people:
     - role: "Press Representative"
       name: "Ben Kornzweig"
       person_id: "9235"
+    - role: "Production Stage Manager"
+      name: "Peter Zeisler"
+      person_id: "89495"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -359,6 +374,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Martin Gabel |
 | Staging | Martin Gabel |
 | director (staging) | Martin Gabel |
 
@@ -367,7 +383,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | David Ffolkes |
+| Costume Designer | David Ffolkes |
 | Scenic Design | David Ffolkes |
+| Scenic Designer | David Ffolkes |
 | costume designer | David Ffolkes |
 
 ## Producing and Management
@@ -382,6 +400,7 @@ No music credits recorded.
 | --- | --- |
 | General Manager | Philip Adler |
 | Press Representative | Ben Kornzweig, Frank Goodman, Richard Maney |
+| Production Stage Manager | Peter Zeisler |
 | Stage Manager | Mort Marshall, Peter Zeisler |
 | general manager | Philip Adler |
 | press representative | Richard Maney |
@@ -431,3 +450,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/men-of-distinction-2233): opening-night credits, orchestra and understudies.

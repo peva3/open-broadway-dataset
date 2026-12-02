@@ -167,6 +167,10 @@ people:
       role: "Scenic Design"
       name: "Perry Watkins"
       person_id: "88952"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Perry Watkins"
+      person_id: "88952"
   producers:
     - role: "producer"
       name: "Alexander Yokel"
@@ -313,6 +317,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Perry Watkins |
+| Scenic Designer | Perry Watkins |
 | scenic designer | Perry Watkins |
 
 ## Producing and Management
@@ -367,3 +372,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Three Men on a Horse](https://en.wikipedia.org/wiki/Three_Men_on_a_Horse) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/three-men-on-a-horse-1227): opening-night credits, orchestra and understudies.

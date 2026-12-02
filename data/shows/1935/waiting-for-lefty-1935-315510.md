@@ -152,12 +152,24 @@ people:
       role: "Staging"
       name: "Sanford Meisner"
       person_id: "98576"
+    - department: "direction"
+      role: "Director"
+      name: "Clifford Odets"
+      person_id: "19101"
+    - department: "direction"
+      role: "Director"
+      name: "Sanford Meisner"
+      person_id: "98576"
     - department: "design"
       role: "costume designer"
       name: "Alexander Chertoff"
       person_id: "2596"
     - department: "design"
       role: "Costume Design"
+      name: "Alexander Chertoff"
+      person_id: "2596"
+    - department: "design"
+      role: "Costume Designer"
       name: "Alexander Chertoff"
       person_id: "2596"
   producers:
@@ -167,6 +179,9 @@ people:
     - role: "Producer"
       name: "The Group Theatre Company"
       person_id: "pbp-thegrouptheatrecompany"
+    - role: "Producer"
+      name: "The Group Theatre, Inc."
+      person_id: "ibdbp-thegrouptheatreinc"
   crew: []
   orchestra: []
   replacements: []
@@ -298,6 +313,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Clifford Odets, Sanford Meisner |
 | Staging | Clifford Odets, Sanford Meisner |
 | director (staging) | Clifford Odets |
 
@@ -306,13 +322,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Alexander Chertoff |
+| Costume Designer | Alexander Chertoff |
 | costume designer | Alexander Chertoff |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | The Group Theatre Company |
+| Producer | The Group Theatre Company, The Group Theatre, Inc. |
 | producer | Theatre |
 
 ## Stage Crew
@@ -367,3 +384,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Waiting for Lefty](https://en.wikipedia.org/wiki/Waiting_for_Lefty) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/waiting-for-leftybroadway-belasco-theatre-1935): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/waiting-for-lefty-11980): opening-night credits, orchestra and understudies.

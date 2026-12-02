@@ -248,10 +248,46 @@ people:
       role: "Orchestration"
       name: "Jerome Kern"
       person_id: "54814"
+    - department: "music"
+      role: "Composer"
+      name: "Jerome Kern"
+      person_id: "54814"
+    - department: "music"
+      role: "Composer"
+      name: "Otto Harbach"
+      person_id: "86350"
+    - department: "music"
+      role: "Lyricist"
+      name: "Otto Harbach"
+      person_id: "86350"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jerome Kern"
+      person_id: "54814"
+    - department: "music"
+      role: "Orchestrations devised by"
+      name: "Jerome Kern"
+      person_id: "54814"
+    - department: "music"
+      role: "Orchestrations scored by"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Musical Director"
+      name: "Victor Baravalle"
+      person_id: "107128"
     - department: "writing"
       role: "bookwriter"
       name: "Lincoln J Carter"
       person_id: "67706"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Otto Harbach"
+      person_id: "86350"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Jerome Kern"
+      person_id: "54814"
     - department: "direction"
       role: "choreographer"
       name: "Albertina Rasch"
@@ -276,6 +312,10 @@ people:
       role: "Technical Director"
       name: "Macklin Megley"
       person_id: "71209"
+    - department: "direction"
+      role: "Director"
+      name: "José Ruben"
+      person_id: "60423"
     - department: "design"
       role: "costume designer"
       name: "Thomas Dennis Williams"
@@ -292,6 +332,18 @@ people:
       role: "Costume Design"
       name: "Constance Ripley"
       person_id: "pbp-constanceripley"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Henry Dreyfuss"
+      person_id: "46095"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Constance Ripley"
+      person_id: "pbp-constanceripley"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Kiviette"
+      person_id: "pbp-kiviette"
   producers:
     - role: "producer (in association with)"
       name: "Inc. Erlanger Productions"
@@ -452,6 +504,14 @@ people:
       performer: "Frank Witriol"
       person_id: "36100"
       chair: null
+    - instrument: "1st Piano -- Celeste, etc"
+      performer: "Cyril Mockridge"
+      person_id: "20268"
+      chair: null
+    - instrument: "Tympani - Drums, etc"
+      performer: "Jack Stein"
+      person_id: "pbp-jackstein"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -588,8 +648,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Jerome Kern, Otto Harbach |
 | Conductor | Richard Baravelle |
+| Lyricist | Jerome Kern, Otto Harbach |
+| Musical Director | Victor Baravalle |
 | Orchestration | Jerome Kern |
+| Orchestrations devised by | Jerome Kern |
+| Orchestrations scored by | Robert Russell Bennett |
 | bookwriter/lyricist | Otto Harbach |
 | composer | Clarence N Sinn |
 | conductor | Richard Baravelle |
@@ -601,6 +666,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | José Ruben |
 | Ensemble Dance Staging | Albertina Rasch |
 | Staging | José Ruben |
 | Technical Director | Macklin Megley |
@@ -613,7 +679,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Constance Ripley, Kiviette |
+| Costume Designer | Constance Ripley, Kiviette |
 | Scenic Design | Henry Dreyfuss |
+| Scenic Designer | Henry Dreyfuss |
 | costume designer | Thomas Dennis Williams |
 
 ## Producing and Management
@@ -641,6 +709,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| 1st Piano -- Celeste, etc | Cyril Mockridge |
 | 1st Piano -- Celeste, etc. | Cyril Mockridge |
 | 1st Trumpet | Robert Denti |
 | 1st Violin | Josef Gingold |
@@ -663,6 +732,7 @@ No guest appearances recorded.
 | Flute - Saxophone | Ben Gaskins |
 | Oboe - Saxophone | Milton Cassel |
 | Trombone | Vincent Grande |
+| Tympani - Drums, etc | Jack Stein |
 | Tympani - Drums, etc. | Jack Stein |
 | Viola | Sol Deutsch |
 | bass - tuba | Henry Cocozza |
@@ -719,3 +789,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Cat and the Fiddle (musical)](https://en.wikipedia.org/wiki/The_Cat_and_the_Fiddle_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-cat-and-the-fiddle-11426): opening-night credits, orchestra and understudies.

@@ -162,6 +162,10 @@ people:
       role: "Staging"
       name: "Arthur Hurley"
       person_id: "7081"
+    - department: "direction"
+      role: "Director"
+      name: "Arthur Hurley"
+      person_id: "7081"
   producers:
     - role: "producer"
       name: "Inc. Pendennis Productions"
@@ -301,6 +305,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arthur Hurley |
 | Staging | Arthur Hurley |
 | director (staging) | Arthur Hurley |
 
@@ -360,3 +365,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Playing the Game](https://en.wikipedia.org/wiki/Playing_the_Game) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/playing-the-game-10520): opening-night credits, orchestra and understudies.

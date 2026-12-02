@@ -316,6 +316,10 @@ people:
       role: "Musical Director"
       name: "S Koran"
       person_id: "97636"
+    - department: "music"
+      role: "Composer"
+      name: "Alexei Archangelsky"
+      person_id: "2787"
     - department: "direction"
       role: "director"
       name: "Nikita Balieff"
@@ -386,22 +390,6 @@ people:
       person_id: "pbp-perezsuere"
     - department: "design"
       role: "Scenic Designer"
-      name: "Nikolai Benois"
-      person_id: "bww-nikolaibenois"
-    - department: "design"
-      role: "Scenic Designer"
-      name: "Mstislaff Valerianovitch Dobuzhinsky"
-      person_id: "pbp-mstislaffvalerianovitchdobuzhinsky"
-    - department: "design"
-      role: "Costume Designer"
-      name: "R. Dobuzhinsky"
-      person_id: "pbp-rdobuzhinsky"
-    - department: "design"
-      role: "Scenic Designer"
-      name: "Geoge Pozhediaeff"
-      person_id: "pbp-geogepozhediaeff"
-    - department: "design"
-      role: "Costume Designer"
       name: "Sergei Soudeikine"
       person_id: "99304"
     - department: "design"
@@ -410,8 +398,52 @@ people:
       person_id: "pbp-dmitrysemyonovitchstelletsky"
     - department: "design"
       role: "Scenic Designer"
+      name: "Mstislaff Valerianovitch Dobuzhinsky"
+      person_id: "pbp-mstislaffvalerianovitchdobuzhinsky"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Geoge Pozhediaeff"
+      person_id: "pbp-geogepozhediaeff"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Nikolai Benois"
+      person_id: "ibdbp-nikolaibenois"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "A Zinovieff"
+      person_id: "383"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "R. Dobuzhinsky"
+      person_id: "pbp-rdobuzhinsky"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Perez Suere"
       person_id: "pbp-perezsuere"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Sergei Soudeikine"
+      person_id: "99304"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Dmitry Semyonovitch Stelletsky"
+      person_id: "pbp-dmitrysemyonovitchstelletsky"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Geoge Pozhediaeff"
+      person_id: "pbp-geogepozhediaeff"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Nikolai Benois"
+      person_id: "ibdbp-nikolaibenois"
+    - department: "design"
+      role: "Costume Designer"
+      name: "A Zinovieff"
+      person_id: "383"
+    - department: "design"
+      role: "Costume Designer"
+      name: "R. Dobuzhinsky"
+      person_id: "pbp-rdobuzhinsky"
   producers:
     - role: "producer"
       name: "Morris Gest"
@@ -565,6 +597,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Alexei Archangelsky |
 | Musical Director | S Koran |
 | composer | Alexei Archangelsky |
 | music arranger | Alexei Archangelsky |
@@ -582,9 +615,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | A Zinovieff, Dmitry Semyonovitch Stelletsky, Geoge Pozhediaeff, Nicholas Benois, R. Dobuzhinsky, Sergei Soudeikine |
-| Costume Designer | R. Dobuzhinsky, Sergei Soudeikine |
+| Costume Designer | A Zinovieff, Dmitry Semyonovitch Stelletsky, Geoge Pozhediaeff, Nikolai Benois, R. Dobuzhinsky, Sergei Soudeikine |
 | Scenic Design | A Zinovieff, Dmitry Semyonovitch Stelletsky, Geoge Pozhediaeff, Mstislaff Valerianovitch Dobuzhinsky, Nicholas Benois, Perez Suere, R. Dobuzhinsky, Sergei Soudeikine |
-| Scenic Designer | Dmitry Semyonovitch Stelletsky, Geoge Pozhediaeff, Mstislaff Valerianovitch Dobuzhinsky, Nikolai Benois, Perez Suere |
+| Scenic Designer | A Zinovieff, Dmitry Semyonovitch Stelletsky, Geoge Pozhediaeff, Mstislaff Valerianovitch Dobuzhinsky, Nikolai Benois, Perez Suere, R. Dobuzhinsky, Sergei Soudeikine |
 | costume designer | A Zinovieff |
 
 ## Producing and Management
@@ -644,3 +677,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/chauve-souris-1927-7875): opening-night credits, orchestra and understudies.

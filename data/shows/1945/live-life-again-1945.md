@@ -238,6 +238,18 @@ people:
       role: "Costume Design"
       name: "Grace Houston"
       person_id: "41564"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Grace Houston"
+      person_id: "41564"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Albert R Johnson"
+      person_id: "2202"
   producers:
     - role: "producer"
       name: "Sherman S Krellberg"
@@ -386,8 +398,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Grace Houston |
+| Costume Designer | Grace Houston |
 | Lighting Design | Albert R Johnson |
+| Lighting Designer | Albert R Johnson |
 | Scenic Design | Albert R Johnson |
+| Scenic Designer | Albert R Johnson |
 | costume designer | Grace Houston |
 | scenic designer | Albert R Johnson |
 
@@ -443,3 +458,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/live-life-again-1728): opening-night credits, orchestra and understudies.

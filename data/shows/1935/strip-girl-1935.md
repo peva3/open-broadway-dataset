@@ -249,6 +249,14 @@ people:
       role: "Conductor"
       name: "Sol Bomser"
       person_id: "pbp-solbomser"
+    - department: "music"
+      role: "Composer"
+      name: "Harry Archer"
+      person_id: "43723"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jill Rainsford"
+      person_id: "55403"
     - department: "writing"
       role: "playwright"
       name: "Henry Rosendahl"
@@ -265,6 +273,10 @@ people:
       role: "Staging"
       name: "José Ruben"
       person_id: "60423"
+    - department: "direction"
+      role: "Director"
+      name: "José Ruben"
+      person_id: "60423"
     - department: "design"
       role: "scenic designer"
       name: "Cirker  Robbins"
@@ -273,6 +285,10 @@ people:
       role: "Scenic Design"
       name: "Cirker &amp; Robbins"
       person_id: "pbp-cirkeramprobbins"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Cirker  Robbins"
+      person_id: "18277"
   producers:
     - role: "producer"
       name: "L Lawrence Weber"
@@ -414,7 +430,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Harry Archer |
 | Conductor | Sol Bomser |
+| Lyricist | Jill Rainsford |
 | composer | Harry Archer |
 | lyricist | Jill Rainsford |
 
@@ -422,6 +440,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | José Ruben |
 | Staging | José Ruben |
 | director (staging) | José Ruben |
 
@@ -430,6 +449,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Cirker &amp; Robbins |
+| Scenic Designer | Cirker  Robbins |
 | scenic designer | Cirker  Robbins |
 
 ## Producing and Management
@@ -487,3 +507,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/strip-girl-12004): opening-night credits, orchestra and understudies.

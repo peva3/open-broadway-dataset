@@ -141,6 +141,10 @@ people:
       role: "Director"
       name: "Samuel John Park"
       person_id: "98360"
+    - department: "direction"
+      role: "Director"
+      name: "S John Park"
+      person_id: "97625"
   producers:
     - role: "producer (ashcraft productions, inc.)"
       name: "Ashton Springer"
@@ -148,6 +152,9 @@ people:
     - role: "Producer"
       name: "Ashton Springer"
       person_id: "7500"
+    - role: "Producer"
+      name: "Ashcraft Productions, Inc."
+      person_id: "ibdbp-ashcraftproductionsinc"
   crew: []
   orchestra: []
   replacements: []
@@ -270,7 +277,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Director | Samuel John Park |
+| Director | S John Park, Samuel John Park |
 | director | S John Park |
 
 ## Design
@@ -281,7 +288,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Ashton Springer |
+| Producer | Ashcraft Productions, Inc., Ashton Springer |
 | producer (ashcraft productions, inc.) | Ashton Springer |
 
 ## Stage Crew
@@ -329,3 +336,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/philadelphia-9429): opening-night credits, orchestra and understudies.

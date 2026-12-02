@@ -107,12 +107,20 @@ people:
       role: "Staging"
       name: "Reginald Denham"
       person_id: "92035"
+    - department: "direction"
+      role: "Director"
+      name: "Reginald Denham"
+      person_id: "92035"
     - department: "design"
       role: "scenic designer"
       name: "Robert O'Hearn"
       person_id: "94613"
     - department: "design"
       role: "Scenic Design"
+      name: "Robert O'Hearn"
+      person_id: "94613"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Robert O'Hearn"
       person_id: "94613"
   producers:
@@ -125,7 +133,19 @@ people:
     - role: "Producer"
       name: "Diana Greene"
       person_id: "23279"
-  crew: []
+  crew:
+    - role: "General Manager"
+      name: "Warren P Munsell"
+      person_id: "109542"
+    - role: "Stage Manager"
+      name: "Arthur Marlowe"
+      person_id: "7171"
+    - role: "Stage Manager"
+      name: "Ralph Browne"
+      person_id: "91018"
+    - role: "Press Representative"
+      name: "Joseph Heidt"
+      person_id: "90523"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -169,7 +189,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -244,6 +263,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Reginald Denham |
 | Staging | Reginald Denham |
 | director (staging) | Reginald Denham |
 
@@ -252,6 +272,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Robert O'Hearn |
+| Scenic Designer | Robert O'Hearn |
 | scenic designer | Robert O'Hearn |
 
 ## Producing and Management
@@ -263,7 +284,11 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| General Manager | Warren P Munsell |
+| Press Representative | Joseph Heidt |
+| Stage Manager | Arthur Marlowe, Ralph Browne |
 
 ## Orchestra
 
@@ -294,7 +319,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -306,3 +330,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-date-with-april-2228): opening-night credits, orchestra and understudies.

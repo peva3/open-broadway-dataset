@@ -156,6 +156,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Leo Pollard"
+      performer: "David Ellin"
+      person_id: "21702"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -180,6 +187,10 @@ people:
       role: "Director"
       name: "Joseph Pevney"
       person_id: "59915"
+    - department: "direction"
+      role: "Director"
+      name: "Joseph C Pevney"
+      person_id: "59457"
     - department: "design"
       role: "scenic designer"
       name: "Ralph Alswang"
@@ -190,6 +201,14 @@ people:
       person_id: "90994"
     - department: "design"
       role: "Lighting Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Ralph Alswang"
       person_id: "90994"
   producers:
@@ -300,6 +319,7 @@ No pre-Broadway engagement recorded.
 | Eric Moore | Scott McKay |
 | Gustav Wexler | Louis Sorin |
 | Katya | Kasia Orzazewski |
+| Leo Pollard | David Ellin |
 | Leo Pollard | David Yellin |
 | Louise Kubin | Marianne Stewart |
 | Max Vonzell | Harry Sothern |
@@ -335,7 +355,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Director | Joseph Pevney |
+| Director | Joseph C Pevney, Joseph Pevney |
 | director | Joseph C Pevney |
 
 ## Design
@@ -343,7 +363,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Ralph Alswang |
+| Lighting Designer | Ralph Alswang |
 | Scenic Design | Ralph Alswang |
+| Scenic Designer | Ralph Alswang |
 | scenic designer | Ralph Alswang |
 
 ## Producing and Management
@@ -401,3 +423,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Swan song](https://en.wikipedia.org/wiki/Swan_song) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/swan-song-1439): opening-night credits, orchestra and understudies.

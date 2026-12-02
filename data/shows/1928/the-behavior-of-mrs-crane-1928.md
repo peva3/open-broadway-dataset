@@ -120,6 +120,10 @@ people:
       role: "Staging"
       name: "Bertram Harrison"
       person_id: "10083"
+    - department: "direction"
+      role: "Director"
+      name: "Bertram Harrison"
+      person_id: "10083"
   producers:
     - role: "producer"
       name: "Eugene W Parsons"
@@ -246,6 +250,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Bertram Harrison |
 | Staging | Bertram Harrison |
 | director (staging) | Bertram Harrison |
 
@@ -305,3 +310,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-behavior-of-mrs-crane-10611): opening-night credits, orchestra and understudies.

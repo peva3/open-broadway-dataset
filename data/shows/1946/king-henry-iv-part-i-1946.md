@@ -273,6 +273,10 @@ people:
       role: "Incidental Music"
       name: "Herbert Menges"
       person_id: "46674"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Herbert Menges"
+      person_id: "46674"
     - department: "writing"
       role: "playwright"
       name: "William Shakespeare"
@@ -313,6 +317,18 @@ people:
       role: "Lighting Design"
       name: "John Sullivan"
       person_id: "58623"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Gower Parks"
+      person_id: "41385"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Roger Furse"
+      person_id: "95381"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Sullivan"
+      person_id: "58623"
   producers:
     - role: "producer"
       name: "Old Vic"
@@ -323,6 +339,9 @@ people:
     - role: "Producer"
       name: "The Old Vic Theatre"
       person_id: "pbp-theoldvictheatre"
+    - role: "Producer"
+      name: "The Old Vic Company"
+      person_id: "ibdbp-theoldviccompany"
   crew: []
   orchestra: []
   replacements: []
@@ -462,6 +481,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Herbert Menges |
+| Incidental music by | Herbert Menges |
 | composer (incidental music) | Herbert Menges |
 
 ## Direction and Choreography
@@ -476,8 +496,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Roger K Furse |
+| Costume Designer | Roger Furse |
 | Lighting Design | John Sullivan |
+| Lighting Designer | John Sullivan |
 | Scenic Design | Gower Parks |
+| Scenic Designer | Gower Parks |
 | costume designer | Roger Furse |
 | lighting designer | John Sullivan |
 | scenic designer | Gower Parks |
@@ -486,7 +509,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | The Old Vic Theatre, Theatre Incorporated |
+| Producer | The Old Vic Company, The Old Vic Theatre, Theatre Incorporated |
 | producer | Old Vic |
 
 ## Stage Crew
@@ -534,3 +557,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/king-henry-iv-part-i-1435): opening-night credits, orchestra and understudies.

@@ -583,6 +583,30 @@ people:
       role: "Orchestration"
       name: "Hans Spialek"
       person_id: "43127"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lorenz Hart"
+      person_id: "68556"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "writing"
+      role: "Book Writer"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Lorenz Hart"
+      person_id: "68556"
     - department: "direction"
       role: "director (staging)"
       name: "C Worthington Miner"
@@ -599,6 +623,10 @@ people:
       role: "Choreographer"
       name: "George Balanchine"
       person_id: "38332"
+    - department: "direction"
+      role: "Director"
+      name: "C Worthington Miner"
+      person_id: "13876"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
@@ -609,6 +637,14 @@ people:
       person_id: "55771"
     - department: "design"
       role: "Costume Design"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
       name: "Irene Sharaff"
       person_id: "48549"
   producers:
@@ -652,6 +688,9 @@ people:
     - role: "Press Representative"
       name: "Elise Chisholm"
       person_id: "29418"
+    - role: "Business Manager"
+      name: "JH Del Bondio"
+      person_id: "49908"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -839,8 +878,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Richard Rodgers |
 | Conductor | Gene Salzer |
+| Lyricist | Lorenz Hart |
 | Orchestration | Hans Spialek |
+| Orchestrator | Hans Spialek |
 | composer | Richard Rodgers |
 | conductor | Gene Salzer |
 | lyricist | Lorenz Hart |
@@ -851,6 +893,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | George Balanchine |
+| Director | C Worthington Miner |
 | Staging | Worthington Miner |
 | choreographer | George Balanchine |
 | director (staging) | C Worthington Miner |
@@ -860,7 +903,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Irene Sharaff |
+| Costume Designer | Irene Sharaff |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
@@ -875,7 +920,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Andy Anderson, Robert Bentzen |
-| Business Manager | John H. Del Bondio |
+| Business Manager | JH Del Bondio, John H. Del Bondio |
 | General Manager | Forrest C Haring |
 | Press Representative | Elise Chisholm |
 | Stage Manager | Edward Mendelsohn |
@@ -939,3 +984,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [On Your Toes](https://en.wikipedia.org/wiki/On_Your_Toes) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/on-your-toes-12114): opening-night credits, orchestra and understudies.

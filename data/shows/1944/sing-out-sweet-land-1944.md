@@ -669,6 +669,10 @@ people:
       role: "Conductor"
       name: "Elie Siegmaster"
       person_id: "29319"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Walter Kerr"
+      person_id: "109151"
     - department: "direction"
       role: "choreographer"
       name: "Charles Weidman"
@@ -703,6 +707,14 @@ people:
       person_id: "2202"
     - department: "design"
       role: "Costume Design"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Costume Designer"
       name: "Lucinda Ballard"
       person_id: "69975"
   producers:
@@ -743,6 +755,9 @@ people:
     - role: "Press Representative"
       name: "Dick Weaver"
       person_id: "23542"
+    - role: "Assistant Stage Manager"
+      name: "Morty Halpern"
+      person_id: "81961"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -953,7 +968,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lucinda Ballard |
+| Costume Designer | Lucinda Ballard |
 | Scenic Design | Albert R Johnson |
+| Scenic Designer | Albert R Johnson |
 | costume designer | Lucinda Ballard |
 | scenic designer | Albert R Johnson |
 
@@ -968,7 +985,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Stage Manager | Jules Racine, Mortimer V Halpern |
+| Assistant Stage Manager | Jules Racine, Mortimer V Halpern, Morty Halpern |
 | Company Manager | Harry Essex |
 | Press Representative | Alfred H Tamarin, Dick Weaver |
 | Production Manager | Harry Essex |
@@ -1028,3 +1045,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/sing-out-sweet-land-1613): opening-night credits, orchestra and understudies.

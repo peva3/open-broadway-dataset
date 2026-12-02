@@ -214,6 +214,10 @@ people:
       role: "bookwriter"
       name: "Kaj Gynt"
       person_id: "61705"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Kaj Gynt"
+      person_id: "61705"
     - department: "direction"
       role: "director"
       name: "Miller and Lyles"
@@ -440,3 +444,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Rang Tang](https://en.wikipedia.org/wiki/Rang_Tang) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/rang-tang-10340): opening-night credits, orchestra and understudies.

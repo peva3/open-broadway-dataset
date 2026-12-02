@@ -106,12 +106,20 @@ people:
       role: "Staging"
       name: "Elsa Lazareff"
       person_id: "30250"
+    - department: "direction"
+      role: "Director"
+      name: "Elsa Lazareff"
+      person_id: "30250"
     - department: "design"
       role: "scenic designer"
       name: "Thompson"
       person_id: "112104"
     - department: "design"
       role: "Scenic Design"
+      name: "Woodman Thompson"
+      person_id: "pbp-woodmanthompson"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Woodman Thompson"
       person_id: "pbp-woodmanthompson"
   producers:
@@ -247,6 +255,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Elsa Lazareff |
 | Staging | Elsa Lazareff |
 | director (staging) | Elsa Lazareff |
 
@@ -255,6 +264,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Woodman Thompson |
+| Scenic Designer | Woodman Thompson |
 | scenic designer | Thompson |
 
 ## Producing and Management
@@ -317,3 +327,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Dangerous Corner](https://en.wikipedia.org/wiki/Dangerous_Corner) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/dangerous-corner-11659): opening-night credits, orchestra and understudies.

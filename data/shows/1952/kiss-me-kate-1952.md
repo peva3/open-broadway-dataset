@@ -397,6 +397,14 @@ people:
       role: "Musical Director"
       name: "George Hirst"
       person_id: "38894"
+    - department: "music"
+      role: "Composer"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "music"
+      role: "Lyricist"
+      name: "Cole Porter"
+      person_id: "19271"
     - department: "writing"
       role: "bookwriter"
       name: "Sam Spewack"
@@ -405,6 +413,14 @@ people:
       role: "source material (based on play)"
       name: "William Shakespeare"
       person_id: "111483"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Sam Spewack"
+      person_id: "98206"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Bella Spewack"
+      person_id: "9052"
     - department: "direction"
       role: "choreographer"
       name: "Hanya Holm"
@@ -421,6 +437,10 @@ people:
       role: "Choreographer"
       name: "Hanya Holm"
       person_id: "43141"
+    - department: "direction"
+      role: "Director"
+      name: "John C Wilson"
+      person_id: "57054"
     - department: "design"
       role: "lighting designer"
       name: "Al Alloy"
@@ -437,6 +457,14 @@ people:
       role: "Costume Design"
       name: "Lemuel Ayers"
       person_id: "65915"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lemuel Ayers"
+      person_id: "65915"
   producers:
     - role: "Producer"
       name: "Lemuel Ayers"
@@ -444,6 +472,9 @@ people:
     - role: "Producer"
       name: "Arnold Saint Subber"
       person_id: "6740"
+    - role: "Producer"
+      name: "Saint Subber"
+      person_id: "ibdbp-saintsubber"
   crew:
     - role: "production stage manager"
       name: "Milton Stern"
@@ -618,6 +649,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Cole Porter |
+| Lyricist | Cole Porter |
 | Musical Director | George Hirst |
 | composer | Cole Porter |
 | musical director | George Hirst |
@@ -627,6 +660,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Hanya Holm |
+| Director | John C Wilson |
 | Staging | John C Wilson |
 | choreographer | Hanya Holm |
 | director (staging) | John C Wilson |
@@ -636,7 +670,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lemuel Ayers |
+| Costume Designer | Lemuel Ayers |
 | Scenic Design | Lemuel Ayers |
+| Scenic Designer | Lemuel Ayers |
 | costume designer | Lemuel Ayers |
 | lighting designer | Al Alloy |
 
@@ -644,7 +680,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Arnold Saint Subber, Lemuel Ayers |
+| Producer | Arnold Saint Subber, Lemuel Ayers, Saint Subber |
 
 ## Stage Crew
 
@@ -718,4 +754,5 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Kiss Me, Kate](https://en.wikipedia.org/wiki/Kiss_Me%2C_Kate) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/kiss-me-kate-broadway-theatre-vault-0000012332): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/kiss-me-kate-2167): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

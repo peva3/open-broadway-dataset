@@ -226,6 +226,18 @@ people:
       role: "Costume Design"
       name: "Marvin Reiss"
       person_id: "75486"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Marvin Reiss"
+      person_id: "75486"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
   producers:
     - role: "producer"
       name: "Dore Schary"
@@ -279,6 +291,9 @@ people:
     - role: "Press Representative"
       name: "Jane Randall"
       person_id: "52723"
+    - role: "General Press Representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -416,8 +431,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Marvin Reiss |
+| Costume Designer | Marvin Reiss |
 | Lighting Design | Donald Oenslager |
+| Lighting Designer | Donald Oenslager |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | costume designer | Marvin Reiss |
 | lighting designer | Donald Oenslager |
 
@@ -436,6 +454,7 @@ No music credits recorded.
 | --- | --- |
 | Company Manager | Jesse Long |
 | General Manager | Peter Davis |
+| General Press Representative | Nat Dorfman |
 | Press Representative | Irvin Dorfman, Jane Randall |
 | Production Manager | Jean Barrere |
 | Stage Manager | Arthur Marlowe |
@@ -491,3 +510,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-highest-tree-2793): opening-night credits, orchestra and understudies.

@@ -53,6 +53,10 @@ people:
       role: "Musical Director"
       name: "Kurt Adler"
       person_id: "pbp-kurtadler"
+    - department: "music"
+      role: "Composer"
+      name: "Dorothea Freitag"
+      person_id: "24805"
     - department: "writing"
       role: "playwright"
       name: "Irene Hawthorne"
@@ -75,6 +79,10 @@ people:
       person_id: "48462"
     - department: "design"
       role: "Costume Design"
+      name: "Irene Hawthorne"
+      person_id: "48462"
+    - department: "design"
+      role: "Costume Designer"
       name: "Irene Hawthorne"
       person_id: "48462"
   producers:
@@ -211,6 +219,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Dorothea Freitag |
 | Musical Director | Kurt Adler |
 | composer | Dorothea Freitag |
 | music arranger | Dorothea Freitag |
@@ -228,6 +237,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Irene Hawthorne |
+| Costume Designer | Irene Hawthorne |
 
 ## Producing and Management
 
@@ -292,3 +302,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/autobiography-2563): opening-night credits, orchestra and understudies.

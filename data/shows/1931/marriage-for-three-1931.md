@@ -99,6 +99,10 @@ people:
       role: "Staging"
       name: "Stanley Logan"
       person_id: "100915"
+    - department: "direction"
+      role: "Director"
+      name: "Stanley Logan"
+      person_id: "100915"
   producers:
     - role: "producer"
       name: "Lee Shubert"
@@ -223,6 +227,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Stanley Logan |
 | Staging | Stanley Logan |
 | director (staging) | Stanley Logan |
 
@@ -283,3 +288,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/marriage-for-three-10410): opening-night credits, orchestra and understudies.

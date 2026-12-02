@@ -55,6 +55,9 @@ people:
     - role: "Producer"
       name: "Mata &amp; Hari"
       person_id: "pbp-mataamphari"
+    - role: "Producer"
+      name: "Mata  Hari"
+      person_id: "76510"
   crew: []
   orchestra: []
   replacements: []
@@ -174,7 +177,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Mata &amp; Hari |
+| Producer | Mata  Hari, Mata &amp; Hari |
 | producer | Mata  Hari |
 
 ## Stage Crew
@@ -222,3 +225,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/ruth-mata-eugene-hari-1492): opening-night credits, orchestra and understudies.

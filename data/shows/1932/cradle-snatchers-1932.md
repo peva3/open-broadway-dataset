@@ -159,6 +159,10 @@ people:
       role: "Staging"
       name: "Russell Medcraft"
       person_id: "96981"
+    - department: "direction"
+      role: "Director"
+      name: "Russell Medcraft"
+      person_id: "96981"
   producers:
     - role: "producer"
       name: "Max Rudnick"
@@ -298,6 +302,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Russell Medcraft |
 | Staging | Russell Medcraft |
 | director (staging) | Russell Medcraft |
 
@@ -357,3 +362,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Cradle Snatchers](https://en.wikipedia.org/wiki/Cradle_Snatchers) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/cradle-snatchers-11676): opening-night credits, orchestra and understudies.

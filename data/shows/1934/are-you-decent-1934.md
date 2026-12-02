@@ -86,6 +86,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Edwards"
+      performer: "Royal Stout"
+      person_id: "ibdbp-royalstout"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -104,6 +111,10 @@ people:
       person_id: "23673"
     - department: "direction"
       role: "Staging"
+      name: "Dmitri Ostrov"
+      person_id: "23673"
+    - department: "direction"
+      role: "Director"
       name: "Dmitri Ostrov"
       person_id: "23673"
   producers:
@@ -206,6 +217,7 @@ No pre-Broadway engagement recorded.
 | Bill Adams | Eric Dressler |
 | Dolly Van Etten | Beatrice Hendricks |
 | Edwards | Stout |
+| Edwards | Royal Stout |
 | Edwards | Royal C. Stout |
 | Harry Van Etten | A J Herbert |
 | Keith Darrell | Lester Vail |
@@ -233,6 +245,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Dmitri Ostrov |
 | Staging | Dmitri Ostrov |
 | director (staging) | Dmitri Ostrov |
 
@@ -295,3 +308,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/are-you-decent-11864): opening-night credits, orchestra and understudies.

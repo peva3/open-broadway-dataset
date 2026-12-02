@@ -457,6 +457,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Dyakov"
+      performer: "Aaron Krohn"
+      person_id: "486"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -480,12 +486,28 @@ people:
       role: "Assistant Composer"
       name: "David Ganon"
       person_id: "21755"
+    - department: "music"
+      role: "Musical Director"
+      name: "Dan Lipton"
+      person_id: "pbp-danlipton"
+    - department: "music"
+      role: "Musical Director"
+      name: "Mark Bennett"
+      person_id: "74580"
+    - department: "music"
+      role: "Assistant to the Composer"
+      name: "David Ganon"
+      person_id: "21755"
     - department: "writing"
       role: "playwright"
       name: "Tom Stoppard"
       person_id: "105628"
     - department: "writing"
       role: "Playwright"
+      name: "Tom Stoppard"
+      person_id: "105628"
+    - department: "writing"
+      role: "Writer"
       name: "Tom Stoppard"
       person_id: "105628"
     - department: "direction"
@@ -548,6 +570,10 @@ people:
       role: "LCT Artistic Director"
       name: "Andre Bishop"
       person_id: "4519"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Benjamin Klein"
+      person_id: "ibdbp-benjaminklein"
     - department: "design"
       role: "associate lighting designer"
       name: "Aaron Spivey"
@@ -656,6 +682,66 @@ people:
       role: "Assistant Lighting Designer"
       name: "Kathleen Dobbins"
       person_id: "62466"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Frank McCullough"
+      person_id: "35747"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Jeffrey Hinchee"
+      person_id: "54304"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Lauren Alvarez"
+      person_id: "65057"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Michael Zecker"
+      person_id: "79311"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Michele K Short"
+      person_id: "79382"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Aaron Spivey"
+      person_id: "504"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Kathleen Dobbins"
+      person_id: "62466"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Leon Rothenberg"
+      person_id: "66264"
+    - department: "design"
+      role: "Projection Designer"
+      name: "William Cusick"
+      person_id: "110456"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "Ryan Hosopple"
+      person_id: "97535"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Tom Watson"
+      person_id: "105667"
   producers:
     - role: "producer (in association with)"
       name: "Bob Boyett"
@@ -721,6 +807,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra:
     - instrument: "viola"
       performer: "Alissa Smith"
@@ -909,6 +998,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Alexandra; Natalie Beyer; Tatiana | Amanda Leigh Cobb | Understudy/Swing |
 | Baron Renne | Robert Stanton | Understudy/Swing |
 | Cat; Dyakov; Pushkin | Larry Bull | Understudy/Swing |
+| Dyakov | Aaron Krohn | Understudy/Swing |
 | Ivan Turgenev | Baylen Thomas | Understudy/Swing |
 | Katya | Bianca Amato | Understudy/Swing |
 | Liubov; Varenka | Erika Rolfsrud | Understudy/Swing |
@@ -933,7 +1023,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Composer | David Ganon |
+| Assistant to the Composer | David Ganon |
 | Music Director | Dan Lipton, Mark Bennett |
+| Musical Director | Dan Lipton, Mark Bennett |
 | assistant to the composer | David Ganon |
 | composer (original music) | Mark Bennett |
 
@@ -943,7 +1035,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Director | Caitlin Moon |
 | Assistant to the Director | Seth Sklar Heyn |
-| Associate Director | Benjamin Endsley Klein |
+| Associate Director | Benjamin Endsley Klein, Benjamin Klein |
 | Choreographer | Michele Lynch |
 | Director | Jack O'Brien |
 | LCT Artistic Director | Andre Bishop |
@@ -961,20 +1053,33 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Michele K Short |
 | Assistant Costume Designer | Michele K Short |
+| Assistant Lighting Design | Kathleen Dobbins |
 | Assistant Lighting Designer | Kathleen Dobbins |
+| Assistant Scenic Design | Jeffrey Hinchee, Lauren Alvarez |
 | Assistant Set Designer | Jeffrey Hinchee, Lauren Alvarez |
 | Assistant to the Costume Designer | Court Watson |
+| Associate Costume Design | Michael Zecker |
 | Associate Costume Designer | Michael Zecker |
+| Associate Lighting Design | Aaron Spivey |
 | Associate Lighting Designer | Aaron Spivey |
+| Associate Projection Design | Ryan Hosopple |
 | Associate Projections Designer | Ryan Hosopple |
+| Associate Scenic Design | Frank McCullough |
 | Associate Set Designer | Frank McCullough |
+| Associate Sound Design | Leon Rothenberg |
 | Associate Sound Designer | Leon Rothenberg |
 | Costume Design | Catherine Zuber |
+| Costume Designer | Catherine Zuber |
 | Hair and Wig Design | Tom Watson |
+| Hair and Wig Designer | Tom Watson |
 | Lighting Design | Brian MacDevitt |
+| Lighting Designer | Brian MacDevitt |
 | Ms. Ehle's Wig | Paul Huntley |
+| Projection Designer | William Cusick |
 | Projections Design | William Cusick |
+| Scenic Designer | Bob Crowley, Scott Pask |
 | assistant costume design | Michele K Short |
 | assistant lighting designer | Kathleen Dobbins |
 | assistant scenic design | Jeffrey Hinchee |
@@ -1000,7 +1105,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Jessica Perlmeter Cochrane |
 | Assistant Stage Manager | Diane DiVita, Jason Hindelang, Jennifer Rae Moore |
 | Company Manager | Matthew Markoff |
@@ -1079,3 +1184,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-coast-of-utopia-part-1-voyage-442570): opening-night credits, orchestra and understudies.

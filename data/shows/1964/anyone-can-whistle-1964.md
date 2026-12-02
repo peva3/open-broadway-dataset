@@ -371,6 +371,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "J. Bowden Hapgood"
+      performer: "Donald Stewart"
+      person_id: "24379"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -402,8 +408,28 @@ people:
       role: "Vocal Arrangements"
       name: "Herbert Greene"
       person_id: "46612"
+    - department: "music"
+      role: "Composer"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Herbert Greene"
+      person_id: "46612"
     - department: "writing"
       role: "bookwriter"
+      name: "Arthur Laurents"
+      person_id: "7134"
+    - department: "writing"
+      role: "Book Writer"
       name: "Arthur Laurents"
       person_id: "7134"
     - department: "direction"
@@ -444,6 +470,18 @@ people:
       person_id: "104224"
     - department: "design"
       role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Jules Fisher"
       person_id: "60857"
   producers:
@@ -638,6 +676,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Cora Hoover Hooper | Peg Murray | Understudy/Swing |
 | Fay Apple | Barbara Lang | Understudy/Swing |
 | J. Bowden Hapgood | Don Stewart | Understudy/Swing |
+| J. Bowden Hapgood | Donald Stewart | Understudy/Swing |
 | Treasurer Cooley | Tucker Smith | Understudy/Swing |
 
 ## Cast Replacements
@@ -652,9 +691,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Stephen Sondheim |
+| Lyricist | Stephen Sondheim |
 | Music Orchestrations | Don Walker |
 | Musical Director | Herbert Greene |
+| Orchestrator | Don Walker |
 | Vocal Arrangements | Herbert Greene |
+| Vocal arrangements by | Herbert Greene |
 | composer | Stephen Sondheim |
 | dance music arranger | Betty Walberg |
 | musical director | Herbert Greene |
@@ -674,8 +717,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Lighting Design | Jules Fisher |
+| Lighting Designer | Jules Fisher |
 | Scenic Design | William and Jean Eckart |
+| Scenic Designer | William and Jean Eckart |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Jules Fisher |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -754,4 +800,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Anyone Can Whistle](https://en.wikipedia.org/wiki/Anyone_Can_Whistle) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/anyone-can-whistle-majestic-theatre-vault-0000007843): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/anyone-can-whistle-3058): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

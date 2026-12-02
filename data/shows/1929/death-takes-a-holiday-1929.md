@@ -145,6 +145,10 @@ people:
       role: "Staging"
       name: "Lawrence Marston"
       person_id: "65348"
+    - department: "direction"
+      role: "Director"
+      name: "Lawrence Marston"
+      person_id: "65348"
   producers:
     - role: "producer"
       name: "Lee Shubert"
@@ -281,6 +285,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Lawrence Marston |
 | Staging | Lawrence Marston |
 | director (staging) | Lawrence Marston |
 
@@ -341,3 +346,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Death Takes a Holiday](https://en.wikipedia.org/wiki/Death_Takes_a_Holiday) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/death-takes-a-holiday-11016): opening-night credits, orchestra and understudies.

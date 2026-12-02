@@ -365,6 +365,10 @@ people:
       role: "Staging"
       name: "Sam Forrest"
       person_id: "98082"
+    - department: "direction"
+      role: "Director"
+      name: "Sam Forrest"
+      person_id: "98082"
   producers:
     - role: "producer"
       name: "George M Cohan"
@@ -403,6 +407,9 @@ people:
     - role: "Press Representative"
       name: "Charles Washburn"
       person_id: "17126"
+    - role: "Stage Manager"
+      name: "Theodore Newton"
+      person_id: "104174"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -564,6 +571,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Sam Forrest |
 | Staging | Sam Forrest |
 | director (staging) | Sam Forrest |
 
@@ -586,7 +594,7 @@ No design credits recorded.
 | Company Manager | James Troup |
 | General Manager | Edwin W Dunn |
 | Press Representative | Charles Washburn |
-| Stage Manager | Ted Newton |
+| Stage Manager | Ted Newton, Theodore Newton |
 | assistant stage manager | Jack Williams |
 | company manager | James Troup |
 | general manager | Edwin W Dunn |
@@ -634,3 +642,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Gambling (play)](https://en.wikipedia.org/wiki/Gambling_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/gambling-10921): opening-night credits, orchestra and understudies.

@@ -509,8 +509,24 @@ people:
       role: "Orchestration"
       name: "Maurice DePackh"
       person_id: "77127"
+    - department: "music"
+      role: "Composer"
+      name: "Harry Tierney"
+      person_id: "44457"
+    - department: "music"
+      role: "Lyricist"
+      name: "Joseph McCarthy"
+      person_id: "59831"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Maurice DePackh"
+      person_id: "77127"
     - department: "writing"
       role: "bookwriter"
+      name: "Daniel Kusell"
+      person_id: "20975"
+    - department: "writing"
+      role: "Book Writer"
       name: "Daniel Kusell"
       person_id: "20975"
     - department: "direction"
@@ -525,6 +541,10 @@ people:
       role: "Choreographer"
       name: "Sammy Lee"
       person_id: "98282"
+    - department: "direction"
+      role: "Director"
+      name: "John Harwood"
+      person_id: "57668"
     - department: "design"
       role: "costume designer"
       name: "Mabel E Johnston"
@@ -539,6 +559,14 @@ people:
       person_id: "86450"
     - department: "design"
       role: "Costume Design"
+      name: "Mabel E Johnston"
+      person_id: "70978"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "P Dodd Ackerman"
+      person_id: "86450"
+    - department: "design"
+      role: "Costume Designer"
       name: "Mabel E Johnston"
       person_id: "70978"
   producers:
@@ -718,8 +746,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Harry Tierney |
+| Lyricist | Joseph McCarthy |
 | Musical Director | Louis Gress |
 | Orchestration | Maurice DePackh |
+| Orchestrator | Maurice DePackh |
 | composer | Harry Tierney |
 | musical director | Louis Gress |
 | orchestrator | Maurice DePackh |
@@ -729,6 +760,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Sammy Lee |
+| Director | John Harwood |
 | Staging | John Harwood |
 | director (staging) | John Harwood |
 
@@ -737,7 +769,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Mabel E Johnston |
+| Costume Designer | Mabel E Johnston |
 | Scenic Design | P Dodd Ackerman |
+| Scenic Designer | P Dodd Ackerman |
 | costume designer | Mabel E Johnston |
 | scenic designer | P Dodd Ackerman |
 
@@ -799,3 +833,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/cross-my-heart-10717): opening-night credits, orchestra and understudies.

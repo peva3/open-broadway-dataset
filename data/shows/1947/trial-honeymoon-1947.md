@@ -126,6 +126,18 @@ people:
       role: "Lighting Design"
       name: "Chester Manzer"
       person_id: "17556"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Philip Kessler"
+      person_id: "89759"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Philip Kessler"
+      person_id: "89759"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Chester Manzer"
+      person_id: "17556"
   producers:
     - role: "producer"
       name: "Harry Rosen"
@@ -278,8 +290,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Philip Kessler |
+| Costume Designer | Philip Kessler |
 | Lighting Design | Chester Manzer |
+| Lighting Designer | Chester Manzer |
 | Scenic Design | Philip Kessler |
+| Scenic Designer | Philip Kessler |
 | lighting designer | Chester Manzer |
 | scenic designer | Philip Kessler |
 
@@ -342,3 +357,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/trial-honeymoon-1796): opening-night credits, orchestra and understudies.

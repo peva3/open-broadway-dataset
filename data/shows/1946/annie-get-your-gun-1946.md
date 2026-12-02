@@ -848,6 +848,54 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Iron Tail, Wild Horse"
+      performer: "Jack Beaber"
+      person_id: "50069"
+      covers: null
+      start: null
+      end: null
+    - character: "Iron Tail, Wild Horse"
+      performer: "William Weslow"
+      person_id: "111698"
+      covers: null
+      start: null
+      end: null
+    - character: "Foster Wilson, Pawnee's Messenger, Mac, Mr. Ernest Henderson"
+      performer: "Wes Bowman"
+      person_id: "pbp-wesbowman"
+      covers: null
+      start: null
+      end: null
+    - character: "Major Domo"
+      performer: "John Garth III"
+      person_id: "57534"
+      covers: null
+      start: null
+      end: null
+    - character: "Winnie Tate, Riding Mistress"
+      performer: "Barbara Gaye"
+      person_id: "8227"
+      covers: null
+      start: null
+      end: null
+    - character: "Pawnee's Messenger"
+      performer: "James Newill"
+      person_id: "51969"
+      covers: null
+      start: null
+      end: null
+    - character: "Tommy Keeler"
+      performer: "William Skipper"
+      person_id: "111509"
+      covers: null
+      start: null
+      end: null
+    - character: "Tommy Keeler"
+      performer: "Gordon West"
+      person_id: "41369"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -899,10 +947,34 @@ people:
       role: "Vocal Arrangements"
       name: "Joe Moon"
       person_id: "56433"
+    - department: "music"
+      role: "Composer"
+      name: "Irving Berlin"
+      person_id: "48723"
+    - department: "music"
+      role: "Lyricist"
+      name: "Irving Berlin"
+      person_id: "48723"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Russell Bennett"
+      person_id: "96925"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Joe Moon"
+      person_id: "56433"
     - department: "writing"
       role: "bookwriter"
       name: "Herbert Fields"
       person_id: "46592"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Herbert Fields"
+      person_id: "46593"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Dorothy Fields"
+      person_id: "25071"
     - department: "direction"
       role: "choreographer"
       name: "Helen Tamiris"
@@ -923,6 +995,14 @@ people:
       role: "Choreographer"
       name: "Helen Tamaris"
       person_id: "45631"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Helen Tamiris"
+      person_id: "45632"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Ruth Mitchell"
+      person_id: "97326"
     - department: "design"
       role: "lighting designer"
       name: "Jo Mielziner"
@@ -941,6 +1021,18 @@ people:
       person_id: "55771"
     - department: "design"
       role: "Costume Design"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
       name: "Lucinda Ballard"
       person_id: "69975"
   producers:
@@ -1017,6 +1109,10 @@ people:
       person_id: "45865"
       chair: null
     - instrument: "Piano Arrangements"
+      performer: "Helmy Kresa"
+      person_id: "45865"
+      chair: null
+    - instrument: "Piano Arangements by"
       performer: "Helmy Kresa"
       person_id: "45865"
       chair: null
@@ -1672,8 +1768,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Foster Wilson, Pawnee's Messenger, Mac, Mr. Ernest Henderson | Wes Bowman | Understudy/Swing |
+| Iron Tail, Wild Horse | William Weslow | Understudy/Swing |
+| Iron Tail, Wild Horse | Jack Beaber | Understudy/Swing |
+| Major Domo | John Garth III | Understudy/Swing |
 | Major Domo; Trainman | Leon Bibb | Understudy/Swing |
+| Pawnee's Messenger | James Newill | Understudy/Swing |
 | Sylvia Potter-Porter | Marietta Vore | Understudy/Swing |
+| Tommy Keeler | William Skipper | Understudy/Swing |
+| Tommy Keeler | Gordon West | Understudy/Swing |
+| Winnie Tate, Riding Mistress | Barbara Gaye | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1757,10 +1861,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Irving Berlin |
 | Conductor | John Passaretti |
+| Lyricist | Irving Berlin |
 | Musical Director | Jay Blackton |
-| Orchestrator | Philip J Lang, Robert Russell Bennett, Ted Royal |
+| Orchestrator | Philip J Lang, Robert Russell Bennett, Russell Bennett, Ted Royal |
 | Vocal Arrangements | Joe Moon |
+| Vocal arrangements by | Joe Moon |
 | conductor | John Passaretti |
 | lyricist | Irving Berlin |
 | musical director | Jay Blackton |
@@ -1772,7 +1879,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Choreographer | Helen Tamaris |
+| Assistant to the Director | Ruth Mitchell |
+| Choreographer | Helen Tamaris, Helen Tamiris |
 | Director | Joshua Logan |
 | assistant to the director | Ruth Mitchell |
 | choreographer | Helen Tamiris |
@@ -1783,8 +1891,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lucinda Ballard |
+| Costume Designer | Lucinda Ballard |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | Lucinda Ballard |
 | lighting designer | Jo Mielziner |
 
@@ -1822,6 +1933,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Piano Arangements by | Helmy Kresa |
 | Piano Arrangements | Helmy Kresa |
 | music arrangements (piano) | Helmy Kresa |
 
@@ -1888,4 +2000,5 @@ On the ferry to the Governors Island match site, Dolly attempts to ruin Annie's 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Annie Get Your Gun (musical)](https://en.wikipedia.org/wiki/Annie_Get_Your_Gun_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/annie-get-your-gun-imperial-theatre-vault-0000006066): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/annie-get-your-gun-1440): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

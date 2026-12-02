@@ -274,6 +274,10 @@ people:
       role: "Staging"
       name: "James Light"
       person_id: "51810"
+    - department: "direction"
+      role: "Director"
+      name: "James Light"
+      person_id: "51810"
   producers:
     - role: "producer (in association with)"
       name: "Horace Liveright"
@@ -438,6 +442,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | James Light |
 | Staging | James Light |
 | director (staging) | James Light |
 
@@ -502,3 +507,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Rapid Transit (play)](https://en.wikipedia.org/wiki/Rapid_Transit_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/rapid-transit-10275): opening-night credits, orchestra and understudies.

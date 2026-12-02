@@ -245,6 +245,18 @@ people:
       role: "Costume Design"
       name: "Noel Taylor"
       person_id: "85110"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Noel Taylor"
+      person_id: "85110"
   producers:
     - role: "associate producer"
       name: "Michael Kasdan"
@@ -261,6 +273,9 @@ people:
     - role: "Associate Producer"
       name: "Michael Kasdan"
       person_id: "78834"
+    - role: "Producer"
+      name: "ANTA"
+      person_id: "ibdbp-anta"
   crew:
     - role: "stage manager"
       name: "Charles Kindl"
@@ -530,8 +545,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Noel Taylor |
+| Costume Designer | Noel Taylor |
 | Lighting Design | William Ritman |
+| Lighting Designer | William Ritman |
 | Scenic Design | William Ritman |
+| Scenic Designer | William Ritman |
 | costume designer | Noel Taylor |
 | lighting designer | William Ritman |
 
@@ -540,7 +558,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Michael Kasdan |
-| Producer | The American National Theatre and Academy, Theater 1973 |
+| Producer | ANTA, The American National Theatre and Academy, Theater 1973 |
 | associate producer | Michael Kasdan |
 | producer | 1973 |
 
@@ -604,5 +622,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Last of Mrs. Lincoln](https://en.wikipedia.org/wiki/The_Last_of_Mrs._Lincoln) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-last-of-mrs-lincoln-3159): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

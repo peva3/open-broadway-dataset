@@ -590,7 +590,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Carrie Pipperidge"
+      performer: "Joan Keenan"
+      person_id: "55943"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Mullin"
+      performer: "Ruth Miller"
+      person_id: "97324"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -626,6 +638,22 @@ people:
       role: "Music Orchestrator"
       name: "Don Walker"
       person_id: "24133"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "music"
+      role: "Lyricist"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Assistant to the Composer"
+      name: "Margot Hopkins"
+      person_id: "72880"
     - department: "writing"
       role: "source material (translation)"
       name: "Benjamin F Glazer"
@@ -638,6 +666,10 @@ people:
       role: "Adaptation from \"Liliom\" by"
       name: "Benjamin F Glazer"
       person_id: "9389"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
     - department: "direction"
       role: "choreographer"
       name: "Agnes De Mille"
@@ -658,6 +690,10 @@ people:
       role: "Choreographer"
       name: "Agnes de+Mille"
       person_id: "1397"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Robert Pagent"
+      person_id: "94634"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
@@ -678,6 +714,18 @@ people:
       role: "Costume Design"
       name: "Miles White"
       person_id: "79944"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Miles White"
+      person_id: "79944"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer"
       name: "Guild"
@@ -854,11 +902,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -997,7 +1043,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Carrie Pipperidge | Joan Keenan | Understudy/Swing |
+| Mrs. Mullin | Ruth Miller | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1024,8 +1073,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Composer | Margot Hopkins |
+| Composer | Richard Rodgers |
+| Lyricist | Oscar Hammerstein II |
 | Music Orchestrator | Don Walker |
 | Musical Director | Joseph Littau |
+| Orchestrator | Don Walker |
 | assistant to the composer | Margot Hopkins |
 | composer | Richard Rodgers |
 | dance music arranger | Trude Rittman |
@@ -1037,6 +1090,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant. to the Choreographer | Robert Pagent |
 | Choreographer | Agnes de+Mille |
 | Director | Rouben Mamoulian |
 | assistant to the choreographer | Robert Pagent |
@@ -1048,8 +1102,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Miles White |
+| Costume Designer | Miles White |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | Miles White |
 | scenic designer | Jo Mielziner |
 
@@ -1132,17 +1189,17 @@ As they wait, Jigger and Billy gamble with cards. They stake their shares of the
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Carousel (musical)](https://en.wikipedia.org/wiki/Carousel_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/carousel-majestic-theatre-vault-0000013229): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/carousel-1694): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

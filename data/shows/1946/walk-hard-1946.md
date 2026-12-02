@@ -197,12 +197,24 @@ people:
       role: "Staging"
       name: "Gilbert Weiss"
       person_id: "40513"
+    - department: "direction"
+      role: "Director"
+      name: "Gustav Blum"
+      person_id: "42246"
+    - department: "direction"
+      role: "Director"
+      name: "Gilbert Weiss"
+      person_id: "40513"
     - department: "design"
       role: "scenic designer"
       name: "John Wenger"
       person_id: "58811"
     - department: "design"
       role: "Scenic Design"
+      name: "John Wenger"
+      person_id: "58811"
+    - department: "design"
+      role: "Scenic Designer"
       name: "John Wenger"
       person_id: "58811"
   producers:
@@ -348,6 +360,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gilbert Weiss, Gustav Blum |
 | Staging | Gilbert Weiss, Gustav Blum |
 | director (staging) | Gilbert Weiss |
 
@@ -356,6 +369,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | John Wenger |
+| Scenic Designer | John Wenger |
 | scenic designer | John Wenger |
 
 ## Producing and Management
@@ -421,3 +435,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Walk Hard: The Dewey Cox Story](https://en.wikipedia.org/wiki/Walk_Hard%3A_The_Dewey_Cox_Story) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/walk-hard-473264): opening-night credits, orchestra and understudies.

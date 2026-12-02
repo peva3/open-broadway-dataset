@@ -393,12 +393,20 @@ people:
       role: "Staging"
       name: "Leontine Sagan"
       person_id: "66560"
+    - department: "direction"
+      role: "Director"
+      name: "Leontine Sagan"
+      person_id: "66560"
     - department: "design"
       role: "scenic designer"
       name: "Stewart Chaney"
       person_id: "101745"
     - department: "design"
       role: "Scenic Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Stewart Chaney"
       person_id: "101745"
   producers:
@@ -566,6 +574,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Leontine Sagan |
 | Staging | Leontine Sagan |
 | director (staging) | Leontine Sagan |
 
@@ -574,6 +583,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Stewart Chaney |
+| Scenic Designer | Stewart Chaney |
 | scenic designer | Stewart Chaney |
 
 ## Producing and Management
@@ -628,3 +638,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/o-evening-star-12055): opening-night credits, orchestra and understudies.

@@ -177,6 +177,10 @@ people:
       role: "Playwright"
       name: "Richard Bean"
       person_id: "92509"
+    - department: "writing"
+      role: "Writer"
+      name: "Richard Bean"
+      person_id: "92509"
     - department: "direction"
       role: "director"
       name: "Daniel Sullivan"
@@ -225,6 +229,26 @@ people:
       role: "Artistic Director, Manhattan Theatre Club"
       name: "Lynne Meadow"
       person_id: "70508"
+    - department: "direction"
+      role: "MTC Director of Production"
+      name: "Joshua Helman"
+      person_id: "60357"
+    - department: "direction"
+      role: "MTC Director of Artistic Operations"
+      name: "Amy Gilkes Loe"
+      person_id: "pbp-amygilkesloe"
+    - department: "direction"
+      role: "MTC Director of Marketing"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
+    - department: "direction"
+      role: "MTC Director of Play Development"
+      name: "Elizabeth Rothman"
+      person_id: "pbp-elizabethrothman"
+    - department: "direction"
+      role: "MTC Director of Development"
+      name: "Lynne Randall"
+      person_id: "70514"
     - department: "design"
       role: "hair and make-up designer"
       name: "Anne Ford Coates"
@@ -285,6 +309,50 @@ people:
       role: "Associate Sound Designer"
       name: "Patrick Calhoun"
       person_id: "pbp-patrickcalhoun"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Rockwell"
+      person_id: "22204"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Kaye Voyce"
+      person_id: "62912"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Justin Townsend"
+      person_id: "61605"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Lindsay Jones"
+      person_id: "67855"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Anne Ford Coates"
+      person_id: "5818"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Anne Ford Coates"
+      person_id: "5818"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Dick Jaris"
+      person_id: "23481"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Brandon Bagwell"
+      person_id: "pbp-brandonbagwell"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Sarah Johnston"
+      person_id: "98747"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Patrick Calhoun"
+      person_id: "pbp-patrickcalhoun"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Amanda Gladu"
+      person_id: "pbp-amandagladu"
   producers:
     - role: "producer (executive producer, manhattan theatre club)"
       name: "Barry Grove"
@@ -304,6 +372,12 @@ people:
     - role: "Executive Producer, Manhattan Theatre Club"
       name: "Barry Grove"
       person_id: "8536"
+    - role: "MTC Associate Artistic Producer"
+      name: "Stephen M Kaus"
+      person_id: "101330"
+    - role: "MTC Line Producer"
+      name: "Nicki Hunter"
+      person_id: "pbp-nickihunter"
   crew:
     - role: "general manager"
       name: "Florie Seery"
@@ -347,6 +421,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -531,6 +608,11 @@ No music credits recorded.
 | Director of Play Development, Manhattan Theatre Club | Elizabeth Rothman |
 | Director of Production, Manhattan Theatre Club | Joshua Helman |
 | Fight Director | Thomas Schall |
+| MTC Director of Artistic Operations | Amy Gilkes Loe |
+| MTC Director of Development | Lynne Randall |
+| MTC Director of Marketing | Debra Waxman Pilla |
+| MTC Director of Play Development | Elizabeth Rothman |
+| MTC Director of Production | Joshua Helman |
 | director | Daniel Sullivan |
 | fight director | Thomas Schall |
 | producer (artistic director, manhattan theatre club) | Lynne Meadow |
@@ -539,15 +621,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Amanda Gladu |
 | Assistant Costume Designer | Amanda Gladu |
+| Associate Lighting Design | Brandon Bagwell, Sarah Johnston |
 | Associate Lighting Designer | Brandon Bagwell, Sarah Johnston |
+| Associate Scenic Design | Dick Jaris |
 | Associate Scenic Designer | Richard Jaris |
+| Associate Sound Design | Patrick Calhoun |
 | Associate Sound Designer | Patrick Calhoun |
 | Costume Design | Kaye Voyce |
+| Costume Designer | Kaye Voyce |
 | Hair & Makeup Design | Anne Ford Coates |
+| Hair Designer | Anne Ford Coates |
 | Lighting Design | Justin Townsend |
+| Lighting Designer | Justin Townsend |
+| Make-up Designer | Anne Ford Coates |
 | Original Music & Sound Design | Lindsay Jones |
 | Scenic Design | David Rockwell |
+| Scenic Designer | David Rockwell |
+| Sound Designer | Lindsay Jones |
 | costume designer | Kaye Voyce |
 | hair and make-up designer | Anne Ford Coates |
 | lighting designer | Justin Townsend |
@@ -561,6 +653,8 @@ No music credits recorded.
 | Associate Artistic Producer, Manhattan Theatre Club | Stephen M Kaus |
 | Executive Producer, Manhattan Theatre Club | Barry Grove |
 | Line Producer, Manhattan Theatre Club | Nicki Hunter |
+| MTC Associate Artistic Producer | Stephen M Kaus |
+| MTC Line Producer | Nicki Hunter |
 | Producer | Manhattan+Theatre+Club |
 | producer | Manhattan+Theatre+Club |
 | producer (executive producer, manhattan theatre club) | Barry Grove |
@@ -574,7 +668,7 @@ No music credits recorded.
 | Company Manager | Robert Carroll |
 | General Manager | Florie Seery |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Amy Kass, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
+| Press Representative | Amy Kass, Boneau  Bryan Brown, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
 | Production Stage Manager | Kevin Bertolacci |
 | Stage Manager | Janet Takami |
 | general manager | Florie Seery |
@@ -636,4 +730,5 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/the-nap-samuel-j-friedman-theatre-2018-2019): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-nap-517583): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

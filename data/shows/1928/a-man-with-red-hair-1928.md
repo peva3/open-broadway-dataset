@@ -124,6 +124,10 @@ people:
       role: "Staging"
       name: "John D Williams"
       person_id: "57219"
+    - department: "direction"
+      role: "Director"
+      name: "John D Williams"
+      person_id: "57219"
   producers:
     - role: "producer"
       name: "Charles L Wagner"
@@ -253,6 +257,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John D Williams |
 | Staging | John D Williams |
 | director (staging) | John D Williams |
 
@@ -312,3 +317,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-man-with-red-hair-10770): opening-night credits, orchestra and understudies.

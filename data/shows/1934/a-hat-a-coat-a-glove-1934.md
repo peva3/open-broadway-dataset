@@ -151,12 +151,24 @@ people:
       role: "Staging"
       name: "Crosby Gaige"
       person_id: "20060"
+    - department: "direction"
+      role: "Director"
+      name: "Crosby Gaige"
+      person_id: "20060"
+    - department: "direction"
+      role: "Director"
+      name: "Robert C Fischer"
+      person_id: "93833"
     - department: "design"
       role: "scenic designer"
       name: "Aline Bernstein"
       person_id: "3554"
     - department: "design"
       role: "Scenic Design"
+      name: "Aline Bernstein"
+      person_id: "3554"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Aline Bernstein"
       person_id: "3554"
   producers:
@@ -293,6 +305,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Crosby Gaige, Robert C Fischer |
 | Staging | Crosby Gaige |
 
 ## Design
@@ -300,6 +313,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Aline Bernstein |
+| Scenic Designer | Aline Bernstein |
 | scenic designer | Aline Bernstein |
 
 ## Producing and Management
@@ -356,3 +370,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-hat-a-coat-a-glove-11553): opening-night credits, orchestra and understudies.

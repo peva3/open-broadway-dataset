@@ -221,6 +221,14 @@ people:
       role: "Costume Design"
       name: "Tanya Moiseiwitsch"
       person_id: "103065"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tanya Moiseiwitsch"
+      person_id: "103065"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Tanya Moiseiwitsch"
+      person_id: "103065"
   producers:
     - role: "Producer"
       name: "David Merrick"
@@ -298,6 +306,9 @@ people:
     - role: "Press Representative"
       name: "Harvey B Sabinson"
       person_id: "44551"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -505,7 +516,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Tanya Moiseiwitsch |
+| Costume Designer | Tanya Moiseiwitsch |
 | Scenic Design | Tanya Moiseiwitsch |
+| Scenic Designer | Tanya Moiseiwitsch |
 | scenic designer | Tanya Moiseiwitsch |
 
 ## Producing and Management
@@ -518,7 +531,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, Fred Golden, The Blaine Thompson Agency |
 | Assistant Company Manager | Roy A Somlyo |
 | Company Manager | Harold Kusell, Tom Powers |
 | General Manager | Jack Schlissel |
@@ -588,4 +601,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Matchmaker (play)](https://en.wikipedia.org/wiki/The_Matchmaker_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-matchmaker-2561): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

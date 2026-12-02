@@ -193,6 +193,10 @@ people:
       role: "adaptation"
       name: "Paul Sills"
       person_id: "87989"
+    - department: "direction"
+      role: "Director"
+      name: "Paul Sills"
+      person_id: "87989"
     - department: "design"
       role: "lighting designer"
       name: "H R Poindexter"
@@ -213,6 +217,18 @@ people:
       role: "Settings and Projections"
       name: "Michael Devine"
       person_id: "pbp-michaeldevine"
+    - department: "design"
+      role: "Settings and Projections by"
+      name: "Michael Devine"
+      person_id: "pbp-michaeldevine"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Stephanie Kline"
+      person_id: "101148"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "H R Poindexter"
+      person_id: "42697"
   producers:
     - role: "assistant to the producer"
       name: "Lesly Horn"
@@ -229,6 +245,12 @@ people:
     - role: "Producer"
       name: "Zev Buffman"
       person_id: "pbp-zevbuffman"
+    - role: "Producer"
+      name: "Zev Bufman"
+      person_id: "112585"
+    - role: "Assistant to the Producer"
+      name: "Lesly Horn"
+      person_id: "66797"
   crew:
     - role: "production stage manager"
       name: "David Barber"
@@ -257,6 +279,15 @@ people:
     - role: "Advertising"
       name: "Jeffrey Ash"
       person_id: "pbp-jeffreyash"
+    - role: "Press Representative"
+      name: "Springer Associates, Inc."
+      person_id: "ibdbp-springerassociatesinc"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
+    - role: "Advertising"
+      name: "Jeff Ash"
+      person_id: "54137"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -544,15 +575,20 @@ No guest appearances recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Paul Sills |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
 | Costume Design | Stephanie Kline |
+| Costume Designer | Stephanie Kline |
 | Lighting Design | H R Poindexter |
+| Lighting Designer | H R Poindexter |
 | Settings and Projections | Michael Devine |
+| Settings and Projections by | Michael Devine |
 | costume designer | Stephanie Kline |
 | lighting designer | H R Poindexter |
 
@@ -560,7 +596,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Viola Spolin, Zev Buffman |
+| Assistant to the Producer | Lesly Horn |
+| Producer | Viola Spolin, Zev Buffman, Zev Bufman |
 | assistant to the producer | Lesly Horn |
 | producer | Zev Bufman |
 | producer (in association with) | The Shubert Organization |
@@ -569,9 +606,9 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Jeffrey Ash, The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, Jeff Ash, Jeffrey Ash, The Blaine Thompson Agency |
 | General Manager | Robert Kamlot |
-| Press Representative | Springer Associates PR |
+| Press Representative | Springer Associates PR, Springer Associates, Inc. |
 | Production Stage Manager | David Barber |
 | advertising | Jeff Ash |
 | general manager | Robert Kamlot |
@@ -641,5 +678,6 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Paul Sills' Story Theatre](https://en.wikipedia.org/wiki/Paul_Sills%27_Story_Theatre) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/paul-sills-story-theatre-3091): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

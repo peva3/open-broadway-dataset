@@ -123,6 +123,10 @@ people:
       role: "Writer"
       name: "Hugh Stanislaus Stange"
       person_id: "47739"
+    - department: "writing"
+      role: "Writer"
+      name: "Hugh Stange"
+      person_id: "47738"
     - department: "direction"
       role: "director"
       name: "Hugh Stange"
@@ -135,6 +139,10 @@ people:
       role: "Director"
       name: "Hugh Stanislaus Stange"
       person_id: "47739"
+    - department: "direction"
+      role: "Director"
+      name: "Hugh Stange"
+      person_id: "47738"
   producers:
     - role: "Producer"
       name: "John Golden"
@@ -259,7 +267,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Director | Hugh Stanislaus Stange, John Golden |
+| Director | Hugh Stange, Hugh Stanislaus Stange, John Golden |
 | director | Hugh Stange |
 
 ## Design
@@ -317,3 +325,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/after-tomorrow-11399): opening-night credits, orchestra and understudies.

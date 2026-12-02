@@ -469,6 +469,26 @@ people:
       role: "Musical Director"
       name: "Ivan Rudisill"
       person_id: "49128"
+    - department: "music"
+      role: "Lyricist"
+      name: "Bert Kalmar"
+      person_id: "9878"
+    - department: "music"
+      role: "Composer"
+      name: "Harry Ruby"
+      person_id: "44357"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Guy Bolton"
+      person_id: "42312"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Bert Kalmar"
+      person_id: "9878"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Harry Ruby"
+      person_id: "44357"
     - department: "direction"
       role: "director (staging)"
       name: "John Harwood"
@@ -489,6 +509,10 @@ people:
       role: "Choreographer"
       name: "LeRoy Prinz"
       person_id: "65462"
+    - department: "direction"
+      role: "Director"
+      name: "John Harwood"
+      person_id: "57668"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -505,6 +529,14 @@ people:
       role: "Costume Design"
       name: "Kiviette"
       person_id: "pbp-kiviette"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Kiviette"
+      person_id: "pbp-kiviette"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -512,6 +544,9 @@ people:
     - role: "Producer"
       name: "Bolton, Kalmar &amp; Ruby, Ltd."
       person_id: "pbp-boltonkalmaramprubyltd"
+    - role: "Producer"
+      name: "Bolton, Kalmar & Ruby, Ltd."
+      person_id: "ibdbp-boltonkalmarrubyltd"
   crew: []
   orchestra: []
   replacements: []
@@ -686,6 +721,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Harry Ruby |
+| Lyricist | Bert Kalmar |
 | Musical Director | Ivan Rudisill |
 | musical director | Ivan Rudisill |
 
@@ -694,6 +731,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | John Boyle, LeRoy Prinz |
+| Director | John Harwood |
 | Staging | John Harwood |
 | choreographer | LeRoy Prinz |
 | director (staging) | John Harwood |
@@ -703,7 +741,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Kiviette |
+| Costume Designer | Kiviette |
 | Scenic Design | Raymond Sovey |
+| Scenic Designer | Raymond Sovey |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Raymond Sovey |
 
@@ -711,7 +751,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Bolton, Kalmar &amp; Ruby, Ltd. |
+| Producer | Bolton, Kalmar & Ruby, Ltd., Bolton, Kalmar &amp; Ruby, Ltd. |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -763,3 +803,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Top Speed (musical)](https://en.wikipedia.org/wiki/Top_Speed_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/top-speed-11013): opening-night credits, orchestra and understudies.

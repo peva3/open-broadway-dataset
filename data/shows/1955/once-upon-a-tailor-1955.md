@@ -98,6 +98,10 @@ people:
       role: "Incidental Music"
       name: "Sol Kaplan"
       person_id: "100470"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Sol Kaplan"
+      person_id: "100470"
     - department: "writing"
       role: "playwright"
       name: "Baruch Lumet"
@@ -116,6 +120,10 @@ people:
       person_id: "59389"
     - department: "direction"
       role: "Staging"
+      name: "Joseph Anthony"
+      person_id: "59389"
+    - department: "direction"
+      role: "Director"
       name: "Joseph Anthony"
       person_id: "59389"
     - department: "design"
@@ -138,6 +146,18 @@ people:
       role: "Lighting Design"
       name: "Paul Morrison"
       person_id: "87854"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Morrison"
+      person_id: "87854"
   producers:
     - role: "producer"
       name: "George Boroff"
@@ -158,6 +178,9 @@ people:
     - role: "Stage Manager"
       name: "Theodore Mann"
       person_id: "104166"
+    - role: "Production Stage Manager"
+      name: "James Gelb"
+      person_id: "51555"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -293,12 +316,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Sol Kaplan |
+| Incidental music by | Sol Kaplan |
 | composer (incidental music) | Sol Kaplan |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Joseph Anthony |
 | Staging | Joseph Anthony |
 | director (staging) | Joseph Anthony |
 
@@ -307,8 +332,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Paul Morrison |
+| Costume Designer | Paul Morrison |
 | Lighting Design | Paul Morrison |
+| Lighting Designer | Paul Morrison |
 | Scenic Design | Boris Aronson |
+| Scenic Designer | Boris Aronson |
 | lighting designer | Paul Morrison |
 | scenic designer | Boris Aronson |
 
@@ -323,6 +351,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | James Gelb |
 | Stage Manager | Theodore Mann |
 | production stage manager | James Gelb |
 | stage manager | Theodore Mann |
@@ -372,4 +401,5 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/once-upon-a-tailor-2518): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

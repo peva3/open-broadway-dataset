@@ -120,6 +120,9 @@ people:
     - role: "Producer"
       name: "Liane Carrera"
       person_id: "67124"
+    - role: "Producer"
+      name: "Anna Held Jr."
+      person_id: "5569"
   crew: []
   orchestra: []
   replacements: []
@@ -250,7 +253,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Liane Carrera |
+| Producer | Anna Held Jr., Liane Carrera |
 | producer | Anna Held Jr. |
 
 ## Stage Crew
@@ -299,3 +302,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/restless-women-10537): opening-night credits, orchestra and understudies.

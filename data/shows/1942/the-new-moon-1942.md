@@ -303,6 +303,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Julie"
+      performer: "Doris Patston"
+      person_id: "24739"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -319,8 +326,28 @@ people:
       role: "Musical Director"
       name: "Joseph Tushinsky"
       person_id: "60072"
+    - department: "music"
+      role: "Composer"
+      name: "Sigmund Romberg"
+      person_id: "100216"
+    - department: "music"
+      role: "Lyricist"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
     - department: "writing"
       role: "bookwriter"
+      name: "Laurence Schwab"
+      person_id: "65142"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Frank Mandel"
+      person_id: "35716"
+    - department: "writing"
+      role: "Book Writer"
       name: "Laurence Schwab"
       person_id: "65142"
     - department: "direction"
@@ -329,6 +356,10 @@ people:
       person_id: "58346"
     - department: "direction"
       role: "Staging"
+      name: "John Pierce"
+      person_id: "58346"
+    - department: "direction"
+      role: "Director"
       name: "John Pierce"
       person_id: "58346"
   producers:
@@ -436,6 +467,7 @@ No pre-Broadway engagement recorded.
 | Fouchette; Singer | Carl Nelson |
 | Jacques | George Mitchell |
 | Julie | Doris Patson |
+| Julie | Doris Patston |
 | Marianne | Ruby Mercer |
 | Monsieur Beaunoir | George Leonard |
 | Phillippe | Everett West |
@@ -487,6 +519,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Sigmund Romberg |
+| Lyricist | Oscar Hammerstein II |
 | Musical Director | Joseph Tushinsky |
 | composer | Sigmund Romberg |
 | musical director | Joseph Tushinsky |
@@ -495,6 +529,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Pierce |
 | Staging | John Pierce |
 | director (staging) | John Pierce |
 
@@ -558,3 +593,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The New Moon](https://en.wikipedia.org/wiki/The_New_Moon) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-new-moon-480013): opening-night credits, orchestra and understudies.

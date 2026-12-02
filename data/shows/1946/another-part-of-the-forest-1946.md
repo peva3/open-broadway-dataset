@@ -169,6 +169,26 @@ people:
       role: "Costume Design"
       name: "Lucinda Ballard"
       person_id: "69975"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+    - department: "design"
+      role: "Assistant designer to Mr. Mielziner"
+      name: "John Harvey"
+      person_id: "57667"
+    - department: "design"
+      role: "Assistant designer to Lucinda Ballard"
+      name: "Anna Hill Johnstone"
+      person_id: "5570"
   producers:
     - role: "producer"
       name: "Kermit Bloomgarden"
@@ -176,7 +196,25 @@ people:
     - role: "Producer"
       name: "Kermit Bloomgarden"
       person_id: "63551"
-  crew: []
+    - role: "Assistant to the Producer"
+      name: "Coby Ruskin"
+      person_id: "19244"
+  crew:
+    - role: "General Manager"
+      name: "Max Allentuck"
+      person_id: "77291"
+    - role: "Production Stage Manager"
+      name: "Richard Beckhard"
+      person_id: "92510"
+    - role: "Casting consultant"
+      name: "Jane Broder"
+      person_id: "52490"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Anne Woll"
+      person_id: "5946"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -257,7 +295,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -359,9 +396,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant designer to Lucinda Ballard | Anna Hill Johnstone |
+| Assistant designer to Mr. Mielziner | John Harvey |
 | Costume Design | Lucinda Ballard |
+| Costume Designer | Lucinda Ballard |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | Lucinda Ballard |
 | scenic designer | Jo Mielziner |
 
@@ -369,12 +411,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Coby Ruskin |
 | Producer | Kermit Bloomgarden |
 | producer | Kermit Bloomgarden |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Casting consultant | Jane Broder |
+| General Manager | Max Allentuck |
+| Press Representative | Anne Woll, Richard Maney |
+| Production Stage Manager | Richard Beckhard |
 
 ## Orchestra
 
@@ -412,7 +460,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
@@ -424,5 +471,6 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Another Part of the Forest](https://en.wikipedia.org/wiki/Another_Part_of_the_Forest) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/another-part-of-the-forest-1485): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

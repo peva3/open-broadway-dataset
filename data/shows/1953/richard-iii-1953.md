@@ -623,6 +623,10 @@ people:
       role: "Conductor"
       name: "Alex North"
       person_id: "2530"
+    - department: "music"
+      role: "Composer"
+      name: "Alex North"
+      person_id: "2530"
     - department: "writing"
       role: "playwright"
       name: "William Shakespeare"
@@ -639,6 +643,10 @@ people:
       role: "Staging"
       name: "Margaret Webster"
       person_id: "72713"
+    - department: "direction"
+      role: "Director"
+      name: "Margaret Webster"
+      person_id: "72713"
     - department: "design"
       role: "costume designer"
       name: "Emeline Roche"
@@ -651,6 +659,10 @@ people:
       role: "Costume Design"
       name: "Emeline C Roche"
       person_id: "30543"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Emeline Roche"
+      person_id: "30546"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -875,6 +887,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Alex North |
 | Conductor | Alex North |
 | conductor | Alex North |
 
@@ -882,6 +895,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Margaret Webster |
 | Staging | Margaret Webster |
 | director (staging) | Margaret Webster |
 
@@ -890,6 +904,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Emeline C Roche |
+| Costume Designer | Emeline Roche |
 | costume designer | Emeline Roche |
 | production designer | Richard Whorf |
 
@@ -965,3 +980,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Richard III (play)](https://en.wikipedia.org/wiki/Richard_III_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/richard-iii-city-center-vault-0000013498): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/richard-iii-477875): opening-night credits, orchestra and understudies.

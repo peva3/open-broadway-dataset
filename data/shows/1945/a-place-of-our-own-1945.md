@@ -137,6 +137,10 @@ people:
       role: "Staging"
       name: "Elliott Nugent"
       person_id: "30081"
+    - department: "direction"
+      role: "Director"
+      name: "Elliott Nugent"
+      person_id: "30081"
     - department: "design"
       role: "costume designer"
       name: "Lucinda Ballard"
@@ -153,6 +157,14 @@ people:
       role: "Costume Design"
       name: "Lucinda Ballard"
       person_id: "69975"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lucinda Ballard"
+      person_id: "69975"
   producers:
     - role: "producer (in association with)"
       name: "Elliott Nugent"
@@ -163,7 +175,16 @@ people:
     - role: "Producer"
       name: "John Golden"
       person_id: "57569"
-  crew: []
+  crew:
+    - role: "General Manager"
+      name: "John Pollock"
+      person_id: "pbp-johnpollock"
+    - role: "Stage Manager"
+      name: "Robert Burton"
+      person_id: "93826"
+    - role: "Press Representative"
+      name: "Bernard Simon"
+      person_id: "9686"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -207,7 +228,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -285,6 +305,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Elliott Nugent |
 | Staging | Elliott Nugent |
 
 ## Design
@@ -292,7 +313,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lucinda Ballard |
+| Costume Designer | Lucinda Ballard |
 | Scenic Design | Raymond Sovey |
+| Scenic Designer | Raymond Sovey |
 | costume designer | Lucinda Ballard |
 | scenic designer | Raymond Sovey |
 
@@ -306,7 +329,11 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| General Manager | John Pollock |
+| Press Representative | Bernard Simon |
+| Stage Manager | Robert Burton |
 
 ## Orchestra
 
@@ -340,7 +367,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -352,3 +378,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-place-of-our-own-1692): opening-night credits, orchestra and understudies.

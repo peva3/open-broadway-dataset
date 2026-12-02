@@ -121,6 +121,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Gaston General St. Pé's Secretary"
+      performer: "John Stewart"
+      person_id: "58610"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -131,6 +138,10 @@ people:
       person_id: "57752"
     - department: "music"
       role: "Incidental Music"
+      name: "John Hotchkis"
+      person_id: "57752"
+    - department: "music"
+      role: "Incidental music by"
       name: "John Hotchkis"
       person_id: "57752"
     - department: "writing"
@@ -149,12 +160,20 @@ people:
       role: "Director"
       name: "Harold Clurman"
       person_id: "43235"
+    - department: "direction"
+      role: "Managing Director for the Coronet Theatre"
+      name: "Louis A Lotito"
+      person_id: "68977"
     - department: "design"
       role: "scenic designer"
       name: "Ben Edwards"
       person_id: "9169"
     - department: "design"
       role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Ben Edwards"
       person_id: "9169"
   producers:
@@ -219,6 +238,9 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner"
       person_id: "65400"
+    - role: "General Manager"
+      name: "Oscar Olesen"
+      person_id: "86252"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -425,6 +447,7 @@ No pre-Broadway engagement recorded.
 | Father Ambrose | William Hansen |
 | First Maid | Frieda Altman |
 | Gaston | Johnny Stewart |
+| Gaston General St. Pé's Secretary | John Stewart |
 | General St. Pé | Ralph Richardson |
 | Mlle. de St.-Euverte | Meriel Forbes |
 | Mme. DuPont-Fredaine | Louise Kirtland |
@@ -453,6 +476,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | John Hotchkis |
+| Incidental music by | John Hotchkis |
 | composer | John Hotchkis |
 
 ## Direction and Choreography
@@ -460,6 +484,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Director | Harold Clurman |
+| Managing Director for the Coronet Theatre | Louis A Lotito |
 | director | Harold Clurman |
 
 ## Design
@@ -467,6 +492,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Ben Edwards |
+| Scenic Designer | Ben Edwards |
 | scenic designer | Ben Edwards |
 
 ## Producing and Management
@@ -485,7 +511,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | Chester Doherty, Jonathan Anderson |
 | Casting | Terry Fay |
 | Company Manager | Harold Kusell |
-| General Manager | Oscar E Olesen |
+| General Manager | Oscar E Olesen, Oscar Olesen |
 | Press Representative | Abner D Klipstein |
 | Production Stage Manager | Frederic de Wilde |
 | advertising | Lawrence Weiner |
@@ -553,5 +579,6 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Waltz of the Toreadors](https://en.wikipedia.org/wiki/The_Waltz_of_the_Toreadors) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-waltz-of-the-toreadors-coronet-theatre-vault-0000013468): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-waltz-of-the-toreadors-2603/): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

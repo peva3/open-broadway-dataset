@@ -241,6 +241,10 @@ people:
       role: "Writer"
       name: "Robert E Sherwood"
       person_id: "94033"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert Emmet Sherwood"
+      person_id: "ibdbp-robertemmetsherwood"
     - department: "direction"
       role: "director"
       name: "C Worthington Miner"
@@ -249,12 +253,20 @@ people:
       role: "Director"
       name: "Worthington Miner"
       person_id: "112130"
+    - department: "direction"
+      role: "Director"
+      name: "C Worthington Miner"
+      person_id: "13876"
     - department: "design"
       role: "scenic designer"
       name: "Aline Bernstein"
       person_id: "3554"
     - department: "design"
       role: "Scenic Design"
+      name: "Aline Bernstein"
+      person_id: "3554"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Aline Bernstein"
       person_id: "3554"
   producers:
@@ -420,7 +432,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Director | Worthington Miner |
+| Director | C Worthington Miner, Worthington Miner |
 | director | C Worthington Miner |
 
 ## Design
@@ -428,6 +440,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Aline Bernstein |
+| Scenic Designer | Aline Bernstein |
 | scenic designer | Aline Bernstein |
 
 ## Producing and Management
@@ -488,3 +501,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Reunion in Vienna](https://en.wikipedia.org/wiki/Reunion_in_Vienna) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/reunion-in-vienna-10415): opening-night credits, orchestra and understudies.

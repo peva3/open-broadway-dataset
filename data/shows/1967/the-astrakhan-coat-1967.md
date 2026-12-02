@@ -144,6 +144,10 @@ people:
       role: "Writer"
       name: "Pauline Macauley"
       person_id: "88277"
+    - department: "writing"
+      role: "Writer"
+      name: "Pauline Macaulay"
+      person_id: "ibdbp-paulinemacaulay"
     - department: "direction"
       role: "director"
       name: "Donald McWhinnie"
@@ -170,6 +174,18 @@ people:
       person_id: "68218"
     - department: "design"
       role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lloyd Burlingame"
+      person_id: "68218"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lloyd Burlingame"
+      person_id: "68218"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Martin Aronstein"
       person_id: "75210"
   producers:
@@ -338,8 +354,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lloyd Burlingame |
+| Costume Designer | Lloyd Burlingame |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | Scenic Design | Lloyd Burlingame |
+| Scenic Designer | Lloyd Burlingame |
 | lighting designer | Martin Aronstein |
 | scenic designer | Lloyd Burlingame |
 
@@ -401,3 +420,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-astrakhan-coat-3368): opening-night credits, orchestra and understudies.

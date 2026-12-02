@@ -341,6 +341,14 @@ people:
       role: "Composer"
       name: "Rudolf Friml"
       person_id: "96776"
+    - department: "music"
+      role: "Lyricist"
+      name: "Otto Harbach"
+      person_id: "86350"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Otto Harbach"
+      person_id: "86350"
     - department: "direction"
       role: "art director"
       name: "Charles Baatz"
@@ -353,12 +361,20 @@ people:
       role: "Staging"
       name: "Milton Aborn"
       person_id: "80047"
+    - department: "direction"
+      role: "Director"
+      name: "Milton Aborn"
+      person_id: "80047"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - department: "design"
       role: "Costume Design"
+      name: "Brooks"
+      person_id: "82660"
+    - department: "design"
+      role: "Costume Designer"
       name: "Brooks"
       person_id: "82660"
   producers:
@@ -515,6 +531,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | Rudolf Friml |
+| Lyricist | Otto Harbach |
 | Musical Director | Louis Kroll |
 | bookwriter/lyricist | Otto Hauerbach |
 | composer | Rudolf Friml |
@@ -524,6 +541,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Milton Aborn |
 | Staging | Milton Aborn |
 | art director | Charles Baatz |
 | director (staging) | Milton Aborn |
@@ -533,6 +551,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Brooks |
+| Costume Designer | Brooks |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
@@ -591,3 +610,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-firefly-11453): opening-night credits, orchestra and understudies.

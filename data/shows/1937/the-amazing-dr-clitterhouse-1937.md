@@ -148,12 +148,20 @@ people:
       role: "Staging"
       name: "Lewis Allen"
       person_id: "66985"
+    - department: "direction"
+      role: "Director"
+      name: "Lewis Allen"
+      person_id: "66985"
     - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
     - department: "design"
       role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Raymond Sovey"
       person_id: "91802"
   producers:
@@ -166,7 +174,22 @@ people:
     - role: "Producer"
       name: "Gilbert Miller"
       person_id: "40491"
-  crew: []
+  crew:
+    - role: "General Manager"
+      name: "Harry Fleischman"
+      person_id: "43965"
+    - role: "Company Manager"
+      name: "Lodewick Vroom"
+      person_id: "68275"
+    - role: "Stage Manager"
+      name: "James Jolley"
+      person_id: "51718"
+    - role: "Assistant Stage Manager"
+      name: "David Gray Jr."
+      person_id: "21791"
+    - role: "Press Representative"
+      name: "Bernard Simon"
+      person_id: "9686"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -209,7 +232,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -296,6 +318,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Lewis Allen |
 | Staging | Lewis Allen |
 | director (staging) | Lewis Allen |
 
@@ -304,6 +327,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Raymond Sovey |
+| Scenic Designer | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
@@ -316,7 +340,13 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | David Gray Jr. |
+| Company Manager | Lodewick Vroom |
+| General Manager | Harry Fleischman |
+| Press Representative | Bernard Simon |
+| Stage Manager | James Jolley |
 
 ## Orchestra
 
@@ -353,7 +383,6 @@ The doctor is ultimately caught by his friend, Inspector Lane, and placed on tri
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
@@ -365,3 +394,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Amazing Dr. Clitterhouse](https://en.wikipedia.org/wiki/The_Amazing_Dr._Clitterhouse) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-amazing-dr-clitterhouse-12203): opening-night credits, orchestra and understudies.

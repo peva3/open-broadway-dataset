@@ -99,6 +99,10 @@ people:
       role: "Staging"
       name: "Gerald Savory"
       person_id: "39939"
+    - department: "direction"
+      role: "Director"
+      name: "Gerald Savory"
+      person_id: "39939"
     - department: "design"
       role: "scenic designer"
       name: "Frederick Fox"
@@ -109,6 +113,14 @@ people:
       person_id: "36919"
     - department: "design"
       role: "Lighting Design"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Frederick Fox"
       person_id: "36919"
   producers:
@@ -249,6 +261,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gerald Savory |
 | Staging | Gerald Savory |
 | director (staging) | Gerald Savory |
 
@@ -257,7 +270,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Frederick Fox |
+| Lighting Designer | Frederick Fox |
 | Scenic Design | Frederick Fox |
+| Scenic Designer | Frederick Fox |
 | scenic designer | Frederick Fox |
 
 ## Producing and Management
@@ -313,3 +328,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Little Brown Jug](https://en.wikipedia.org/wiki/Little_Brown_Jug) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/little-brown-jug-1776): opening-night credits, orchestra and understudies.

@@ -139,11 +139,27 @@ people:
       role: "Scenic Design"
       name: "Edward Gilbert"
       person_id: "27913"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Edward Gilbert"
+      person_id: "27913"
   producers:
     - role: "Producer"
       name: "Robert Keith"
       person_id: "94337"
-  crew: []
+  crew:
+    - role: "Company Manager"
+      name: "Gilman Haskell"
+      person_id: "40570"
+    - role: "Stage Manager"
+      name: "Paul Porter"
+      person_id: "87919"
+    - role: "Press Representative"
+      name: "CP Greneker"
+      person_id: "13932"
+    - role: "Press Representative"
+      name: "Stanley Seiden"
+      person_id: "100949"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -187,7 +203,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -271,6 +286,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Edward Gilbert |
+| Scenic Designer | Edward Gilbert |
 | scenic designer | Edward Gilbert |
 
 ## Producing and Management
@@ -281,7 +297,11 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | Gilman Haskell |
+| Press Representative | CP Greneker, Stanley Seiden |
+| Stage Manager | Paul Porter |
 
 ## Orchestra
 
@@ -312,7 +332,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -324,3 +343,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/no-way-out-1591): opening-night credits, orchestra and understudies.

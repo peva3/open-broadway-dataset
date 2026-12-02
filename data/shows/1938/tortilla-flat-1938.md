@@ -114,6 +114,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Caporal"
+      performer: "Peter Beauvais"
+      person_id: "89018"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -134,12 +141,20 @@ people:
       role: "Staging"
       name: "Jack Kirkland"
       person_id: "50385"
+    - department: "direction"
+      role: "Director"
+      name: "Jack Kirkland"
+      person_id: "50385"
     - department: "design"
       role: "scenic designer"
       name: "Mordecai Gorelik"
       person_id: "81777"
     - department: "design"
       role: "Scenic Design"
+      name: "Mordecai Gorelik"
+      person_id: "81777"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Mordecai Gorelik"
       person_id: "81777"
   producers:
@@ -236,6 +251,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Big Joe Portagee | Harold Moffet |
+| Caporal | Peter Beauvais |
 | Caporal | Peter Beauvis |
 | Danny | Edward Woods |
 | Emilio | Samson Gordon |
@@ -270,6 +286,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jack Kirkland |
 | Staging | Jack Kirkland |
 | director (staging) | Jack Kirkland |
 
@@ -278,6 +295,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Mordecai Gorelik |
+| Scenic Designer | Mordecai Gorelik |
 | scenic designer | Mordecai Gorelik |
 
 ## Producing and Management
@@ -333,3 +351,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/tortilla-flat-10711): opening-night credits, orchestra and understudies.

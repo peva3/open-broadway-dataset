@@ -270,6 +270,14 @@ people:
       role: "Costume Design"
       name: "David Ffolkes"
       person_id: "21728"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David Ffolkes"
+      person_id: "21728"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -277,6 +285,9 @@ people:
     - role: "Producer"
       name: "American Repertory Theater"
       person_id: "pbp-americanrepertorytheater"
+    - role: "Producer"
+      name: "The American Repertory Theatre"
+      person_id: "ibdbp-theamericanrepertorytheatre"
   crew:
     - role: "assistant stage manager"
       name: "Donald Keyes"
@@ -306,6 +317,9 @@ people:
       name: "John Yorke"
       person_id: "58876"
     - role: "Press Represetative"
+      name: "Mary Ward"
+      person_id: "76325"
+    - role: "Press Representative"
       name: "Mary Ward"
       person_id: "76325"
   orchestra: []
@@ -462,7 +476,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | David Ffolkes |
+| Costume Designer | David Ffolkes |
 | Scenic Design | Paul Morrison |
+| Scenic Designer | Paul Morrison |
 | costume designer | David Ffolkes |
 | scenic designer | Paul Morrison |
 
@@ -470,7 +486,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | American Repertory Theater |
+| Producer | American Repertory Theater, The American Repertory Theatre |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -479,6 +495,7 @@ No music credits recorded.
 | --- | --- |
 | Assistant Stage Manager | Cavada Humphrey, Donald Keyes |
 | General Manager | John Yorke |
+| Press Representative | Mary Ward |
 | Press Represetative | Mary Ward |
 | Stage Manager | Emery Battis, Thelma Chandler |
 | assistant stage manager | Donald Keyes |
@@ -528,3 +545,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [What Every Woman Knows (play)](https://en.wikipedia.org/wiki/What_Every_Woman_Knows_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/what-every-woman-knows-1478): opening-night credits, orchestra and understudies.

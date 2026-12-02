@@ -120,6 +120,10 @@ people:
       role: "Staging"
       name: "Sam Wanamaker"
       person_id: "98223"
+    - department: "direction"
+      role: "Director"
+      name: "Sam Wanamaker"
+      person_id: "98223"
     - department: "design"
       role: "scenic designer"
       name: "May Callas"
@@ -134,6 +138,14 @@ people:
       person_id: "77585"
     - department: "design"
       role: "Costume Design"
+      name: "Paul Du+Pont"
+      person_id: "87569"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "May Callas"
+      person_id: "77585"
+    - department: "design"
+      role: "Costume Designer"
       name: "Paul Du+Pont"
       person_id: "87569"
   producers:
@@ -276,6 +288,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Sam Wanamaker |
 | Staging | Sam Wanamaker |
 | art director | Howard Bay |
 
@@ -284,7 +297,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Paul Du+Pont |
+| Costume Designer | Paul Du+Pont |
 | Scenic Design | May Callas |
+| Scenic Designer | May Callas |
 | costume designer | Paul Du+Pont |
 | scenic designer | May Callas |
 
@@ -346,3 +361,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/borned-in-texas-2156): opening-night credits, orchestra and understudies.

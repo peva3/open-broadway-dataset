@@ -859,8 +859,32 @@ people:
       role: "Orchestration"
       name: "Domenico Savino"
       person_id: "23862"
+    - department: "music"
+      role: "Composer"
+      name: "George Babgy"
+      person_id: "pbp-georgebabgy"
+    - department: "music"
+      role: "Composer"
+      name: "G Romilli"
+      person_id: "37367"
+    - department: "music"
+      role: "Lyricist"
+      name: "George Babgy"
+      person_id: "pbp-georgebabgy"
+    - department: "music"
+      role: "Lyricist"
+      name: "G Romilli"
+      person_id: "37367"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Domenico Savino"
+      person_id: "23862"
     - department: "writing"
       role: "bookwriter"
+      name: "Earl Carroll"
+      person_id: "26358"
+    - department: "writing"
+      role: "Book Writer"
       name: "Earl Carroll"
       person_id: "26358"
     - department: "direction"
@@ -883,6 +907,14 @@ people:
       role: "Choreographer"
       name: "LeRoy Prinz"
       person_id: "65462"
+    - department: "direction"
+      role: "Director"
+      name: "Clifford Brooke"
+      person_id: "19059"
+    - department: "direction"
+      role: "Director"
+      name: "Edgar J MacGregor"
+      person_id: "26915"
     - department: "design"
       role: "scenic designer"
       name: "Clark Robinson"
@@ -903,6 +935,18 @@ people:
       role: "Costume Design"
       name: "W.h. Matthews Jr."
       person_id: "108695"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Clark Robinson"
+      person_id: "18727"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William H Matthews"
+      person_id: "110759"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Charles LeMaire"
+      person_id: "16631"
   producers:
     - role: "Producer"
       name: "Earl Carroll"
@@ -1127,8 +1171,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | G Romilli, George Babgy |
+| Lyricist | G Romilli, George Babgy |
 | Musical Director | Han Fredhoven |
 | Orchestration | Domenico Savino |
+| Orchestrator | Domenico Savino |
 | lyricist | G Romilli |
 | musical director | Han Fredhoven |
 | orchestrator | Domenico Savino |
@@ -1138,6 +1185,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | LeRoy Prinz |
+| Director | Clifford Brooke, Edgar J MacGregor |
 | Staging | Clifford Brooke, Edgar MacGregor |
 | choreographer | LeRoy Prinz |
 | director (staging) | Edgar J MacGregor |
@@ -1147,7 +1195,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Charles LeMaire, W.h. Matthews Jr. |
+| Costume Designer | Charles LeMaire, William H Matthews |
 | Scenic Design | Clark Robinson |
+| Scenic Designer | Clark Robinson |
 | costume designer | William H Matthews |
 | scenic designer | Clark Robinson |
 
@@ -1210,3 +1260,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/fioretta-10847): opening-night credits, orchestra and understudies.

@@ -113,6 +113,10 @@ people:
       role: "Staging"
       name: "Earl Carroll"
       person_id: "26358"
+    - department: "direction"
+      role: "Director"
+      name: "Earl Carroll"
+      person_id: "26358"
   producers:
     - role: "Producer"
       name: "Earl Carroll"
@@ -235,6 +239,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Earl Carroll |
 | Staging | Earl Carroll |
 | director (staging) | Earl Carroll |
 
@@ -293,3 +298,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/what-ann-brought-home-10243): opening-night credits, orchestra and understudies.

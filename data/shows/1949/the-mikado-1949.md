@@ -112,6 +112,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "Sir Arthur Sullivan"
+      person_id: "pbp-sirarthursullivan"
     - department: "writing"
       role: "librettist"
       name: "W S Gilbert"
@@ -148,6 +152,18 @@ people:
       role: "Costume Design"
       name: "Peggy Morrison"
       person_id: "88638"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Peggy Morrison"
+      person_id: "88638"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
   producers:
     - role: "producer"
       name: "SM Chartock"
@@ -282,7 +298,9 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | Sir Arthur Sullivan |
 
 ## Direction and Choreography
 
@@ -295,8 +313,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Peggy Morrison |
+| Costume Designer | Peggy Morrison |
 | Lighting Design | Ralph Alswang |
+| Lighting Designer | Ralph Alswang |
 | Scenic Design | Ralph Alswang |
+| Scenic Designer | Ralph Alswang |
 | costume designer | Peggy Morrison |
 | scenic designer | Ralph Alswang |
 
@@ -365,3 +386,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Mikado](https://en.wikipedia.org/wiki/The_Mikado) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-mikado-mark-hellinger-theatre-vault-0000013079): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-mikado-2118): opening-night credits, orchestra and understudies.

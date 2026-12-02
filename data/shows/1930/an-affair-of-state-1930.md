@@ -115,6 +115,10 @@ people:
       role: "Writer"
       name: "Robert Buckner"
       person_id: "93818"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert L. Buckner"
+      person_id: "ibdbp-robertlbuckner"
     - department: "direction"
       role: "director"
       name: "Moffat Johnston"
@@ -309,3 +313,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/an-affair-of-state-11271): opening-night credits, orchestra and understudies.

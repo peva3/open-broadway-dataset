@@ -318,6 +318,10 @@ people:
       role: "composer"
       name: "Hans Bruno Meyer"
       person_id: "43092"
+    - department: "music"
+      role: "Composer"
+      name: "Hans Bruno Meyer"
+      person_id: "43092"
     - department: "writing"
       role: "playwright"
       name: "Theodore Pratt"
@@ -332,6 +336,10 @@ people:
       person_id: "6314"
     - department: "direction"
       role: "Staging"
+      name: "Anton Bundsmann"
+      person_id: "6314"
+    - department: "direction"
+      role: "Director"
       name: "Anton Bundsmann"
       person_id: "6314"
     - department: "design"
@@ -352,6 +360,18 @@ people:
       person_id: "76110"
     - department: "design"
       role: "Lighting Design"
+      name: "Feder"
+      person_id: "pbp-feder"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Samuel Leve"
+      person_id: "98375"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Mary Merrill"
+      person_id: "76110"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Feder"
       person_id: "pbp-feder"
   producers:
@@ -509,12 +529,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Hans Bruno Meyer |
 | composer | Hans Bruno Meyer |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Anton Bundsmann |
 | Staging | Anton Bundsmann |
 | director (staging) | Anton Bundsmann |
 
@@ -523,8 +545,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Mary Merrill |
+| Costume Designer | Mary Merrill |
 | Lighting Design | Feder |
+| Lighting Designer | Feder |
 | Scenic Design | Samuel Leve |
+| Scenic Designer | Samuel Leve |
 | costume designer | Mary Merrill |
 | scenic designer | Samuel Leve |
 
@@ -585,3 +610,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-big-blow-12460): opening-night credits, orchestra and understudies.

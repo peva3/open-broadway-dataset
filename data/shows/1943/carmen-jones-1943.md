@@ -1205,6 +1205,14 @@ people:
       role: "Choral Director"
       name: "Robert Shaw"
       person_id: "94803"
+    - department: "music"
+      role: "Composer"
+      name: "Georges Bizet"
+      person_id: "39646"
+    - department: "music"
+      role: "Lyricist"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
     - department: "writing"
       role: "source material (based on opera)"
       name: "Henri Meilhac"
@@ -1227,6 +1235,14 @@ people:
       person_id: "90455"
     - department: "writing"
       role: "Libretto"
+      name: "Charles Friedman"
+      person_id: "16313"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "writing"
+      role: "Libretto directed by"
       name: "Charles Friedman"
       person_id: "16313"
     - department: "direction"
@@ -1261,6 +1277,18 @@ people:
       role: "Assistant to the Choreographer"
       name: "Bettye Jenkins"
       person_id: "10880"
+    - department: "direction"
+      role: "Director"
+      name: "Hassard Short"
+      person_id: "44615"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Eugene Loring"
+      person_id: "32387"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Betty Jenkins"
+      person_id: "10664"
     - department: "design"
       role: "scenic designer"
       name: "Howard Bay"
@@ -1277,6 +1305,14 @@ people:
       role: "Costume Design"
       name: "Raoul Pène+Du+Bois"
       person_id: "91409"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Hassard Short"
+      person_id: "44615"
   producers:
     - role: "Producer"
       name: "Billy Rose"
@@ -1309,6 +1345,9 @@ people:
     - role: "General Manager"
       name: "Robert Milford"
       person_id: "94544"
+    - role: "Production Stage Manager"
+      name: "BD Kranz"
+      person_id: "7987"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1587,7 +1626,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choral Director | Robert Shaw |
+| Composer | Georges Bizet |
 | Conductor | Joseph Littau |
+| Lyricist | Oscar Hammerstein II |
 | lyricist | Oscar Hammerstein II |
 | musical director | Joseph Littau |
 | musical director (choral) | "iii" Robert Shaw |
@@ -1598,7 +1639,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to the Choreographer | Bettye Jenkins |
+| Assistant. to the Choreographer | Betty Jenkins |
+| Choreographer | Eugene Loring |
 | Choreography | Eugene Loring |
+| Director | Hassard Short |
 | Director of Publicity | Wolfe Kaufman |
 | Staging | Hassard Short |
 | assistant to the choreographer | Bettye Jenkins |
@@ -1612,7 +1656,9 @@ No guest appearances recorded.
 | --- | --- |
 | Costume Design | Raoul Pène+Du+Bois |
 | Lighting Design | Hassard Short |
+| Lighting Designer | Hassard Short |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 | scenic designer | Howard Bay |
 
 ## Producing and Management
@@ -1628,7 +1674,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | David Morton, Wilson Williams |
 | Casting | John Hammond Jr. |
 | General Manager | Robert Milford |
-| Production Stage Manager | Ben Kranz |
+| Production Stage Manager | BD Kranz, Ben Kranz |
 | assistant stage manager | Wilson Williams |
 | casting | John Hammond Jr. |
 | general manager | Robert Milford |
@@ -1692,3 +1738,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Carmen Jones](https://en.wikipedia.org/wiki/Carmen_Jones) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/carmen-jones-1365): opening-night credits, orchestra and understudies.

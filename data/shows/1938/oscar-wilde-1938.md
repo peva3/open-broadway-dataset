@@ -200,6 +200,14 @@ people:
       role: "Costume Design"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
   producers:
     - role: "Producer"
       name: "Norman Marshall"
@@ -375,7 +383,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Raymond Sovey |
+| Costume Designer | Raymond Sovey |
 | Scenic Design | Raymond Sovey |
+| Scenic Designer | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
@@ -442,3 +452,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Oscar Wilde](https://en.wikipedia.org/wiki/Oscar_Wilde) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/oscar-wilde-12387): opening-night credits, orchestra and understudies.

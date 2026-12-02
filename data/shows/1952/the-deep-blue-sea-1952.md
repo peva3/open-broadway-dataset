@@ -118,6 +118,14 @@ people:
       role: "Lighting Design"
       name: "Charles Elson"
       person_id: "16252"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Charles Elson"
+      person_id: "16252"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Charles Elson"
+      person_id: "16252"
   producers:
     - role: "producer"
       name: "John C Wilson"
@@ -335,7 +343,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Charles Elson |
+| Lighting Designer | Charles Elson |
 | Scenic Design | Charles Elson |
+| Scenic Designer | Charles Elson |
 | scenic designer | Charles Elson |
 
 ## Producing and Management
@@ -416,4 +426,5 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Deep Blue Sea (play)](https://en.wikipedia.org/wiki/The_Deep_Blue_Sea_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-deep-blue-sea-morosco-theatre-vault-0000002440): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-deep-blue-sea-2353): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

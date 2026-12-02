@@ -145,6 +145,10 @@ people:
       role: "Staging"
       name: "Clarence Derwent"
       person_id: "18605"
+    - department: "direction"
+      role: "Director"
+      name: "Clarence Derwent"
+      person_id: "18605"
     - department: "design"
       role: "costume designer"
       name: "Robert Lanza"
@@ -159,6 +163,14 @@ people:
       person_id: "101745"
     - department: "design"
       role: "Costume Design"
+      name: "Robert Lanza"
+      person_id: "94389"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Costume Designer"
       name: "Robert Lanza"
       person_id: "94389"
   producers:
@@ -293,6 +305,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Clarence Derwent |
 | Staging | Clarence Derwent |
 | director (staging) | Clarence Derwent |
 
@@ -301,7 +314,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Robert Lanza |
+| Costume Designer | Robert Lanza |
 | Scenic Design | Stewart Chaney |
+| Scenic Designer | Stewart Chaney |
 | costume designer | Robert Lanza |
 | scenic designer | Stewart Chaney |
 
@@ -362,3 +377,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/laura-1560): opening-night credits, orchestra and understudies.

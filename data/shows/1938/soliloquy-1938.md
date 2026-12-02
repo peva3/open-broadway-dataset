@@ -213,6 +213,10 @@ people:
       role: "composer"
       name: "Adrian Mack"
       person_id: "1165"
+    - department: "music"
+      role: "Composer"
+      name: "Adrian Mack"
+      person_id: "1165"
     - department: "writing"
       role: "playwright"
       name: "Victor Victor"
@@ -235,6 +239,10 @@ people:
       person_id: "85481"
     - department: "design"
       role: "Scenic Design"
+      name: "Norman Rock"
+      person_id: "85481"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Norman Rock"
       person_id: "85481"
   producers:
@@ -375,6 +383,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Adrian Mack |
 | composer | Adrian Mack |
 
 ## Direction and Choreography
@@ -389,6 +398,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Norman Rock |
+| Scenic Designer | Norman Rock |
 | scenic designer | Norman Rock |
 
 ## Producing and Management
@@ -446,3 +456,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/soliloquy-11218): opening-night credits, orchestra and understudies.

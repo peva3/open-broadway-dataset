@@ -1189,6 +1189,18 @@ people:
       role: "Orchestrations"
       name: "Hans Spialek"
       person_id: "43127"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "Composer"
+      name: "Harold J Rome"
+      person_id: "43326"
+    - department: "music"
+      role: "Lyricist"
+      name: "Harold J Rome"
+      person_id: "43326"
     - department: "writing"
       role: "bookwriter"
       name: "Charles Friedman"
@@ -1199,6 +1211,10 @@ people:
       person_id: "39348"
     - department: "writing"
       role: "Sketches"
+      name: "Charles Friedman"
+      person_id: "16313"
+    - department: "writing"
+      role: "Sketches by"
       name: "Charles Friedman"
       person_id: "16313"
     - department: "direction"
@@ -1229,6 +1245,10 @@ people:
       role: "\"Peace and the Diplomat\" Staging"
       name: "Charles Walters"
       person_id: "17119"
+    - department: "direction"
+      role: "Director"
+      name: "Charles Friedman"
+      person_id: "16313"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
@@ -1243,6 +1263,14 @@ people:
       person_id: "55771"
     - department: "design"
       role: "Costume Design"
+      name: "John Hambleton"
+      person_id: "57643"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
       name: "John Hambleton"
       person_id: "57643"
   producers:
@@ -1521,8 +1549,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Harold J Rome |
+| Lyricist | Harold J Rome |
 | Musical Director | Max Meth |
 | Orchestrations | Hans Spialek |
+| Orchestrator | Hans Spialek |
 | composer | Harold J Rome |
 | composer/lyricist | Harold Rome |
 | lyricist | Harold J Rome |
@@ -1535,6 +1566,7 @@ No guest appearances recorded.
 | --- | --- |
 | "Peace and the Diplomat" Staging | Charles Walters |
 | Choreographer | Charles Walters, Dave Gould, Ned McGurn |
+| Director | Charles Friedman |
 | Staging | Charles Friedman |
 | director (staging for "peace and the diplomat") | Charles Walters |
 | director (staging) | Charles Friedman |
@@ -1544,7 +1576,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John Hambleton |
+| Costume Designer | John Hambleton |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | John Hambleton |
 | scenic designer | Jo Mielziner |
 
@@ -1607,3 +1641,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/sing-out-the-news-12379): opening-night credits, orchestra and understudies.

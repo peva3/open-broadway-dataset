@@ -118,6 +118,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Milo Tindle"
+      performer: "Curt Dawson"
+      person_id: "20106"
+      covers: null
+      start: null
+      end: null
+    - character: "Andrew Wyke"
+      performer: "Christopher Hewett"
+      person_id: "18091"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -151,6 +163,14 @@ people:
       person_id: "14402"
     - department: "design"
       role: "Lighting Design"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Carl Toms"
+      person_id: "14402"
+    - department: "design"
+      role: "Lighting Designer"
       name: "William Ritman"
       person_id: "111395"
   producers:
@@ -461,10 +481,12 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Andrew Wyke | Christopher Hewett | Understudy/Swing |
 | Andrew Wyke | Michael Allinson | Understudy/Swing |
 | Detective Sergeant Tarrant; Police Constable Higgs | John Stephen | Understudy/Swing |
 | Inspector Doppler | Henry Raymond | Understudy/Swing |
 | Milo Tindle | Victor Arnold | Understudy/Swing |
+| Milo Tindle | Curt Dawson | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -502,7 +524,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | William Ritman |
+| Lighting Designer | William Ritman |
 | Scenic Design | Carl Toms |
+| Scenic Designer | Carl Toms |
 | lighting designer | William Ritman |
 | scenic designer | Carl Toms |
 
@@ -589,5 +613,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sleuth (play)](https://en.wikipedia.org/wiki/Sleuth_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/sleuth-music-box-theatre-vault-0000002605): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/sleuth-3563): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

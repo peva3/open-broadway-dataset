@@ -120,6 +120,10 @@ people:
       role: "Staging"
       name: "Ira Hards"
       person_id: "48355"
+    - department: "direction"
+      role: "Director"
+      name: "Ira Hards"
+      person_id: "48355"
     - department: "design"
       role: "scenic designer"
       name: "Thompson"
@@ -262,6 +266,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Ira Hards |
 | Staging | Ira Hards |
 | director (staging) | Ira Hards |
 
@@ -325,3 +330,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Bishop Misbehaves (play)](https://en.wikipedia.org/wiki/The_Bishop_Misbehaves_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-bishop-misbehaves-11956): opening-night credits, orchestra and understudies.

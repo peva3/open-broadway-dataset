@@ -128,6 +128,10 @@ people:
       role: "Scenic Design"
       name: "Lee Simonson"
       person_id: "65733"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lee Simonson"
+      person_id: "65733"
   producers:
     - role: "producer"
       name: "Guild"
@@ -145,6 +149,9 @@ people:
     - role: "Stage Manager"
       name: "Charles Holden"
       person_id: "16477"
+    - role: "Assistant Stage Manager"
+      name: "John Maroney"
+      person_id: "58065"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -270,6 +277,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Lee Simonson |
+| Scenic Designer | Lee Simonson |
 | scenic designer | Lee Simonson |
 
 ## Producing and Management
@@ -283,6 +291,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | John Maroney |
 | Stage Manager | Charles Holden |
 | assistant stage manager | John Maroney |
 | stage manager | Charles Holden |
@@ -327,3 +336,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/wine-of-choice-10448): opening-night credits, orchestra and understudies.

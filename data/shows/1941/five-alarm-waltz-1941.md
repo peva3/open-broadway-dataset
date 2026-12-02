@@ -129,6 +129,14 @@ people:
       role: "Costume Design"
       name: "Helene Pons"
       person_id: "45824"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Harry Horner"
+      person_id: "99427"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Helene Pons"
+      person_id: "45824"
   producers:
     - role: "producer"
       name: "Everett Wile"
@@ -262,7 +270,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Helene Pons |
+| Costume Designer | Helene Pons |
 | Scenic Design | Harry Horner |
+| Scenic Designer | Harry Horner |
 | costume designer | Helene Pons |
 | scenic designer | Harry Horner |
 
@@ -318,3 +328,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/five-alarm-waltz-1086): opening-night credits, orchestra and understudies.

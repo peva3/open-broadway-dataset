@@ -151,6 +151,10 @@ people:
       role: "Director"
       name: "Warren Enters"
       person_id: "109497"
+    - department: "direction"
+      role: "Managing Director for the Helen Hayes Theatre"
+      name: "Louis A Lotito"
+      person_id: "68977"
     - department: "design"
       role: "scenic designer"
       name: "Frederick Fox"
@@ -171,6 +175,18 @@ people:
       role: "Costume Design"
       name: "Kenn Barr"
       person_id: "63272"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Kenn Barr"
+      person_id: "63272"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Frederick Fox"
+      person_id: "36919"
   producers:
     - role: "producer"
       name: "Manning Gurian"
@@ -337,6 +353,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Director | Warren Enters |
+| Managing Director for the Helen Hayes Theatre | Louis A Lotito |
 | director | Warren Enters |
 
 ## Design
@@ -344,8 +361,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Kenn Barr |
+| Costume Designer | Kenn Barr |
 | Lighting Design | Frederick Fox |
+| Lighting Designer | Frederick Fox |
 | Scenic Design | Frederick Fox |
+| Scenic Designer | Frederick Fox |
 | costume designer | Kenn Barr |
 | scenic designer | Frederick Fox |
 
@@ -412,3 +432,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-warm-peninsula-2789): opening-night credits, orchestra and understudies.

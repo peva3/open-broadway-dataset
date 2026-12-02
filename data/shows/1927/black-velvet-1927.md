@@ -142,6 +142,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "The Peddler"
+      performer: "Louis Labey"
+      person_id: "69161"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -269,6 +276,7 @@ No pre-Broadway engagement recorded.
 | Sampson | Jimmie Rosen |
 | Smith | Charles Slattery |
 | The Peddler | Louis La Bey |
+| The Peddler | Louis Labey |
 | The Peddler | Louis Le Bay |
 | Yeller Richmond | Leonard Doyle |
 
@@ -353,3 +361,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/black-velvet-10454): opening-night credits, orchestra and understudies.

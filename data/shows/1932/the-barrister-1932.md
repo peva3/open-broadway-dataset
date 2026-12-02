@@ -113,6 +113,10 @@ people:
       role: "Staging"
       name: "Sydney Stone"
       person_id: "102580"
+    - department: "direction"
+      role: "Director"
+      name: "Sydney Stone"
+      person_id: "102580"
   producers:
     - role: "Producer"
       name: "Sydney Stone"
@@ -235,6 +239,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Sydney Stone |
 | Staging | Sydney Stone |
 | director (staging) | Sydney Stone |
 
@@ -293,3 +298,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-barrister-11682): opening-night credits, orchestra and understudies.

@@ -148,12 +148,20 @@ people:
       role: "Staging"
       name: "Milton Smith"
       person_id: "80145"
+    - department: "direction"
+      role: "Director"
+      name: "Milton Smith"
+      person_id: "80145"
     - department: "design"
       role: "scenic designer"
       name: "Horace Armistead"
       person_id: "47264"
     - department: "design"
       role: "Scenic Design"
+      name: "Horace Armistead"
+      person_id: "47264"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Horace Armistead"
       person_id: "47264"
   producers:
@@ -286,6 +294,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Milton Smith |
 | Staging | Milton Smith |
 | director (staging) | Milton Smith |
 
@@ -294,6 +303,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Horace Armistead |
+| Scenic Designer | Horace Armistead |
 | scenic designer | Horace Armistead |
 
 ## Producing and Management
@@ -348,3 +358,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-fields-beyond-12103): opening-night credits, orchestra and understudies.

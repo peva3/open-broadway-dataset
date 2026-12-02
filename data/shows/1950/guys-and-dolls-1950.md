@@ -472,6 +472,66 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Sky Masterson"
+      performer: "Edward Chappel"
+      person_id: "27759"
+      covers: null
+      start: null
+      end: null
+    - character: "Sky Masterson"
+      performer: "Ralph Farnworth"
+      person_id: "91056"
+      covers: null
+      start: null
+      end: null
+    - character: "General Matilda B. Cartwright"
+      performer: "Suzanne Hanson"
+      person_id: "pbp-suzannehanson"
+      covers: null
+      start: null
+      end: null
+    - character: "Sarah Brown"
+      performer: "Maureen McNally"
+      person_id: "77075"
+      covers: null
+      start: null
+      end: null
+    - character: "General Matilda B. Cartwright"
+      performer: "Maria Novotna"
+      person_id: "73127"
+      covers: null
+      start: null
+      end: null
+    - character: "Sarah Brown"
+      performer: "Toni Reynolds"
+      person_id: "pbp-tonireynolds"
+      covers: null
+      start: null
+      end: null
+    - character: "Sky Masterson"
+      performer: "Tom Rieder"
+      person_id: "105580"
+      covers: null
+      start: null
+      end: null
+    - character: "General Matilda B. Cartwright"
+      performer: "Jeanne Schlegel"
+      person_id: "54028"
+      covers: null
+      start: null
+      end: null
+    - character: "Nathan Detroit"
+      performer: "Sammy Schwartz"
+      person_id: "pbp-sammyschwartz"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Adelaide"
+      performer: "Gretchen Wyler"
+      person_id: "42091"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -495,12 +555,32 @@ people:
       role: "Vocal Arrangements and Direction"
       name: "Herbert Greene"
       person_id: "46612"
+    - department: "music"
+      role: "Composer"
+      name: "Frank Loesser"
+      person_id: "35685"
+    - department: "music"
+      role: "Lyricist"
+      name: "Frank Loesser"
+      person_id: "35685"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Herbert Greene"
+      person_id: "46612"
     - department: "writing"
       role: "source material (based on material)"
       name: "Damon Runyon"
       person_id: "20593"
     - department: "writing"
       role: "bookwriter"
+      name: "Jo Swerling"
+      person_id: "55783"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Abe Burrows"
+      person_id: "554"
+    - department: "writing"
+      role: "Book Writer"
       name: "Jo Swerling"
       person_id: "55783"
     - department: "direction"
@@ -513,6 +593,10 @@ people:
       person_id: "78848"
     - department: "direction"
       role: "Staging"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "direction"
+      role: "Director"
       name: "George S Kaufman"
       person_id: "39348"
     - department: "design"
@@ -539,6 +623,18 @@ people:
       role: "Assistant Designer to Mr. Mielziner"
       name: "Trew Hocker"
       person_id: "pbp-trewhocker"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Alvin Colt"
+      person_id: "4089"
   producers:
     - role: "producer"
       name: "Feuer  Martin"
@@ -552,6 +648,9 @@ people:
     - role: "Producer"
       name: "Feuer &amp; Martin"
       person_id: "pbp-feuerampmartin"
+    - role: "Producer"
+      name: "Feuer  Martin"
+      person_id: "33736"
   crew:
     - role: "press representative"
       name: "Harvey B Sabinson"
@@ -595,6 +694,9 @@ people:
     - role: "Press Representative"
       name: "Anne Sloper"
       person_id: "5916"
+    - role: "General Press Representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1095,10 +1197,20 @@ Roles are alphabetical; the source does not preserve billing order.
 | Arvide Abernathy | Earle Styres | Understudy/Swing |
 | Benny Southstreet | Carl Nicholas | Understudy/Swing |
 | Big Jule; Nicely-Nicely Johnson | Bern Hoffman | Understudy/Swing |
+| General Matilda B. Cartwright | Jeanne Schlegel | Understudy/Swing |
+| General Matilda B. Cartwright | Maria Novotna | Understudy/Swing |
+| General Matilda B. Cartwright | Suzanne Hanson | Understudy/Swing |
 | Harry the Horse | Tony Gardell | Understudy/Swing |
 | Lt. Brannigan | Hal Saunders | Understudy/Swing |
 | Miss Adelaide | Beverly Lawrence | Understudy/Swing |
+| Miss Adelaide | Gretchen Wyler | Understudy/Swing |
+| Nathan Detroit | Sammy Schwartz | Understudy/Swing |
 | Sarah Brown | Christine Matsios | Understudy/Swing |
+| Sarah Brown | Maureen McNally | Understudy/Swing |
+| Sarah Brown | Toni Reynolds | Understudy/Swing |
+| Sky Masterson | Tom Rieder | Understudy/Swing |
+| Sky Masterson | Edward Chappel | Understudy/Swing |
+| Sky Masterson | Ralph Farnworth | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1153,8 +1265,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Frank Loesser |
+| Lyricist | Frank Loesser |
 | Musical Director | Irving Actman |
 | Vocal Arrangements and Direction | Herbert Greene |
+| Vocal arrangements by | Herbert Greene |
 | composer | Frank Loesser |
 | musical director | Herbert Greene |
 | orchestrator | Ted Royal |
@@ -1163,6 +1278,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George S Kaufman |
 | Staging | George S Kaufman |
 | choreographer | Michael Kidd |
 | director (staging) | George S Kaufman |
@@ -1173,8 +1289,11 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Designer to Mr. Mielziner | John Harvey, Trew Hocker |
 | Costume Design | Alvin Colt |
+| Costume Designer | Alvin Colt |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | Alvin Colt |
 
 ## Producing and Management
@@ -1182,7 +1301,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to the Producer | Ira Bernstein |
-| Producer | Feuer &amp; Martin |
+| Producer | Feuer  Martin, Feuer &amp; Martin |
 | assistant to the producer | Ira Bernstein |
 | producer | Feuer  Martin |
 
@@ -1193,7 +1312,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | Marge Ellis |
 | Casting | Ira Bernstein |
 | General Manager | Otto Hartman |
-| General Press Representative | Karl N Bernstein |
+| General Press Representative | Karl Bernstein, Karl N Bernstein |
 | Press Representative | Anne Sloper, Harvey B Sabinson |
 | Production Stage Manager | Henri Caubisens |
 | Stage Manager | James Wicker |
@@ -1287,6 +1406,7 @@ Back in the Mission, Sarah admits to Arvide and Martha that she does love Sky, b
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Guys and Dolls](https://en.wikipedia.org/wiki/Guys_and_Dolls) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/guys-and-dolls-46th-street-theatre-vault-0000003122): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/guys-and-dolls-1892): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -156,6 +156,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mr. Temple"
+      performer: "Royal Dana Tracy"
+      person_id: "ibdbp-royaldanatracy"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -176,6 +183,10 @@ people:
       role: "Staging"
       name: "Arthur Sircom"
       person_id: "7309"
+    - department: "direction"
+      role: "Director"
+      name: "Arthur Sircom"
+      person_id: "7309"
     - department: "design"
       role: "scenic designer"
       name: "Frederick Fox"
@@ -190,6 +201,14 @@ people:
       person_id: "36919"
     - department: "design"
       role: "Costume Design"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Costume Designer"
       name: "Peggy Clark"
       person_id: "88510"
   producers:
@@ -330,6 +349,7 @@ No pre-Broadway engagement recorded.
 | Mame Phillips | Ruth Gates |
 | Mary Temple | Mary Barthelmess |
 | Mr. Temple | Roy Dana Tracy |
+| Mr. Temple | Royal Dana Tracy |
 | Patton | Joseph Downing |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -354,6 +374,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arthur Sircom |
 | Staging | Arthur Sircom |
 | director (staging) | Arthur Sircom |
 
@@ -362,7 +383,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Peggy Clark |
+| Costume Designer | Peggy Clark |
 | Scenic Design | Frederick Fox |
+| Scenic Designer | Frederick Fox |
 | costume designer | Peggy Clark |
 | scenic designer | Frederick Fox |
 
@@ -427,3 +450,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Ramshackle Inn](https://en.wikipedia.org/wiki/Ramshackle_Inn) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/ramshackle-inn-1376): opening-night credits, orchestra and understudies.

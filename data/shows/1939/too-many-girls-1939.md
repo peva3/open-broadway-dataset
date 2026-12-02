@@ -540,6 +540,26 @@ people:
       role: "Vocal Arrangements"
       name: "Hugh Martin"
       person_id: "47705"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lorenz Hart"
+      person_id: "68556"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Hugh Martin"
+      person_id: "47705"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "writing"
+      role: "Book Writer"
+      name: "George Marion Jr."
+      person_id: "39092"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Robert Alton"
@@ -556,6 +576,10 @@ people:
       role: "Musical Staging"
       name: "Robert Alton"
       person_id: "93688"
+    - department: "direction"
+      role: "Director"
+      name: "George Abbott"
+      person_id: "38274"
     - department: "design"
       role: "Scenic Design"
       name: "Jo Mielziner"
@@ -564,6 +588,10 @@ people:
       role: "Costume Design"
       name: "Raoul Pène+Du+Bois"
       person_id: "91409"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "Producer"
       name: "George Abbott"
@@ -751,15 +779,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Richard Rodgers |
 | Conductor | Harry S Levant |
+| Lyricist | Lorenz Hart |
 | Music Orchestration | Hans Spialek |
+| Orchestrator | Hans Spialek |
 | Vocal Arrangements | Hugh Martin |
+| Vocal arrangements by | Hugh Martin |
 | conductor | Harry S Levant |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | George Abbott |
 | Musical Staging | Robert Alton |
 | Staging | George Abbott |
 | choreographer | "i" Robert Alton |
@@ -771,6 +804,7 @@ No guest appearances recorded.
 | --- | --- |
 | Costume Design | Raoul Pène+Du+Bois |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 
 ## Producing and Management
 
@@ -828,3 +862,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Too Many Girls (musical)](https://en.wikipedia.org/wiki/Too_Many_Girls_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/too-many-girls-13187): opening-night credits, orchestra and understudies.

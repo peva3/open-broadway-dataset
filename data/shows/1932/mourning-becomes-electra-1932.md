@@ -149,6 +149,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Brigadier Gen. Ezra Mannon"
+      performer: "Thurston Hall"
+      person_id: "104866"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -167,6 +174,10 @@ people:
       person_id: "89798"
     - department: "direction"
       role: "Staging"
+      name: "Philip Moeller"
+      person_id: "89798"
+    - department: "direction"
+      role: "Director"
       name: "Philip Moeller"
       person_id: "89798"
   producers:
@@ -273,6 +284,7 @@ No pre-Broadway engagement recorded.
 | Abner Small; Dr. Joseph Blake | George W Callahan |
 | Amos Ames | Henry Hermsen |
 | Amos Ames; Josiah Borden | Henry Hermsen |
+| Brigadier Gen. Ezra Mannon | Thurston Hall |
 | Capt. Adam Brant | Crane Wilbur |
 | Capt. Peter Niles | Eric Kalkhurst |
 | Chantyman | Cameron King |
@@ -309,6 +321,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Philip Moeller |
 | Staging | Philip Moeller |
 | director (staging) | Philip Moeller |
 
@@ -385,3 +398,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Mourning Becomes Electra](https://en.wikipedia.org/wiki/Mourning_Becomes_Electra) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/mourning-becomes-electra-11539): opening-night credits, orchestra and understudies.

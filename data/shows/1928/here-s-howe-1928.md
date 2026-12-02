@@ -401,6 +401,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Alan Hale, Sr."
+      person_id: "ibdbp-alanhalesr"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -413,8 +420,28 @@ people:
       role: "Musical Director"
       name: "Paul Lannin"
       person_id: "87772"
+    - department: "music"
+      role: "Composer"
+      name: "Roger Wolfe Kahn"
+      person_id: "pbp-rogerwolfekahn"
+    - department: "music"
+      role: "Composer"
+      name: "Joseph Meyer"
+      person_id: "99436"
+    - department: "music"
+      role: "Lyricist"
+      name: "Irving Caesar"
+      person_id: "48728"
     - department: "writing"
       role: "bookwriter"
+      name: "Paul Gerard Smith"
+      person_id: "87633"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Fred Thompson"
+      person_id: "36666"
+    - department: "writing"
+      role: "Book Writer"
       name: "Paul Gerard Smith"
       person_id: "87633"
     - department: "direction"
@@ -441,6 +468,14 @@ people:
       role: "Costume Design"
       name: "Kiviette"
       person_id: "pbp-kiviette"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Kiviette"
+      person_id: "pbp-kiviette"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Wenger"
+      person_id: "58811"
   producers:
     - role: "producer"
       name: "Vinton Freedley"
@@ -589,6 +624,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Polly Luce |
 | Ensemble | Ralph Chaterdon |
 | Ensemble | Ray Hall |
+| Ensemble | Alan Hale, Sr. |
 | Joyce Baxter | Irene Delroy |
 | Mary | June O'Dea |
 | Mr. Petrie | Ross Himes |
@@ -617,6 +653,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Joseph Meyer, Roger Wolfe Kahn |
+| Lyricist | Irving Caesar |
 | Musical Director | Paul Lannin |
 | musical director | Paul Lannin |
 
@@ -632,7 +670,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Kiviette |
+| Costume Designer | Kiviette |
 | Scenic Design | John Wenger |
+| Scenic Designer | John Wenger |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | John Wenger |
 
@@ -693,3 +733,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Here's Howe](https://en.wikipedia.org/wiki/Here%27s_Howe) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/heres-howe-10637): opening-night credits, orchestra and understudies.

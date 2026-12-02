@@ -578,10 +578,30 @@ people:
       role: "Orchestration"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "music"
+      role: "Composer"
+      name: "George Gershwin"
+      person_id: "38779"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ira Gershwin"
+      person_id: "48353"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
     - department: "writing"
       role: "bookwriter"
       name: "\"i\" John Mcgowan"
       person_id: "58119"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Guy Bolton"
+      person_id: "42312"
+    - department: "writing"
+      role: "Book Writer"
+      name: "John McGowan"
+      person_id: "pbp-johnmcgowan"
     - department: "direction"
       role: "director (staging)"
       name: "Alexander Leftwich"
@@ -598,6 +618,10 @@ people:
       role: "Choreographer"
       name: "George Hale"
       person_id: "38857"
+    - department: "direction"
+      role: "Director"
+      name: "Alexander Leftwich"
+      person_id: "2653"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -614,6 +638,14 @@ people:
       role: "Costume Design"
       name: "Kiviette"
       person_id: "pbp-kiviette"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Kiviette"
+      person_id: "pbp-kiviette"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
   producers:
     - role: "producer"
       name: "Vinton Freedley"
@@ -625,7 +657,11 @@ people:
       name: "Vinton Freedley"
       person_id: "107518"
   crew: []
-  orchestra: []
+  orchestra:
+    - instrument: "At the Piano"
+      performer: "Roger Edens"
+      person_id: "95378"
+      chair: null
   replacements:
     - role: "Replacement Performer"
       name: "Carleton Macy"
@@ -670,7 +706,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -818,9 +853,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | George Gershwin |
 | Conductor | George Gershwin |
+| Lyricist | Ira Gershwin |
 | Musical Director | Earl Busby |
 | Orchestration | Robert Russell Bennett |
+| Orchestrator | Robert Russell Bennett |
 | composer | George Gershwin |
 | conductor | George Gershwin |
 | lyricist | Ira Gershwin |
@@ -832,6 +870,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | George Hale |
+| Director | Alexander Leftwich |
 | Staging | Alexander Leftwich |
 | choreographer | George Hale |
 | director (staging) | Alexander Leftwich |
@@ -841,7 +880,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Kiviette |
+| Costume Designer | Kiviette |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Donald Oenslager |
 
@@ -858,7 +899,9 @@ No stage crew credits recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| At the Piano | Roger Edens |
 
 ## Other Credits
 
@@ -888,7 +931,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -902,3 +944,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Girl Crazy](https://en.wikipedia.org/wiki/Girl_Crazy) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/girl-crazy-11231): opening-night credits, orchestra and understudies.

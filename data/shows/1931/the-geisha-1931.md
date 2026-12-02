@@ -411,8 +411,20 @@ people:
       role: "Musical Director"
       name: "Louis Kroll"
       person_id: "69156"
+    - department: "music"
+      role: "Composer"
+      name: "Sidney Jones"
+      person_id: "100113"
+    - department: "music"
+      role: "Lyricist"
+      name: "Harry Greenbank"
+      person_id: "44004"
     - department: "writing"
       role: "bookwriter"
+      name: "Owen Hall"
+      person_id: "86405"
+    - department: "writing"
+      role: "Book Writer"
       name: "Owen Hall"
       person_id: "86405"
     - department: "direction"
@@ -427,12 +439,20 @@ people:
       role: "Staging"
       name: "Milton Aborn"
       person_id: "80047"
+    - department: "direction"
+      role: "Director"
+      name: "Milton Aborn"
+      person_id: "80047"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - department: "design"
       role: "Costume Design"
+      name: "Brooks"
+      person_id: "82660"
+    - department: "design"
+      role: "Costume Designer"
       name: "Brooks"
       person_id: "82660"
   producers:
@@ -606,6 +626,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Sidney Jones |
+| Lyricist | Harry Greenbank |
 | Musical Director | Louis Kroll |
 | composer | Sidney Jones |
 | composer/lyricist (additional) | James Philip |
@@ -616,6 +638,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Milton Aborn |
 | Staging | Milton Aborn |
 | art director | Charles Baatz |
 | director (staging) | Milton Aborn |
@@ -625,6 +648,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Brooks |
+| Costume Designer | Brooks |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
@@ -689,3 +713,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Geisha](https://en.wikipedia.org/wiki/The_Geisha) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-geisha-11415): opening-night credits, orchestra and understudies.

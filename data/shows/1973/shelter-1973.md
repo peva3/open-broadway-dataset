@@ -188,6 +188,22 @@ people:
       role: "Vocal Arrangements"
       name: "Kirk Nurock"
       person_id: "63931"
+    - department: "music"
+      role: "Lyricist"
+      name: "Gretchen Cryer"
+      person_id: "42062"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Kirk Nurock"
+      person_id: "63931"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Thomas Pierson"
+      person_id: "104705"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Gretchen Cryer"
+      person_id: "42062"
     - department: "direction"
       role: "director"
       name: "Austin Pendleton"
@@ -226,6 +242,26 @@ people:
       person_id: "93041"
     - department: "design"
       role: "Projection Design"
+      name: "Richard Pilbrow"
+      person_id: "93041"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Pilbrow"
+      person_id: "93041"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Projection Designer"
       name: "Richard Pilbrow"
       person_id: "93041"
   producers:
@@ -429,9 +465,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | Nancy Ford |
+| Lyricist | Gretchen Cryer |
 | Music Orchestrations | Thomas Pierson |
 | Musical Director | Kirk Nurock |
+| Orchestrator | Thomas Pierson |
 | Vocal Arrangements | Kirk Nurock |
+| Vocal arrangements by | Kirk Nurock |
 | composer | Nancy Ford |
 | lyricist | Gretchen Cryer |
 | musical director | Kirk Nurock |
@@ -451,9 +490,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Tony Walton |
+| Costume Designer | Tony Walton |
 | Lighting Design | Richard Pilbrow |
+| Lighting Designer | Richard Pilbrow |
 | Projection Design | Richard Pilbrow, Tony Walton |
+| Projection Designer | Richard Pilbrow, Tony Walton |
 | Scenic Design | Tony Walton |
+| Scenic Designer | Tony Walton |
 | scenic designer | Tony Walton |
 
 ## Producing and Management
@@ -524,5 +567,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Shelter (musical)](https://en.wikipedia.org/wiki/Shelter_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/shelter-3171): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

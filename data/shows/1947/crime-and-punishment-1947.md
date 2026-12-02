@@ -347,7 +347,7 @@ people:
       note: null
     - character: "Ensemble"
       performer: "Mary Stuart"
-      person_id: "pbp-marystuart"
+      person_id: "ibdbp-marystuart"
       billing: null
       start: null
       end: null
@@ -396,6 +396,14 @@ people:
       role: "Assistant Costume Design"
       name: "Forrest Thayer"
       person_id: "34450"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Paul Sherriff"
+      person_id: "87981"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lester Polakov"
+      person_id: "66863"
   producers:
     - role: "associate producer"
       name: "Bea Lawrence"
@@ -640,7 +648,9 @@ No music credits recorded.
 | --- | --- |
 | Assistant Costume Design | Forrest Thayer |
 | Costume Design | Lester Polakov |
+| Costume Designer | Lester Polakov |
 | Scenic Design | Paul Sherriff |
+| Scenic Designer | Paul Sherriff |
 | assistant costume designer | Forrest Thayer |
 | costume designer | Lester Polakov |
 | scenic designer | Paul Sherriff |
@@ -728,4 +738,5 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Crime and Punishment (play)](https://en.wikipedia.org/wiki/Crime_and_Punishment_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/crime-and-punishment-1624): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

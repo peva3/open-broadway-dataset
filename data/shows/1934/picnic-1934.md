@@ -135,6 +135,10 @@ people:
       role: "Scenic Design"
       name: "P Dodd Ackerman"
       person_id: "86450"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "P Dodd Ackerman"
+      person_id: "86450"
   producers:
     - role: "producer"
       name: "Arthur J Beckhard"
@@ -142,6 +146,9 @@ people:
     - role: "Producer"
       name: "Arthur Beckhard"
       person_id: "pbp-arthurbeckhard"
+    - role: "Producer"
+      name: "Arthur J Beckhard"
+      person_id: "7085"
   crew: []
   orchestra: []
   replacements: []
@@ -280,13 +287,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | P Dodd Ackerman |
+| Scenic Designer | P Dodd Ackerman |
 | scenic designer | P Dodd Ackerman |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Arthur Beckhard |
+| Producer | Arthur Beckhard, Arthur J Beckhard |
 | producer | Arthur J Beckhard |
 
 ## Stage Crew
@@ -335,3 +343,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Picnic (play)](https://en.wikipedia.org/wiki/Picnic_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/picnic-11873): opening-night credits, orchestra and understudies.

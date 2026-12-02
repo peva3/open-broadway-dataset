@@ -115,6 +115,10 @@ people:
       role: "composer"
       name: "Arnold Black"
       person_id: "6699"
+    - department: "music"
+      role: "Composer"
+      name: "Arnold Black"
+      person_id: "6699"
     - department: "writing"
       role: "playwright"
       name: "Alfred Hayes"
@@ -151,6 +155,18 @@ people:
       role: "Costume Design"
       name: "Keith Cuerden"
       person_id: "62972"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Klaus Holm"
+      person_id: "64071"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Keith Cuerden"
+      person_id: "62972"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Klaus Holm"
+      person_id: "64071"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -296,6 +312,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Arnold Black |
 | composer | Arnold Black |
 
 ## Direction and Choreography
@@ -310,8 +327,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Keith Cuerden |
+| Costume Designer | Keith Cuerden |
 | Lighting Design | Klaus Holm |
+| Lighting Designer | Klaus Holm |
 | Scenic Design | Klaus Holm |
+| Scenic Designer | Klaus Holm |
 | costume designer | Keith Cuerden |
 | scenic designer | Klaus Holm |
 
@@ -377,4 +397,5 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-girl-on-the-via-flaminia-2446): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

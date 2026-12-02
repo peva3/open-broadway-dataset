@@ -159,6 +159,10 @@ people:
       role: "Staging"
       name: "D Frank Marcus"
       person_id: "20324"
+    - department: "direction"
+      role: "Director"
+      name: "D Frank Marcus"
+      person_id: "20324"
     - department: "design"
       role: "scenic designer"
       name: "Herbert Ward"
@@ -171,6 +175,14 @@ people:
       role: "Scenic Design"
       name: "Herbert Ward"
       person_id: "46750"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Herbert Ward"
+      person_id: "46750"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Walter Harvey"
+      person_id: "109099"
   producers:
     - role: "Producer"
       name: "Leo A. Levy"
@@ -309,6 +321,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | D Frank Marcus |
 | Staging | D Frank Marcus |
 | director (staging) | D Frank Marcus |
 
@@ -317,6 +330,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Herbert Ward, Walter Harvey |
+| Scenic Designer | Herbert Ward, Walter Harvey |
 | scenic designer | Herbert Ward |
 
 ## Producing and Management
@@ -375,3 +389,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [It Happened Tomorrow](https://en.wikipedia.org/wiki/It_Happened_Tomorrow) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/it-happened-tomorrow-9697): opening-night credits, orchestra and understudies.

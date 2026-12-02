@@ -122,12 +122,20 @@ people:
       role: "Writer"
       name: "Samuel R Golding"
       person_id: "98404"
+    - department: "writing"
+      role: "Writer"
+      name: "Samuel Ruskin Golding"
+      person_id: "98411"
     - department: "direction"
       role: "director (staging)"
       name: "Paul Dickey"
       person_id: "87557"
     - department: "direction"
       role: "Staging"
+      name: "Paul Dickey"
+      person_id: "87557"
+    - department: "direction"
+      role: "Director"
       name: "Paul Dickey"
       person_id: "87557"
   producers:
@@ -258,6 +266,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Paul Dickey |
 | Staging | Paul Dickey |
 | director (staging) | Paul Dickey |
 
@@ -317,3 +326,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/new-york-10489): opening-night credits, orchestra and understudies.

@@ -415,12 +415,24 @@ people:
       role: "Staging"
       name: "Damon Runyon"
       person_id: "20593"
+    - department: "direction"
+      role: "Director"
+      name: "Damon Runyon"
+      person_id: "20593"
+    - department: "direction"
+      role: "Director"
+      name: "Howard Lindsay"
+      person_id: "47471"
     - department: "design"
       role: "scenic designer"
       name: "Kate Drain Lawson"
       person_id: "62023"
     - department: "design"
       role: "Scenic Design"
+      name: "Kate Drain Lawson"
+      person_id: "62023"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Kate Drain Lawson"
       person_id: "62023"
   producers:
@@ -594,6 +606,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Damon Runyon, Howard Lindsay |
 | Staging | Damon Runyon, Howard Lindsay |
 | director (staging) | Damon Runyon |
 
@@ -602,6 +615,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Kate Drain Lawson |
+| Scenic Designer | Kate Drain Lawson |
 | scenic designer | Kate Drain Lawson |
 
 ## Producing and Management
@@ -656,3 +670,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Slight Case of Murder](https://en.wikipedia.org/wiki/A_Slight_Case_of_Murder) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-slight-case-of-murder-11982): opening-night credits, orchestra and understudies.

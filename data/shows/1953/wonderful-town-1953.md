@@ -533,6 +533,42 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Eileen Sherwood"
+      performer: "Pat Johnson"
+      person_id: "86812"
+      covers: null
+      start: null
+      end: null
+    - character: "Frank Lippencott"
+      performer: "Hal Prince"
+      person_id: "42927"
+      covers: null
+      start: null
+      end: null
+    - character: "Ruth Sherwood"
+      performer: "Patricia Wilkes"
+      person_id: "87129"
+      covers: null
+      start: null
+      end: null
+    - character: "Eileen Sherwood"
+      performer: "Ruth Anne Fleming"
+      person_id: "97042"
+      covers: null
+      start: null
+      end: null
+    - character: "Wreck"
+      performer: "Mike Mason"
+      person_id: "79613"
+      covers: null
+      start: null
+      end: null
+    - character: "Ruth Sherwood"
+      performer: "Jean Sincere"
+      person_id: "53752"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -572,6 +608,26 @@ people:
       role: "Vocal Arrangements"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "music"
+      role: "Composer"
+      name: "Leonard Bernstein"
+      person_id: "66345"
+    - department: "music"
+      role: "Lyricist"
+      name: "Betty Comden"
+      person_id: "10545"
+    - department: "music"
+      role: "Lyricist"
+      name: "Adolph Green"
+      person_id: "1121"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Lehman Engel"
+      person_id: "65787"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "writing"
       role: "bookwriter"
       name: "Joseph A Fields"
@@ -580,6 +636,14 @@ people:
       role: "source material (based on stories)"
       name: "Ruth McKenney"
       person_id: "97316"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Joseph A Fields"
+      person_id: "59363"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Jerome Chodorov"
+      person_id: "54786"
     - department: "direction"
       role: "choreographer"
       name: "Donald Saddler"
@@ -614,6 +678,10 @@ people:
       person_id: "pbp-mainbocher"
     - department: "design"
       role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Peggy Clark"
       person_id: "88510"
   producers:
@@ -666,6 +734,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Walter Rinner"
       person_id: "109282"
+    - role: "Production Stage Manager"
+      name: "Robert Griffith"
+      person_id: "94178"
+    - role: "Stage Manager"
+      name: "Hal Prince"
+      person_id: "42927"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1102,12 +1176,18 @@ Roles are alphabetical; the source does not preserve billing order.
 | Appopolous | Lee Papell | Understudy/Swing |
 | Chick Clark | Delbert Anderson | Understudy/Swing |
 | Eileen Sherwood | Betty Gillette | Understudy/Swing |
+| Eileen Sherwood | Pat Johnson | Understudy/Swing |
+| Eileen Sherwood | Ruth Anne Fleming | Understudy/Swing |
+| Frank Lippencott | Hal Prince | Understudy/Swing |
 | Frank Lippencott | Harold Prince | Understudy/Swing |
 | Helen | Geraldine Delaney | Understudy/Swing |
 | Mrs. Wade | Helen Rice | Understudy/Swing |
 | Robert Baker | Chris Robinson | Understudy/Swing |
+| Ruth Sherwood | Jean Sincere | Understudy/Swing |
+| Ruth Sherwood | Patricia Wilkes | Understudy/Swing |
 | Speedy Valenti | Warren Galjour | Understudy/Swing |
 | Wreck | Joe Layton | Understudy/Swing |
+| Wreck | Mike Mason | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1140,9 +1220,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Leonard Bernstein |
+| Lyricist | Adolph Green, Betty Comden |
 | Music Orchestrator | Don Walker |
 | Musical Director | Bill Jonson, Lehman Engel |
+| Orchestrator | Don Walker |
 | Vocal Arrangements | Lehman Engel |
+| Vocal arrangements by | Lehman Engel |
 | composer | Leonard Bernstein |
 | lyricist | Adolph Green |
 | musical director | Lehmen Engel |
@@ -1164,6 +1248,7 @@ No guest appearances recorded.
 | --- | --- |
 | Costume Design | Raoul Pène+Du+Bois |
 | Lighting Design | Peggy Clark |
+| Lighting Designer | Peggy Clark |
 | Miss Russell's Costume Designer | Mainbocher |
 | Scenic Design | Raoul Pène+Du+Bois |
 | lighting designer | Peggy Clark |
@@ -1183,8 +1268,8 @@ No guest appearances recorded.
 | Associate Press Representative | David Powers |
 | General Manager | Charles Harris |
 | Press Representative | Marian Byram, Phyllis Perlman |
-| Production Stage Manager | Robert E Griffith |
-| Stage Manager | Harold Prince |
+| Production Stage Manager | Robert E Griffith, Robert Griffith |
+| Stage Manager | Hal Prince, Harold Prince |
 | assistant stage manager | Edmund Balin |
 | associate press representative | David Powers |
 | general manager | Charles Harris |
@@ -1298,5 +1383,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Wonderful Town](https://en.wikipedia.org/wiki/Wonderful_Town) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/wonderful-town-winter-garden-theatre-vault-0000011590): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/wonderful-town-2221): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

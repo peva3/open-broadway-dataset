@@ -169,6 +169,10 @@ people:
       role: "Staging"
       name: "Laurence Hanray"
       person_id: "65122"
+    - department: "direction"
+      role: "Director"
+      name: "Laurence Hanray"
+      person_id: "65122"
   producers:
     - role: "producer"
       name: "Henry Baron"
@@ -310,6 +314,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Laurence Hanray |
 | Staging | Laurence Hanray |
 | director (staging) | Laurence Hanray |
 
@@ -387,3 +392,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Silver Box](https://en.wikipedia.org/wiki/The_Silver_Box) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-silver-box-10555): opening-night credits, orchestra and understudies.

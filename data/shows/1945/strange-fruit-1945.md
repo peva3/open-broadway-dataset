@@ -275,6 +275,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Henry McIntosh"
+      performer: "Earl Jones"
+      person_id: "ibdbp-earljones"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -315,6 +322,18 @@ people:
       role: "Costume Design"
       name: "Patricia Montgomery"
       person_id: "87058"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patricia Montgomery"
+      person_id: "87058"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "George Jenkins"
+      person_id: "38939"
   producers:
     - role: "Producer"
       name: "José Ferrer"
@@ -421,6 +440,7 @@ No pre-Broadway engagement recorded.
 | Ed Anderson | George B Oliver |
 | Gabe | Alonzo Bozan |
 | Harriet Harris | Eugenia Rawls |
+| Henry McIntosh | Earl Jones |
 | Henry McIntosh | Earle C. Jones |
 | Jackie | Juan Jose Hernandez |
 | Laura Deen | Charlotte Keane |
@@ -471,8 +491,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Patricia Montgomery |
+| Costume Designer | Patricia Montgomery |
 | Lighting Design | George Jenkins |
+| Lighting Designer | George Jenkins |
 | Scenic Design | George Jenkins |
+| Scenic Designer | George Jenkins |
 | costume designer | Patricia Montgomery |
 | scenic designer | George Jenkins |
 
@@ -531,3 +554,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/strange-fruit-1747): opening-night credits, orchestra and understudies.

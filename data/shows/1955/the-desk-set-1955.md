@@ -179,6 +179,10 @@ people:
       role: "director"
       name: "Joseph Fields"
       person_id: "59590"
+    - department: "direction"
+      role: "Director"
+      name: "Joseph Fields"
+      person_id: "59590"
     - department: "design"
       role: "scenic designer"
       name: "George Jenkins"
@@ -195,6 +199,14 @@ people:
       role: "Hair Stylist"
       name: "Ronald Demann"
       person_id: "95743"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "George Jenkins"
+      person_id: "38939"
   producers:
     - role: "assistant to the producers"
       name: "Charles Summers"
@@ -208,6 +220,9 @@ people:
     - role: "Producer"
       name: "Lawrence Carr"
       person_id: "65265"
+    - role: "Assistant to the Producers"
+      name: "Charles Summers"
+      person_id: "17024"
   crew:
     - role: "company manager"
       name: "Ben F Stein"
@@ -254,6 +269,9 @@ people:
     - role: "Company Manager"
       name: "David Lawlor"
       person_id: "21963"
+    - role: "Company Manager"
+      name: "Ben Stein"
+      person_id: "ibdbp-benstein"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -401,6 +419,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joseph Fields |
 | director | Joseph Fields |
 
 ## Design
@@ -409,13 +428,16 @@ No music credits recorded.
 | --- | --- |
 | Hair Stylist | Ronald Demann |
 | Lighting Design | George Jenkins |
+| Lighting Designer | George Jenkins |
 | Scenic Design | George Jenkins |
+| Scenic Designer | George Jenkins |
 | scenic designer | George Jenkins |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producers | Charles Summers |
 | Producer | Lawrence Carr, Robert Fryer |
 | assistant to the producers | Charles Summers |
 | producer | Robert Fryer |
@@ -426,7 +448,7 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Fred Golden |
 | Assistant Stage Manager | Doris Roberts, Wayne Carson |
-| Company Manager | Ben F Stein, David Lawlor |
+| Company Manager | Ben F Stein, Ben Stein, David Lawlor |
 | General Manager | Ben F Stein |
 | Press Representative | Maxine Keith |
 | Production Manager | Robert Linden |
@@ -481,3 +503,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-desk-set-2544): opening-night credits, orchestra and understudies.

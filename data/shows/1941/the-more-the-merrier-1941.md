@@ -261,6 +261,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Young Man with a Radio"
+      performer: "Saint Subber"
+      person_id: "ibdbp-saintsubber"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -285,12 +292,20 @@ people:
       role: "Staging"
       name: "Otto Preminger"
       person_id: "86374"
+    - department: "direction"
+      role: "Director"
+      name: "Otto Preminger"
+      person_id: "86374"
     - department: "design"
       role: "scenic designer"
       name: "Stewart Chaney"
       person_id: "101745"
     - department: "design"
       role: "Scenic Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Stewart Chaney"
       person_id: "101745"
   producers:
@@ -303,6 +318,9 @@ people:
     - role: "Producer"
       name: "Norman Pincus"
       person_id: "85474"
+    - role: "Producer"
+      name: "Otto L Preminger"
+      person_id: "86361"
   crew: []
   orchestra: []
   replacements: []
@@ -431,6 +449,7 @@ No pre-Broadway engagement recorded.
 | Sinister Man | Daniele Porise |
 | Young Man with a Radio | Arnold Saint Subber |
 | Young Man with a Radio | Subber |
+| Young Man with a Radio | Saint Subber |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -454,6 +473,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Otto Preminger |
 | Staging | Otto Preminger |
 | director (staging) | Otto Preminger |
 
@@ -462,13 +482,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Stewart Chaney |
+| Scenic Designer | Stewart Chaney |
 | scenic designer | Stewart Chaney |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Norman Pincus, Otto Preminger |
+| Producer | Norman Pincus, Otto L Preminger, Otto Preminger |
 | producer | Otto L Preminger |
 
 ## Stage Crew
@@ -524,3 +545,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The More the Merrier](https://en.wikipedia.org/wiki/The_More_the_Merrier) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-more-the-merrier-1107): opening-night credits, orchestra and understudies.

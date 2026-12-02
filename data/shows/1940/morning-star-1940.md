@@ -135,6 +135,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Young Hymie as a Boy"
+      performer: "Kenneth LeRoy"
+      person_id: "63387"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -149,6 +156,14 @@ people:
       person_id: "65759"
     - department: "music"
       role: "Incidental Music"
+      name: "Robert Sour"
+      person_id: "pbp-robertsour"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Lee Wainer"
+      person_id: "65759"
+    - department: "music"
+      role: "Incidental music by"
       name: "Robert Sour"
       person_id: "pbp-robertsour"
     - department: "writing"
@@ -167,6 +182,10 @@ people:
       role: "Staging"
       name: "Charles K Freeman"
       person_id: "16543"
+    - department: "direction"
+      role: "Director"
+      name: "Charles K Freeman"
+      person_id: "16543"
     - department: "design"
       role: "costume designer"
       name: "Alexander Jones"
@@ -181,6 +200,14 @@ people:
       person_id: "47356"
     - department: "design"
       role: "Costume Design"
+      name: "Alexander Jones"
+      person_id: "2645"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Designer"
       name: "Alexander Jones"
       person_id: "2645"
   producers:
@@ -291,6 +318,7 @@ No pre-Broadway engagement recorded.
 | Sadie | Ruth Yorke |
 | Young Hymie | Ken Leroy |
 | Young Hymie | Kenneth Le Roy |
+| Young Hymie as a Boy | Kenneth LeRoy |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -311,12 +339,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Lee Wainer, Robert Sour |
+| Incidental music by | Lee Wainer, Robert Sour |
 | composer (incidental music) | Lee Wainer |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Charles K Freeman |
 | Staging | Charles K Freeman |
 | director (staging) | Charles K Freeman |
 
@@ -325,7 +355,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Alexander Jones |
+| Costume Designer | Alexander Jones |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 | costume designer | Alexander Jones |
 | scenic designer | Howard Bay |
 
@@ -381,3 +413,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/morning-star-13252): opening-night credits, orchestra and understudies.

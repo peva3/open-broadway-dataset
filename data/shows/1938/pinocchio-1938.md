@@ -287,6 +287,22 @@ people:
       role: "lyricist"
       name: "Yasha Frank"
       person_id: "112239"
+    - department: "music"
+      role: "Composer"
+      name: "Eddison Von Ottenfeld"
+      person_id: "26841"
+    - department: "music"
+      role: "Composer"
+      name: "Armando Loredo"
+      person_id: "pbp-armandoloredo"
+    - department: "music"
+      role: "Lyricist"
+      name: "Yasha Frank"
+      person_id: "112239"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Yasha Frank"
+      person_id: "112239"
     - department: "direction"
       role: "choreographer"
       name: "Alexander Mamlet"
@@ -303,6 +319,10 @@ people:
       role: "Choreographer"
       name: "Alexander Mamlet"
       person_id: "2662"
+    - department: "direction"
+      role: "Director"
+      name: "Yasha Frank"
+      person_id: "112239"
     - department: "design"
       role: "costume designer"
       name: "James Cochran"
@@ -329,6 +349,18 @@ people:
       person_id: "51340"
     - department: "design"
       role: "Lighting Design"
+      name: "Moe Hack"
+      person_id: "81456"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Perry Watkins"
+      person_id: "88952"
+    - department: "design"
+      role: "Costume Designer"
+      name: "James Cochran"
+      person_id: "51340"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Moe Hack"
       person_id: "81456"
   producers:
@@ -478,6 +510,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Armando Loredo, Eddison Von Ottenfeld |
+| Lyricist | Yasha Frank |
 | composer | Eddison Von Ottenfeld |
 | lyricist | Yasha Frank |
 
@@ -486,6 +520,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Alexander Mamlet |
+| Director | Yasha Frank |
 | Staging | Yasha Frank |
 | choreographer | Alexander Mamlet |
 | director (staging) | Yasha Frank |
@@ -495,8 +530,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | James Cochran |
+| Costume Designer | James Cochran |
 | Lighting Design | Moe Hack |
+| Lighting Designer | Moe Hack |
 | Scenic Design | Perry Watkins |
+| Scenic Designer | Perry Watkins |
 | costume designer | James Cochran |
 | lighting designer | Moe Hack |
 | scenic designer | Perry Watkins |
@@ -560,3 +598,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/pinocchio-12462): opening-night credits, orchestra and understudies.

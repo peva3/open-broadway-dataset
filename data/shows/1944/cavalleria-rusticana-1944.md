@@ -95,6 +95,10 @@ people:
       role: "Musical Director"
       name: "Jean Morel"
       person_id: "53677"
+    - department: "music"
+      role: "Composer"
+      name: "Pietro Mascagni"
+      person_id: "90205"
     - department: "writing"
       role: "librettist"
       name: "Giovanni Targioni Tozzetti"
@@ -235,6 +239,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Pietro Mascagni |
 | Musical Director | Jean Morel |
 | composer | Pietro Mascagni |
 | musical director | Jean Morel |
@@ -313,3 +318,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Cavalleria rusticana](https://en.wikipedia.org/wiki/Cavalleria_rusticana) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/cavalleria-rusticana-471121): opening-night credits, orchestra and understudies.

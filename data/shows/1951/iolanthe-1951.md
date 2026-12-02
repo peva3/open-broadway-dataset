@@ -187,6 +187,14 @@ people:
       role: "Assistant Conductor"
       name: "Eugene Kusmiak"
       person_id: "32375"
+    - department: "music"
+      role: "Composer"
+      name: "Sir Arthur Sullivan"
+      person_id: "pbp-sirarthursullivan"
+    - department: "music"
+      role: "Musical Director"
+      name: "Isidore Godfrey"
+      person_id: "pbp-isidoregodfrey"
     - department: "writing"
       role: "librettist"
       name: "W S Gilbert"
@@ -207,6 +215,10 @@ people:
       role: "Staging"
       name: "SM Chartock"
       person_id: "97708"
+    - department: "direction"
+      role: "Director"
+      name: "Eleanor Evans"
+      person_id: "29032"
     - department: "design"
       role: "Scenic Design"
       name: "Ralph Alswang"
@@ -222,6 +234,9 @@ people:
     - role: "Producer"
       name: "SM Chartock"
       person_id: "97708"
+    - role: "Producer"
+      name: "D'Oyly Carte Opera Company"
+      person_id: "pbp-doylycarteoperacompany"
   crew: []
   orchestra: []
   replacements: []
@@ -348,13 +363,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Eugene Kusmiak |
-| Musical Director | Lehman Engel |
+| Composer | Sir Arthur Sullivan |
+| Musical Director | Isidore Godfrey, Lehman Engel |
 | musical director | Isadore Godfrey |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Eleanor Evans |
 | Staging | SM Chartock |
 | director (staging) | Eleanor Evans |
 
@@ -369,7 +386,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | SM Chartock |
+| Producer | D'Oyly Carte Opera Company, SM Chartock |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -419,3 +436,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/iolanthe-1919): opening-night credits, orchestra and understudies.

@@ -300,6 +300,14 @@ people:
       role: "Costume Design"
       name: "Millia Davenport"
       person_id: "79970"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Millia Davenport"
+      person_id: "79970"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -316,7 +324,10 @@ people:
     - role: "Producer"
       name: "The Playwrights' Company"
       person_id: "103876"
-  crew: []
+  crew:
+    - role: "Stage Manager"
+      name: "James Gelb"
+      person_id: "51555"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -374,7 +385,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -491,7 +501,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Millia Davenport |
+| Costume Designer | Millia Davenport |
 | Scenic Design | Boris Aronson |
+| Scenic Designer | Boris Aronson |
 | costume designer | Millia Davenport |
 | scenic designer | Boris Aronson |
 
@@ -505,7 +517,9 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Stage Manager | James Gelb |
 
 ## Orchestra
 
@@ -542,7 +556,6 @@ The play is set in a beachfront grill, shortly after World War II. It explores t
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
@@ -553,4 +566,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Truckline Cafe](https://en.wikipedia.org/wiki/Truckline_Cafe) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/truckline-cafe-1775): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

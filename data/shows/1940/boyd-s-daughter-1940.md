@@ -153,6 +153,14 @@ people:
       role: "Lighting Design"
       name: "Johannes Larsen"
       person_id: "56706"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Johannes Larsen"
+      person_id: "56706"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Johannes Larsen"
+      person_id: "56706"
   producers:
     - role: "producer"
       name: "W Horace Schmidlapp"
@@ -296,7 +304,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Johannes Larsen |
+| Lighting Designer | Johannes Larsen |
 | Scenic Design | Johannes Larsen |
+| Scenic Designer | Johannes Larsen |
 | scenic designer | Johannes Larsen |
 
 ## Producing and Management
@@ -351,3 +361,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/boyds-daughter-1020): opening-night credits, orchestra and understudies.

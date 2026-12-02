@@ -499,6 +499,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Imp"
+      performer: "Jieno Moxzer Harris"
+      person_id: "ibdbp-jienomoxzerharris"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -543,6 +550,26 @@ people:
       role: "Vocal Arrangements"
       name: "Hugh Martin"
       person_id: "47705"
+    - department: "music"
+      role: "Composer"
+      name: "Vernon Duke"
+      person_id: "106998"
+    - department: "music"
+      role: "Lyricist"
+      name: "John Latouche"
+      person_id: "57953"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Hugh Martin"
+      person_id: "47705"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Fud Livingston"
+      person_id: "ibdbp-fudlivingston"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Lynn Root"
+      person_id: "70469"
     - department: "direction"
       role: "director (staging)"
       name: "George Balanchine"
@@ -559,6 +586,10 @@ people:
       role: "Choreographer"
       name: "George Balanchine"
       person_id: "38332"
+    - department: "direction"
+      role: "Director"
+      name: "George Balanchine"
+      person_id: "38332"
     - department: "design"
       role: "costume designer"
       name: "Boris Aronson"
@@ -571,6 +602,14 @@ people:
       role: "Costume Design"
       name: "Boris Aronson"
       person_id: "12475"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Boris Aronson"
+      person_id: "12475"
   producers:
     - role: "Producer"
       name: "Albert Lewis"
@@ -578,7 +617,25 @@ people:
     - role: "Producer"
       name: "Vinton Freedley"
       person_id: "107518"
-  crew: []
+  crew:
+    - role: "General Manager"
+      name: "Joseph Goldin"
+      person_id: "59620"
+    - role: "Company Manager"
+      name: "John Yorke"
+      person_id: "58876"
+    - role: "Stage Manager"
+      name: "Paul Porter"
+      person_id: "87919"
+    - role: "Assistant Stage Manager"
+      name: "Arthur Lewis"
+      person_id: "7145"
+    - role: "General Press Representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
+    - role: "Associate Press Representative"
+      name: "Alfred H Tamarin"
+      person_id: "2953"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -621,7 +678,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -702,6 +758,7 @@ No pre-Broadway engagement recorded.
 | Georgia Brown | Katherine Dunham |
 | Imp | Jiene Moxzer Harris |
 | Imp | Jieno Moxzer |
+| Imp | Jieno Moxzer Harris |
 | Imp; Katherine Dunham Dancer | Alexander McDonald |
 | Imp; Katherine Dunham Dancer | Jiene Moxzer Harris |
 | Imp; Katherine Dunham Dancer | Archie Savage |
@@ -757,9 +814,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Vernon Duke |
+| Lyricist | John Latouche |
 | Musical Director | Max Meth |
-| Orchestrator | Charles Cook, Domenico Savino, Fod Livingston, Nathan Van Cleve |
+| Orchestrator | Charles Cook, Domenico Savino, Fod Livingston, Fud Livingston, Nathan Van Cleve |
 | Vocal Arrangements | Hugh Martin |
+| Vocal arrangements by | Hugh Martin |
 | lyricist | John La Touche |
 | musical director | Max Meth |
 | orchestrator | Domenico Savino |
@@ -770,7 +830,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | George Balanchine |
-| Director | Albert Lewis |
+| Director | Albert Lewis, George Balanchine |
 | Staging | George Balanchine |
 | director (staging) | George Balanchine |
 
@@ -779,7 +839,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Boris Aronson |
+| Costume Designer | Boris Aronson |
 | Scenic Design | Boris Aronson |
+| Scenic Designer | Boris Aronson |
 | costume designer | Boris Aronson |
 
 ## Producing and Management
@@ -790,7 +852,14 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Arthur Lewis |
+| Associate Press Representative | Alfred H Tamarin |
+| Company Manager | John Yorke |
+| General Manager | Joseph Goldin |
+| General Press Representative | Karl N Bernstein |
+| Stage Manager | Paul Porter |
 
 ## Orchestra
 
@@ -830,7 +899,6 @@ The Act begins with a prologue with the Lawd’s General describing the nature o
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
@@ -842,3 +910,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Cabin in the Sky (musical)](https://en.wikipedia.org/wiki/Cabin_in_the_Sky_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/cabin-in-the-sky-1025): opening-night credits, orchestra and understudies.

@@ -199,6 +199,18 @@ people:
       role: "Lighting Design"
       name: "Cayetano Luca de Tena"
       person_id: "pbp-cayetanolucadetena"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Manuel Mampaso"
+      person_id: "71920"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Joe Davis"
+      person_id: "56287"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Cayetano Luca de Tena"
+      person_id: "pbp-cayetanolucadetena"
   producers:
     - role: "producer"
       name: "Norman Twain"
@@ -380,7 +392,9 @@ No music credits recorded.
 | --- | --- |
 | Costume Design | Lina y Munoz |
 | Lighting Design | Cayetano Luca de Tena, Joe Davis |
+| Lighting Designer | Cayetano Luca de Tena, Joe Davis |
 | Scenic Design | Manuel Mampaso |
+| Scenic Designer | Manuel Mampaso |
 | lighting designer | Joe Davis |
 | scenic designer | Manuel Mampaso |
 
@@ -451,3 +465,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/manuela-vargas-3286): opening-night credits, orchestra and understudies.

@@ -326,6 +326,22 @@ people:
       role: "Musical Director"
       name: "Ken Macomber"
       person_id: "63189"
+    - department: "music"
+      role: "Composer"
+      name: "Samuel L Manning"
+      person_id: "98370"
+    - department: "music"
+      role: "Composer"
+      name: "Adolph Thenstead"
+      person_id: "1137"
+    - department: "music"
+      role: "Lyricist"
+      name: "Samuel L Manning"
+      person_id: "98370"
+    - department: "music"
+      role: "Lyricist"
+      name: "Adolph Thenstead"
+      person_id: "1137"
     - department: "direction"
       role: "choreographer"
       name: "Pearl Primus"
@@ -360,6 +376,14 @@ people:
       person_id: "46539"
     - department: "design"
       role: "Costume Design"
+      name: "Lou Eisele"
+      person_id: "68881"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Herbert Brodkin"
+      person_id: "46539"
+    - department: "design"
+      role: "Costume Designer"
       name: "Lou Eisele"
       person_id: "68881"
   producers:
@@ -514,6 +538,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Adolph Thenstead, Samuel L Manning |
+| Lyricist | Adolph Thenstead, Samuel L Manning |
 | Musical Director | Ken Macomber |
 | composer/lyricist | Adolph Thenstead |
 | musical director | Ken Macomber |
@@ -531,7 +557,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lou Eisele |
+| Costume Designer | Lou Eisele |
 | Scenic Design | Herbert Brodkin |
+| Scenic Designer | Herbert Brodkin |
 | costume designer | Lou Eisele |
 | scenic designer | Herbert Brodkin |
 
@@ -590,3 +618,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/caribbean-carnival-1805): opening-night credits, orchestra and understudies.

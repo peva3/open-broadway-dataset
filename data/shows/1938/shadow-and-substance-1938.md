@@ -147,6 +147,14 @@ people:
       role: "Costume Design"
       name: "Helene Pons"
       person_id: "45824"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David M Twachtman"
+      person_id: "22020"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Helene Pons"
+      person_id: "45824"
   producers:
     - role: "Producer"
       name: "Eddie Dowling"
@@ -170,6 +178,9 @@ people:
     - role: "Press Representative"
       name: "Leo Freedman"
       person_id: "66072"
+    - role: "Assistant Stage Manager"
+      name: "Julia Dorn"
+      person_id: "60937"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -322,7 +333,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Helene Pons |
+| Costume Designer | Helene Pons |
 | Scenic Design | David M Twachtman |
+| Scenic Designer | David M Twachtman |
 | costume designer | Helene Pons |
 | scenic designer | David M Twachtman |
 
@@ -336,6 +349,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Julia Dorn |
 | Business Representative | Saul Abraham |
 | General Stage Manager | Ronald Hammond |
 | Press Representative | Leo Freedman |
@@ -391,4 +405,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Shadow and Substance](https://en.wikipedia.org/wiki/Shadow_and_Substance) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/shadow-and-substance-12343): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

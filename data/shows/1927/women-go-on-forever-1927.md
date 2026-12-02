@@ -165,6 +165,10 @@ people:
       role: "Staging"
       name: "John Cromwell"
       person_id: "57187"
+    - department: "direction"
+      role: "Director"
+      name: "John Cromwell"
+      person_id: "57187"
   producers:
     - role: "producer"
       name: "Dwight Deere Wiman"
@@ -312,6 +316,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Cromwell |
 | Staging | John Cromwell |
 
 ## Design
@@ -374,3 +379,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Women Go on Forever](https://en.wikipedia.org/wiki/Women_Go_on_Forever) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/women-go-on-forever-10359): opening-night credits, orchestra and understudies.

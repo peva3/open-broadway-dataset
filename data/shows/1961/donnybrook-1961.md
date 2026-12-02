@@ -514,12 +514,40 @@ people:
       role: "Vocal Arrangements"
       name: "H Clay Warnick"
       person_id: "42547"
+    - department: "music"
+      role: "Composer"
+      name: "Johnny Burke"
+      person_id: "58913"
+    - department: "music"
+      role: "Lyricist"
+      name: "Johnny Burke"
+      person_id: "58913"
+    - department: "music"
+      role: "Musical Director"
+      name: "Clay Warnick"
+      person_id: "18917"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Clay Warnick"
+      person_id: "18917"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Robert Ginzler"
+      person_id: "94155"
+    - department: "music"
+      role: "Ballet music arranged and orchestrated by"
+      name: "Laurence Rosenthal"
+      person_id: "65140"
     - department: "writing"
       role: "source material (based on film)"
       name: "Frank S Nugent"
       person_id: "35926"
     - department: "writing"
       role: "bookwriter"
+      name: "Robert E McEnroe"
+      person_id: "94030"
+    - department: "writing"
+      role: "Book Writer"
       name: "Robert E McEnroe"
       person_id: "94030"
     - department: "direction"
@@ -548,6 +576,18 @@ people:
       person_id: "96433"
     - department: "design"
       role: "Lighting Design"
+      name: "Klaus Holm"
+      person_id: "64071"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Rouben Ter Arutunian"
+      person_id: "96433"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Rouben Ter Arutunian"
+      person_id: "96433"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Klaus Holm"
       person_id: "64071"
   producers:
@@ -760,9 +800,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Ballet Music Arrangements and Orchestrations | Laurence Rosenthal |
+| Ballet music arranged and orchestrated by | Laurence Rosenthal |
+| Composer | Johnny Burke |
+| Lyricist | Johnny Burke |
 | Music Orchestrations | Robert Ginzler |
-| Musical Director | H Clay Warnick |
+| Musical Director | Clay Warnick, H Clay Warnick |
+| Orchestrator | Robert Ginzler |
 | Vocal Arrangements | H Clay Warnick |
+| Vocal arrangements by | Clay Warnick |
 | lyricist | Johnny Burke |
 | musical director | Clay Warnick |
 | orchestrations/additional arrangements (ballet arrangements) | Laurence Rosenthal |
@@ -781,8 +826,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Rouben Ter Arutunian |
+| Costume Designer | Rouben Ter Arutunian |
 | Lighting Design | Klaus Holm |
+| Lighting Designer | Klaus Holm |
 | Scenic Design | Rouben Ter Arutunian |
+| Scenic Designer | Rouben Ter Arutunian |
 | lighting designer | Klaus Holm |
 
 ## Producing and Management
@@ -850,3 +898,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Donnybrook!](https://en.wikipedia.org/wiki/Donnybrook%21) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/donnybrook-2308): opening-night credits, orchestra and understudies.

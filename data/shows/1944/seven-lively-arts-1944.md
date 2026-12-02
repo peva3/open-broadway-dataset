@@ -806,6 +806,14 @@ people:
       role: "Conductor"
       name: "Maurice Abravanel"
       person_id: "77094"
+    - department: "music"
+      role: "Composer"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "music"
+      role: "Lyricist"
+      name: "Cole Porter"
+      person_id: "19271"
     - department: "writing"
       role: "bookwriter"
       name: "Charles Sherman"
@@ -820,6 +828,22 @@ people:
       person_id: "81986"
     - department: "writing"
       role: "Direction of Sketches"
+      name: "Philip Loeb"
+      person_id: "89777"
+    - department: "writing"
+      role: "Miss Lillie's sketches by"
+      name: "Moss Hart"
+      person_id: "81986"
+    - department: "writing"
+      role: "Book Writer"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Ben Hecht"
+      person_id: "9209"
+    - department: "writing"
+      role: "Sketches directed by"
       name: "Philip Loeb"
       person_id: "89777"
     - department: "direction"
@@ -854,6 +878,10 @@ people:
       role: "Publicity Director"
       name: "Wolfe Kaufman"
       person_id: "112078"
+    - department: "direction"
+      role: "Director"
+      name: "Hassard Short"
+      person_id: "44615"
     - department: "design"
       role: "costume designer"
       name: "Mary Grant"
@@ -874,6 +902,18 @@ people:
       role: "Costume Design"
       name: "Mary Grant"
       person_id: "75818"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Norman Bel Geddes"
+      person_id: "85359"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Mary Grant"
+      person_id: "75818"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Hassard Short"
+      person_id: "44615"
   producers:
     - role: "Producer"
       name: "Billy Rose"
@@ -903,6 +943,15 @@ people:
     - role: "General Manager"
       name: "Robert Milford"
       person_id: "94544"
+    - role: "Company Manager"
+      name: "John Tuerk"
+      person_id: "58702"
+    - role: "Press Representative"
+      name: "Wolfe Kaufman"
+      person_id: "112078"
+    - role: "Press Representative"
+      name: "Tom Van Dycke"
+      person_id: "105658"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1162,7 +1211,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choral Director | Robert Shaw |
+| Composer | Cole Porter |
 | Conductor | Maurice Abravanel |
+| Lyricist | Cole Porter |
 | choral director | "iii" Robert Shaw |
 | composer/lyricist | Cole Porter |
 | conductor | Maurice Abravanel |
@@ -1173,6 +1224,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Anton Dolin |
+| Director | Hassard Short |
 | Musical Staging | Jack Donohue |
 | Publicity Director | Wolfe Kaufman |
 | Staging | Hassard Short |
@@ -1186,8 +1238,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Mary Grant |
+| Costume Designer | Mary Grant |
 | Lighting Design | Hassard Short |
+| Lighting Designer | Hassard Short |
 | Scenic Design | Norman Bel Geddes |
+| Scenic Designer | Norman Bel Geddes |
 | costume designer | Mary Grant |
 | scenic designer | Norman Bel Geddes |
 
@@ -1202,8 +1257,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | George Hunter |
+| Company Manager | John Tuerk |
 | General Manager | Robert Milford |
 | General Stage Manager | Frank Hall |
+| Press Representative | Tom Van Dycke, Wolfe Kaufman |
 | Stage Manager | RO Brooks |
 | assistant stage manager | George Hunter |
 | general manager | Robert Milford |
@@ -1264,3 +1321,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Seven Lively Arts](https://en.wikipedia.org/wiki/Seven_Lively_Arts) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/seven-lively-arts-1604): opening-night credits, orchestra and understudies.

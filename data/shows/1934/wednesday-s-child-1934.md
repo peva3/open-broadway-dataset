@@ -183,12 +183,20 @@ people:
       role: "Staging"
       name: "H C Potter"
       person_id: "42541"
+    - department: "direction"
+      role: "Director"
+      name: "H C Potter"
+      person_id: "42541"
     - department: "design"
       role: "scenic designer"
       name: "Tom Adrian Cracraft"
       person_id: "105272"
     - department: "design"
       role: "Scenic Design"
+      name: "Tom Adrian Cracraft"
+      person_id: "105272"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Tom Adrian Cracraft"
       person_id: "105272"
   producers:
@@ -336,6 +344,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | H C Potter |
 | Staging | H C Potter |
 | director (staging) | H C Potter |
 
@@ -344,6 +353,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Tom Adrian Cracraft |
+| Scenic Designer | Tom Adrian Cracraft |
 | scenic designer | Tom Adrian Cracraft |
 
 ## Producing and Management
@@ -398,3 +408,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Wednesday's Child (play)](https://en.wikipedia.org/wiki/Wednesday%27s_Child_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/wednesdays-child-11822): opening-night credits, orchestra and understudies.

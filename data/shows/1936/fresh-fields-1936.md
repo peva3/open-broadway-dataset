@@ -120,12 +120,20 @@ people:
       role: "Staging"
       name: "Alfred De Liagre, Jr."
       person_id: "pbp-alfreddeliagrejr"
+    - department: "direction"
+      role: "Director"
+      name: "Alfred De Liagre, Jr."
+      person_id: "pbp-alfreddeliagrejr"
     - department: "design"
       role: "scenic designer"
       name: "George S Steele"
       person_id: "39357"
     - department: "design"
       role: "Scenic Design"
+      name: "George S Steele"
+      person_id: "39357"
+    - department: "design"
+      role: "Scenic Designer"
       name: "George S Steele"
       person_id: "39357"
   producers:
@@ -257,6 +265,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alfred De Liagre, Jr. |
 | Staging | Alfred De Liagre, Jr. |
 | director (staging) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -265,6 +274,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | George S Steele |
+| Scenic Designer | George S Steele |
 | scenic designer | George S Steele |
 
 ## Producing and Management
@@ -319,3 +329,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/fresh-fields-12087): opening-night credits, orchestra and understudies.

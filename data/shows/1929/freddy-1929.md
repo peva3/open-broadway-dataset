@@ -86,6 +86,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Andrew Toomley"
+      performer: "Herbert Druce"
+      person_id: "ibdbp-herbertdruce"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -200,6 +207,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Andrew Toomley | Hubert Druce |
+| Andrew Toomley | Herbert Druce |
 | Freddy Hall | Raymond Walburn |
 | George Gommery | C Stafford Dickens |
 | Hollis | Cecilia Radclyffe |
@@ -289,3 +297,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/freddy-10913): opening-night credits, orchestra and understudies.

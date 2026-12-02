@@ -571,7 +571,7 @@ people:
       note: null
     - character: "The Wife"
       performer: "Mlle. Amerique"
-      person_id: "pbp-mlleamerique"
+      person_id: "ibdbp-mlleamerique"
       billing: null
       start: null
       end: null

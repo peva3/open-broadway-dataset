@@ -450,6 +450,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dancing Ensemble"
+      performer: "William Elliott"
+      person_id: "110566"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -470,6 +477,22 @@ people:
       role: "Music Orchestrations"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "music"
+      role: "Lyricist"
+      name: "Howard Dietz"
+      person_id: "47391"
+    - department: "music"
+      role: "Composer"
+      name: "Arthur Schwartz"
+      person_id: "7290"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Musical Director"
+      name: "Victor Baravalle"
+      person_id: "107128"
     - department: "writing"
       role: "bookwriter"
       name: "Howard Dietz"
@@ -478,6 +501,10 @@ people:
       role: "source material (based on novel)"
       name: "Pedro de Alarcon"
       person_id: "88442"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Howard Dietz"
+      person_id: "47391"
     - department: "direction"
       role: "choreographer"
       name: "Michael Mordkin"
@@ -498,6 +525,10 @@ people:
       role: "Dance Ensemble Choreographer"
       name: "Michael Mordkin"
       person_id: "79001"
+    - department: "direction"
+      role: "Director"
+      name: "Theodore Komisarjevsky"
+      person_id: "104156"
     - department: "design"
       role: "Scenic Designer"
       name: "Albert R Johnson"
@@ -544,6 +575,9 @@ people:
     - role: "Press Representative"
       name: "Monte Proser"
       person_id: "81743"
+    - role: "General Manager"
+      name: "Ben Stein"
+      person_id: "ibdbp-benstein"
   orchestra:
     - instrument: "Guitarist"
       performer: "Hernandez Brothers"
@@ -679,6 +713,7 @@ No pre-Broadway engagement recorded.
 | Dance Ensemble | Ada Korvin |
 | Dance Ensemble | Margaret de Anguera |
 | Dance Ensemble | Paul Mathis |
+| Dancing Ensemble | William Elliott |
 | Dancing Ensemble | Ernestine Henoch |
 | Dancing Ensemble | Gene Martel |
 | Dancing Ensemble | Harry Pick |
@@ -749,9 +784,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Arthur Schwartz |
 | Conductor | Max Meth |
+| Lyricist | Howard Dietz |
 | Music Orchestrations | Robert Russell Bennett |
-| Musical Director | Victor Baravelle |
+| Musical Director | Victor Baravalle, Victor Baravelle |
+| Orchestrator | Robert Russell Bennett |
 | orchestrator | Russell Bennett |
 
 ## Direction and Choreography
@@ -759,6 +797,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Dance Ensemble Choreographer | Michael Mordkin |
+| Director | Theodore Komisarjevsky |
 | Staging | Theodore Komisarjevsky |
 | choreographer | Michael Mordkin |
 | director | Worthington Miner |
@@ -782,7 +821,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | George Kirk |
-| General Manager | Ben F Stein |
+| General Manager | Ben F Stein, Ben Stein |
 | General Stage Manager | Zeke Colvan |
 | Press Representative | Monte Proser |
 | Stage Manager | Gerald Phillips |
@@ -860,3 +899,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Revenge with Music](https://en.wikipedia.org/wiki/Revenge_with_Music) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/revenge-with-music-9389): opening-night credits, orchestra and understudies.

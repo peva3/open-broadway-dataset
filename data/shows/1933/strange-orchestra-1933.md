@@ -127,12 +127,20 @@ people:
       role: "Staging"
       name: "Charles Hopkins"
       person_id: "82668"
+    - department: "direction"
+      role: "Director"
+      name: "Charles Hopkins"
+      person_id: "82668"
     - department: "design"
       role: "scenic designer"
       name: "Robert Redington Sharpe"
       person_id: "94715"
     - department: "design"
       role: "Scenic Design"
+      name: "Robert Redington Sharpe"
+      person_id: "94715"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Robert Redington Sharpe"
       person_id: "94715"
   producers:
@@ -265,6 +273,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Charles Hopkins |
 | Staging | Charles Hopkins |
 | director (staging) | Charles Hopkins |
 
@@ -273,6 +282,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Robert Redington Sharpe |
+| Scenic Designer | Robert Redington Sharpe |
 | scenic designer | Robert Redington Sharpe |
 
 ## Producing and Management
@@ -327,3 +337,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/strange-orchestra-11801): opening-night credits, orchestra and understudies.

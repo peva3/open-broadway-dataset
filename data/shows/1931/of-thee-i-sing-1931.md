@@ -622,8 +622,32 @@ people:
       role: "Orchestration"
       name: "William Daly"
       person_id: "110464"
+    - department: "music"
+      role: "Composer"
+      name: "George Gershwin"
+      person_id: "38779"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ira Gershwin"
+      person_id: "48353"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Orchestrator"
+      name: "William Daly"
+      person_id: "110464"
     - department: "writing"
       role: "bookwriter"
+      name: "Morrie Ryskind"
+      person_id: "81837"
+    - department: "writing"
+      role: "Book Writer"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "writing"
+      role: "Book Writer"
       name: "Morrie Ryskind"
       person_id: "81837"
     - department: "direction"
@@ -636,6 +660,10 @@ people:
       person_id: "39348"
     - department: "direction"
       role: "Staging"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "direction"
+      role: "Director"
       name: "George S Kaufman"
       person_id: "39348"
     - department: "design"
@@ -652,6 +680,14 @@ people:
       person_id: "55771"
     - department: "design"
       role: "Costume Design"
+      name: "Charles LeMaire"
+      person_id: "16631"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
       name: "Charles LeMaire"
       person_id: "16631"
   producers:
@@ -901,9 +937,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | George Gershwin |
+| Lyricist | Ira Gershwin |
 | Musical Director | Charles Previn |
 | Orchestration | William Daly |
 | Orchestrations | Robert Russell Bennett |
+| Orchestrator | Robert Russell Bennett, William Daly |
 | composer | George Gershwin |
 | lyricist | Ira Gershwin |
 | musical director | Charles Previn |
@@ -913,6 +952,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George S Kaufman |
 | Staging | George S Kaufman |
 | choreographer | George Hale |
 | director (staging) | George S Kaufman |
@@ -922,7 +962,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Charles LeMaire |
+| Costume Designer | Charles LeMaire |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | Charles Le Maire |
 | scenic designer | Jo Mielziner |
 
@@ -995,4 +1037,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Of Thee I Sing](https://en.wikipedia.org/wiki/Of_Thee_I_Sing) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/of-thee-i-sing-11468): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

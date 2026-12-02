@@ -138,6 +138,10 @@ people:
       role: "Staging"
       name: "Lester Lonergan"
       person_id: "66844"
+    - department: "direction"
+      role: "Director"
+      name: "Lester Lonergan"
+      person_id: "66844"
   producers:
     - role: "producer"
       name: "John Tuerk"
@@ -274,6 +278,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Lester Lonergan |
 | Staging | Lester Lonergan |
 | director (staging) | Lester Lonergan |
 
@@ -337,3 +342,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Golden Age (Nowra play)](https://en.wikipedia.org/wiki/The_Golden_Age_%28Nowra_play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-golden-age-10633): opening-night credits, orchestra and understudies.

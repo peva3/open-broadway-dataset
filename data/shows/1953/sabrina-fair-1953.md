@@ -160,6 +160,14 @@ people:
       role: "Lighting Design"
       name: "Donald Oenslager"
       person_id: "24343"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -210,6 +218,9 @@ people:
     - role: "Press Assistant"
       name: "Pat Butler"
       person_id: "86768"
+    - role: "Production Stage Manager"
+      name: "David Gray Jr."
+      person_id: "21791"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -348,7 +359,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Donald Oenslager |
+| Lighting Designer | Donald Oenslager |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | lighting designer | Donald Oenslager |
 
 ## Producing and Management
@@ -368,6 +381,7 @@ No music credits recorded.
 | Company Manager | Ben Rosenberg |
 | Press Assistant | Pat Butler |
 | Press Representative | William Fields |
+| Production Stage Manager | David Gray Jr. |
 | Stage Manager | David Gray Jr. |
 | assistant stage manager | Michael Steele |
 | associate press representative | Walter Alford |
@@ -428,3 +442,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sabrina Fair](https://en.wikipedia.org/wiki/Sabrina_Fair) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/sabrina-fair-2387): opening-night credits, orchestra and understudies.

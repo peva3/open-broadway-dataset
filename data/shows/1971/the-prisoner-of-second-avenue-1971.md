@@ -106,6 +106,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Harry Edison"
+      performer: "Henry Sutton"
+      person_id: "46407"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -177,6 +183,22 @@ people:
       role: "Hair Design"
       name: "John D Quaglia"
       person_id: "57215"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Richard Sylbert"
+      person_id: "93185"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Anthea Sylbert"
+      person_id: "6110"
+    - department: "design"
+      role: "Hair Designer"
+      name: "John Quaglia"
+      person_id: "58371"
   producers:
     - role: "producer"
       name: "Subber"
@@ -187,6 +209,9 @@ people:
     - role: "Producer"
       name: "Nancy Enterprises, Inc."
       person_id: "pbp-nancyenterprisesinc"
+    - role: "Producer"
+      name: "Saint Subber"
+      person_id: "ibdbp-saintsubber"
   crew:
     - role: "general manager"
       name: "C Edwin Knill"
@@ -436,6 +461,7 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Harry Edison | Henry Sutton | Understudy/Swing |
 | Harry Edison | Mitchell Jason | Understudy/Swing |
 | Jessie; Pauline; Pearl | Carol Morley | Understudy/Swing |
 
@@ -481,9 +507,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Anthea Sylbert |
+| Costume Designer | Anthea Sylbert |
 | Hair Design | John D Quaglia |
+| Hair Designer | John Quaglia |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | Richard Sylbert |
+| Scenic Designer | Richard Sylbert |
 | costume designer | Anthea Sylbert |
 | hair designer | John Quaglia |
 | lighting designer | Tharon Musser |
@@ -493,7 +523,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Arnold Saint Subber, Nancy Enterprises, Inc. |
+| Producer | Arnold Saint Subber, Nancy Enterprises, Inc., Saint Subber |
 | producer | Subber |
 
 ## Stage Crew
@@ -563,4 +593,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Prisoner of Second Avenue](https://en.wikipedia.org/wiki/The_Prisoner_of_Second_Avenue) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-prisoner-of-second-avenue-3622): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

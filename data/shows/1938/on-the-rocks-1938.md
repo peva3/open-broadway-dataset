@@ -176,12 +176,20 @@ people:
       role: "Staging"
       name: "Robert Ross"
       person_id: "94755"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Ross"
+      person_id: "94755"
     - department: "design"
       role: "scenic designer"
       name: "Edwin J Schruers"
       person_id: "28513"
     - department: "design"
       role: "Scenic Design"
+      name: "Edwin J Schruers"
+      person_id: "28513"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Edwin J Schruers"
       person_id: "28513"
   producers:
@@ -318,6 +326,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Ross |
 | Staging | Robert Ross |
 | director (staging) | Robert Ross |
 
@@ -326,6 +335,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Edwin J Schruers |
+| Scenic Designer | Edwin J Schruers |
 | scenic designer | Edwin J Schruers |
 
 ## Producing and Management
@@ -383,3 +393,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/on-the-rocks-12468): opening-night credits, orchestra and understudies.

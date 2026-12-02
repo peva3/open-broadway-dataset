@@ -127,6 +127,10 @@ people:
       role: "director"
       name: "Monroe Bennett Hack"
       person_id: "81690"
+    - department: "direction"
+      role: "Director"
+      name: "Monroe Bennett Hack"
+      person_id: "81690"
   producers:
     - role: "producer"
       name: "Louis A Safian"
@@ -254,6 +258,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Monroe Bennett Hack |
 | director | Monroe Bennett Hack |
 
 ## Design
@@ -312,3 +317,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/phantoms-11028): opening-night credits, orchestra and understudies.

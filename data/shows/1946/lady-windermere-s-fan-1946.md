@@ -224,6 +224,10 @@ people:
       role: "Incidental Music"
       name: "Leslie Bridgewater"
       person_id: "66658"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Leslie Bridgewater"
+      person_id: "66658"
     - department: "writing"
       role: "playwright"
       name: "Oscar Wilde"
@@ -254,6 +258,18 @@ people:
       person_id: "15567"
     - department: "design"
       role: "Lighting Design"
+      name: "Cecil Beaton"
+      person_id: "15567"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Cecil Beaton"
+      person_id: "15567"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Cecil Beaton"
+      person_id: "15567"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Cecil Beaton"
       person_id: "15567"
   producers:
@@ -440,6 +456,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Leslie Bridgewater |
+| Incidental music by | Leslie Bridgewater |
 | composer (incidental music) | Leslie Bridgewater |
 
 ## Direction and Choreography
@@ -454,8 +471,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Cecil Beaton |
+| Costume Designer | Cecil Beaton |
 | Lighting Design | Cecil Beaton |
+| Lighting Designer | Cecil Beaton |
 | Scenic Design | Cecil Beaton |
+| Scenic Designer | Cecil Beaton |
 | costume designer | Cecil Beaton |
 
 ## Producing and Management
@@ -535,3 +555,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Lady Windermere's Fan](https://en.wikipedia.org/wiki/Lady_Windermere%27s_Fan) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/lady-windermeres-fan-1465): opening-night credits, orchestra and understudies.

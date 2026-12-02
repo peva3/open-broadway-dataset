@@ -477,6 +477,10 @@ people:
       role: "Musical Director"
       name: "Paul Breisach"
       person_id: "87475"
+    - department: "music"
+      role: "Composer"
+      name: "Jacques Offenbach"
+      person_id: "51033"
     - department: "writing"
       role: "bookwriter"
       name: "Frank Torloff"
@@ -499,6 +503,14 @@ people:
       person_id: "72204"
     - department: "design"
       role: "Costume Design"
+      name: "Marco Montedoro"
+      person_id: "72204"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Marco Montedoro"
+      person_id: "72204"
+    - department: "design"
+      role: "Costume Designer"
       name: "Marco Montedoro"
       person_id: "72204"
   producers:
@@ -674,6 +686,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Jacques Offenbach |
 | Musical Director | Paul Breisach |
 | composer | Jacques Offenbach |
 | lyricist | Marion Farquhar |
@@ -691,7 +704,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Marco Montedoro |
+| Costume Designer | Marco Montedoro |
 | Scenic Design | Marco Montedoro |
+| Scenic Designer | Marco Montedoro |
 | costume designer | Marco Montedoro |
 
 ## Producing and Management
@@ -753,3 +768,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/la-vie-parisienne-419060): opening-night credits, orchestra and understudies.

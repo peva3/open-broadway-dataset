@@ -450,10 +450,46 @@ people:
       role: "Orchestrations"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "music"
+      role: "Composer"
+      name: "Monte Carlo"
+      person_id: "81734"
+    - department: "music"
+      role: "Composer"
+      name: "Alma M Sanders"
+      person_id: "3948"
+    - department: "music"
+      role: "Composer"
+      name: "Hilding Anderson"
+      person_id: "47050"
+    - department: "music"
+      role: "Lyricist"
+      name: "Monte Carlo"
+      person_id: "81734"
+    - department: "music"
+      role: "Lyricist"
+      name: "Alma M Sanders"
+      person_id: "3948"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
     - department: "writing"
       role: "bookwriter"
       name: "Isaac Green Jr."
       person_id: "48855"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Isaac Green Jr."
+      person_id: "48855"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Eugene Berton"
+      person_id: "pbp-eugeneberton"
     - department: "direction"
       role: "director (staging)"
       name: "Edgar MacGregor"
@@ -470,6 +506,10 @@ people:
       role: "Choreographer"
       name: "Felicia Sorel"
       person_id: "33588"
+    - department: "direction"
+      role: "Director"
+      name: "Edgar MacGregor"
+      person_id: "26928"
     - department: "design"
       role: "costume designer"
       name: "Frank Thompson"
@@ -492,6 +532,18 @@ people:
       person_id: "36014"
     - department: "design"
       role: "Lighting Design"
+      name: "Leo Kerz"
+      person_id: "66098"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Frank Thompson"
+      person_id: "36014"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Leo Kerz"
       person_id: "66098"
   producers:
@@ -662,8 +714,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Alma M Sanders, Hilding Anderson, Monte Carlo |
+| Lyricist | Alma M Sanders, Monte Carlo |
 | Musical Director | Hilding Anderson |
 | Orchestrations | Hans Spialek, Robert Russell Bennett |
+| Orchestrator | Hans Spialek, Robert Russell Bennett |
 | lyricist | Alma M Sanders |
 | musical director | Hilding Anderson |
 | orchestrator | Hans Spialek |
@@ -673,6 +728,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Felicia Sorel |
+| Director | Edgar MacGregor |
 | Staging | Edgar MacGregor |
 | choreographer | Felicia Sorel |
 | director (staging) | Edgar MacGregor |
@@ -682,8 +738,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Frank Thompson |
+| Costume Designer | Frank Thompson |
 | Lighting Design | Leo Kerz |
+| Lighting Designer | Leo Kerz |
 | Scenic Design | Watson Barratt |
+| Scenic Designer | Watson Barratt |
 | costume designer | Frank Thompson |
 | lighting designer | Leo Kerz |
 | scenic designer | Watson Barratt |
@@ -745,3 +804,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/louisiana-lady-1557): opening-night credits, orchestra and understudies.

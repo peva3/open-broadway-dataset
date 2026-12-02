@@ -290,12 +290,20 @@ people:
       role: "Writer"
       name: "Sidney Kingsley"
       person_id: "100116"
+    - department: "writing"
+      role: "Writer"
+      name: "Sidney S Kingsley"
+      person_id: "100159"
     - department: "direction"
       role: "director (staging)"
       name: "Sidney Kingsley"
       person_id: "100116"
     - department: "direction"
       role: "Staging"
+      name: "Sidney Kingsley"
+      person_id: "100116"
+    - department: "direction"
+      role: "Director"
       name: "Sidney Kingsley"
       person_id: "100116"
     - department: "design"
@@ -314,6 +322,14 @@ people:
       role: "Costume Design"
       name: "Mildred Sutherland"
       person_id: "79897"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Mildred Sutherland"
+      person_id: "79897"
   producers:
     - role: "producer"
       name: "Howard Lindsay"
@@ -327,6 +343,9 @@ people:
     - role: "Producer"
       name: "Howard Lindsay"
       person_id: "47471"
+    - role: "Associate Producer"
+      name: "May Kirshner"
+      person_id: "77696"
   crew:
     - role: "company manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -361,6 +380,9 @@ people:
     - role: "Press Representative"
       name: "Abner D Klipstein"
       person_id: "598"
+    - role: "Production Stage Manager"
+      name: "David Gray Jr."
+      person_id: "21791"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -743,6 +765,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Sidney Kingsley |
 | Staging | Sidney Kingsley |
 | director (staging) | Sidney Kingsley |
 
@@ -751,7 +774,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Mildred Sutherland |
+| Costume Designer | Mildred Sutherland |
 | Scenic Design | Boris Aronson |
+| Scenic Designer | Boris Aronson |
 | costume designer | Mildred Sutherland |
 | scenic designer | Boris Aronson |
 
@@ -759,6 +784,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | May Kirshner |
 | Producer | Howard Lindsay, Russel Crouse |
 | associate producer | May Kirshner |
 | producer | Howard Lindsay |
@@ -770,6 +796,7 @@ No music credits recorded.
 | Company Manager | Warren P. Munsell, Jr. |
 | General Manager | Herman Bernstein |
 | Press Representative | Abner D Klipstein, Leo Freedman |
+| Production Stage Manager | David Gray Jr. |
 | Stage Manager | Arthur Hughes, David Gray Jr. |
 | company manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Herman Bernstein |
@@ -841,5 +868,6 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Detective Story (play)](https://en.wikipedia.org/wiki/Detective_Story_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/detective-story-hudson-theatre-vault-0000005849): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/detective-story-1826): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

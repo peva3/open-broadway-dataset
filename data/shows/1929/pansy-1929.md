@@ -262,8 +262,20 @@ people:
       role: "composer"
       name: "Maceo Pinkard"
       person_id: "71180"
+    - department: "music"
+      role: "Composer"
+      name: "Maceo Pinkard"
+      person_id: "71180"
+    - department: "music"
+      role: "Lyricist"
+      name: "Maceo Pinkard"
+      person_id: "71180"
     - department: "writing"
       role: "bookwriter"
+      name: "Alex Belledna"
+      person_id: "2455"
+    - department: "writing"
+      role: "Book Writer"
       name: "Alex Belledna"
       person_id: "2455"
     - department: "direction"
@@ -278,12 +290,24 @@ people:
       role: "Staging"
       name: "Frank Rye"
       person_id: "35922"
+    - department: "direction"
+      role: "Director"
+      name: "Frank Rye"
+      person_id: "35922"
+    - department: "direction"
+      role: "Director"
+      name: "Nat Cash"
+      person_id: "83711"
     - department: "design"
       role: "scenic designer"
       name: "Theatrical Art Studios"
       person_id: "104000"
     - department: "design"
       role: "Scenic Design"
+      name: "Theatrical Art Studios"
+      person_id: "104000"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Theatrical Art Studios"
       person_id: "104000"
   producers:
@@ -430,12 +454,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Maceo Pinkard |
+| Lyricist | Maceo Pinkard |
 | composer | Maceo Pinkard |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Frank Rye, Nat Cash |
 | Staging | Frank Rye, Nat Cash |
 | director (staging) | Frank Rye |
 
@@ -444,6 +471,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Theatrical Art Studios |
+| Scenic Designer | Theatrical Art Studios |
 | scenic designer | Theatrical Art Studios |
 
 ## Producing and Management
@@ -503,3 +531,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/pansy-9399): opening-night credits, orchestra and understudies.

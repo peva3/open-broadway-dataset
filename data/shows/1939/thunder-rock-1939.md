@@ -141,6 +141,10 @@ people:
       role: "Staging"
       name: "Elia Kazan"
       person_id: "29305"
+    - department: "direction"
+      role: "Director"
+      name: "Elia Kazan"
+      person_id: "29305"
     - department: "design"
       role: "lighting designer"
       name: "Michael Gordon"
@@ -165,6 +169,18 @@ people:
       role: "Lighting Design"
       name: "Michael Gordon"
       person_id: "78712"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Mordecai Gorelik"
+      person_id: "81777"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Michael Gordon"
+      person_id: "78712"
   producers:
     - role: "producer"
       name: "Theatre"
@@ -172,6 +188,9 @@ people:
     - role: "Producer"
       name: "The Group Theatre Company"
       person_id: "pbp-thegrouptheatrecompany"
+    - role: "Producer"
+      name: "The Group Theatre, Inc."
+      person_id: "ibdbp-thegrouptheatreinc"
   crew: []
   orchestra: []
   replacements: []
@@ -303,6 +322,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Elia Kazan |
 | Staging | Elia Kazan |
 | director (staging) | Elia Kazan |
 
@@ -311,8 +331,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Paul Morrison |
+| Costume Designer | Paul Morrison |
 | Lighting Design | Michael Gordon |
+| Lighting Designer | Michael Gordon |
 | Scenic Design | Mordecai Gorelik |
+| Scenic Designer | Mordecai Gorelik |
 | costume designer | Paul Morrison |
 | lighting designer | Michael Gordon |
 | scenic designer | Mordecai Gorelik |
@@ -321,7 +344,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | The Group Theatre Company |
+| Producer | The Group Theatre Company, The Group Theatre, Inc. |
 | producer | Theatre |
 
 ## Stage Crew
@@ -371,3 +394,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Thunder Rock (play)](https://en.wikipedia.org/wiki/Thunder_Rock_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/thunder-rock-13205): opening-night credits, orchestra and understudies.

@@ -113,6 +113,10 @@ people:
       role: "Staging"
       name: "John Drinkwater"
       person_id: "57312"
+    - department: "direction"
+      role: "Director"
+      name: "John Drinkwater"
+      person_id: "57312"
   producers:
     - role: "producer"
       name: "Lee Shubert"
@@ -239,6 +243,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Drinkwater |
 | Staging | John Drinkwater |
 | director (staging) | John Drinkwater |
 
@@ -299,3 +304,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/bird-in-hand-11258): opening-night credits, orchestra and understudies.

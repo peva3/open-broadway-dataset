@@ -183,6 +183,10 @@ people:
       role: "Staging"
       name: "Roy Hargrave"
       person_id: "96546"
+    - department: "direction"
+      role: "Director"
+      name: "Roy Hargrave"
+      person_id: "96546"
     - department: "design"
       role: "costume designer"
       name: "Emeline Roche"
@@ -203,6 +207,18 @@ people:
       role: "Costume Design"
       name: "Emeline C Roche"
       person_id: "30543"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Emeline Roche"
+      person_id: "30546"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Roy Hargrave"
+      person_id: "96546"
   producers:
     - role: "producer"
       name: "Michael Todd's Staff"
@@ -361,6 +377,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Roy Hargrave |
 | Staging | Roy Hargrave |
 | director (staging) | Roy Hargrave |
 
@@ -369,8 +386,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Emeline C Roche |
+| Costume Designer | Emeline Roche |
 | Lighting Design | Roy Hargrave |
+| Lighting Designer | Roy Hargrave |
 | Scenic Design | Watson Barratt |
+| Scenic Designer | Watson Barratt |
 | costume designer | Emeline Roche |
 | scenic designer | Watson Barratt |
 
@@ -437,3 +457,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/pick-up-girl-1423): opening-night credits, orchestra and understudies.

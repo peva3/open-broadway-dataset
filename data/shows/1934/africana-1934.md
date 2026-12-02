@@ -959,12 +959,28 @@ people:
       role: "Choral Director"
       name: "Philomena Perry"
       person_id: "89951"
+    - department: "music"
+      role: "Composer"
+      name: "Donald Heyward"
+      person_id: "24271"
+    - department: "music"
+      role: "Lyricist"
+      name: "Donald Heyward"
+      person_id: "24271"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Donald Heyward"
+      person_id: "24271"
     - department: "direction"
       role: "director (staging)"
       name: "Peter Morell"
       person_id: "89344"
     - department: "direction"
       role: "Staging"
+      name: "Peter Morell"
+      person_id: "89344"
+    - department: "direction"
+      role: "Director"
       name: "Peter Morell"
       person_id: "89344"
     - department: "design"
@@ -975,10 +991,17 @@ people:
       role: "Scenic Design"
       name: "Anthony Continer"
       person_id: "6150"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Anthony Continer"
+      person_id: "6150"
   producers:
     - role: "Producer"
       name: "John Mason"
       person_id: "58075"
+    - role: "Producer"
+      name: "Perry-Wood Co."
+      person_id: "ibdbp-perrywoodco"
   crew: []
   orchestra: []
   replacements: []
@@ -1212,6 +1235,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choral Director | Philomena Perry |
+| Composer | Donald Heyward |
+| Lyricist | Donald Heyward |
 | Musical Director | Donald Heyward |
 | Orchestrator | Fredda Feranda, Philip Ellis |
 | choral director | Philomena Perry |
@@ -1224,6 +1249,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Peter Morell |
 | Staging | Peter Morell |
 | director (staging) | Peter Morell |
 
@@ -1232,13 +1258,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Anthony Continer |
+| Scenic Designer | Anthony Continer |
 | scenic designer | Anthony Continer |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | John Mason |
+| Producer | John Mason, Perry-Wood Co. |
 
 ## Stage Crew
 
@@ -1290,3 +1317,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/africana-9384): opening-night credits, orchestra and understudies.

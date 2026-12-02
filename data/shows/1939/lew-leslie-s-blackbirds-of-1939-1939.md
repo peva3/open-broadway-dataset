@@ -617,8 +617,16 @@ people:
       role: "lyricist"
       name: "Johnny Mercer"
       person_id: "58958"
+    - department: "music"
+      role: "Lyricist"
+      name: "Johnny Mercer"
+      person_id: "58958"
     - department: "writing"
       role: "bookwriter"
+      name: "Lew Leslie"
+      person_id: "66955"
+    - department: "writing"
+      role: "Book Writer"
       name: "Lew Leslie"
       person_id: "66955"
     - department: "direction"
@@ -643,6 +651,14 @@ people:
       person_id: "70908"
     - department: "design"
       role: "Costume Design"
+      name: "Frances Feist"
+      person_id: "34620"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Mabel A Buell"
+      person_id: "70908"
+    - department: "design"
+      role: "Costume Designer"
       name: "Frances Feist"
       person_id: "34620"
   producers:
@@ -839,6 +855,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Lyricist | Johnny Mercer |
 | composer | Jimmy McHugh |
 | lyricist | Johnny Mercer |
 
@@ -854,7 +871,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Frances Feist |
+| Costume Designer | Frances Feist |
 | Scenic Design | Mabel A Buell |
+| Scenic Designer | Mabel A Buell |
 | costume designer | Frances Feist |
 | scenic designer | Mabel A Buell |
 
@@ -913,3 +932,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/lew-leslies-blackbirds-of-1939-12429): opening-night credits, orchestra and understudies.

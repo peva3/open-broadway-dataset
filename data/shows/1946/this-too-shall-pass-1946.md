@@ -85,12 +85,20 @@ people:
       role: "Staging"
       name: "Don Appell"
       person_id: "23902"
+    - department: "direction"
+      role: "Director"
+      name: "Don Appell"
+      person_id: "23902"
     - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
     - department: "design"
       role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Raymond Sovey"
       person_id: "91802"
   producers:
@@ -103,6 +111,9 @@ people:
     - role: "Producer"
       name: "David Shay"
       person_id: "22273"
+    - role: "Producer"
+      name: "Richard Krakeur"
+      person_id: "ibdbp-richardkrakeur"
   crew: []
   orchestra: []
   replacements: []
@@ -217,6 +228,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Don Appell |
 | Staging | Don Appell |
 | director (staging) | Don Appell |
 
@@ -225,13 +237,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Raymond Sovey |
+| Scenic Designer | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | David Shay, Richard W Krakauer |
+| Producer | David Shay, Richard Krakeur, Richard W Krakauer |
 | producer | David Shay |
 
 ## Stage Crew
@@ -279,3 +292,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com/broadway-production/this-too-shall-pass-1434): opening-night credits, orchestra and understudies.

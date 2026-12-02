@@ -462,6 +462,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Mr. Spettigue"
+      performer: "James Lane"
+      person_id: "51780"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -505,12 +511,40 @@ people:
       role: "Vocal Arrangements and Direction"
       name: "Gerry Dolin"
       person_id: "40107"
+    - department: "music"
+      role: "Composer"
+      name: "Frank Loesser"
+      person_id: "35685"
+    - department: "music"
+      role: "Lyricist"
+      name: "Frank Loesser"
+      person_id: "35685"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Ted Royal"
+      person_id: "103270"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Phil Lang"
+      person_id: "89592"
+    - department: "music"
+      role: "Vocal arrangements and direction by"
+      name: "Gerry Dolin"
+      person_id: "40107"
     - department: "writing"
       role: "source material (based on play)"
       name: "Brandon Thomas"
       person_id: "12672"
     - department: "writing"
       role: "bookwriter"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "writing"
+      role: "Book Writer"
       name: "George Abbott"
       person_id: "38274"
     - department: "direction"
@@ -533,12 +567,24 @@ people:
       role: "Choreographer"
       name: "George Balanchine"
       person_id: "38332"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Fred Danielli"
+      person_id: "36370"
     - department: "design"
       role: "Scenic Design"
       name: "David Ffolkes"
       person_id: "21728"
     - department: "design"
       role: "Costume Design"
+      name: "David Ffolkes"
+      person_id: "21728"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Ffolkes"
+      person_id: "21728"
+    - department: "design"
+      role: "Costume Designer"
       name: "David Ffolkes"
       person_id: "21728"
   producers:
@@ -591,6 +637,15 @@ people:
     - role: "Press Representative"
       name: "Mary March"
       person_id: "76056"
+    - role: "Production Stage Manager"
+      name: "Robert Griffith"
+      person_id: "94178"
+    - role: "Stage Manager"
+      name: "Dan Sattler"
+      person_id: "20740"
+    - role: "General Press Representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -817,6 +872,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Jack Chesney | Cornell MacNeil | Understudy/Swing |
 | Kitty Verdun | Betty Oakes | Understudy/Swing |
 | Mr. Spettigue | James C Lane | Understudy/Swing |
+| Mr. Spettigue | James Lane | Understudy/Swing |
 | Photographer; Reggie | James Bird | Understudy/Swing |
 | Sir Francis Chesney | Dan Gallagher | Understudy/Swing |
 | Wilkinson | Ernest Taylor | Understudy/Swing |
@@ -839,10 +895,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Frank Loesser |
+| Lyricist | Frank Loesser |
 | Music Orchestrations | Hans Spialek, Ted Royal |
 | Musical Director | Edward Simons, Max Goberman |
 | Orchestrations | Philip J Lang |
+| Orchestrator | Hans Spialek, Phil Lang, Ted Royal |
 | Vocal Arrangements and Direction | Gerry Dolin |
+| Vocal arrangements and direction by | Gerry Dolin |
 | lyricist | Frank Loesser |
 | musical director | Edward Simons |
 | orchestrator | Hans Spialek |
@@ -852,6 +912,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant. to the Choreographer | Fred Danielli |
 | Choreographer | George Balanchine |
 | Director | George Abbott |
 | assistant to the choreographer | Fred Danielli |
@@ -863,7 +924,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | David Ffolkes |
+| Costume Designer | David Ffolkes |
 | Scenic Design | David Ffolkes |
+| Scenic Designer | David Ffolkes |
 
 ## Producing and Management
 
@@ -879,10 +942,10 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Stage Manager | John Friend |
 | General Manager | Leo Rose |
-| General Press Representative | Karl N Bernstein |
+| General Press Representative | Karl Bernstein, Karl N Bernstein |
 | Press Representative | Mary March |
-| Production Stage Manager | Robert E Griffith |
-| Stage Manager | Dan W Sattler |
+| Production Stage Manager | Robert E Griffith, Robert Griffith |
+| Stage Manager | Dan Sattler, Dan W Sattler |
 | assistant stage manager | John Friend |
 | general manager | Leo Rose |
 | general press representative | Karl Bernstein |
@@ -956,5 +1019,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Where's Charley?](https://en.wikipedia.org/wiki/Where%27s_Charley%3F) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/wheres-charley-2028): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -117,6 +117,14 @@ people:
       role: "Staging"
       name: "Charles Bowden"
       person_id: "15994"
+    - department: "direction"
+      role: "Director"
+      name: "Hugh Hastings"
+      person_id: "47674"
+    - department: "direction"
+      role: "Director"
+      name: "Charles Bowden"
+      person_id: "15994"
     - department: "design"
       role: "lighting designer"
       name: "Melvin Bourne"
@@ -137,6 +145,18 @@ people:
       role: "Costume Design"
       name: "Mildred Trebor"
       person_id: "79910"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Melvin Bourne"
+      person_id: "78164"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Mildred Trebor"
+      person_id: "79910"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Melvin Bourne"
+      person_id: "78164"
   producers:
     - role: "producer (in association with)"
       name: "Peter Cookson"
@@ -153,7 +173,19 @@ people:
     - role: "Producer In Association"
       name: "Peter Cookson"
       person_id: "89077"
-  crew: []
+  crew:
+    - role: "Company Manager"
+      name: "Hugo Schaaf"
+      person_id: "47779"
+    - role: "Stage Manager"
+      name: "Robert Downing"
+      person_id: "93998"
+    - role: "Stage Manager"
+      name: "Sheldon Wile"
+      person_id: "ibdbp-sheldonwile"
+    - role: "Press Representative"
+      name: "Reginald Denenholz"
+      person_id: "92034"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -200,7 +232,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -286,6 +317,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Charles Bowden, Hugh Hastings |
 | Staging | Charles Bowden, Hugh Hastings |
 | director (staging) | Hugh Hastings |
 
@@ -294,8 +326,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Mildred Trebor |
+| Costume Designer | Mildred Trebor |
 | Lighting Design | Melvin Bourne |
+| Lighting Designer | Melvin Bourne |
 | Scenic Design | Melvin Bourne |
+| Scenic Designer | Melvin Bourne |
 | costume designer | Mildred Trebor |
 | lighting designer | Melvin Bourne |
 
@@ -310,7 +345,11 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | Hugo Schaaf |
+| Press Representative | Reginald Denenholz |
+| Stage Manager | Robert Downing, Sheldon Wile |
 
 ## Orchestra
 
@@ -354,7 +393,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
@@ -366,4 +404,5 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Seagulls Over Sorrento (play)](https://en.wikipedia.org/wiki/Seagulls_Over_Sorrento_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/seagulls-over-sorrento-2334): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

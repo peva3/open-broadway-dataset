@@ -91,6 +91,10 @@ people:
       role: "Writer"
       name: "Ladislaus Fodor"
       person_id: "pbp-ladislausfodor"
+    - department: "writing"
+      role: "Writer"
+      name: "Ladislas Fodor"
+      person_id: "ibdbp-ladislasfodor"
     - department: "direction"
       role: "director (staging)"
       name: "Robert Lively"
@@ -103,12 +107,24 @@ people:
       role: "Staging"
       name: "Jack Barnes"
       person_id: "50063"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Lively"
+      person_id: "94431"
+    - department: "direction"
+      role: "Director"
+      name: "Jack Barnes"
+      person_id: "50063"
     - department: "design"
       role: "scenic designer"
       name: "George Allgier"
       person_id: "38286"
     - department: "design"
       role: "Scenic Design"
+      name: "George Allgier"
+      person_id: "38286"
+    - department: "design"
+      role: "Scenic Designer"
       name: "George Allgier"
       person_id: "38286"
   producers:
@@ -234,6 +250,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jack Barnes, Robert Lively |
 | Staging | Jack Barnes, Robert Lively |
 | director (staging) | Robert Lively |
 
@@ -242,6 +259,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | George Allgier |
+| Scenic Designer | George Allgier |
 | scenic designer | George Allgier |
 
 ## Producing and Management
@@ -296,3 +314,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-church-mouse-7908): opening-night credits, orchestra and understudies.

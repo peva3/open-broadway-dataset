@@ -141,6 +141,10 @@ people:
       role: "Staging"
       name: "Leo Bulgakov"
       person_id: "66044"
+    - department: "direction"
+      role: "Director"
+      name: "Leo Bulgakov"
+      person_id: "66044"
   producers:
     - role: "producer"
       name: "Arthur Lubin"
@@ -151,6 +155,9 @@ people:
     - role: "Producer"
       name: "Arthur Lubin"
       person_id: "7154"
+    - role: "Producer"
+      name: "Richard W. Krakeur"
+      person_id: "ibdbp-richardwkrakeur"
   crew: []
   orchestra: []
   replacements: []
@@ -273,6 +280,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Leo Bulgakov |
 | Staging | Leo Bulgakov |
 | director (staging) | Leo Bulgakov |
 
@@ -284,7 +292,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Arthur Lubin, Richard W Krakauer |
+| Producer | Arthur Lubin, Richard W Krakauer, Richard W. Krakeur |
 | producer | Arthur Lubin |
 
 ## Stage Crew
@@ -332,3 +340,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/this-one-man-11242): opening-night credits, orchestra and understudies.

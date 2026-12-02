@@ -219,6 +219,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Everett Garner"
+      performer: "Al Henderson"
+      person_id: "ibdbp-alhenderson"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -251,6 +258,18 @@ people:
       role: "Costume Design"
       name: "Jocelyn"
       person_id: "pbp-jocelyn"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jocelyn"
+      person_id: "pbp-jocelyn"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
   producers:
     - role: "producer"
       name: "Malcolm L Pearson"
@@ -361,6 +380,7 @@ No pre-Broadway engagement recorded.
 | Delbert Moon | Charles Windell |
 | Eddie Todd | Richard Carlyle |
 | Everett Garner | Albert Henderson |
+| Everett Garner | Al Henderson |
 | Gale Rambo | Margaret Hill |
 | Ginger Hornick | Mary Carver |
 | Harry Crummitt | Donald McClelland |
@@ -407,8 +427,11 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jocelyn |
+| Costume Designer | Jocelyn |
 | Lighting Design | Ralph Alswang |
+| Lighting Designer | Ralph Alswang |
 | Scenic Design | Ralph Alswang |
+| Scenic Designer | Ralph Alswang |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Ralph Alswang |
 
@@ -466,3 +489,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/out-west-of-eighth-1957): opening-night credits, orchestra and understudies.

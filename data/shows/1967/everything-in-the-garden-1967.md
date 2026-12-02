@@ -177,6 +177,10 @@ people:
       role: "Director"
       name: "Peter Glenville"
       person_id: "89174"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Merrily Mossman"
+      person_id: "78294"
     - department: "design"
       role: "lighting designer"
       name: "Tharon Musser"
@@ -197,6 +201,18 @@ people:
       role: "Lighting Design"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -204,6 +220,9 @@ people:
     - role: "Producer"
       name: "Theater 1968"
       person_id: "pbp-theater1968"
+    - role: "Producer"
+      name: "Theater 1968 (Clinton Wilder, Richard Barr)"
+      person_id: "ibdbp-theater1968clintonwilderrichardbarr"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -232,6 +251,9 @@ people:
     - role: "Press Representative"
       name: "David P Rothenberg"
       person_id: "22119"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -363,6 +385,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Merrily Mossman |
 | Director | Peter Glenville |
 | assistant to the director | Merrily Mossman |
 | director | Peter Glenville |
@@ -372,8 +395,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | William Ritman |
+| Costume Designer | William Ritman |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | William Ritman |
+| Scenic Designer | William Ritman |
 | lighting designer | Tharon Musser |
 | scenic designer | William Ritman |
 
@@ -381,14 +407,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Theater 1968 |
+| Producer | Theater 1968, Theater 1968 (Clinton Wilder, Richard Barr) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, The Blaine Thompson Agency |
 | Press Representative | David P Rothenberg, Dorothy Ross |
 | Production Stage Manager | Gerald O'Brien |
 | Stage Manager | Joseph Cali |
@@ -439,3 +465,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Everything in the Garden](https://en.wikipedia.org/wiki/Everything_in_the_Garden) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/everything-in-the-garden-3380): opening-night credits, orchestra and understudies.

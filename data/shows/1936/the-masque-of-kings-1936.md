@@ -198,6 +198,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "An Officer"
+      performer: "Franklin Downing"
+      person_id: "ibdbp-franklindowning"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Countess Larisch"
+      performer: "Claudia Morgan"
+      person_id: "18854"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -230,6 +244,14 @@ people:
       role: "Costume Design"
       name: "Lee Simonson"
       person_id: "65733"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lee Simonson"
+      person_id: "65733"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lee Simonson"
+      person_id: "65733"
   producers:
     - role: "producer"
       name: "Guild"
@@ -253,6 +275,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Henry Hull Jr."
       person_id: "46192"
+    - role: "Assistant Stage Manager"
+      name: "Franklin Downing"
+      person_id: "ibdbp-franklindowning"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -351,6 +376,7 @@ No pre-Broadway engagement recorded.
 | A Soldier | Charles Holden |
 | A Soldier | Hobart Skidmore |
 | An Officer | Frank Downing |
+| An Officer | Franklin Downing |
 | Baron von Neustadt | John Hoysradt |
 | Baron von Neustadt | John Hoyt |
 | Baronin von Neustadt | Edith Atwater |
@@ -366,6 +392,7 @@ No pre-Broadway engagement recorded.
 | Sceps | Wyrley Birch |
 | The Archduke John of Tuscany | Joseph Holland |
 | The Baroness Mary Vetsera | Margo |
+| The Countess Larisch | Claudia Morgan |
 | The Crown Prince Rudolph of Austria-Hungary | Henry Hull |
 | The Emperor Franz Joseph of Austria-Hungary | Dudley Digges |
 | The Emperor Franz Joseph of Austria-Hungary | Dudley Digges |
@@ -401,7 +428,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lee Simonson |
+| Costume Designer | Lee Simonson |
 | Scenic Design | Lee Simonson |
+| Scenic Designer | Lee Simonson |
 | scenic designer | Lee Simonson |
 
 ## Producing and Management
@@ -415,7 +444,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Stage Manager | Frank Downing, Henry Hull Jr. |
+| Assistant Stage Manager | Frank Downing, Franklin Downing, Henry Hull Jr. |
 | Stage Manager | Charles Holden |
 | assistant stage manager | Henry Hull Jr. |
 | stage manager | Charles Holden |
@@ -463,3 +492,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Masque of Kings](https://en.wikipedia.org/wiki/The_Masque_of_Kings) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-masque-of-kings-12193): opening-night credits, orchestra and understudies.

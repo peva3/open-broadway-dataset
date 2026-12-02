@@ -607,6 +607,14 @@ people:
       role: "Musical Director"
       name: "Harry S Levant"
       person_id: "44364"
+    - department: "music"
+      role: "Composer"
+      name: "Victor Herbert"
+      person_id: "107173"
+    - department: "music"
+      role: "Lyricist"
+      name: "Robert B Smith"
+      person_id: "93722"
     - department: "writing"
       role: "bookwriter"
       name: "Harry B Smith"
@@ -645,6 +653,14 @@ people:
       person_id: "89484"
     - department: "design"
       role: "Costume Design"
+      name: "Michael Lucyk"
+      person_id: "78916"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter Wolf"
+      person_id: "89484"
+    - department: "design"
+      role: "Costume Designer"
       name: "Michael Lucyk"
       person_id: "78916"
   producers:
@@ -907,6 +923,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Victor Herbert |
+| Lyricist | Robert B Smith |
 | Musical Director | Edwin McArthur, Harry S Levant |
 | composer | Victor Herbert |
 | musical director | Edwin McArthur |
@@ -928,7 +946,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Michael Lucyk |
+| Costume Designer | Michael Lucyk |
 | Scenic Design | Peter Wolf |
+| Scenic Designer | Peter Wolf |
 | costume designer | Michael Lucyk |
 
 ## Producing and Management
@@ -1010,3 +1030,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sweethearts (musical)](https://en.wikipedia.org/wiki/Sweethearts_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/sweethearts-1510): opening-night credits, orchestra and understudies.

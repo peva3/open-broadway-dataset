@@ -211,12 +211,20 @@ people:
       role: "Staging"
       name: "Frederick Leister"
       person_id: "36969"
+    - department: "direction"
+      role: "Director"
+      name: "Frederick Leister"
+      person_id: "36969"
     - department: "design"
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
     - department: "design"
       role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Watson Barratt"
       person_id: "109569"
   producers:
@@ -251,6 +259,9 @@ people:
     - role: "Company Manager"
       name: "Carl Hunt"
       person_id: "14301"
+    - role: "Assistant Stage Manager"
+      name: "William Packer"
+      person_id: "111285"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -391,6 +402,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Frederick Leister |
 | Staging | Frederick Leister |
 | director (staging) | Frederick Leister |
 
@@ -399,6 +411,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Watson Barratt |
+| Scenic Designer | Watson Barratt |
 | scenic designer | Watson Barratt |
 
 ## Producing and Management
@@ -413,6 +426,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | William Packer |
 | Company Manager | Carl Hunt |
 | General Manager | Edward Choate |
 | Stage Manager | William Stone |
@@ -465,3 +479,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/bachelor-born-morosco-theatre-vault-0000002471): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/bachelor-born-12342): opening-night credits, orchestra and understudies.

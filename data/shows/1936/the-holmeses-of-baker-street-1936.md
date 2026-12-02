@@ -142,12 +142,20 @@ people:
       role: "Staging"
       name: "Reginald Bach"
       person_id: "92018"
+    - department: "direction"
+      role: "Director"
+      name: "Reginald Bach"
+      person_id: "92018"
     - department: "design"
       role: "scenic designer"
       name: "Kate Drain Lawson"
       person_id: "62023"
     - department: "design"
       role: "Scenic Design"
+      name: "Kate Drain Lawson"
+      person_id: "62023"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Kate Drain Lawson"
       person_id: "62023"
   producers:
@@ -279,6 +287,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Reginald Bach |
 | Staging | Reginald Bach |
 | director (staging) | Reginald Bach |
 
@@ -287,6 +296,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Kate Drain Lawson |
+| Scenic Designer | Kate Drain Lawson |
 | scenic designer | Kate Drain Lawson |
 
 ## Producing and Management
@@ -342,3 +352,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-holmeses-of-baker-street-9740): opening-night credits, orchestra and understudies.

@@ -196,6 +196,10 @@ people:
       role: "Incidental Music"
       name: "David Amram"
       person_id: "21492"
+    - department: "music"
+      role: "Incidental music by"
+      name: "David Amram"
+      person_id: "21492"
     - department: "writing"
       role: "playwright"
       name: "Eugene O'Neill"
@@ -224,6 +228,14 @@ people:
       role: "Managing Director of the Coronet Theatre"
       name: "Lester Osterman Jr."
       person_id: "66858"
+    - department: "direction"
+      role: "Managing Director of the Coronet Theatre"
+      name: "Lester Osterman"
+      person_id: "66856"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Jenny Egan"
+      person_id: "54648"
     - department: "design"
       role: "lighting designer"
       name: "Tharon Musser"
@@ -244,6 +256,18 @@ people:
       role: "Lighting Design"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -254,6 +278,9 @@ people:
     - role: "Producer"
       name: "APA"
       person_id: "pbp-apa"
+    - role: "Producer"
+      name: "Association of Producing Artists (Ellis Rabb, Artistic Director)"
+      person_id: "ibdbp-associationofproducingartistsellisrabbartisticdirector"
   crew:
     - role: "stage manager"
       name: "Gordon Davidson"
@@ -288,6 +315,9 @@ people:
     - role: "Associate Press Representative"
       name: "Robert Ganshaw"
       person_id: "94139"
+    - role: "General Press Representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -421,14 +451,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | David Amram |
+| Incidental music by | David Amram |
 | composer (incidental music) | David Amram |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Jenny Egan |
 | Director | Stuart Vaughan |
-| Managing Director of the Coronet Theatre | Lester Osterman Jr. |
+| Managing Director of the Coronet Theatre | Lester Osterman, Lester Osterman Jr. |
 | assistant to the director | Jenny Egan |
 | director | Stuart Vaughan |
 | publicity director | Ben Kornzweig |
@@ -438,8 +470,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Will Steven Armstrong |
+| Costume Designer | Will Steven Armstrong |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | Will Steven Armstrong |
+| Scenic Designer | Will Steven Armstrong |
 | costume designer | Will Steven Armstrong |
 | lighting designer | Tharon Musser |
 
@@ -447,7 +482,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | APA, The Phoenix Theatre |
+| Producer | APA, Association of Producing Artists (Ellis Rabb, Artistic Director), The Phoenix Theatre |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -457,7 +492,7 @@ No guest appearances recorded.
 | Associate Press Representative | Robert Ganshaw |
 | Company Manager | Harold Kusell |
 | General Manager For the Phoenix Theatre | Nathan Parnes |
-| General Press Representative | Ben Kornzweig, Karl N Bernstein |
+| General Press Representative | Ben Kornzweig, Karl Bernstein, Karl N Bernstein |
 | Production Stage Manager | Richard Blofson |
 | Stage Manager | Gordon Davidson |
 | associate press representative | Robert Ganshaw |
@@ -507,3 +542,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Great God Brown](https://en.wikipedia.org/wiki/The_Great_God_Brown) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-great-god-brown-2750): opening-night credits, orchestra and understudies.

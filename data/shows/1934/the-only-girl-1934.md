@@ -172,12 +172,28 @@ people:
       role: "Musical Director"
       name: "Robert Hood Bowers"
       person_id: "94257"
+    - department: "music"
+      role: "Lyricist"
+      name: "Henry Blossom"
+      person_id: "46019"
+    - department: "music"
+      role: "Composer"
+      name: "Victor Herbert"
+      person_id: "107173"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Henry Blossom"
+      person_id: "46019"
     - department: "direction"
       role: "director (staging)"
       name: "RH Burnside"
       person_id: "90787"
     - department: "direction"
       role: "Staging"
+      name: "RH Burnside"
+      person_id: "90787"
+    - department: "direction"
+      role: "Director"
       name: "RH Burnside"
       person_id: "90787"
   producers:
@@ -187,6 +203,9 @@ people:
     - role: "Producer"
       name: "Messrs Shubert"
       person_id: "78339"
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
   crew: []
   orchestra: []
   replacements: []
@@ -320,6 +339,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Victor Herbert |
+| Lyricist | Henry Blossom |
 | Musical Director | Robert Hood Bowers |
 | lyricist | Henry Blossom |
 | musical director | Robert Hood Bowers |
@@ -328,6 +349,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | RH Burnside |
 | Staging | RH Burnside |
 | director (staging) | RH Burnside |
 
@@ -339,7 +361,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Messrs Shubert |
+| Producer | Messrs Shubert, Messrs. Shubert (Lee and J. J.) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -395,3 +417,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Only Girl (musical)](https://en.wikipedia.org/wiki/The_Only_Girl_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-only-girl-11882): opening-night credits, orchestra and understudies.

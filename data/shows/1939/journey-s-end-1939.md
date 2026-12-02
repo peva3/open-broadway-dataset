@@ -148,12 +148,20 @@ people:
       role: "Staging"
       name: "Leonard Sillman"
       person_id: "66451"
+    - department: "direction"
+      role: "Director"
+      name: "Leonard Sillman"
+      person_id: "66451"
     - department: "design"
       role: "scenic designer"
       name: "Lemuel Ayers"
       person_id: "65915"
     - department: "design"
       role: "Scenic Design"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Lemuel Ayers"
       person_id: "65915"
   producers:
@@ -291,6 +299,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Leonard Sillman |
 | Staging | Leonard Sillman |
 | director (staging) | Leonard Sillman |
 
@@ -299,6 +308,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Lemuel Ayers |
+| Scenic Designer | Lemuel Ayers |
 | scenic designer | Lemuel Ayers |
 
 ## Producing and Management
@@ -367,3 +377,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Journey's End](https://en.wikipedia.org/wiki/Journey%27s_End) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/journeys-end-13190): opening-night credits, orchestra and understudies.

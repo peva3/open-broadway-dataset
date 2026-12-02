@@ -239,6 +239,10 @@ people:
       role: "Incidental Music"
       name: "Tom Bennett"
       person_id: "105295"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Tom Bennett"
+      person_id: "105295"
     - department: "writing"
       role: "playwright"
       name: "William Shakespeare"
@@ -255,6 +259,10 @@ people:
       role: "Staging"
       name: "Margaret Webster"
       person_id: "72713"
+    - department: "direction"
+      role: "Director"
+      name: "Margaret Webster"
+      person_id: "72713"
     - department: "design"
       role: "scenic designer"
       name: "Robert Edmond Jones"
@@ -265,6 +273,14 @@ people:
       person_id: "94044"
     - department: "design"
       role: "Lighting Design"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Robert Edmond Jones"
       person_id: "94044"
   producers:
@@ -454,6 +470,7 @@ No guest appearances recorded.
 | --- | --- |
 | Conductor | Milan Hartz |
 | Incidental Music | Tom Bennett |
+| Incidental music by | Tom Bennett |
 | composer (incidental music) | Tom Bennett |
 | conductor | Milan Hartz |
 
@@ -461,6 +478,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Margaret Webster |
 | Staging | Margaret Webster |
 | director (staging) | Margaret Webster |
 
@@ -469,7 +487,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Robert Edmond Jones |
+| Lighting Designer | Robert Edmond Jones |
 | Scenic Design | Robert Edmond Jones |
+| Scenic Designer | Robert Edmond Jones |
 | scenic designer | Robert Edmond Jones |
 
 ## Producing and Management
@@ -548,3 +568,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Othello](https://en.wikipedia.org/wiki/Othello) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/othello-shubert-theatre-vault-0000010530): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/othello-1345): opening-night credits, orchestra and understudies.

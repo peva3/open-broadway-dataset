@@ -519,6 +519,14 @@ people:
       role: "Music Orchestrations"
       name: "Charles Prentice"
       person_id: "16850"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Charles Prentice"
+      person_id: "16850"
+    - department: "music"
+      role: "Musical Director"
+      name: "Victor Baravalle"
+      person_id: "107128"
     - department: "writing"
       role: "playwright"
       name: "Noel Coward"
@@ -743,7 +751,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Music Orchestrations | Charles Prentice |
-| Musical Director | Victor Baravelle |
+| Musical Director | Victor Baravalle, Victor Baravelle |
+| Orchestrator | Charles Prentice |
 | musical director | Victor Baravalle |
 | orchestrator | Charles Prentice |
 
@@ -819,3 +828,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Conversation Piece (musical)](https://en.wikipedia.org/wiki/Conversation_Piece_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/conversation-piece-11926): opening-night credits, orchestra and understudies.

@@ -143,6 +143,10 @@ people:
       role: "Incidental Music"
       name: "Thomas Wagner"
       person_id: "104803"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Thomas Wagner"
+      person_id: "104803"
     - department: "writing"
       role: "playwright"
       name: "James Goldman"
@@ -181,6 +185,22 @@ people:
       person_id: "103653"
     - department: "design"
       role: "Hair style for Miss Harris"
+      name: "Thomas Pazik"
+      person_id: "pbp-thomaspazik"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Hair style for Miss Harris by"
       name: "Thomas Pazik"
       person_id: "pbp-thomaspazik"
   producers:
@@ -251,6 +271,12 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
+    - role: "Casting Consultant"
+      name: "Michael Shurtleff"
+      person_id: "79177"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -407,6 +433,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Thomas Wagner |
+| Incidental music by | Thomas Wagner |
 | composer (incidental music) | Thomas Wagner |
 
 ## Direction and Choreography
@@ -421,9 +448,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Will Steven Armstrong |
+| Costume Designer | Will Steven Armstrong |
 | Hair style for Miss Harris | Thomas Pazik |
+| Hair style for Miss Harris by | Thomas Pazik |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | Will Steven Armstrong |
+| Scenic Designer | Will Steven Armstrong |
 | costume designer | Will Steven Armstrong |
 | lighting designer | Tharon Musser |
 
@@ -438,9 +469,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Advertising | Fred Golden, The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant General Manager | R. Tyler Gatchell, Jr. |
 | Assistant Stage Manager | Ty McConnell |
+| Casting Consultant | Michael Shurtleff |
 | General Manager | Emanuel Azenberg |
 | Press Representative | Frank Goodman, Martin Shwartz, Ruth Cage |
 | Production Manager | Jose Véga |
@@ -502,4 +534,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Lion in Winter](https://en.wikipedia.org/wiki/The_Lion_in_Winter) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-lion-in-winter-ambassador-theatre-vault-0000001017): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-lion-in-winter-2322): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

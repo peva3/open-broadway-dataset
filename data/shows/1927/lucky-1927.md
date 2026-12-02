@@ -800,6 +800,26 @@ people:
       role: "Orchestrations"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "music"
+      role: "Composer"
+      name: "Jerome Kern"
+      person_id: "54814"
+    - department: "music"
+      role: "Musical Director"
+      name: "Gus Salzer"
+      person_id: "42211"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Lyricist"
+      name: "Otto Harbach"
+      person_id: "86350"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Otto Harbach"
+      person_id: "86350"
     - department: "direction"
       role: "choreographer"
       name: "David Bennett"
@@ -817,19 +837,23 @@ people:
       name: "Dave Bennett"
       person_id: "21388"
     - department: "direction"
-      role: "Choreographer"
-      name: "David Bennett"
-      person_id: "21538"
-    - department: "direction"
       role: "Director"
       name: "Hassard Short"
       person_id: "44615"
+    - department: "direction"
+      role: "Choreographer"
+      name: "David Bennett"
+      person_id: "21538"
     - department: "design"
       role: "costume designer"
       name: "Mabel E Johnston"
       person_id: "70978"
     - department: "design"
       role: "Costume Design"
+      name: "Mabel E Johnston"
+      person_id: "70978"
+    - department: "design"
+      role: "Costume Designer"
       name: "Mabel E Johnston"
       person_id: "70978"
   producers:
@@ -1050,8 +1074,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Musical Director | Gustave Salzer |
+| Composer | Jerome Kern |
+| Lyricist | Otto Harbach |
+| Musical Director | Gus Salzer, Gustave Salzer |
 | Orchestrations | Robert Russell Bennett |
+| Orchestrator | Robert Russell Bennett |
 | composer (additional music) | Jack Norworth |
 | lyricist | Harry Ruby |
 | musical director | Gus Salzer |
@@ -1072,6 +1099,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Mabel E Johnston |
+| Costume Designer | Mabel E Johnston |
 | costume designer | Mabel E Johnston |
 
 ## Producing and Management
@@ -1135,3 +1163,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/lucky-10259): opening-night credits, orchestra and understudies.

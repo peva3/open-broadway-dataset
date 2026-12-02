@@ -113,6 +113,10 @@ people:
       role: "Staging"
       name: "Joseph Byron Totten"
       person_id: "59453"
+    - department: "direction"
+      role: "Director"
+      name: "Joe Byron Totten"
+      person_id: "56261"
     - department: "design"
       role: "scenic designer"
       name: "Jules Laurents"
@@ -121,10 +125,17 @@ people:
       role: "Scenic Design"
       name: "Jules Laurents"
       person_id: "60871"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jules Laurents"
+      person_id: "60871"
   producers:
     - role: "Producer"
       name: "Joseph Byron Totten"
       person_id: "59453"
+    - role: "Producer"
+      name: "Joe Byron Totten"
+      person_id: "56261"
   crew: []
   orchestra: []
   replacements: []
@@ -243,6 +254,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joe Byron Totten |
 | Staging | Joseph Byron Totten |
 | director (staging) | Joe Byron Totten |
 
@@ -251,13 +263,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Jules Laurents |
+| Scenic Designer | Jules Laurents |
 | scenic designer | Jules Laurents |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Joseph Byron Totten |
+| Producer | Joe Byron Totten, Joseph Byron Totten |
 
 ## Stage Crew
 
@@ -304,3 +317,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/to-my-husband-12127): opening-night credits, orchestra and understudies.

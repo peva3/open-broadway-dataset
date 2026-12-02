@@ -719,6 +719,30 @@ people:
       role: "Conductor"
       name: "Jack Pfeiffer"
       person_id: "50558"
+    - department: "music"
+      role: "Composer"
+      name: "Vernon Duke"
+      person_id: "106998"
+    - department: "music"
+      role: "Composer"
+      name: "Fred E. Ahlert"
+      person_id: "pbp-fredeahlert"
+    - department: "music"
+      role: "Composer"
+      name: "Peter De Rose"
+      person_id: "89102"
+    - department: "music"
+      role: "Lyricist"
+      name: "Albert Stillman"
+      person_id: "2255"
+    - department: "music"
+      role: "Lyricist"
+      name: "Mitchell Parish"
+      person_id: "81209"
+    - department: "music"
+      role: "Musical Director"
+      name: "Erno Rapee"
+      person_id: "31662"
     - department: "direction"
       role: "director (staging)"
       name: "Gene Snyder"
@@ -739,6 +763,18 @@ people:
       role: "Choreography"
       name: "Gene Snyder"
       person_id: "38039"
+    - department: "direction"
+      role: "Director"
+      name: "Leon Leonidoff"
+      person_id: "66236"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Catherine Littlefield"
+      person_id: "15412"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Robert Linden"
+      person_id: "94425"
     - department: "design"
       role: "scenic designer"
       name: "Norman Bel Geddes"
@@ -749,6 +785,18 @@ people:
       person_id: "85359"
     - department: "design"
       role: "Lighting Design"
+      name: "Norman Bel Geddes"
+      person_id: "85359"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Norman Bel Geddes"
+      person_id: "85359"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Norman Bel Geddes"
+      person_id: "85359"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Norman Bel Geddes"
       person_id: "85359"
   producers:
@@ -764,6 +812,9 @@ people:
     - role: "Producer"
       name: "William H Burke"
       person_id: "110730"
+    - role: "Producer"
+      name: "Sonart Productions Inc."
+      person_id: "pbp-sonartproductionsinc"
   crew: []
   orchestra: []
   replacements: []
@@ -964,7 +1015,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Fred E. Ahlert, Peter De Rose, Vernon Duke |
 | Conductor | David Mendoza, Jack Pfeiffer |
+| Lyricist | Albert Stillman, Mitchell Parish |
+| Musical Director | Erno Rapee |
 | composer | Peter De Rose |
 | conductor | Jack Pfeiffer |
 | lyricist | Albert Stillman |
@@ -973,7 +1027,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Robert Linden |
+| Choreographer | Catherine Littlefield |
 | Choreography | Catherine Littlefield, Gene Snyder |
+| Director | Leon Leonidoff |
 | Staging | Gene Snyder, Leon Leonidoff |
 | director (staging) | Gene Snyder |
 
@@ -982,14 +1039,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Norman Bel Geddes |
+| Costume Designer | Norman Bel Geddes |
 | Lighting Design | Norman Bel Geddes |
+| Lighting Designer | Norman Bel Geddes |
+| Scenic Designer | Norman Bel Geddes |
 | scenic designer | Norman Bel Geddes |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Arthur M Wirtz, Sonja Henie, William H Burke |
+| Producer | Arthur M Wirtz, Sonart Productions Inc., Sonja Henie, William H Burke |
 | producer | Arthur M Wirtz |
 
 ## Stage Crew
@@ -1043,3 +1103,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/it-happens-on-ice-1019): opening-night credits, orchestra and understudies.

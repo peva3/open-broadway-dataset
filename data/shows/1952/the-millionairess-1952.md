@@ -125,6 +125,10 @@ people:
       role: "Scenic Design"
       name: "James Bailey"
       person_id: "51191"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Bailey"
+      person_id: "51191"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -172,6 +176,9 @@ people:
     - role: "Press Representative"
       name: "Irvin Dorfman"
       person_id: "48704"
+    - role: "Press Representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -341,6 +348,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | James Bailey |
+| Scenic Designer | James Bailey |
 | scenic designer | James Bailey |
 
 ## Producing and Management
@@ -358,7 +366,7 @@ No music credits recorded.
 | Assistant Stage Manager | Andrew Broughton |
 | Casting Representative | Bettina Cerf |
 | Company Manager | Peter Davis |
-| Press Representative | Irvin Dorfman, Nat N Dorfman |
+| Press Representative | Irvin Dorfman, Nat Dorfman, Nat N Dorfman |
 | Production Stage Manager | Osmund Willson |
 | Stage Manager | Judith Spearman |
 | assistant stage manager | Andrew Broughton |
@@ -432,4 +440,5 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Millionairess (play)](https://en.wikipedia.org/wiki/The_Millionairess_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-millionairess-2344): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

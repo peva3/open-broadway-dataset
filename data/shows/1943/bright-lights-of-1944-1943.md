@@ -281,6 +281,10 @@ people:
       role: "Composer"
       name: "Jerry Livingston"
       person_id: "54968"
+    - department: "music"
+      role: "Lyricist"
+      name: "Mack David"
+      person_id: "71183"
     - department: "writing"
       role: "bookwriter"
       name: "Charles Sherman"
@@ -293,6 +297,14 @@ people:
       role: "Collaborating Writer"
       name: "Joseph Ehrens"
       person_id: "pbp-josephehrens"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Norman Anthony"
+      person_id: "ibdbp-normananthony"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Charles Sherman"
+      person_id: "16977"
     - department: "direction"
       role: "director"
       name: "Dan Eckley"
@@ -307,6 +319,10 @@ people:
       person_id: "20638"
     - department: "direction"
       role: "Choreography Supervisor"
+      name: "Truly McGee"
+      person_id: "106269"
+    - department: "direction"
+      role: "Choreographer"
       name: "Truly McGee"
       person_id: "106269"
     - department: "design"
@@ -327,6 +343,18 @@ people:
       person_id: "88952"
     - department: "design"
       role: "Lighting Design"
+      name: "Albert Alloy"
+      person_id: "1997"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Perry Watkins"
+      person_id: "88952"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Perry Watkins"
+      person_id: "88952"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Albert Alloy"
       person_id: "1997"
   producers:
@@ -499,6 +527,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | Jerry Livingston |
+| Lyricist | Mack David |
 | composer | Jerry Livingston |
 | conductor | Max Meth |
 | lyricist | Mack David |
@@ -507,6 +536,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Truly McGee |
 | Choreography Supervisor | Truly McGee |
 | Director | Dan Eckley |
 | choreographer | Truly McGee |
@@ -517,8 +547,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Perry Watkins |
+| Costume Designer | Perry Watkins |
 | Lighting Design | Albert Alloy |
+| Lighting Designer | Albert Alloy |
 | Scenic Design | Perry Watkins |
+| Scenic Designer | Perry Watkins |
 | lighting designer | Al Alloy |
 | scenic designer | Perry Watkins |
 
@@ -581,3 +614,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Bright Lights of 1944](https://en.wikipedia.org/wiki/Bright_Lights_of_1944) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/bright-lights-of-1944-1334): opening-night credits, orchestra and understudies.

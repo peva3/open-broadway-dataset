@@ -169,6 +169,10 @@ people:
       role: "Staging"
       name: "Harold Clurman"
       person_id: "43235"
+    - department: "direction"
+      role: "Director"
+      name: "Harold Clurman"
+      person_id: "43235"
     - department: "design"
       role: "costume designer"
       name: "Ben Edwards"
@@ -189,6 +193,18 @@ people:
       role: "Costume Design"
       name: "Ben Edwards"
       person_id: "9169"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lester Polakov"
+      person_id: "66863"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Lester Polakov"
+      person_id: "66863"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -199,7 +215,25 @@ people:
     - role: "Producer"
       name: "Robert Whitehead"
       person_id: "94992"
-  crew: []
+  crew:
+    - role: "Company Manager"
+      name: "Max Allentuck"
+      person_id: "77291"
+    - role: "Stage Manager"
+      name: "Frederic de Wilde"
+      person_id: "36846"
+    - role: "Stage Manager"
+      name: "Howard H Fischer"
+      person_id: "47422"
+    - role: "Stage Manager"
+      name: "Chris Mahan"
+      person_id: "17734"
+    - role: "Press Representative"
+      name: "Barry Hyams"
+      person_id: "8543"
+    - role: "Press Representative"
+      name: "Martin Schwartz"
+      person_id: "75354"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -243,7 +277,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -325,6 +358,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harold Clurman |
 | Staging | Harold Clurman |
 | director (staging) | Harold Clurman |
 
@@ -333,8 +367,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ben Edwards |
+| Costume Designer | Ben Edwards |
 | Lighting Design | Lester Polakov |
+| Lighting Designer | Lester Polakov |
 | Scenic Design | Lester Polakov |
+| Scenic Designer | Lester Polakov |
 | costume designer | Ben Edwards |
 | scenic designer | Lester Polakov |
 
@@ -348,7 +385,11 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | Max Allentuck |
+| Press Representative | Barry Hyams, Martin Schwartz |
+| Stage Manager | Chris Mahan, Frederic de Wilde, Howard H Fischer |
 
 ## Orchestra
 
@@ -381,7 +422,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -393,3 +433,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-emperors-clothes-2214): opening-night credits, orchestra and understudies.

@@ -1038,6 +1038,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Juggler Player of the Street Fair"
+      performer: "James Evans & Co."
+      person_id: "ibdbp-jamesevansco"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -1086,6 +1093,30 @@ people:
       role: "Vocal Arrangements"
       name: "Ken Christie"
       person_id: "pbp-kenchristie"
+    - department: "music"
+      role: "Composer"
+      name: "Arthur Schwartz"
+      person_id: "7290"
+    - department: "music"
+      role: "Lyricist"
+      name: "Albert Stillman"
+      person_id: "2255"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Lee Montgomery"
+      person_id: "65681"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Ken Christie"
+      person_id: "pbp-kenchristie"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Laurence Stallings"
+      person_id: "65145"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Owen Davis"
+      person_id: "86400"
     - department: "direction"
       role: "director (book direction)"
       name: "Edward Clarke Lilley"
@@ -1114,6 +1145,10 @@ people:
       role: "Technical Director"
       name: "Frank Hall"
       person_id: "35527"
+    - department: "direction"
+      role: "Director"
+      name: "Leon Leonidoff"
+      person_id: "66236"
     - department: "design"
       role: "costume designer"
       name: "Irene Sharaff"
@@ -1130,6 +1165,14 @@ people:
       role: "Costume Design"
       name: "Irene Sharaff"
       person_id: "48549"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lee Simonson"
+      person_id: "65733"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Irene Sharaff"
+      person_id: "48549"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -1137,6 +1180,9 @@ people:
     - role: "Producer"
       name: "The Center Theatre"
       person_id: "pbp-thecentertheatre"
+    - role: "Producer"
+      name: "The Center Theatre (John Kenneth Hyatt, Managing Director)"
+      person_id: "ibdbp-thecentertheatrejohnkennethhyattmanagingdirector"
   crew:
     - role: "press associate"
       name: "Lorella Val Mery"
@@ -1174,6 +1220,9 @@ people:
     - role: "Press Associate"
       name: "Lorella Val Mery"
       person_id: "68534"
+    - role: "Assistant Stage Manager"
+      name: "Richard Whale"
+      person_id: "93257"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1362,6 +1411,7 @@ No pre-Broadway engagement recorded.
 | Hannibal | Ford Lee "Buck" Washington |
 | His Excellency, Governor of the Colony | Nigel Bruce |
 | Juggler | James Evans &amp; Co. |
+| Juggler Player of the Street Fair | James Evans & Co. |
 | Lady Agatha | Mona Barrie |
 | Major-Domo | Tom Tempest |
 | Major-Domo; Stage Doorman | Tom Tempest |
@@ -1421,9 +1471,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Arthur Schwartz |
+| Lyricist | Albert Stillman |
 | Musical Supervisor | Don Voorhees |
 | Orchestrator | Ardon Cornwell, Hans Spialek, Maurice Baron, Phil Wall, Will Vodery |
 | Vocal Arrangements | Ken Christie, Lee Montgomery |
+| Vocal arrangements by | Ken Christie, Lee Montgomery |
 | musical supervisor | Don Voorhees |
 | orchestrator | Phil Wall |
 | vocal music arranger | Lee Montgomery |
@@ -1433,6 +1486,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Florence Rogge |
+| Director | Leon Leonidoff |
 | Staging | Leon Leonidoff |
 | Technical Director | Frank Hall |
 | choreographer | Florence Rogge |
@@ -1445,7 +1499,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Irene Sharaff |
+| Costume Designer | Irene Sharaff |
 | Scenic Design | Lee Simonson |
+| Scenic Designer | Lee Simonson |
 | costume designer | Irene Sharaff |
 | scenic designer | Lee Simonson |
 
@@ -1453,14 +1509,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | The Center Theatre |
+| Producer | The Center Theatre, The Center Theatre (John Kenneth Hyatt, Managing Director) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Assistant Stage Manager | Burton McEvilly, Richard Whales, William Torpey |
+| Assistant Stage Manager | Burton McEvilly, Richard Whale, Richard Whales, William Torpey |
 | General Manager | Louis A Lotito |
 | Press Associate | Lorella Val Mery |
 | Press Representative | Willard Keefe |
@@ -1518,3 +1574,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/virginia-12280): opening-night credits, orchestra and understudies.

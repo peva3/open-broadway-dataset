@@ -154,6 +154,10 @@ people:
       role: "Source Material"
       name: "John Pen"
       person_id: "pbp-johnpen"
+    - department: "writing"
+      role: "Writer"
+      name: "Hy S Kraft"
+      person_id: "47831"
     - department: "direction"
       role: "director"
       name: "H S Kraft"
@@ -172,6 +176,10 @@ people:
       person_id: "98375"
     - department: "design"
       role: "Scenic Design"
+      name: "Samuel Leve"
+      person_id: "98375"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Samuel Leve"
       person_id: "98375"
   producers:
@@ -314,6 +322,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Samuel Leve |
+| Scenic Designer | Samuel Leve |
 | scenic designer | Samuel Leve |
 
 ## Producing and Management
@@ -368,3 +377,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/thank-you-svoboda-1399): opening-night credits, orchestra and understudies.

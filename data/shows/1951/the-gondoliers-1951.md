@@ -162,6 +162,10 @@ people:
       role: "Musical Director"
       name: "Isidore Godfrey"
       person_id: "pbp-isidoregodfrey"
+    - department: "music"
+      role: "Composer"
+      name: "Sir Arthur Sullivan"
+      person_id: "pbp-sirarthursullivan"
     - department: "writing"
       role: "librettist"
       name: "W S Gilbert"
@@ -180,6 +184,10 @@ people:
       person_id: "29032"
     - department: "direction"
       role: "Staging"
+      name: "Eleanor Evans"
+      person_id: "29032"
+    - department: "direction"
+      role: "Director"
       name: "Eleanor Evans"
       person_id: "29032"
   producers:
@@ -320,6 +328,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Sir Arthur Sullivan |
 | Musical Director | Isidore Godfrey |
 | musical director | Isadore Godfrey |
 
@@ -327,6 +336,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Eleanor Evans |
 | Staging | Eleanor Evans |
 | director (staging) | Eleanor Evans |
 
@@ -392,3 +402,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Gondoliers](https://en.wikipedia.org/wiki/The_Gondoliers) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-gondoliers-1917): opening-night credits, orchestra and understudies.

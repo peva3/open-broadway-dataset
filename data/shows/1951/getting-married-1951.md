@@ -188,6 +188,14 @@ people:
       role: "Costume Design"
       name: "Paul Morrison"
       person_id: "87854"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Paul Morrison"
+      person_id: "87854"
   producers:
     - role: "producer (for anta)"
       name: "Marjorie Ewing"
@@ -348,7 +356,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Paul Morrison |
+| Costume Designer | Paul Morrison |
 | Scenic Design | Paul Morrison |
+| Scenic Designer | Paul Morrison |
 | costume designer | Paul Morrison |
 
 ## Producing and Management
@@ -408,3 +418,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Getting Married (play)](https://en.wikipedia.org/wiki/Getting_Married_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/getting-married-1946): opening-night credits, orchestra and understudies.

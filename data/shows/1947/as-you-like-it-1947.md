@@ -197,6 +197,10 @@ people:
       role: "Staging"
       name: "Donald Wolfit"
       person_id: "24408"
+    - department: "direction"
+      role: "Director"
+      name: "Donald Wolfit"
+      person_id: "24408"
     - department: "design"
       role: "scenic designer"
       name: "Ernest Stern"
@@ -209,6 +213,14 @@ people:
       role: "Costume Design"
       name: "Ernst Stern"
       person_id: "31668"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ernest Stern"
+      person_id: "31586"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ernest Stern"
+      person_id: "31586"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -348,6 +360,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Donald Wolfit |
 | Staging | Donald Wolfit |
 | director (staging) | Donald Wolfit |
 
@@ -356,7 +369,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ernst Stern |
+| Costume Designer | Ernest Stern |
 | Scenic Design | Ernst Stern |
+| Scenic Designer | Ernest Stern |
 | scenic designer | Ernest Stern |
 
 ## Producing and Management
@@ -416,3 +431,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/as-you-like-it-new-century-theatre-vault-0000006203): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/as-you-like-it-1519): opening-night credits, orchestra and understudies.

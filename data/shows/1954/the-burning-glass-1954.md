@@ -137,6 +137,18 @@ people:
       role: "Lighting Design"
       name: "John Davis"
       person_id: "57237"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Davis"
+      person_id: "57237"
   producers:
     - role: "producer"
       name: "John C Wilson"
@@ -190,6 +202,12 @@ people:
     - role: "Press Representative"
       name: "Irvin Dorfman"
       person_id: "48704"
+    - role: "General Press Representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
+    - role: "Press Representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -321,8 +339,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Noel Taylor |
+| Costume Designer | Noel Taylor |
 | Lighting Design | John Davis |
+| Lighting Designer | John Davis |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | costume designer | Noel Taylor |
 | lighting designer | John Davis |
 | scenic designer | Oliver Smith |
@@ -343,8 +364,8 @@ No music credits recorded.
 | Business Manager | Peter Davis |
 | Company Manager | James Miller |
 | General Manager | Peter Davis |
-| General Press Representative | Nat N Dorfman |
-| Press Representative | Irvin Dorfman |
+| General Press Representative | Nat Dorfman, Nat N Dorfman |
+| Press Representative | Irvin Dorfman, Nat Dorfman |
 | Stage Manager | Karl Nielsen |
 | assistant stage manager | Rhoderick Walker |
 | business manager | Peter Davis |
@@ -397,3 +418,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Burning Glass](https://en.wikipedia.org/wiki/The_Burning_Glass) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-burning-glass-2443): opening-night credits, orchestra and understudies.

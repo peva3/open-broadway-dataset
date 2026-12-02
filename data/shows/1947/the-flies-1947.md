@@ -81,6 +81,18 @@ people:
       role: "Lighting Design"
       name: "Doris S Einstein"
       person_id: "24746"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Willis Knighton"
+      person_id: "111801"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Mathilda Ziegler"
+      person_id: "76525"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Doris S Einstein"
+      person_id: "24746"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -88,6 +100,9 @@ people:
     - role: "Producer"
       name: "Dramatic Workshop of the New School at the President Theatre"
       person_id: "pbp-dramaticworkshopofthenewschoolatthepresidenttheatre"
+    - role: "Producer"
+      name: "Dramatic Workshop of The New School"
+      person_id: "ibdbp-dramaticworkshopofthenewschool"
   crew: []
   orchestra: []
   replacements: []
@@ -215,8 +230,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Mathilda Ziegler |
+| Costume Designer | Mathilda Ziegler |
 | Lighting Design | Doris S Einstein |
+| Lighting Designer | Doris S Einstein |
 | Scenic Design | Willis Knighton |
+| Scenic Designer | Willis Knighton |
 | costume designer | Mathilda Ziegler |
 | lighting designer | Doris S Einstein |
 | scenic designer | Willis Knighton |
@@ -225,7 +243,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Dramatic Workshop of the New School at the President Theatre |
+| Producer | Dramatic Workshop of The New School, Dramatic Workshop of the New School at the President Theatre |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -281,3 +299,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Flies](https://en.wikipedia.org/wiki/The_Flies) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-flies-1545): opening-night credits, orchestra and understudies.

@@ -168,6 +168,10 @@ people:
       role: "Staging"
       name: "Alan Williams"
       person_id: "1963"
+    - department: "direction"
+      role: "Director"
+      name: "Alan Williams"
+      person_id: "1963"
     - department: "design"
       role: "scenic designer"
       name: "Louis Bromberg"
@@ -308,6 +312,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alan Williams |
 | Staging | Alan Williams |
 | director (staging) | "ii" Alan Williams |
 
@@ -369,3 +374,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/hippers-holiday-11924): opening-night credits, orchestra and understudies.

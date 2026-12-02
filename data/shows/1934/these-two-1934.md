@@ -99,6 +99,10 @@ people:
       role: "Staging"
       name: "A E Matthews"
       person_id: "171"
+    - department: "direction"
+      role: "Director"
+      name: "A E Matthews"
+      person_id: "171"
   producers:
     - role: "producer"
       name: "James W Liddle"
@@ -225,6 +229,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | A E Matthews |
 | Staging | A E Matthews |
 | director (staging) | A E Matthews |
 
@@ -284,3 +289,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/these-two-11876): opening-night credits, orchestra and understudies.

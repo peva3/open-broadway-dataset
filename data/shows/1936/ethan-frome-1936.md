@@ -251,6 +251,10 @@ people:
       role: "Staging"
       name: "Guthrie McClintic"
       person_id: "42299"
+    - department: "direction"
+      role: "Director"
+      name: "Guthrie McClintic"
+      person_id: "42299"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
@@ -261,6 +265,14 @@ people:
       person_id: "55771"
     - department: "design"
       role: "Costume Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
       name: "Jo Mielziner"
       person_id: "55771"
   producers:
@@ -307,6 +319,9 @@ people:
     - role: "Press Representative"
       name: "Ted Goldsmith"
       person_id: "103209"
+    - role: "General Manager"
+      name: "Ben A Boyar"
+      person_id: "9125"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -441,6 +456,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Guthrie McClintic |
 | Staging | Guthrie McClintic |
 | director (staging) | Guthrie McClintic |
 
@@ -449,7 +465,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jo Mielziner |
+| Costume Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
@@ -465,7 +483,7 @@ No music credits recorded.
 | --- | --- |
 | Assistant Stage Manager | Don Wayne, George Djimos |
 | Company Manager | Albert A Cohen |
-| General Manager | Ben A Boyer |
+| General Manager | Ben A Boyar, Ben A Boyer |
 | Press Representative | Max Gendel, Ted Goldsmith |
 | Stage Manager | Karl Nielsen |
 | assistant stage manager | Don Wayne |
@@ -514,3 +532,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/ethan-frome-12062): opening-night credits, orchestra and understudies.

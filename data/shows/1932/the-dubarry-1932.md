@@ -589,6 +589,14 @@ people:
       role: "Musical Director"
       name: "Gustave Salzer"
       person_id: "42279"
+    - department: "music"
+      role: "Composer"
+      name: "Carl Millocker"
+      person_id: "14344"
+    - department: "music"
+      role: "Lyricist"
+      name: "Rowland Leigh"
+      person_id: "96455"
     - department: "writing"
       role: "bookwriter"
       name: "Paul Knepler"
@@ -617,6 +625,22 @@ people:
       role: "Source Material (\"Grafin Dubarry\")"
       name: "F Zell"
       person_id: "33309"
+    - department: "writing"
+      role: "Libretto adapted by"
+      name: "Rowland Leigh"
+      person_id: "96455"
+    - department: "writing"
+      role: "Libretto adapted by"
+      name: "Desmond Carter"
+      person_id: "pbp-desmondcarter"
+    - department: "writing"
+      role: "from the German libretto of"
+      name: "Paul Knepler"
+      person_id: "87758"
+    - department: "writing"
+      role: "from the German libretto of"
+      name: "J. M. Willeminsky"
+      person_id: "pbp-jmwilleminsky"
     - department: "direction"
       role: "director (stage director)"
       name: "A O Huhn"
@@ -629,6 +653,10 @@ people:
       role: "Ballet and Dance Staging"
       name: "Dorothea Berke"
       person_id: "pbp-dorotheaberke"
+    - department: "direction"
+      role: "Stage Director"
+      name: "A O Huhn"
+      person_id: "301"
     - department: "design"
       role: "costume designer"
       name: "Vincente Minnelli"
@@ -639,6 +667,14 @@ people:
       person_id: "107491"
     - department: "design"
       role: "Costume Design"
+      name: "Vincente Minnelli"
+      person_id: "107491"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Vincente Minnelli"
+      person_id: "107491"
+    - department: "design"
+      role: "Costume Designer"
       name: "Vincente Minnelli"
       person_id: "107491"
   producers:
@@ -862,6 +898,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Carl Millocker |
+| Lyricist | Rowland Leigh |
 | Musical Director | Gustave Salzer |
 | composer | Karl Millocker |
 | music arranger | Theo Mackaben |
@@ -872,6 +910,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Ballet and Dance Staging | Dorothea Berke |
+| Stage Director | A O Huhn |
 | director (book direction) | Rowland Leigh |
 | director (stage director) | A O Huhn |
 
@@ -880,7 +919,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Vincente Minnelli |
+| Costume Designer | Vincente Minnelli |
 | Scenic Design | Vincente Minnelli |
+| Scenic Designer | Vincente Minnelli |
 | costume designer | Vincente Minnelli |
 
 ## Producing and Management
@@ -950,3 +991,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-dubarry-11683): opening-night credits, orchestra and understudies.

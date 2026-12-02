@@ -148,6 +148,10 @@ people:
       role: "Director"
       name: "Thomas E Jackson"
       person_id: "104442"
+    - department: "direction"
+      role: "Director"
+      name: "Thomas Jackson"
+      person_id: "104568"
   producers:
     - role: "producer"
       name: "H S Kraft"
@@ -281,7 +285,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Director | Thomas E Jackson |
+| Director | Thomas E Jackson, Thomas Jackson |
 | director | Thomas Jackson |
 
 ## Design
@@ -340,3 +344,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/ten-per-cent-10366): opening-night credits, orchestra and understudies.

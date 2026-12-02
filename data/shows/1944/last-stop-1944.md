@@ -220,6 +220,14 @@ people:
       role: "Costume Design"
       name: "Rose Bogdanoff"
       person_id: "96060"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Samuel Leve"
+      person_id: "98375"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Rose Bogdanoff"
+      person_id: "96060"
   producers:
     - role: "producer"
       name: "Victor Hugo Vidal"
@@ -227,7 +235,19 @@ people:
     - role: "Producer"
       name: "Victor Hugo Vidal"
       person_id: "107180"
-  crew: []
+  crew:
+    - role: "General Manager"
+      name: "James Troup"
+      person_id: "52232"
+    - role: "Stage Manager"
+      name: "Edward P Dimond"
+      person_id: "28188"
+    - role: "Press Representative"
+      name: "Willard Keefe"
+      person_id: "110103"
+    - role: "Press Representative"
+      name: "David Tebet"
+      person_id: "22337"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -271,7 +291,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -366,7 +385,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Rose Bogdanoff |
+| Costume Designer | Rose Bogdanoff |
 | Scenic Design | Samuel Leve |
+| Scenic Designer | Samuel Leve |
 | costume designer | Rose Bogdanoff |
 | scenic designer | Samuel Leve |
 
@@ -379,7 +400,11 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| General Manager | James Troup |
+| Press Representative | David Tebet, Willard Keefe |
+| Stage Manager | Edward P Dimond |
 
 ## Orchestra
 
@@ -410,7 +435,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -422,3 +446,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/last-stop-1324): opening-night credits, orchestra and understudies.

@@ -649,6 +649,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Larry"
+      performer: "Michael King"
+      person_id: "78851"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -672,6 +678,26 @@ people:
       role: "Vocal Arrangements"
       name: "Don Walker"
       person_id: "24133"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "music"
+      role: "Lyricist"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
     - department: "direction"
       role: "choreographer"
       name: "\"i\" Robert Alton"
@@ -700,6 +726,22 @@ people:
       role: "Costume Design"
       name: "Irene Sharaff"
       person_id: "48549"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Assistant Designer to Mr. Mielziner"
+      name: "John Harvey"
+      person_id: "57667"
   producers:
     - role: "Producer"
       name: "Oscar Hammerstein II"
@@ -765,6 +807,9 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner"
       person_id: "65400"
+    - role: "Company Manager"
+      name: "Maurice Winters"
+      person_id: "77252"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -952,6 +997,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Jeanie | Deborah Remsen | Understudy/Swing |
 | Jim (Don Juan) | Lance Avant | Understudy/Swing |
 | Larry | John Michael King | Understudy/Swing |
+| Larry | Michael King | Understudy/Swing |
 | Lily (Juliet) | Georgia Reed | Understudy/Swing |
 | Mac | Larry Laurence | Understudy/Swing |
 | Sidney | Jack Drummond | Understudy/Swing |
@@ -971,9 +1017,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Richard Rodgers |
+| Lyricist | Oscar Hammerstein II |
 | Music Orchestrator | Don Walker |
 | Musical Director | Salvatore Dell'Isola |
+| Orchestrator | Don Walker |
 | Vocal Arrangements | Don Walker |
+| Vocal arrangements by | Don Walker |
 | bookwriter/lyricist | Oscar Hammerstein II |
 | vocal music arranger | Don Walker |
 
@@ -989,9 +1039,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Designer to Mr. Mielziner | John Harvey |
 | Costume Design | Irene Sharaff |
+| Costume Designer | Irene Sharaff |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | lighting designer | Jo Mielziner |
 
 ## Producing and Management
@@ -1008,6 +1062,7 @@ No guest appearances recorded.
 | Assistant Casting | Barbara Wolferman |
 | Assistant Stage Manager | James Hammerstein |
 | Casting | John Fearnley |
+| Company Manager | Maurice Winters |
 | General Manager | Morris Jacobs |
 | General Press Representative | Michel Mok |
 | General Stage Manager | Charles Atkin |
@@ -1084,3 +1139,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Me and Juliet](https://en.wikipedia.org/wiki/Me_and_Juliet) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/me-and-juliet-2235): opening-night credits, orchestra and understudies.

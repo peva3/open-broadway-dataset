@@ -107,6 +107,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Martin"
+      performer: "Royal Stout"
+      person_id: "ibdbp-royalstout"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -127,12 +134,20 @@ people:
       role: "Staging"
       name: "Rowland Leigh"
       person_id: "96455"
+    - department: "direction"
+      role: "Director"
+      name: "Rowland Leigh"
+      person_id: "96455"
     - department: "design"
       role: "scenic designer"
       name: "P Dodd Ackerman"
       person_id: "86450"
     - department: "design"
       role: "Scenic Design"
+      name: "P Dodd Ackerman"
+      person_id: "86450"
+    - department: "design"
+      role: "Scenic Designer"
       name: "P Dodd Ackerman"
       person_id: "86450"
   producers:
@@ -235,6 +250,7 @@ No pre-Broadway engagement recorded.
 | Frank Wardman | John Carmody |
 | Gordon Raeburn | Roy Gordon |
 | Martin | Stout |
+| Martin | Royal Stout |
 | Miss Attica Taylor | Charlotte Granville |
 | Pinkie | Milly June |
 | Rodney Taylor | Tom Douglas |
@@ -262,6 +278,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Rowland Leigh |
 | Staging | Rowland Leigh |
 | director (staging) | Rowland Leigh |
 
@@ -270,6 +287,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | P Dodd Ackerman |
+| Scenic Designer | P Dodd Ackerman |
 | scenic designer | P Dodd Ackerman |
 
 ## Producing and Management
@@ -324,3 +342,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-divine-moment-11817): opening-night credits, orchestra and understudies.

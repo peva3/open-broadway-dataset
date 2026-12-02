@@ -122,6 +122,10 @@ people:
       role: "Writer"
       name: "John A Kirkpatrick"
       person_id: "56722"
+    - department: "writing"
+      role: "Writer"
+      name: "John Kirkpatrick"
+      person_id: "57892"
     - department: "direction"
       role: "director"
       name: "Geoffrey Kerr"
@@ -317,3 +321,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/ada-beats-the-drum-9415): opening-night credits, orchestra and understudies.

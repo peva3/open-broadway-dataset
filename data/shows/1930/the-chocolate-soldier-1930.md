@@ -128,6 +128,237 @@ people:
       start: null
       end: null
       note: null
+    - character: "Citizen"
+      performer: "Joel Berloe"
+      person_id: "ibdbp-joelberloe"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen"
+      performer: "Harold E Bomgardner"
+      person_id: "43258"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen"
+      performer: "Angelo Boschediti"
+      person_id: "ibdbp-angeloboschediti"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizeness"
+      performer: "Leonore Brody"
+      person_id: "66540"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizeness"
+      performer: "Helen Cowan"
+      person_id: "45096"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizeness"
+      performer: "Elizabeth Crandall"
+      person_id: "29530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen"
+      performer: "Cosmo D'Almada"
+      person_id: "ibdbp-cosmodalmada"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen"
+      performer: "Carl Dews"
+      person_id: "14257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen"
+      performer: "Barton Frazier"
+      person_id: "ibdbp-bartonfrazier"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen"
+      performer: "Donald Gale"
+      person_id: "24247"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizeness"
+      performer: "Thelma Goodwyn"
+      person_id: "ibdbp-thelmagoodwyn"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizeness"
+      performer: "Emily Harris"
+      person_id: "ibdbp-emilyharris"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizeness"
+      performer: "Susan Hopkins"
+      person_id: "ibdbp-susanhopkins"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizeness"
+      performer: "Genevieve Jagger"
+      person_id: "ibdbp-genevievejagger"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizeness"
+      performer: "Eleanor Jenkins"
+      person_id: "ibdbp-eleanorjenkins"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizeness"
+      performer: "Corine Jessop"
+      person_id: "ibdbp-corinejessop"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizeness"
+      performer: "Tybelle Kane"
+      person_id: "ibdbp-tybellekane"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizeness"
+      performer: "Ida Korost"
+      person_id: "ibdbp-idakorost"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizeness"
+      performer: "Gertrude Lindross"
+      person_id: "ibdbp-gertrudelindross"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen"
+      performer: "John Mangum"
+      person_id: "58058"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizeness"
+      performer: "Clara Martens"
+      person_id: "18515"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizeness"
+      performer: "Marvel Ober"
+      person_id: "ibdbp-marvelober"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizeness"
+      performer: "Golda Orleans"
+      person_id: "ibdbp-goldaorleans"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen"
+      performer: "Earl Plummer"
+      person_id: "26422"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen"
+      performer: "Melvin Redden"
+      person_id: "78178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizeness"
+      performer: "Eleanor Richmond"
+      person_id: "29145"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizeness"
+      performer: "Rita Stonefield"
+      person_id: "ibdbp-ritastonefield"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizeness"
+      performer: "Mary Stuart"
+      person_id: "ibdbp-marystuart"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizeness"
+      performer: "Velma Lois Sutton"
+      person_id: "106789"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizeness"
+      performer: "Mabel Thompson"
+      person_id: "71117"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen"
+      performer: "Sol Trell"
+      person_id: "ibdbp-soltrell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizeness"
+      performer: "Gertrude Waldon"
+      person_id: "40387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen"
+      performer: "Hobson Young"
+      person_id: "47107"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -140,6 +371,10 @@ people:
       role: "bookwriter/lyricist"
       name: "Stanislaus Stange"
       person_id: "100827"
+    - department: "music"
+      role: "Composer"
+      name: "Oscar Straus"
+      person_id: "ibdbp-oscarstraus"
     - department: "writing"
       role: "source material (based on play)"
       name: "George Bernard Shaw"
@@ -152,12 +387,24 @@ people:
       role: "Adaptation"
       name: "Hugh Stanislaus Stange"
       person_id: "47739"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Rudolph Bernauer"
+      person_id: "pbp-rudolphbernauer"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Leopold Jacobson"
+      person_id: "66563"
     - department: "direction"
       role: "director (staging)"
       name: "Milton Aborn"
       person_id: "80047"
     - department: "direction"
       role: "Staging"
+      name: "Milton Aborn"
+      person_id: "80047"
+    - department: "direction"
+      role: "Director"
       name: "Milton Aborn"
       person_id: "80047"
   producers:
@@ -260,6 +507,39 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Aurelia Popoff | Vera Ross |
 | Captain Massakroff | William C Gordon |
+| Citizen | Carl Dews |
+| Citizen | Donald Gale |
+| Citizen | Earl Plummer |
+| Citizen | Harold E Bomgardner |
+| Citizen | Hobson Young |
+| Citizen | John Mangum |
+| Citizen | Melvin Redden |
+| Citizen | Angelo Boschediti |
+| Citizen | Barton Frazier |
+| Citizen | Cosmo D'Almada |
+| Citizen | Joel Berloe |
+| Citizen | Sol Trell |
+| Citizeness | Velma Lois Sutton |
+| Citizeness | Clara Martens |
+| Citizeness | Eleanor Richmond |
+| Citizeness | Elizabeth Crandall |
+| Citizeness | Gertrude Waldon |
+| Citizeness | Helen Cowan |
+| Citizeness | Leonore Brody |
+| Citizeness | Mabel Thompson |
+| Citizeness | Corine Jessop |
+| Citizeness | Eleanor Jenkins |
+| Citizeness | Emily Harris |
+| Citizeness | Genevieve Jagger |
+| Citizeness | Gertrude Lindross |
+| Citizeness | Golda Orleans |
+| Citizeness | Ida Korost |
+| Citizeness | Marvel Ober |
+| Citizeness | Mary Stuart |
+| Citizeness | Rita Stonefield |
+| Citizeness | Susan Hopkins |
+| Citizeness | Thelma Goodwyn |
+| Citizeness | Tybelle Kane |
 | Col. Kasimer Popoff | John Dunsmuir |
 | Lieutenant Bumerli | Charles Purcell |
 | Louka | Frances Baviello |
@@ -291,6 +571,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Oscar Straus |
 | bookwriter/lyricist | Stanislaus Stange |
 | composer | Carl Weber |
 
@@ -298,6 +579,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Milton Aborn |
 | Staging | Milton Aborn |
 | director (staging) | Milton Aborn |
 
@@ -366,3 +648,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Chocolate Soldier](https://en.wikipedia.org/wiki/The_Chocolate_Soldier) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-chocolate-soldier-11035): opening-night credits, orchestra and understudies.

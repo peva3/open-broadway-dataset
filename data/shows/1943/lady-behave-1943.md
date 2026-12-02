@@ -104,16 +104,31 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Alfred L Golden"
+      person_id: "2996"
     - department: "direction"
       role: "director"
+      name: "Alfred L Golden"
+      person_id: "2996"
+    - department: "direction"
+      role: "Director"
       name: "Alfred L Golden"
       person_id: "2996"
     - department: "design"
       role: "scenic designer"
       name: "Frederick Fox"
       person_id: "36919"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Frederick Fox"
+      person_id: "36919"
   producers:
     - role: "producer"
+      name: "Hugh Bennett"
+      person_id: "47636"
+    - role: "Producer"
       name: "Hugh Bennett"
       person_id: "47636"
   crew: []
@@ -235,18 +250,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alfred L Golden |
 | director | Alfred L Golden |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | Frederick Fox |
 | scenic designer | Frederick Fox |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Hugh Bennett |
 | producer | Hugh Bennett |
 
 ## Stage Crew
@@ -294,3 +312,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/lady-behave-1358): opening-night credits, orchestra and understudies.

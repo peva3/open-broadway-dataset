@@ -230,6 +230,14 @@ people:
       role: "Costume Design"
       name: "Lloyd Burlingame"
       person_id: "68218"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lloyd Burlingame"
+      person_id: "68218"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lloyd Burlingame"
+      person_id: "68218"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -277,6 +285,15 @@ people:
     - role: "Advertising"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "Company Manager"
+      name: "Richard Highley"
+      person_id: "92819"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
+    - role: "Casting"
+      name: "Linda Otto"
+      person_id: "67805"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -548,7 +565,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lloyd Burlingame |
+| Costume Designer | Lloyd Burlingame |
 | Scenic Design | Lloyd Burlingame |
+| Scenic Designer | Lloyd Burlingame |
 | scenic designer | Lloyd Burlingame |
 
 ## Producing and Management
@@ -564,7 +583,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, Fred Golden, The Blaine Thompson Agency |
+| Casting | Linda Otto |
+| Company Manager | Richard Highley |
 | Press Representative | Harvey B Sabinson, Jay Russell, Lee Solters |
 | Production Stage Manager | Mitchell Erickson |
 | Stage Manager | Joseph Hill |
@@ -631,5 +652,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Philadelphia, Here I Come!](https://en.wikipedia.org/wiki/Philadelphia%2C_Here_I_Come%21) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/philadelphia-here-i-come-helen-hayes-theatre-vault-0000004499): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/philadelphia-here-i-come-2315): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

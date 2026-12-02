@@ -113,6 +113,10 @@ people:
       role: "Staging"
       name: "Hale McKeen"
       person_id: "42961"
+    - department: "direction"
+      role: "Director"
+      name: "Hale McKeen"
+      person_id: "42961"
     - department: "design"
       role: "scenic designer"
       name: "George Jenkins"
@@ -125,6 +129,14 @@ people:
       role: "Lighting Design"
       name: "George Jenkins"
       person_id: "38939"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "George Jenkins"
+      person_id: "38939"
   producers:
     - role: "producer"
       name: "Elaine Perry"
@@ -132,7 +144,22 @@ people:
     - role: "Producer"
       name: "Elaine Perry"
       person_id: "28916"
-  crew: []
+  crew:
+    - role: "Company Manager"
+      name: "Clarence Taylor"
+      person_id: "18657"
+    - role: "Stage Manager"
+      name: "Lucia Victor"
+      person_id: "69772"
+    - role: "Stage Manager"
+      name: "Carl Low"
+      person_id: "14330"
+    - role: "Press Representative"
+      name: "Bill Doll & Company, Inc."
+      person_id: "ibdbp-billdollcompanyinc"
+    - role: "Press Representative"
+      name: "Robert Ullman"
+      person_id: "94916"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -176,7 +203,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -250,6 +276,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Hale McKeen |
 | Staging | Hale McKeen |
 | director (staging) | Hale McKeen |
 
@@ -258,7 +285,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | George Jenkins |
+| Lighting Designer | George Jenkins |
 | Scenic Design | George Jenkins |
+| Scenic Designer | George Jenkins |
 | scenic designer | George Jenkins |
 
 ## Producing and Management
@@ -270,7 +299,11 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | Clarence Taylor |
+| Press Representative | Bill Doll & Company, Inc., Robert Ullman |
+| Stage Manager | Carl Low, Lucia Victor |
 
 ## Orchestra
 
@@ -301,7 +334,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -313,3 +345,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/touchstone-2213): opening-night credits, orchestra and understudies.

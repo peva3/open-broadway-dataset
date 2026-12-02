@@ -127,12 +127,20 @@ people:
       role: "Staging"
       name: "Alfred De Liagre, Jr."
       person_id: "pbp-alfreddeliagrejr"
+    - department: "direction"
+      role: "Director"
+      name: "Alfred De Liagre, Jr."
+      person_id: "pbp-alfreddeliagrejr"
     - department: "design"
       role: "scenic designer"
       name: "Robert Barnhart"
       person_id: "93741"
     - department: "design"
       role: "Scenic Design"
+      name: "Robert Barnhart"
+      person_id: "93741"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Robert Barnhart"
       person_id: "93741"
   producers:
@@ -265,6 +273,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alfred De Liagre, Jr. |
 | Staging | Alfred De Liagre, Jr. |
 | director (staging) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -273,6 +282,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Robert Barnhart |
+| Scenic Designer | Robert Barnhart |
 | scenic designer | Robert Barnhart |
 
 ## Producing and Management
@@ -327,3 +337,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/petticoat-fever-9722): opening-night credits, orchestra and understudies.

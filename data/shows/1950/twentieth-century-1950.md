@@ -289,6 +289,22 @@ people:
       role: "Sound Design"
       name: "Masque Sound Engineering Company"
       person_id: "pbp-masquesoundengineeringcompany"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Wolfgang Roth"
+      person_id: "112085"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Wolfgang Roth"
+      person_id: "112085"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Masque Sound Engineering Company"
+      person_id: "pbp-masquesoundengineeringcompany"
   producers:
     - role: "associate producer"
       name: "Richard Condon"
@@ -509,9 +525,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Noel Taylor |
+| Costume Designer | Noel Taylor |
 | Lighting Design | Wolfgang Roth |
+| Lighting Designer | Wolfgang Roth |
 | Scenic Design | Wolfgang Roth |
+| Scenic Designer | Wolfgang Roth |
 | Sound Design | Masque Sound Engineering Company |
+| Sound Designer | Masque Sound Engineering Company |
 | costume designer | Noel Taylor |
 | scenic designer | Wolfgang Roth |
 | sound designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -585,3 +605,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Twentieth Century (play)](https://en.wikipedia.org/wiki/Twentieth_Century_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/twentieth-century-1899): opening-night credits, orchestra and understudies.

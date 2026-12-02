@@ -211,6 +211,18 @@ people:
       role: "Lighting Design"
       name: "John McLain"
       person_id: "58126"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Stuart Wurtzel"
+      person_id: "101883"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lewis Brown"
+      person_id: "67000"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John McLain"
+      person_id: "58126"
   producers:
     - role: "producer"
       name: "Jean Dalrymple"
@@ -383,8 +395,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lewis Brown |
+| Costume Designer | Lewis Brown |
 | Lighting Design | John McLain |
+| Lighting Designer | John McLain |
 | Scenic Design | Stuart Wurtzel |
+| Scenic Designer | Stuart Wurtzel |
 | costume designer | Lewis Brown |
 | lighting designer | John McLain |
 | scenic designer | Stuart Wurtzel |
@@ -450,3 +465,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Flea in Her Ear](https://en.wikipedia.org/wiki/A_Flea_in_Her_Ear) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-flea-in-her-ear-3458): opening-night credits, orchestra and understudies.

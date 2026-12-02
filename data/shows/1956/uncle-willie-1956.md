@@ -129,6 +129,10 @@ people:
       role: "Incidental Music"
       name: "Sol Kaplan"
       person_id: "100470"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Sol Kaplan"
+      person_id: "100470"
     - department: "writing"
       role: "playwright"
       name: "Irving Elman"
@@ -169,6 +173,18 @@ people:
       role: "Costume Design"
       name: "Guy Kent"
       person_id: "42343"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Guy Kent"
+      person_id: "42343"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
   producers:
     - role: "producer (in association with)"
       name: "I B Joselow"
@@ -210,6 +226,9 @@ people:
     - role: "Press Representative"
       name: "Irvin Dorfman"
       person_id: "48704"
+    - role: "Press Representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -327,6 +346,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Sol Kaplan |
+| Incidental music by | Sol Kaplan |
 
 ## Direction and Choreography
 
@@ -340,8 +360,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Guy Kent |
+| Costume Designer | Guy Kent |
 | Lighting Design | Ralph Alswang |
+| Lighting Designer | Ralph Alswang |
 | Scenic Design | Ralph Alswang |
+| Scenic Designer | Ralph Alswang |
 | costume designer | Guy Kent |
 | lighting designer | Ralph Alswang |
 
@@ -358,7 +381,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | General Manager | Ben A Boyar |
-| Press Representative | Irvin Dorfman, Nat N Dorfman |
+| Press Representative | Irvin Dorfman, Nat Dorfman, Nat N Dorfman |
 | Production Stage Manager | Andy Anderson |
 | Stage Manager | Kenneth Paine |
 | general manager | Ben A Boyar |
@@ -409,3 +432,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/uncle-willie-2596): opening-night credits, orchestra and understudies.

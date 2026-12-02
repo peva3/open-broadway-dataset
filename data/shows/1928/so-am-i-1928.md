@@ -110,6 +110,10 @@ people:
       role: "Staging"
       name: "Marion Gering"
       person_id: "74063"
+    - department: "direction"
+      role: "Director"
+      name: "Marion Gering"
+      person_id: "74063"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -251,6 +255,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Marion Gering |
 | Staging | Marion Gering |
 | director (staging) | Marion Gering |
 
@@ -311,3 +316,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [So Am I](https://en.wikipedia.org/wiki/So_Am_I) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/so-am-i-10564): opening-night credits, orchestra and understudies.

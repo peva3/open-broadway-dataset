@@ -598,6 +598,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Member of Alpha Beta Pi"
+      performer: "Jimmy Ryan"
+      person_id: "55698"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -622,6 +629,22 @@ people:
       role: "Orchestrations"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "music"
+      role: "Composer"
+      name: "Jerome Kern"
+      person_id: "54814"
+    - department: "music"
+      role: "Lyricist"
+      name: "Otto Harbach"
+      person_id: "86350"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Musical Director"
+      name: "Victor Baravalle"
+      person_id: "107128"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Alice Duer Miller"
@@ -634,6 +657,10 @@ people:
       role: "Source Material (from the novel \"Gowns by Roberta\")"
       name: "Alice Duer Miller"
       person_id: "3234"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Otto Harbach"
+      person_id: "86350"
     - department: "direction"
       role: "director"
       name: "Hassard Short"
@@ -666,6 +693,18 @@ people:
       role: "Costume Design"
       name: "Kiviette"
       person_id: "pbp-kiviette"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Clark Robinson"
+      person_id: "18727"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Kiviette"
+      person_id: "pbp-kiviette"
+    - department: "design"
+      role: "Uncredited Lighting Design by"
+      name: "Hassard Short"
+      person_id: "44615"
   producers:
     - role: "Producer"
       name: "Max Gordon"
@@ -865,6 +904,7 @@ No pre-Broadway engagement recorded.
 | Member of Alpha Beta Pi | Jack Douglas |
 | Member of Alpha Beta Pi | Jim Ryan |
 | Member of Alpha Beta Pi | "ii" Jim Ryan |
+| Member of Alpha Beta Pi | Jimmy Ryan |
 | Member of Alpha Beta Pi | John Muccio |
 | Member of Alpha Beta Pi | John Peters |
 | Member of Alpha Beta Pi | Leon Alton |
@@ -906,9 +946,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Jerome Kern |
 | Conductor | Max Meth |
-| Musical Director | Victor Baravelle |
+| Lyricist | Otto Harbach |
+| Musical Director | Victor Baravalle, Victor Baravelle |
 | Orchestrations | Robert Russell Bennett |
+| Orchestrator | Robert Russell Bennett |
 | conductor | Max Meth |
 | musical director | Victor Baravalle |
 
@@ -926,8 +969,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Kiviette |
+| Costume Designer | Kiviette |
 | Scenic Design | Clark Robinson |
+| Scenic Designer | Clark Robinson |
 | Uncredited Lighting Design | Hassard Short |
+| Uncredited Lighting Design by | Hassard Short |
 | lighting designer | [uncredited] |
 
 ## Producing and Management
@@ -997,3 +1043,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Roberta (musical)](https://en.wikipedia.org/wiki/Roberta_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/roberta-11791): opening-night credits, orchestra and understudies.

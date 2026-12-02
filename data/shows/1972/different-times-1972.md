@@ -324,6 +324,34 @@ people:
       role: "Vocal Arrangements"
       name: "Rene Wiegert"
       person_id: "92169"
+    - department: "music"
+      role: "Composer"
+      name: "Michael Brown"
+      person_id: "78494"
+    - department: "music"
+      role: "Lyricist"
+      name: "Michael Brown"
+      person_id: "78494"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Rene Wiegert"
+      person_id: "92169"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Norman Paris"
+      person_id: "pbp-normanparis"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Arthur Harris"
+      person_id: "7053"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Ted Simons"
+      person_id: "103280"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Michael Brown"
+      person_id: "78494"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Karin Baker"
@@ -348,6 +376,14 @@ people:
       role: "Choreographer"
       name: "Todd Jackson"
       person_id: "105233"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Kevin P Norton"
+      person_id: "63697"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Karin Baker"
+      person_id: "61862"
     - department: "design"
       role: "scenic designer"
       name: "David Guthrie"
@@ -366,6 +402,18 @@ people:
       person_id: "21804"
     - department: "design"
       role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Guthrie"
+      person_id: "21804"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David Guthrie"
+      person_id: "21804"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Martin Aronstein"
       person_id: "75210"
   producers:
@@ -424,6 +472,12 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Assistant to the General Manager"
+      name: "Audrey Koran"
+      person_id: "7626"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -570,9 +624,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Arnold Gross |
+| Composer | Michael Brown |
+| Lyricist | Michael Brown |
 | Music Orchestrations | Arthur Harris, Norman Paris, Ted Simons |
 | Musical Director | Rene Wiegert |
+| Orchestrator | Arthur Harris, Norman Paris, Ted Simons |
 | Vocal Arrangements | Rene Wiegert |
+| Vocal arrangements by | Rene Wiegert |
 | assistant conductor | Arnold Gross |
 | lyricist | Michael Brown |
 | orchestrator | Ted Simons |
@@ -582,6 +640,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Kevin P Norton |
+| Assistant. to the Choreographer | Karin Baker |
 | Choreographer | Todd Jackson |
 | Director | Michael Brown |
 | assistant to the choreographer | Karin Baker |
@@ -594,8 +654,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | David Guthrie |
+| Costume Designer | David Guthrie |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | Scenic Design | David Guthrie |
+| Scenic Designer | David Guthrie |
 | lighting designer | Martin Aronstein |
 | scenic designer | David Guthrie |
 
@@ -611,8 +674,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
+| Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | Terry Nicholson |
+| Assistant to the General Manager | Audrey Koran |
 | General Manager | Virigina Snow |
 | Press Assistant | Michael Ewell |
 | Press Representative | David Powers |
@@ -679,3 +743,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Different Times (musical)](https://en.wikipedia.org/wiki/Different_Times_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/different-times-3540): opening-night credits, orchestra and understudies.

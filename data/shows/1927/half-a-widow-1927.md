@@ -628,6 +628,26 @@ people:
       role: "Choral Work Directed By"
       name: "Geoffrey O'Hara"
       person_id: "38214"
+    - department: "music"
+      role: "Composer"
+      name: "Shep Camp"
+      person_id: "99746"
+    - department: "music"
+      role: "Lyricist"
+      name: "Harry B Smith"
+      person_id: "43738"
+    - department: "music"
+      role: "Lyricist"
+      name: "Frank Dupree"
+      person_id: "pbp-frankdupree"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Harry B Smith"
+      person_id: "43738"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Frank Dupree"
+      person_id: "pbp-frankdupree"
     - department: "direction"
       role: "choreographer"
       name: "Benny Rubin"
@@ -871,6 +891,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choral Work Directed By | Geoffrey O'Hara |
+| Composer | Shep Camp |
+| Lyricist | Frank Dupree, Harry B Smith |
 | Musical Director | Henry Redfield |
 | composer | Shep Camp |
 | lyricist | Harry B Smith |
@@ -952,3 +974,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/half-a-widow-10364): opening-night credits, orchestra and understudies.

@@ -184,6 +184,14 @@ people:
       role: "Staging"
       name: "Kilbourn Gordon"
       person_id: "63774"
+    - department: "direction"
+      role: "Director"
+      name: "Chester De Vonde"
+      person_id: "17535"
+    - department: "direction"
+      role: "Director"
+      name: "Kilbourn Gordon"
+      person_id: "63774"
   producers:
     - role: "Producer"
       name: "Kilbourn Gordon"
@@ -315,6 +323,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Chester De Vonde, Kilbourn Gordon |
 | Staging | Chester De Vonde, Kilbourn Gordon |
 | director (staging) | Chester De Vonde |
 
@@ -373,3 +382,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/tia-juana-10492): opening-night credits, orchestra and understudies.

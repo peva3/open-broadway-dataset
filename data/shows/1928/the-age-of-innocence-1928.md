@@ -191,6 +191,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Carlos Saramonte"
+      performer: "Edouard Laroche"
+      person_id: "27603"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -215,8 +222,16 @@ people:
       role: "Staging"
       name: "Guthrie McClintic"
       person_id: "42299"
+    - department: "direction"
+      role: "Director"
+      name: "Guthrie McClintic"
+      person_id: "42299"
     - department: "design"
       role: "Scenic Design"
+      name: "J. F. Gallagher"
+      person_id: "pbp-jfgallagher"
+    - department: "design"
+      role: "Scenic Designer"
       name: "J. F. Gallagher"
       person_id: "pbp-jfgallagher"
   producers:
@@ -325,6 +340,7 @@ No pre-Broadway engagement recorded.
 | Alice Fordyce | Margaret Barker |
 | Anastasia | Giannina Gatti |
 | Carlos Saramonte | Edouard La Roche |
+| Carlos Saramonte | Edouard Laroche |
 | Carlos Saramonte | Edward La Roche |
 | Ellen Olenska | Katharine Cornell |
 | Harry Delancy | Stanley Gilkey |
@@ -368,6 +384,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Guthrie McClintic |
 | Staging | Guthrie McClintic |
 | director (staging) | Guthrie McClintic |
 
@@ -376,6 +393,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | J. F. Gallagher |
+| Scenic Designer | J. F. Gallagher |
 
 ## Producing and Management
 
@@ -438,3 +456,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Age of Innocence (play)](https://en.wikipedia.org/wiki/The_Age_of_Innocence_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-age-of-innocence-10792): opening-night credits, orchestra and understudies.

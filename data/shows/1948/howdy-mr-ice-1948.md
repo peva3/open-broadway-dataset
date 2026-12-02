@@ -1110,6 +1110,26 @@ people:
       role: "music arranger"
       name: "Paul Van Loan"
       person_id: "88061"
+    - department: "music"
+      role: "Composer"
+      name: "Albert Stillman"
+      person_id: "2255"
+    - department: "music"
+      role: "Composer"
+      name: "Alan Moran"
+      person_id: "1885"
+    - department: "music"
+      role: "Lyricist"
+      name: "Albert Stillman"
+      person_id: "2255"
+    - department: "music"
+      role: "Lyricist"
+      name: "Alan Moran"
+      person_id: "1885"
+    - department: "music"
+      role: "Conductor"
+      name: "David Mendoza"
+      person_id: "22056"
     - department: "direction"
       role: "director (stage director)"
       name: "Burton McEvilly"
@@ -1142,6 +1162,10 @@ people:
       role: "Stage Director"
       name: "Burton McEvilly"
       person_id: "13582"
+    - department: "direction"
+      role: "Director"
+      name: "Catherine Littlefield"
+      person_id: "15412"
     - department: "design"
       role: "costume designer"
       name: "Billy Livingston"
@@ -1168,6 +1192,22 @@ people:
       person_id: "62645"
     - department: "design"
       role: "Lighting Design"
+      name: "Eugene Braun"
+      person_id: "32321"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Bruno Maine"
+      person_id: "13280"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Billy Livingston"
+      person_id: "11564"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Kathryn Kuhn"
+      person_id: "62645"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Eugene Braun"
       person_id: "32321"
   producers:
@@ -1595,6 +1635,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Alan Moran, Albert Stillman |
+| Conductor | David Mendoza |
+| Lyricist | Alan Moran, Albert Stillman |
 | conductor | David Mendoza |
 | lyricist | Albert Stillman |
 | music arranger | Paul Van Loan |
@@ -1605,6 +1648,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Choreographer | Dorothie Littlefield |
 | Choreographer | Catherine Littlefield |
+| Director | Catherine Littlefield |
 | Skating Director | May Judels |
 | Stage Director | Burton McEvilly |
 | Staging | Catherine Littlefield |
@@ -1617,8 +1661,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Billy Livingston, Kathryn Kuhn |
+| Costume Designer | Billy Livingston, Kathryn Kuhn |
 | Lighting Design | Eugene Braun |
+| Lighting Designer | Eugene Braun |
 | Scenic Design | Bruno Maine |
+| Scenic Designer | Bruno Maine |
 | costume designer | Billy Livingston |
 | lighting designer | Eugene Braun |
 | scenic designer | Bruno Maine |
@@ -1694,4 +1741,5 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Howdy Mr. Ice](https://en.wikipedia.org/wiki/Howdy_Mr._Ice) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/howdy-mr-ice-2013): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

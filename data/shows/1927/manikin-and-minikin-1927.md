@@ -52,6 +52,10 @@ people:
       role: "playwright"
       name: "Alfred Kreymborg"
       person_id: "2992"
+    - department: "writing"
+      role: "Writer"
+      name: "Alfred Kreymborg"
+      person_id: "2992"
   producers:
     - role: "producer"
       name: "Walter Hartwig"
@@ -229,3 +233,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/manikin-and-minikin-10303): opening-night credits, orchestra and understudies.

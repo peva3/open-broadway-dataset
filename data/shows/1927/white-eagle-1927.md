@@ -923,10 +923,30 @@ people:
       role: "Music Orchestrations"
       name: "Joseph Majer"
       person_id: "59810"
+    - department: "music"
+      role: "Lyricist"
+      name: "Brian Hooker"
+      person_id: "12874"
+    - department: "music"
+      role: "Lyricist"
+      name: "William H Post"
+      person_id: "110766"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Joseph Majer"
+      person_id: "59810"
     - department: "writing"
       role: "Source Material (from \"The Squaw Man\")"
       name: "Edwin Milton Royle"
       person_id: "28550"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Brian Hooker"
+      person_id: "12874"
+    - department: "writing"
+      role: "Book Writer"
+      name: "William H Post"
+      person_id: "110766"
     - department: "direction"
       role: "choreographer"
       name: "Busby Berkeley"
@@ -955,6 +975,10 @@ people:
       role: "Choreographer"
       name: "Busby Berkeley"
       person_id: "13591"
+    - department: "direction"
+      role: "Director"
+      name: "Richard Boleslavsky"
+      person_id: "92538"
     - department: "design"
       role: "scenic designer"
       name: "James Reynolds"
@@ -973,6 +997,18 @@ people:
       person_id: "52087"
     - department: "design"
       role: "Lighting Design"
+      name: "Ray Barnet"
+      person_id: "91467"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Reynolds"
+      person_id: "52087"
+    - department: "design"
+      role: "Costume Designer"
+      name: "James Reynolds"
+      person_id: "52087"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Ray Barnet"
       person_id: "91467"
   producers:
@@ -1211,8 +1247,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | Rudolf Friml |
+| Lyricist | Brian Hooker, William H Post |
 | Music Orchestrations | Joseph Majer |
 | Musical Director | Anton Heindl |
+| Orchestrator | Joseph Majer |
 | composer | Rudolf Friml |
 | lyricist | William H Post |
 | musical director | Anton Heindl |
@@ -1223,7 +1261,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Busby Berkeley |
-| Director | Olga Treskoff, Russell Janney |
+| Director | Olga Treskoff, Richard Boleslavsky, Russell Janney |
 | Staging | Richard Boleslavsky |
 | choreographer | Busby Berkeley |
 | director | Olga Treskoff |
@@ -1234,8 +1272,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | James Reynolds |
+| Costume Designer | James Reynolds |
 | Lighting Design | Ray Barnet |
+| Lighting Designer | Ray Barnet |
 | Scenic Design | James Reynolds |
+| Scenic Designer | James Reynolds |
 | lighting designer | Ray Barnet |
 | scenic designer | James Reynolds |
 
@@ -1294,3 +1335,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/white-eagle-10535): opening-night credits, orchestra and understudies.

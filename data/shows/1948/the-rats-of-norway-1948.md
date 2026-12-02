@@ -114,6 +114,10 @@ people:
       role: "Scenic Design"
       name: "William De Forest"
       person_id: "110480"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William De Forest"
+      person_id: "110480"
   producers:
     - role: "producer (in association with)"
       name: "Carl Schreuer"
@@ -246,6 +250,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | William De Forest |
+| Scenic Designer | William De Forest |
 | scenic designer | William De Forest |
 
 ## Producing and Management
@@ -302,3 +307,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-rats-of-norway-1993): opening-night credits, orchestra and understudies.

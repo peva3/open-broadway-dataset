@@ -225,12 +225,20 @@ people:
       role: "Staging"
       name: "Harold Bolton"
       person_id: "43220"
+    - department: "direction"
+      role: "Director"
+      name: "Harold Bolton"
+      person_id: "43220"
     - department: "design"
       role: "scenic designer"
       name: "George Phillips"
       person_id: "39244"
     - department: "design"
       role: "Scenic Design"
+      name: "George Phillips"
+      person_id: "39244"
+    - department: "design"
+      role: "Scenic Designer"
       name: "George Phillips"
       person_id: "39244"
   producers:
@@ -381,6 +389,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harold Bolton |
 | Staging | Harold Bolton |
 | director (staging) | Harold Bolton |
 
@@ -389,6 +398,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | George Phillips |
+| Scenic Designer | George Phillips |
 | scenic designer | George Phillips |
 
 ## Producing and Management
@@ -455,3 +465,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Professor Mamlock (play)](https://en.wikipedia.org/wiki/Professor_Mamlock_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/professor-mamlock-11575): opening-night credits, orchestra and understudies.

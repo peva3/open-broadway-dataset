@@ -319,12 +319,20 @@ people:
       role: "Staging"
       name: "Maurice Schwartz"
       person_id: "77224"
+    - department: "direction"
+      role: "Director"
+      name: "Maurice Schwartz"
+      person_id: "77224"
     - department: "design"
       role: "scenic designer"
       name: "Alex Chertov"
       person_id: "2467"
     - department: "design"
       role: "Scenic Design"
+      name: "Alex Chertov"
+      person_id: "2467"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Alex Chertov"
       person_id: "2467"
   producers:
@@ -482,6 +490,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Maurice Schwartz |
 | Staging | Maurice Schwartz |
 | director (staging) | Maurice Schwartz |
 
@@ -490,6 +499,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Alex Chertov |
+| Scenic Designer | Alex Chertov |
 | scenic designer | Alex Chertov |
 
 ## Producing and Management
@@ -547,3 +557,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/yoshe-kalb-11810): opening-night credits, orchestra and understudies.

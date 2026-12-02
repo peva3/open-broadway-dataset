@@ -200,6 +200,10 @@ people:
       role: "Writer"
       name: "Henry Garson"
       person_id: "46141"
+    - department: "writing"
+      role: "Writer"
+      name: "Edmund Beloin"
+      person_id: "ibdbp-edmundbeloin"
     - department: "direction"
       role: "director"
       name: "George Abbott"
@@ -258,6 +262,9 @@ people:
     - role: "Press Representative"
       name: "Arthur Cantor"
       person_id: "6901"
+    - role: "Stage Manager"
+      name: "Robert Griffith"
+      person_id: "94178"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -440,7 +447,7 @@ No music credits recorded.
 | Assistant Stage Manager | Lee Papell |
 | Business Manager | Carl Fisher |
 | Press Representative | Arthur Cantor, John L Toohey |
-| Stage Manager | Robert E Griffith |
+| Stage Manager | Robert E Griffith, Robert Griffith |
 | assistant stage manager | Lee Papell |
 | business manager | Carl Fisher |
 | press representative | John L Toohey |
@@ -506,5 +513,6 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/in-any-language-2338): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

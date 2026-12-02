@@ -212,8 +212,24 @@ people:
       role: "Orchestrations"
       name: "Ben Ludlow"
       person_id: "9247"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Lewine"
+      person_id: "92920"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ted Fetter"
+      person_id: "103202"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Ben Ludlow"
+      person_id: "9247"
     - department: "writing"
       role: "bookwriter"
+      name: "John Van+Antwerp"
+      person_id: "58720"
+    - department: "writing"
+      role: "Book Writer"
       name: "John Van+Antwerp"
       person_id: "58720"
     - department: "direction"
@@ -236,6 +252,14 @@ people:
       role: "Costume Design"
       name: "Eaves Costume Company"
       person_id: "26502"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Eugene B Dunkel"
+      person_id: "32307"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Eaves"
+      person_id: "ibdbp-eaves"
   producers:
     - role: "producer"
       name: "John Krimsky"
@@ -373,8 +397,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Richard Lewine |
+| Lyricist | Ted Fetter |
 | Musical Director | Howard Johnson |
 | Orchestrations | Ben Ludlow |
+| Orchestrator | Ben Ludlow |
 | composer | Richard Lewine |
 | lyricist | Ted Fetter |
 | musical director | Howard Johnson |
@@ -392,7 +419,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Eaves Costume Company |
+| Costume Designer | Eaves |
 | Scenic Design | Eugene B Dunkel |
+| Scenic Designer | Eugene B Dunkel |
 | scenic designer | Eugene B Dunkel |
 
 ## Producing and Management
@@ -451,3 +480,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/naughty-naught-00-12188): opening-night credits, orchestra and understudies.

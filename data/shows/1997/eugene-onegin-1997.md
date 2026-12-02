@@ -196,6 +196,14 @@ people:
       role: "Costume Design"
       name: "Eleanora Maklakova"
       person_id: "29212"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Sergey Barkhin"
+      person_id: "99309"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Eleanora Maklakova"
+      person_id: "29212"
   producers:
     - role: "Producer"
       name: "Marina Kovalyov"
@@ -383,7 +391,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Eleanora Maklakova |
+| Costume Designer | Eleanora Maklakova |
 | Scenic Design | Sergey Barkhin |
+| Scenic Designer | Sergey Barkhin |
 | costume designer | Eleanora Maklakova |
 | scenic designer | Sergey Barkhin |
 
@@ -456,4 +466,5 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/eugene-onegin-4730): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -99,6 +99,10 @@ people:
       role: "Staging"
       name: "Richard Barr"
       person_id: "92496"
+    - department: "direction"
+      role: "Director"
+      name: "Richard Barr"
+      person_id: "92496"
     - department: "design"
       role: "costume designer"
       name: "Emeline C Roche"
@@ -117,6 +121,18 @@ people:
       person_id: "46539"
     - department: "design"
       role: "Costume Design"
+      name: "Emeline C Roche"
+      person_id: "30543"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Herbert Brodkin"
+      person_id: "46539"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Herbert Brodkin"
+      person_id: "46539"
+    - department: "design"
+      role: "Costume Designer"
       name: "Emeline C Roche"
       person_id: "30543"
   producers:
@@ -255,6 +271,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Richard Barr |
 | Staging | Richard Barr |
 | director (staging) | Richard Barr |
 
@@ -263,8 +280,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Emeline C Roche |
+| Costume Designer | Emeline C Roche |
 | Lighting Design | Herbert Brodkin |
+| Lighting Designer | Herbert Brodkin |
 | Scenic Design | Herbert Brodkin |
+| Scenic Designer | Herbert Brodkin |
 | costume designer | Emeline C Roche |
 | scenic designer | Herbert Brodkin |
 
@@ -321,3 +341,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Angel Street](https://en.wikipedia.org/wiki/Angel_Street) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/angel-street-474692): opening-night credits, orchestra and understudies.

@@ -490,10 +490,26 @@ people:
       role: "Orchestrator"
       name: "Raymond Scott"
       person_id: "pbp-raymondscott"
+    - department: "music"
+      role: "Composer"
+      name: "Raymond Scott"
+      person_id: "pbp-raymondscott"
+    - department: "music"
+      role: "Lyricist"
+      name: "Bernard Hanighen"
+      person_id: "9611"
     - department: "writing"
       role: "source material (based on play)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Sidney Howard"
+      person_id: "100109"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Will Irwin"
+      person_id: "109984"
     - department: "direction"
       role: "Director"
       name: "John Houseman"
@@ -522,6 +538,18 @@ people:
       role: "Costume Designs for Miss Martin"
       name: "Valentina"
       person_id: "pbp-valentina"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
   producers:
     - role: "Producer"
       name: "Michael Myerberg"
@@ -569,6 +597,9 @@ people:
     - role: "Press Representative"
       name: "Ted Goldsmith"
       person_id: "103209"
+    - role: "Press Representative"
+      name: "Anne Woll"
+      person_id: "5946"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -777,6 +808,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Raymond Scott |
+| Lyricist | Bernard Hanighen |
 | Musical Director | Eugene Kusmiak |
 | Orchestrator | Raymond Scott |
 
@@ -792,9 +825,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Robert Edmond Jones |
+| Costume Designer | Robert Edmond Jones |
 | Costume Designs for Miss Martin | Valentina |
 | Lighting Design | Robert Edmond Jones |
+| Lighting Designer | Robert Edmond Jones |
 | Scenic Design | Robert Edmond Jones |
+| Scenic Designer | Robert Edmond Jones |
 | lighting designer | Robert Edmond Jones |
 
 ## Producing and Management
@@ -810,7 +846,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | Millicent Ellis |
 | Company Manager | J Charles Gilbert |
 | General Manager | Matilda Stanton |
-| Press Representative | Richard Maney, Ted Goldsmith |
+| Press Representative | Anne Woll, Richard Maney, Ted Goldsmith |
 | Press Reresentative | Anne Woll |
 | Production Manager | John Paul |
 | Stage Manager | Jose Véga |
@@ -869,3 +905,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/lute-song-1771): opening-night credits, orchestra and understudies.

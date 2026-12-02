@@ -139,6 +139,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "Maurice Nitke"
+      person_id: "77205"
     - department: "writing"
       role: "playwright"
       name: "Catherine Turney"
@@ -159,12 +163,20 @@ people:
       role: "Director"
       name: "Otto Preminger"
       person_id: "86374"
+    - department: "direction"
+      role: "Director"
+      name: "Otto L Preminger"
+      person_id: "86361"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
       person_id: "24343"
     - department: "design"
       role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Donald Oenslager"
       person_id: "24343"
   producers:
@@ -324,13 +336,15 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | Maurice Nitke |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
-| Director | Otto Preminger |
+| Director | Otto L Preminger, Otto Preminger |
 | director | Otto L Preminger |
 
 ## Design
@@ -338,6 +352,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management
@@ -406,3 +421,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/my-dear-children-13229): opening-night credits, orchestra and understudies.

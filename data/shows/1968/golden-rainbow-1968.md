@@ -479,8 +479,36 @@ people:
       role: "Vocal Arrangements and additional scoring"
       name: "Elliot Lawrence"
       person_id: "30056"
+    - department: "music"
+      role: "Composer"
+      name: "Walter Marks"
+      person_id: "109190"
+    - department: "music"
+      role: "Lyricist"
+      name: "Walter Marks"
+      person_id: "109190"
+    - department: "music"
+      role: "Vocal arrangements and additional scoring by"
+      name: "Elliot Lawrence"
+      person_id: "30056"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Pat Williams"
+      person_id: "86887"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Jack Andrews"
+      person_id: "50047"
+    - department: "music"
+      role: "Dance Music Arranged by"
+      name: "Marvin Hamlisch"
+      person_id: "75467"
     - department: "writing"
       role: "bookwriter"
+      name: "Ernest Kinoy"
+      person_id: "31524"
+    - department: "writing"
+      role: "Book Writer"
       name: "Ernest Kinoy"
       person_id: "31524"
     - department: "direction"
@@ -519,6 +547,14 @@ people:
       role: "Choreographer"
       name: "Ron Field"
       person_id: "95623"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Iris Merlis"
+      person_id: "48625"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Nancy Van+Rijn"
+      person_id: "83608"
     - department: "design"
       role: "costume designer"
       name: "Alvin Colt"
@@ -547,6 +583,22 @@ people:
       role: "Assistant Costume Design"
       name: "Frank Spencer"
       person_id: "35974"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Assistant to the Scenic Designer"
+      name: "John J. Moore"
+      person_id: "pbp-johnjmoore"
   producers:
     - role: "producer"
       name: "Joseph P Harris"
@@ -560,6 +612,12 @@ people:
     - role: "Producer"
       name: "Ira Bernstein"
       person_id: "48351"
+    - role: "Producer"
+      name: "Joseph P Harris"
+      person_id: "59899"
+    - role: "Assistant to the Producers"
+      name: "Nancy Simmons"
+      person_id: "83590"
   crew:
     - role: "general press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -609,6 +667,12 @@ people:
     - role: "Advertising"
       name: "Matthew Serino"
       person_id: "76770"
+    - role: "Production Stage Manager"
+      name: "Terence Little"
+      person_id: "103420"
+    - role: "Press Representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -842,10 +906,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Joseph Mele |
+| Composer | Walter Marks |
+| Dance Music Arranged by | Marvin Hamlisch |
 | Dance Music Arrangements | Marvin Hamlisch |
+| Lyricist | Walter Marks |
 | Music Orchestrations | Jack Andrews, Pat Williams |
 | Musical Director | Elliot Lawrence |
+| Orchestrator | Jack Andrews, Pat Williams |
 | Vocal Arrangements and additional scoring | Elliot Lawrence |
+| Vocal arrangements and additional scoring by | Elliot Lawrence |
 | assistant conductor | Joseph Mele |
 | dance music arranger | Luther Henderson |
 | lyricist | Walter Marks |
@@ -856,6 +925,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Iris Merlis |
+| Assistant. to the Choreographer | Nancy Van+Rijn |
 | Associate Choreographer | Martin Allen |
 | Choreographer | Ron Field, Tom Panko |
 | Director | Arthur Storch |
@@ -870,9 +941,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Frank Spencer |
+| Assistant to the Scenic Designer | John J. Moore |
 | Costume Design | Alvin Colt |
+| Costume Designer | Alvin Colt |
 | Lighting Design | Robert Randolph |
+| Lighting Designer | Robert Randolph |
 | Scenic Design | Robert Randolph |
+| Scenic Designer | Robert Randolph |
 | assistant costume designer | Frank Spencer |
 | assistant to the scenic designer | John Jay Moore |
 | costume designer | Alvin Colt |
@@ -881,7 +956,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Ira Bernstein, Joseph Harris |
+| Assistant to the Producers | Nancy Simmons |
+| Producer | Ira Bernstein, Joseph Harris, Joseph P Harris |
 | assistant to the producers | Nancy Simmons |
 | producer | Joseph P Harris |
 
@@ -893,8 +969,8 @@ No guest appearances recorded.
 | Assistant Stage Manager | Peter Stern |
 | Business Manager | Sam Pagliaro |
 | General Press Representative | The Mike Merrick Company |
-| Press Representative | Barry Kobrin, Karl N Bernstein |
-| Production Stage Manager | Terence J. Little |
+| Press Representative | Barry Kobrin, Karl Bernstein, Karl N Bernstein |
+| Production Stage Manager | Terence J. Little, Terence Little |
 | Stage Manager | George Thorn |
 | advertising | Matthew Serino |
 | assistant stage manager | Peter Stern |
@@ -957,4 +1033,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Golden Rainbow (musical)](https://en.wikipedia.org/wiki/Golden_Rainbow_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/golden-rainbow-3121): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -197,6 +197,10 @@ people:
       role: "Staging"
       name: "Claude Bragdon"
       person_id: "18754"
+    - department: "direction"
+      role: "Director"
+      name: "Claude Bragdon"
+      person_id: "18754"
   producers:
     - role: "producer"
       name: "Walter Hampden"
@@ -334,6 +338,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Claude Bragdon |
 | Staging | Claude Bragdon |
 | director (staging) | Claude Bragdon |
 
@@ -395,3 +400,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-bonds-of-interest-10954): opening-night credits, orchestra and understudies.

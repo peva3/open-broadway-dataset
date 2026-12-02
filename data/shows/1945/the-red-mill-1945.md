@@ -541,6 +541,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Juliana"
+      performer: "Lorna Byron"
+      person_id: "ibdbp-lornabyron"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fleurette"
+      performer: "Kathleen Ellis"
+      person_id: "ibdbp-kathleenellis"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucette"
+      performer: "Patricia Gardner"
+      person_id: "ibdbp-patriciagardner"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill-Poster"
+      performer: "Tom Halligan"
+      person_id: "ibdbp-tomhalligan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Sailor"
+      performer: "Thomas Spengler"
+      person_id: "104762"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -561,6 +596,18 @@ people:
       role: "Choral Director"
       name: "William Tryoler"
       person_id: "111626"
+    - department: "music"
+      role: "Composer"
+      name: "Victor Herbert"
+      person_id: "107173"
+    - department: "music"
+      role: "Lyricist"
+      name: "Henry Blossom"
+      person_id: "46019"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Henry Blossom"
+      person_id: "46019"
     - department: "direction"
       role: "director (stage director)"
       name: "Billy Gilbert"
@@ -609,6 +656,22 @@ people:
       role: "Assistant Costume Design"
       name: "Emile Santiago"
       person_id: "30619"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Adrian Awan"
+      person_id: "1152"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Walter Israel"
+      person_id: "pbp-walterisrael"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Emile Santiago"
+      person_id: "30619"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Adrian Awan"
+      person_id: "1152"
   producers:
     - role: "producer"
       name: "Hunt Stromberg Jr."
@@ -744,6 +807,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Sailor | Thomas Spengler |
 | A Sailor; Singing Ensemble | Calvin Swihart |
 | Ballet Soloist | Wally Mohr |
 | Ballet Soloist | Patricia Sims |
@@ -753,9 +817,11 @@ No pre-Broadway engagement recorded.
 | Ballet Soloist; Singing Ensemble | Wally Mohr |
 | Ballet Soloist; Singing Ensemble | Elton Howard |
 | Bill-Poster | Leland Ledford |
+| Bill-Poster | Tom Halligan |
 | Bill-Poster; Singing Ensemble | Leland Ledford |
 | Con Kidder; Performer | Michael O'Shea |
 | Dora; Singing Ensemble | Mardi Bayne |
+| Fleurette | Kathleen Ellis |
 | Fleurette; Singing Ensemble | Betty Fadden |
 | Flora; Singing Ensemble | Hope O'Brady |
 | Franz | George Meader |
@@ -778,9 +844,11 @@ No pre-Broadway engagement recorded.
 | Hendrik Van Damn | Robert Hughes |
 | Jan Van Borkem | Frank Jaquet |
 | Juliana | Martha Errolle |
+| Juliana | Lorna Byron |
 | Kid Conner | Eddie Foy Jr. |
 | Lena | Lois Potter |
 | Lena; Singing Ensemble | Lois Potter |
+| Lucette | Patricia Gardner |
 | Lucette; Singing Ensemble | Charlotte Christman |
 | Madame La Fleur | Odette Myrtil |
 | Nanette; Singing Ensemble | Jacqueline Ellis |
@@ -837,6 +905,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choral Director | William Tryoler |
+| Composer | Victor Herbert |
+| Lyricist | Henry Blossom |
 | bookwriter/lyricist | Henry Blossom |
 | choral director | William Tryoler |
 | lyricist | Forman Brown |
@@ -858,8 +928,11 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Costume Design | Emile Santiago |
 | Costume Design | Walter Israel |
+| Costume Designer | Emile Santiago, Walter Israel |
 | Lighting Design | Adrian Awan |
+| Lighting Designer | Adrian Awan |
 | Scenic Design | Adrian Awan |
+| Scenic Designer | Adrian Awan |
 | assistant costume designer | Emile Santiago |
 | scenic designer | Adrian Awan |
 
@@ -936,3 +1009,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Red Mill](https://en.wikipedia.org/wiki/The_Red_Mill) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-red-mill-1732): opening-night credits, orchestra and understudies.

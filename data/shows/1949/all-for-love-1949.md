@@ -338,6 +338,42 @@ people:
       role: "Orchestration"
       name: "Don Walker"
       person_id: "24133"
+    - department: "music"
+      role: "Composer"
+      name: "Allan Roberts"
+      person_id: "3708"
+    - department: "music"
+      role: "Composer"
+      name: "Lester Lee"
+      person_id: "pbp-lesterlee"
+    - department: "music"
+      role: "Lyricist"
+      name: "Allan Roberts"
+      person_id: "3708"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lester Lee"
+      person_id: "pbp-lesterlee"
+    - department: "music"
+      role: "Musical Director"
+      name: "Clay Warnick"
+      person_id: "18917"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Ted Royal"
+      person_id: "103270"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
     - department: "writing"
       role: "sketches"
       name: "Billy K Wells"
@@ -362,6 +398,14 @@ people:
       role: "Choreography"
       name: "Eric Victor"
       person_id: "31279"
+    - department: "direction"
+      role: "Director"
+      name: "Edward Reveaux"
+      person_id: "28245"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Eric Victor"
+      person_id: "31279"
     - department: "design"
       role: "costume designer"
       name: "Billy Livingston"
@@ -378,6 +422,14 @@ people:
       role: "Costume Design"
       name: "Billy Livingston"
       person_id: "11564"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Edward Gilbert"
+      person_id: "27913"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Billy Livingston"
+      person_id: "11564"
   producers:
     - role: "producer"
       name: "Sammy Lambert"
@@ -388,6 +440,9 @@ people:
     - role: "Producer"
       name: "Sammy Lambert"
       person_id: "98280"
+    - role: "Producer"
+      name: "Anthony Brady Farrell"
+      person_id: "6133"
   crew: []
   orchestra: []
   replacements: []
@@ -594,7 +649,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Allan Roberts, Lester Lee |
+| Lyricist | Allan Roberts, Lester Lee |
+| Musical Director | Clay Warnick |
 | Orchestration | Don Walker, Hans Spialek, Robert Russell Bennett, Ted Royal |
+| Orchestrator | Don Walker, Hans Spialek, Robert Russell Bennett, Ted Royal |
 | composer/lyricist | Allan Roberts |
 | musical director | Clay Warnick |
 
@@ -602,7 +661,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Eric Victor |
 | Choreography | Eric Victor |
+| Director | Edward Reveaux |
 | Staging | Edward Reveaux |
 | choreographer | Eric Victor |
 | director (staging) | Edward Reveaux |
@@ -612,7 +673,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Billy Livingston |
+| Costume Designer | Billy Livingston |
 | Scenic Design | Edward Gilbert |
+| Scenic Designer | Edward Gilbert |
 | costume designer | Billy Livingston |
 | scenic designer | Edward Gilbert |
 
@@ -620,7 +683,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Anthony B Farrell, Sammy Lambert |
+| Producer | Anthony B Farrell, Anthony Brady Farrell, Sammy Lambert |
 | producer | Sammy Lambert |
 
 ## Stage Crew
@@ -683,4 +746,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/all-for-love-2104): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

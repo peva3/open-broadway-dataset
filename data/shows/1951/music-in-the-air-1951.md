@@ -359,6 +359,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Woman"
+      performer: "Rosemary Kuhlmann"
+      person_id: "96288"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zoo Attendant"
+      performer: "Waldorf"
+      person_id: "pbp-waldorf"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Priest"
       performer: "Warren Galjour"
@@ -413,6 +427,22 @@ people:
       role: "Musical Director"
       name: "Maurice Levine"
       person_id: "77183"
+    - department: "music"
+      role: "Composer"
+      name: "Jerome Kern"
+      person_id: "54814"
+    - department: "music"
+      role: "Lyricist"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
     - department: "direction"
       role: "Director"
       name: "Oscar Hammerstein II"
@@ -423,6 +453,10 @@ people:
       person_id: "16252"
     - department: "design"
       role: "Lighting Design"
+      name: "Charles Elson"
+      person_id: "16252"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Charles Elson"
       person_id: "16252"
   producers:
@@ -466,6 +500,9 @@ people:
     - role: "Press Representative"
       name: "John L Toohey"
       person_id: "57932"
+    - role: "Assistant Stage Manager"
+      name: "James Hammerstein"
+      person_id: "51616"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -635,9 +672,11 @@ No pre-Broadway engagement recorded.
 | Woman | Madelaine Chambers |
 | Woman | Marjorie Samsel |
 | Woman | Rosemary Kuhlman |
+| Woman | Rosemary Kuhlmann |
 | Woman | Sheila Mathews |
 | Woman | Shelia Mathews |
 | Zoo Attendant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Zoo Attendant | Waldorf |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -665,7 +704,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Jerome Kern |
+| Lyricist | Oscar Hammerstein II |
 | Musical Director | Maurice Levine |
+| Orchestrator | Robert Russell Bennett |
 | bookwriter/lyricist | Oscar Hammerstein II |
 
 ## Direction and Choreography
@@ -679,6 +721,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Charles Elson |
+| Lighting Designer | Charles Elson |
 | lighting designer | Charles Elson |
 
 ## Producing and Management
@@ -692,7 +735,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Stage Manager | John M King |
+| Assistant Stage Manager | James Hammerstein, John M King |
 | Company Manager | Rube Bernstein |
 | General Stage Manager | Paul Shiers |
 | Press Representative | John L Toohey, Michel Mok |
@@ -793,4 +836,5 @@ Frieda meanwhile has returned to take up the leading role and is an overwhelming
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Music in the Air](https://en.wikipedia.org/wiki/Music_in_the_Air) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/music-in-the-air-1962): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

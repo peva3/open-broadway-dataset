@@ -127,6 +127,10 @@ people:
       role: "Staging"
       name: "Hugh Ford"
       person_id: "47663"
+    - department: "direction"
+      role: "Director"
+      name: "Hugh Ford"
+      person_id: "47663"
   producers:
     - role: "Producer"
       name: "Hugh Ford"
@@ -254,6 +258,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Hugh Ford |
 | Staging | Hugh Ford |
 | director (staging) | Hugh Ford |
 
@@ -312,3 +317,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-budget-11626): opening-night credits, orchestra and understudies.

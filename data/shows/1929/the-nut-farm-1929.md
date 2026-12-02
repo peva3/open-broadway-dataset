@@ -108,6 +108,10 @@ people:
       role: "Writer"
       name: "John C Brownell"
       person_id: "57014"
+    - department: "writing"
+      role: "Writer"
+      name: "John Charles Brownell"
+      person_id: "57111"
     - department: "direction"
       role: "director"
       name: "Harry MacFayden"
@@ -308,3 +312,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Nut Farm](https://en.wikipedia.org/wiki/The_Nut_Farm) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-nut-farm-10955): opening-night credits, orchestra and understudies.

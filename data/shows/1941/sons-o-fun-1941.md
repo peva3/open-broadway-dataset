@@ -842,6 +842,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Principal"
+      performer: "H. Magna & Sprenger"
+      person_id: "ibdbp-hmagnasprenger"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -890,10 +897,54 @@ people:
       role: "Vocal Arrangements"
       name: "Pembroke Davenport"
       person_id: "88741"
+    - department: "music"
+      role: "Composer"
+      name: "Jack Yellen"
+      person_id: "50770"
+    - department: "music"
+      role: "Composer"
+      name: "Sam E. Fain"
+      person_id: "ibdbp-samefain"
+    - department: "music"
+      role: "Lyricist"
+      name: "Sam E. Fain"
+      person_id: "ibdbp-samefain"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jack Yellen"
+      person_id: "50770"
+    - department: "music"
+      role: "Interpolated dance music composed by"
+      name: "Will Irwin"
+      person_id: "109984"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Pembroke Davenport"
+      person_id: "88741"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Domenico Savino"
+      person_id: "23862"
+    - department: "music"
+      role: "Musical Director"
+      name: "John McManus"
+      person_id: "58129"
     - department: "writing"
       role: "bookwriter"
       name: "Ole Olsen"
       person_id: "85708"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Ole Olsen"
+      person_id: "85708"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Chic Johnson"
+      person_id: "17590"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Hal Block"
+      person_id: "pbp-halblock"
     - department: "direction"
       role: "director (stage director)"
       name: "Dennis Murray"
@@ -914,6 +965,10 @@ people:
       role: "Choreographer"
       name: "Robert Alton"
       person_id: "93688"
+    - department: "direction"
+      role: "Director"
+      name: "Edward Duryea Dowling"
+      person_id: "27831"
     - department: "design"
       role: "scenic designer"
       name: "Raoul Pène+Du+Bois"
@@ -930,6 +985,10 @@ people:
       role: "Costume Design"
       name: "Raoul Pène+Du+Bois"
       person_id: "91409"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Edward Duryea Dowling"
+      person_id: "27831"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -940,6 +999,9 @@ people:
     - role: "Producer"
       name: "JJ Shubert"
       person_id: "49938"
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
   crew:
     - role: "company manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -974,6 +1036,9 @@ people:
     - role: "Stage Manager"
       name: "Betty Arnold"
       person_id: "pbp-bettyarnold"
+    - role: "General Press Representative"
+      name: "CP Greneker"
+      person_id: "13932"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1186,6 +1251,7 @@ No pre-Broadway engagement recorded.
 | Principal | Ivan Kirov |
 | Principal | Parker  Porthole |
 | Principal | Ben Beri |
+| Principal | H. Magna & Sprenger |
 | Principal | Carter &amp; Bowie |
 | Principal | H. Magna &amp; Sprenger |
 | Principal | Parker &amp; Porthole |
@@ -1222,11 +1288,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | "La Cancion de las Flores" Composer | Silvio Masciarelli |
+| Composer | Jack Yellen, Sam E. Fain |
 | Conductor | Frank Libuse |
 | Interpolated Dance Music | Will Irwin |
-| Musical Director | John L McManus |
+| Interpolated dance music composed by | Will Irwin |
+| Lyricist | Jack Yellen, Sam E. Fain |
+| Musical Director | John L McManus, John McManus |
 | Orchestration | Domenico Savino |
+| Orchestrator | Domenico Savino |
 | Vocal Arrangements | Pembroke Davenport |
+| Vocal arrangements by | Pembroke Davenport |
 | composer (additional music) | Jay Levison |
 | lyricist | Jack Yellen |
 | music arranger | Domenico Savino |
@@ -1238,7 +1309,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Robert Alton |
-| Director | Eddie Dowling |
+| Director | Eddie Dowling, Edward Duryea Dowling |
 | Stage Director | Dennis Murray |
 | choreographer | Robert Alton |
 | director (stage director) | Dennis Murray |
@@ -1249,6 +1320,7 @@ No guest appearances recorded.
 | --- | --- |
 | Costume Design | Raoul Pène+Du+Bois |
 | Lighting Design | Eddie Dowling |
+| Lighting Designer | Edward Duryea Dowling |
 | Scenic Design | Raoul Pène+Du+Bois |
 | scenic designer | Raoul Pène+Du+Bois |
 
@@ -1256,7 +1328,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | JJ Shubert, Lee Shubert |
+| Producer | JJ Shubert, Lee Shubert, Messrs. Shubert (Lee and J. J.) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -1266,6 +1338,7 @@ No guest appearances recorded.
 | Assistant Press Representative | Joe Flynn |
 | Assistant Stage Manager | Donald Irving Green |
 | Company Manager | Lawrence Shubert Lawrence, Jr. |
+| General Press Representative | CP Greneker |
 | Press Representative | Claude Greneker |
 | Stage Manager | Betty Arnold, Milton Stern |
 | assistant press representative | Joe Flynn |
@@ -1331,3 +1404,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sons o' Fun](https://en.wikipedia.org/wiki/Sons_o%27_Fun) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/sons-o-fun-winter-garden-theatre-vault-0000011608): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/sons-o-fun-1142): opening-night credits, orchestra and understudies.

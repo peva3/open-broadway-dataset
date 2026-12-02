@@ -250,6 +250,10 @@ people:
       role: "Staging"
       name: "Harlan Thompson"
       person_id: "43176"
+    - department: "direction"
+      role: "Director"
+      name: "Harlan Thompson"
+      person_id: "43176"
   producers:
     - role: "Producer"
       name: "Harlan Thompson"
@@ -401,6 +405,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harlan Thompson |
 | Staging | Harlan Thompson |
 | director (staging) | Harlan Thompson |
 
@@ -460,3 +465,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Blessed Event](https://en.wikipedia.org/wiki/Blessed_Event) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/blessed-event-11490): opening-night credits, orchestra and understudies.

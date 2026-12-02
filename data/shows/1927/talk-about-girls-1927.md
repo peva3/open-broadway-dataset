@@ -379,8 +379,32 @@ people:
       role: "Music Orchestrations"
       name: "Stephen Jones"
       person_id: "101302"
+    - department: "music"
+      role: "Composer"
+      name: "Harold Orlob"
+      person_id: "43392"
+    - department: "music"
+      role: "Composer"
+      name: "Stephen Jones"
+      person_id: "101302"
+    - department: "music"
+      role: "Lyricist"
+      name: "Irving Caesar"
+      person_id: "48728"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Stephen Jones"
+      person_id: "101302"
     - department: "writing"
       role: "bookwriter"
+      name: "Daniel Kusell"
+      person_id: "20975"
+    - department: "writing"
+      role: "Book Writer"
+      name: "William Carey Duncan"
+      person_id: "110361"
+    - department: "writing"
+      role: "Book Writer"
       name: "Daniel Kusell"
       person_id: "20975"
     - department: "direction"
@@ -407,6 +431,10 @@ people:
       role: "Choreographer"
       name: "Sammy Lee"
       person_id: "98282"
+    - department: "direction"
+      role: "Director"
+      name: "John Harwood"
+      person_id: "57668"
     - department: "design"
       role: "costume designer"
       name: "Gertrude Johnson"
@@ -421,6 +449,14 @@ people:
       person_id: "109099"
     - department: "design"
       role: "Costume Design"
+      name: "Gertrude Johnson"
+      person_id: "40271"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Walter Harvey"
+      person_id: "109099"
+    - department: "design"
+      role: "Costume Designer"
       name: "Gertrude Johnson"
       person_id: "40271"
   producers:
@@ -583,8 +619,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Harold Orlob, Stephen Jones |
+| Lyricist | Irving Caesar |
 | Music Orchestrations | Stephen Jones |
 | Musical Director | Louis Gress |
+| Orchestrator | Stephen Jones |
 | composer | Harold Orlob |
 | lyricist | Irving Caesar |
 | musical director | Louis Gress |
@@ -595,7 +634,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Sammy Lee |
-| Director | Daniel Kusell |
+| Director | Daniel Kusell, John Harwood |
 | Staging | John Harwood |
 | choreographer | Sammy Lee |
 | director | Daniel Kusell |
@@ -606,7 +645,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Gertrude Johnson |
+| Costume Designer | Gertrude Johnson |
 | Scenic Design | Walter Harvey |
+| Scenic Designer | Walter Harvey |
 | costume designer | Gertrude Johnson |
 | scenic designer | Walter Harvey |
 
@@ -667,3 +708,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/talk-about-girls-10333): opening-night credits, orchestra and understudies.

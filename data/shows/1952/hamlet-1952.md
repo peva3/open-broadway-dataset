@@ -218,6 +218,10 @@ people:
       role: "Incidental Music"
       name: "Arthur Honegger"
       person_id: "7070"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Arthur Honegger"
+      person_id: "7070"
     - department: "writing"
       role: "playwright"
       name: "William Shakespeare"
@@ -234,6 +238,10 @@ people:
       role: "Staging"
       name: "Jean Louis Barrault"
       person_id: "53829"
+    - department: "direction"
+      role: "Director"
+      name: "Jean Louis Barrault"
+      person_id: "53829"
     - department: "design"
       role: "scenic designer"
       name: "Andre Masson"
@@ -244,6 +252,14 @@ people:
       person_id: "4542"
     - department: "design"
       role: "Costume Design"
+      name: "Andre Masson"
+      person_id: "4542"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Andre Masson"
+      person_id: "4542"
+    - department: "design"
+      role: "Costume Designer"
       name: "Andre Masson"
       person_id: "4542"
   producers:
@@ -278,6 +294,9 @@ people:
     - role: "General Press Representative"
       name: "Martin Feinstein"
       person_id: "75249"
+    - role: "Company Manager"
+      name: "Edward Haas"
+      person_id: "27946"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -415,6 +434,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Arthur Honegger |
+| Incidental music by | Arthur Honegger |
 | Musical Director | Pierre Boulez |
 | composer (incidental music) | Arthur Honegger |
 | musical director | Pierre Boulez |
@@ -423,6 +443,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jean Louis Barrault |
 | Staging | Jean Louis Barrault |
 | director (staging) | Jean Louis Barrault |
 
@@ -431,7 +452,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Andre Masson |
+| Costume Designer | Andre Masson |
 | Scenic Design | Andre Masson |
+| Scenic Designer | Andre Masson |
 | scenic designer | Andre Masson |
 
 ## Producing and Management
@@ -445,7 +468,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Edward A Haas |
+| Company Manager | Edward A Haas, Edward Haas |
 | General Press Representative | Martin Feinstein |
 | Production Stage Manager | Carmen Capalbo |
 | Stage Manager | Roger Guttin |
@@ -515,3 +538,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hamlet](https://en.wikipedia.org/wiki/Hamlet) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/hamlet-ziegfeld-theatre-vault-0000011682): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/hamlet-2365): opening-night credits, orchestra and understudies.

@@ -115,6 +115,10 @@ people:
       role: "Writer"
       name: "Clement Giglio"
       person_id: "18963"
+    - department: "writing"
+      role: "Writer"
+      name: "Clemente Giglio"
+      person_id: "18976"
     - department: "direction"
       role: "director (staging)"
       name: "Clemente Giglio"
@@ -123,10 +127,17 @@ people:
       role: "Staging"
       name: "Clement Giglio"
       person_id: "18963"
+    - department: "direction"
+      role: "Director"
+      name: "Clemente Giglio"
+      person_id: "18976"
   producers:
     - role: "Producer"
       name: "Clement Giglio"
       person_id: "18963"
+    - role: "Producer"
+      name: "Clemente Giglio"
+      person_id: "18976"
   crew: []
   orchestra: []
   replacements: []
@@ -247,6 +258,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Clemente Giglio |
 | Staging | Clement Giglio |
 | director (staging) | Clemente Giglio |
 
@@ -258,7 +270,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Clement Giglio |
+| Producer | Clement Giglio, Clemente Giglio |
 
 ## Stage Crew
 
@@ -305,3 +317,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/pasquale-never-knew-7946): opening-night credits, orchestra and understudies.

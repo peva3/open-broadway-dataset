@@ -147,6 +147,10 @@ people:
       role: "Staging"
       name: "Albert De Courville"
       person_id: "2061"
+    - department: "direction"
+      role: "Director"
+      name: "Albert De Courville"
+      person_id: "2061"
     - department: "design"
       role: "scenic designer"
       name: "Charles Elson"
@@ -163,6 +167,14 @@ people:
       role: "Costume Design"
       name: "Everett Staples"
       person_id: "33078"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Charles Elson"
+      person_id: "16252"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Everett Staples"
+      person_id: "33078"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -173,6 +185,9 @@ people:
     - role: "Producer"
       name: "Messrs Shubert"
       person_id: "78339"
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
   crew: []
   orchestra: []
   replacements: []
@@ -297,6 +312,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Albert De Courville |
 | Staging | Albert De Courville |
 
 ## Design
@@ -304,7 +320,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Everett Staples |
+| Costume Designer | Everett Staples |
 | Scenic Design | Charles Elson |
+| Scenic Designer | Charles Elson |
 | costume designer | Everett Staples |
 | scenic designer | Charles Elson |
 
@@ -312,7 +330,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Messrs Shubert |
+| Producer | Messrs Shubert, Messrs. Shubert (Lee and J. J.) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Albert De Courville |
 
@@ -364,3 +382,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/hidden-horizon-1455): opening-night credits, orchestra and understudies.

@@ -479,6 +479,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Lieutenant Denny"
+      performer: "Jim Corbett"
+      person_id: "55463"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -510,6 +516,38 @@ people:
       role: "Vocal Arrangements"
       name: "Buster Davis"
       person_id: "13598"
+    - department: "music"
+      role: "Composer"
+      name: "Robert Goldman"
+      person_id: "pbp-robertgoldman"
+    - department: "music"
+      role: "Composer"
+      name: "Glenn Paxton"
+      person_id: "pbp-glennpaxton"
+    - department: "music"
+      role: "Composer"
+      name: "George Weiss"
+      person_id: "39593"
+    - department: "music"
+      role: "Lyricist"
+      name: "Robert Goldman"
+      person_id: "pbp-robertgoldman"
+    - department: "music"
+      role: "Lyricist"
+      name: "Glenn Paxton"
+      person_id: "pbp-glennpaxton"
+    - department: "music"
+      role: "Lyricist"
+      name: "George Weiss"
+      person_id: "39593"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Buster Davis"
+      person_id: "13598"
     - department: "writing"
       role: "source material (based on play)"
       name: "Helen Jerome"
@@ -518,6 +556,10 @@ people:
       role: "source material (based on novel)"
       name: "Jane Austen"
       person_id: "52468"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Abe Burrows"
+      person_id: "554"
     - department: "direction"
       role: "choreographer"
       name: "Jonathan Lucas"
@@ -554,6 +596,18 @@ people:
       role: "Hair Styles"
       name: "Ernest Adler"
       person_id: "31438"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Charles Elson"
+      person_id: "16252"
+    - department: "design"
+      role: "Hair Styles by"
+      name: "Ernest Adler"
+      person_id: "31438"
   producers:
     - role: "producer"
       name: "George Gilbert"
@@ -564,6 +618,9 @@ people:
     - role: "Producer"
       name: "George Gilbert"
       person_id: "38784"
+    - role: "Producer"
+      name: "Edward Specter Productions, Inc."
+      person_id: "pbp-edwardspecterproductionsinc"
   crew:
     - role: "stage manager"
       name: "Fred Smith"
@@ -598,6 +655,9 @@ people:
     - role: "Press Representative"
       name: "John L Toohey"
       person_id: "57932"
+    - role: "Assistant Stage Manager"
+      name: "Jim Cavanaugh"
+      person_id: "55458"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -756,6 +816,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Kitty Bennett | Dorothy Jeanne Mattis | Understudy/Swing |
 | Lady Catherine de Bourgh | Suzie Baker | Understudy/Swing |
 | Lady Lucas | Marian Haraldson | Understudy/Swing |
+| Lieutenant Denny | Jim Corbett | Understudy/Swing |
 | Lydia Bennett | Janise Gardner | Understudy/Swing |
 | Mary Bennett | Martha Mathes | Understudy/Swing |
 | Mr. Bennett | Richard Bengal | Understudy/Swing |
@@ -774,9 +835,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Orchestrator | Robert Ginzler |
+| Composer | George Weiss, Glenn Paxton, Robert Goldman |
+| Lyricist | George Weiss, Glenn Paxton, Robert Goldman |
 | Music Orchestrations | Don Walker |
 | Musical Director | Frederick Dvonch |
+| Orchestrator | Don Walker |
 | Vocal Arrangements | Buster Davis |
+| Vocal arrangements by | Buster Davis |
 | composer | George Weiss |
 | musical director | Frederick Dvonch |
 | orchestrator | Don Walker |
@@ -794,8 +859,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Alvin Colt |
+| Costume Designer | Alvin Colt |
 | Hair Styles | Ernest Adler |
+| Hair Styles by | Ernest Adler |
 | Lighting Design | Charles Elson |
+| Lighting Designer | Charles Elson |
 | costume designer | Alvin Colt |
 | lighting designer | Charles Elson |
 | production designer | Peter Larkin |
@@ -804,7 +872,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | George Gilbert |
+| Producer | Edward Specter Productions, Inc., George Gilbert |
 | producer | George Gilbert |
 | producer (in association with) | The+Jule+Styne+Organization |
 
@@ -812,6 +880,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jim Cavanaugh |
 | Business Manager | Michael Goldreyer |
 | General Manager | Sylvia Herscher |
 | Press Representative | John L Toohey |
@@ -876,3 +945,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [First Impressions (musical)](https://en.wikipedia.org/wiki/First_Impressions_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/first-impressions-alvin-theatre-vault-0000000906): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/first-impressions-2085): opening-night credits, orchestra and understudies.

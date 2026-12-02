@@ -680,12 +680,32 @@ people:
       role: "Music Orchestration"
       name: "Hans Spialek"
       person_id: "43127"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lorenz Hart"
+      person_id: "68556"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
     - department: "writing"
       role: "source material (based on idea)"
       name: "Irvin Pincus"
       person_id: "48710"
     - department: "writing"
       role: "bookwriter"
+      name: "Joshua Logan"
+      person_id: "60363"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Gladys Hurlbut"
+      person_id: "40810"
+    - department: "writing"
+      role: "Book Writer"
       name: "Joshua Logan"
       person_id: "60363"
     - department: "direction"
@@ -718,6 +738,14 @@ people:
       person_id: "55771"
     - department: "design"
       role: "Costume Design"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
       name: "Lucinda Ballard"
       person_id: "69975"
   producers:
@@ -930,8 +958,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Richard Rodgers |
 | Conductor | Al Goodman |
+| Lyricist | Lorenz Hart |
 | Music Orchestration | Hans Spialek |
+| Orchestrator | Hans Spialek |
 | conductor | Al Goodman |
 | orchestrator | Hans Spialek |
 
@@ -949,7 +980,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lucinda Ballard |
+| Costume Designer | Lucinda Ballard |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | Lucinda Ballard |
 | scenic designer | Jo Mielziner |
 
@@ -1011,3 +1044,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Higher and Higher (musical)](https://en.wikipedia.org/wiki/Higher_and_Higher_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/higher-and-higher-1008): opening-night credits, orchestra and understudies.

@@ -108,10 +108,46 @@ people:
       role: "composer"
       name: "Dave Stamper"
       person_id: "21451"
+    - department: "music"
+      role: "Composer"
+      name: "Sylvan Green"
+      person_id: "pbp-sylvangreen"
+    - department: "music"
+      role: "Composer"
+      name: "Mary Schaeffer"
+      person_id: "pbp-maryschaeffer"
+    - department: "music"
+      role: "Composer"
+      name: "Arthur Jones"
+      person_id: "pbp-arthurjones"
+    - department: "music"
+      role: "Composer"
+      name: "Trevor Jones"
+      person_id: "pbp-trevorjones"
+    - department: "music"
+      role: "Composer"
+      name: "Dave Stamper"
+      person_id: "21451"
     - department: "writing"
       role: "bookwriter"
       name: "Barrie Oliver"
       person_id: "8499"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Frederick Herendeen"
+      person_id: "36941"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Gwynn Langdon"
+      person_id: "pbp-gwynnlangdon"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Barrie Oliver"
+      person_id: "8499"
+    - department: "writing"
+      role: "Book Writer"
+      name: "George K. Arthur"
+      person_id: "pbp-georgekarthur"
     - department: "direction"
       role: "director"
       name: "Lee Morrison"
@@ -126,6 +162,10 @@ people:
       person_id: "65684"
     - department: "direction"
       role: "Choreography"
+      name: "Mary Read"
+      person_id: "76199"
+    - department: "direction"
+      role: "Choreographer"
       name: "Mary Read"
       person_id: "76199"
   producers:
@@ -250,12 +290,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Arthur Jones, Dave Stamper, Mary Schaeffer, Sylvan Green, Trevor Jones |
 | composer | Dave Stamper |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Mary Read |
 | Choreography | Mary Read |
 | Director | Lee Morrison |
 | choreographer | Mary Read |
@@ -320,3 +362,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/provincetown-follies-12017): opening-night credits, orchestra and understudies.

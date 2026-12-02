@@ -127,12 +127,20 @@ people:
       role: "Staging"
       name: "Martha Graham"
       person_id: "75091"
+    - department: "direction"
+      role: "Director"
+      name: "Martha Graham"
+      person_id: "75091"
     - department: "design"
       role: "scenic designer"
       name: "Alice Laughlin"
       person_id: "3348"
     - department: "design"
       role: "Scenic Design"
+      name: "Alice Laughlin"
+      person_id: "3348"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Alice Laughlin"
       person_id: "3348"
   producers:
@@ -264,6 +272,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Martha Graham |
 | Staging | Martha Graham |
 | director (staging) | Martha Graham |
 
@@ -272,6 +281,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Alice Laughlin |
+| Scenic Designer | Alice Laughlin |
 | scenic designer | Alice Laughlin |
 
 ## Producing and Management
@@ -326,3 +336,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/la-nativite-11707): opening-night credits, orchestra and understudies.

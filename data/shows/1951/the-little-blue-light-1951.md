@@ -108,6 +108,14 @@ people:
       role: "Costume Design"
       name: "Robert Fletcher"
       person_id: "94108"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lester Polakov"
+      person_id: "66863"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Robert Fletcher"
+      person_id: "94108"
   producers:
     - role: "producer"
       name: "Quintus Productions"
@@ -137,6 +145,9 @@ people:
     - role: "Production Stage Manager"
       name: "Paul Foley"
       person_id: "87606"
+    - role: "Production Stage Manager"
+      name: "Paul A Foley"
+      person_id: "87405"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -258,7 +269,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Robert Fletcher |
+| Costume Designer | Robert Fletcher |
 | Scenic Design | Lester Polakov |
+| Scenic Designer | Lester Polakov |
 | costume designer | Robert Fletcher |
 | scenic designer | Lester Polakov |
 
@@ -273,7 +286,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Production Stage Manager | Paul Foley |
+| Production Stage Manager | Paul A Foley, Paul Foley |
 | production stage manager | Paul A Foley |
 
 ## Orchestra
@@ -316,3 +329,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-little-blue-light-1943): opening-night credits, orchestra and understudies.

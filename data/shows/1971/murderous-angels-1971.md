@@ -247,6 +247,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "One of the U.N. Soldiers, Congolese Men and Women"
+      performer: "Elwoodson Williams"
+      person_id: "ibdbp-elwoodsonwilliams"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Dag Hammarskjold"
       performer: "Humbert Allen Astredo"
@@ -333,6 +340,22 @@ people:
       person_id: "40510"
     - department: "design"
       role: "Sound Design"
+      name: "Pia Gilbert"
+      person_id: "90133"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter Wexler"
+      person_id: "89474"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Frank Thompson"
+      person_id: "36014"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Gilbert V. Hemsley Jr."
+      person_id: "40510"
+    - department: "design"
+      role: "Sound Designer"
       name: "Pia Gilbert"
       person_id: "90133"
   producers:
@@ -477,6 +500,7 @@ No pre-Broadway engagement recorded.
 | One of the U.N. Soldiers, Congolese Men and Women | Elwoodson Williamson |
 | One of the U.N. Soldiers, Congolese Men and Women | Gerry Murphy |
 | One of the U.N. Soldiers, Congolese Men and Women | Lynda Westcott |
+| One of the U.N. Soldiers, Congolese Men and Women | Elwoodson Williams |
 | Patrice Lumumba | Louis Gossett |
 | Patrice Lumumba | Louis Gossett, Jr. |
 | Rajat Asdal | Gilbert Green |
@@ -523,9 +547,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Frank Thompson |
+| Costume Designer | Frank Thompson |
 | Lighting Design | Gilbert V. Hemsley Jr. |
+| Lighting Designer | Gilbert V. Hemsley Jr. |
 | Scenic Design | Peter Wexler |
+| Scenic Designer | Peter Wexler |
 | Sound Design | Pia Gilbert |
+| Sound Designer | Pia Gilbert |
 | costume designer | Frank Thompson |
 | lighting designer | Gilbert V. Hemsley Jr. |
 | scenic designer | Peter Wexler |
@@ -592,3 +620,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/murderous-angels-3630): opening-night credits, orchestra and understudies.

@@ -145,12 +145,24 @@ people:
       role: "Staging"
       name: "Edward T Goodman"
       person_id: "28327"
+    - department: "direction"
+      role: "Director"
+      name: "John Golden"
+      person_id: "57569"
+    - department: "direction"
+      role: "Director"
+      name: "Edward T Goodman"
+      person_id: "28327"
     - department: "design"
       role: "scenic designer"
       name: "P Dodd Ackerman"
       person_id: "86450"
     - department: "design"
       role: "Scenic Design"
+      name: "P Dodd Ackerman"
+      person_id: "86450"
+    - department: "design"
+      role: "Scenic Designer"
       name: "P Dodd Ackerman"
       person_id: "86450"
   producers:
@@ -280,6 +292,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Edward T Goodman, John Golden |
 | Staging | Edward T Goodman, John Golden |
 | director (staging) | Edward T Goodman |
 
@@ -288,6 +301,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | P Dodd Ackerman |
+| Scenic Designer | P Dodd Ackerman |
 | scenic designer | P Dodd Ackerman |
 
 ## Producing and Management
@@ -342,3 +356,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/no-questions-asked-11557): opening-night credits, orchestra and understudies.

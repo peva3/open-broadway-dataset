@@ -650,6 +650,38 @@ people:
       role: "Orchestrations"
       name: "Helmy Kresa"
       person_id: "45865"
+    - department: "music"
+      role: "Composer"
+      name: "Irving Berlin"
+      person_id: "48723"
+    - department: "music"
+      role: "Lyricist"
+      name: "Irving Berlin"
+      person_id: "48723"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Adolph Deutsch"
+      person_id: "1118"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Frank Tours"
+      person_id: "36025"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Eddie Powell"
+      person_id: "ibdbp-eddiepowell"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Russell Wooding"
+      person_id: "97012"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Helmy Kresa"
+      person_id: "45865"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Moss Hart"
+      person_id: "81986"
     - department: "direction"
       role: "choreographer"
       name: "Charles Weidman"
@@ -662,6 +694,10 @@ people:
       role: "Choreographer"
       name: "Charles Weidman"
       person_id: "17134"
+    - department: "direction"
+      role: "Director"
+      name: "Hassard Short"
+      person_id: "44615"
     - department: "design"
       role: "scenic designer"
       name: "Albert R Johnson"
@@ -682,6 +718,30 @@ people:
       role: "Costume Design"
       name: "Irene Sharaff"
       person_id: "48549"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Hassard Short"
+      person_id: "44615"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Varady"
+      person_id: "ibdbp-varady"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Designer"
+      name: "Pauline Lawrence"
+      person_id: "ibdbp-paulinelawrence"
+    - department: "design"
+      role: "Wig Designer"
+      name: "A. Barris, Inc."
+      person_id: "ibdbp-abarrisinc"
   producers:
     - role: "producer"
       name: "Sam H Harris"
@@ -908,8 +968,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Irving Berlin |
+| Lyricist | Irving Berlin |
 | Musical Director | Frank Tours |
 | Orchestrations | Adolph Deutsch, Ed Powell, Frank Tours, Helmy Kresa, Russell Wooding |
+| Orchestrator | Adolph Deutsch, Eddie Powell, Frank Tours, Helmy Kresa, Russell Wooding |
 | orchestrator | Russell Wooding |
 
 ## Direction and Choreography
@@ -917,6 +980,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Charles Weidman |
+| Director | Hassard Short |
 | Staging | Hassard Short |
 | choreographer | Charles Weidman |
 
@@ -925,8 +989,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Irene Sharaff |
+| Costume Designer | Irene Sharaff, Varady |
+| Designer | Pauline Lawrence |
 | Lighting Design | Hassard Short |
+| Lighting Designer | Hassard Short |
 | Scenic Design | Albert R Johnson |
+| Scenic Designer | Albert R Johnson |
+| Wig Designer | A. Barris, Inc. |
 | lighting designer | Hassard Short |
 | scenic designer | Albert R Johnson |
 
@@ -996,3 +1065,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [As Thousands Cheer](https://en.wikipedia.org/wiki/As_Thousands_Cheer) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/as-thousands-cheer-music-box-theatre-vault-0000002684): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/as-thousands-cheer-11762): opening-night credits, orchestra and understudies.

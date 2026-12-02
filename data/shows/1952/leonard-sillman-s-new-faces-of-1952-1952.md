@@ -354,6 +354,14 @@ people:
       role: "Special orchestrator"
       name: "Anton Coppola"
       person_id: "6315"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Ted Royal"
+      person_id: "103270"
+    - department: "music"
+      role: "Special orchestration by"
+      name: "Anton Coppola"
+      person_id: "6315"
     - department: "writing"
       role: "director (sketches)"
       name: "John Beal"
@@ -372,6 +380,18 @@ people:
       person_id: "78002"
     - department: "writing"
       role: "Sketches director"
+      name: "John Beal"
+      person_id: "56869"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Ronny Graham"
+      person_id: "95883"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Melvin Brooks"
+      person_id: "ibdbp-melvinbrooks"
+    - department: "writing"
+      role: "Sketches directed by"
       name: "John Beal"
       person_id: "56869"
     - department: "direction"
@@ -394,6 +414,14 @@ people:
       role: "Musical Staging"
       name: "Richard Barstow"
       person_id: "92501"
+    - department: "direction"
+      role: "Director"
+      name: "John Murray Anderson"
+      person_id: "58216"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Edith Barstow"
+      person_id: "27005"
     - department: "design"
       role: "Scenic Design"
       name: "Raoul Pène+Du+Bois"
@@ -406,6 +434,10 @@ people:
       role: "Costume Design"
       name: "Thomas Becher"
       person_id: "104357"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Thomas Becher"
+      person_id: "104357"
   producers:
     - role: "assistant to the producer"
       name: "J M Stern"
@@ -416,6 +448,9 @@ people:
     - role: "Assistant to the Producer"
       name: "Jacqueline Adams"
       person_id: "50921"
+    - role: "Assistant to the Producer"
+      name: "J M Stern"
+      person_id: "49615"
   crew:
     - role: "national press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -447,6 +482,12 @@ people:
     - role: "National Press Representative"
       name: "Bill Doll &amp; Company, Inc."
       person_id: "pbp-billdollampcompanyinc"
+    - role: "Stage Manager"
+      name: "Morty Halpern"
+      person_id: "81961"
+    - role: "National Press Representative"
+      name: "Bill Doll & Company, Inc."
+      person_id: "ibdbp-billdollcompanyinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -627,6 +668,8 @@ No guest appearances recorded.
 | --- | --- |
 | Music Orchestrator | Ted Royal |
 | Musical Director | Anton Coppola |
+| Orchestrator | Ted Royal |
+| Special orchestration by | Anton Coppola |
 | Special orchestrator | Anton Coppola |
 | composer/lyricist | Arthur Siegel |
 
@@ -634,7 +677,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant. to the Choreographer | Edith Barstow |
 | Choreographer | Richard Barstow |
+| Director | John Murray Anderson |
 | Musical Staging | Richard Barstow |
 | Staging | John Murray Anderson |
 | assistant to the choreographer | Edith Barstow |
@@ -645,13 +690,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Raoul Pène+Du+Bois, Thomas Becher |
+| Costume Designer | Thomas Becher |
 | Scenic Design | Raoul Pène+Du+Bois |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Assistant to the Producer | Jacqueline Adams |
+| Assistant to the Producer | J M Stern, Jacqueline Adams |
 | Producer | Leonard Sillman |
 | assistant to the producer | J M Stern |
 
@@ -661,9 +707,9 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Stage Manager | Clark Ranger |
 | General Manager | Elias Goldin |
-| National Press Representative | Bill Doll &amp; Company, Inc. |
+| National Press Representative | Bill Doll & Company, Inc., Bill Doll &amp; Company, Inc. |
 | Production Stage Manager | Arthur Barkow |
-| Stage Manager | Mortimer V Halpern |
+| Stage Manager | Mortimer V Halpern, Morty Halpern |
 | assistant stage manager | Clark Ranger |
 | general manager | Elias Goldin |
 | national press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -733,4 +779,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/leonard-sillmans-new-faces-of-1952-2330): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

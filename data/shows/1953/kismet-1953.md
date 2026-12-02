@@ -741,6 +741,78 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Princess of Ababu"
+      performer: "Neile Adams"
+      person_id: "84180"
+      covers: null
+      start: null
+      end: null
+    - character: "Hassan-Ben"
+      performer: "Gerald Cardoni"
+      person_id: "39855"
+      covers: null
+      start: null
+      end: null
+    - character: "Second Policeman"
+      performer: "Clifford Fearl"
+      person_id: "19076"
+      covers: null
+      start: null
+      end: null
+    - character: "The Caliph"
+      performer: "Arthur Hammond"
+      person_id: "7049"
+      covers: null
+      start: null
+      end: null
+    - character: "Princess Samaris of Bangalore"
+      performer: "Ethel Martin"
+      person_id: "32122"
+      covers: null
+      start: null
+      end: null
+    - character: "Lalume"
+      performer: "Carol Ohmart"
+      person_id: "14792"
+      covers: null
+      start: null
+      end: null
+    - character: "The Caliph"
+      performer: "Richard Oneto"
+      person_id: "93024"
+      covers: null
+      start: null
+      end: null
+    - character: "Jawan, The Wazir of Police, Public Poet, later called Hajj"
+      performer: "Kirby Smith"
+      person_id: "63912"
+      covers: null
+      start: null
+      end: null
+    - character: "Lalume"
+      performer: "Joanne Spiller"
+      person_id: "56141"
+      covers: null
+      start: null
+      end: null
+    - character: "First Beggar, A Peddler, Prosecutor, Muezzin, Chief Policeman"
+      performer: "Ted Thurston"
+      person_id: "103295"
+      covers: null
+      start: null
+      end: null
+    - character: "Assiz, Third Beggar, Akbar, Doorman"
+      performer: "Don Weissmuller"
+      person_id: "24138"
+      covers: null
+      start: null
+      end: null
+    - character: "Ayah to Zubbediya"
+      performer: "Doris Yarick"
+      person_id: "pbp-dorisyarick"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -796,6 +868,22 @@ people:
       role: "Choral Director"
       name: "William Ellfeldt"
       person_id: "110564"
+    - department: "music"
+      role: "Lyricist"
+      name: "Robert Wright"
+      person_id: "95018"
+    - department: "music"
+      role: "Lyricist"
+      name: "George Forrest"
+      person_id: "38737"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Arthur Kay"
+      person_id: "7105"
+    - department: "music"
+      role: "Choral arrangements by"
+      name: "Arthur Kay"
+      person_id: "7105"
     - department: "writing"
       role: "bookwriter"
       name: "Charles Lederer"
@@ -812,6 +900,22 @@ people:
       role: "Musical Adaptation"
       name: "George Forrest"
       person_id: "38737"
+    - department: "writing"
+      role: "Musical Adaptation by"
+      name: "Robert Wright"
+      person_id: "95018"
+    - department: "writing"
+      role: "Musical Adaptation by"
+      name: "George Forrest"
+      person_id: "38737"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Charles Lederer"
+      person_id: "16635"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Luther Davis"
+      person_id: "70247"
     - department: "direction"
       role: "director"
       name: "Albert Marre"
@@ -842,6 +946,18 @@ people:
       person_id: "65915"
     - department: "design"
       role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Peggy Clark"
       person_id: "88510"
   producers:
@@ -1302,10 +1418,22 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Assiz, Third Beggar, Akbar, Doorman | Don Weissmuller | Understudy/Swing |
+| Ayah to Zubbediya | Doris Yarick | Understudy/Swing |
+| First Beggar, A Peddler, Prosecutor, Muezzin, Chief Policeman | Ted Thurston | Understudy/Swing |
+| Hassan-Ben | Gerald Cardoni | Understudy/Swing |
+| Jawan, The Wazir of Police, Public Poet, later called Hajj | Kirby Smith | Understudy/Swing |
+| Lalume | Carol Ohmart | Understudy/Swing |
+| Lalume | Joanne Spiller | Understudy/Swing |
 | Marsinah | Jo Ann O'Connell | Understudy/Swing |
 | Omar | Richard Vine | Understudy/Swing |
+| Princess Samaris of Bangalore | Ethel Martin | Understudy/Swing |
+| Princess of Ababu | Neile Adams | Understudy/Swing |
 | Princess of Ababu | Roberta Stevenson | Understudy/Swing |
 | Public Poet, later called Hajj | Earle MacVeigh | Understudy/Swing |
+| Second Policeman | Clifford Fearl | Understudy/Swing |
+| The Caliph | Arthur Hammond | Understudy/Swing |
+| The Caliph | Richard Oneto | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1350,8 +1478,11 @@ No guest appearances recorded.
 | --- | --- |
 | Choral Arrangements | Arthur Kay |
 | Choral Director | Christine Ell, William Ellfeldt |
+| Choral arrangements by | Arthur Kay |
+| Lyricist | George Forrest, Robert Wright |
 | Music Orchestrator | Arthur Kay |
 | Musical Director | Louis Adrian, Maurice Levine |
+| Orchestrator | Arthur Kay |
 | choral director | William Ellfeldt |
 | composer | George Forrest |
 | composer (original) | Alexander Borodin |
@@ -1373,8 +1504,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lemuel Ayers |
+| Costume Designer | Lemuel Ayers |
 | Lighting Design | Peggy Clark |
+| Lighting Designer | Peggy Clark |
 | Scenic Design | Lemuel Ayers |
+| Scenic Designer | Lemuel Ayers |
 | costume designer | Lemuel Ayers |
 | lighting designer | Peggy Clark |
 
@@ -1464,5 +1598,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Kismet (musical)](https://en.wikipedia.org/wiki/Kismet_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/kismet-2421): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

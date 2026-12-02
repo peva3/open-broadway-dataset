@@ -394,6 +394,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dottie"
+      performer: "Kimberly Fauré"
+      person_id: "ibdbp-kimberlyfaure"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Duke Mahoney; Cookie McGee; Chief Berry; Senator Max Evergreen"
       performer: "Michael X Martin"
@@ -455,6 +462,72 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Jeannie Muldoon, Eileen Evergreen"
+      performer: "Kimberly Fauré"
+      person_id: "ibdbp-kimberlyfaure"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Andrew Cao"
+      person_id: "4668"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Paloma Garcia Lee"
+      person_id: "86586"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Grasan Kingsberry"
+      person_id: "41843"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Kaitlin Mesh"
+      person_id: "61701"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Shina Ann Morris"
+      person_id: "99866"
+      covers: null
+      start: null
+      end: null
+    - character: "Millicent Winter, Millicent Winter, Duchess Estonia Dulworth"
+      performer: "Donna English"
+      person_id: "24444"
+      covers: null
+      start: null
+      end: null
+    - character: "Senator Max Evergreen"
+      performer: "Richard Poe"
+      person_id: "93046"
+      covers: null
+      start: null
+      end: null
+    - character: "Jimmy Winter"
+      performer: "Clyde Alves"
+      person_id: "19197"
+      covers: null
+      start: null
+      end: null
+    - character: "Duke Mahoney"
+      performer: "Barrett Martin"
+      person_id: "8494"
+      covers: null
+      start: null
+      end: null
+    - character: "Duchess Estonia Dulworth, Eileen Evergreen"
+      performer: "Emily Tyra"
+      person_id: "30798"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -498,8 +571,32 @@ people:
       role: "Orchestrations"
       name: "Bill Elliott"
       person_id: "11116"
+    - department: "music"
+      role: "Composer"
+      name: "George Gershwin"
+      person_id: "38779"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ira Gershwin"
+      person_id: "48353"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Bill Elliott"
+      person_id: "11116"
+    - department: "music"
+      role: "Musical Director"
+      name: "Tom Murray"
+      person_id: "105529"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "David Chase"
+      person_id: "21615"
     - department: "writing"
       role: "bookwriter"
+      name: "Joe DiPietro"
+      person_id: "56292"
+    - department: "writing"
+      role: "Book Writer"
       name: "Joe DiPietro"
       person_id: "56292"
     - department: "direction"
@@ -526,6 +623,10 @@ people:
       role: "Technical Director"
       name: "Neil A Mazzella"
       person_id: "84093"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Neil Mazzella"
+      person_id: "84144"
     - department: "design"
       role: "sound designer"
       name: "Brian Ronan"
@@ -622,6 +723,74 @@ people:
       role: "Assistant Make-Up Designer"
       name: "Jorge Vargas"
       person_id: "59289"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Alexander V Nichols"
+      person_id: "2717"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Shoko Kambara"
+      person_id: "99984"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Amy Clark"
+      person_id: "4349"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Paul Toben"
+      person_id: "88046"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Cody Spencer"
+      person_id: "19254"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Erica Hemminger"
+      person_id: "31299"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Justin Hall"
+      person_id: "61571"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Heather Lockard"
+      person_id: "pbp-heatherlockard"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Amanda Seymour"
+      person_id: "pbp-amandaseymour"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Sarah Jakubasz"
+      person_id: "pbp-sarahjakubasz"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Jessica Weeks"
+      person_id: "pbp-jessicaweeks"
   producers:
     - role: "producer"
       name: "Under the Wire"
@@ -692,6 +861,21 @@ people:
     - role: "Producer"
       name: "The Shubert Organization"
       person_id: "103908"
+    - role: "Producer"
+      name: "Harold Newman"
+      person_id: "43385"
+    - role: "Producer"
+      name: "William Berlind/Ed Burke"
+      person_id: "ibdbp-williamberlindedburke"
+    - role: "Producer"
+      name: "Carole L. Haber/Susan Carusi"
+      person_id: "ibdbp-carolelhabersusancarusi"
+    - role: "Producer"
+      name: "Buddy and Barbara Freitag/Sanford Robertson"
+      person_id: "ibdbp-buddyandbarbarafreitagsanfordrobertson"
+    - role: "Producer"
+      name: "Jim Herbert/Under the Wire"
+      person_id: "ibdbp-jimherbertunderthewire"
   crew:
     - role: "general manager"
       name: "Ltd. 101 Productions"
@@ -747,6 +931,21 @@ people:
     - role: "Assistant Company Manager"
       name: "Jim Brady"
       person_id: "pbp-jimbrady"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Casting"
+      name: "Binder Casting"
+      person_id: "ibdbp-bindercasting"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -855,6 +1054,22 @@ people:
     - instrument: "Woodwinds"
       performer: "Marc Phaneuf"
       person_id: "72038"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Richard Heckman"
+      person_id: "ibdbp-richardheckman"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Brian Pareshi"
+      person_id: "ibdbp-brianpareshi"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Shawn Gough"
+      person_id: "99588"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Joseph Joubert"
+      person_id: "59705"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1823,6 +2038,7 @@ No pre-Broadway engagement recorded.
 | Chief Berry | Stanley Wayne Mathis |
 | Cookie McGee | Michael McGrath |
 | Dottie | Kim Faure |
+| Dottie | Kimberly Fauré |
 | Duchess Estonia Dulworth | Judy Kaye |
 | Duke Mahoney | Chris Sullivan |
 | Edgar | Adam Perry |
@@ -1878,13 +2094,24 @@ Roles are alphabetical; the source does not preserve billing order.
 | Billie Bendix | Stephanie Martignetti | Understudy/Swing |
 | Billie Bendix | Cameron Adams | Understudy/Swing |
 | Cookie McGee; Chief Berry | Jeffrey Schecter | Understudy/Swing |
+| Duchess Estonia Dulworth, Eileen Evergreen | Emily Tyra | Understudy/Swing |
 | Duchess Estonia Dulworth; Millicent Winter | Jennifer Smith | Understudy/Swing |
+| Duke Mahoney | Barrett Martin | Understudy/Swing |
 | Duke Mahoney; Cookie McGee; Chief Berry; Senator Max Evergreen | Michael X Martin | Understudy/Swing |
+| Jeannie Muldoon, Eileen Evergreen | Kimberly Fauré | Understudy/Swing |
 | Jeannie Muldoon; Duchess Estonia Dulworth; Eileen Evergreen | Kristen Beth Williams | Understudy/Swing |
 | Jeannie Muldoon; Eileen Evergreen | Kim Faure | Understudy/Swing |
+| Jimmy Winter | Clyde Alves | Understudy/Swing |
 | Jimmy Winter | Joey Sorge | Understudy/Swing |
+| Millicent Winter, Millicent Winter, Duchess Estonia Dulworth | Donna English | Understudy/Swing |
+| Senator Max Evergreen | Richard Poe | Understudy/Swing |
 | Swing | Jason DePinto | Understudy/Swing |
 | Swing | Kaitlyn Davidson | Understudy/Swing |
+| Understudy/Swing | Grasan Kingsberry | Understudy/Swing |
+| Understudy/Swing | Andrew Cao | Understudy/Swing |
+| Understudy/Swing | Kaitlin Mesh | Understudy/Swing |
+| Understudy/Swing | Paloma Garcia Lee | Understudy/Swing |
+| Understudy/Swing | Shina Ann Morris | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1914,9 +2141,14 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Conductor | Aron Accurso, Joseph Joubert |
 | Associate Conductor | Shawn Gough |
+| Composer | George Gershwin |
 | Conductor | Tom Murray |
+| Lyricist | Ira Gershwin |
 | Music Director | Tom Murray |
+| Musical Director | Tom Murray |
+| Musical Supervisor | David Chase |
 | Orchestrations | Bill Elliott |
+| Orchestrator | Bill Elliott |
 | composer | George Gershwin |
 | lyricist | Ira Gershwin |
 | music supervisor | David Chase |
@@ -1930,30 +2162,45 @@ No guest appearances recorded.
 | Associate Director | Marc Bruni |
 | Choreographer | Kathleen Marshall |
 | Director | Kathleen Marshall |
-| Technical Director | Neil A Mazzella |
+| Technical Director | Neil A Mazzella, Neil Mazzella |
 | director | Kathleen Marshall |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Amanda Seymour, Heather Lockard, Justin Hall |
 | Assistant Costume Designer | Amanda Seymour, Heather Lockard, Justin Hall, Leon Dobkowski |
+| Assistant Lighting Design | Sarah Jakubasz |
 | Assistant Lighting Designer | Sarah Jakubasz |
 | Assistant Make-Up Designer | Jorge Vargas |
+| Assistant Scenic Design | Erica Hemminger |
 | Assistant Scenic Designer | Erica Hemminger |
+| Assistant Sound Design | Jessica Weeks |
 | Assistant Sound Designer | Jessica Weeks |
 | Assistant to the Costume Designer | Valerie Marcus Ramshur |
+| Associate Costume Design | Amy Clark |
 | Associate Costume Designer | Amy Clark |
+| Associate Lighting Design | Paul Toben |
 | Associate Lighting Designer | Paul Toben |
+| Associate Scenic Design | Shoko Kambara |
 | Associate Scenic Designer | Shoko Kambara |
+| Associate Sound Design | Cody Spencer |
 | Associate Sound Designer | Cody Spencer |
 | Costume Design | Martin Pakledinaz |
+| Costume Designer | Martin Pakledinaz |
 | Hair & Wig Design | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Peter Kaczorowski |
+| Lighting Designer | Peter Kaczorowski |
 | Make-Up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
 | Projection Design | Alexander V Nichols |
+| Projection Designer | Alexander V Nichols |
 | Scenic Design | Derek McLane |
+| Scenic Designer | Derek McLane |
 | Sound Design | Brian Ronan |
+| Sound Designer | Brian Ronan |
 | costume designer | Martin Pakledinaz |
 | lighting designer | Peter Kaczorowski |
 | scenic designer | Derek McLane |
@@ -1963,20 +2210,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Barbara &amp; Buddy Freitag, Candy Spelling, Carole L. Haber, Ed Burke, Emanuel Azenberg, Freddy De Mann, Hal Newman, Jim Herbert, Jon B Platt, Raise the Roof 8, Roger Berlind, Ronald Frankel, Roy Furman, Sanford Robertson, Scott Landis, Sonia Friedman Productions, Standing CO Vation, Susan Carusi, Takonkiet Viravan, The Shubert Organization, Under the Wire, William Berlind |
+| Producer | Barbara &amp; Buddy Freitag, Buddy and Barbara Freitag/Sanford Robertson, Candy Spelling, Carole L. Haber, Carole L. Haber/Susan Carusi, Ed Burke, Emanuel Azenberg, Freddy De Mann, Hal Newman, Harold Newman, Jim Herbert, Jim Herbert/Under the Wire, Jon B Platt, Raise the Roof 8, Roger Berlind, Ronald Frankel, Roy Furman, Sanford Robertson, Scott Landis, Sonia Friedman Productions, Standing CO Vation, Susan Carusi, Takonkiet Viravan, The Shubert Organization, Under the Wire, William Berlind, William Berlind/Ed Burke |
 | producer | Under the Wire |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Advertising & Marketing | Serino Coyne |
 | Assistant Company Manager | Jim Brady |
 | Assistant Stage Manager | Scott Rowen |
 | Associate Company Manager | Katrina Elliott, Kevin Beebee, Michelle Tamagawa |
-| Casting | Jack Bowdan, Jay Binder |
+| Casting | Binder Casting, Jack Bowdan, Jay Binder |
 | Company Manager | Katrina Elliott, Thom Clay |
-| General Press Representative | Aperture Public Relations |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
+| Marketing | Serino Coyne |
 | Press Representative | Chris Boneau, Heath Schwartz, Michael Strassheim |
 | Production Stage Manager | Bonnie L Becker |
 | Properties Coordinator | Kathy FabianPropstar |
@@ -1990,14 +2240,15 @@ No guest appearances recorded.
 | Bass | Richard Sarpola |
 | Drums | Eric Poland, John Redsecker |
 | Guitar | James Hershman |
+| Keyboard | Joseph Joubert, Shawn Gough |
 | Keyboard Programmer | Randy Cohen |
 | Percussion | Andrew Blanco |
 | Piano/Accordion | Shawn Gough |
 | Piano/Keyboards | Aron Accurso, Joseph Joubert |
 | Trombone | Clint Sharman, Jack Schatz, Jason Jackson, Larry Farrell |
-| Trumpet | Brian Pareschi, Kenny Lavender, Robert Millikan, Shawn Edmonds |
+| Trumpet | Brian Pareschi, Brian Pareshi, Kenny Lavender, Robert Millikan, Shawn Edmonds |
 | Violin | Kiku Enomoto, Paul Woodiel |
-| Woodwinds | Charles Pillow, Jay Brandford, Marc Phaneuf, Ralph Olsen, Rick Heckman, Todd Groves |
+| Woodwinds | Charles Pillow, Jay Brandford, Marc Phaneuf, Ralph Olsen, Richard Heckman, Rick Heckman, Todd Groves |
 | producer (chairman, the shubert organization) | Philip J Smith |
 | producer (president, the shubert organization) | Robert E Wankel |
 
@@ -2103,6 +2354,7 @@ In the ritzy living room, Jimmy and Billie realize that they are hopelessly in l
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Nice Work If You Can Get It (musical)](https://en.wikipedia.org/wiki/Nice_Work_If_You_Can_Get_It_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/nice-work-if-you-can-get-it-491374): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

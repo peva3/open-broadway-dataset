@@ -131,6 +131,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Superintendant"
+      performer: "Alan Coleridge"
+      person_id: "1787"
+      covers: null
+      start: null
+      end: null
+    - character: "Richard Miller"
+      performer: "Alex Wipf"
+      person_id: "2558"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -172,6 +184,18 @@ people:
       person_id: "5403"
     - department: "design"
       role: "Lighting Design"
+      name: "Marc B Weiss"
+      person_id: "71979"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Marc B Weiss"
       person_id: "71979"
   producers:
@@ -218,6 +242,9 @@ people:
     - role: "Press Representative"
       name: "David Powers"
       person_id: "22154"
+    - role: "Advertising"
+      name: "Jeff Ash"
+      person_id: "54137"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -387,6 +414,8 @@ Roles are alphabetical; the source does not preserve billing order.
 | Paul Friedman | Donegan Smith | Understudy/Swing |
 | Paul Friedman | F Murray Abraham | Understudy/Swing |
 | Paul Friedman | Ron Harper | Understudy/Swing |
+| Richard Miller | Alex Wipf | Understudy/Swing |
+| Superintendant | Alan Coleridge | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -415,8 +444,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Lighting Design | Marc B Weiss |
+| Lighting Designer | Marc B Weiss |
 | Scenic Design | William Ritman |
+| Scenic Designer | William Ritman |
 | costume designer | Ann Roth |
 | lighting designer | Marc B Weiss |
 | scenic designer | William Ritman |
@@ -433,7 +465,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Jeffrey Ash |
+| Advertising | Jeff Ash, Jeffrey Ash |
 | General Manager | Roy A Somlyo |
 | Press Representative | David Powers, James D Proctor, Louise Weiner Ment |
 | Stage Manager | Alan Coleridge |
@@ -497,5 +529,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [6 Rms Riv Vu](https://en.wikipedia.org/wiki/6_Rms_Riv_Vu) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/6-rms-riv-vu-2965): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

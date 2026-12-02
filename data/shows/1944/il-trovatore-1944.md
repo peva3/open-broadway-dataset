@@ -127,6 +127,10 @@ people:
       role: "Conductor"
       name: "Paolo Giaquinto"
       person_id: "86717"
+    - department: "music"
+      role: "Composer"
+      name: "Giuseppe Verdi"
+      person_id: "40699"
     - department: "writing"
       role: "librettist"
       name: "Salvatore Cammarano"
@@ -139,6 +143,10 @@ people:
       role: "Source Material"
       name: "Antonio García Gutiérrez"
       person_id: "pbp-antoniogarciagutierrez"
+    - department: "writing"
+      role: "Libretto by"
+      name: "Salvatore Cammarano"
+      person_id: "98014"
     - department: "direction"
       role: "director"
       name: "G S Eyssell"
@@ -153,6 +161,10 @@ people:
       person_id: "37370"
     - department: "direction"
       role: "Staging"
+      name: "Mario Valle"
+      person_id: "73940"
+    - department: "direction"
+      role: "Director"
       name: "Mario Valle"
       person_id: "73940"
   producers:
@@ -290,6 +302,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Giuseppe Verdi |
 | Conductor | Emerson Buckley, Paolo Giaquinto |
 | composer | Giuseppe Verdi |
 | conductor | Paolo Giaquinto |
@@ -298,7 +311,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Director | G S Eyssell |
+| Director | G S Eyssell, Mario Valle |
 | Staging | Mario Valle |
 | director | G S Eyssell |
 | director (staging) | Mario Valle |
@@ -363,3 +376,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Il trovatore](https://en.wikipedia.org/wiki/Il_trovatore) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/il-trovatore-12709): opening-night credits, orchestra and understudies.

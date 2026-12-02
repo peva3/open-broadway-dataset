@@ -379,6 +379,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Charley Wykeham"
+      performer: "Jack Konzal"
+      person_id: "50392"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -414,12 +420,36 @@ people:
       role: "Vocal Arrangements"
       name: "Herbert Greene"
       person_id: "46612"
+    - department: "music"
+      role: "Composer"
+      name: "Frank Loesser"
+      person_id: "35685"
+    - department: "music"
+      role: "Lyricist"
+      name: "Frank Loesser"
+      person_id: "35685"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Herbert Greene"
+      person_id: "46612"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Ted Royal"
+      person_id: "103270"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
     - department: "writing"
       role: "source material (based on play)"
       name: "Brandon Thomas"
       person_id: "12672"
     - department: "writing"
       role: "bookwriter"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "writing"
+      role: "Book Writer"
       name: "George Abbott"
       person_id: "38274"
     - department: "direction"
@@ -446,6 +476,14 @@ people:
       role: "Choreographer"
       name: "George Balanchine"
       person_id: "38332"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Robert Griffith"
+      person_id: "94178"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Marge Ellis"
+      person_id: "72751"
     - department: "design"
       role: "scenic designer"
       name: "David Ffolkes"
@@ -456,6 +494,14 @@ people:
       person_id: "21728"
     - department: "design"
       role: "Costume Design"
+      name: "David Ffolkes"
+      person_id: "21728"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Ffolkes"
+      person_id: "21728"
+    - department: "design"
+      role: "Costume Designer"
       name: "David Ffolkes"
       person_id: "21728"
   producers:
@@ -471,6 +517,12 @@ people:
     - role: "Producer"
       name: "Feuer Martin &amp; Rickard"
       person_id: "pbp-feuermartinamprickard"
+    - role: "Producer"
+      name: "Feuer, Martin & Rickard"
+      person_id: "ibdbp-feuermartinrickard"
+    - role: "Assistant to the Producer"
+      name: "Ira Bernstein"
+      person_id: "48351"
   crew:
     - role: "production stage manager"
       name: "Dan Sattler"
@@ -505,6 +557,15 @@ people:
     - role: "Press Representative"
       name: "Harvey B Sabinson"
       person_id: "44551"
+    - role: "Production Stage Manager"
+      name: "Dan Sattler"
+      person_id: "20740"
+    - role: "Press Representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
+    - role: "Press Representative"
+      name: "Harvey Sabinson"
+      person_id: "ibdbp-harveysabinson"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -661,6 +722,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Amy Spettigue | Irene Weston | Understudy/Swing |
 | Brassett | Paul Wolff | Understudy/Swing |
+| Charley Wykeham | Jack Konzal | Understudy/Swing |
 | Charley Wykeham | Jack Warren Konzal | Understudy/Swing |
 | Donna Lucia D'Alvadorez | Ann Richards | Understudy/Swing |
 | Jack Chesney | Ralph Lowe | Understudy/Swing |
@@ -681,9 +743,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Frank Loesser |
+| Lyricist | Frank Loesser |
 | Music Orchestrator | Hans Spialek, Ted Royal |
 | Musical Director | Edward Scott |
+| Orchestrator | Hans Spialek, Ted Royal |
 | Vocal Arrangements | Herbert Greene |
+| Vocal arrangements by | Herbert Greene |
 | lyricist | Frank Loesser |
 | musical director | Edward Scott |
 | orchestrator | Hans Spialek |
@@ -693,6 +759,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Robert Griffith |
+| Assistant. to the Choreographer | Marge Ellis |
 | Choreographer | George Balanchine |
 | Director | George Abbott |
 | assistant to the choreographer | Marge Ellis |
@@ -705,14 +773,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | David Ffolkes |
+| Costume Designer | David Ffolkes |
 | Scenic Design | David Ffolkes |
+| Scenic Designer | David Ffolkes |
 | scenic designer | David Ffolkes |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Feuer Martin &amp; Rickard |
+| Assistant to the Producer | Ira Bernstein |
+| Producer | Feuer Martin &amp; Rickard, Feuer, Martin & Rickard |
 | assistant to the producer | Ira Bernstein |
 | producer | Ernest H Martin |
 | producer (in association with) | Gwen Rickard |
@@ -723,8 +794,8 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Stage Manager | John Martin |
 | General Manager | Otto Hartman |
-| Press Representative | Harvey B Sabinson, Karl N Bernstein |
-| Production Stage Manager | Dan W Sattler |
+| Press Representative | Harvey B Sabinson, Harvey Sabinson, Karl Bernstein, Karl N Bernstein |
+| Production Stage Manager | Dan Sattler, Dan W Sattler |
 | Stage Manager | Howard Lenters |
 | assistant stage manager | John Martin |
 | general manager | Otto Hartman |
@@ -794,4 +865,5 @@ In a garden, Charley is returning from having …
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Where's Charley?](https://en.wikipedia.org/wiki/Where%27s_Charley%3F) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/wheres-charley-1910): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

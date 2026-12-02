@@ -527,7 +527,25 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Vera Simpson"
+      performer: "Jean Casto"
+      person_id: "53473"
+      covers: null
+      start: null
+      end: null
+    - character: "Joey Evans"
+      performer: "David Jones"
+      person_id: "21893"
+      covers: null
+      start: null
+      end: null
+    - character: "Linda English"
+      performer: "Jeanne Trybom"
+      person_id: "54046"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -547,6 +565,22 @@ people:
       role: "Music Orchestration"
       name: "Hans Spialek"
       person_id: "43127"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lorenz Hart"
+      person_id: "68556"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "writing"
+      role: "Book Writer"
+      name: "John O'Hara"
+      person_id: "58254"
     - department: "direction"
       role: "choreographer"
       name: "\"i\" Robert Alton"
@@ -559,6 +593,10 @@ people:
       role: "Choreographer"
       name: "Robert Alton"
       person_id: "93688"
+    - department: "direction"
+      role: "Director"
+      name: "George Abbott"
+      person_id: "38274"
     - department: "design"
       role: "costume designer"
       name: "John Koenig"
@@ -575,6 +613,18 @@ people:
       role: "Costume Design"
       name: "John Koenig"
       person_id: "90520"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John Koenig"
+      person_id: "90520"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer"
       name: "George Abbott"
@@ -650,11 +700,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -782,7 +830,11 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Joey Evans | David Jones | Understudy/Swing |
+| Linda English | Jeanne Trybom | Understudy/Swing |
+| Vera Simpson | Jean Casto | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -801,8 +853,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Richard Rodgers |
 | Conductor | Harry S Levant |
+| Lyricist | Lorenz Hart |
 | Music Orchestration | Hans Spialek |
+| Orchestrator | Hans Spialek |
 | conductor | Harry S Levant |
 | orchestrator | Hans Spialek |
 
@@ -811,6 +866,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Robert Alton |
+| Director | George Abbott |
 | Staging | George Abbott |
 | choreographer | "i" Robert Alton |
 
@@ -819,8 +875,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John Koenig |
+| Costume Designer | John Koenig |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | John Koenig |
 
 ## Producing and Management
@@ -878,17 +937,17 @@ The chorus girls and singers from the old club have relocated to "Chez Joey", wh
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Pal Joey (musical)](https://en.wikipedia.org/wiki/Pal_Joey_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/pal-joey-ethel-barrymore-theatre-vault-0000004420): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/pal-joey-1046): opening-night credits, orchestra and understudies.

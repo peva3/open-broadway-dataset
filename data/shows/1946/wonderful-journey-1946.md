@@ -206,6 +206,14 @@ people:
       role: "Costume Design"
       name: "Bianca Stroock"
       person_id: "10996"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bianca Stroock"
+      person_id: "10996"
   producers:
     - role: "producer (in association with)"
       name: "Richard Skinner"
@@ -353,7 +361,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Bianca Stroock |
+| Costume Designer | Bianca Stroock |
 | Scenic Design | Raymond Sovey |
+| Scenic Designer | Raymond Sovey |
 | costume designer | Bianca Stroock |
 | scenic designer | Raymond Sovey |
 
@@ -412,3 +422,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/wonderful-journey-1497): opening-night credits, orchestra and understudies.

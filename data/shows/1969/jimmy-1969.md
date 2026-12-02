@@ -563,6 +563,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Charley Hand"
+      performer: "Joseph McGrath"
+      person_id: "59837"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -586,12 +592,36 @@ people:
       role: "Vocal arrangements"
       name: "Milton Rosenstock"
       person_id: "80129"
+    - department: "music"
+      role: "Composer"
+      name: "Bill Jacob"
+      person_id: "pbp-billjacob"
+    - department: "music"
+      role: "Composer"
+      name: "Patti Jacob"
+      person_id: "87350"
+    - department: "music"
+      role: "Lyricist"
+      name: "Bill Jacob"
+      person_id: "pbp-billjacob"
+    - department: "music"
+      role: "Lyricist"
+      name: "Patti Jacob"
+      person_id: "87350"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Milton Rosenstock"
+      person_id: "80129"
     - department: "writing"
       role: "source material (based on book)"
       name: "Gene Fowler"
       person_id: "37937"
     - department: "writing"
       role: "bookwriter"
+      name: "Melville Shavelson"
+      person_id: "78158"
+    - department: "writing"
+      role: "Book Writer"
       name: "Melville Shavelson"
       person_id: "78158"
     - department: "direction"
@@ -614,6 +644,10 @@ people:
       role: "Assistant Choreographer"
       name: "William Guske"
       person_id: "110720"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Bill Guske"
+      person_id: "ibdbp-billguske"
     - department: "design"
       role: "assistant to the designer"
       name: "David Guthrie"
@@ -644,6 +678,34 @@ people:
       person_id: "16225"
     - department: "design"
       role: "Projection Design"
+      name: "James Hamilton"
+      person_id: "51615"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "W Robert LaVine"
+      person_id: "108582"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Assistant to the Designer"
+      name: "Jack Brown"
+      person_id: "50103"
+    - department: "design"
+      role: "Assistant to the Designer"
+      name: "David Guthrie"
+      person_id: "21804"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Charles E Hoefler"
+      person_id: "16225"
+    - department: "design"
+      role: "Projection Designer"
       name: "James Hamilton"
       person_id: "51615"
   producers:
@@ -696,6 +758,9 @@ people:
     - role: "Press Representative"
       name: "Marvin Kohn"
       person_id: "75471"
+    - role: "Production Stage Manager"
+      name: "William Ross"
+      person_id: "111418"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -885,6 +950,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Allie Walker; Mrs. Compton | Barbara Andres | Understudy/Swing |
 | Betty Compton | Roberta Vatske | Understudy/Swing |
 | Charley Hand | Joe McGrath | Understudy/Swing |
+| Charley Hand | Joseph McGrath | Understudy/Swing |
 | Jim Hines | Evan Thompson | Understudy/Swing |
 | Jimmy Walker | Danny Meehan | Understudy/Swing |
 | Texas Guinan | Claire Theiss | Understudy/Swing |
@@ -901,8 +967,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Bill Jacob, Patti Jacob |
+| Lyricist | Bill Jacob, Patti Jacob |
 | Musical Director | Milton Rosenstock |
 | Vocal arrangements | Milton Rosenstock |
+| Vocal arrangements by | Milton Rosenstock |
 | composer/lyricist | Patti Jacob |
 | lyricist | Patti Jacob |
 | musical director | Milton Rosenstock |
@@ -911,7 +980,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Choreographer | William Guske |
+| Assistant Choreographer | Bill Guske, William Guske |
 | Choreographer | Peter Gennaro |
 | Director | Joseph Anthony |
 | choreographer | Peter Gennaro |
@@ -921,10 +990,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Designer | David Guthrie, Jack Brown |
 | Costume Design | W Robert LaVine |
+| Costume Designer | W Robert LaVine |
 | Lighting Design | Peggy Clark |
+| Lighting Designer | Peggy Clark |
 | Projection Design | Charles E Hoefler, James Hamilton |
+| Projection Designer | Charles E Hoefler, James Hamilton |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | assistant to the designer | David Guthrie |
 | costume designer | W Robert LaVine |
 | lighting designer | Peggy Clark |
@@ -946,7 +1020,7 @@ No guest appearances recorded.
 | Company Manager | G Warren McClane |
 | General Manager | Al Goldin |
 | Press Representative | Marvin Kohn |
-| Production Stage Manager | Bill Ross |
+| Production Stage Manager | Bill Ross, William Ross |
 | Stage Manager | Michael Sinclair |
 | assistant stage manager | Ellen Wittman |
 | company manager | G Warren McClane |
@@ -1011,4 +1085,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Jimmy (musical)](https://en.wikipedia.org/wiki/Jimmy_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/jimmy-3300): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

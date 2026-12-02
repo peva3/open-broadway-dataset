@@ -212,6 +212,10 @@ people:
       role: "Scenic Design"
       name: "Howard Bay"
       person_id: "47356"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Howard Bay"
+      person_id: "47356"
   producers:
     - role: "producer"
       name: "Oscar Serlin"
@@ -366,6 +370,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 | scenic designer | Howard Bay |
 
 ## Producing and Management
@@ -422,3 +427,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Moon Is Down](https://en.wikipedia.org/wiki/The_Moon_Is_Down) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-moon-is-down-1185): opening-night credits, orchestra and understudies.

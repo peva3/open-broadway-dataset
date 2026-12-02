@@ -532,6 +532,14 @@ people:
       role: "Musical Director"
       name: "Harry Sukman"
       person_id: "44433"
+    - department: "music"
+      role: "Composer"
+      name: "Victor Young"
+      person_id: "107268"
+    - department: "music"
+      role: "Lyricist"
+      name: "Edward Heyman"
+      person_id: "27969"
     - department: "writing"
       role: "sketches"
       name: "Ole Olsen"
@@ -540,6 +548,18 @@ people:
       role: "Sketches"
       name: "Olsen &amp; Johnson"
       person_id: "pbp-olsenampjohnson"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Ole Olsen"
+      person_id: "85708"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Chic Johnson"
+      person_id: "17590"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Olsen  Johnson"
+      person_id: "86048"
     - department: "direction"
       role: "choreographer"
       name: "Ernest Matray"
@@ -560,6 +580,10 @@ people:
       role: "Choreographer"
       name: "Maria Matray"
       person_id: "pbp-mariamatray"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Ernest Matray"
+      person_id: "31543"
     - department: "design"
       role: "scenic designer"
       name: "Albert R Johnson"
@@ -584,6 +608,18 @@ people:
       role: "Denise Darcel's gowns designer"
       name: "Ernest Schrapps"
       person_id: "31577"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jack Mosser"
+      person_id: "50518"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jack of Hollywood"
+      person_id: "pbp-jackofhollywood"
   producers:
     - role: "producer"
       name: "Ole Olsen"
@@ -625,6 +661,9 @@ people:
     - role: "General Press Representative"
       name: "Samuel J Friedman"
       person_id: "98353"
+    - role: "Press Assistant"
+      name: "Ted Isaac"
+      person_id: "ibdbp-tedisaac"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -834,6 +873,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Victor Young |
+| Lyricist | Edward Heyman |
 | Musical Director | Harry Sukman |
 | musical director | Harry Sukman |
 
@@ -841,7 +882,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Choreographer | Ernst Matray, Maria Matray |
+| Choreographer | Ernest Matray, Ernst Matray, Maria Matray |
 | Director | Chic Johnson, Ole Olsen |
 | choreographer | Ernest Matray |
 
@@ -850,8 +891,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jack Mosser, Jack of Hollywood |
+| Costume Designer | Jack Mosser, Jack of Hollywood |
 | Denise Darcel's gowns designer | Ernest Schrapps |
 | Scenic Design | Albert R Johnson |
+| Scenic Designer | Albert R Johnson |
 | costume designer | Jack Mosser |
 | scenic designer | Albert R Johnson |
 
@@ -869,6 +912,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | Howard Joslin, Walter Russell |
 | Company Manager | John J Garrity |
 | General Press Representative | Samuel J Friedman |
+| Press Assistant | Ted Isaac |
 | Stage Manager | Dennis Murray |
 | assistant stage manager | Walter Russell |
 | company manager | John J Garrity |
@@ -934,4 +978,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/pardon-our-french-1812): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

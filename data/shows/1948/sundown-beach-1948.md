@@ -246,6 +246,10 @@ people:
       role: "Staging"
       name: "Elia Kazan"
       person_id: "29305"
+    - department: "direction"
+      role: "Director"
+      name: "Elia Kazan"
+      person_id: "29305"
     - department: "design"
       role: "lighting designer"
       name: "Jean Rosenthal"
@@ -256,6 +260,14 @@ people:
       person_id: "9169"
     - department: "design"
       role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Jean Rosenthal"
       person_id: "53730"
   producers:
@@ -430,6 +442,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Elia Kazan |
 | Staging | Elia Kazan |
 | director (staging) | Elia Kazan |
 
@@ -438,7 +451,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Jean Rosenthal |
+| Lighting Designer | Jean Rosenthal |
 | Scenic Design | Ben Edwards |
+| Scenic Designer | Ben Edwards |
 | lighting designer | Jean Rosenthal |
 
 ## Producing and Management
@@ -499,4 +514,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sundown Beach](https://en.wikipedia.org/wiki/Sundown_Beach) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/sundown-beach-2014): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -99,8 +99,16 @@ people:
       role: "Staging"
       name: "Stewart Chaney"
       person_id: "101745"
+    - department: "direction"
+      role: "Director"
+      name: "Stewart Chaney"
+      person_id: "101745"
     - department: "design"
       role: "Scenic Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Stewart Chaney"
       person_id: "101745"
   producers:
@@ -239,6 +247,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Stewart Chaney |
 | Staging | Stewart Chaney |
 | director (staging) | Stewart Chaney |
 
@@ -247,6 +256,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Stewart Chaney |
+| Scenic Designer | Stewart Chaney |
 
 ## Producing and Management
 
@@ -307,3 +317,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Wuthering Heights (1939 film)](https://en.wikipedia.org/wiki/Wuthering_Heights_%281939_film%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/wuthering-heights-12449): opening-night credits, orchestra and understudies.

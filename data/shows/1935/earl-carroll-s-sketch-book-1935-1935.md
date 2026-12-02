@@ -865,10 +865,62 @@ people:
       role: "Musical Director"
       name: "Ray Kavanaugh"
       person_id: "91551"
+    - department: "music"
+      role: "Composer"
+      name: "Charles Tobias"
+      person_id: "17055"
+    - department: "music"
+      role: "Composer"
+      name: "Murray Mencher"
+      person_id: "pbp-murraymencher"
+    - department: "music"
+      role: "Composer"
+      name: "Charles Newman"
+      person_id: "pbp-charlesnewman"
+    - department: "music"
+      role: "Composer"
+      name: "Norman Zeno"
+      person_id: "85531"
+    - department: "music"
+      role: "Composer"
+      name: "Will Irwin"
+      person_id: "109984"
+    - department: "music"
+      role: "Lyricist"
+      name: "Charles Tobias"
+      person_id: "17055"
+    - department: "music"
+      role: "Lyricist"
+      name: "Murray Mencher"
+      person_id: "pbp-murraymencher"
+    - department: "music"
+      role: "Lyricist"
+      name: "Charles Newman"
+      person_id: "pbp-charlesnewman"
+    - department: "music"
+      role: "Lyricist"
+      name: "Norman Zeno"
+      person_id: "85531"
+    - department: "music"
+      role: "Lyricist"
+      name: "Will Irwin"
+      person_id: "109984"
     - department: "writing"
       role: "bookwriter"
       name: "Charles Sherman"
       person_id: "16977"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Eugene Conrad"
+      person_id: "32331"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Charles Sherman"
+      person_id: "16977"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Royal Foster"
+      person_id: "pbp-royalfoster"
     - department: "direction"
       role: "choreographer"
       name: "Boots McKenna"
@@ -925,6 +977,30 @@ people:
       role: "Costume Design"
       name: "Wynn"
       person_id: "pbp-wynn"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Clark Robinson"
+      person_id: "18727"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John Booth Jr."
+      person_id: "56931"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Billi Livingston"
+      person_id: "11334"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Wynn"
+      person_id: "pbp-wynn"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bob Stevenson"
+      person_id: "12159"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Giles Borbridge"
+      person_id: "pbp-gilesborbridge"
   producers:
     - role: "Producer"
       name: "Earl Carroll"
@@ -1182,6 +1258,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Charles Newman, Charles Tobias, Murray Mencher, Norman Zeno, Will Irwin |
+| Lyricist | Charles Newman, Charles Tobias, Murray Mencher, Norman Zeno, Will Irwin |
 | Musical Director | Ray Kavanaugh |
 | composer | Norman Zeno |
 | musical director | Ray Kavanaugh |
@@ -1202,7 +1280,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Billi Livingston, Bob Stevenson, Giles Borbridge, John Booth Jr., Wynn |
+| Costume Designer | Billi Livingston, Bob Stevenson, Giles Borbridge, John Booth Jr., Wynn |
 | Scenic Design | Clark Robinson |
+| Scenic Designer | Clark Robinson |
 | costume designer | Bob Stevenson |
 | scenic designer | Clark Robinson |
 
@@ -1274,3 +1354,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Earl Carroll's Sketch Book](https://en.wikipedia.org/wiki/Earl_Carroll%27s_Sketch_Book) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/earl-carrolls-sketch-book-1935-11966): opening-night credits, orchestra and understudies.

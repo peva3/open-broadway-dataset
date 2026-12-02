@@ -345,12 +345,24 @@ people:
       role: "Staging"
       name: "Burk Symon"
       person_id: "13491"
+    - department: "direction"
+      role: "Director"
+      name: "Burk Symon"
+      person_id: "13491"
+    - department: "direction"
+      role: "Director"
+      name: "Chester Erskin"
+      person_id: "17538"
     - department: "design"
       role: "scenic designer"
       name: "Lee Simonson"
       person_id: "65733"
     - department: "design"
       role: "Scenic Design"
+      name: "Lee Simonson"
+      person_id: "65733"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Lee Simonson"
       person_id: "65733"
   producers:
@@ -517,6 +529,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Burk Symon, Chester Erskin |
 | Staging | Burk Symon, Chester Erskin |
 | director (staging) | Burk Symon |
 
@@ -525,6 +538,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Lee Simonson |
+| Scenic Designer | Lee Simonson |
 | scenic designer | Lee Simonson |
 
 ## Producing and Management
@@ -581,3 +595,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Red Planet Mars](https://en.wikipedia.org/wiki/Red_Planet_Mars) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/red-planet-11543): opening-night credits, orchestra and understudies.

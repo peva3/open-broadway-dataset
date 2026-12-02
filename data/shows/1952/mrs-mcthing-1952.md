@@ -232,6 +232,10 @@ people:
       role: "Technical Director"
       name: "Paul Morrison"
       person_id: "87854"
+    - department: "direction"
+      role: "Assistant Managing Director of ANTA Playhouse Play Series"
+      name: "Lewis Allen"
+      person_id: "66985"
     - department: "design"
       role: "lighting designer"
       name: "Lester Polakov"
@@ -252,6 +256,18 @@ people:
       role: "Costume Design"
       name: "Lucinda Ballard"
       person_id: "69975"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lester Polakov"
+      person_id: "66863"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Lester Polakov"
+      person_id: "66863"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -259,6 +275,9 @@ people:
     - role: "Producer"
       name: "The American National Theatre and Academy"
       person_id: "pbp-theamericannationaltheatreandacademy"
+    - role: "Producer"
+      name: "ANTA (Robert Whitehead, Managing Director)"
+      person_id: "ibdbp-antarobertwhiteheadmanagingdirector"
   crew:
     - role: "press representative"
       name: "Barry Hyams"
@@ -302,6 +321,21 @@ people:
     - role: "Stage Manager"
       name: "Al Saxe"
       person_id: "1671"
+    - role: "Company Manager"
+      name: "Harold Kusell"
+      person_id: "43339"
+    - role: "Company Manager"
+      name: "Walter Fried"
+      person_id: "109066"
+    - role: "General Manager of ANTA Playhouse Play Series"
+      name: "Walter Fried"
+      person_id: "109066"
+    - role: "General Manager for the Martin Beck Theatre"
+      name: "Louis A Lotito"
+      person_id: "68977"
+    - role: "Stage Manager"
+      name: "Frederick de Wilde"
+      person_id: "37104"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -466,6 +500,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Managing Director of ANTA Playhouse Play Series | Lewis Allen |
 | Director | Joseph Buloff |
 | Technical Director | Paul Morrison |
 | director | Joseph Buloff |
@@ -476,8 +511,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lucinda Ballard |
+| Costume Designer | Lucinda Ballard |
 | Lighting Design | Lester Polakov |
+| Lighting Designer | Lester Polakov |
 | Scenic Design | Lester Polakov |
+| Scenic Designer | Lester Polakov |
 | costume designer | Lucinda Ballard |
 | lighting designer | Lester Polakov |
 
@@ -485,7 +523,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | The American National Theatre and Academy |
+| Producer | ANTA (Robert Whitehead, Managing Director), The American National Theatre and Academy |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -495,10 +533,12 @@ No music credits recorded.
 | Advertising | Alice Venezky |
 | Assistant Stage Manager | Al Saxe, Robert Sagalyn |
 | Associate Press Representative | Martin Shwartz |
-| Company Manager | Howard Kussell |
+| Company Manager | Harold Kusell, Howard Kussell, Walter Fried |
 | General Manager | Oscar E Olesen |
+| General Manager for the Martin Beck Theatre | Louis A Lotito |
+| General Manager of ANTA Playhouse Play Series | Walter Fried |
 | Press Representative | Barry Hyams |
-| Stage Manager | Al Saxe, Frederic de Wilde |
+| Stage Manager | Al Saxe, Frederic de Wilde, Frederick de Wilde |
 | associate press representative | Martin Shwartz |
 | company manager | Howard Kussell |
 | general manager | Oscar E Olesen |
@@ -552,4 +592,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/mrs-mcthing-2178): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

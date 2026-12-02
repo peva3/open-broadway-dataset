@@ -88,6 +88,9 @@ people:
     - role: "Press Representative on tour"
       name: "Alan Edelson"
       person_id: "pbp-alanedelson"
+    - role: "Press Representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -221,7 +224,7 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | General Manager | Irving Squires |
-| Press Representative | Harvey B Sabinson, Karl N Bernstein |
+| Press Representative | Harvey B Sabinson, Karl Bernstein, Karl N Bernstein |
 | Press Representative on tour | Alan Edelson |
 | Stage Manager | Lester Hamilton |
 | general manager | Irving Squires |
@@ -269,3 +272,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Comedy in Music](https://en.wikipedia.org/wiki/Comedy_in_Music) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/comedy-in-music-2373): opening-night credits, orchestra and understudies.

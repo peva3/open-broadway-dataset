@@ -284,6 +284,14 @@ people:
       role: "Costume Design"
       name: "Rose Bogdanoff"
       person_id: "96060"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Davison"
+      person_id: "93965"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Rose Bogdanoff"
+      person_id: "96060"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -458,7 +466,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Rose Bogdanoff |
+| Costume Designer | Rose Bogdanoff |
 | Scenic Design | Robert Davison |
+| Scenic Designer | Robert Davison |
 | costume designer | Rose Bogdanoff |
 | scenic designer | Robert Davison |
 
@@ -519,3 +529,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Great Campaign](https://en.wikipedia.org/wiki/The_Great_Campaign) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-great-campaign-1539): opening-night credits, orchestra and understudies.

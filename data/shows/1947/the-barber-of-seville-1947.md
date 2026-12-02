@@ -113,12 +113,20 @@ people:
       role: "Musical Director"
       name: "Anton Coppola"
       person_id: "6315"
+    - department: "music"
+      role: "Composer"
+      name: "Gioacchino Rossini"
+      person_id: "40649"
     - department: "writing"
       role: "librettist"
       name: "Cesare Sterbini"
       person_id: "15755"
     - department: "writing"
       role: "Libretto"
+      name: "Cesare Sterbini"
+      person_id: "15755"
+    - department: "writing"
+      role: "Libretto by"
       name: "Cesare Sterbini"
       person_id: "15755"
     - department: "direction"
@@ -268,6 +276,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Gioacchino Rossini |
 | Musical Director | Anton Coppola, Victor Trucco |
 | composer | Gioacchino Rossini |
 | musical director | Victor Trucco |
@@ -342,3 +351,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-barber-of-seville-13390): opening-night credits, orchestra and understudies.

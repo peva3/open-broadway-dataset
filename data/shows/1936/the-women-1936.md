@@ -333,7 +333,7 @@ people:
       note: null
     - character: "First Hairdresser"
       performer: "Mary Stuart"
-      person_id: "pbp-marystuart"
+      person_id: "ibdbp-marystuart"
       billing: null
       start: null
       end: null
@@ -364,6 +364,10 @@ people:
       role: "Writer"
       name: "Clare Boothe Luce"
       person_id: "18555"
+    - department: "writing"
+      role: "Writer"
+      name: "Clare Boothe"
+      person_id: "ibdbp-clareboothe"
     - department: "direction"
       role: "director (staging)"
       name: "Robert B Sinclair"
@@ -372,12 +376,20 @@ people:
       role: "Staging"
       name: "Robert B Sinclair"
       person_id: "93721"
+    - department: "direction"
+      role: "Director"
+      name: "Robert B Sinclair"
+      person_id: "93721"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
     - department: "design"
       role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Jo Mielziner"
       person_id: "55771"
   producers:
@@ -418,6 +430,12 @@ people:
     - role: "Company Manager"
       name: "Albert A Cohen"
       person_id: "1990"
+    - role: "General Manager"
+      name: "Ben A Boyar"
+      person_id: "9125"
+    - role: "Press Representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -571,6 +589,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert B Sinclair |
 | Staging | Robert B Sinclair |
 | director (staging) | Robert B Sinclair |
 
@@ -579,6 +598,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
@@ -594,7 +614,8 @@ No music credits recorded.
 | --- | --- |
 | Assistant Stage Manager | Barbara Adams, Bernard Hart |
 | Company Manager | Albert A Cohen |
-| General Manager | Ben A Boyer |
+| General Manager | Ben A Boyar, Ben A Boyer |
+| Press Representative | Nat Dorfman |
 | Stage Manager | Karl Nielsen |
 | assistant stage manager | Bernard Hart |
 | company manager | Albert A Cohen |
@@ -646,3 +667,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-women-9750): opening-night credits, orchestra and understudies.

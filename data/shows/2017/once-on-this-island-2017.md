@@ -1423,7 +1423,7 @@ awards:
     result: "nominated"
     recipient: "AnnMarie Milazzo"
     recipient_type: "person"
-    person_id: "5475"
+    person_id: "5349"
     productions:
       - "Once On This Island"
     production_ids:
@@ -1573,7 +1573,7 @@ awards:
     result: "nominated"
     recipient: "AnnMarie Milazzo"
     recipient_type: "person"
-    person_id: "5475"
+    person_id: "5349"
     productions:
       - "Once On This Island"
     production_ids:

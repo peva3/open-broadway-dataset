@@ -197,6 +197,26 @@ people:
       role: "Music Orchestrations"
       name: "Hans Spialek"
       person_id: "43127"
+    - department: "music"
+      role: "Composer"
+      name: "Emmerich Kalman"
+      person_id: "30940"
+    - department: "music"
+      role: "Lyricist"
+      name: "George Marion Jr."
+      person_id: "39092"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "writing"
+      role: "Book Writer"
+      name: "George Marion Jr."
+      person_id: "39092"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Karl Farkas"
+      person_id: "61889"
     - department: "direction"
       role: "choreographer"
       name: "Albertina Rasch"
@@ -227,6 +247,14 @@ people:
       person_id: "47356"
     - department: "design"
       role: "Costume Design"
+      name: "Mary Grant"
+      person_id: "75818"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Designer"
       name: "Mary Grant"
       person_id: "75818"
   producers:
@@ -365,8 +393,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Emmerich Kalman |
+| Lyricist | George Marion Jr. |
 | Music Orchestrations | Hans Spialek |
 | Musical Director | Ray Kavanaugh |
+| Orchestrator | Hans Spialek |
 | composer (additional) | Albertina Rasch |
 | musical director | Ray Kavanaugh |
 
@@ -384,7 +415,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Mary Grant |
+| Costume Designer | Mary Grant |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 | costume designer | Mary Grant |
 | scenic designer | Howard Bay |
 
@@ -444,3 +477,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/marinka-1717): opening-night credits, orchestra and understudies.

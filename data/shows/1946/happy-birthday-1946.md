@@ -213,6 +213,10 @@ people:
       role: "Incidental Music"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
     - department: "writing"
       role: "playwright"
       name: "Anita Loos"
@@ -261,6 +265,22 @@ people:
       role: "Assistant designer to Mr. Mielziner"
       name: "John Harvey"
       person_id: "57667"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Harold Burris Meyer"
+      person_id: "43226"
   producers:
     - role: "producer"
       name: "Richard Rodgers"
@@ -516,6 +536,7 @@ No guest appearances recorded.
 | --- | --- |
 | Conductor | Maurice Lefton |
 | Incidental Music | Robert Russell Bennett |
+| Incidental music by | Robert Russell Bennett |
 | composer | Richard Rodgers |
 | composer (incidental music) | Robert Russell Bennett |
 | conductor | Maurice Lefton |
@@ -534,9 +555,13 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant designer to Mr. Mielziner | John Harvey |
 | Costume Design | Lucinda Ballard |
+| Costume Designer | Lucinda Ballard |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | Sound Design | Harold Burris Meyer |
+| Sound Designer | Harold Burris Meyer |
 | costume designer | Lucinda Ballard |
 | lighting designer | Jo Mielziner |
 | sound designer | Harold Burris Meyer |
@@ -638,5 +663,6 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Happy Birthday (play)](https://en.wikipedia.org/wiki/Happy_Birthday_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/happy-birthday-1474): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

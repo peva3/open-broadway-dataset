@@ -30,9 +30,65 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Unnamed role"
+    - character: "Joel"
       performer: "Sam Banham"
       person_id: "98031"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Quigley"
+      performer: "Jay Davis"
+      person_id: "ibdbp-jaydavis"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Martin"
+      performer: "Ruth Grubbs"
+      person_id: "ibdbp-ruthgrubbs"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Rutherford"
+      performer: "Hal Hershey"
+      person_id: "ibdbp-halhershey"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Quigley"
+      performer: "Grace Kleine"
+      person_id: "ibdbp-gracekleine"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dairy"
+      performer: "Reith Manning"
+      person_id: "ibdbp-reithmanning"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Larchmont"
+      performer: "Paul Rapport"
+      person_id: "ibdbp-paulrapport"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Rutherford"
+      performer: "Nolia Trammel"
+      person_id: "ibdbp-noliatrammel"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Genevieve"
+      performer: "Rosilyn Weiss"
+      person_id: "ibdbp-rosilynweiss"
       billing: null
       start: null
       end: null
@@ -160,7 +216,15 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Unnamed role | Sam Banham |
+| Dairy | Reith Manning |
+| Genevieve | Rosilyn Weiss |
+| Joel | Sam Banham |
+| Mr. Larchmont | Paul Rapport |
+| Mr. Quigley | Jay Davis |
+| Mr. Rutherford | Hal Hershey |
+| Mrs. Martin | Ruth Grubbs |
+| Mrs. Quigley | Grace Kleine |
+| Mrs. Rutherford | Nolia Trammel |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -242,3 +306,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/sweet-genevieve-1686): opening-night credits, orchestra and understudies.

@@ -94,6 +94,10 @@ people:
       role: "Writer"
       name: "Benjamin M. Kaye"
       person_id: "pbp-benjaminmkaye"
+    - department: "writing"
+      role: "Writer"
+      name: "Oskar Rempel"
+      person_id: "ibdbp-oskarrempel"
     - department: "direction"
       role: "director (staging)"
       name: "Philip Truex"
@@ -102,6 +106,10 @@ people:
       role: "Staging"
       name: "Philip Truex"
       person_id: "89864"
+    - department: "direction"
+      role: "Director"
+      name: "Ernest Truex"
+      person_id: "31597"
     - department: "design"
       role: "scenic designer"
       name: "Nicholas Yellenti"
@@ -110,6 +118,14 @@ people:
       role: "Scenic Design"
       name: "Nicholas Yellenti"
       person_id: "84631"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Nicholas Yellenti"
+      person_id: "84631"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "A H Feder"
+      person_id: "202"
   producers:
     - role: "producer"
       name: "Frank McCoy"
@@ -120,7 +136,16 @@ people:
     - role: "Producer"
       name: "Frank McCoy"
       person_id: "35745"
-  crew: []
+  crew:
+    - role: "Company Manager"
+      name: "Harry B Nelmes"
+      person_id: "43736"
+    - role: "Stage Manager"
+      name: "Teddy Thomas"
+      person_id: "ibdbp-teddythomas"
+    - role: "Press Representative"
+      name: "Marjorie Margulis"
+      person_id: "ibdbp-marjoriemargulis"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -164,7 +189,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -237,6 +261,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Ernest Truex |
 | Staging | Philip Truex |
 | director (staging) | Philip Truex |
 
@@ -244,7 +269,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Designer | A H Feder |
 | Scenic Design | Nicholas Yellenti |
+| Scenic Designer | Nicholas Yellenti |
 | scenic designer | Nicholas Yellenti |
 
 ## Producing and Management
@@ -256,7 +283,11 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | Harry B Nelmes |
+| Press Representative | Marjorie Margulis |
+| Stage Manager | Teddy Thomas |
 
 ## Orchestra
 
@@ -287,7 +318,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -299,3 +329,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-curtain-rises-11771): opening-night credits, orchestra and understudies.

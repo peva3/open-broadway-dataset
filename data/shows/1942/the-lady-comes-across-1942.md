@@ -395,12 +395,28 @@ people:
       role: "lyricist"
       name: "John La Touche"
       person_id: "57937"
+    - department: "music"
+      role: "Composer"
+      name: "Vernon Duke"
+      person_id: "106998"
+    - department: "music"
+      role: "Lyricist"
+      name: "John Latouche"
+      person_id: "57953"
     - department: "writing"
       role: "bookwriter"
       name: "Fred Thompson"
       person_id: "36666"
     - department: "writing"
       role: "Writer"
+      name: "Dawn Powell"
+      person_id: "22491"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Fred Thompson"
+      person_id: "36666"
+    - department: "writing"
+      role: "Book Writer"
       name: "Dawn Powell"
       person_id: "22491"
     - department: "direction"
@@ -419,6 +435,10 @@ people:
       role: "Choreographer"
       name: "George Balanchine"
       person_id: "38332"
+    - department: "direction"
+      role: "Director"
+      name: "Romney Brent"
+      person_id: "95589"
     - department: "design"
       role: "costume designer"
       name: "Stewart Chaney"
@@ -429,6 +449,14 @@ people:
       person_id: "101745"
     - department: "design"
       role: "Costume Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Costume Designer"
       name: "Stewart Chaney"
       person_id: "101745"
   producers:
@@ -603,6 +631,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Vernon Duke |
+| Lyricist | John Latouche |
 | lyricist | John La Touche |
 
 ## Direction and Choreography
@@ -610,6 +640,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | George Balanchine |
+| Director | Romney Brent |
 | Staging | Romney Brent |
 | choreographer | George Balanchine |
 | director (staging) | Romney Brent |
@@ -619,7 +650,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Stewart Chaney |
+| Costume Designer | Stewart Chaney |
 | Scenic Design | Stewart Chaney |
+| Scenic Designer | Stewart Chaney |
 | costume designer | Stewart Chaney |
 
 ## Producing and Management
@@ -682,3 +715,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-lady-comes-across-1157): opening-night credits, orchestra and understudies.

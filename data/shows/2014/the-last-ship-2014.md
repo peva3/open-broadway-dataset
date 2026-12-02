@@ -449,6 +449,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Jackie White"
+      performer: "Jimmy Nail"
+      person_id: "55685"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -468,8 +474,32 @@ people:
       role: "Orchestrations and Arrangements"
       name: "Rob Mathes"
       person_id: "93610"
+    - department: "music"
+      role: "Composer"
+      name: "Sting"
+      person_id: "101775"
+    - department: "music"
+      role: "Lyricist"
+      name: "Sting"
+      person_id: "101775"
+    - department: "music"
+      role: "Musical Director"
+      name: "Rob Mathes"
+      person_id: "93610"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Rob Mathes"
+      person_id: "93610"
     - department: "writing"
       role: "co-bookwriter"
+      name: "Brian Yorkey"
+      person_id: "12971"
+    - department: "writing"
+      role: "Book Writer"
+      name: "John Logan"
+      person_id: "57995"
+    - department: "writing"
+      role: "Book Writer"
       name: "Brian Yorkey"
       person_id: "12971"
     - department: "direction"
@@ -556,6 +586,62 @@ people:
       role: "Assistant Lighting Designer"
       name: "Kaitlyn Breen"
       person_id: "pbp-kaitlynbreen"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Zinn"
+      person_id: "22451"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David Zinn"
+      person_id: "22451"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Christopher Akerlind"
+      person_id: "18002"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Luc Verschueren"
+      person_id: "69730"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Luc Verschueren"
+      person_id: "69730"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Brett Banakis"
+      person_id: "ibdbp-brettbanakis"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Sarah Laux"
+      person_id: "98756"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Vivien Leone"
+      person_id: "108228"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Stephen Dobay"
+      person_id: "pbp-stephendobay"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Timothy McMath"
+      person_id: "ibdbp-timothymcmath"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Meredith Ries"
+      person_id: "ibdbp-meredithries"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Robert Sweetnam"
+      person_id: "pbp-robertsweetnam"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Kaitlyn Breen"
+      person_id: "pbp-kaitlynbreen"
   producers:
     - role: "producer"
       name: "Jeffrey Seller"
@@ -627,6 +713,24 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "General Manager"
+      name: "Baseline Theatrical"
+      person_id: "8650"
+    - role: "General Manager"
+      name: "Andy Jones"
+      person_id: "pbp-andyjones"
+    - role: "Casting"
+      name: "Craig Burns CSA"
+      person_id: "19956"
+    - role: "UK Casting"
+      name: "Pippa Ailion, CDG"
+      person_id: "ibdbp-pippaailioncdg"
+    - role: "Press Representative"
+      name: "Sam+Rudy+Media+Relations"
+      person_id: "98185"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "Piano"
       performer: "Rob Mathes"
@@ -1067,6 +1171,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Gideon Fletcher | Colby Foytik | Understudy/Swing |
 | Gideon Fletcher; Arthur Millburn | Jeremy Woodard | Understudy/Swing |
 | Jackie White | Jamie Jackson | Understudy/Swing |
+| Jackie White | Jimmy Nail | Understudy/Swing |
 | Jackie White; Father O'Brien | Rich Hebert | Understudy/Swing |
 | Joe Fletcher | David Michael Garry | Understudy/Swing |
 | Meg Dawson; Jessie Flynn | Dawn Cantwell | Understudy/Swing |
@@ -1092,7 +1197,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Music Director | Dan Lipton |
+| Composer | Sting |
+| Lyricist | Sting |
+| Musical Director | Rob Mathes |
 | Orchestrations and Arrangements | Rob Mathes |
+| Orchestrator | Rob Mathes |
 | composer | Sting |
 | orchestrator | Rob Mathes |
 
@@ -1112,17 +1221,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Kaitlyn Breen |
 | Assistant Lighting Designer | Kaitlyn Breen |
+| Assistant Scenic Design | Meredith Ries, Robert Sweetnam, Stephen Dobay, Timothy McMath |
 | Assistant Scenic Designer | Meredith B. Ries, Robert Sweetnam, Stephen Dobay, Tim McMath |
+| Associate Costume Design | Sarah Laux |
 | Associate Costume Designer | Sarah Laux |
+| Associate Lighting Design | Vivien Leone |
 | Associate Lighting Designer | Vivien Leone |
 | Associate Projections Designer | David Bengali |
+| Associate Scenic Design | Brett Banakis |
 | Associate Scenic Designer | Brett J Banakis |
 | Associate Sound Designer | Cody Spencer |
+| Costume Designer | David Zinn |
+| Hair and Wig Designer | Luc Verschueren |
 | Hair, Wigs and Makeup | Luc Verschueren |
 | Lighting Design | Christopher Akerlind |
+| Lighting Designer | Christopher Akerlind |
+| Make-up Designer | Luc Verschueren |
+| Scenic Designer | David Zinn |
 | Scenic and Costume Design | David Zinn |
 | Sound Design | Brian Ronan |
+| Sound Designer | Brian Ronan |
 
 ## Producing and Management
 
@@ -1135,17 +1255,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Kaitlin Fine |
 | Assistant Stage Manager | Eric Tysinger |
-| Casting | Craig Burns, Telsey + Company |
+| Casting | Craig Burns, Craig Burns CSA, Telsey + Company |
 | Company Manager | Nick Lugo |
+| General Manager | Andy Jones, Baseline Theatrical |
 | General Press Representative | Sam+Rudy+Media+Relations |
-| Press Representative | Sam Rudy, Shane Marshall Brown |
+| Press Representative | Sam Rudy, Sam+Rudy+Media+Relations, Shane Marshall Brown |
 | Production Stage Manager | J Philip Bassett |
 | Props Supervisor | Buist Bickley |
 | Stage Manager | Amber White |
-| UK Casting | Pippa Ailion |
+| UK Casting | Pippa Ailion, Pippa Ailion, CDG |
 | general manager | Baseline Theatricals |
 
 ## Orchestra
@@ -1248,6 +1369,7 @@ The Last Ship was initially inspired by Sting's 1991 album The Soul Cages and St
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Last Ship (musical)](https://en.wikipedia.org/wiki/The_Last_Ship_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-last-ship-neil-simon-theatre-vault-0000014056): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-last-ship-496367): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

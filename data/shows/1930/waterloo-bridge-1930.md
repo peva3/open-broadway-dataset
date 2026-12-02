@@ -150,12 +150,20 @@ people:
       role: "Writer"
       name: "Robert E Sherwood"
       person_id: "94033"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert Emmet Sherwood"
+      person_id: "ibdbp-robertemmetsherwood"
     - department: "direction"
       role: "director (staging)"
       name: "Winchell Smith"
       person_id: "111918"
     - department: "direction"
       role: "Staging"
+      name: "Winchell Smith"
+      person_id: "111918"
+    - department: "direction"
+      role: "Director"
       name: "Winchell Smith"
       person_id: "111918"
   producers:
@@ -297,6 +305,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Winchell Smith |
 | Staging | Winchell Smith |
 | director (staging) | Winchell Smith |
 
@@ -357,3 +366,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Waterloo Bridge (play)](https://en.wikipedia.org/wiki/Waterloo_Bridge_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/waterloo-bridge-11024): opening-night credits, orchestra and understudies.

@@ -99,8 +99,16 @@ people:
       role: "Staging"
       name: "David Bines"
       person_id: "21548"
+    - department: "direction"
+      role: "Director"
+      name: "David Bines"
+      person_id: "21548"
     - department: "design"
       role: "Lighting Design"
+      name: "David Bines"
+      person_id: "21548"
+    - department: "design"
+      role: "Lighting Designer"
       name: "David Bines"
       person_id: "21548"
   producers: []
@@ -223,6 +231,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | David Bines |
 | Staging | David Bines |
 | director (staging) | David Bines |
 
@@ -231,6 +240,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | David Bines |
+| Lighting Designer | David Bines |
 
 ## Producing and Management
 
@@ -285,3 +295,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/danny-kaye-13129): opening-night credits, orchestra and understudies.

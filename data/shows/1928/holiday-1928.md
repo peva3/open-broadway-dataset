@@ -164,6 +164,14 @@ people:
       role: "Costume Design"
       name: "Margaret Pemberton"
       person_id: "72608"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Margaret Pemberton"
+      person_id: "72608"
   producers:
     - role: "Producer"
       name: "Arthur Hopkins"
@@ -306,7 +314,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Margaret Pemberton |
+| Costume Designer | Margaret Pemberton |
 | Scenic Design | Robert Edmond Jones |
+| Scenic Designer | Robert Edmond Jones |
 | costume designer | Margaret Pemberton |
 | scenic designer | Robert Edmond Jones |
 
@@ -365,3 +375,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Holiday (play)](https://en.wikipedia.org/wiki/Holiday_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/holiday-plymouth-theatre-vault-0000009689): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/holiday-10787): opening-night credits, orchestra and understudies.

@@ -92,6 +92,10 @@ people:
       role: "Staging"
       name: "Bretaigne Windust"
       person_id: "12773"
+    - department: "direction"
+      role: "Director"
+      name: "Bretaigne Windust"
+      person_id: "12773"
     - department: "design"
       role: "lighting designer"
       name: "George Jenkins"
@@ -110,6 +114,18 @@ people:
       person_id: "38939"
     - department: "design"
       role: "Costume Design"
+      name: "Virginia Volland"
+      person_id: "108058"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Costume Designer"
       name: "Virginia Volland"
       person_id: "108058"
   producers:
@@ -132,6 +148,9 @@ people:
     - role: "Stage Manager"
       name: "Daniel Broun"
       person_id: "20871"
+    - role: "Stage Manager"
+      name: "Daniel S Broun"
+      person_id: "21054"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -245,6 +264,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Bretaigne Windust |
 | Staging | Bretaigne Windust |
 | director (staging) | Bretaigne Windust |
 
@@ -253,8 +273,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Virginia Volland |
+| Costume Designer | Virginia Volland |
 | Lighting Design | George Jenkins |
+| Lighting Designer | George Jenkins |
 | Scenic Design | George Jenkins |
+| Scenic Designer | George Jenkins |
 | costume designer | Virginia Volland |
 | lighting designer | George Jenkins |
 
@@ -270,7 +293,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Stage Manager | Daniel Broun |
+| Stage Manager | Daniel Broun, Daniel S Broun |
 | stage manager | Daniel S Broun |
 
 ## Orchestra
@@ -315,3 +338,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/gently-does-it-2380): opening-night credits, orchestra and understudies.

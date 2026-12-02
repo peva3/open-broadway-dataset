@@ -152,6 +152,10 @@ people:
       role: "Incidental Music"
       name: "Paul Martin"
       person_id: "87816"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Paul Martin"
+      person_id: "87816"
     - department: "writing"
       role: "playwright"
       name: "Henry Denker"
@@ -192,6 +196,18 @@ people:
       role: "Lighting Design"
       name: "Leo B Meyer"
       person_id: "66033"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jack Edwards"
+      person_id: "50220"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Leo B Meyer"
+      person_id: "66033"
   producers:
     - role: "producer"
       name: "Michael Myerberg"
@@ -218,6 +234,9 @@ people:
     - role: "Press Representative"
       name: "Bill Doll &amp; Company, Inc."
       person_id: "pbp-billdollampcompanyinc"
+    - role: "Press Representative"
+      name: "Bill Doll & Company, Inc."
+      person_id: "ibdbp-billdollcompanyinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -346,6 +365,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Paul Martin |
+| Incidental music by | Paul Martin |
 | composer (incidental music) | Paul Martin |
 
 ## Direction and Choreography
@@ -360,8 +380,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jack Edwards |
+| Costume Designer | Jack Edwards |
 | Lighting Design | Leo B Meyer |
+| Lighting Designer | Leo B Meyer |
 | Scenic Design | Albert R Johnson |
+| Scenic Designer | Albert R Johnson |
 | costume designer | Jack Edwards |
 | lighting designer | Leo B Meyer |
 | scenic designer | Albert R Johnson |
@@ -378,7 +401,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Bill Doll &amp; Company, Inc. |
+| Press Representative | Bill Doll & Company, Inc., Bill Doll &amp; Company, Inc. |
 | Production Stage Manager | Herman Magidson |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Herman Magidson |
@@ -422,3 +445,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [What Did We Do Wrong?](https://en.wikipedia.org/wiki/What_Did_We_Do_Wrong%3F) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/what-did-we-do-wrong-2962): opening-night credits, orchestra and understudies.

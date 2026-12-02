@@ -155,6 +155,10 @@ people:
       role: "Staging"
       name: "William Castle"
       person_id: "110372"
+    - department: "direction"
+      role: "Director"
+      name: "William Castle"
+      person_id: "110372"
     - department: "design"
       role: "scenic designer"
       name: "Edward Gilbert"
@@ -171,6 +175,14 @@ people:
       role: "Costume Design"
       name: "Lou Eisele"
       person_id: "68881"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Edward Gilbert"
+      person_id: "27913"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lou Eisele"
+      person_id: "68881"
   producers:
     - role: "producer"
       name: "Philip A Waxman"
@@ -181,7 +193,16 @@ people:
     - role: "Producer"
       name: "Joseph Kipness"
       person_id: "59728"
-  crew: []
+  crew:
+    - role: "General Manager"
+      name: "Jack Small"
+      person_id: "50659"
+    - role: "Stage Manager"
+      name: "Leon Charles"
+      person_id: "66183"
+    - role: "Press Representative"
+      name: "Leo Freedman"
+      person_id: "66072"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -225,7 +246,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -305,6 +325,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | William Castle |
 | Staging | William Castle |
 | director (staging) | William Castle |
 
@@ -313,7 +334,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lou Eisele |
+| Costume Designer | Lou Eisele |
 | Scenic Design | Edward Gilbert |
+| Scenic Designer | Edward Gilbert |
 | costume designer | Lou Eisele |
 | scenic designer | Edward Gilbert |
 
@@ -326,7 +349,11 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| General Manager | Jack Small |
+| Press Representative | Leo Freedman |
+| Stage Manager | Leon Charles |
 
 ## Orchestra
 
@@ -357,7 +384,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -369,3 +395,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/star-spangled-family-1693): opening-night credits, orchestra and understudies.

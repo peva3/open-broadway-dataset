@@ -113,6 +113,10 @@ people:
       role: "Musical Director"
       name: "Isidore Godfrey"
       person_id: "pbp-isidoregodfrey"
+    - department: "music"
+      role: "Composer"
+      name: "Sir Arthur Sullivan"
+      person_id: "pbp-sirarthursullivan"
     - department: "writing"
       role: "librettist"
       name: "W S Gilbert"
@@ -133,6 +137,10 @@ people:
       role: "Staging"
       name: "Eleanor Evans"
       person_id: "29032"
+    - department: "direction"
+      role: "Director"
+      name: "Eleanor Evans"
+      person_id: "29032"
     - department: "design"
       role: "costume designer"
       name: "Charles Ricketts"
@@ -143,6 +151,14 @@ people:
       person_id: "16900"
     - department: "design"
       role: "Costume Design"
+      name: "Charles Ricketts"
+      person_id: "16900"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Charles Ricketts"
+      person_id: "16900"
+    - department: "design"
+      role: "Costume Designer"
       name: "Charles Ricketts"
       person_id: "16900"
   producers:
@@ -275,6 +291,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Sir Arthur Sullivan |
 | Musical Director | Isidore Godfrey |
 | musical director | Isadore Godfrey |
 
@@ -282,6 +299,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Eleanor Evans |
 | Staging | Eleanor Evans |
 | director (staging) | Eleanor Evans |
 
@@ -290,7 +308,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Charles Ricketts |
+| Costume Designer | Charles Ricketts |
 | Scenic Design | Charles Ricketts |
+| Scenic Designer | Charles Ricketts |
 | costume designer | Charles Ricketts |
 
 ## Producing and Management
@@ -356,3 +376,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Mikado](https://en.wikipedia.org/wiki/The_Mikado) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-mikado-st-james-theatre-vault-0000004217): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-mikado-1909): opening-night credits, orchestra and understudies.

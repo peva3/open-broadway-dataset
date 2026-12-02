@@ -80,6 +80,10 @@ people:
       role: "Writer"
       name: "Edward Knoblock"
       person_id: "28045"
+    - department: "writing"
+      role: "Writer"
+      name: "Edward Knoblauch"
+      person_id: "ibdbp-edwardknoblauch"
     - department: "direction"
       role: "director (staging)"
       name: "Clifford Brook"
@@ -88,6 +92,10 @@ people:
       role: "Staging"
       name: "Clifford Brooke"
       person_id: "19059"
+    - department: "direction"
+      role: "Director"
+      name: "Clifford Brook"
+      person_id: "19058"
   producers:
     - role: "producer"
       name: "A H Woods"
@@ -213,6 +221,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Clifford Brook |
 | Staging | Clifford Brooke |
 | director (staging) | Clifford Brook |
 
@@ -272,3 +281,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-mulberry-bush-10473): opening-night credits, orchestra and understudies.

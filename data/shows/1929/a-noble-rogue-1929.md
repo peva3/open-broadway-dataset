@@ -364,8 +364,20 @@ people:
       role: "Musical Director"
       name: "Jack Press"
       person_id: "50572"
+    - department: "music"
+      role: "Composer"
+      name: "Kenyon Scott"
+      person_id: "63540"
+    - department: "music"
+      role: "Lyricist"
+      name: "Kenyon Scott"
+      person_id: "63540"
     - department: "writing"
       role: "bookwriter"
+      name: "Kenyon Scott"
+      person_id: "63540"
+    - department: "writing"
+      role: "Book Writer"
       name: "Kenyon Scott"
       person_id: "63540"
     - department: "direction"
@@ -384,12 +396,20 @@ people:
       role: "Musical Staging"
       name: "Adrian S Perrin"
       person_id: "1174"
+    - department: "direction"
+      role: "Director"
+      name: "Paul Gilmore"
+      person_id: "87641"
     - department: "design"
       role: "scenic designer"
       name: "Joseph A Physioc"
       person_id: "59369"
     - department: "design"
       role: "Scenic Design"
+      name: "Joseph A Physioc"
+      person_id: "59369"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Joseph A Physioc"
       person_id: "59369"
   producers:
@@ -547,6 +567,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Kenyon Scott |
+| Lyricist | Kenyon Scott |
 | Musical Director | Jack Press |
 | musical director | Jack Press |
 
@@ -554,6 +576,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Paul Gilmore |
 | Musical Staging | Adrian S Perrin, JR O'Neil |
 | Staging | Paul Gilmore |
 | director (staging) | Paul Gilmore |
@@ -563,6 +586,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Joseph A Physioc |
+| Scenic Designer | Joseph A Physioc |
 | scenic designer | Joseph A Physioc |
 
 ## Producing and Management
@@ -622,3 +646,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-noble-rogue-10920): opening-night credits, orchestra and understudies.

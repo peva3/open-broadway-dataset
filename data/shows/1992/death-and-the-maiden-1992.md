@@ -158,6 +158,22 @@ people:
       role: "Assistant Scenic Design"
       name: "Larry Gruber"
       person_id: "64710"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tom Sorce"
+      person_id: "105622"
   producers:
     - role: "producer (in association with)"
       name: "Bonnie Timmermann"
@@ -229,6 +245,9 @@ people:
     - role: "Advertising"
       name: "LeDonne, Wilner &amp; Weiner, Inc."
       person_id: "pbp-ledonnewilnerampweinerinc"
+    - role: "Advertising"
+      name: "LeDonne, Wilner, & Weiner, Inc."
+      person_id: "ibdbp-ledonnewilnerweinerinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -532,9 +551,13 @@ No music credits recorded.
 | Assistant Scenic Design | Larry Gruber |
 | Associate Lighting Design | Peggy Eisenhauer |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Lighting Design | Jules Fisher |
+| Lighting Designer | Jules Fisher |
 | Scenic Design | Tony Walton |
+| Scenic Designer | Tony Walton |
 | Sound Design | Tom Sorce |
+| Sound Designer | Tom Sorce |
 | assistant scenic designer | Larry Gruber |
 | associate lighting designer | Peggy Eisenhauer |
 | costume designer | Ann Roth |
@@ -556,7 +579,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
 | Company Manager | Ron Gubin |
 | General Manager | Leonard Soloway |
 | Press Representative | Bill Evans, Susan L Schulman |
@@ -630,6 +653,7 @@ The play then skips forward in time, and the audience sees Paulina and Gerardo a
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Death and the Maiden (play)](https://en.wikipedia.org/wiki/Death_and_the_Maiden_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/death-and-the-maiden-4665): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

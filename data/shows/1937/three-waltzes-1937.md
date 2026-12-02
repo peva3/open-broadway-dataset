@@ -563,6 +563,14 @@ people:
       role: "bookwriter"
       name: "Rowland Leigh"
       person_id: "96455"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Clare Kummer"
+      person_id: "18577"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Rowland Leigh"
+      person_id: "96455"
     - department: "direction"
       role: "Staging and Direction"
       name: "Hassard Short"
@@ -583,6 +591,14 @@ people:
       role: "Costume Design"
       name: "Connie DePinna"
       person_id: "19443"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Connie DePinna"
+      person_id: "19443"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -590,6 +606,9 @@ people:
     - role: "Producer"
       name: "Messrs Shubert"
       person_id: "78339"
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
   crew:
     - role: "assistant stage manager"
       name: "Fred Small"
@@ -812,7 +831,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Connie DePinna |
+| Costume Designer | Connie DePinna |
 | Scenic Design | Watson Barratt |
+| Scenic Designer | Watson Barratt |
 | costume designer | Connie De Pinna |
 | scenic designer | Watson Barratt |
 
@@ -820,7 +841,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Messrs Shubert |
+| Producer | Messrs Shubert, Messrs. Shubert (Lee and J. J.) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -885,3 +906,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Three Waltzes](https://en.wikipedia.org/wiki/Three_Waltzes) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/three-waltzes-12334): opening-night credits, orchestra and understudies.

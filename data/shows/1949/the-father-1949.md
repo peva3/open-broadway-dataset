@@ -137,6 +137,18 @@ people:
       role: "Costume Design"
       name: "Eleanore Goldsmith"
       person_id: "29222"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Eleanore Goldsmith"
+      person_id: "29222"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
   producers:
     - role: "producer (in association with)"
       name: "Harry Brandt"
@@ -150,6 +162,9 @@ people:
     - role: "Producer"
       name: "Richard W Krakauer"
       person_id: "93230"
+    - role: "Producer"
+      name: "Richard W. Krakeur"
+      person_id: "ibdbp-richardwkrakeur"
   crew:
     - role: "assistant stage manager"
       name: "Charles Snyder"
@@ -181,6 +196,9 @@ people:
     - role: "Press Representative"
       name: "Harvey B Sabinson"
       person_id: "44551"
+    - role: "General Press Representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -362,8 +380,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Eleanore Goldsmith |
+| Costume Designer | Eleanore Goldsmith |
 | Lighting Design | Donald Oenslager |
+| Lighting Designer | Donald Oenslager |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | costume designer | Eleanore Goldsmith |
 | scenic designer | Donald Oenslager |
 
@@ -371,7 +392,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Richard W Krakauer, Robert L Joseph |
+| Producer | Richard W Krakauer, Richard W. Krakeur, Robert L Joseph |
 | producer | Richard W Krakauer |
 | producer (in association with) | Harry Brandt |
 
@@ -381,7 +402,7 @@ No music credits recorded.
 | --- | --- |
 | Assistant Stage Manager | Charles Snyder |
 | General Manager | Paul Vroom |
-| General Press Representative | Karl N Bernstein |
+| General Press Representative | Karl Bernstein, Karl N Bernstein |
 | Press Representative | Harvey B Sabinson |
 | Stage Manager | Elmer Brown |
 | assistant stage manager | Charles Snyder |
@@ -452,5 +473,6 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/the-father-cort-theatre-vault-0000013506): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-father-1815): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

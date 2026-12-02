@@ -309,12 +309,20 @@ people:
       role: "Staging"
       name: "Lee Strasberg"
       person_id: "65741"
+    - department: "direction"
+      role: "Director"
+      name: "Lee Strasberg"
+      person_id: "65741"
     - department: "design"
       role: "scenic designer"
       name: "Harry Horner"
       person_id: "44060"
     - department: "design"
       role: "Scenic Design"
+      name: "Harry Horner"
+      person_id: "99427"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Harry Horner"
       person_id: "99427"
   producers:
@@ -473,6 +481,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Lee Strasberg |
 | Staging | Lee Strasberg |
 | director (staging) | Lee Strasberg |
 
@@ -481,6 +490,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Harry Horner |
+| Scenic Designer | Harry Horner |
 | scenic designer | Harry Horner |
 
 ## Producing and Management
@@ -539,3 +549,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/all-the-living-7944): opening-night credits, orchestra and understudies.

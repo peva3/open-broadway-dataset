@@ -115,10 +115,18 @@ people:
       role: "composer"
       name: "Maurice Blackburn"
       person_id: "77103"
+    - department: "music"
+      role: "Composer"
+      name: "Maurice Blackburn"
+      person_id: "77103"
     - department: "writing"
       role: "Writer"
       name: "Gratien Gélinas"
       person_id: "pbp-gratiengelinas"
+    - department: "writing"
+      role: "Writer"
+      name: "Fridolin"
+      person_id: "37156"
     - department: "direction"
       role: "director"
       name: "Fridolin"
@@ -127,6 +135,10 @@ people:
       role: "Director"
       name: "Gratien Gélinas"
       person_id: "pbp-gratiengelinas"
+    - department: "direction"
+      role: "Director"
+      name: "Fridolin"
+      person_id: "37156"
     - department: "design"
       role: "scenic designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -137,6 +149,14 @@ people:
       person_id: "pbp-jeanfournierdebelleval"
     - department: "design"
       role: "Costume Design"
+      name: "Jean Fournier De Belleval"
+      person_id: "pbp-jeanfournierdebelleval"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jean Fournier De Belleval"
+      person_id: "pbp-jeanfournierdebelleval"
+    - department: "design"
+      role: "Costume Designer"
       name: "Jean Fournier De Belleval"
       person_id: "pbp-jeanfournierdebelleval"
   producers:
@@ -268,13 +288,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Maurice Blackburn |
 | composer | Maurice Blackburn |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
-| Director | Gratien Gélinas |
+| Director | Fridolin, Gratien Gélinas |
 | director | Fridolin |
 
 ## Design
@@ -282,7 +303,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jean Fournier De Belleval |
+| Costume Designer | Jean Fournier De Belleval |
 | Scenic Design | Jean Fournier De Belleval |
+| Scenic Designer | Jean Fournier De Belleval |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
@@ -341,3 +364,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/ti-coq-1915): opening-night credits, orchestra and understudies.

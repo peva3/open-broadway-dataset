@@ -93,6 +93,10 @@ people:
       role: "Scenic Design"
       name: "Frederick H Little"
       person_id: "36930"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Frederick H Little"
+      person_id: "36930"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -225,6 +229,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Frederick H Little |
+| Scenic Designer | Frederick H Little |
 | scenic designer | Frederick H Little |
 
 ## Producing and Management
@@ -282,3 +287,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-sisters-tragedy-9832): opening-night credits, orchestra and understudies.

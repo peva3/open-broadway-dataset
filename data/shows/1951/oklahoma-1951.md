@@ -381,7 +381,82 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Dancing Ensemble"
+      performer: "Edmund Casper"
+      person_id: "ibdbp-edmundcasper"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Eileen Coffman"
+      person_id: "ibdbp-eileencoffman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Joe Ribeau"
+      person_id: "56484"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Dream Laurey"
+      performer: "Josephine Andrews"
+      person_id: "60131"
+      covers: null
+      start: null
+      end: null
+    - character: "Will Parker"
+      performer: "Philip Cook"
+      person_id: "89692"
+      covers: null
+      start: null
+      end: null
+    - character: "Cord Elam, Jud Fry"
+      performer: "Dale Johnson"
+      person_id: "ibdbp-dalejohnson"
+      covers: null
+      start: null
+      end: null
+    - character: "Ado Annie Carnes"
+      performer: "Dolores Kempner"
+      person_id: "23813"
+      covers: null
+      start: null
+      end: null
+    - character: "Ali Hakim, Andrew Carnes"
+      performer: "Owen Martin"
+      person_id: "86422"
+      covers: null
+      start: null
+      end: null
+    - character: "Aunt Eller"
+      performer: "Nancy Milton"
+      person_id: "83545"
+      covers: null
+      start: null
+      end: null
+    - character: "Aggie, Dream Child"
+      performer: "Jeanne Parsons"
+      person_id: "54017"
+      covers: null
+      start: null
+      end: null
+    - character: "Gertie Cummings"
+      performer: "Judy Rawlings"
+      person_id: "60811"
+      covers: null
+      start: null
+      end: null
+    - character: "Dream Jud"
+      performer: "Donald Swenson"
+      person_id: "24384"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -401,10 +476,26 @@ people:
       role: "Music orchestrator"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "music"
+      role: "Lyricist"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Russell Bennett"
+      person_id: "96925"
     - department: "writing"
       role: "source material (based on play)"
       name: "Lynn Riggs"
       person_id: "70467"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
     - department: "direction"
       role: "choreographer"
       name: "Agnes De Mille"
@@ -439,6 +530,14 @@ people:
       person_id: "65915"
     - department: "design"
       role: "Costume Design"
+      name: "Miles White"
+      person_id: "79944"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - department: "design"
+      role: "Costume Designer"
       name: "Miles White"
       person_id: "79944"
   producers:
@@ -495,11 +594,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -579,6 +676,8 @@ No pre-Broadway engagement recorded.
 | Dancer | Nancy Milton |
 | Dancer | Patricia Brooks |
 | Dancer | Peyton Townes |
+| Dancing Ensemble | Joe Ribeau |
+| Dancing Ensemble | Edmund Casper |
 | Dream Child | Audree Wilson |
 | Dream Child | Muriel Ives |
 | Dream Curley | Roy Milton |
@@ -602,6 +701,7 @@ No pre-Broadway engagement recorded.
 | Singer | Jeannine Cowles |
 | Singer | John Addis |
 | Singer | Sara Jane Wilson |
+| Singing Ensemble | Eileen Coffman |
 | Slim | John Addis |
 | Will Parker | Walter Donahue |
 
@@ -609,7 +709,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ado Annie Carnes | Dolores Kempner | Understudy/Swing |
+| Aggie, Dream Child | Jeanne Parsons | Understudy/Swing |
+| Ali Hakim, Andrew Carnes | Owen Martin | Understudy/Swing |
+| Aunt Eller | Nancy Milton | Understudy/Swing |
+| Cord Elam, Jud Fry | Dale Johnson | Understudy/Swing |
+| Dream Jud | Donald Swenson | Understudy/Swing |
+| Dream Laurey | Josephine Andrews | Understudy/Swing |
+| Gertie Cummings | Judy Rawlings | Understudy/Swing |
+| Will Parker | Philip Cook | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -623,7 +733,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Richard Rodgers |
+| Lyricist | Oscar Hammerstein II |
 | Music orchestrator | Robert Russell Bennett |
+| Orchestrator | Russell Bennett |
 | composer | Richard Rodgers |
 | lyricist | Oscar Hammerstein II |
 | orchestrator | Russell Bennett |
@@ -643,7 +756,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Miles White |
+| Costume Designer | Miles White |
 | Scenic Design | Lemuel Ayers |
+| Scenic Designer | Lemuel Ayers |
 | costume designer | Miles White |
 | scenic designer | Lemuel Ayers |
 
@@ -711,17 +826,15 @@ At the social, during a square dance ("The Farmer and the Cowman"), the rivalry 
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Oklahoma!](https://en.wikipedia.org/wiki/Oklahoma%21) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/oklahoma-broadway-theatre-vault-0000012334): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/oklahoma-1948): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

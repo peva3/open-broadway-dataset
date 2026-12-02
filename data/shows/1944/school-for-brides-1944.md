@@ -185,6 +185,14 @@ people:
       role: "Costume Design"
       name: "Jack of Hollywood"
       person_id: "pbp-jackofhollywood"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ernest Glover"
+      person_id: "31497"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jack of Hollywood"
+      person_id: "pbp-jackofhollywood"
   producers:
     - role: "producer"
       name: "Howard Lang"
@@ -192,7 +200,19 @@ people:
     - role: "Producer"
       name: "Howard Lang"
       person_id: "47461"
-  crew: []
+  crew:
+    - role: "General Manager"
+      name: "Harold Kusell"
+      person_id: "43339"
+    - role: "Company Manager"
+      name: "Joseph Roth"
+      person_id: "pbp-josephroth"
+    - role: "Stage Manager"
+      name: "Ralph Simone"
+      person_id: "91179"
+    - role: "Press Representative"
+      name: "Zac Freedman"
+      person_id: "112456"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -236,7 +256,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -326,7 +345,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jack of Hollywood |
+| Costume Designer | Jack of Hollywood |
 | Scenic Design | Ernest Glover |
+| Scenic Designer | Ernest Glover |
 | scenic designer | Ernest Glover |
 
 ## Producing and Management
@@ -338,7 +359,12 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | Joseph Roth |
+| General Manager | Harold Kusell |
+| Press Representative | Zac Freedman |
+| Stage Manager | Ralph Simone |
 
 ## Orchestra
 
@@ -369,7 +395,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -381,3 +406,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/school-for-brides-1317): opening-night credits, orchestra and understudies.

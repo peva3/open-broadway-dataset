@@ -504,6 +504,30 @@ people:
       role: "Orchestrations"
       name: "Don Walker"
       person_id: "24133"
+    - department: "music"
+      role: "Composer"
+      name: "Hugh Martin"
+      person_id: "47705"
+    - department: "music"
+      role: "Lyricist"
+      name: "Hugh Martin"
+      person_id: "47705"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Hugh Martin"
+      person_id: "47705"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Jerome Lawrence"
+      person_id: "54819"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Robert E Lee"
+      person_id: "94027"
     - department: "direction"
       role: "choreographer"
       name: "Jerome Robbins"
@@ -528,6 +552,10 @@ people:
       role: "Choreographer"
       name: "George Abbott"
       person_id: "38274"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "June Graham"
+      person_id: "61429"
     - department: "design"
       role: "costume designer"
       name: "John Pratt"
@@ -542,6 +570,14 @@ people:
       person_id: "85993"
     - department: "design"
       role: "Costume Design"
+      name: "John Pratt"
+      person_id: "58360"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
       name: "John Pratt"
       person_id: "58360"
   producers:
@@ -582,6 +618,12 @@ people:
     - role: "Press Representative"
       name: "Frank Goodman"
       person_id: "35496"
+    - role: "Production Stage Manager"
+      name: "Robert Griffith"
+      person_id: "94178"
+    - role: "Stage Manager"
+      name: "Dan Sattler"
+      person_id: "20740"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -800,9 +842,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Hugh Martin |
+| Lyricist | Hugh Martin |
 | Musical Director | Pembroke Davenport |
 | Orchestrations | Don Walker |
+| Orchestrator | Don Walker |
 | Vocal Arrangements | Hugh Martin |
+| Vocal arrangements by | Hugh Martin |
 | lyricist | Hugh Martin |
 | musical director | Pembroke Davenport |
 | orchestrator | Don Walker |
@@ -812,6 +858,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant. to the Choreographer | June Graham |
 | Choreographer | George Abbott, Jerome Robbins |
 | Director | George Abbott, Jerome Robbins |
 | assistant to the choreographer | June Graham |
@@ -822,7 +869,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John Pratt |
+| Costume Designer | John Pratt |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | costume designer | John Pratt |
 | scenic designer | Oliver Smith |
 
@@ -839,8 +888,8 @@ No guest appearances recorded.
 | Assistant Company Manager | Joseph Harris |
 | General Manager | Charles Harris |
 | Press Representative | Frank Goodman, Richard Maney |
-| Production Stage Manager | Robert E Griffith |
-| Stage Manager | Walter Stane |
+| Production Stage Manager | Robert E Griffith, Robert Griffith |
+| Stage Manager | Dan Sattler, Walter Stane |
 | assistant company manager | Joseph Harris |
 | general manager | Charles Harris |
 | press representative | Richard Maney |
@@ -908,4 +957,5 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/look-ma-im-dancin-1648): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

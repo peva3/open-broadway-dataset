@@ -244,6 +244,10 @@ people:
       role: "ANTA Theatre Managing Director"
       name: "Louis A Lotito"
       person_id: "68977"
+    - department: "direction"
+      role: "Associate Director"
+      name: "James Starbuck"
+      person_id: "52174"
     - department: "design"
       role: "scenic designer"
       name: "Marvin Reiss"
@@ -260,6 +264,14 @@ people:
       role: "Scenic Design"
       name: "Marvin Reiss"
       person_id: "75486"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Marvin Reiss"
+      person_id: "75486"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Morrison"
+      person_id: "87854"
   producers:
     - role: "producer"
       name: "Haila Stoddard"
@@ -304,6 +316,12 @@ people:
     - role: "Production Stage Manager"
       name: "Walter Neal"
       person_id: "109225"
+    - role: "Production Stage Manager"
+      name: "Daniel S Broun"
+      person_id: "21054"
+    - role: "Assistant Stage Manager"
+      name: "Sherwood Goozee"
+      person_id: "99844"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -448,6 +466,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | ANTA Theatre Managing Director | Louis A Lotito |
+| Associate Director | James Starbuck |
 | Director | Burgess Meredith |
 | associate director | James Starbuck |
 | director | Meredith |
@@ -457,7 +476,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Paul Morrison |
+| Lighting Designer | Paul Morrison |
 | Scenic Design | Marvin Reiss |
+| Scenic Designer | Marvin Reiss |
 | lighting designer | Paul Morrison |
 | scenic designer | Marvin Reiss |
 
@@ -472,9 +493,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Sherwood Goozee |
 | Business Manager | Edward Choate |
 | Press Representative | George Ross |
-| Production Stage Manager | Daniel Broun, Walter Neal |
+| Production Stage Manager | Daniel Broun, Daniel S Broun, Walter Neal |
 | Stage Manager | Malcolm Marmorstein |
 | assistant stage manager | Sherwood Goozee |
 | business manager | Edward Choate |
@@ -526,3 +548,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Thurber Carnival](https://en.wikipedia.org/wiki/A_Thurber_Carnival) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-thurber-carnival-2101): opening-night credits, orchestra and understudies.

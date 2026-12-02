@@ -737,8 +737,68 @@ people:
       role: "Orchestrations"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "music"
+      role: "Composer"
+      name: "Russell Bennett"
+      person_id: "96925"
+    - department: "music"
+      role: "Composer"
+      name: "Robert A Simon"
+      person_id: "93670"
+    - department: "music"
+      role: "Composer"
+      name: "Louis Alter"
+      person_id: "68983"
+    - department: "music"
+      role: "Composer"
+      name: "Arthur Swanstrom"
+      person_id: "7336"
+    - department: "music"
+      role: "Composer"
+      name: "Ben Oakland"
+      person_id: "pbp-benoakland"
+    - department: "music"
+      role: "Composer"
+      name: "Owen Murphy"
+      person_id: "86427"
+    - department: "music"
+      role: "Lyricist"
+      name: "Russell Bennett"
+      person_id: "96925"
+    - department: "music"
+      role: "Lyricist"
+      name: "Robert A Simon"
+      person_id: "93670"
+    - department: "music"
+      role: "Lyricist"
+      name: "Louis Alter"
+      person_id: "68983"
+    - department: "music"
+      role: "Lyricist"
+      name: "Arthur Swanstrom"
+      person_id: "7336"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ben Oakland"
+      person_id: "pbp-benoakland"
+    - department: "music"
+      role: "Lyricist"
+      name: "Owen Murphy"
+      person_id: "86427"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Russell Bennett"
+      person_id: "96925"
     - department: "writing"
       role: "bookwriter"
+      name: "Corey Ford"
+      person_id: "19745"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Russel Crouse"
+      person_id: "96912"
+    - department: "writing"
+      role: "Book Writer"
       name: "Corey Ford"
       person_id: "19745"
     - department: "direction"
@@ -769,6 +829,14 @@ people:
       role: "Costume Design"
       name: "Russell Patterson"
       person_id: "96987"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Russell Patterson"
+      person_id: "96987"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Russell Patterson"
+      person_id: "96987"
   producers:
     - role: "producer"
       name: "Inc. Producing Associates"
@@ -782,6 +850,9 @@ people:
     - role: "Producer"
       name: "Messrs Shubert"
       person_id: "78339"
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
   crew:
     - role: "stage manager"
       name: "Fred De Cordova"
@@ -795,6 +866,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Sam Wiser"
       person_id: "98234"
+    - role: "Stage Manager"
+      name: "Fred DeCordova"
+      person_id: "36376"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1006,9 +1080,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Arthur Swanstrom, Ben Oakland, Louis Alter, Owen Murphy, Robert A Simon, Russell Bennett |
 | Conductor | Gene Salzer |
+| Lyricist | Arthur Swanstrom, Ben Oakland, Louis Alter, Owen Murphy, Robert A Simon, Russell Bennett |
 | Musical Director | Gene Salzer |
 | Orchestrations | Robert Russell Bennett |
+| Orchestrator | Russell Bennett |
 | composer | Arthur Swanstrom |
 | conductor | Gene Salzer |
 | orchestrator | Russell Bennett |
@@ -1027,14 +1104,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Russell Patterson |
+| Costume Designer | Russell Patterson |
 | Scenic Design | Russell Patterson |
+| Scenic Designer | Russell Patterson |
 | scenic designer | Russell Patterson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Joe Cook, Messrs Shubert, Producing Associates, Inc |
+| Producer | Joe Cook, Messrs Shubert, Messrs. Shubert (Lee and J. J.), Producing Associates, Inc |
 | producer | Inc. Producing Associates |
 
 ## Stage Crew
@@ -1042,7 +1121,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Sam Wiser |
-| Stage Manager | Frederick De Cordova |
+| Stage Manager | Fred DeCordova, Frederick De Cordova |
 | assistant stage manager | Sam Wiser |
 | stage manager | Fred De Cordova |
 
@@ -1098,3 +1177,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/hold-your-horses-11757): opening-night credits, orchestra and understudies.

@@ -229,6 +229,10 @@ people:
       role: "Staging"
       name: "Frank Craven"
       person_id: "35336"
+    - department: "direction"
+      role: "Director"
+      name: "Frank Craven"
+      person_id: "35336"
     - department: "design"
       role: "scenic designer"
       name: "Edward Morange"
@@ -237,6 +241,10 @@ people:
       role: "Scenic Design"
       name: "Edward A Morange"
       person_id: "27645"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Edward Morange"
+      person_id: "28147"
   producers:
     - role: "producer"
       name: "George C Tyler"
@@ -378,6 +386,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Frank Craven |
 | Staging | Frank Craven |
 | director (staging) | Frank Craven |
 
@@ -386,6 +395,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Edward A Morange |
+| Scenic Designer | Edward Morange |
 | scenic designer | Edward Morange |
 
 ## Producing and Management
@@ -440,3 +450,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/for-valor-12025): opening-night credits, orchestra and understudies.

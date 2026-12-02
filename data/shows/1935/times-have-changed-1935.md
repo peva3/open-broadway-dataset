@@ -128,6 +128,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Morgan Pentland"
+      performer: "Lucian Self"
+      person_id: "69775"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -148,6 +155,10 @@ people:
       role: "Staging"
       name: "Auriol Lee"
       person_id: "7767"
+    - department: "direction"
+      role: "Director"
+      name: "Auriol Lee"
+      person_id: "7767"
     - department: "design"
       role: "scenic designer"
       name: "Stewart Chaney"
@@ -163,7 +174,10 @@ people:
     - role: "Producer"
       name: "Feodor Rolbein"
       person_id: "33655"
-  crew: []
+  crew:
+    - role: "Stage Manager"
+      name: "Lucian Self"
+      person_id: "69775"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -207,7 +221,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -257,6 +270,7 @@ No pre-Broadway engagement recorded.
 | Hester Pentland | Thais Lawton |
 | Marianne Pentland | Elena Miramova |
 | Melanie Burnham | Mary Sargent |
+| Morgan Pentland | Lucian Self |
 | Morgan Pentland | Lucien Self |
 | Mrs. Pentland | Cecilia Loftus |
 | Peter Pentland | Owen Davis Jr. |
@@ -286,6 +300,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Auriol Lee |
 | Staging | Auriol Lee |
 | director (staging) | Auriol Lee |
 
@@ -305,7 +320,9 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Stage Manager | Lucian Self |
 
 ## Orchestra
 
@@ -338,7 +355,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -350,3 +366,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/times-have-changed-11959): opening-night credits, orchestra and understudies.

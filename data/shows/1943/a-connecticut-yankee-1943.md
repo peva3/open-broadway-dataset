@@ -452,6 +452,22 @@ people:
       role: "Vocal Arrangements"
       name: "Buck Warnick"
       person_id: "13361"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lorenz Hart"
+      person_id: "68556"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Buck Warnick"
+      person_id: "13361"
     - department: "writing"
       role: "bookwriter"
       name: "Herbert Fields"
@@ -460,6 +476,10 @@ people:
       role: "source material (based on novel)"
       name: "Mark Twain"
       person_id: "74829"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Herbert Fields"
+      person_id: "46593"
     - department: "direction"
       role: "choreographer"
       name: "Al White Jr."
@@ -480,6 +500,10 @@ people:
       role: "Choreography"
       name: "William Holbrook"
       person_id: "110863"
+    - department: "direction"
+      role: "Choreographer"
+      name: "William Holbrook"
+      person_id: "110863"
     - department: "design"
       role: "lighting designer"
       name: "Nat Karson"
@@ -494,6 +518,18 @@ people:
       person_id: "83728"
     - department: "design"
       role: "Lighting Design"
+      name: "Nat Karson"
+      person_id: "83728"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Nat Karson"
+      person_id: "83728"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Nat Karson"
+      person_id: "83728"
+    - department: "design"
+      role: "Costume Designer"
       name: "Nat Karson"
       person_id: "83728"
   producers:
@@ -694,9 +730,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Richard Rodgers |
+| Lyricist | Lorenz Hart |
 | Musical Director | George Hirst |
 | Orchestration | Don Walker |
+| Orchestrator | Don Walker |
 | Vocal Arrangements | Buck Warnick |
+| Vocal arrangements by | Buck Warnick |
 | composer | Richard Rodgers |
 | lyricist | Lorenz Hart |
 | musical director | George Hirst |
@@ -707,7 +747,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Choreographer | Al White Jr. |
+| Choreographer | Al White Jr., William Holbrook |
 | Choreography | William Holbrook |
 | Director | John C Wilson |
 | choreographer | Al White Jr. |
@@ -718,8 +758,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Nat Karson |
+| Costume Designer | Nat Karson |
 | Lighting Design | Nat Karson |
+| Lighting Designer | Nat Karson |
 | Scenic Design | Nat Karson |
+| Scenic Designer | Nat Karson |
 | lighting designer | Nat Karson |
 
 ## Producing and Management
@@ -787,3 +830,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Connecticut Yankee (musical)](https://en.wikipedia.org/wiki/A_Connecticut_Yankee_%28musical%29) (CC BY-SA).
 - `playbill-scan` — [Playbill programme scan](https://archive.org/details/Playbill194300000): house and stage staff from the printed programme.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-connecticut-yankee-1359): opening-night credits, orchestra and understudies.

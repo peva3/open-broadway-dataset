@@ -165,6 +165,10 @@ people:
       role: "Musical Director"
       name: "Laszlo Halasz"
       person_id: "64841"
+    - department: "music"
+      role: "Composer"
+      name: "Johann Strauss"
+      person_id: "ibdbp-johannstrauss"
     - department: "writing"
       role: "Adaptation of Book"
       name: "George Mead"
@@ -173,6 +177,18 @@ people:
       role: "Original Viennese Libretto to \"Der Ziegeunerbaron\""
       name: "Ignaz Schnitzer"
       person_id: "pbp-ignazschnitzer"
+    - department: "writing"
+      role: "Original Viennese Libretto to \"Der Ziegeunerbaron\" by"
+      name: "Ignaz Schnitzer"
+      person_id: "pbp-ignazschnitzer"
+    - department: "writing"
+      role: "Original Viennese Libretto based on the story \"Saffi\" by"
+      name: "Mor Jokai"
+      person_id: "pbp-morjokai"
+    - department: "writing"
+      role: "First American Adaptation by"
+      name: "Sydney Rosenfeld"
+      person_id: "102571"
     - department: "direction"
       role: "choreographer"
       name: "Helen Playova"
@@ -193,12 +209,20 @@ people:
       role: "Choreographer"
       name: "Helen Playova"
       person_id: "45524"
+    - department: "direction"
+      role: "Director"
+      name: "William Wymetal"
+      person_id: "111734"
     - department: "design"
       role: "scenic designer"
       name: "HA Condell"
       person_id: "42755"
     - department: "design"
       role: "Scenic Design"
+      name: "HA Condell"
+      person_id: "42755"
+    - department: "design"
+      role: "Scenic Designer"
       name: "HA Condell"
       person_id: "42755"
   producers:
@@ -330,6 +354,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Johann Strauss |
 | Musical Director | Laszlo Halasz, Thomas Martin |
 | musical director | Thomas Martin |
 
@@ -338,6 +363,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Helen Playova |
+| Director | William Wymetal |
 | Staging | William Wymetal |
 | choreographer | Helen Playova |
 | director (dialogue director) | Jessie Royce Landis |
@@ -348,6 +374,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | HA Condell |
+| Scenic Designer | HA Condell |
 | scenic designer | HA Condell |
 
 ## Producing and Management
@@ -407,3 +434,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-gypsy-baron-472108): opening-night credits, orchestra and understudies.

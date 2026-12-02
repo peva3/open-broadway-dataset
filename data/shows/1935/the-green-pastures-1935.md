@@ -1002,6 +1002,10 @@ people:
       role: "Choral Arrangements"
       name: "Hall Johnson"
       person_id: "42977"
+    - department: "music"
+      role: "All choral arrangements used have been written especially for \"The Green Pastures\" by"
+      name: "Hall Johnson"
+      person_id: "42977"
     - department: "writing"
       role: "bookwriter"
       name: "Marc Connelly"
@@ -1014,12 +1018,20 @@ people:
       role: "Source Material (suggested by the Southern sketches \"Ol' Man Adam an' His Chillun\")"
       name: "Roark Bradford"
       person_id: "93576"
+    - department: "writing"
+      role: "Suggested by the Southern sketches \"Ol' Man Adam an' His Chillun\" by"
+      name: "Roark Bradford"
+      person_id: "93576"
     - department: "direction"
       role: "director (staging)"
       name: "Marc Connelly"
       person_id: "71990"
     - department: "direction"
       role: "Staging"
+      name: "Marc Connelly"
+      person_id: "71990"
+    - department: "direction"
+      role: "Director"
       name: "Marc Connelly"
       person_id: "71990"
     - department: "design"
@@ -1314,6 +1326,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| All choral arrangements used have been written especially for "The Green Pastures" by | Hall Johnson |
 | Choral Arrangements | Hall Johnson |
 | Choral Director | Evelyn Burwell, Oliver Foster |
 | choral director | Oliver Foster |
@@ -1322,6 +1335,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Marc Connelly |
 | Staging | Marc Connelly |
 | director (staging) | Marc Connelly |
 
@@ -1390,3 +1404,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-green-pastures-11960): opening-night credits, orchestra and understudies.

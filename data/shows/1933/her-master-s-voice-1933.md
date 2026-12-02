@@ -99,12 +99,20 @@ people:
       role: "Staging"
       name: "Worthington Miner"
       person_id: "112130"
+    - department: "direction"
+      role: "Director"
+      name: "C Worthington Miner"
+      person_id: "13876"
     - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
     - department: "design"
       role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Raymond Sovey"
       person_id: "91802"
   producers:
@@ -139,6 +147,12 @@ people:
     - role: "Press Representative"
       name: "Howard S Benedict"
       person_id: "47526"
+    - role: "General Manager"
+      name: "Ben A Boyar"
+      person_id: "9125"
+    - role: "Company Manager"
+      name: "Eddie Sobol"
+      person_id: "26822"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -265,6 +279,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | C Worthington Miner |
 | Staging | Worthington Miner |
 | director (staging) | C Worthington Miner |
 
@@ -273,6 +288,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Raymond Sovey |
+| Scenic Designer | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
@@ -286,8 +302,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Edward Sobol |
-| General Manager | Ben A Boyer |
+| Company Manager | Eddie Sobol, Edward Sobol |
+| General Manager | Ben A Boyar, Ben A Boyer |
 | Press Representative | Howard S Benedict |
 | Stage Manager | Paul Porter |
 | company manager | Eddie Sobol |
@@ -340,3 +356,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Her Master's Voice (play)](https://en.wikipedia.org/wiki/Her_Master%27s_Voice_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/her-masters-voice-11774): opening-night credits, orchestra and understudies.

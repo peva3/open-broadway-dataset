@@ -131,6 +131,14 @@ people:
       role: "Costume Design"
       name: "Kiyokata Kaburagi"
       person_id: "pbp-kiyokatakaburagi"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Seison Maeda"
+      person_id: "99211"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Kiyokata Kaburagi"
+      person_id: "pbp-kiyokatakaburagi"
   producers:
     - role: "producer (by arrangement with)"
       name: "HIH Prince Takamatsu"
@@ -175,6 +183,9 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
+    - role: "Company Manager"
+      name: "Edward Haas"
+      person_id: "27946"
   orchestra:
     - instrument: "bass samisen, big bass drum, 17 reed pipe"
       performer: "Koshu Tosha"
@@ -382,6 +393,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Kiyokata Kaburagi, Seison Maeda |
+| Costume Designer | Kiyokata Kaburagi, Seison Maeda |
 | costume designer | Seison Maeda |
 
 ## Producing and Management
@@ -397,7 +409,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Lawrence Weiner And Associates |
-| Company Manager | Edward A Haas |
+| Company Manager | Edward A Haas, Edward Haas |
 | General Manager | Mae Frohman, Walter Prude |
 | Press Representative | Martin Feinstein |
 | Production Stage Manager | Dale Wasserman |
@@ -504,3 +516,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-azuma-kabuki-dancers-and-musicians-13345): opening-night credits, orchestra and understudies.

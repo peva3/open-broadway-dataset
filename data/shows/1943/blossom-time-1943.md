@@ -296,6 +296,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Kranz"
+      performer: "Doug Leavitt"
+      person_id: "ibdbp-dougleavitt"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Binder"
+      performer: "John O'Neil"
+      person_id: "58261"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -360,6 +374,18 @@ people:
       role: "Choreography"
       name: "Carthay"
       person_id: "pbp-carthay"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Carthay"
+      person_id: "pbp-carthay"
+    - department: "direction"
+      role: "Stage Director"
+      name: "Walter Johnson"
+      person_id: "109141"
+    - department: "direction"
+      role: "General Publicity Director"
+      name: "CP Greneker"
+      person_id: "13932"
     - department: "design"
       role: "costume designer"
       name: "Inc. Stage Costumes"
@@ -376,6 +402,14 @@ people:
       role: "Costume Design"
       name: "Stage Costumes, Inc."
       person_id: "pbp-stagecostumesinc"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Stage Costumes, Inc."
+      person_id: "pbp-stagecostumesinc"
   producers:
     - role: "producer"
       name: "The Shuberts"
@@ -383,7 +417,16 @@ people:
     - role: "Producer"
       name: "The Shuberts"
       person_id: "103909"
-  crew: []
+  crew:
+    - role: "Company Manager"
+      name: "Forrest Crosman"
+      person_id: "ibdbp-forrestcrosman"
+    - role: "Stage Manager"
+      name: "Dave Morton"
+      person_id: "ibdbp-davemorton"
+    - role: "Associate Press Representative"
+      name: "Howard Newman"
+      person_id: "47494"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -426,7 +469,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -483,6 +525,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Baron Franz Schober | Roy Cropper |
 | Bella Bruna | Helene Arthur |
+| Binder | John O'Neil |
 | Binder | John O'Neill |
 | Chorus | Vira Stowe |
 | Chorus | Edith Vincent |
@@ -507,6 +550,7 @@ No pre-Broadway engagement recorded.
 | Greta | Jacqueline Susann |
 | Kitzi | Loraine Manners |
 | Kranz | Douglas Leavitt |
+| Kranz | Doug Leavitt |
 | Kuepelweiser | Nord Cornell |
 | Mitzi | Barbara Scully |
 | Mrs. Coberg | Pamela Dow |
@@ -547,8 +591,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Carthay |
 | Choreography | Carthay |
 | Director | JJ Shubert |
+| General Publicity Director | CP Greneker |
+| Stage Director | Walter Johnson |
 | director | J J Shubert |
 
 ## Design
@@ -556,7 +603,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Stage Costumes, Inc. |
+| Costume Designer | Stage Costumes, Inc. |
 | Scenic Design | Watson Barratt |
+| Scenic Designer | Watson Barratt |
 | costume designer | Inc. Stage Costumes |
 | scenic designer | Watson Barratt |
 
@@ -569,7 +618,11 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Associate Press Representative | Howard Newman |
+| Company Manager | Forrest Crosman |
+| Stage Manager | Dave Morton |
 
 ## Orchestra
 
@@ -605,7 +658,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
@@ -618,3 +670,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Blossom Time](https://en.wikipedia.org/wiki/Blossom_Time) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/blossom-time-1327): opening-night credits, orchestra and understudies.

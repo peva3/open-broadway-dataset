@@ -285,8 +285,28 @@ people:
       role: "Musical Supervisor"
       name: "Gary McFarland"
       person_id: "37739"
+    - department: "music"
+      role: "Composer"
+      name: "Dov Seltzer"
+      person_id: "25778"
+    - department: "music"
+      role: "Lyricist"
+      name: "Hayim Hefer"
+      person_id: "44686"
+    - department: "music"
+      role: "Lyricist"
+      name: "Naomi Shemer"
+      person_id: "83689"
+    - department: "music"
+      role: "Conductor"
+      name: "David Krivoshei"
+      person_id: "21936"
     - department: "writing"
       role: "bookwriter"
+      name: "Hayim Hefer"
+      person_id: "44686"
+    - department: "writing"
+      role: "Book Writer"
       name: "Hayim Hefer"
       person_id: "44686"
     - department: "direction"
@@ -325,6 +345,18 @@ people:
       role: "Sound Design"
       name: "Anthony Alloy"
       person_id: "6115"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lydia Pincus Gany"
+      person_id: "70311"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Anthony Alloy"
+      person_id: "6115"
   producers:
     - role: "producer"
       name: "Leonard Soloway"
@@ -354,6 +386,9 @@ people:
     - role: "Press Representative"
       name: "Maria Cristina Pucci"
       person_id: "73072"
+    - role: "Press Representative"
+      name: "Maria Pucci"
+      person_id: "73141"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -489,6 +524,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Dov Seltzer |
+| Conductor | David Krivoshei |
+| Lyricist | Hayim Hefer, Naomi Shemer |
 | Musical Supervisor | Gary McFarland |
 | composer | Dov Seltzer |
 | composer (additional music) | Naomi Shemer |
@@ -508,8 +546,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lydia Pincus Gany |
+| Costume Designer | Lydia Pincus Gany |
 | Scenic Design | Neil Peter Jampolis |
+| Scenic Designer | Neil Peter Jampolis |
 | Sound Design | Anthony Alloy |
+| Sound Designer | Anthony Alloy |
 | costume designer | Lydia Pincus Gany |
 | scenic designer | Neil Peter Jampolis |
 | sound designer | Anthony Alloy |
@@ -525,7 +566,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Betty Lee Hunt, Harriett Trachtenberg, Henry Luhrman, Maria Cristina Pucci |
+| Press Representative | Betty Lee Hunt, Harriett Trachtenberg, Henry Luhrman, Maria Cristina Pucci, Maria Pucci |
 | Production Stage Manager | Moshe Raz |
 | press representative | Harriett Trachtenberg |
 | production stage manager | Moshe Raz |
@@ -577,3 +618,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/to-live-another-summer-to-pass-another-winter-3617): opening-night credits, orchestra and understudies.

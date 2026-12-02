@@ -193,6 +193,18 @@ people:
       role: "Lighting Design"
       name: "John McLain"
       person_id: "58126"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Paul Staheli"
+      person_id: "88014"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John McLain"
+      person_id: "58126"
   producers:
     - role: "producer"
       name: "Jean Dalrymple"
@@ -354,8 +366,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Lighting Design | John McLain |
+| Lighting Designer | John McLain |
 | Scenic Design | Paul Staheli |
+| Scenic Designer | Paul Staheli |
 | costume designer | Ann Roth |
 | lighting designer | John McLain |
 | scenic designer | Paul Staheli |
@@ -418,3 +433,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/the-three-sisters-anta-playhouse-vault-0000005282): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-three-sisters-3464): opening-night credits, orchestra and understudies.

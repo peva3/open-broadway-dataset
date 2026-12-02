@@ -131,6 +131,10 @@ people:
       role: "Staging"
       name: "Martin Ritt"
       person_id: "89529"
+    - department: "direction"
+      role: "Director"
+      name: "Martin Ritt"
+      person_id: "89529"
     - department: "design"
       role: "costume designer"
       name: "Cecil Beaton"
@@ -141,6 +145,14 @@ people:
       person_id: "15567"
     - department: "design"
       role: "Costume Design"
+      name: "Cecil Beaton"
+      person_id: "15567"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Cecil Beaton"
+      person_id: "15567"
+    - department: "design"
+      role: "Costume Designer"
       name: "Cecil Beaton"
       person_id: "15567"
   producers:
@@ -290,6 +302,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Martin Ritt |
 | Staging | Martin Ritt |
 | director (staging) | Martin Ritt |
 
@@ -298,7 +311,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Cecil Beaton |
+| Costume Designer | Cecil Beaton |
 | Scenic Design | Cecil Beaton |
+| Scenic Designer | Cecil Beaton |
 | costume designer | Cecil Beaton |
 
 ## Producing and Management
@@ -356,3 +371,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Cry of the Peacock](https://en.wikipedia.org/wiki/Cry_of_the_Peacock) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/cry-of-the-peacock-2140): opening-night credits, orchestra and understudies.

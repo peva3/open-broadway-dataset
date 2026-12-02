@@ -372,6 +372,14 @@ people:
       role: "Orchestrations"
       name: "Ramon Bastida"
       person_id: "91240"
+    - department: "music"
+      role: "Composer"
+      name: "Ramon Bastida"
+      person_id: "91240"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Ramon Bastida"
+      person_id: "91240"
     - department: "direction"
       role: "choreographer"
       name: "Daniel Cordoba"
@@ -396,6 +404,14 @@ people:
       role: "Scenic Design"
       name: "Luis Marquez"
       person_id: "70132"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Luis Marquez"
+      person_id: "70132"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Daniel Cordoba"
+      person_id: "20882"
   producers:
     - role: "Producer"
       name: "Daniel Cordoba"
@@ -577,8 +593,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Ramon Bastida |
 | Musical Director | Ramon Bastida |
 | Orchestrations | Ramon Bastida |
+| Orchestrator | Ramon Bastida |
 | composer | Ramon Bastida |
 | orchestrator | Ramon Bastida |
 
@@ -595,7 +613,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Daniel Cordoba |
+| Costume Designer | Daniel Cordoba |
 | Scenic Design | Luis Marquez |
+| Scenic Designer | Luis Marquez |
 | scenic designer | Luis Marquez |
 
 ## Producing and Management
@@ -668,4 +688,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/cabalgata-1839): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

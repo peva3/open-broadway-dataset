@@ -239,6 +239,10 @@ people:
       role: "Staging"
       name: "Coby Ruskin"
       person_id: "19244"
+    - department: "direction"
+      role: "Director"
+      name: "Coby Ruskin"
+      person_id: "19244"
     - department: "design"
       role: "costume designer"
       name: "Leo Kerz"
@@ -253,6 +257,18 @@ people:
       person_id: "66098"
     - department: "design"
       role: "Lighting Design"
+      name: "Leo Kerz"
+      person_id: "66098"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Leo Kerz"
+      person_id: "66098"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Leo Kerz"
+      person_id: "66098"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Leo Kerz"
       person_id: "66098"
   producers:
@@ -398,6 +414,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Coby Ruskin |
 | Staging | Coby Ruskin |
 | director (staging) | Coby Ruskin |
 
@@ -406,8 +423,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Leo Kerz |
+| Costume Designer | Leo Kerz |
 | Lighting Design | Leo Kerz |
+| Lighting Designer | Leo Kerz |
 | Scenic Design | Leo Kerz |
+| Scenic Designer | Leo Kerz |
 | costume designer | Leo Kerz |
 
 ## Producing and Management
@@ -462,3 +482,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/open-house-1558): opening-night credits, orchestra and understudies.

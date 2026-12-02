@@ -150,6 +150,10 @@ people:
       role: "composer"
       name: "Kay Swift"
       person_id: "62889"
+    - department: "music"
+      role: "Composer"
+      name: "Kay Swift"
+      person_id: "62889"
     - department: "writing"
       role: "playwright"
       name: "Edward MM Warburg"
@@ -172,6 +176,10 @@ people:
       person_id: "57690"
     - department: "design"
       role: "Costume Design"
+      name: "John Held Jr."
+      person_id: "57690"
+    - department: "design"
+      role: "Costume Designer"
       name: "John Held Jr."
       person_id: "57690"
   producers:
@@ -302,6 +310,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Kay Swift |
 | composer | Kay Swift |
 
 ## Direction and Choreography
@@ -316,6 +325,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John Held Jr. |
+| Costume Designer | John Held Jr. |
 | costume designer | John Held Jr. |
 
 ## Producing and Management
@@ -372,3 +382,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/alma-mater-11961): opening-night credits, orchestra and understudies.

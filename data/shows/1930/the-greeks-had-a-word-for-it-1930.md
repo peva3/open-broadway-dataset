@@ -148,10 +148,17 @@ people:
       role: "Staging"
       name: "William Harris, Jr."
       person_id: "pbp-williamharrisjr"
+    - department: "direction"
+      role: "Director"
+      name: "William H. Harris Jr."
+      person_id: "110752"
   producers:
     - role: "Producer"
       name: "William Harris, Jr."
       person_id: "pbp-williamharrisjr"
+    - role: "Producer"
+      name: "William H. Harris Jr."
+      person_id: "110752"
   crew: []
   orchestra: []
   replacements: []
@@ -283,6 +290,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | William H. Harris Jr. |
 | Staging | William Harris, Jr. |
 | director (staging) | William H. Harris Jr. |
 
@@ -294,7 +302,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | William Harris, Jr. |
+| Producer | William H. Harris Jr., William Harris, Jr. |
 
 ## Stage Crew
 
@@ -345,3 +353,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Greeks Had a Word for It](https://en.wikipedia.org/wiki/The_Greeks_Had_a_Word_for_It) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-greeks-had-a-word-for-it-9444): opening-night credits, orchestra and understudies.

@@ -453,10 +453,34 @@ people:
       role: "Orchestration"
       name: "Maurice DePackh"
       person_id: "77127"
+    - department: "music"
+      role: "Composer"
+      name: "Irving Caesar"
+      person_id: "48728"
+    - department: "music"
+      role: "Composer"
+      name: "Harold Arlen"
+      person_id: "43203"
+    - department: "music"
+      role: "Lyricist"
+      name: "Irving Caesar"
+      person_id: "48728"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Maurice DePackh"
+      person_id: "77127"
     - department: "writing"
       role: "sketches"
       name: "George White"
       person_id: "39604"
+    - department: "writing"
+      role: "Book Writer"
+      name: "George White"
+      person_id: "39604"
+    - department: "writing"
+      role: "Book Writer"
+      name: "William K Wells"
+      person_id: "110976"
     - department: "direction"
       role: "orchestra director"
       name: "Al Goodman"
@@ -485,6 +509,10 @@ people:
       role: "Musical Staging"
       name: "Russell Markert"
       person_id: "96977"
+    - department: "direction"
+      role: "Director"
+      name: "George White"
+      person_id: "39604"
     - department: "design"
       role: "scenic designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -505,6 +533,18 @@ people:
       role: "Costume Design"
       name: "Kiviette"
       person_id: "pbp-kiviette"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Charles LeMaire"
+      person_id: "16631"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Kiviette"
+      person_id: "pbp-kiviette"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Dazian"
+      person_id: "ibdbp-dazian"
   producers:
     - role: "Producer"
       name: "George White"
@@ -519,6 +559,9 @@ people:
     - role: "General Manager"
       name: "Al Lee"
       person_id: "pbp-allee"
+    - role: "General Stage Manager"
+      name: "Joseph Vitale"
+      person_id: "60081"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -805,8 +848,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Harold Arlen, Irving Caesar |
+| Lyricist | Irving Caesar |
 | Musical Director | Al Goodman |
 | Orchestration | Maurice DePackh |
+| Orchestrator | Maurice DePackh |
 | composer (additional music) | Sam H Stept |
 | lyricist | Irving Caesar |
 | orchestrator | Maurice DePackh |
@@ -816,6 +862,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Dance Staging | Russell Markert |
+| Director | George White |
 | Musical Staging | Russell Markert |
 | Publicity Director | Nat N Dorfman |
 | Staging | George White |
@@ -828,7 +875,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Charles LeMaire, Kiviette |
+| Costume Designer | Charles LeMaire, Kiviette |
 | Scenic Design | Dazian's, Inc. |
+| Scenic Designer | Dazian |
 | costume designer | Charles Le Maire |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -843,6 +892,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | General Manager | Al Lee |
+| General Stage Manager | Joseph Vitale |
 | Stage Manager | Joseph Vitale |
 | general stage manager | Joseph Vitale |
 
@@ -931,3 +981,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/george-whites-music-hall-varieties-1932-11684): opening-night credits, orchestra and understudies.

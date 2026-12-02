@@ -165,6 +165,18 @@ people:
       role: "Costume Design"
       name: "Patricia Zipprodt"
       person_id: "87134"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer (in association with)"
       name: "Diana Greene"
@@ -216,6 +228,18 @@ people:
       name: "Reginald Denenholz"
       person_id: "92034"
     - role: "Press Representative"
+      name: "Mae Lyons"
+      person_id: "71551"
+    - role: "General Press Representative"
+      name: "William Fields"
+      person_id: "110608"
+    - role: "General Press Representative"
+      name: "Walter Alford"
+      person_id: "108912"
+    - role: "General Press Representative"
+      name: "Reginald Denenholz"
+      person_id: "92034"
+    - role: "General Press Representative"
       name: "Mae Lyons"
       person_id: "71551"
   orchestra: []
@@ -373,8 +397,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Patricia Zipprodt |
+| Costume Designer | Patricia Zipprodt |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | Patricia Zipprodt |
 | scenic designer | Jo Mielziner |
 
@@ -393,6 +420,7 @@ No guest appearances recorded.
 | --- | --- |
 | Company Manager | Max Siegel |
 | General Manager | Victor Samrock |
+| General Press Representative | Mae Lyons, Reginald Denenholz, Walter Alford, William Fields |
 | Press Representative | Mae Lyons, Reginald Denenholz, Walter Alford, William Fields |
 | Production Stage Manager | John Drew Devereaux |
 | Stage Manager | Wallace Exman, William Dodds |
@@ -448,4 +476,5 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/miss-lonelyhearts-2642): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

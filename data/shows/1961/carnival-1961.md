@@ -477,6 +477,30 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Mr. Schlegel, Grobert"
+      performer: "Woody Romoff"
+      person_id: "112118"
+      covers: null
+      start: null
+      end: null
+    - character: "Lili"
+      performer: "Wendy Waring"
+      person_id: "109716"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Schlegel, Grobert"
+      performer: "C K Alexander"
+      person_id: "13772"
+      covers: null
+      start: null
+      end: null
+    - character: "The Incomparable Rosalie"
+      performer: "Christine Bartel"
+      person_id: "17892"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -516,6 +540,22 @@ people:
       role: "Vocal Arrangements"
       name: "Saul Schechtman"
       person_id: "98875"
+    - department: "music"
+      role: "Composer"
+      name: "Bob Merrill"
+      person_id: "12091"
+    - department: "music"
+      role: "Lyricist"
+      name: "Bob Merrill"
+      person_id: "12091"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Saul Schechtman"
+      person_id: "98875"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Philip J Lang"
+      person_id: "89751"
     - department: "writing"
       role: "source material (based on material)"
       name: "Helen Deutsch"
@@ -528,6 +568,10 @@ people:
       role: "source material (based on story)"
       name: "Paul Gallico"
       person_id: "87616"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Michael Stewart"
+      person_id: "79207"
     - department: "direction"
       role: "associate choreographer"
       name: "Gene Bayliss"
@@ -568,6 +612,18 @@ people:
       role: "Designer and Supervisor of Magic and Illusion"
       name: "Roy Benson"
       person_id: "96489"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Freddy Wittop"
+      person_id: "36774"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
   producers:
     - role: "producer"
       name: "David Merrick"
@@ -630,6 +686,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "C K Alexander"
       person_id: "13772"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -965,11 +1024,15 @@ Roles are alphabetical; the source does not preserve billing order.
 | Dr. Glass | Peter Lombard | Understudy/Swing |
 | Grobert; Mr. Schlegel | Wood Romoff | Understudy/Swing |
 | Jacquot | Michel Moinot | Understudy/Swing |
+| Lili | Wendy Waring | Understudy/Swing |
 | Lili | Anita Gillette | Understudy/Swing |
 | Marco the Magnificent | George Marcy | Understudy/Swing |
+| Mr. Schlegel, Grobert | Woody Romoff | Understudy/Swing |
+| Mr. Schlegel, Grobert | C K Alexander | Understudy/Swing |
 | Princess Olga | Paula Lloyd | Understudy/Swing |
 | Roustabout | Alvin Beam | Understudy/Swing |
 | The Incomparable Rosalie | Carvel Carter | Understudy/Swing |
+| The Incomparable Rosalie | Christine Bartel | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -991,9 +1054,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Myron Roman |
+| Composer | Bob Merrill |
+| Lyricist | Bob Merrill |
 | Music Orchestrations | Philip J Lang |
 | Musical Director | Saul Schechtman |
+| Orchestrator | Philip J Lang |
 | Vocal Arrangements | Saul Schechtman |
+| Vocal arrangements by | Saul Schechtman |
 | assistant conductor | Myron Roman |
 | composer | Bob Merrill |
 | dance music arranger | Peter Howard |
@@ -1015,9 +1082,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Freddy Wittop |
+| Costume Designer | Freddy Wittop |
 | Designer and Supervisor of Magic and Illusion | Roy Benson |
 | Lighting Design | Will Steven Armstrong |
+| Lighting Designer | Will Steven Armstrong |
 | Scenic Design | Will Steven Armstrong |
+| Scenic Designer | Will Steven Armstrong |
 | costume designer | Freddy Wittop |
 
 ## Producing and Management
@@ -1031,7 +1101,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Advertising | Fred Golden, The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | C K Alexander, Pat Tolson |
 | Casting | Michael Shurtleff |
 | Company Manager | Richard Grayson |
@@ -1127,5 +1197,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Carnival!](https://en.wikipedia.org/wiki/Carnival%21) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/carnival-2302): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -646,6 +646,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mrs. Willoughby"
+      performer: "Mrs. Fred Stone"
+      person_id: "ibdbp-mrsfredstone"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -662,8 +669,32 @@ people:
       role: "musical director"
       name: "Gus Salzer"
       person_id: "42211"
+    - department: "music"
+      role: "Composer"
+      name: "Oscar Levant"
+      person_id: "86240"
+    - department: "music"
+      role: "Composer"
+      name: "Albert Sirmay"
+      person_id: "2245"
+    - department: "music"
+      role: "Lyricist"
+      name: "Irving Caesar"
+      person_id: "48728"
+    - department: "music"
+      role: "Lyricist"
+      name: "Graham John"
+      person_id: "41778"
+    - department: "music"
+      role: "Musical Director"
+      name: "Gus Salzer"
+      person_id: "42211"
     - department: "writing"
       role: "bookwriter"
+      name: "William Anthony McGuire"
+      person_id: "110182"
+    - department: "writing"
+      role: "Book Writer"
       name: "William Anthony McGuire"
       person_id: "110182"
     - department: "direction"
@@ -686,6 +717,10 @@ people:
       role: "Choreographer"
       name: "Mary Read"
       person_id: "76199"
+    - department: "direction"
+      role: "Director"
+      name: "William Anthony McGuire"
+      person_id: "110182"
     - department: "design"
       role: "costume designer"
       name: "James Reynolds"
@@ -704,6 +739,18 @@ people:
       person_id: "16631"
     - department: "design"
       role: "Costume Design"
+      name: "James Reynolds"
+      person_id: "52087"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Joseph Urban"
+      person_id: "60074"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Charles LeMaire"
+      person_id: "16631"
+    - department: "design"
+      role: "Costume Designer"
       name: "James Reynolds"
       person_id: "52087"
   producers:
@@ -889,6 +936,7 @@ No pre-Broadway engagement recorded.
 | Mrs. John Pillsbury | Althea Heinly |
 | Mrs. Sterling | Pearl Hight |
 | Mrs. Willoughby | Fred Stone |
+| Mrs. Willoughby | Mrs. Fred Stone |
 | Richard Willoughby | Charles Collins |
 | Rip | Fred Stone |
 | Rip | Fred Stone |
@@ -917,6 +965,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Albert Sirmay, Oscar Levant |
+| Lyricist | Graham John, Irving Caesar |
+| Musical Director | Gus Salzer |
 | composer | Albert Sirmay |
 | lyricist | Graham John |
 | musical director | Gus Salzer |
@@ -926,6 +977,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Mary Read, William Holbrook |
+| Director | William Anthony McGuire |
 | Staging | William Anthony McGuire |
 | choreographer | Mary Read |
 | director (staging) | William Anthony McGuire |
@@ -935,7 +987,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Charles LeMaire, James Reynolds |
+| Costume Designer | Charles LeMaire, James Reynolds |
 | Scenic Design | Joseph Urban |
+| Scenic Designer | Joseph Urban |
 | costume designer | James Reynolds |
 | scenic designer | Joseph Urban |
 
@@ -996,3 +1050,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Ripples (musical)](https://en.wikipedia.org/wiki/Ripples_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/ripples-11048): opening-night credits, orchestra and understudies.

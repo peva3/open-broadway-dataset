@@ -132,6 +132,14 @@ people:
       role: "Costume Design"
       name: "Robert Edmond Jones"
       person_id: "94044"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
   producers:
     - role: "producer"
       name: "Joseph Verner Reed"
@@ -286,7 +294,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Robert Edmond Jones |
+| Costume Designer | Robert Edmond Jones |
 | Scenic Design | Robert Edmond Jones |
+| Scenic Designer | Robert Edmond Jones |
 | costume designer | Robert Edmond Jones |
 
 ## Producing and Management
@@ -347,3 +357,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/children-of-darkness-11025): opening-night credits, orchestra and understudies.

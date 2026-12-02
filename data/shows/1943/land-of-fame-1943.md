@@ -191,6 +191,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Steve"
+      performer: "Kenneth LeRoy"
+      person_id: "63387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Georgius"
+      performer: "Royal Dana Tracy"
+      person_id: "ibdbp-royaldanatracy"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -241,6 +255,14 @@ people:
       person_id: "36919"
     - department: "design"
       role: "Costume Design"
+      name: "Grace Houston"
+      person_id: "41564"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Costume Designer"
       name: "Grace Houston"
       person_id: "41564"
   producers:
@@ -341,6 +363,7 @@ No pre-Broadway engagement recorded.
 | Colonel Reinicke | Hunter Gardner |
 | General von Obermann | Ed Begley |
 | Georgius | Dana Tracy |
+| Georgius | Royal Dana Tracy |
 | Georgius | Royal Dana Tracey |
 | Helen | Naya Grecia |
 | John; Old Villager | Harron Gordon |
@@ -356,6 +379,7 @@ No pre-Broadway engagement recorded.
 | Sergeant Hauptmann | Richard Basehart |
 | Steve | Ken Leroy |
 | Steve | Kenneth Le Roy |
+| Steve | Kenneth LeRoy |
 | Thanos | John Buckwalter |
 | Village Elder | Lester Alden |
 | Wagon-Maker of Mandra | Whitford Kane |
@@ -392,7 +416,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Grace Houston |
+| Costume Designer | Grace Houston |
 | Scenic Design | Frederick Fox |
+| Scenic Designer | Frederick Fox |
 | costume designer | Grace Houston |
 | scenic designer | Frederick Fox |
 
@@ -447,3 +473,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/land-of-fame-1336): opening-night credits, orchestra and understudies.

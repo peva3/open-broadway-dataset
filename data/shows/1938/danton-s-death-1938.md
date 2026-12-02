@@ -247,23 +247,52 @@ people:
       start: null
       end: null
       note: null
+    - character: "Gaoler"
+      performer: "John Berry"
+      person_id: "pbp-johnberry"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "Marc Blitzstein"
+      person_id: "71981"
     - department: "writing"
       role: "playwright"
       name: "Georg Buchner"
       person_id: "38236"
+    - department: "writing"
+      role: "Writer"
+      name: "Geoffrey Dunlop"
+      person_id: "ibdbp-geoffreydunlop"
     - department: "direction"
       role: "director (staging)"
+      name: "Orson Welles"
+      person_id: "86176"
+    - department: "direction"
+      role: "Director"
       name: "Orson Welles"
       person_id: "86176"
     - department: "design"
       role: "scenic designer"
       name: "Jan Tichacek"
       person_id: "52435"
-  producers: []
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jan Tichacek"
+      person_id: "52435"
+  producers:
+    - role: "Producer"
+      name: "Orson Welles"
+      person_id: "86176"
+    - role: "Producer"
+      name: "John Houseman"
+      person_id: "57753"
   crew: []
   orchestra: []
   replacements: []
@@ -366,6 +395,7 @@ No pre-Broadway engagement recorded.
 | Danton | Martin Gabel |
 | Fouquier | Eustace Wyatt |
 | Gaoler | "i" John Berry |
+| Gaoler | John Berry |
 | Heralut De Sechelles | Morgan Farley |
 | Julie | Anna Stafford |
 | Lacroix | Guy Kingsley |
@@ -405,23 +435,29 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | Marc Blitzstein |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Orson Welles |
 | director (staging) | Orson Welles |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | Jan Tichacek |
 | scenic designer | Jan Tichacek |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | John Houseman, Orson Welles |
 
 ## Stage Crew
 
@@ -468,3 +504,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Danton's Death](https://en.wikipedia.org/wiki/Danton%27s_Death) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/dantons-death-11592): opening-night credits, orchestra and understudies.

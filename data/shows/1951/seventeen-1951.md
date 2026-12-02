@@ -399,6 +399,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "George Crooper"
+      performer: "Bill Reilly"
+      person_id: "11249"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -430,10 +436,26 @@ people:
       role: "Choral Arrangements"
       name: "Crane Calder"
       person_id: "20015"
+    - department: "music"
+      role: "Composer"
+      name: "Walter Kent"
+      person_id: "pbp-walterkent"
+    - department: "music"
+      role: "Choral arrangements by"
+      name: "Crane Calder"
+      person_id: "20015"
+    - department: "music"
+      role: "Dance Musical Arrangements by"
+      name: "Jesse Meeker"
+      person_id: "pbp-jessemeeker"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Booth Tarkington"
       person_id: "12465"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Sally Benson"
+      person_id: "97890"
     - department: "direction"
       role: "choreographer"
       name: "Dania Krupska"
@@ -448,6 +470,10 @@ people:
       person_id: "93261"
     - department: "direction"
       role: "Staging"
+      name: "Hassard Short"
+      person_id: "44615"
+    - department: "direction"
+      role: "Director"
       name: "Hassard Short"
       person_id: "44615"
     - department: "design"
@@ -466,6 +492,18 @@ people:
       role: "Costume Design"
       name: "David Ffolkes"
       person_id: "21728"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David Ffolkes"
+      person_id: "21728"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Hassard Short"
+      person_id: "44615"
   producers:
     - role: "Producer"
       name: "Milton Berle"
@@ -761,6 +799,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Alternate Dancer | Greg O'Brien | Understudy/Swing |
 | Emmie | Carol Cole | Understudy/Swing |
 | Genesis; Mr. Genesis | Joseph James | Understudy/Swing |
+| George Crooper | Bill Reilly | Understudy/Swing |
 | Jane Baxter | Rochelle Enker | Understudy/Swing |
 | Joe Bullitt | Richard France | Understudy/Swing |
 | Johnnie Watson | Jim Moore | Understudy/Swing |
@@ -782,7 +821,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choral Arrangements | Crane Calder |
+| Choral arrangements by | Crane Calder |
+| Composer | Walter Kent |
 | Dance Musical Arrangements | Jesse Meeker |
+| Dance Musical Arrangements by | Jesse Meeker |
 | Lyricist | Kim Gannon |
 | Musical Director | Vincent Travers |
 | dance music arranger | Jess Meeker |
@@ -793,6 +835,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Hassard Short |
 | Staging | Hassard Short |
 | choreographer | Dania Krupska |
 | director | Hassard Short |
@@ -803,8 +846,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | David Ffolkes |
+| Costume Designer | David Ffolkes |
 | Lighting Design | Hassard Short |
+| Lighting Designer | Hassard Short |
 | Scenic Design | Stewart Chaney |
+| Scenic Designer | Stewart Chaney |
 | scenic designer | Stewart Chaney |
 
 ## Producing and Management
@@ -900,5 +946,6 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Seventeen (musical)](https://en.wikipedia.org/wiki/Seventeen_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/seventeen-1950): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -137,7 +137,10 @@ people:
     - role: "Producer"
       name: "Negro Drama Group"
       person_id: "pbp-negrodramagroup"
-  crew: []
+  crew:
+    - role: "Stage Manager"
+      name: "Vinnie Phillips"
+      person_id: "107515"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -180,7 +183,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -280,7 +282,9 @@ No design credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Stage Manager | Vinnie Phillips |
 
 ## Orchestra
 
@@ -315,7 +319,6 @@ The Lester family of Georgia sharecroppers are the subject of Jack Kirkland's ad
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
@@ -328,3 +331,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Tobacco Road (play)](https://en.wikipedia.org/wiki/Tobacco_Road_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/tobacco-road-broadway-48th-street-theatre-1950): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/tobacco-road-2136): opening-night credits, orchestra and understudies.

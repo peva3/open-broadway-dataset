@@ -138,12 +138,20 @@ people:
       role: "Staging"
       name: "Clarence Derwent"
       person_id: "18605"
+    - department: "direction"
+      role: "Director"
+      name: "Clarence Derwent"
+      person_id: "18605"
     - department: "design"
       role: "scenic designer"
       name: "Harry Gordon Bennett"
       person_id: "43998"
     - department: "design"
       role: "Scenic Design"
+      name: "Harry Gordon Bennett"
+      person_id: "43998"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Harry Gordon Bennett"
       person_id: "43998"
   producers:
@@ -156,7 +164,19 @@ people:
     - role: "Producer"
       name: "Dan Fisher"
       person_id: "pbp-danfisher"
-  crew: []
+  crew:
+    - role: "Company Manager"
+      name: "James McKechnie"
+      person_id: "ibdbp-jamesmckechnie"
+    - role: "Stage Manager"
+      name: "Hudson Faussett"
+      person_id: "47621"
+    - role: "Press Representative"
+      name: "Leo Freedman"
+      person_id: "66072"
+    - role: "Press Representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -199,7 +219,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -290,6 +309,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Clarence Derwent |
 | Staging | Clarence Derwent |
 | director (staging) | Clarence Derwent |
 
@@ -298,6 +318,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Harry Gordon Bennett |
+| Scenic Designer | Harry Gordon Bennett |
 | scenic designer | Harry Gordon Bennett |
 
 ## Producing and Management
@@ -309,7 +330,11 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | James McKechnie |
+| Press Representative | Ben Kornzweig, Leo Freedman |
+| Stage Manager | Hudson Faussett |
 
 ## Orchestra
 
@@ -340,7 +365,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
@@ -353,3 +377,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Lady in Danger](https://en.wikipedia.org/wiki/Lady_in_Danger) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/lady-in-danger-1690): opening-night credits, orchestra and understudies.

@@ -134,6 +134,10 @@ people:
       role: "Staging"
       name: "Dmitri Ostrov"
       person_id: "23673"
+    - department: "direction"
+      role: "Director"
+      name: "Dmitri Ostrov"
+      person_id: "23673"
     - department: "design"
       role: "scenic designer"
       name: "Studio"
@@ -275,6 +279,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Dmitri Ostrov |
 | Staging | Dmitri Ostrov |
 | director (staging) | Dmitri Ostrov |
 
@@ -338,3 +343,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/lady-of-letters-9729): opening-night credits, orchestra and understudies.

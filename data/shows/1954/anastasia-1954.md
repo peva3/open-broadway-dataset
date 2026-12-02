@@ -165,6 +165,10 @@ people:
       role: "English Adaptation"
       name: "Guy Bolton"
       person_id: "42312"
+    - department: "writing"
+      role: "English adaptation by"
+      name: "Guy Bolton"
+      person_id: "42312"
     - department: "direction"
       role: "director"
       name: "Alan Schneider"
@@ -183,6 +187,14 @@ people:
       person_id: "9169"
     - department: "design"
       role: "Costume Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Designer"
       name: "Ben Edwards"
       person_id: "9169"
   producers:
@@ -235,6 +247,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "George Cotton"
       person_id: "38545"
+    - role: "Costumes for \"Anna\" and \"Dowager Empress\" by"
+      name: "Helene Pons"
+      person_id: "45824"
+    - role: "Assistant Stage Manager"
+      name: "Carl Low"
+      person_id: "14330"
+    - role: "Associate Press Representative"
+      name: "Robert Ullman"
+      person_id: "94916"
+    - role: "Associate Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -415,7 +439,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ben Edwards |
+| Costume Designer | Ben Edwards |
 | Scenic Design | Ben Edwards |
+| Scenic Designer | Ben Edwards |
 | costume designer | Ben Edwards |
 
 ## Producing and Management
@@ -429,11 +455,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Stage Manager | George Cotton |
-| Associate Press Representative | Bob Ullman |
+| Assistant Stage Manager | Carl Low, George Cotton |
+| Associate Press Representative | Bob Ullman, Merle Debuskey, Robert Ullman |
 | Business Manager | Edward Choate |
 | Company Manager | Albert H Rosen |
 | Costumes for "Anna" and "Dowager Empress" | Helene Pons |
+| Costumes for "Anna" and "Dowager Empress" by | Helene Pons |
 | National Press Representative | Bill Doll |
 | Press Assistant | Seymour Krawitz |
 | Stage Manager | John Drew Devereaux |
@@ -490,3 +517,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Anastasia (play)](https://en.wikipedia.org/wiki/Anastasia_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/anastasia-2492): opening-night credits, orchestra and understudies.

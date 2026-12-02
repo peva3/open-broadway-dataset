@@ -91,6 +91,10 @@ people:
       role: "Publicity Director"
       name: "Samuel J Friedman"
       person_id: "98353"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Gordon"
+      person_id: "78712"
     - department: "design"
       role: "production designer"
       name: "Charles Elson"
@@ -235,6 +239,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Michael Gordon |
 | Publicity Director | Samuel J Friedman |
 | Staging | Michael Gordon |
 | director (staging) | Michael Gordon |
@@ -309,3 +314,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/champagne-complex-2511): opening-night credits, orchestra and understudies.

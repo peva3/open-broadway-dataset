@@ -287,12 +287,20 @@ people:
       role: "Playwright"
       name: "Mary Chase"
       person_id: "75666"
+    - department: "writing"
+      role: "Writer"
+      name: "Mary Chase"
+      person_id: "75666"
     - department: "direction"
       role: "Director"
       name: "Antoinette Perry"
       person_id: "pbp-antoinetteperry"
     - department: "design"
       role: "scenic designer"
+      name: "John Root"
+      person_id: "58457"
+    - department: "design"
+      role: "Scenic Designer"
       name: "John Root"
       person_id: "58457"
   producers:
@@ -723,6 +731,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | John Root |
 | scenic designer | John Root |
 
 ## Producing and Management
@@ -812,5 +821,6 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Harvey (play)](https://en.wikipedia.org/wiki/Harvey_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/harvey-1593): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

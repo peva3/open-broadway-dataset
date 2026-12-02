@@ -150,12 +150,20 @@ people:
       role: "Writer"
       name: "Robert E Sherwood"
       person_id: "94033"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert Emmet Sherwood"
+      person_id: "ibdbp-robertemmetsherwood"
     - department: "direction"
       role: "director (staging)"
       name: "John Cromwell"
       person_id: "57187"
     - department: "direction"
       role: "Staging"
+      name: "John Cromwell"
+      person_id: "57187"
+    - department: "direction"
+      role: "Director"
       name: "John Cromwell"
       person_id: "57187"
   producers:
@@ -302,6 +310,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Cromwell |
 | Staging | John Cromwell |
 | director (staging) | John Cromwell |
 
@@ -365,3 +374,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Queen's Husband](https://en.wikipedia.org/wiki/The_Queen%27s_Husband) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-queens-husband-10561): opening-night credits, orchestra and understudies.

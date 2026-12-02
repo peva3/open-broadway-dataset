@@ -542,6 +542,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Jerry Bonanza Alternate"
+      performer: "Harry Gary"
+      person_id: "ibdbp-harrygary"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dream Hero"
+      performer: "Jim Mitchell"
+      person_id: "ibdbp-jimmitchell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Good Time Charlie"
+      performer: "Bill Skipper"
+      person_id: "ibdbp-billskipper"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Younger Generation"
+      performer: "Bill Sumner"
+      person_id: "11299"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gangster"
+      performer: "Allan Waine"
+      person_id: "ibdbp-allanwaine"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -582,6 +617,30 @@ people:
       role: "Additional Orchestrations"
       name: "Philip J Lang"
       person_id: "89751"
+    - department: "music"
+      role: "Composer"
+      name: "Morton Gould"
+      person_id: "81934"
+    - department: "music"
+      role: "Lyricist"
+      name: "Betty Comden"
+      person_id: "10545"
+    - department: "music"
+      role: "Lyricist"
+      name: "Adolph Green"
+      person_id: "1121"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Morton Gould"
+      person_id: "81934"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Betty Comden"
+      person_id: "10545"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Adolph Green"
+      person_id: "1121"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Anita Alvarez"
@@ -610,6 +669,10 @@ people:
       role: "Technical Director"
       name: "Peggy Clark"
       person_id: "88510"
+    - department: "direction"
+      role: "Choreography and Musical Numbers Staged by"
+      name: "Jerome Robbins"
+      person_id: "54836"
     - department: "design"
       role: "lighting designer"
       name: "George Schaff"
@@ -628,6 +691,18 @@ people:
       person_id: "48549"
     - department: "design"
       role: "Lighting Design"
+      name: "George Schaff"
+      person_id: "39376"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Lighting Designer"
       name: "George Schaff"
       person_id: "39376"
   producers:
@@ -674,6 +749,15 @@ people:
     - role: "Press Representative"
       name: "Martha Dreiblatt"
       person_id: "75065"
+    - role: "Stage Manager"
+      name: "Robert Griffith"
+      person_id: "94178"
+    - role: "Assistant Stage Manager"
+      name: "Dan Sattler"
+      person_id: "20740"
+    - role: "General Press Representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -832,11 +916,15 @@ No pre-Broadway engagement recorded.
 | Danny | Tony Gardell |
 | Danny; Singer; Violin Player | Tony Gardell |
 | Dapper Welch | David Burns |
+| Dream Hero | Jim Mitchell |
 | Esme | Shirley Van |
+| Gangster | Allan Waine |
 | Georgia Motley | Mitzi Green |
+| Good Time Charlie | Bill Skipper |
 | J.C. Creasy | Horace Cooper |
 | Jerry Bonanza | Don De Leo |
 | Jerry Bonanza | Don Deleo |
+| Jerry Bonanza Alternate | Harry Gary |
 | M.M. Montague | Robert Chisholm |
 | Ma Jones | Emily Ross |
 | Marathon M.C.; Reporter | Alan Gilbert |
@@ -851,6 +939,7 @@ No pre-Broadway engagement recorded.
 | Neighbor; Singer | Beverly Hosier |
 | Newsboy | Douglas Jones |
 | Newsboy | Richard Thomas |
+| One of the Younger Generation | Bill Sumner |
 | Pa Jones | William David |
 | Photographer | Anthony Reed |
 | Photographer; Singer | Anthony Reed |
@@ -906,8 +995,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestrations | Allan Small, Philip J Lang |
+| Composer | Morton Gould |
+| Lyricist | Adolph Green, Betty Comden |
 | Music Orchestration | Morton Gould |
 | Musical Director | Max Goberman |
+| Orchestrator | Morton Gould |
 | composer | Morton Gould |
 | lyricist | Adolph Green |
 | musical director | Max Goberman |
@@ -919,6 +1011,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Jerome Robbins |
+| Choreography and Musical Numbers Staged by | Jerome Robbins |
 | Director | George Abbott |
 | Technical Director | Peggy Clark |
 | assistant to the choreographer | Anita Alvarez |
@@ -931,8 +1024,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Irene Sharaff |
+| Costume Designer | Irene Sharaff |
 | Lighting Design | George Schaff |
+| Lighting Designer | George Schaff |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | costume designer | Irene Sharaff |
 | lighting designer | George Schaff |
 
@@ -946,11 +1042,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Stage Manager | Beverly Hume, Dan W Sattler |
+| Assistant Stage Manager | Beverly Hume, Dan Sattler, Dan W Sattler |
 | General Manager | Charles Harris |
-| General Press Representative | Karl N Bernstein |
+| General Press Representative | Karl Bernstein, Karl N Bernstein |
 | Press Representative | Martha Dreiblatt, Thomas Barrows |
-| Stage Manager | Robert E Griffith |
+| Stage Manager | Robert E Griffith, Robert Griffith |
 | assistant stage manager | Dan Sattler |
 | general manager | Charles Harris |
 | general press representative | Karl Bernstein |
@@ -1007,3 +1103,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Billion Dollar Baby](https://en.wikipedia.org/wiki/Billion_Dollar_Baby) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/billion-dollar-baby-1754): opening-night credits, orchestra and understudies.

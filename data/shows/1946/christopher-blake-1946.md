@@ -400,6 +400,10 @@ people:
       role: "Staging"
       name: "Moss Hart"
       person_id: "81986"
+    - department: "direction"
+      role: "Director"
+      name: "Moss Hart"
+      person_id: "81986"
     - department: "design"
       role: "costume designer"
       name: "Bianca Stroock"
@@ -426,6 +430,22 @@ people:
       person_id: "10996"
     - department: "design"
       role: "Lighting Design"
+      name: "Leo Kerz"
+      person_id: "66098"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Harry Horner"
+      person_id: "99427"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bianca Stroock"
+      person_id: "10996"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Harry Horner"
+      person_id: "99427"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Leo Kerz"
       person_id: "66098"
   producers:
@@ -597,6 +617,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Moss Hart |
 | Staging | Moss Hart |
 | director (staging) | Moss Hart |
 
@@ -605,8 +626,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Bianca Stroock |
+| Costume Designer | Bianca Stroock |
 | Lighting Design | Harry Horner, Leo Kerz |
+| Lighting Designer | Harry Horner, Leo Kerz |
 | Scenic Design | Harry Horner |
+| Scenic Designer | Harry Horner |
 | costume designer | Bianca Stroock |
 | lighting designer | Leo Kerz |
 | scenic designer | Harry Horner |
@@ -663,3 +687,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/christopher-blake-1488): opening-night credits, orchestra and understudies.

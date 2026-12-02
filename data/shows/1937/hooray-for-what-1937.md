@@ -694,10 +694,42 @@ people:
       role: "Additional Orchestrations"
       name: "Paul Sterrett"
       person_id: "88025"
+    - department: "music"
+      role: "Composer"
+      name: "Harold Arlen"
+      person_id: "43203"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Lyricist"
+      name: "EY Harburg"
+      person_id: "26327"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Joseph Glover"
+      person_id: "pbp-josephglover"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Conrad Salinger"
+      person_id: "19510"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Paul Sterrett"
+      person_id: "88025"
     - department: "writing"
       role: "bookwriter"
       name: "Howard Lindsay"
       person_id: "47471"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Howard Lindsay"
+      person_id: "47471"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Russel Crouse"
+      person_id: "96912"
     - department: "direction"
       role: "director (book staging)"
       name: "Howard Lindsay"
@@ -730,10 +762,17 @@ people:
       role: "Costume Design"
       name: "Raoul Pène+Du+Bois"
       person_id: "91409"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Vincente Minnelli"
+      person_id: "107491"
   producers:
     - role: "producer"
       name: "Messrs Shubert"
       person_id: "78339"
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
   crew: []
   orchestra: []
   replacements: []
@@ -935,9 +974,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestrations | Paul Sterrett |
+| Additional orchestrations by | Conrad Salinger, Joseph Glover, Paul Sterrett |
+| Composer | Harold Arlen |
+| Lyricist | EY Harburg |
 | Music Orchestrations | Don Walker |
 | Musical Director | Robert Emmett Dolan |
-| Orchestrator | Conrad Salinger, Joseph Glover |
+| Orchestrator | Conrad Salinger, Don Walker, Joseph Glover |
 | composer | Harold Arlen |
 | composer (additional) | Michael Rice |
 | music arranger | Kay Thompson |
@@ -960,6 +1002,7 @@ No guest appearances recorded.
 | --- | --- |
 | Costume Design | Raoul Pène+Du+Bois |
 | Scenic Design | Vincente Minnelli |
+| Scenic Designer | Vincente Minnelli |
 | scenic designer | Vincente Minnelli |
 | special effects designer | Langdon McCormack |
 
@@ -967,6 +1010,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Messrs. Shubert (Lee and J. J.) |
 | producer | Messrs Shubert |
 
 ## Stage Crew
@@ -1023,3 +1067,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hooray for What!](https://en.wikipedia.org/wiki/Hooray_for_What%21) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/hooray-for-what-12323): opening-night credits, orchestra and understudies.

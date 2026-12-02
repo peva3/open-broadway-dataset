@@ -605,6 +605,18 @@ people:
       role: "Choral Arrangements"
       name: "Ray Johnson"
       person_id: "91548"
+    - department: "music"
+      role: "Composer"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "music"
+      role: "Lyricist"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "music"
+      role: "Choral arrangements by"
+      name: "Ray Johnson"
+      person_id: "91548"
     - department: "writing"
       role: "bookwriter (revised book)"
       name: "Howard Lindsay"
@@ -615,6 +627,14 @@ people:
       person_id: "58806"
     - department: "writing"
       role: "bookwriter"
+      name: "P G Wodehouse"
+      person_id: "86454"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Guy Bolton"
+      person_id: "42312"
+    - department: "writing"
+      role: "Book Writer"
       name: "P G Wodehouse"
       person_id: "86454"
     - department: "direction"
@@ -645,6 +665,10 @@ people:
       role: "Technical Director"
       name: "Isaac Benesch"
       person_id: "48851"
+    - department: "direction"
+      role: "Director"
+      name: "Howard Lindsay"
+      person_id: "47471"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -655,6 +679,10 @@ people:
       person_id: "24343"
     - department: "design"
       role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Donald Oenslager"
       person_id: "24343"
   producers:
@@ -873,6 +901,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choral Arrangements | Ray Johnson |
+| Choral arrangements by | Ray Johnson |
+| Composer | Cole Porter |
+| Lyricist | Cole Porter |
 | Music Arranger | Robert Russell Bennett |
 | composer | Cole Porter |
 | music arranger | Hans Spialek |
@@ -883,6 +914,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Howard Lindsay |
 | Stage Director | Harry Howell |
 | Staging | Howard Lindsay |
 | Technical Director | Isaac Benesch |
@@ -896,6 +928,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Donald Oenslager |
 
@@ -967,3 +1000,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Anything Goes](https://en.wikipedia.org/wiki/Anything_Goes) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/anything-goes-alvin-theatre-vault-0000000954): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/anything-goes-9382): opening-night credits, orchestra and understudies.

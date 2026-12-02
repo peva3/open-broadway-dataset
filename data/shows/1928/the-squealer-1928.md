@@ -239,6 +239,10 @@ people:
       role: "Staging"
       name: "Clarke Silvernail"
       person_id: "18740"
+    - department: "direction"
+      role: "Director"
+      name: "Clarke Silvernail"
+      person_id: "18740"
   producers:
     - role: "producer"
       name: "Jack Linder"
@@ -383,6 +387,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Clarke Silvernail |
 | Staging | Clarke Silvernail |
 | director (staging) | Clarke Silvernail |
 
@@ -443,3 +448,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-squealer-10775): opening-night credits, orchestra and understudies.

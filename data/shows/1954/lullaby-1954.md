@@ -74,6 +74,10 @@ people:
       role: "Staging"
       name: "Jerome Mayer"
       person_id: "54825"
+    - department: "direction"
+      role: "Director"
+      name: "Jerome Mayer"
+      person_id: "54825"
     - department: "design"
       role: "scenic designer"
       name: "Ben Edwards"
@@ -84,6 +88,14 @@ people:
       person_id: "9169"
     - department: "design"
       role: "Lighting Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Ben Edwards"
       person_id: "9169"
   producers:
@@ -234,6 +246,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jerome Mayer |
 | Staging | Jerome Mayer |
 
 ## Design
@@ -241,7 +254,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Ben Edwards |
+| Lighting Designer | Ben Edwards |
 | Scenic Design | Ben Edwards |
+| Scenic Designer | Ben Edwards |
 | scenic designer | Ben Edwards |
 
 ## Producing and Management
@@ -306,4 +321,5 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/lullaby-2437): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -227,6 +227,18 @@ people:
       role: "Costume Design"
       name: "Edith Lutyens"
       person_id: "27129"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Edith Lutyens"
+      person_id: "27129"
   producers:
     - role: "producer"
       name: "José Ferrer"
@@ -280,6 +292,12 @@ people:
     - role: "Assistant Press Representative"
       name: "Johanna Grant"
       person_id: "56693"
+    - role: "Stage Manager"
+      name: "Thomas King"
+      person_id: "104589"
+    - role: "General Press Representative"
+      name: "James Proctor"
+      person_id: "52038"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -590,8 +608,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Edith Lutyens |
+| Costume Designer | Edith Lutyens |
 | Lighting Design | Howard Bay |
+| Lighting Designer | Howard Bay |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 | costume designer | Edith Lutyens |
 | scenic designer | Howard Bay |
 
@@ -611,9 +632,9 @@ No music credits recorded.
 | Assistant Stage Manager | Peter Zeisler |
 | Company Manager | Ben Rosenberg |
 | General Manager | Milton Baron |
-| General Press Representative | James D Proctor |
+| General Press Representative | James D Proctor, James Proctor |
 | Production Stage Manager | Buford Armitage |
-| Stage Manager | Herman Magidson, Thomas J King |
+| Stage Manager | Herman Magidson, Thomas J King, Thomas King |
 | assistant press representative | Johanna Grant |
 | assistant stage manager | Peter Zeisler |
 | company manager | Ben Rosenberg |
@@ -692,6 +713,7 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Shrike (play)](https://en.wikipedia.org/wiki/The_Shrike_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-shrike-2170): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

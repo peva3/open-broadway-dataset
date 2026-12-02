@@ -155,12 +155,20 @@ people:
       role: "Staging"
       name: "Charles J Adler"
       person_id: "16508"
+    - department: "direction"
+      role: "Director"
+      name: "Charles J Adler"
+      person_id: "16508"
     - department: "design"
       role: "scenic designer"
       name: "Stagecraft Studios"
       person_id: "100779"
     - department: "design"
       role: "Scenic Design"
+      name: "Stagecraft Studios"
+      person_id: "100779"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Stagecraft Studios"
       person_id: "100779"
   producers:
@@ -294,6 +302,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Charles J Adler |
 | Staging | Charles J Adler |
 | director (staging) | Charles J Adler |
 
@@ -302,6 +311,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Stagecraft Studios |
+| Scenic Designer | Stagecraft Studios |
 | scenic designer | Stagecraft Studios |
 
 ## Producing and Management
@@ -356,3 +366,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/how-come-lawd-12289): opening-night credits, orchestra and understudies.

@@ -113,12 +113,20 @@ people:
       role: "Staging"
       name: "John F Grahame"
       person_id: "57411"
+    - department: "direction"
+      role: "Director"
+      name: "John F Grahame"
+      person_id: "57411"
     - department: "design"
       role: "scenic designer"
       name: "Bernard Brooks"
       person_id: "9570"
     - department: "design"
       role: "Scenic Design"
+      name: "Bernard Brooks"
+      person_id: "9570"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Bernard Brooks"
       person_id: "9570"
   producers:
@@ -246,6 +254,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John F Grahame |
 | Staging | John F Grahame |
 | director (staging) | John F Grahame |
 
@@ -254,6 +263,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Bernard Brooks |
+| Scenic Designer | Bernard Brooks |
 | scenic designer | Bernard Brooks |
 
 ## Producing and Management
@@ -308,3 +318,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/moral-fabric-11681): opening-night credits, orchestra and understudies.

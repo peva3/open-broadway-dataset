@@ -113,6 +113,10 @@ people:
       role: "Staging"
       name: "Hilton Edwards"
       person_id: "47075"
+    - department: "direction"
+      role: "Director"
+      name: "Hilton Edwards"
+      person_id: "47075"
     - department: "design"
       role: "scenic designer"
       name: "Molly MacEwen"
@@ -125,6 +129,14 @@ people:
       role: "Scenic Design"
       name: "Molly MacEwen"
       person_id: "81543"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Molly MacEwen"
+      person_id: "81543"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Hilton Edwards"
+      person_id: "47075"
   producers:
     - role: "producer (in association with)"
       name: "Brian Doherty"
@@ -141,6 +153,12 @@ people:
     - role: "Producer"
       name: "The Dublin Gate Theatre"
       person_id: "pbp-thedublingatetheatre"
+    - role: "Producer"
+      name: "Aldrich & Myers"
+      person_id: "ibdbp-aldrichmyers"
+    - role: "Producer"
+      name: "Dublin Gate Theatre"
+      person_id: "25873"
   crew: []
   orchestra: []
   replacements: []
@@ -259,6 +277,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Hilton Edwards |
 | Staging | Hilton Edwards |
 | director (staging) | Hilton Edwards |
 
@@ -267,14 +286,16 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Hilton Edwards |
+| Lighting Designer | Hilton Edwards |
 | Scenic Design | Molly MacEwen |
+| Scenic Designer | Molly MacEwen |
 | scenic designer | Molly MacEwen |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Richard Aldrich, Richard Meyers, The Dublin Gate Theatre |
+| Producer | Aldrich & Myers, Dublin Gate Theatre, Richard Aldrich, Richard Meyers, The Dublin Gate Theatre |
 | producer | Dublin Gate Theatre |
 | producer (in association with) | Brian Doherty |
 
@@ -325,3 +346,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/where-stars-walk-1663): opening-night credits, orchestra and understudies.

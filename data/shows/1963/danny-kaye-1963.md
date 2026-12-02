@@ -95,12 +95,20 @@ people:
       role: "Choral Arrangements"
       name: "Johnny Mann"
       person_id: "58951"
+    - department: "music"
+      role: "Choral arrangement by"
+      name: "Johnny Mann"
+      person_id: "58951"
     - department: "design"
       role: "lighting designer"
       name: "David Bines"
       person_id: "21548"
     - department: "design"
       role: "Lighting Design"
+      name: "David Bines"
+      person_id: "21548"
+    - department: "design"
+      role: "Lighting Designer"
       name: "David Bines"
       person_id: "21548"
   producers: []
@@ -128,6 +136,14 @@ people:
     - instrument: "Piano"
       performer: "Sammy Prager"
       person_id: "98284"
+      chair: null
+    - instrument: "At the Piano"
+      performer: "Sammy Prager"
+      person_id: "98284"
+      chair: null
+    - instrument: "At the Drums"
+      performer: "Sidney Kaye"
+      person_id: "pbp-sidneykaye"
       chair: null
   replacements: []
   guest_appearances: []
@@ -238,6 +254,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choral Arrangements | Johnny Mann |
+| Choral arrangement by | Johnny Mann |
 | Musical Director | Johnny Mann |
 | musical director | Johnny Mann |
 
@@ -250,6 +267,7 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | David Bines |
+| Lighting Designer | David Bines |
 | lighting designer | David Bines |
 
 ## Producing and Management
@@ -269,6 +287,8 @@ No producing and management credits recorded.
 
 | Role | Person |
 | --- | --- |
+| At the Drums | Sidney Kaye |
+| At the Piano | Sammy Prager |
 | Drums | Sidney Kaye |
 | Piano | Sammy Prager |
 
@@ -312,3 +332,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/danny-kaye-3000): opening-night credits, orchestra and understudies.

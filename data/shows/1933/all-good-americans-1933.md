@@ -278,12 +278,20 @@ people:
       role: "Staging"
       name: "Arthur Sircom"
       person_id: "7309"
+    - department: "direction"
+      role: "Director"
+      name: "Arthur Sircom"
+      person_id: "7309"
     - department: "design"
       role: "scenic designer"
       name: "Mordecai Gorelik"
       person_id: "81777"
     - department: "design"
       role: "Scenic Design"
+      name: "Mordecai Gorelik"
+      person_id: "81777"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Mordecai Gorelik"
       person_id: "81777"
   producers:
@@ -435,6 +443,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arthur Sircom |
 | Staging | Arthur Sircom |
 | director (staging) | Arthur Sircom |
 
@@ -443,6 +452,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Mordecai Gorelik |
+| Scenic Designer | Mordecai Gorelik |
 | scenic designer | Mordecai Gorelik |
 
 ## Producing and Management
@@ -498,3 +508,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/all-good-americans-11804): opening-night credits, orchestra and understudies.

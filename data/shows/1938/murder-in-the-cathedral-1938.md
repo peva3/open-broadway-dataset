@@ -171,12 +171,20 @@ people:
       role: "playwright"
       name: "TS Eliot"
       person_id: "102902"
+    - department: "writing"
+      role: "Writer"
+      name: "TS Eliot"
+      person_id: "102902"
     - department: "direction"
       role: "director (staging)"
       name: "E Martin Browne"
       person_id: "26178"
     - department: "direction"
       role: "Staging"
+      name: "E Martin Browne"
+      person_id: "26178"
+    - department: "direction"
+      role: "Director"
       name: "E Martin Browne"
       person_id: "26178"
     - department: "design"
@@ -193,6 +201,14 @@ people:
       person_id: "4517"
     - department: "design"
       role: "Costume Design"
+      name: "Stella Mary Pearce"
+      person_id: "101076"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Andre Bicat"
+      person_id: "4517"
+    - department: "design"
+      role: "Costume Designer"
       name: "Stella Mary Pearce"
       person_id: "101076"
   producers:
@@ -341,6 +357,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | E Martin Browne |
 | Staging | E Martin Browne |
 | director (staging) | E Martin Browne |
 
@@ -349,7 +366,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Stella Mary Pearce |
+| Costume Designer | Stella Mary Pearce |
 | Scenic Design | Andre Bicat |
+| Scenic Designer | Andre Bicat |
 | costume designer | Stella Mary Pearce |
 | scenic designer | Andre Bicat |
 
@@ -419,3 +438,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Murder in the Cathedral](https://en.wikipedia.org/wiki/Murder_in_the_Cathedral) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/murder-in-the-cathedral-10446): opening-night credits, orchestra and understudies.

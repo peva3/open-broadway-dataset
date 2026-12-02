@@ -254,6 +254,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "The Skating Marvels of The Century The Show"
+      performer: "Mack & La Rue"
+      person_id: "ibdbp-macklarue"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Manager"
+      performer: "Wm. E. Morris"
+      person_id: "ibdbp-wmemorris"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -264,6 +278,10 @@ people:
       person_id: "91595"
     - department: "music"
       role: "Incidental Music"
+      name: "Ray Perkins"
+      person_id: "91595"
+    - department: "music"
+      role: "Incidental music by"
       name: "Ray Perkins"
       person_id: "91595"
     - department: "writing"
@@ -292,6 +310,10 @@ people:
       person_id: "111263"
     - department: "design"
       role: "Scenic Design"
+      name: "William Oden Waller"
+      person_id: "111263"
+    - department: "design"
+      role: "Scenic Designer"
       name: "William Oden Waller"
       person_id: "111263"
   producers:
@@ -326,6 +348,12 @@ people:
     - role: "Press Representative"
       name: "Alexander Yokel"
       person_id: "2729"
+    - role: "Assistant Stage Manager"
+      name: "Edw Mann"
+      person_id: "27632"
+    - role: "General Press Representative"
+      name: "Alex Yokel"
+      person_id: "2562"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -449,10 +477,12 @@ No pre-Broadway engagement recorded.
 | The Man | Donald MacKenzie |
 | The Manager | William E Morris |
 | The Manager | E. Morris |
+| The Manager | Wm. E. Morris |
 | The Reporter | Murray Alper |
 | The Sergeant | John O Hewitt |
 | The Skating Marvels of The Century | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | The Skating Marvels of the Century | Mack &amp; La Rue |
+| The Skating Marvels of The Century The Show | Mack & La Rue |
 | Tommy | H Yano |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -478,6 +508,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Ray Perkins |
+| Incidental music by | Ray Perkins |
 | composer (incidental music) | Ray Perkins |
 
 ## Direction and Choreography
@@ -492,6 +523,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | William Oden Waller |
+| Scenic Designer | William Oden Waller |
 | scenic designer | William Oden Waller |
 
 ## Producing and Management
@@ -504,8 +536,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Stage Manager | Edward Mann |
+| Assistant Stage Manager | Edw Mann, Edward Mann |
 | Business Manager | J Frank Gibbons |
+| General Press Representative | Alex Yokel |
 | Press Representative | Alexander Yokel |
 | Stage Manager | Jack Kingsbury |
 | assistant stage manager | Edw Mann |
@@ -556,3 +589,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-spider-10260): opening-night credits, orchestra and understudies.

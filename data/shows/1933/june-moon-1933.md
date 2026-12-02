@@ -122,6 +122,14 @@ people:
       role: "composer"
       name: "Ring Lardner"
       person_id: "93423"
+    - department: "music"
+      role: "Composer"
+      name: "Ring Lardner"
+      person_id: "93423"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ring Lardner"
+      person_id: "93423"
     - department: "writing"
       role: "Writer"
       name: "George S Kaufman"
@@ -142,6 +150,14 @@ people:
       role: "Staging"
       name: "Milano Tilden"
       person_id: "79688"
+    - department: "direction"
+      role: "Director"
+      name: "Milano Tilden"
+      person_id: "79688"
+    - department: "direction"
+      role: "Director"
+      name: "Carl Hunt"
+      person_id: "14301"
   producers:
     - role: "producer"
       name: "Thomas Kilpatrick"
@@ -273,12 +289,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Ring Lardner |
+| Lyricist | Ring Lardner |
 | composer | Ring Lardner |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Carl Hunt, Milano Tilden |
 | Staging | Carl Hunt, Milano Tilden |
 | director (staging) | Milano Tilden |
 
@@ -341,3 +360,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [June Moon](https://en.wikipedia.org/wiki/June_Moon) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/june-moon-9702): opening-night credits, orchestra and understudies.

@@ -204,6 +204,10 @@ people:
       role: "Staging"
       name: "Charles Desheim"
       person_id: "16170"
+    - department: "direction"
+      role: "Director"
+      name: "Charles Desheim"
+      person_id: "16170"
   producers:
     - role: "producer"
       name: "The Acting Company"
@@ -342,6 +346,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Charles Desheim |
 | Staging | Charles Desheim |
 | director (staging) | Charles De Sheim |
 
@@ -401,3 +406,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/stop-press-12439): opening-night credits, orchestra and understudies.

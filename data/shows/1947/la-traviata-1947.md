@@ -106,8 +106,16 @@ people:
       role: "Musical Director"
       name: "Victor Trucco"
       person_id: "107255"
+    - department: "music"
+      role: "Composer"
+      name: "Giuseppe Verdi"
+      person_id: "40699"
     - department: "writing"
       role: "librettist"
+      name: "Francesco Maria Piave"
+      person_id: "34925"
+    - department: "writing"
+      role: "Libretto by"
       name: "Francesco Maria Piave"
       person_id: "34925"
     - department: "direction"
@@ -264,6 +272,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Giuseppe Verdi |
 | Musical Director | Anton Coppola, Victor Trucco |
 | composer | Giuseppe Verdi |
 | musical director | Victor Trucco |
@@ -338,3 +347,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [La traviata](https://en.wikipedia.org/wiki/La_traviata) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/la-traviata-13386): opening-night credits, orchestra and understudies.

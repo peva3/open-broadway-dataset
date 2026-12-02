@@ -115,6 +115,14 @@ people:
       role: "Costume Design"
       name: "Hattie Carnegie"
       person_id: "44626"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Edward Gilbert"
+      person_id: "27913"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Hattie Carnegie"
+      person_id: "44626"
   producers:
     - role: "producer"
       name: "Paul Czinner"
@@ -122,7 +130,16 @@ people:
     - role: "Producer"
       name: "Paul Czinner"
       person_id: "87531"
-  crew: []
+  crew:
+    - role: "Company Manager"
+      name: "William Croucher"
+      person_id: "110447"
+    - role: "Stage Manager"
+      name: "Victor Sutherland"
+      person_id: "107249"
+    - role: "Press Representative"
+      name: "Willard Keefe"
+      person_id: "110103"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -166,7 +183,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -246,7 +262,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Hattie Carnegie |
+| Costume Designer | Hattie Carnegie |
 | Scenic Design | Edward Gilbert |
+| Scenic Designer | Edward Gilbert |
 | costume designer | Hattie Carnegie |
 | scenic designer | Edward Gilbert |
 
@@ -259,7 +277,11 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | William Croucher |
+| Press Representative | Willard Keefe |
+| Stage Manager | Victor Sutherland |
 
 ## Orchestra
 
@@ -290,7 +312,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -302,3 +323,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-overtons-1671): opening-night credits, orchestra and understudies.

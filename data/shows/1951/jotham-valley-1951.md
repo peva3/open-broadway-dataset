@@ -476,8 +476,28 @@ people:
       role: "composer"
       name: "Will Reed"
       person_id: "110038"
+    - department: "music"
+      role: "Lyricist"
+      name: "Cecil Broadhurst"
+      person_id: "15569"
+    - department: "music"
+      role: "Composer"
+      name: "Cecil Broadhurst"
+      person_id: "15569"
+    - department: "music"
+      role: "Composer"
+      name: "Frances Hadden"
+      person_id: "pbp-franceshadden"
+    - department: "music"
+      role: "Composer"
+      name: "Will Reed"
+      person_id: "110038"
     - department: "writing"
       role: "bookwriter"
+      name: "Cecil Broadhurst"
+      person_id: "15569"
+    - department: "writing"
+      role: "Book Writer"
       name: "Cecil Broadhurst"
       person_id: "15569"
     - department: "direction"
@@ -510,6 +530,10 @@ people:
       person_id: "69073"
     - department: "design"
       role: "Lighting Design"
+      name: "Louis Fleming"
+      person_id: "69073"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Louis Fleming"
       person_id: "69073"
   producers:
@@ -686,6 +710,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Cecil Broadhurst, Frances Hadden, Will Reed |
+| Lyricist | Cecil Broadhurst |
 | composer | Will Reed |
 | dance music arranger | Christine Nowell |
 
@@ -704,6 +730,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Louis Fleming |
+| Lighting Designer | Louis Fleming |
 | lighting designer | Louis Fleming |
 
 ## Producing and Management
@@ -764,3 +791,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/jotham-valley-391960): opening-night credits, orchestra and understudies.

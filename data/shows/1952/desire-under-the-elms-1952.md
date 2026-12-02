@@ -218,6 +218,18 @@ people:
       role: "Costume Design"
       name: "Ben Edwards"
       person_id: "9169"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Mordecai Gorelik"
+      person_id: "81777"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Mordecai Gorelik"
+      person_id: "81777"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -262,6 +274,9 @@ people:
     - role: "Associate Press Representative"
       name: "Herbert Barrett"
       person_id: "46525"
+    - role: "Stage Manager"
+      name: "James Gelb"
+      person_id: "51555"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -406,8 +421,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ben Edwards |
+| Costume Designer | Ben Edwards |
 | Lighting Design | Mordecai Gorelik |
+| Lighting Designer | Mordecai Gorelik |
 | Scenic Design | Mordecai Gorelik |
+| Scenic Designer | Mordecai Gorelik |
 | costume designer | Ben Edwards |
 | lighting designer | Mordecai Gorelik |
 
@@ -427,7 +445,7 @@ No music credits recorded.
 | Company Manager | Harold Kusell |
 | General Manager | Walter Fried |
 | Press Representative | Barry Hyams |
-| Stage Manager | James S Gelb |
+| Stage Manager | James Gelb, James S Gelb |
 | assistant stage manager | Howard H Fischer |
 | associate press representative | Herbert Barrett |
 | company manager | Harold Kusell |
@@ -492,3 +510,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Desire Under the Elms](https://en.wikipedia.org/wiki/Desire_Under_the_Elms) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/desire-under-the-elms-2171): opening-night credits, orchestra and understudies.

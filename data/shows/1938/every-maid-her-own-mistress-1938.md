@@ -54,6 +54,10 @@ people:
       role: "Book Adaptation"
       name: "Gwenn Knight"
       person_id: "pbp-gwennknight"
+    - department: "writing"
+      role: "Libretto by"
+      name: "G B Pergolesi"
+      person_id: "37264"
   producers:
     - role: "producer"
       name: "Wendell Phillips Dodge"
@@ -233,3 +237,4 @@ Flags: `no-cast`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/every-maid-her-own-mistress-10702): opening-night credits, orchestra and understudies.

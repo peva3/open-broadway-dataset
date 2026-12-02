@@ -61,6 +61,14 @@ people:
       role: "composer (original music)"
       name: "Wally Harper"
       person_id: "108876"
+    - department: "music"
+      role: "Conductor"
+      name: "Wally Harper"
+      person_id: "108876"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Mack Schlefer"
+      person_id: "71197"
     - department: "design"
       role: "sound designer"
       name: "Fred Miller"
@@ -91,6 +99,22 @@ people:
       person_id: "93268"
     - department: "design"
       role: "Sound Design"
+      name: "Fred Miller"
+      person_id: "36557"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Falabella"
+      person_id: "57430"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Joseph G Aulisi"
+      person_id: "59605"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Winkler"
+      person_id: "93268"
+    - department: "design"
+      role: "Sound Designer"
       name: "Fred Miller"
       person_id: "36557"
   producers:
@@ -146,7 +170,14 @@ people:
     - role: "Advertising"
       name: "Attisano Levine, Inc."
       person_id: "pbp-attisanolevineinc"
-  orchestra: []
+    - role: "General Press Representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
+  orchestra:
+    - instrument: "Keyboard Coordinator"
+      performer: "John Clifton"
+      person_id: "57138"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -236,7 +267,6 @@ flags:
   - "no-wikipedia-match"
 gaps:
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -302,6 +332,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Mack Schlefer |
+| Conductor | Wally Harper |
 | assistant conductor | Mack Schlefer |
 | composer | Paul Zakrzewski |
 | composer (original music) | Wally Harper |
@@ -317,9 +349,13 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Joseph G Aulisi |
+| Costume Designer | Joseph G Aulisi |
 | Lighting Design | Richard Winkler |
+| Lighting Designer | Richard Winkler |
 | Scenic Design | John Falabella |
+| Scenic Designer | John Falabella |
 | Sound Design | Fred Miller |
+| Sound Designer | Fred Miller |
 | costume designer | Joseph G Aulisi |
 | lighting designer | Richard Winkler |
 | scenic designer | John Falabella |
@@ -340,7 +376,7 @@ No direction and choreography credits recorded.
 | Advertising | Attisano Levine, Inc. |
 | Company Manager | Bruce Birkenhead |
 | General Manager | Leonard Soloway |
-| General Press Representative | Bill Evans &amp; Associates |
+| General Press Representative | Bill Evans &amp; Associates, Bill Evans +Associates |
 | Production Stage Manager | Martin Herzer |
 | Stage Manager | Jane E Cooper |
 | advertising | Inc. Attisano Levine |
@@ -352,7 +388,9 @@ No direction and choreography credits recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Keyboard Coordinator | John Clifton |
 
 ## Other Credits
 
@@ -408,7 +446,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
@@ -418,5 +455,6 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/barbara-cook-a-concert-for-the-theatre-4454): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

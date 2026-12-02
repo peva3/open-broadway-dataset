@@ -50,6 +50,10 @@ people:
       role: "Scenic Design"
       name: "Alice Laughlin"
       person_id: "3348"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Alice Laughlin"
+      person_id: "3348"
   producers:
     - role: "producer"
       name: "Stage Alliance"
@@ -170,6 +174,7 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Alice Laughlin |
+| Scenic Designer | Alice Laughlin |
 | scenic designer | Alice Laughlin |
 
 ## Producing and Management
@@ -225,3 +230,4 @@ Flags: `no-cast`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-lamentation-of-the-virgin-mary-11711): opening-night credits, orchestra and understudies.

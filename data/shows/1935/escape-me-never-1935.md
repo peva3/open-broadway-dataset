@@ -221,6 +221,10 @@ people:
       role: "Staging"
       name: "Theodore Komisarjevsky"
       person_id: "104156"
+    - department: "direction"
+      role: "Director"
+      name: "Theodore Komisarjevsky"
+      person_id: "104156"
     - department: "design"
       role: "scenic designer"
       name: "Theodore Komisarjevsky"
@@ -383,6 +387,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Theodore Komisarjevsky |
 | Staging | Theodore Komisarjevsky |
 
 ## Design
@@ -448,3 +453,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Escape Me Never (play)](https://en.wikipedia.org/wiki/Escape_Me_Never_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/escape-me-never-7932): opening-night credits, orchestra and understudies.

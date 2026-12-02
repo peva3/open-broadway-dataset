@@ -310,6 +310,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "Bullett Head"
+      performer: "Lee Allen"
+      person_id: "65548"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drummer"
+      performer: "Cosy Cole"
+      person_id: "19871"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cindy Lou"
+      performer: "Carlotta Franzell"
+      person_id: "14549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Myrt"
+      performer: "June Hawkins"
+      person_id: "61435"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bartender"
+      performer: "Maithe Marshall"
+      person_id: "71717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carmen"
+      performer: "Inez Matthews"
+      person_id: "48256"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tough Kid"
+      performer: "Carlos Van Putten"
+      person_id: "14537"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -342,6 +391,10 @@ people:
       role: "Music Orchestration"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "music"
+      role: "Composer"
+      name: "Georges Bizet"
+      person_id: "39646"
     - department: "writing"
       role: "source material (based on opera)"
       name: "Henri Meilhac"
@@ -366,6 +419,10 @@ people:
       role: "Libretto Director"
       name: "Charles Friedman"
       person_id: "16313"
+    - department: "writing"
+      role: "Libretto Directed By"
+      name: "Charles Friedman"
+      person_id: "16313"
     - department: "direction"
       role: "choreographer"
       name: "Eugene Loring"
@@ -382,6 +439,10 @@ people:
       role: "Choreographer"
       name: "Eugene Loring"
       person_id: "32387"
+    - department: "direction"
+      role: "Director"
+      name: "Hassard Short"
+      person_id: "44615"
     - department: "design"
       role: "scenic designer"
       name: "Howard Bay"
@@ -396,6 +457,14 @@ people:
       person_id: "47356"
     - department: "design"
       role: "Costume Design"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Designer"
       name: "Raoul Pène+Du+Bois"
       person_id: "91409"
   producers:
@@ -500,14 +569,18 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bartender | Andrew Taylor |
+| Bartender | Maithe Marshall |
 | Boy | Bill O'Neil |
 | Bullett Head | George Willis |
+| Bullett Head | Lee Allen |
 | Bullett Head; Foreman; Soldier | George Willis |
 | Card Player | Doris Brown |
 | Card Player | Fredye Marshall |
 | Card Player; Miss Higgins | Fredye Marshall |
 | Carmen | Urylee Leonardos |
+| Carmen | Inez Matthews |
 | Carmen | Muriel Smith |
+| Cindy Lou | Carlotta Franzell |
 | Cindy Lou | Coreania Hayman |
 | Cindy Lou | Elton J Warren |
 | Corporal Morrell; Soldier | Robert Clarke |
@@ -516,6 +589,7 @@ No pre-Broadway engagement recorded.
 | Dancing Girl | Audrey Vanterpool |
 | Dink | Ford L Buck |
 | Dink | Ford Lee "Buck" Washington |
+| Drummer | Cosy Cole |
 | Drummer | Oliver Coleman |
 | Frankie | Theresa Merritt |
 | Girl | Erona Harris |
@@ -524,6 +598,7 @@ No pre-Broadway engagement recorded.
 | Joe | Napoleon Reed |
 | Mr. Higgins | Jack Carr |
 | Mr. Higgins; Sergeant Brown | Jack Carr |
+| Myrt | June Hawkins |
 | Myrt | Ruth Crumpton |
 | Performer; Frankie | Theresa Merritt |
 | Photographer | Harold Taylor |
@@ -536,6 +611,7 @@ No pre-Broadway engagement recorded.
 | Soldier | Randall Steplight |
 | Soldier | Robert Clarke |
 | T-Bone | Edward Roche |
+| Tough Kid | Carlos Van Putten |
 | Tough Kid | James May |
 | Waiter | Edward Christopher |
 | Waiter | Richard DeVaultier |
@@ -559,6 +635,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choral Director | Robert Shaw |
+| Composer | Georges Bizet |
 | Music Orchestration | Robert Russell Bennett |
 | Musical Director | David Mordecai |
 | choral director | "iii" Robert Shaw |
@@ -571,6 +648,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Eugene Loring |
+| Director | Hassard Short |
 | Staging | Hassard Short |
 | choreographer | Eugene Loring |
 | director (staging) | Hassard Short |
@@ -580,7 +658,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Raoul Pène+Du+Bois |
+| Costume Designer | Raoul Pène+Du+Bois |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 | costume designer | Raoul Pène+Du+Bois |
 | scenic designer | Howard Bay |
 
@@ -646,3 +726,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Carmen Jones](https://en.wikipedia.org/wiki/Carmen_Jones) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/carmen-jones-472235): opening-night credits, orchestra and understudies.

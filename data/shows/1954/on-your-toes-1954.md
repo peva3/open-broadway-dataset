@@ -429,6 +429,30 @@ people:
       role: "Orchestrations"
       name: "Don Walker"
       person_id: "24133"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lorenz Hart"
+      person_id: "68556"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Lorenz Hart"
+      person_id: "68556"
+    - department: "writing"
+      role: "Book Writer"
+      name: "George Abbott"
+      person_id: "38274"
     - department: "direction"
       role: "choreographer"
       name: "George Balanchine"
@@ -441,6 +465,10 @@ people:
       role: "Choreographer"
       name: "George Balanchine"
       person_id: "38332"
+    - department: "direction"
+      role: "Director"
+      name: "George Abbott"
+      person_id: "38274"
     - department: "design"
       role: "lighting designer"
       name: "Peggy Clark"
@@ -457,6 +485,18 @@ people:
       role: "Lighting Design"
       name: "Peggy Clark"
       person_id: "88510"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peggy Clark"
+      person_id: "88510"
   producers:
     - role: "producer"
       name: "George Abbott"
@@ -471,6 +511,9 @@ people:
     - role: "Production Stage Manager"
       name: "Robert E Griffith"
       person_id: "94023"
+    - role: "Production Stage Manager"
+      name: "Robert Griffith"
+      person_id: "94178"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -636,8 +679,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Richard Rodgers |
+| Lyricist | Lorenz Hart |
 | Musical Director | Salvatore Dell'Isola |
 | Orchestrations | Don Walker |
+| Orchestrator | Don Walker |
 | composer | Richard Rodgers |
 | lyricist | Lorenz Hart |
 | musical director | Salvatore Dell'Isola |
@@ -648,6 +694,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | George Balanchine |
+| Director | George Abbott |
 | Staging | George Abbott |
 | choreographer | George Balanchine |
 
@@ -656,8 +703,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Irene Sharaff |
+| Costume Designer | Irene Sharaff |
 | Lighting Design | Peggy Clark |
+| Lighting Designer | Peggy Clark |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | lighting designer | Peggy Clark |
 
 ## Producing and Management
@@ -671,7 +721,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Production Stage Manager | Robert E Griffith |
+| Production Stage Manager | Robert E Griffith, Robert Griffith |
 | production stage manager | Robert Griffith |
 
 ## Orchestra
@@ -727,3 +777,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [On Your Toes](https://en.wikipedia.org/wiki/On_Your_Toes) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/on-your-toes-2466): opening-night credits, orchestra and understudies.

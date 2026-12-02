@@ -150,6 +150,14 @@ people:
       role: "composer"
       name: "Ben Schwartz"
       person_id: "9292"
+    - department: "music"
+      role: "Composer"
+      name: "Ben Schwartz"
+      person_id: "9292"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ben Schwartz"
+      person_id: "9292"
     - department: "writing"
       role: "bookwriter"
       name: "Maurice V Samuels"
@@ -158,12 +166,20 @@ people:
       role: "Source Material (from a story)"
       name: "Hyman Adler"
       person_id: "47842"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Maurice V Samuels"
+      person_id: "77244"
     - department: "direction"
       role: "director (staging)"
       name: "Clarence Derwent"
       person_id: "18605"
     - department: "direction"
       role: "Staging"
+      name: "Clarence Derwent"
+      person_id: "18605"
+    - department: "direction"
+      role: "Director"
       name: "Clarence Derwent"
       person_id: "18605"
     - department: "design"
@@ -180,6 +196,14 @@ people:
       person_id: "7677"
     - department: "design"
       role: "Costume Design"
+      name: "Mahieu"
+      person_id: "pbp-mahieu"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "August Vimnera Studios"
+      person_id: "7677"
+    - department: "design"
+      role: "Costume Designer"
       name: "Mahieu"
       person_id: "pbp-mahieu"
   producers:
@@ -310,12 +334,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Ben Schwartz |
+| Lyricist | Ben Schwartz |
 | composer | Ben Schwartz |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Clarence Derwent |
 | Staging | Clarence Derwent |
 | director (staging) | Clarence Derwent |
 
@@ -324,7 +351,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Mahieu |
+| Costume Designer | Mahieu |
 | Scenic Design | August Vimnera Studios |
+| Scenic Designer | August Vimnera Studios |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | August Vimnera Studios |
 
@@ -385,3 +414,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/tales-of-rigo-10328): opening-night credits, orchestra and understudies.

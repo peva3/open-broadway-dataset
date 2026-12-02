@@ -159,6 +159,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Aglae, Bise"
+      performer: "Elizabeth Hubbard"
+      person_id: "29614"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -200,6 +206,18 @@ people:
       person_id: "95537"
     - department: "design"
       role: "Lighting Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Rolf Gerard"
+      person_id: "95537"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Rolf Gerard"
+      person_id: "95537"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Howard Bay"
       person_id: "47356"
   producers:
@@ -372,6 +390,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Aglae | Bise-Elizabeth Hubbard | Understudy/Swing |
+| Aglae, Bise | Elizabeth Hubbard | Understudy/Swing |
 | Baron Henri Belazor; Lebelluc; Michepain | Don Doherty | Understudy/Swing |
 | Father Gregory; The Doctor | Roger De+Koven | Understudy/Swing |
 | Marie-Christine; Sophie | Avra Petrides | Understudy/Swing |
@@ -401,8 +420,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Rolf Gerard |
+| Costume Designer | Rolf Gerard |
 | Lighting Design | Howard Bay |
+| Lighting Designer | Howard Bay |
 | Scenic Design | Rolf Gerard |
+| Scenic Designer | Rolf Gerard |
 | costume designer | Rolf Gerard |
 | lighting designer | Howard Bay |
 
@@ -470,4 +492,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Fighting Cock](https://en.wikipedia.org/wiki/The_Fighting_Cock) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-fighting-cock-2825): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

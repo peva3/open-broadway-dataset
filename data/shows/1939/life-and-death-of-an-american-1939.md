@@ -150,6 +150,14 @@ people:
       role: "composer"
       name: "Earl Robinson"
       person_id: "26429"
+    - department: "music"
+      role: "Composer"
+      name: "Alex North"
+      person_id: "2530"
+    - department: "music"
+      role: "Composer"
+      name: "Earl Robinson"
+      person_id: "26429"
     - department: "writing"
       role: "playwright"
       name: "George Sklar"
@@ -182,6 +190,10 @@ people:
       role: "Technical Director"
       name: "George Crowley"
       person_id: "38557"
+    - department: "direction"
+      role: "Director"
+      name: "Charles K Freeman"
+      person_id: "16543"
     - department: "design"
       role: "costume designer"
       name: "Alexander Jones"
@@ -204,6 +216,18 @@ people:
       person_id: "2645"
     - department: "design"
       role: "Lighting Design"
+      name: "Moe Hack"
+      person_id: "81456"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Alexander Jones"
+      person_id: "2645"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Moe Hack"
       person_id: "81456"
   producers:
@@ -334,6 +358,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Alex North, Earl Robinson |
 | composer | Earl Robinson |
 
 ## Direction and Choreography
@@ -341,6 +366,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Lily Mehlmann |
+| Director | Charles K Freeman |
 | Staging | Charles K Freeman |
 | Technical Director | George Crowley |
 | choreographer | Lily Mehlmann |
@@ -352,8 +378,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Alexander Jones |
+| Costume Designer | Alexander Jones |
 | Lighting Design | Moe Hack |
+| Lighting Designer | Moe Hack |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 | costume designer | Alexander Jones |
 | lighting designer | Moe Hack |
 | scenic designer | Howard Bay |
@@ -412,3 +441,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/life-and-death-of-an-american-12465): opening-night credits, orchestra and understudies.

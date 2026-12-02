@@ -150,12 +150,20 @@ people:
       role: "Staging"
       name: "George Rosener"
       person_id: "39329"
+    - department: "direction"
+      role: "Director"
+      name: "George Rosener"
+      person_id: "39329"
     - department: "design"
       role: "scenic designer"
       name: "Karl O Amend"
       person_id: "61923"
     - department: "design"
       role: "Scenic Design"
+      name: "Karl O Amend"
+      person_id: "61923"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Karl O Amend"
       person_id: "61923"
   producers:
@@ -306,6 +314,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Rosener |
 | Staging | George Rosener |
 | director (staging) | George Rosener |
 
@@ -314,6 +323,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Karl O Amend |
+| Scenic Designer | Karl O Amend |
 | scenic designer | Karl O Amend |
 
 ## Producing and Management
@@ -376,3 +386,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/one-good-year-12034): opening-night credits, orchestra and understudies.

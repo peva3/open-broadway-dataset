@@ -150,12 +150,20 @@ people:
       role: "musical director"
       name: "Phil Romano"
       person_id: "89617"
+    - department: "music"
+      role: "Musical Director"
+      name: "Phil Romano"
+      person_id: "89617"
     - department: "writing"
       role: "bookwriter"
       name: "Sam Locke"
       person_id: "98148"
     - department: "writing"
       role: "Sketches"
+      name: "Sam Locke"
+      person_id: "98148"
+    - department: "writing"
+      role: "Book Writer"
       name: "Sam Locke"
       person_id: "98148"
     - department: "direction"
@@ -170,6 +178,10 @@ people:
       role: "Director"
       name: "Sam Locke"
       person_id: "98148"
+    - department: "direction"
+      role: "Director"
+      name: "Arthur Klein"
+      person_id: "7114"
   producers:
     - role: "producer"
       name: "Arthur Klein"
@@ -309,13 +321,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Phil Romano |
 | musical director | Phil Romano |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
-| Director | Sam Locke |
+| Director | Arthur Klein, Sam Locke |
 | Orchestra Director | Phil Romano |
 | director | Sam Locke |
 
@@ -384,3 +397,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/tidbits-of-1946-1449): opening-night credits, orchestra and understudies.

@@ -199,6 +199,14 @@ people:
       role: "Costume Design"
       name: "Joseph Fretwell III"
       person_id: "59602"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Joseph Fretwell III"
+      person_id: "59602"
   producers:
     - role: "producer"
       name: "Cheryl Crawford"
@@ -352,7 +360,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Joseph Fretwell III |
+| Costume Designer | Joseph Fretwell III |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | costume designer | Joseph Fretwell III |
 | scenic designer | Donald Oenslager |
 
@@ -409,3 +419,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Flowers of Virtue](https://en.wikipedia.org/wiki/The_Flowers_of_Virtue) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-flowers-of-virtue-1169): opening-night credits, orchestra and understudies.

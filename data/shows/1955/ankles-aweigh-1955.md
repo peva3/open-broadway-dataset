@@ -440,6 +440,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Chipolata"
+      performer: "Karen Shepard"
+      person_id: "61834"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -475,6 +481,26 @@ people:
       role: "Additional Dance Music"
       name: "Donald Pippin"
       person_id: "24351"
+    - department: "music"
+      role: "Composer"
+      name: "Sammy Fain"
+      person_id: "98276"
+    - department: "music"
+      role: "Lyricist"
+      name: "Dan Shapiro"
+      person_id: "20747"
+    - department: "music"
+      role: "Additional dance music by"
+      name: "Donald Pippin"
+      person_id: "24351"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Guy Bolton"
+      person_id: "42312"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Eddie Davis"
+      person_id: "26719"
     - department: "direction"
       role: "casting director"
       name: "Jack Lenny"
@@ -503,6 +529,10 @@ people:
       role: "Casting Director"
       name: "Jack Lenny"
       person_id: "50415"
+    - department: "direction"
+      role: "Director"
+      name: "Fred F Finklehoffe"
+      person_id: "36396"
     - department: "design"
       role: "make-up designer"
       name: "Ernest Adler"
@@ -533,6 +563,26 @@ people:
       person_id: "31438"
     - department: "design"
       role: "Make-Up Design"
+      name: "Ernest Adler"
+      person_id: "31438"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Miles White"
+      person_id: "79944"
+    - department: "design"
+      role: "Hair Styling by"
+      name: "Ernest Adler"
+      person_id: "31438"
+    - department: "design"
+      role: "Make-up Designer"
       name: "Ernest Adler"
       person_id: "31438"
   producers:
@@ -567,6 +617,9 @@ people:
     - role: "General Press Representative"
       name: "George Ross"
       person_id: "39330"
+    - role: "Stage Manager"
+      name: "Neil Hartley"
+      person_id: "84128"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -755,6 +808,7 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Chipolata | Karen Shepard | Understudy/Swing |
 | Dinky | Frank Conville | Understudy/Swing |
 | Lt. Bill Kelley | Ray Mason | Understudy/Swing |
 | Spud | Ed Hanley | Understudy/Swing |
@@ -783,7 +837,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Dance Music | Donald Pippin |
+| Additional dance music by | Donald Pippin |
+| Composer | Sammy Fain |
 | Dance Music Devised by | Roger Adams |
+| Lyricist | Dan Shapiro |
 | Musical and Choral Director | Salvatore Dell'Isola |
 | dance music | Roger Adams |
 | dance music (additional) | Donald Pippin |
@@ -797,6 +854,7 @@ No guest appearances recorded.
 | --- | --- |
 | Casting Director | Jack Lenny |
 | Choreographer | Tony Charmoli |
+| Director | Fred F Finklehoffe |
 | Staging | Fred F Finklehoffe |
 | casting director | Jack Lenny |
 | choreographer | Tony Charmoli |
@@ -808,10 +866,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Miles White |
+| Costume Designer | Miles White |
 | Hair Styling | Ernest Adler |
+| Hair Styling by | Ernest Adler |
 | Lighting Design | George Jenkins |
+| Lighting Designer | George Jenkins |
 | Make-Up Design | Ernest Adler |
+| Make-up Designer | Ernest Adler |
 | Scenic Design | George Jenkins |
+| Scenic Designer | George Jenkins |
 | costume designer | Miles White |
 | lighting designer | George Jenkins |
 | make-up designer | Ernest Adler |
@@ -829,7 +892,7 @@ No guest appearances recorded.
 | --- | --- |
 | General Manager | Jesse Long |
 | General Press Representative | George Ross |
-| Stage Manager | Herman Shapiro |
+| Stage Manager | Herman Shapiro, Neil Hartley |
 | general manager | Jesse Long |
 | general press representative | George Ross |
 | stage manager | Herman Shapiro |
@@ -892,3 +955,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Ankles Aweigh](https://en.wikipedia.org/wiki/Ankles_Aweigh) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/ankles-aweigh-2512): opening-night credits, orchestra and understudies.

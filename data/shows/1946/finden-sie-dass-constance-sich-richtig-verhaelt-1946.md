@@ -101,16 +101,30 @@ people:
       role: "playwright"
       name: "W Somerset Maugham"
       person_id: "108604"
+    - department: "writing"
+      role: "Writer"
+      name: "W Somerset Maugham"
+      person_id: "108604"
     - department: "direction"
       role: "director (staging)"
+      name: "Maximilian Schulz"
+      person_id: "77460"
+    - department: "direction"
+      role: "Director"
       name: "Maximilian Schulz"
       person_id: "77460"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Players from Abroad"
+      person_id: "ibdbp-theplayersfromabroad"
   crew:
     - role: "stage manager"
+      name: "Bruno Hohenberg"
+      person_id: "13279"
+    - role: "Stage Manager"
       name: "Bruno Hohenberg"
       person_id: "13279"
   orchestra: []
@@ -229,6 +243,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Maximilian Schulz |
 | director (staging) | Maximilian Schulz |
 
 ## Design
@@ -239,12 +254,14 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Players from Abroad |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Bruno Hohenberg |
 | stage manager | Bruno Hohenberg |
 
 ## Orchestra
@@ -289,3 +306,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/finden-sie-dass-constance-sich-richtig-verhaelt-13028): opening-night credits, orchestra and understudies.

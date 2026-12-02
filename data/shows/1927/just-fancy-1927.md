@@ -520,6 +520,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Chiquita"
+      performer: "Mlle. Marguerite"
+      person_id: "ibdbp-mllemarguerite"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -548,10 +555,34 @@ people:
       role: "Music Orchestrator"
       name: "Maurice DePackh"
       person_id: "77127"
+    - department: "music"
+      role: "Composer"
+      name: "Joseph Meyer"
+      person_id: "99436"
+    - department: "music"
+      role: "Composer"
+      name: "Philip Charig"
+      person_id: "89687"
+    - department: "music"
+      role: "Lyricist"
+      name: "Leo Robin"
+      person_id: "66134"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Maurice DePackh"
+      person_id: "77127"
     - department: "writing"
       role: "bookwriter"
       name: "Joseph Santley"
       person_id: "59992"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Joseph Santley"
+      person_id: "59992"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Gertrude Purcell"
+      person_id: "40340"
     - department: "direction"
       role: "choreographer"
       name: "Chester Hale"
@@ -586,6 +617,14 @@ people:
       person_id: "86450"
     - department: "design"
       role: "Costume Design"
+      name: "Emery J Herrett"
+      person_id: "30566"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "P Dodd Ackerman"
+      person_id: "86450"
+    - department: "design"
+      role: "Costume Designer"
       name: "Emery J Herrett"
       person_id: "30566"
   producers:
@@ -685,6 +724,7 @@ No pre-Broadway engagement recorded.
 | Bobby Vanderpool | Charles Barron |
 | Charlie Van Bibber | Raymond Hitchcock |
 | Chiquita | Marguerite |
+| Chiquita | Mlle. Marguerite |
 | Edward Chester | Joseph Santley |
 | Edward Chester; His Royal Highness | Joseph Santley |
 | Ensemble | Ted Bradshaw |
@@ -767,8 +807,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Joseph Meyer, Philip Charig |
+| Lyricist | Leo Robin |
 | Music Orchestrator | Maurice DePackh |
 | Musical Director | Milton Schwarzwald |
+| Orchestrator | Maurice DePackh |
 | composer | Joseph Meyer |
 | lyricist | Leo Robin |
 | musical director | Milton Schwarzwald |
@@ -788,7 +831,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Emery J Herrett |
+| Costume Designer | Emery J Herrett |
 | Scenic Design | P Dodd Ackerman |
+| Scenic Designer | P Dodd Ackerman |
 | costume designer | Emery J Herrett |
 | scenic designer | P Dodd Ackerman |
 
@@ -848,3 +893,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/just-fancy-7879): opening-night credits, orchestra and understudies.

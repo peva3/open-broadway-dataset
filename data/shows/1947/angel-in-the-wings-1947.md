@@ -247,6 +247,22 @@ people:
       role: "Musical Director"
       name: "Phil Ingalls"
       person_id: "89583"
+    - department: "music"
+      role: "Composer"
+      name: "Bob Hilliard"
+      person_id: "12029"
+    - department: "music"
+      role: "Composer"
+      name: "Carl Sigman"
+      person_id: "14386"
+    - department: "music"
+      role: "Lyricist"
+      name: "Bob Hilliard"
+      person_id: "12029"
+    - department: "music"
+      role: "Lyricist"
+      name: "Carl Sigman"
+      person_id: "14386"
     - department: "writing"
       role: "sketches"
       name: "Ted Luce"
@@ -265,6 +281,22 @@ people:
       person_id: "87675"
     - department: "writing"
       role: "Sketches"
+      name: "Grace Hartman"
+      person_id: "41549"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Hank Ladd"
+      person_id: "43051"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Ted Luce"
+      person_id: "103241"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Paul Hartman"
+      person_id: "87675"
+    - department: "writing"
+      role: "Sketches by"
       name: "Grace Hartman"
       person_id: "41549"
     - department: "direction"
@@ -305,6 +337,18 @@ people:
       person_id: "24343"
     - department: "design"
       role: "Costume Design"
+      name: "Julia Sze"
+      person_id: "61037"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Designer"
       name: "Julia Sze"
       person_id: "61037"
   producers:
@@ -357,6 +401,9 @@ people:
     - role: "Press Representative"
       name: "Michael O'Shea"
       person_id: "79027"
+    - role: "General Manager"
+      name: "William Herz Jr."
+      person_id: "110849"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -629,6 +676,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Bob Hilliard, Carl Sigman |
+| Lyricist | Bob Hilliard, Carl Sigman |
 | Musical Director | Phil Ingalls |
 | lyricist | Carl Sigman |
 | music arranger | David Mann |
@@ -649,8 +698,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Julia Sze |
+| Costume Designer | Julia Sze |
 | Lighting Design | Donald Oenslager |
+| Lighting Designer | Donald Oenslager |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | costume designer | Julia Sze |
 | lighting designer | Donald Oenslager |
 
@@ -667,7 +719,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Stage Manager | Ralph Douglas |
 | Company Manager | Warren P. Munsell, Jr. |
-| General Manager | William Herz |
+| General Manager | William Herz, William Herz Jr. |
 | General Press Representative | Bill Doll |
 | Press Representative | Dick Williams, Michael O'Shea |
 | Stage Manager | Herman Glazer |
@@ -745,5 +797,6 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Angel in the Wings](https://en.wikipedia.org/wiki/Angel_in_the_Wings) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/angel-in-the-wings-1621): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

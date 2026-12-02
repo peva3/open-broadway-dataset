@@ -1241,7 +1241,7 @@ awards:
     result: "nominated"
     recipient: "Robert Wright"
     recipient_type: "person"
-    person_id: "95017"
+    person_id: "95018"
     productions:
       - "Grand Hotel"
     production_ids:
@@ -1316,7 +1316,7 @@ awards:
     result: "nominated"
     recipient: "Robert Wright"
     recipient_type: "person"
-    person_id: "95017"
+    person_id: "95018"
     productions:
       - "Grand Hotel"
     production_ids:

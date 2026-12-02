@@ -162,6 +162,10 @@ people:
       role: "Staging"
       name: "Austin Strong"
       person_id: "7801"
+    - department: "direction"
+      role: "Director"
+      name: "Austin Strong"
+      person_id: "7801"
   producers:
     - role: "producer"
       name: "John Golden"
@@ -305,6 +309,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Austin Strong |
 | Staging | Austin Strong |
 | director (staging) | Austin Strong |
 
@@ -369,3 +374,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Three Wise Fools (play)](https://en.wikipedia.org/wiki/Three_Wise_Fools_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/three-wise-fools-12100): opening-night credits, orchestra and understudies.

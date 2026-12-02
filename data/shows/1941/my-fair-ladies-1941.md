@@ -142,6 +142,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ned Tate"
+      performer: "Thomas Coley"
+      person_id: "104399"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -172,6 +179,10 @@ people:
       person_id: "109569"
     - department: "design"
       role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Watson Barratt"
       person_id: "109569"
   producers:
@@ -282,6 +293,7 @@ No pre-Broadway engagement recorded.
 | Max | Charles Furcolowe |
 | Miss Grumley | Jacqueline Susann |
 | Mrs. Belden S. Stiles | Ethel Morrison |
+| Ned Tate | Thomas Coley |
 | Ned Tate | Tom Coley |
 | Philip Gage | Vincent Donehue |
 | Richard Tolliver | Russell Hardie |
@@ -317,6 +329,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Watson Barratt |
+| Scenic Designer | Watson Barratt |
 | scenic designer | Watson Barratt |
 
 ## Producing and Management
@@ -371,3 +384,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/my-fair-ladies-1088): opening-night credits, orchestra and understudies.

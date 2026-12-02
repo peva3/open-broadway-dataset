@@ -447,6 +447,54 @@ people:
       role: "Composer"
       name: "Eddie Bienbryer"
       person_id: "pbp-eddiebienbryer"
+    - department: "music"
+      role: "Lyricist"
+      name: "George Waggoner"
+      person_id: "pbp-georgewaggoner"
+    - department: "music"
+      role: "Lyricist"
+      name: "Leo Robin"
+      person_id: "66134"
+    - department: "music"
+      role: "Lyricist"
+      name: "Edward Eliscu"
+      person_id: "27841"
+    - department: "music"
+      role: "Lyricist"
+      name: "William Walsh"
+      person_id: "111675"
+    - department: "music"
+      role: "Lyricist"
+      name: "Frank Fay"
+      person_id: "35447"
+    - department: "music"
+      role: "Lyricist"
+      name: "Willard Robison"
+      person_id: "pbp-willardrobison"
+    - department: "music"
+      role: "Lyricist"
+      name: "Howard Jackson"
+      person_id: "47441"
+    - department: "music"
+      role: "Composer"
+      name: "Edward Ward"
+      person_id: "28370"
+    - department: "music"
+      role: "Composer"
+      name: "Ralph Rainger"
+      person_id: "91154"
+    - department: "music"
+      role: "Composer"
+      name: "Willard Robison"
+      person_id: "pbp-willardrobison"
+    - department: "music"
+      role: "Composer"
+      name: "Howard Jackson"
+      person_id: "47441"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Howard Jackson"
+      person_id: "47441"
     - department: "writing"
       role: "bookwriter"
       name: "Frank Fay"
@@ -459,6 +507,14 @@ people:
       role: "Sketches"
       name: "Frank Fay"
       person_id: "35447"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Frank Fay"
+      person_id: "35447"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Nick Copeland"
+      person_id: "84655"
     - department: "direction"
       role: "Musical Numbers Staging"
       name: "Danny Dare"
@@ -477,6 +533,10 @@ people:
       person_id: "29819"
     - department: "design"
       role: "Costume Design"
+      name: "Elizabeth Zook"
+      person_id: "29819"
+    - department: "design"
+      role: "Costume Designer"
       name: "Elizabeth Zook"
       person_id: "29819"
   producers:
@@ -646,9 +706,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Composer | Eddie Bienbryer |
+| Composer | Eddie Bienbryer, Edward Ward, Howard Jackson, Ralph Rainger, Willard Robison |
+| Lyricist | Edward Eliscu, Frank Fay, George Waggoner, Howard Jackson, Leo Robin, Willard Robison, William Walsh |
 | Musical Director | Arnold Johnson |
 | Orchestrations | Howard Jackson |
+| Orchestrator | Howard Jackson |
 | composer | Edward Ward |
 | lyricist | William Walsh |
 | musical director | Arnold Johnson |
@@ -665,6 +727,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Elizabeth Zook |
+| Costume Designer | Elizabeth Zook |
 | costume designer | Elizabeth Zook |
 
 ## Producing and Management
@@ -724,3 +787,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/tattle-tales-9708): opening-night credits, orchestra and understudies.

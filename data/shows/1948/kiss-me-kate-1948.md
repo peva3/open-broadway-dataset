@@ -529,6 +529,30 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Fred Graham / Petruchio"
+      performer: "Keith Andes"
+      person_id: "62959"
+      covers: null
+      start: null
+      end: null
+    - character: "Second Man"
+      performer: "Dan Brennan"
+      person_id: "20602"
+      covers: null
+      start: null
+      end: null
+    - character: "Fred Graham / Petruchio"
+      performer: "Andrew Gainey"
+      person_id: "4701"
+      covers: null
+      start: null
+      end: null
+    - character: "Lois Lane / Bianca"
+      performer: "Joan Kibrig"
+      person_id: "55946"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -552,6 +576,18 @@ people:
       role: "Music Orchestrations"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "music"
+      role: "Composer"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "music"
+      role: "Lyricist"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
     - department: "writing"
       role: "bookwriter"
       name: "Sam Spewack"
@@ -560,6 +596,14 @@ people:
       role: "source material (based on play)"
       name: "William Shakespeare"
       person_id: "111483"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Bella Spewack"
+      person_id: "9052"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Samuel Spewack"
+      person_id: "ibdbp-samuelspewack"
     - department: "direction"
       role: "choreographer"
       name: "Hanya Holm"
@@ -588,6 +632,14 @@ people:
       role: "Asst. to the Choreographer"
       name: "Ray Harrison"
       person_id: "91530"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Hanya Holm"
+      person_id: "43141"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Ray Harrison"
+      person_id: "91530"
     - department: "design"
       role: "lighting designer"
       name: "Al Alloy"
@@ -608,6 +660,18 @@ people:
       role: "Lighting Design"
       name: "Albert Alloy"
       person_id: "1997"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Al Alloy"
+      person_id: "1532"
   producers:
     - role: "Producer"
       name: "Lemuel Ayers"
@@ -615,6 +679,9 @@ people:
     - role: "Producer"
       name: "Arnold Saint Subber"
       person_id: "6740"
+    - role: "Producer"
+      name: "Saint Subber"
+      person_id: "ibdbp-saintsubber"
   crew:
     - role: "assistant stage manager"
       name: "Bill Lilling"
@@ -658,6 +725,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Dan Brennan"
       person_id: "20602"
+    - role: "Assistant Stage Manager"
+      name: "Bill Lilling"
+      person_id: "11192"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1298,6 +1368,8 @@ Roles are alphabetical; the source does not preserve billing order.
 | Cab Driver; Stage Doorman | George Cassidy | Understudy/Swing |
 | First Man; Gremio (First Suitor); Ralph; Second Man | Noel Gordon | Understudy/Swing |
 | Fred Graham / Petruchio | Edwin Clay | Understudy/Swing |
+| Fred Graham / Petruchio | Andrew Gainey | Understudy/Swing |
+| Fred Graham / Petruchio | Keith Andes | Understudy/Swing |
 | Fred Graham / Petruchio | Ted Scott | Understudy/Swing |
 | Haberdasher | Marc Breaux | Understudy/Swing |
 | Harrison Howell | Don Mayo | Understudy/Swing |
@@ -1306,7 +1378,9 @@ Roles are alphabetical; the source does not preserve billing order.
 | Hortensio (Second Suitor) | Herbert Fields | Understudy/Swing |
 | Lilli Vanessi / Katharine | Peggy Ferris | Understudy/Swing |
 | Lois Lane / Bianca | Gay Laurence | Understudy/Swing |
+| Lois Lane / Bianca | Joan Kibrig | Understudy/Swing |
 | Paul | Fred Davis | Understudy/Swing |
+| Second Man | Dan Brennan | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1333,8 +1407,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Cole Porter |
+| Lyricist | Cole Porter |
 | Music Orchestrations | Robert Russell Bennett |
 | Musical Director | Pembroke Davenport |
+| Orchestrator | Robert Russell Bennett |
 | composer | Cole Porter |
 | musical director | Pembroke Davenport |
 | orchestrator | Robert Russell Bennett |
@@ -1343,7 +1420,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant. to the Choreographer | Ray Harrison |
 | Asst. to the Choreographer | Ray Harrison |
+| Choreographer | Hanya Holm |
 | Choreography | Hanya Holm |
 | Director | John C Wilson |
 | Staging | John C Wilson |
@@ -1356,8 +1435,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lemuel Ayers |
+| Costume Designer | Lemuel Ayers |
 | Lighting Design | Albert Alloy |
+| Lighting Designer | Al Alloy |
 | Scenic Design | Lemuel Ayers |
+| Scenic Designer | Lemuel Ayers |
 | costume designer | Lemuel Ayers |
 | lighting designer | Al Alloy |
 
@@ -1365,13 +1447,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Arnold Saint Subber, Lemuel Ayers |
+| Producer | Arnold Saint Subber, Lemuel Ayers, Saint Subber |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Assistant Stage Manager | Dan Brennan, William Lilling |
+| Assistant Stage Manager | Bill Lilling, Dan Brennan, William Lilling |
 | General Manager | C Edwin Knill |
 | Press Assistant | Madelin Blitzstein |
 | Press Representative | Dorothy Ross, George Ross |
@@ -1469,6 +1551,7 @@ During the show's intermission, the cast and crew relax in the alley behind the 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Kiss Me, Kate](https://en.wikipedia.org/wiki/Kiss_Me%2C_Kate) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/kiss-me-kate-new-century-theatre-vault-0000006183): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/kiss-me-kate-2054): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

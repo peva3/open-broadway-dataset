@@ -206,6 +206,10 @@ people:
       role: "Writer"
       name: "Cushing Donnell"
       person_id: "20153"
+    - department: "writing"
+      role: "Writer"
+      name: "Capt. Cushing Donnell"
+      person_id: "ibdbp-captcushingdonnell"
   producers:
     - role: "producer"
       name: "Cushing Donnell"
@@ -213,6 +217,9 @@ people:
     - role: "Producer"
       name: "Cushing Donnell"
       person_id: "20153"
+    - role: "Producer"
+      name: "Capt. Cushing Donnell"
+      person_id: "ibdbp-captcushingdonnell"
   crew: []
   orchestra: []
   replacements: []
@@ -354,7 +361,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Cushing Donnell |
+| Producer | Capt. Cushing Donnell, Cushing Donnell |
 | producer | Cushing Donnell |
 
 ## Stage Crew
@@ -402,3 +409,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/chinese-oneill-9402): opening-night credits, orchestra and understudies.

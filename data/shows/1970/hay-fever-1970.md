@@ -157,6 +157,10 @@ people:
       role: "Incidental Music"
       name: "Arthur Siegel"
       person_id: "7305"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Arthur Siegel"
+      person_id: "7305"
     - department: "writing"
       role: "playwright"
       name: "Noel Coward"
@@ -201,6 +205,22 @@ people:
       role: "Hair Design"
       name: "Ronald Demann"
       person_id: "95743"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Ronald Demann"
+      person_id: "95743"
   producers:
     - role: "associate producer"
       name: "Brandon Maggart"
@@ -214,6 +234,12 @@ people:
     - role: "Associate Producer"
       name: "Brandon Maggart"
       person_id: "12662"
+    - role: "Associate Producer"
+      name: "Zenon R. Mocarski, Inc."
+      person_id: "pbp-zenonrmocarskiinc"
+    - role: "Associate Producer"
+      name: "James Catusi"
+      person_id: "51324"
   crew:
     - role: "press representative"
       name: "David Roggensack"
@@ -251,6 +277,12 @@ people:
     - role: "Press Assistant"
       name: "Irene Gandy"
       person_id: "48451"
+    - role: "Production Stage Manager"
+      name: "Mortimer Halpern"
+      person_id: "81912"
+    - role: "Advertising"
+      name: "Krone-Olim Advertising, Inc."
+      person_id: "ibdbp-kroneolimadvertisinginc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -395,6 +427,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Arthur Siegel |
+| Incidental music by | Arthur Siegel |
 | composer (incidental music) | Arthur Siegel |
 
 ## Direction and Choreography
@@ -409,9 +442,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Hair Design | Ronald Demann |
+| Hair Designer | Ronald Demann |
 | Lighting Design | Ben Edwards |
+| Lighting Designer | Ben Edwards |
 | Scenic Design | Ben Edwards |
+| Scenic Designer | Ben Edwards |
 | costume designer | Jane Greenwood |
 | hair designer | Ronald De Mann |
 | lighting designer | Ben Edwards |
@@ -420,7 +457,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Brandon Maggart |
+| Associate Producer | Brandon Maggart, James Catusi, Zenon R. Mocarski, Inc. |
 | Producer | Leonard Sillman |
 | associate producer | Brandon Maggart |
 | producer | Leonard Sillman |
@@ -429,10 +466,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Krone-Olim Advertising, Inc. |
 | General Manager | Norman Maibaum |
 | Press Assistant | Irene Gandy |
 | Press Representative | David Roggensack, Howard Atlee |
-| Production Stage Manager | Mortimer V Halpern |
+| Production Stage Manager | Mortimer Halpern, Mortimer V Halpern |
 | Stage Manager | Dean McIlnay |
 | advertising | Inc. Krone-Olim Advertising |
 | general manager | Norman Maibaum |
@@ -491,4 +529,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hay Fever (play)](https://en.wikipedia.org/wiki/Hay_Fever_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/hay-fever-helen-hayes-theatre-vault-0000004489): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/hay-fever-2935): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

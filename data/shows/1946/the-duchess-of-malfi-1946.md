@@ -239,6 +239,10 @@ people:
       role: "Incidental Music"
       name: "Benjamin Britten"
       person_id: "9378"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Benjamin Britten"
+      person_id: "9378"
     - department: "writing"
       role: "playwright"
       name: "John Webster"
@@ -273,6 +277,14 @@ people:
       person_id: "43998"
     - department: "design"
       role: "Costume Design"
+      name: "Miles White"
+      person_id: "79944"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Harry Gordon Bennett"
+      person_id: "43998"
+    - department: "design"
+      role: "Costume Designer"
       name: "Miles White"
       person_id: "79944"
   producers:
@@ -319,6 +331,9 @@ people:
     - role: "Associate Press Representative"
       name: "Marian Graham"
       person_id: "73202"
+    - role: "Associate Press Representative"
+      name: "Philip Bloom"
+      person_id: "ibdbp-philipbloom"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -459,6 +474,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Benjamin Britten |
+| Incidental music by | Benjamin Britten |
 | composer | Ben Ringham |
 | composer (incidental music) | Benjamin Britten |
 | music arranger | Ignatz Strasfogel |
@@ -475,7 +491,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Miles White |
+| Costume Designer | Miles White |
 | Scenic Design | Harry Gordon Bennett |
+| Scenic Designer | Harry Gordon Bennett |
 | costume designer | Miles White |
 | scenic designer | Harry Gordon Bennett |
 
@@ -491,7 +509,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Jack Cook, Robin Morse |
-| Associate Press Representative | Marian Graham, Phillip Bloom |
+| Associate Press Representative | Marian Graham, Philip Bloom, Phillip Bloom |
 | Company Manager | Lester Al Smith |
 | General Press Representative | Jean Dalrymple |
 | General Stage Manager | Forrest Taylor |
@@ -548,3 +566,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Duchess of Malfi](https://en.wikipedia.org/wiki/The_Duchess_of_Malfi) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-duchess-of-malfi-1466): opening-night credits, orchestra and understudies.

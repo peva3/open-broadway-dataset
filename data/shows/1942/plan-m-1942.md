@@ -191,6 +191,10 @@ people:
       role: "Scenic Design"
       name: "Lemuel Ayers"
       person_id: "65915"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lemuel Ayers"
+      person_id: "65915"
   producers:
     - role: "producer"
       name: "Richard Meyers"
@@ -201,6 +205,9 @@ people:
     - role: "Producer"
       name: "Richard Meyers"
       person_id: "92984"
+    - role: "Producer"
+      name: "Aldrich & Myers"
+      person_id: "ibdbp-aldrichmyers"
   crew: []
   orchestra: []
   replacements: []
@@ -337,13 +344,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Lemuel Ayers |
+| Scenic Designer | Lemuel Ayers |
 | scenic designer | Lemuel Ayers |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Richard Aldrich, Richard Meyers |
+| Producer | Aldrich & Myers, Richard Aldrich, Richard Meyers |
 | producer | Richard Meyers |
 
 ## Stage Crew
@@ -391,3 +399,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/plan-m-1173): opening-night credits, orchestra and understudies.

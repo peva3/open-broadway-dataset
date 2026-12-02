@@ -1906,6 +1906,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Child"
+      performer: "Kenneth LeRoy"
+      person_id: "63387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Remi Martel"
+      person_id: "92102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Judy Parrish"
+      person_id: "60808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Karl Gunther, Age 9 Martin Gunther's grandchild"
+      performer: "Dickie Van Patten"
+      person_id: "23553"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -1942,6 +1970,10 @@ people:
       role: "Technical Director"
       name: "Hassard Short"
       person_id: "44615"
+    - department: "direction"
+      role: "Director"
+      name: "George S Kaufman"
+      person_id: "39348"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
@@ -1960,6 +1992,18 @@ people:
       person_id: "48549"
     - department: "design"
       role: "Lighting Design"
+      name: "Hassard Short"
+      person_id: "44615"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Hassard Short"
       person_id: "44615"
   producers:
@@ -2147,6 +2191,7 @@ No pre-Broadway engagement recorded.
 | Child | James Roland |
 | Child | Ken Leroy |
 | Child | Kenneth Casey |
+| Child | Kenneth LeRoy |
 | Child | Marilyn Jolie |
 | Child | Audrey Lodge |
 | Child | Patricia Minty |
@@ -2245,6 +2290,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | John Thomas |
 | Ensemble | Joseph Beale |
 | Ensemble | Judith Parrish |
+| Ensemble | Judy Parrish |
 | Ensemble | Jules Mann |
 | Ensemble | Julia Walsh |
 | Ensemble | Kenneth Dana |
@@ -2284,6 +2330,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Philip Pollard |
 | Ensemble | Michael Harvey |
 | Ensemble | Ray Santos |
+| Ensemble | Remi Martel |
 | Ensemble | Remi Martell |
 | Ensemble | Robert Hanley |
 | Ensemble | Robert Kerr |
@@ -2321,6 +2368,7 @@ No pre-Broadway engagement recorded.
 | Julia, Age 21; Julia, Age 21 | Barbara Wooddell |
 | Karl Gunther | David Wayne |
 | Karl Gunther, Age 9 | Dick Van Patten |
+| Karl Gunther, Age 9 Martin Gunther's grandchild | Dickie Van Patten |
 | Karl Gunther; Karl Gunther | David Wayne |
 | Karl, Age 21 | Whitner Bissell |
 | Karl, Age 21; Karl, Age 21 | Whitner Bissell |
@@ -2403,6 +2451,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George S Kaufman |
 | Staging | George S Kaufman |
 | Technical Director | Hassard Short |
 | director (staging) | George S Kaufman |
@@ -2413,8 +2462,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Irene Sharaff |
+| Costume Designer | Irene Sharaff |
 | Lighting Design | Hassard Short |
+| Lighting Designer | Hassard Short |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | costume designer | Irene Sharaff |
 | scenic designer | Donald Oenslager |
 
@@ -2482,3 +2534,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The American Way (play)](https://en.wikipedia.org/wiki/The_American_Way_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-american-way-12422): opening-night credits, orchestra and understudies.

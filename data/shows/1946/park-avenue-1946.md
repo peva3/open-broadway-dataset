@@ -210,6 +210,22 @@ people:
       role: "Musical Director"
       name: "Charles Sanford"
       person_id: "16946"
+    - department: "music"
+      role: "Composer"
+      name: "Arthur Schwartz"
+      person_id: "7290"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ira Gershwin"
+      person_id: "48353"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Nunnally Johnson"
+      person_id: "85575"
+    - department: "writing"
+      role: "Book Writer"
+      name: "George S Kaufman"
+      person_id: "39348"
     - department: "direction"
       role: "director (staging)"
       name: "George S Kaufman"
@@ -222,6 +238,10 @@ people:
       role: "Choreographer"
       name: "Helen Tamiris"
       person_id: "45632"
+    - department: "direction"
+      role: "Director"
+      name: "George S Kaufman"
+      person_id: "39348"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
@@ -238,6 +258,18 @@ people:
       role: "Costume Design"
       name: "Tina Leser"
       person_id: "pbp-tinaleser"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Tina Leser"
+      person_id: "pbp-tinaleser"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
   producers:
     - role: "Producer"
       name: "Max Gordon"
@@ -378,6 +410,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Arthur Schwartz |
+| Lyricist | Ira Gershwin |
 | Musical Director | Charles Sanford |
 | musical director | Charles Sanford |
 
@@ -386,6 +420,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Helen Tamiris |
+| Director | George S Kaufman |
 | Staging | George S Kaufman |
 | director (staging) | George S Kaufman |
 
@@ -394,8 +429,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Tina Leser |
+| Costume Designer | Tina Leser |
 | Lighting Design | Donald Oenslager |
+| Lighting Designer | Donald Oenslager |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management
@@ -455,3 +493,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Park Avenue (musical)](https://en.wikipedia.org/wiki/Park_Avenue_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/park-avenue-1475): opening-night credits, orchestra and understudies.

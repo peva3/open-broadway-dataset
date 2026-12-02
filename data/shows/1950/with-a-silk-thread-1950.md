@@ -93,6 +93,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Karen Jackson"
+      performer: "Carole Mathews"
+      person_id: "ibdbp-carolemathews"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -113,6 +120,10 @@ people:
       role: "Staging"
       name: "Elsa Shelley"
       person_id: "30270"
+    - department: "direction"
+      role: "Director"
+      name: "Elsa Shelley"
+      person_id: "30270"
     - department: "design"
       role: "costume designer"
       name: "Watson Barratt"
@@ -127,6 +138,18 @@ people:
       person_id: "109569"
     - department: "design"
       role: "Lighting Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Watson Barratt"
       person_id: "109569"
   producers:
@@ -275,6 +298,7 @@ No pre-Broadway engagement recorded.
 | Dr. Walter Lucas | Philip Huston |
 | George Lucas | William Duff |
 | Karen Jackson | Carole Matthews |
+| Karen Jackson | Carole Mathews |
 | Rose Raymond | Claire Luce |
 | Tony Fern | Phil Arthur |
 
@@ -300,6 +324,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Elsa Shelley |
 | Staging | Elsa Shelley |
 | director (staging) | Elsa Shelley |
 
@@ -308,8 +333,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Watson Barratt |
+| Costume Designer | Watson Barratt |
 | Lighting Design | Watson Barratt |
+| Lighting Designer | Watson Barratt |
 | Scenic Design | Watson Barratt |
+| Scenic Designer | Watson Barratt |
 | costume designer | Watson Barratt |
 
 ## Producing and Management
@@ -391,5 +419,6 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/with-a-silk-thread-2141): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

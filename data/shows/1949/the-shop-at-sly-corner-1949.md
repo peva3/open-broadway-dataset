@@ -100,6 +100,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Margaret Heiss"
+      performer: "Mary Macleod"
+      person_id: "76042"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -120,6 +127,10 @@ people:
       role: "Staging"
       name: "Margaret Perry"
       person_id: "72609"
+    - department: "direction"
+      role: "Director"
+      name: "Margaret Perry"
+      person_id: "72609"
     - department: "design"
       role: "scenic designer"
       name: "William Knighton"
@@ -132,6 +143,14 @@ people:
       role: "Costume Design"
       name: "William Knighton"
       person_id: "111008"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Willis Knighton"
+      person_id: "111801"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Willis Knighton"
+      person_id: "111801"
   producers:
     - role: "producer"
       name: "Gant Gaither"
@@ -239,6 +258,7 @@ No pre-Broadway engagement recorded.
 | Descius Heiss | Boris Karloff |
 | Joan Deal | Jane Lloyd Jones |
 | John Elliot | Reginald Mason |
+| Margaret Heiss | Mary Macleod |
 | Margaret Heiss | Mary McLeod |
 | Mathilde Heiss | Ethel Griffies |
 | Mrs. Catt | Una O'Connor |
@@ -267,6 +287,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Margaret Perry |
 | Staging | Margaret Perry |
 | director (staging) | Margaret Perry |
 
@@ -275,7 +296,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | William Knighton |
+| Costume Designer | Willis Knighton |
 | Scenic Design | William Knighton |
+| Scenic Designer | Willis Knighton |
 | scenic designer | William Knighton |
 
 ## Producing and Management
@@ -331,3 +354,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Shop at Sly Corner (play)](https://en.wikipedia.org/wiki/The_Shop_at_Sly_Corner_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-shop-at-sly-corner-2102): opening-night credits, orchestra and understudies.

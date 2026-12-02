@@ -206,8 +206,32 @@ people:
       role: "lyricist"
       name: "Jimmy McHugh"
       person_id: "55682"
+    - department: "music"
+      role: "Composer"
+      name: "Dorothy Fields"
+      person_id: "25071"
+    - department: "music"
+      role: "Composer"
+      name: "Jimmy McHugh"
+      person_id: "55682"
+    - department: "music"
+      role: "Lyricist"
+      name: "Dorothy Fields"
+      person_id: "25071"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jimmy McHugh"
+      person_id: "55682"
     - department: "writing"
       role: "bookwriter"
+      name: "Lew Leslie"
+      person_id: "66955"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Nat N Dorfman"
+      person_id: "83740"
+    - department: "writing"
+      role: "Book Writer"
       name: "Lew Leslie"
       person_id: "66955"
     - department: "direction"
@@ -234,6 +258,10 @@ people:
       role: "Choreographer"
       name: "Harry Crosley"
       person_id: "43872"
+    - department: "direction"
+      role: "Director"
+      name: "EC Lilley"
+      person_id: "26267"
   producers:
     - role: "Producer"
       name: "Lew Leslie"
@@ -367,6 +395,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Dorothy Fields, Jimmy McHugh |
+| Lyricist | Dorothy Fields, Jimmy McHugh |
 | lyricist | Jimmy McHugh |
 
 ## Direction and Choreography
@@ -374,7 +404,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Busby Berkeley, Harry Crosley |
-| Director | Edward Clarke Lilley, Lew Leslie |
+| Director | EC Lilley, Edward Clarke Lilley, Lew Leslie |
 | choreographer | Harry Crosley |
 | director | EC Lilley |
 
@@ -437,3 +467,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-international-review-11061): opening-night credits, orchestra and understudies.

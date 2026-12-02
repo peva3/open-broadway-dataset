@@ -788,6 +788,10 @@ people:
       role: "Assistant Choral Director"
       name: "Evelyn Burwell"
       person_id: "pbp-evelynburwell"
+    - department: "music"
+      role: "Assistant Choral Dir"
+      name: "Evelyn Burwell"
+      person_id: "pbp-evelynburwell"
     - department: "writing"
       role: "bookwriter"
       name: "Marc Connelly"
@@ -798,6 +802,10 @@ people:
       person_id: "71990"
     - department: "writing"
       role: "Suggested by Southern Sketches \"Ol' Man Adam an' His Chillun\""
+      name: "Roark Bradford"
+      person_id: "93576"
+    - department: "writing"
+      role: "Suggested on the sketches \"Ol' Man Adam an' His Chullun\" by"
       name: "Roark Bradford"
       person_id: "93576"
     - department: "direction"
@@ -816,6 +824,10 @@ people:
       role: "Technical Director"
       name: "Edward Gardiner"
       person_id: "27907"
+    - department: "direction"
+      role: "Director"
+      name: "Marc Connelly"
+      person_id: "71990"
     - department: "design"
       role: "production designer"
       name: "Robert Edmond Jones"
@@ -855,6 +867,9 @@ people:
     - role: "Press Representative"
       name: "Ethel Gordon"
       person_id: "32039"
+    - role: "General Stage Manager"
+      name: "JA Curtis"
+      person_id: "49847"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1112,6 +1127,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choral Dir | Evelyn Burwell |
 | Assistant Choral Director | Evelyn Burwell |
 | Musical Director | Hall Johnson |
 | musical director | Hall Johnson |
@@ -1120,6 +1136,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Marc Connelly |
 | Staging | Marc Connelly |
 | Technical Director | Edward Gardiner |
 | director (staging) | Marc Connelly |
@@ -1144,6 +1161,7 @@ No guest appearances recorded.
 | --- | --- |
 | General Manager | CG Stewart |
 | General Press Representative | Joseph Robie |
+| General Stage Manager | JA Curtis |
 | Press Representative | Ethel Gordon |
 | Stage Manager | Claude E Archer |
 | general manager | CG Stewart |
@@ -1200,4 +1218,5 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-green-pastures-11064): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

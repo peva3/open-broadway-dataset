@@ -131,6 +131,10 @@ people:
       role: "Assistant to the Director"
       name: "Marjorie Winfield"
       person_id: "74522"
+    - department: "direction"
+      role: "Director"
+      name: "Hume Cronyn"
+      person_id: "47793"
     - department: "design"
       role: "production designer"
       name: "Howard Bay"
@@ -167,6 +171,12 @@ people:
     - role: "Press Representative"
       name: "Nat N Dorfman"
       person_id: "83740"
+    - role: "Production Stage Manager"
+      name: "Paul A Foley"
+      person_id: "87405"
+    - role: "Press Representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -294,6 +304,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to the Director | Marjorie Winfield |
+| Director | Hume Cronyn |
 | Staging | Hume Cronyn |
 | director (staging) | Hume Cronyn |
 
@@ -316,8 +327,8 @@ No music credits recorded.
 | --- | --- |
 | Assistant Stage Manager | Marjorie Winfield |
 | Business Manager | Victor Samrock |
-| Press Representative | Nat N Dorfman |
-| Production Stage Manager | Paul Foley |
+| Press Representative | Nat Dorfman, Nat N Dorfman |
+| Production Stage Manager | Paul A Foley, Paul Foley |
 | assistant stage manager | Marjorie Winfield |
 | business manager | Victor Samrock |
 | press representative | Nat Dorfman |
@@ -371,3 +382,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hilda Crane](https://en.wikipedia.org/wiki/Hilda_Crane) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/hilda-crane-1878): opening-night credits, orchestra and understudies.

@@ -476,12 +476,20 @@ people:
       role: "Staging"
       name: "Elmer Rice"
       person_id: "30168"
+    - department: "direction"
+      role: "Director"
+      name: "Elmer Rice"
+      person_id: "30168"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
     - department: "design"
       role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Jo Mielziner"
       person_id: "55771"
   producers:
@@ -516,6 +524,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Emily Hamill"
       person_id: "30717"
+    - role: "House Manager"
+      name: "William A Brady"
+      person_id: "110147"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -708,6 +719,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Elmer Rice |
 | Staging | Elmer Rice |
 | director (staging) | Elmer Rice |
 
@@ -716,6 +728,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
@@ -730,6 +743,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Edward Downes, Emily Hamill, John Crump, Samuel S Bonnell |
+| House Manager | William A Brady |
 | Stage Manager | Glenn Coulter |
 | assistant stage manager | Emily Hamill |
 | house manager | William A Brady |
@@ -782,4 +796,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Street Scene (play)](https://en.wikipedia.org/wiki/Street_Scene_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/street-scene-10826): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

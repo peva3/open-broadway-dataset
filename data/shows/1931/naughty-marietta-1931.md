@@ -400,8 +400,20 @@ people:
       role: "Musical Director"
       name: "Louis Kroll"
       person_id: "69156"
+    - department: "music"
+      role: "Composer"
+      name: "Victor Herbert"
+      person_id: "107173"
+    - department: "music"
+      role: "Lyricist"
+      name: "Rida Johnson Young"
+      person_id: "93393"
     - department: "writing"
       role: "Libretto"
+      name: "Rida Johnson Young"
+      person_id: "93393"
+    - department: "writing"
+      role: "Book Writer"
       name: "Rida Johnson Young"
       person_id: "93393"
     - department: "direction"
@@ -420,12 +432,24 @@ people:
       role: "Staging"
       name: "Milton Aborn"
       person_id: "80047"
+    - department: "direction"
+      role: "Director"
+      name: "Alonzo Price"
+      person_id: "4020"
+    - department: "direction"
+      role: "Director"
+      name: "Milton Aborn"
+      person_id: "80047"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - department: "design"
       role: "Costume Design"
+      name: "Brooks"
+      person_id: "82660"
+    - department: "design"
+      role: "Costume Designer"
       name: "Brooks"
       person_id: "82660"
   producers:
@@ -589,6 +613,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Victor Herbert |
+| Lyricist | Rida Johnson Young |
 | Musical Director | Louis Kroll |
 | composer | Victor Herbert |
 | lyricist | Rida Johnson Young |
@@ -598,6 +624,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alonzo Price, Milton Aborn |
 | Staging | Alonzo Price, Milton Aborn |
 | art director | Charles Baatz |
 | director (staging) | Alonzo Price |
@@ -607,6 +634,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Brooks |
+| Costume Designer | Brooks |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
@@ -668,3 +696,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/naughty-marietta-erlangers-theatre-vault-0000004261): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/naughty-marietta-11440): opening-night credits, orchestra and understudies.

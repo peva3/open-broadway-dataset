@@ -73,6 +73,14 @@ people:
       role: "Costume Design"
       name: "Christian Berard"
       person_id: "17806"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Christian Berard"
+      person_id: "17806"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Christian Berard"
+      person_id: "17806"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -86,6 +94,9 @@ people:
     - role: "Producer"
       name: "The American National Theatre and Academy"
       person_id: "pbp-theamericannationaltheatreandacademy"
+    - role: "Producer"
+      name: "ANTA"
+      person_id: "ibdbp-anta"
   crew: []
   orchestra: []
   replacements: []
@@ -212,7 +223,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Christian Berard |
+| Costume Designer | Christian Berard |
 | Scenic Design | Christian Berard |
+| Scenic Designer | Christian Berard |
 | costume designer | Christian Berard |
 
 ## Producing and Management
@@ -220,7 +233,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Alfred De Liagre, Jr. |
-| Producer | La Compagnie Dramatique Francaise de Tourness, The American National Theatre and Academy |
+| Producer | ANTA, La Compagnie Dramatique Francaise de Tourness, The American National Theatre and Academy |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -271,3 +284,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The School for Wives](https://en.wikipedia.org/wiki/The_School_for_Wives) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-school-for-wives-1933): opening-night credits, orchestra and understudies.

@@ -288,12 +288,20 @@ people:
       role: "Incidental Music"
       name: "Robert Irving"
       person_id: "94283"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Robert Irving"
+      person_id: "94283"
     - department: "writing"
       role: "playwright"
       name: "William Shakespeare"
       person_id: "111483"
     - department: "writing"
       role: "Playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Writer"
       name: "William Shakespeare"
       person_id: "111483"
     - department: "direction"
@@ -324,6 +332,14 @@ people:
       role: "Costume Design"
       name: "James Bailey"
       person_id: "51191"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Bailey"
+      person_id: "51191"
+    - department: "design"
+      role: "Costume Designer"
+      name: "James Bailey"
+      person_id: "51191"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -350,6 +366,9 @@ people:
     - role: "Company Manager"
       name: "Irving Cooper"
       person_id: "48733"
+    - role: "Assistant Stage Manager"
+      name: "Richard Hepburn"
+      person_id: "92813"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -564,6 +583,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Robert Irving |
+| Incidental music by | Robert Irving |
 | Musical Director | Irving Owen |
 | composer (incidental music) | Robert Irving |
 | musical director | Irving Owen |
@@ -582,7 +602,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | James Bailey |
+| Costume Designer | James Bailey |
 | Scenic Design | James Bailey |
+| Scenic Designer | James Bailey |
 | costume designer | James Bailey |
 
 ## Producing and Management
@@ -596,7 +618,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Stage Manager | Allen Collins |
+| Assistant Stage Manager | Allen Collins, Richard Hepburn |
 | Company Manager | Irving Cooper |
 | Stage Manager | Karl Nielsen |
 | assistant stage manager | Richard Hepburn |
@@ -665,4 +687,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/as-you-like-it-cort-theatre-vault-0000003559): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/as-you-like-it-1860): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

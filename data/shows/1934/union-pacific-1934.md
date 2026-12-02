@@ -130,6 +130,14 @@ people:
       role: "Music Orchestrations"
       name: "Edward Powell"
       person_id: "28218"
+    - department: "music"
+      role: "Composer"
+      name: "Nicolas Nabokoff"
+      person_id: "84762"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Edward Powell"
+      person_id: "28218"
     - department: "writing"
       role: "playwright"
       name: "Archibald MacLeish"
@@ -168,6 +176,14 @@ people:
       person_id: "2202"
     - department: "design"
       role: "Costume Design"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Costume Designer"
       name: "Irene Sharaff"
       person_id: "48549"
   producers:
@@ -300,7 +316,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Nicolas Nabokoff |
 | Music Orchestrations | Edward Powell |
+| Orchestrator | Edward Powell |
 | composer | Nicolas Nabokoff |
 | orchestrator | Edward Powell |
 
@@ -318,7 +336,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Irene Sharaff |
+| Costume Designer | Irene Sharaff |
 | Scenic Design | Albert R Johnson |
+| Scenic Designer | Albert R Johnson |
 | costume designer | Irene Sharaff |
 | scenic designer | Albert R Johnson |
 
@@ -376,3 +396,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/union-pacific-11867): opening-night credits, orchestra and understudies.

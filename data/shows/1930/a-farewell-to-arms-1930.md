@@ -306,6 +306,10 @@ people:
       role: "Staging"
       name: "Rouben Mamoulian"
       person_id: "96432"
+    - department: "direction"
+      role: "Director"
+      name: "Rouben Mamoulian"
+      person_id: "96432"
   producers:
     - role: "producer"
       name: "A H Woods"
@@ -468,6 +472,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Rouben Mamoulian |
 | Staging | Rouben Mamoulian |
 | director (staging) | Rouben Mamoulian |
 
@@ -527,3 +532,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Farewell to Arms](https://en.wikipedia.org/wiki/A_Farewell_to_Arms) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-farewell-to-arms-9440): opening-night credits, orchestra and understudies.

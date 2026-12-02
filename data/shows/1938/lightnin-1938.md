@@ -250,6 +250,10 @@ people:
       role: "Staging"
       name: "John Golden"
       person_id: "57569"
+    - department: "direction"
+      role: "Director"
+      name: "John Golden"
+      person_id: "57569"
     - department: "design"
       role: "scenic designer"
       name: "Cirker  Robbins"
@@ -258,6 +262,10 @@ people:
       role: "Scenic Design"
       name: "Cirker &amp; Robbins"
       person_id: "pbp-cirkeramprobbins"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Cirker  Robbins"
+      person_id: "18277"
   producers:
     - role: "Producer"
       name: "John Golden"
@@ -287,6 +295,9 @@ people:
     - role: "Press Representative"
       name: "Rowland Field"
       person_id: "96452"
+    - role: "Press Representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -440,6 +451,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Golden |
 | Staging | John Golden |
 | director (staging) | John Golden |
 
@@ -448,6 +460,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Cirker &amp; Robbins |
+| Scenic Designer | Cirker  Robbins |
 | scenic designer | Cirker  Robbins |
 
 ## Producing and Management
@@ -461,7 +474,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Company Manager | Jack Potter |
-| Press Representative | Nat N Dorfman, Rowland Field |
+| Press Representative | Nat Dorfman, Nat N Dorfman, Rowland Field |
 | Producing Stage Manager | Buford Armitage |
 | Stage Manager | Michael Markham |
 | company manager | Jack Potter |
@@ -510,3 +523,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Lightnin' (play)](https://en.wikipedia.org/wiki/Lightnin%27_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/lightnin-12375): opening-night credits, orchestra and understudies.

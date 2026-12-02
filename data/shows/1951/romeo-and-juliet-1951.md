@@ -348,6 +348,10 @@ people:
       role: "Incidental Music"
       name: "David Diamond"
       person_id: "21671"
+    - department: "music"
+      role: "Incidental music by"
+      name: "David Diamond"
+      person_id: "21671"
     - department: "writing"
       role: "adaptation"
       name: "Rob Barron"
@@ -372,6 +376,14 @@ people:
       role: "Fencing choreographer"
       name: "Edward F. Lucia"
       person_id: "pbp-edwardflucia"
+    - department: "direction"
+      role: "Fencing choreographies by"
+      name: "Edward F. Lucia"
+      person_id: "pbp-edwardflucia"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Hardy William Smith"
+      person_id: "43167"
     - department: "design"
       role: "costume designer"
       name: "Oliver Messel"
@@ -396,6 +408,22 @@ people:
       role: "Business Manager for Dwight Deere Wiman"
       name: "John H. Del Bondio"
       person_id: "pbp-johnhdelbondio"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Messel"
+      person_id: "85981"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Oliver Messel"
+      person_id: "85981"
+    - department: "design"
+      role: "Hair styling and coiffures by"
+      name: "Ronald Demann"
+      person_id: "95743"
+    - department: "design"
+      role: "Business Manager for Dwight Deere Wiman"
+      name: "JH Del Bondio"
+      person_id: "49908"
   producers:
     - role: "producer"
       name: "Dwight Deere Wiman"
@@ -626,6 +654,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | David Diamond |
+| Incidental music by | David Diamond |
 | Musical Director | Robert Stanley |
 | composer | Michael Friedman |
 | composer (incidental music) | David Diamond |
@@ -635,8 +664,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Hardy William Smith |
 | Director | Peter Glenville |
 | Fencing choreographer | Edward F. Lucia |
+| Fencing choreographies by | Edward F. Lucia |
 | assistant to the director | Hardy William Smith |
 | director | Peter Glenville |
 
@@ -644,10 +675,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager for Dwight Deere Wiman | Forrest C Haring, John H. Del Bondio |
+| Business Manager for Dwight Deere Wiman | Forrest C Haring, JH Del Bondio, John H. Del Bondio |
 | Costume Design | Oliver Messel |
+| Costume Designer | Oliver Messel |
 | Hair styling and coiffures | Ronald Demann |
+| Hair styling and coiffures by | Ronald Demann |
 | Scenic Design | Oliver Messel |
+| Scenic Designer | Oliver Messel |
 | costume designer | Oliver Messel |
 
 ## Producing and Management
@@ -738,5 +772,6 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Romeo and Juliet](https://en.wikipedia.org/wiki/Romeo_and_Juliet) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/romeo-and-juliet-broadhurst-theatre-vault-0000002087): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/romeo-and-juliet-1930): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

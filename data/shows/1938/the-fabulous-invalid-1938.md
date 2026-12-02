@@ -570,6 +570,10 @@ people:
       role: "conductor"
       name: "Harry S Levant"
       person_id: "44364"
+    - department: "music"
+      role: "Conductor"
+      name: "Harry S Levant"
+      person_id: "44364"
     - department: "writing"
       role: "playwright"
       name: "George S Kaufman"
@@ -590,6 +594,10 @@ people:
       role: "Staging"
       name: "George S Kaufman"
       person_id: "39348"
+    - department: "direction"
+      role: "Director"
+      name: "George S Kaufman"
+      person_id: "39348"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
@@ -604,6 +612,14 @@ people:
       person_id: "24343"
     - department: "design"
       role: "Costume Design"
+      name: "John Hambleton"
+      person_id: "57643"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Designer"
       name: "John Hambleton"
       person_id: "57643"
   producers:
@@ -802,12 +818,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Conductor | Harry S Levant |
 | conductor | Harry S Levant |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | George S Kaufman |
 | Staging | George S Kaufman |
 | director (staging) | George S Kaufman |
 
@@ -816,7 +834,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John Hambleton |
+| Costume Designer | John Hambleton |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | costume designer | John Hambleton |
 | scenic designer | Donald Oenslager |
 
@@ -875,3 +895,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Fabulous Invalid](https://en.wikipedia.org/wiki/The_Fabulous_Invalid) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-fabulous-invalid-12386): opening-night credits, orchestra and understudies.

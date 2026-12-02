@@ -225,12 +225,20 @@ people:
       role: "Staging"
       name: "Eduardo Ciannelli"
       person_id: "27619"
+    - department: "direction"
+      role: "Director"
+      name: "Eduardo Ciannelli"
+      person_id: "27619"
     - department: "design"
       role: "scenic designer"
       name: "Thomas Farrar"
       person_id: "104464"
     - department: "design"
       role: "Scenic Design"
+      name: "Thomas Farrar"
+      person_id: "104464"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Thomas Farrar"
       person_id: "104464"
   producers:
@@ -374,6 +382,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Eduardo Ciannelli |
 | Staging | Eduardo Ciannelli |
 | director (staging) | Eduardo Ciannelli |
 
@@ -382,6 +391,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Thomas Farrar |
+| Scenic Designer | Thomas Farrar |
 | scenic designer | Thomas Farrar |
 
 ## Producing and Management
@@ -436,3 +446,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/mahogany-hall-11823): opening-night credits, orchestra and understudies.

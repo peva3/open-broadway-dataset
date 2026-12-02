@@ -323,12 +323,20 @@ people:
       role: "Writer"
       name: "Edward Knoblock"
       person_id: "28045"
+    - department: "writing"
+      role: "Writer"
+      name: "Edward Knoblauch"
+      person_id: "ibdbp-edwardknoblauch"
     - department: "direction"
       role: "director (staging)"
       name: "Julian Wylie"
       person_id: "61118"
     - department: "direction"
       role: "Staging"
+      name: "Julian Wylie"
+      person_id: "61118"
+    - department: "direction"
+      role: "Director"
       name: "Julian Wylie"
       person_id: "61118"
   producers:
@@ -496,6 +504,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Julian Wylie |
 | Staging | Julian Wylie |
 | director (staging) | Julian Wylie |
 
@@ -556,3 +565,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Good Companions (play)](https://en.wikipedia.org/wiki/The_Good_Companions_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-good-companions-11411): opening-night credits, orchestra and understudies.

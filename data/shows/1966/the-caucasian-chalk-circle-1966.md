@@ -395,6 +395,14 @@ people:
       role: "composer"
       name: "Morton Subotnick"
       person_id: "81951"
+    - department: "music"
+      role: "Composer"
+      name: "Morton Subotnick"
+      person_id: "81951"
+    - department: "music"
+      role: "Lyricist"
+      name: "Morton Subotnick"
+      person_id: "81951"
     - department: "writing"
       role: "playwright"
       name: "Bertolt Brecht"
@@ -431,6 +439,18 @@ people:
       role: "Lighting Design"
       name: "Richard Nelson"
       person_id: "93005"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Hart Stearns"
+      person_id: "51626"
+    - department: "design"
+      role: "Costume Designer"
+      name: "James Hart Stearns"
+      person_id: "51626"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Nelson"
+      person_id: "93005"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -438,6 +458,9 @@ people:
     - role: "Producer"
       name: "Lincoln Center Theater"
       person_id: "pbp-lincolncentertheater"
+    - role: "Producer"
+      name: "Repertory Theatre of Lincoln Center (under the direction of Herbert Blau and Jules Irving)"
+      person_id: "ibdbp-repertorytheatreoflincolncenterunderthedirectionofherbertbla"
   crew:
     - role: "production stage manager"
       name: "James Kershaw"
@@ -607,6 +630,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Morton Subotnick |
+| Lyricist | Morton Subotnick |
 | composer | Morton Subotnick |
 
 ## Direction and Choreography
@@ -621,8 +646,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | James Hart Stearns |
+| Costume Designer | James Hart Stearns |
 | Lighting Design | Richard Nelson |
+| Lighting Designer | Richard Nelson |
 | Scenic Design | James Hart Stearns |
+| Scenic Designer | James Hart Stearns |
 | lighting designer | Richard Nelson |
 | scenic designer | James Hart Stearns |
 
@@ -630,7 +658,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Lincoln Center Theater |
+| Producer | Lincoln Center Theater, Repertory Theatre of Lincoln Center (under the direction of Herbert Blau and Jules Irving) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -688,3 +716,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Caucasian Chalk Circle](https://en.wikipedia.org/wiki/The_Caucasian_Chalk_Circle) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-caucasian-chalk-circle-3135): opening-night credits, orchestra and understudies.

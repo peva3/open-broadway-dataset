@@ -99,6 +99,10 @@ people:
       role: "Staging"
       name: "James Light"
       person_id: "51810"
+    - department: "direction"
+      role: "Director"
+      name: "James Light"
+      person_id: "51810"
     - department: "design"
       role: "scenic designer"
       name: "Howard Bay"
@@ -109,6 +113,14 @@ people:
       person_id: "47356"
     - department: "design"
       role: "Lighting Design"
+      name: "Feder"
+      person_id: "pbp-feder"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Feder"
       person_id: "pbp-feder"
   producers:
@@ -234,6 +246,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | James Light |
 | Staging | James Light |
 | director (staging) | James Light |
 
@@ -242,7 +255,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Feder |
+| Lighting Designer | Feder |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 | scenic designer | Howard Bay |
 
 ## Producing and Management
@@ -297,3 +312,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/native-ground-12235): opening-night credits, orchestra and understudies.

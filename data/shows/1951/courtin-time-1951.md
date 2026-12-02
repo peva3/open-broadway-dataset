@@ -421,6 +421,26 @@ people:
       role: "Music and Vocal Arrangements"
       name: "Don Walker"
       person_id: "24133"
+    - department: "music"
+      role: "Composer"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Composer"
+      name: "Jack Lawrence"
+      person_id: "50406"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jack Lawrence"
+      person_id: "50406"
+    - department: "music"
+      role: "Lyricist"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Music and vocal arrangements by"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "writing"
       role: "source material (based on play)"
       name: "Eden Philpotts"
@@ -433,6 +453,10 @@ people:
       role: "Source Material (from the play \"The Farmer's Wife\")"
       name: "Eden Phillpotts"
       person_id: "26863"
+    - department: "writing"
+      role: "Book Writer"
+      name: "William Roos"
+      person_id: "111413"
     - department: "direction"
       role: "director (staging)"
       name: "Alfred Drake"
@@ -449,6 +473,10 @@ people:
       role: "Choreographer"
       name: "George Balanchine"
       person_id: "38332"
+    - department: "direction"
+      role: "Director"
+      name: "Alfred Drake"
+      person_id: "2918"
     - department: "design"
       role: "lighting designer"
       name: "Hassard Short"
@@ -469,6 +497,18 @@ people:
       role: "Costume Design"
       name: "Saul Bolasni"
       person_id: "pbp-saulbolasni"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Saul Bolasni"
+      person_id: "pbp-saulbolasni"
   producers:
     - role: "producer (in association with)"
       name: "Alexander H Cohen"
@@ -484,6 +524,9 @@ people:
       person_id: "2633"
   crew:
     - role: "stage manager"
+      name: "James Gelb"
+      person_id: "51555"
+    - role: "Stage Manager"
       name: "James Gelb"
       person_id: "51555"
   orchestra:
@@ -683,7 +726,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Don Walker, Jack Lawrence |
+| Lyricist | Don Walker, Jack Lawrence |
 | Music and Vocal Arrangements | Don Walker |
+| Music and vocal arrangements by | Don Walker |
 | Musical Director | Bill Jonson |
 | lyricist | Don Walker |
 | musical director | Bill Jonson |
@@ -693,6 +739,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | George Balanchine |
+| Director | Alfred Drake |
 | Staging | Alfred Drake |
 | choreographer | George Balanchine |
 | director (staging) | Alfred Drake |
@@ -702,8 +749,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Saul Bolasni |
+| Costume Designer | Saul Bolasni |
 | Lighting Design | Ralph Alswang |
+| Lighting Designer | Ralph Alswang |
 | Scenic Design | Ralph Alswang |
+| Scenic Designer | Ralph Alswang |
 | lighting designer | Hassard Short |
 | scenic designer | Ralph Alswang |
 
@@ -719,6 +769,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | James Gelb |
 | stage manager | James Gelb |
 
 ## Orchestra
@@ -787,5 +838,6 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Courtin' Time](https://en.wikipedia.org/wiki/Courtin%27_Time) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/courtin-time-1949): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

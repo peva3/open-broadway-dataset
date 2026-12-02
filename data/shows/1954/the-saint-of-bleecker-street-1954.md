@@ -507,8 +507,20 @@ people:
       role: "Conductor"
       name: "Samuel Krachmalnick"
       person_id: "98367"
+    - department: "music"
+      role: "Composer"
+      name: "Gian Carlo Menotti"
+      person_id: "40410"
+    - department: "music"
+      role: "Lyricist"
+      name: "Gian Carlo Menotti"
+      person_id: "40410"
     - department: "writing"
       role: "Libretto"
+      name: "Gian Carlo Menotti"
+      person_id: "40410"
+    - department: "writing"
+      role: "Libretto by"
       name: "Gian Carlo Menotti"
       person_id: "40410"
     - department: "direction"
@@ -523,6 +535,10 @@ people:
       role: "Director"
       name: "Gian Carlo Menotti"
       person_id: "40410"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Bill Butler"
+      person_id: "11062"
     - department: "design"
       role: "lighting designer"
       name: "Jean Rosenthal"
@@ -541,6 +557,18 @@ people:
       person_id: "94704"
     - department: "design"
       role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Jean Rosenthal"
       person_id: "53730"
   producers:
@@ -587,6 +615,12 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner"
       person_id: "65400"
+    - role: "Production Stage Manager"
+      name: "Richard Evans"
+      person_id: "92697"
+    - role: "Associate Press Representative"
+      name: "Robert Ullman"
+      person_id: "94916"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -801,7 +835,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Musical Director | Paul Vermel |
+| Composer | Gian Carlo Menotti |
 | Conductor | Samuel Krachmalnick, Thomas Schippers |
+| Lyricist | Gian Carlo Menotti |
 | Musical Director | Samuel Krachmalnick, Thomas Schippers |
 | lyricist | Gian Carlo Menotti |
 
@@ -809,6 +845,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Bill Butler |
 | Director | Gian Carlo Menotti |
 | assistant director | Bill Butler |
 | director | Gian Carlo Menotti |
@@ -818,8 +855,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Robert Randolph |
+| Costume Designer | Robert Randolph |
 | Lighting Design | Jean Rosenthal |
+| Lighting Designer | Jean Rosenthal |
 | Scenic Design | Robert Randolph |
+| Scenic Designer | Robert Randolph |
 | costume designer | Robert Randolph |
 | lighting designer | Jean Rosenthal |
 
@@ -835,10 +875,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Lawrence Weiner |
-| Associate Press Representative | Bob Ullman, Merle Debuskey |
+| Associate Press Representative | Bob Ullman, Merle Debuskey, Robert Ullman |
 | Company Manager | HH Light |
 | National Press Representative | Bill Doll |
-| Production Stage Manager | James Russo |
+| Production Stage Manager | James Russo, Richard Evans |
 | Stage Manager | Richard Evans |
 | advertising | Lawrence Weiner |
 | associate press representative | Robert Ullman |
@@ -904,5 +944,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Saint of Bleecker Street](https://en.wikipedia.org/wiki/The_Saint_of_Bleecker_Street) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-saint-of-bleecker-street-2490): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

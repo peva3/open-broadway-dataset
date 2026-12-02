@@ -113,6 +113,10 @@ people:
       role: "Staging"
       name: "T Daniel Frawley"
       person_id: "102767"
+    - department: "direction"
+      role: "Director"
+      name: "Daniel Frawley"
+      person_id: "20922"
   producers:
     - role: "producer"
       name: "Charles L Wagner"
@@ -238,6 +242,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Daniel Frawley |
 | Staging | T Daniel Frawley |
 | director (staging) | Daniel Frawley |
 
@@ -297,3 +302,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-springboard-7880): opening-night credits, orchestra and understudies.

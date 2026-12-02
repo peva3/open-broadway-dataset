@@ -197,12 +197,20 @@ people:
       role: "Staging"
       name: "Sam Forrest"
       person_id: "98082"
+    - department: "direction"
+      role: "Director"
+      name: "Sam Forrest"
+      person_id: "98082"
     - department: "design"
       role: "scenic designer"
       name: "Oden Waller"
       person_id: "85665"
     - department: "design"
       role: "Scenic Design"
+      name: "Oden Waller"
+      person_id: "85665"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Oden Waller"
       person_id: "85665"
   producers:
@@ -342,6 +350,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Sam Forrest |
 | Staging | Sam Forrest |
 | director (staging) | Sam Forrest |
 
@@ -350,6 +359,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Oden Waller |
+| Scenic Designer | Oden Waller |
 | scenic designer | Oden Waller |
 
 ## Producing and Management
@@ -404,3 +414,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-return-of-the-vagabond-13258): opening-night credits, orchestra and understudies.

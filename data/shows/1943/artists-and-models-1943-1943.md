@@ -338,6 +338,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Mayla"
+      person_id: "ibdbp-mayla"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -346,10 +353,46 @@ people:
       role: "composer"
       name: "Dan Shapiro"
       person_id: "20747"
+    - department: "music"
+      role: "Composer"
+      name: "Dan Shapiro"
+      person_id: "20747"
+    - department: "music"
+      role: "Composer"
+      name: "Milton Pascal"
+      person_id: "pbp-miltonpascal"
+    - department: "music"
+      role: "Composer"
+      name: "Philip Charig"
+      person_id: "89687"
+    - department: "music"
+      role: "Lyricist"
+      name: "Dan Shapiro"
+      person_id: "20747"
+    - department: "music"
+      role: "Lyricist"
+      name: "Milton Pascal"
+      person_id: "pbp-miltonpascal"
+    - department: "music"
+      role: "Lyricist"
+      name: "Philip Charig"
+      person_id: "89687"
     - department: "writing"
       role: "bookwriter"
       name: "Lou Walters"
       person_id: "68947"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Lou Walters"
+      person_id: "68947"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Don Ross"
+      person_id: "24092"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Frank Luther"
+      person_id: "pbp-frankluther"
     - department: "direction"
       role: "choreographer"
       name: "Natalie Kamarova"
@@ -360,6 +403,10 @@ people:
       person_id: "68947"
     - department: "direction"
       role: "Choreography"
+      name: "Natalie Kamarova"
+      person_id: "83823"
+    - department: "direction"
+      role: "Choreographer"
       name: "Natalie Kamarova"
       person_id: "83823"
     - department: "design"
@@ -376,6 +423,14 @@ people:
       person_id: "109569"
     - department: "design"
       role: "Costume Design"
+      name: "Kathryn Kuhn"
+      person_id: "62645"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Designer"
       name: "Kathryn Kuhn"
       person_id: "62645"
   producers:
@@ -519,6 +574,7 @@ No pre-Broadway engagement recorded.
 | Performer | Barbara Bannister |
 | Performer | Aces |
 | Performer | Ben Yost |
+| Performer | Mayla |
 | Performer | Harold and Lola |
 | Performer | Naldi |
 | Performer | Nick Long |
@@ -553,12 +609,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Dan Shapiro, Milton Pascal, Philip Charig |
+| Lyricist | Dan Shapiro, Milton Pascal, Philip Charig |
 | composer | Dan Shapiro |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Natalie Kamarova |
 | Choreography | Natalie Kamarova |
 | Director | Lou Walters |
 | choreographer | Natalie Kamarova |
@@ -568,7 +627,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Kathryn Kuhn |
+| Costume Designer | Kathryn Kuhn |
 | Scenic Design | Watson Barratt |
+| Scenic Designer | Watson Barratt |
 | costume designer | Kathryn Kuhn |
 | scenic designer | Watson Barratt |
 
@@ -634,3 +695,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Artists and Models](https://en.wikipedia.org/wiki/Artists_and_Models) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/artists-and-models-1943-1352): opening-night credits, orchestra and understudies.

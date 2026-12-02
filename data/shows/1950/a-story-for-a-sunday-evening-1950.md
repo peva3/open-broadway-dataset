@@ -65,6 +65,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Charlie Digger"
+      performer: "Earl Rowe"
+      person_id: "26431"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -75,6 +82,10 @@ people:
       person_id: "65828"
     - department: "music"
       role: "Incidental Music"
+      name: "Leighton Tiffault"
+      person_id: "65828"
+    - department: "music"
+      role: "Incidental music by"
       name: "Leighton Tiffault"
       person_id: "65828"
     - department: "writing"
@@ -119,6 +130,22 @@ people:
       person_id: "87058"
     - department: "design"
       role: "Sound Design"
+      name: "Masque Sound Engineering Company"
+      person_id: "pbp-masquesoundengineeringcompany"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Theodore Cooper"
+      person_id: "104127"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Theodore Cooper"
+      person_id: "104127"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patricia Montgomery"
+      person_id: "87058"
+    - department: "design"
+      role: "Sound Designer"
       name: "Masque Sound Engineering Company"
       person_id: "pbp-masquesoundengineeringcompany"
   producers:
@@ -267,6 +294,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Beatrice | Nan Martin |
+| Charlie Digger | Earl Rowe |
 | David | Paul Crabtree |
 | Electrician | Thomas J King |
 | Evelyn | Cloris Leachman |
@@ -291,6 +319,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Leighton Tiffault |
+| Incidental music by | Leighton Tiffault |
 | composer (incidental music) | Leighton Tiffault |
 
 ## Direction and Choreography
@@ -305,9 +334,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Patricia Montgomery |
+| Costume Designer | Patricia Montgomery |
 | Lighting Design | Theodore Cooper |
+| Lighting Designer | Theodore Cooper |
 | Scenic Design | Theodore Cooper |
+| Scenic Designer | Theodore Cooper |
 | Sound Design | Masque Sound Engineering Company |
+| Sound Designer | Masque Sound Engineering Company |
 | costume designer | Patricia Montgomery |
 | scenic designer | Theodore Cooper |
 | sound designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -381,4 +414,5 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-story-for-a-sunday-evening-1886): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

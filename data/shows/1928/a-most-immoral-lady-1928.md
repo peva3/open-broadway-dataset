@@ -177,6 +177,10 @@ people:
       role: "Scenic Design"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer"
       name: "Dwight Deere Wiman"
@@ -218,6 +222,9 @@ people:
     - role: "Press Representative"
       name: "John Peter Toohey"
       person_id: "58333"
+    - role: "General Manager"
+      name: "Forrest Haring"
+      person_id: "34440"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -356,6 +363,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
@@ -371,7 +379,7 @@ No music credits recorded.
 | --- | --- |
 | Assistant Stage Manager | Kirk Ames |
 | Company Manager | Dayton Stoddart |
-| General Manager | Forrest C Haring |
+| General Manager | Forrest C Haring, Forrest Haring |
 | Press Representative | John Peter Toohey |
 | Stage Manager | Harry Barfoot |
 | assistant stage manager | Kirk Ames |
@@ -425,3 +433,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Most Immoral Lady](https://en.wikipedia.org/wiki/A_Most_Immoral_Lady) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-most-immoral-lady-10789): opening-night credits, orchestra and understudies.

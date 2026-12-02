@@ -92,6 +92,10 @@ people:
       role: "Staging"
       name: "Martin Manulis"
       person_id: "75312"
+    - department: "direction"
+      role: "Director"
+      name: "Martin Manulis"
+      person_id: "75312"
     - department: "design"
       role: "costume designer"
       name: "Mildred Sutherland"
@@ -106,6 +110,14 @@ people:
       person_id: "90994"
     - department: "design"
       role: "Costume Design"
+      name: "Mildred Sutherland"
+      person_id: "79897"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Designer"
       name: "Mildred Sutherland"
       person_id: "79897"
   producers:
@@ -250,6 +262,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Martin Manulis |
 | Staging | Martin Manulis |
 | director (staging) | Martin Manulis |
 
@@ -258,7 +271,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Mildred Sutherland |
+| Costume Designer | Mildred Sutherland |
 | Scenic Design | Ralph Alswang |
+| Scenic Designer | Ralph Alswang |
 | costume designer | Mildred Sutherland |
 | scenic designer | Ralph Alswang |
 
@@ -329,4 +344,5 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Pride's Crossing](https://en.wikipedia.org/wiki/Pride%27s_Crossing) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/prides-crossing-1888): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

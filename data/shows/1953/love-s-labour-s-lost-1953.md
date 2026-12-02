@@ -177,6 +177,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Holofernes"
+      performer: "Philip Bourneuf"
+      person_id: "90534"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Berowne"
+      performer: "Kevin Mccarthy"
+      person_id: "99437"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -185,14 +199,30 @@ people:
       role: "musical director"
       name: "William Brooks"
       person_id: "110304"
+    - department: "music"
+      role: "Musical Director"
+      name: "William Brooks"
+      person_id: "110304"
     - department: "writing"
       role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Writer"
       name: "William Shakespeare"
       person_id: "111483"
     - department: "direction"
       role: "director (staging)"
       name: "Albert Marre"
       person_id: "2158"
+    - department: "direction"
+      role: "Director"
+      name: "Albert Marre"
+      person_id: "2158"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Richard Baldridge"
+      person_id: "92488"
     - department: "design"
       role: "costume designer"
       name: "Robert Fletcher"
@@ -201,11 +231,34 @@ people:
       role: "scenic designer"
       name: "Robert O'Hearn"
       person_id: "94613"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert O'Hearn"
+      person_id: "94613"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Robert Fletcher"
+      person_id: "94108"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
-  crew: []
+    - role: "Producer"
+      name: "New York City Drama Company"
+      person_id: "ibdbp-newyorkcitydramacompany"
+  crew:
+    - role: "Company Manager"
+      name: "Gilman Haskell"
+      person_id: "40570"
+    - role: "Stage Manager"
+      name: "Burry Fredrik"
+      person_id: "13535"
+    - role: "Stage Manager"
+      name: "Richard Baldridge"
+      person_id: "92488"
+    - role: "Press Representative"
+      name: "Philip Bloom"
+      person_id: "ibdbp-philipbloom"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -249,7 +302,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -294,11 +346,13 @@ No pre-Broadway engagement recorded.
 | Attendant | Albert Duclos |
 | Attendant | Richard Astor |
 | Berowne | Kevin McCarthy |
+| Berowne | Kevin Mccarthy |
 | Boyet | Earl Montgomery |
 | Costard | Paul Ballantyne |
 | Don Adriano de Armado | Joseph Schildkraut |
 | Dull | Frederick Hubbard Gwynne |
 | Dumain | Paul Sparer |
+| Holofernes | Philip Bourneuf |
 | Holofernes | Philip Bourneuf |
 | Jacquenetta | Priscilla Morrill |
 | Katherine | Jan Farrand |
@@ -331,18 +385,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Musical Director | William Brooks |
 | musical director | William Brooks |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Richard Baldridge |
+| Director | Albert Marre |
 | director (staging) | Albert Marre |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | Robert Fletcher |
+| Scenic Designer | Robert O'Hearn |
 | costume designer | Robert Fletcher |
 | scenic designer | Robert O'Hearn |
 
@@ -350,11 +409,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | New York City Drama Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | Gilman Haskell |
+| Press Representative | Philip Bloom |
+| Stage Manager | Burry Fredrik, Richard Baldridge |
 
 ## Orchestra
 
@@ -387,7 +451,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -399,3 +462,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/loves-labours-lost-477711): opening-night credits, orchestra and understudies.

@@ -250,12 +250,20 @@ people:
       role: "Staging"
       name: "Michael Chekhov"
       person_id: "78535"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Chekhov"
+      person_id: "78535"
     - department: "design"
       role: "scenic designer"
       name: "M Dobujinsky"
       person_id: "70621"
     - department: "design"
       role: "Scenic Design"
+      name: "M Dobujinsky"
+      person_id: "70621"
+    - department: "design"
+      role: "Scenic Designer"
       name: "M Dobujinsky"
       person_id: "70621"
   producers:
@@ -410,6 +418,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Michael Chekhov |
 | Staging | Michael Chekhov |
 | director (staging) | Michael Chekhov |
 
@@ -418,6 +427,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | M Dobujinsky |
+| Scenic Designer | M Dobujinsky |
 | scenic designer | M Dobujinsky |
 
 ## Producing and Management
@@ -475,3 +485,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Possessed (play)](https://en.wikipedia.org/wiki/The_Possessed_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-possessed-13195): opening-night credits, orchestra and understudies.

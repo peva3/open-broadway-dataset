@@ -448,12 +448,24 @@ people:
       role: "lyricist"
       name: "Harry B Smith"
       person_id: "43738"
+    - department: "music"
+      role: "Composer"
+      name: "Geoffrey O'Hara"
+      person_id: "38214"
+    - department: "music"
+      role: "Lyricist"
+      name: "Harry B Smith"
+      person_id: "43738"
     - department: "direction"
       role: "director (staging)"
       name: "Albert S Howson"
       person_id: "2226"
     - department: "direction"
       role: "Staging"
+      name: "Albert S Howson"
+      person_id: "2226"
+    - department: "direction"
+      role: "Director"
       name: "Albert S Howson"
       person_id: "2226"
   producers:
@@ -629,6 +641,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Geoffrey O'Hara |
+| Lyricist | Harry B Smith |
 | composer | Geoffrey O'Hara |
 | lyricist | Harry B Smith |
 
@@ -636,6 +650,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Albert S Howson |
 | Staging | Albert S Howson |
 | director (staging) | Albert S Howson |
 
@@ -699,3 +714,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/rogues-and-vagabonds-11113): opening-night credits, orchestra and understudies.

@@ -916,10 +916,38 @@ people:
       role: "Choral Arrangements"
       name: "William Parson"
       person_id: "111296"
+    - department: "music"
+      role: "Composer"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "music"
+      role: "Lyricist"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "music"
+      role: "Choral arrangements by"
+      name: "William Parson"
+      person_id: "111296"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Russell Bennett"
+      person_id: "96925"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Ted Royal"
+      person_id: "103270"
     - department: "writing"
       role: "bookwriter"
       name: "Herbert Fields"
       person_id: "46593"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Herbert Fields"
+      person_id: "46593"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Dorothy Fields"
+      person_id: "25071"
     - department: "direction"
       role: "director (staging)"
       name: "Hassard Short"
@@ -956,6 +984,14 @@ people:
       role: "Director, \"Girls\" and \"Abracadabra\""
       name: "Lew Kesler"
       person_id: "66952"
+    - department: "direction"
+      role: "Director"
+      name: "Hassard Short"
+      person_id: "44615"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Paul Haakon"
+      person_id: "87662"
     - department: "design"
       role: "Lighting Design"
       name: "Hassard Short"
@@ -968,6 +1004,18 @@ people:
       role: "Costume Design"
       name: "Mary Grant"
       person_id: "75818"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Mary Grant"
+      person_id: "75818"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Hassard Short"
+      person_id: "44615"
   producers:
     - role: "Producer"
       name: "Michael Todd"
@@ -1267,8 +1315,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choral Arrangements | William Parson |
+| Choral arrangements by | William Parson |
+| Composer | Cole Porter |
+| Lyricist | Cole Porter |
 | Musical Director | Harry S Levant |
 | Orchestration | Robert Russell Bennett, Ted Royal |
+| Orchestrator | Russell Bennett, Ted Royal |
 | lyricist | Cole Porter |
 | orchestrator | Ted Royal |
 | vocal music arranger | William Parson |
@@ -1278,9 +1330,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Book Director | John Kennedy |
+| Choreographer | Paul Haakon |
 | Choreography | Paul Haakon |
 | Dance Director, "Good-Will Movement" | Virginia Johnson |
 | Dance Director, Opening and "Good-Will Movement" | Dan Eckley |
+| Director | Hassard Short |
 | Director, "Girls" and "Abracadabra" | Lew Kesler |
 | Staging | Hassard Short |
 | choreographer | Lew Kessler |
@@ -1292,8 +1346,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Mary Grant |
+| Costume Designer | Mary Grant |
 | Lighting Design | Hassard Short |
+| Lighting Designer | Hassard Short |
 | Scenic Design | George Jenkins |
+| Scenic Designer | George Jenkins |
 
 ## Producing and Management
 
@@ -1369,3 +1426,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Mexican Hayride (musical)](https://en.wikipedia.org/wiki/Mexican_Hayride_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/mexican-hayride-1386): opening-night credits, orchestra and understudies.

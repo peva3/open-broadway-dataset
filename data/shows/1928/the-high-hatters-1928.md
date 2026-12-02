@@ -141,6 +141,10 @@ people:
       role: "Staging"
       name: "Ralph Murphy"
       person_id: "91136"
+    - department: "direction"
+      role: "Director"
+      name: "Ralph Murphy"
+      person_id: "91136"
   producers:
     - role: "producer"
       name: "Inc. Louis Isquith"
@@ -148,6 +152,9 @@ people:
     - role: "Producer"
       name: "Louis Isquith"
       person_id: "pbp-louisisquith"
+    - role: "Producer"
+      name: "Louis Isquith, Inc."
+      person_id: "ibdbp-louisisquithinc"
   crew: []
   orchestra: []
   replacements: []
@@ -270,6 +277,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Ralph Murphy |
 | Staging | Ralph Murphy |
 | director (staging) | Ralph Murphy |
 
@@ -281,7 +289,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Louis Isquith |
+| Producer | Louis Isquith, Louis Isquith, Inc. |
 | producer | Inc. Louis Isquith |
 
 ## Stage Crew
@@ -329,3 +337,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-high-hatters-10389): opening-night credits, orchestra and understudies.

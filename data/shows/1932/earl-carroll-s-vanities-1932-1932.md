@@ -741,8 +741,20 @@ people:
       role: "Orchestrator"
       name: "Edward Powell"
       person_id: "28218"
+    - department: "music"
+      role: "Composer"
+      name: "Harold Arlen"
+      person_id: "43203"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ted Koehler"
+      person_id: "103233"
     - department: "writing"
       role: "bookwriter"
+      name: "Jack McGowan"
+      person_id: "50487"
+    - department: "writing"
+      role: "Book Writer"
       name: "Jack McGowan"
       person_id: "50487"
     - department: "direction"
@@ -775,6 +787,14 @@ people:
       person_id: "107491"
     - department: "design"
       role: "Costume Design"
+      name: "Vincente Minnelli"
+      person_id: "107491"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Vincente Minnelli"
+      person_id: "107491"
+    - department: "design"
+      role: "Costume Designer"
       name: "Vincente Minnelli"
       person_id: "107491"
   producers:
@@ -1006,6 +1026,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Harold Arlen |
+| Lyricist | Ted Koehler |
 | Musical Director | Ray Kavanaugh |
 | Orchestrator | Edward Powell |
 | composer | Harold Arlen |
@@ -1029,7 +1051,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Vincente Minnelli |
+| Costume Designer | Vincente Minnelli |
 | Scenic Design | Vincente Minnelli |
+| Scenic Designer | Vincente Minnelli |
 | scenic designer | Vincente Minnelli |
 
 ## Producing and Management
@@ -1102,3 +1126,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/earl-carrolls-vanities-1932-11632): opening-night credits, orchestra and understudies.

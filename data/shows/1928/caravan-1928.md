@@ -180,6 +180,10 @@ people:
       role: "Staging"
       name: "Rollo Lloyd"
       person_id: "95552"
+    - department: "direction"
+      role: "Director"
+      name: "Rollo Lloyd"
+      person_id: "95552"
   producers:
     - role: "producer"
       name: "Richard Herndon"
@@ -187,6 +191,9 @@ people:
     - role: "Producer"
       name: "Richard G Herndon"
       person_id: "92740"
+    - role: "Producer"
+      name: "Richard Herndon"
+      person_id: "92815"
   crew: []
   orchestra: []
   replacements: []
@@ -314,6 +321,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Rollo Lloyd |
 | Staging | Rollo Lloyd |
 | director (staging) | Rollo Lloyd |
 
@@ -325,7 +333,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Richard G Herndon |
+| Producer | Richard G Herndon, Richard Herndon |
 | producer | Richard Herndon |
 
 ## Stage Crew
@@ -373,3 +381,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/caravan-10666): opening-night credits, orchestra and understudies.

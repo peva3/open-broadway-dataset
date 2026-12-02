@@ -162,6 +162,10 @@ people:
       role: "Staging"
       name: "Fred Eric"
       person_id: "36392"
+    - department: "direction"
+      role: "Director"
+      name: "Fred Eric"
+      person_id: "36392"
     - department: "design"
       role: "scenic designer"
       name: "Roy LaPaugh"
@@ -172,6 +176,14 @@ people:
       person_id: "pbp-stanleyfort"
     - department: "design"
       role: "Scenic Design"
+      name: "Roy LaPaugh"
+      person_id: "96566"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Stanley Fort"
+      person_id: "pbp-stanleyfort"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Roy LaPaugh"
       person_id: "96566"
   producers:
@@ -306,6 +318,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Fred Eric |
 | Staging | Fred Eric |
 | director (staging) | Fred Eric |
 
@@ -314,6 +327,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Roy LaPaugh, Stanley Fort |
+| Scenic Designer | Roy LaPaugh, Stanley Fort |
 | scenic designer | Roy LaPaugh |
 
 ## Producing and Management
@@ -368,3 +382,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-mountain-11754): opening-night credits, orchestra and understudies.

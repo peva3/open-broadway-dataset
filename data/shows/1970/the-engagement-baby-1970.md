@@ -185,6 +185,10 @@ people:
       role: "Incidental Music"
       name: "Charles Gross"
       person_id: "16376"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Charles Gross"
+      person_id: "16376"
     - department: "writing"
       role: "playwright"
       name: "Stanley Shapiro"
@@ -225,6 +229,18 @@ people:
       role: "Lighting Design"
       name: "Jules Fisher"
       person_id: "60857"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
   producers:
     - role: "producer"
       name: "JI Rodale"
@@ -238,7 +254,16 @@ people:
     - role: "Producer"
       name: "JI Rodale"
       person_id: "49923"
-  crew: []
+  crew:
+    - role: "Production Stage Manager"
+      name: "William Dodds"
+      person_id: "110504"
+    - role: "General Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "Press Representative"
+      name: "Warren Pincus"
+      person_id: "109544"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -280,7 +305,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -364,6 +388,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Charles Gross |
+| Incidental music by | Charles Gross |
 | composer (incidental music) | Charles Gross |
 
 ## Direction and Choreography
@@ -378,8 +403,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Lighting Design | Jules Fisher |
+| Lighting Designer | Jules Fisher |
 | Scenic Design | Robin Wagner |
+| Scenic Designer | Robin Wagner |
 | costume designer | Ann Roth |
 | lighting designer | Jules Fisher |
 | scenic designer | Robin Wagner |
@@ -394,7 +422,11 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| General Press Representative | Max Eisen |
+| Press Representative | Warren Pincus |
+| Production Stage Manager | William Dodds |
 
 ## Orchestra
 
@@ -428,7 +460,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -440,3 +471,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-engagement-baby-3082): opening-night credits, orchestra and understudies.

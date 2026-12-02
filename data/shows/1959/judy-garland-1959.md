@@ -313,6 +313,10 @@ people:
       role: "Orchestrator"
       name: "Skip Martin"
       person_id: "100385"
+    - department: "music"
+      role: "Choral Direction by"
+      name: "Robert Lenn"
+      person_id: "94407"
     - department: "direction"
       role: "director (staging)"
       name: "Richard Barstow"
@@ -323,6 +327,10 @@ people:
       person_id: "92501"
     - department: "direction"
       role: "Choreographer"
+      name: "Richard Barstow"
+      person_id: "92501"
+    - department: "direction"
+      role: "Director"
       name: "Richard Barstow"
       person_id: "92501"
     - department: "design"
@@ -345,6 +353,18 @@ people:
       role: "Lighting Design"
       name: "Jean Rosenthal"
       person_id: "53730"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "associate to the producer"
       name: "Jack McClendon"
@@ -358,6 +378,12 @@ people:
     - role: "Producer"
       name: "Sid Luft"
       person_id: "100033"
+    - role: "Producer"
+      name: "Sidney Luft"
+      person_id: "100124"
+    - role: "Associate to the Producer"
+      name: "Jack McClendon"
+      person_id: "50479"
   crew:
     - role: "business manager"
       name: "Emmett R Callahan"
@@ -528,6 +554,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choral Direction | Robert Lenn |
+| Choral Direction by | Robert Lenn |
 | Musical Director | Gordon Jenkins |
 | Orchestrator | Skip Martin |
 | musical director | Gordon Jenkins |
@@ -538,6 +565,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Richard Barstow |
+| Director | Richard Barstow |
 | Staging | Richard Barstow |
 | director (staging) | Richard Barstow |
 
@@ -546,8 +574,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Irene Sharaff |
+| Costume Designer | Irene Sharaff |
 | Lighting Design | Jean Rosenthal |
+| Lighting Designer | Jean Rosenthal |
 | Scenic Design | Irene Sharaff |
+| Scenic Designer | Irene Sharaff |
 | lighting designer | Jean Rosenthal |
 | scenic designer | Irene Sharaff |
 
@@ -555,7 +586,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Sid Luft, The Children's Asthma Research Institute and Hospital |
+| Associate to the Producer | Jack McClendon |
+| Producer | Sid Luft, Sidney Luft, The Children's Asthma Research Institute and Hospital |
 | associate to the producer | Jack McClendon |
 | producer | Sidney Luft |
 
@@ -616,3 +648,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Judy Garland](https://en.wikipedia.org/wiki/Judy_Garland) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/judy-garland-13434): opening-night credits, orchestra and understudies.

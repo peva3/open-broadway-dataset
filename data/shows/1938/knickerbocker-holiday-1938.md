@@ -394,10 +394,30 @@ people:
       role: "Orchestrations"
       name: "Kurt Weill"
       person_id: "64241"
+    - department: "music"
+      role: "Composer"
+      name: "Kurt Weill"
+      person_id: "64241"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Kurt Weill"
+      person_id: "64241"
+    - department: "music"
+      role: "Lyricist"
+      name: "Maxwell Anderson"
+      person_id: "77521"
+    - department: "music"
+      role: "Musical Director"
+      name: "Maurice de+Abravanel"
+      person_id: "77256"
     - department: "writing"
       role: "Source Material (inspired by \"Knickerbocker History of New York\")"
       name: "Washington Irving"
       person_id: "pbp-washingtonirving"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Maxwell Anderson"
+      person_id: "77521"
     - department: "direction"
       role: "director (staging)"
       name: "Joshua Logan"
@@ -424,6 +444,14 @@ people:
       person_id: "55771"
     - department: "design"
       role: "Costume Design"
+      name: "Frank Bevan"
+      person_id: "35223"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
       name: "Frank Bevan"
       person_id: "35223"
   producers:
@@ -633,8 +661,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Musical Director | Maurice Abravanel |
+| Composer | Kurt Weill |
+| Lyricist | Maxwell Anderson |
+| Musical Director | Maurice Abravanel, Maurice de+Abravanel |
 | Orchestrations | Kurt Weill |
+| Orchestrator | Kurt Weill |
 | composer | Kurt Weill |
 | lyricist | Maxwell Anderson |
 | music arranger | Kurt Weill |
@@ -654,7 +685,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Frank Bevan |
+| Costume Designer | Frank Bevan |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 
 ## Producing and Management
 
@@ -724,3 +757,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Knickerbocker Holiday](https://en.wikipedia.org/wiki/Knickerbocker_Holiday) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/knickerbocker-holiday-11587): opening-night credits, orchestra and understudies.

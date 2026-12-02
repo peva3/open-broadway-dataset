@@ -408,6 +408,30 @@ people:
       role: "Musical Director"
       name: "George Schick"
       person_id: "39379"
+    - department: "music"
+      role: "Lyricist"
+      name: "Harry Graham"
+      person_id: "44001"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ira Cobb"
+      person_id: "pbp-iracobb"
+    - department: "music"
+      role: "Lyricist"
+      name: "Karl Farkas"
+      person_id: "61889"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Harry Graham"
+      person_id: "44001"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Ira Cobb"
+      person_id: "pbp-iracobb"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Karl Farkas"
+      person_id: "61889"
     - department: "direction"
       role: "choreographer"
       name: "Henry Shwarze"
@@ -442,6 +466,18 @@ people:
       person_id: "42755"
     - department: "design"
       role: "Lighting Design"
+      name: "Milton Lowe"
+      person_id: "80103"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "HA Condell"
+      person_id: "42755"
+    - department: "design"
+      role: "Costume Designer"
+      name: "HA Condell"
+      person_id: "42755"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Milton Lowe"
       person_id: "80103"
   producers:
@@ -488,6 +524,12 @@ people:
     - role: "Press Representative"
       name: "Martha Dreiblatt"
       person_id: "75065"
+    - role: "Assistant Stage Manager"
+      name: "Edward Groag"
+      person_id: "27931"
+    - role: "Press Representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -642,6 +684,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Lyricist | Harry Graham, Ira Cobb, Karl Farkas |
 | Musical Director | George Schick |
 | lyricist | Harry Graham |
 | music arranger | Felix Guenther |
@@ -661,8 +704,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | HA Condell |
+| Costume Designer | HA Condell |
 | Lighting Design | Milton Lowe |
+| Lighting Designer | Milton Lowe |
 | Scenic Design | HA Condell |
+| Scenic Designer | HA Condell |
 | lighting designer | Milton Lowe |
 | scenic designer | HA Condell |
 
@@ -677,10 +723,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Edward Groag |
 | Business Manager | Felix G Gerstman |
 | Company Manager | Charles Stewart |
 | General Manager | Jacob L Steisel |
-| Press Representative | Karl N Bernstein, Martha Dreiblatt |
+| Press Representative | Karl Bernstein, Karl N Bernstein, Martha Dreiblatt |
 | Stage Manager | Monroe Manning |
 | assistant stage manager | Edward Groag |
 | business manager | Felix G Gerstman |
@@ -741,3 +788,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/yours-is-my-heart-1453/): opening-night credits, orchestra and understudies.

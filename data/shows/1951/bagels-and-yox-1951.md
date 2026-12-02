@@ -240,6 +240,10 @@ people:
       role: "Lighting Design"
       name: "Bruno Maine"
       person_id: "13280"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Bruno Maine"
+      person_id: "13280"
   producers:
     - role: "producer"
       name: "John Pransky"
@@ -278,7 +282,17 @@ people:
     - role: "Press Representative"
       name: "Max Ernest Hecht"
       person_id: "pbp-maxernesthecht"
-  orchestra: []
+    - role: "Company Manager"
+      name: "Jesse Long"
+      person_id: "55119"
+    - role: "Production Manager"
+      name: "Frank Tishman"
+      person_id: "36020"
+  orchestra:
+    - instrument: "Piano"
+      performer: "Curt Bell"
+      person_id: "ibdbp-curtbell"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -324,7 +338,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -427,6 +440,7 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Bruno Maine |
+| Lighting Designer | Bruno Maine |
 | lighting designer | Bruno Maine |
 
 ## Producing and Management
@@ -441,9 +455,10 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | William Levine |
+| Company Manager | Jesse Long, William Levine |
 | General Manager | Arthur Sommer |
 | Press Representative | Charles Washburn, Max Ernest Hecht |
+| Production Manager | Frank Tishman |
 | company manager | William Levine |
 | general manager | Arthur Sommer |
 | press representative | Charles Washburn |
@@ -451,7 +466,9 @@ No direction and choreography credits recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Piano | Curt Bell |
 
 ## Other Credits
 
@@ -501,7 +518,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
@@ -512,4 +528,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/bagels-and-yox-1954): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

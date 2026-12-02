@@ -442,6 +442,34 @@ people:
       role: "Music Orchestrator"
       name: "Walter Paul"
       person_id: "pbp-walterpaul"
+    - department: "music"
+      role: "Composer"
+      name: "Harry Revel"
+      person_id: "44337"
+    - department: "music"
+      role: "Lyricist"
+      name: "Arnold B Horwitt"
+      person_id: "6696"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Joe Glover"
+      person_id: "56331"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Ted Royal"
+      person_id: "103270"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Walter Paul"
+      person_id: "pbp-walterpaul"
     - department: "writing"
       role: "bookwriter"
       name: "Sam Perrin"
@@ -450,6 +478,14 @@ people:
       role: "Costume Design from sketches"
       name: "Raoul Pène+Du+Bois"
       person_id: "91409"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Sam Perrin"
+      person_id: "98171"
+    - department: "writing"
+      role: "Book Writer"
+      name: "George Balzer"
+      person_id: "pbp-georgebalzer"
     - department: "direction"
       role: "director"
       name: "Edward Reveaux"
@@ -484,6 +520,18 @@ people:
       person_id: "38939"
     - department: "design"
       role: "Costume Design"
+      name: "Willa Kim"
+      person_id: "110069"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Costume Designer"
       name: "Willa Kim"
       person_id: "110069"
   producers:
@@ -704,8 +752,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Harry Revel |
+| Lyricist | Arnold B Horwitt |
 | Music Orchestrator | Don Walker, Hans Spialek, Joe Glover, Ted Royal, Walter Paul |
 | Musical Director | Will Irwin |
+| Orchestrator | Don Walker, Hans Spialek, Joe Glover, Ted Royal, Walter Paul |
 | composer | Harry Revel |
 | lyricist | Arnold B Horwitt |
 | music arranger | H Clay Warnick |
@@ -726,8 +777,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Willa Kim |
+| Costume Designer | Willa Kim |
 | Lighting Design | George Jenkins |
+| Lighting Designer | George Jenkins |
 | Scenic Design | George Jenkins |
+| Scenic Designer | George Jenkins |
 | costume designer | Willa Kim |
 | lighting designer | George Jenkins |
 
@@ -803,3 +857,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Are You with It? (musical)](https://en.wikipedia.org/wiki/Are_You_with_It%3F_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/are-you-with-it-1739): opening-night credits, orchestra and understudies.

@@ -212,6 +212,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mrs. Rasmussen"
+      performer: "Kasia Orzazewski"
+      person_id: "61969"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman"
+      performer: "Bert James"
+      person_id: "ibdbp-bertjames"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -252,6 +266,14 @@ people:
       role: "Costume Design"
       name: "Kermit Love"
       person_id: "63555"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Joseph B Platt"
+      person_id: "59400"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Kermit Love"
+      person_id: "63555"
   producers:
     - role: "producer"
       name: "Katharine Brown"
@@ -262,7 +284,16 @@ people:
     - role: "Producer"
       name: "John H. Del Bondio"
       person_id: "pbp-johnhdelbondio"
-  crew: []
+    - role: "Producer"
+      name: "Brown and Del Bondio"
+      person_id: "ibdbp-brownanddelbondio"
+  crew:
+    - role: "Stage Manager"
+      name: "James Gelb"
+      person_id: "51555"
+    - role: "Press Representative"
+      name: "Michael Goldreyer"
+      person_id: "78708"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -306,7 +337,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -369,10 +399,12 @@ No pre-Broadway engagement recorded.
 | Mrs. Katz | Marie Kenney |
 | Mrs. Miller | Cynthia Latham |
 | Mrs. Rasmussen | Kasia Orgazewski |
+| Mrs. Rasmussen | Kasia Orzazewski |
 | Mrs. Rasmussen's Daughter | Wanda Sponder |
 | Pinky Kennedy | Thomas McElhany |
 | Pinky Kennedy | Tom McElhany |
 | Policeman | Herbert James |
+| Policeman | Bert James |
 | Shipyard Worker | Bruno Wick |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -405,7 +437,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Kermit Love |
+| Costume Designer | Kermit Love |
 | Scenic Design | Joseph B Platt |
+| Scenic Designer | Joseph B Platt |
 | costume designer | Kermit Love |
 | scenic designer | Joseph B Platt |
 
@@ -413,12 +447,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | John H. Del Bondio, Katharine Brown |
+| Producer | Brown and Del Bondio, John H. Del Bondio, Katharine Brown |
 | producer | Katharine Brown |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Press Representative | Michael Goldreyer |
+| Stage Manager | James Gelb |
 
 ## Orchestra
 
@@ -449,7 +486,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -461,3 +497,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/suds-in-your-eye-1378): opening-night credits, orchestra and understudies.

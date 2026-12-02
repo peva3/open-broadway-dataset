@@ -465,11 +465,59 @@ people:
       name: "Paul Lannin"
       person_id: "87772"
     - department: "music"
+      role: "Composer"
+      name: "Herman Hupfeld"
+      person_id: "pbp-hermanhupfeld"
+    - department: "music"
+      role: "Composer"
+      name: "Louis Alter"
+      person_id: "68983"
+    - department: "music"
+      role: "Composer"
+      name: "Norma Gregg"
+      person_id: "pbp-normagregg"
+    - department: "music"
+      role: "Composer"
+      name: "Paul Lannin"
+      person_id: "87772"
+    - department: "music"
+      role: "Composer"
+      name: "Creamer and Johnson"
+      person_id: "pbp-creamerandjohnson"
+    - department: "music"
+      role: "Lyricist"
+      name: "Louis Alter"
+      person_id: "68983"
+    - department: "music"
+      role: "Lyricist"
+      name: "Norma Gregg"
+      person_id: "pbp-normagregg"
+    - department: "music"
+      role: "Lyricist"
+      name: "Herman Hupfeld"
+      person_id: "pbp-hermanhupfeld"
+    - department: "music"
+      role: "Lyricist"
+      name: "Paul Lannin"
+      person_id: "87772"
+    - department: "music"
+      role: "Lyricist"
+      name: "Henry Creamer"
+      person_id: "46064"
+    - department: "music"
+      role: "Lyricist"
+      name: "Creamer and Johnson"
+      person_id: "pbp-creamerandjohnson"
+    - department: "music"
       role: "Orchestrator"
       name: "Charles Grant"
       person_id: "16369"
     - department: "writing"
       role: "bookwriter"
+      name: "George Kelly"
+      person_id: "38959"
+    - department: "writing"
+      role: "Book Writer"
       name: "George Kelly"
       person_id: "38959"
     - department: "writing"
@@ -490,6 +538,10 @@ people:
       person_id: "104115"
     - department: "direction"
       role: "Staging"
+      name: "George Kelly"
+      person_id: "38959"
+    - department: "direction"
+      role: "Director"
       name: "George Kelly"
       person_id: "38959"
     - department: "design"
@@ -670,6 +722,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Creamer and Johnson, Herman Hupfeld, Louis Alter, Norma Gregg, Paul Lannin |
+| Lyricist | Creamer and Johnson, Henry Creamer, Herman Hupfeld, Louis Alter, Norma Gregg, Paul Lannin |
 | Orchestrator | Charles Grant |
 | composer/lyricist | Paul Lanin |
 | composer/lyricist (additional) | Joseph Bayer |
@@ -682,6 +736,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Kelly |
 | Staging | George Kelly |
 | ballet staging | Theodore Bekefi |
 | dance/ensemble staging | Sam Rose |
@@ -751,3 +806,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-la-carte-10348): opening-night credits, orchestra and understudies.

@@ -119,6 +119,10 @@ people:
       role: "Scenic Design"
       name: "Robert Davison"
       person_id: "93965"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Davison"
+      person_id: "93965"
   producers:
     - role: "producer"
       name: "John C Wilson"
@@ -157,6 +161,12 @@ people:
     - role: "Company Manager"
       name: "Lawrence Farrell"
       person_id: "65290"
+    - role: "General Press Representative"
+      name: "Joseph Heidt"
+      person_id: "90523"
+    - role: "Press Representative"
+      name: "Peggy Phillips"
+      person_id: "88661"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -292,6 +302,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Robert Davison |
+| Scenic Designer | Robert Davison |
 | scenic designer | Robert Davison |
 
 ## Producing and Management
@@ -307,6 +318,8 @@ No music credits recorded.
 | --- | --- |
 | Company Manager | Lawrence Farrell |
 | General Manager | C Edwin Knill |
+| General Press Representative | Joseph Heidt |
+| Press Representative | Peggy Phillips |
 | Production Manager | Martin Manulis |
 | Stage Manager | Charles Bowden, Charva Chester |
 | company manager | Lawrence Farrell |
@@ -357,3 +370,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [O Mistress Mine](https://en.wikipedia.org/wiki/O_Mistress_Mine) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/o-mistress-mine-1767): opening-night credits, orchestra and understudies.

@@ -113,6 +113,10 @@ people:
       role: "Scenic Design"
       name: "Geoffrey Nares"
       person_id: "38212"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Geoffrey Nares"
+      person_id: "38212"
   producers:
     - role: "producer"
       name: "John C Wilson"
@@ -251,6 +255,7 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Geoffrey Nares |
+| Scenic Designer | Geoffrey Nares |
 | scenic designer | Geoffrey Nares |
 
 ## Producing and Management
@@ -305,3 +310,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [George and Margaret](https://en.wikipedia.org/wiki/George_and_Margaret) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/george-and-margaret-12283): opening-night credits, orchestra and understudies.

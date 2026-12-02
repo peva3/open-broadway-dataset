@@ -211,6 +211,22 @@ people:
       role: "Make-Up Design"
       name: "William H Zauder"
       person_id: "110783"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bernard Rudofsky"
+      person_id: "9679"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "William H Zauder"
+      person_id: "110783"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -386,9 +402,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Bernard Rudofsky |
+| Costume Designer | Bernard Rudofsky |
 | Lighting Design | Boris Aronson |
+| Lighting Designer | Boris Aronson |
 | Make-Up Design | William H Zauder |
+| Make-up Designer | William H Zauder |
 | Scenic Design | Boris Aronson |
+| Scenic Designer | Boris Aronson |
 | costume designer | Bernard Rudofsky |
 | lighting designer | Boris Aronson |
 | make-up designer | William H Zauder |
@@ -459,3 +479,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/barefoot-in-athens-1971): opening-night credits, orchestra and understudies.

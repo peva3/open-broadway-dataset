@@ -256,6 +256,30 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Sandy"
+      performer: "Jane Hallaren"
+      person_id: "52599"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss MacKay, Sister Helena"
+      performer: "Janice Mars"
+      person_id: "52993"
+      covers: null
+      start: null
+      end: null
+    - character: "Gordon Lowther"
+      performer: "Brooks Morton"
+      person_id: "13096"
+      covers: null
+      start: null
+      end: null
+    - character: "Jean Brodie"
+      performer: "Tudi Wiggins"
+      person_id: "106299"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -263,10 +287,18 @@ people:
       role: "Incidental Music composed and arranged"
       name: "John Cook"
       person_id: "pbp-johncook"
+    - department: "music"
+      role: "Incidental music composed and arranged by"
+      name: "John Cook"
+      person_id: "pbp-johncook"
     - department: "writing"
       role: "Writer"
       name: "Jay Presson Allen"
       person_id: "53337"
+    - department: "writing"
+      role: "Writer"
+      name: "Jay Allen"
+      person_id: "ibdbp-jayallen"
     - department: "direction"
       role: "director"
       name: "Michael Langham"
@@ -303,6 +335,30 @@ people:
       role: "Costume Design"
       name: "Jane Greenwood"
       person_id: "52592"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Associate Designer"
+      name: "Paul Trautvetter"
+      person_id: "88050"
+    - department: "design"
+      role: "Assistant Designer"
+      name: "John Jensen"
+      person_id: "57841"
+    - department: "design"
+      role: "Assistant Designer"
+      name: "Leor C Warner"
+      person_id: "66574"
   producers:
     - role: "assistant to the producer"
       name: "Malcolm Wells"
@@ -316,6 +372,9 @@ people:
     - role: "Producer"
       name: "Robert Whitehead"
       person_id: "94992"
+    - role: "Assistant to the Producer"
+      name: "Malcolm Wells"
+      person_id: "71793"
   crew:
     - role: "production stage manager"
       name: "Harry Young"
@@ -374,6 +433,9 @@ people:
     - role: "Stage Manager"
       name: "Phil King"
       person_id: "89588"
+    - role: "Second Assistant. Stage Manager"
+      name: "Jim Oyster"
+      person_id: "55533"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -542,11 +604,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Gordon Lowther | Brooks Morton | Understudy/Swing |
+| Jean Brodie | Tudi Wiggins | Understudy/Swing |
 | Jean Brodie | Denise Huot | Understudy/Swing |
 | Jenny | Jane Actman | Understudy/Swing |
 | Mary MacGregor; Monica | Nora Heflin | Understudy/Swing |
 | Miss MacKay | Sheila Coonan | Understudy/Swing |
+| Miss MacKay, Sister Helena | Janice Mars | Understudy/Swing |
 | Mr. Perry | Jim Oyster | Understudy/Swing |
+| Sandy | Jane Hallaren | Understudy/Swing |
 | Sandy; Sister Helena | Roberta Maxwell | Understudy/Swing |
 
 ## Cast Replacements
@@ -570,6 +636,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music composed and arranged | John Cook |
+| Incidental music composed and arranged by | John Cook |
 
 ## Direction and Choreography
 
@@ -583,9 +650,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Designer | John Jensen, Leor C Warner |
+| Associate Designer | Paul Trautvetter |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | associate designer | Paul Trautvetter |
 | costume designer | Jane Greenwood |
 | lighting designer | Jo Mielziner |
@@ -594,6 +666,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Malcolm Wells |
 | Producer | Robert Whitehead |
 | assistant to the producer | Malcolm Wells |
 | producer | Robert Whitehead |
@@ -612,6 +685,7 @@ No guest appearances recorded.
 | Press Representative | Seymour Krawitz |
 | Production Stage Manager | Harry Young |
 | Second Assistant Stage Manager | Jim Oyster |
+| Second Assistant. Stage Manager | Jim Oyster |
 | Stage Manager | Phil King |
 | advertising | Hy Jacobs |
 | assistant stage manager | William Webster |
@@ -679,4 +753,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Prime of Miss Jean Brodie (film)](https://en.wikipedia.org/wiki/The_Prime_of_Miss_Jean_Brodie_%28film%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-prime-of-miss-jean-brodie-3114): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

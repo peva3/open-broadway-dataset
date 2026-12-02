@@ -504,10 +504,34 @@ people:
       role: "Conductor"
       name: "Al Goodman"
       person_id: "1586"
+    - department: "music"
+      role: "Composer"
+      name: "Ray Henderson"
+      person_id: "91535"
+    - department: "music"
+      role: "Lyricist"
+      name: "BG DeSylva"
+      person_id: "7993"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lew Brown"
+      person_id: "66922"
+    - department: "music"
+      role: "Conductor"
+      name: "Alfred Goodman"
+      person_id: "2946"
     - department: "writing"
       role: "bookwriter"
       name: "Laurence Schwab"
       person_id: "65142"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Laurence Schwab"
+      person_id: "65142"
+    - department: "writing"
+      role: "Book Writer"
+      name: "BG DeSylva"
+      person_id: "7993"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Bobby Connolly"
@@ -544,6 +568,10 @@ people:
       role: "Costume Designer"
       name: "Kiviette"
       person_id: "pbp-kiviette"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
   producers:
     - role: "producer"
       name: "Laurence Schwab"
@@ -733,7 +761,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Conductor | Al Goodman |
+| Composer | Ray Henderson |
+| Conductor | Al Goodman, Alfred Goodman |
+| Lyricist | BG DeSylva, Lew Brown |
 | conductor | Alfred Goodman |
 
 ## Direction and Choreography
@@ -752,6 +782,7 @@ No guest appearances recorded.
 | --- | --- |
 | Costume Designer | Kiviette |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Donald Oenslager |
 
@@ -824,3 +855,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Good News (musical)](https://en.wikipedia.org/wiki/Good_News_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/good-news-10358): opening-night credits, orchestra and understudies.

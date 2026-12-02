@@ -437,6 +437,18 @@ people:
       role: "composer"
       name: "Jimmy Johnson"
       person_id: "55667"
+    - department: "music"
+      role: "Composer"
+      name: "Jimmy Johnson"
+      person_id: "55667"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jo Trent"
+      person_id: "55785"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Charles Tazewell"
+      person_id: "17043"
     - department: "direction"
       role: "director"
       name: "Jimmy Johnson"
@@ -447,6 +459,14 @@ people:
       person_id: "104153"
     - department: "design"
       role: "Costume Design"
+      name: "Mahieu"
+      person_id: "pbp-mahieu"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Theodore Kahn"
+      person_id: "104153"
+    - department: "design"
+      role: "Costume Designer"
       name: "Mahieu"
       person_id: "pbp-mahieu"
   producers:
@@ -615,6 +635,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Jimmy Johnson |
+| Lyricist | Jo Trent |
 | composer | Jimmy Johnson |
 
 ## Direction and Choreography
@@ -628,7 +650,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Mahieu |
+| Costume Designer | Mahieu |
 | Scenic Design | Theodore Kahn |
+| Scenic Designer | Theodore Kahn |
 
 ## Producing and Management
 
@@ -685,3 +709,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/sugar-hill-11467): opening-night credits, orchestra and understudies.

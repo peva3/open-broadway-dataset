@@ -119,6 +119,10 @@ people:
       role: "Incidental Music"
       name: "Sylvan Levin"
       person_id: "102596"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Sylvan Levin"
+      person_id: "102596"
     - department: "writing"
       role: "playwright"
       name: "Paul Vincent Carroll"
@@ -133,6 +137,10 @@ people:
       person_id: "57545"
     - department: "direction"
       role: "Staging"
+      name: "John Gerstad"
+      person_id: "57545"
+    - department: "direction"
+      role: "Director"
       name: "John Gerstad"
       person_id: "57545"
     - department: "design"
@@ -151,6 +159,14 @@ people:
       role: "Costume Design"
       name: "Audré"
       person_id: "pbp-audre"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Frederick Fox"
+      person_id: "36919"
   producers:
     - role: "producer (in association with)"
       name: "Elliott Nugent"
@@ -336,12 +352,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Sylvan Levin |
+| Incidental music by | Sylvan Levin |
 | composer (incidental music) | Sylvan Levin |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | John Gerstad |
 | Staging | John Gerstad |
 | director (staging) | John Gerstad |
 
@@ -351,7 +369,9 @@ No guest appearances recorded.
 | --- | --- |
 | Costume Design | Audré |
 | Lighting Design | Frederick Fox |
+| Lighting Designer | Frederick Fox |
 | Scenic Design | Frederick Fox |
+| Scenic Designer | Frederick Fox |
 | lighting designer | Frederick Fox |
 
 ## Producing and Management
@@ -429,4 +449,5 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-wayward-saint-2502): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

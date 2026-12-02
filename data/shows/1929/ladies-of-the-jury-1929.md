@@ -220,12 +220,20 @@ people:
       role: "Writer"
       name: "Frederick Ballard"
       person_id: "36863"
+    - department: "writing"
+      role: "Writer"
+      name: "Fred Ballard"
+      person_id: "ibdbp-fredballard"
     - department: "direction"
       role: "director (staging)"
       name: "Harrison Grey Fiske"
       person_id: "43681"
     - department: "direction"
       role: "Staging"
+      name: "Harrison Grey Fiske"
+      person_id: "43681"
+    - department: "direction"
+      role: "Director"
       name: "Harrison Grey Fiske"
       person_id: "43681"
   producers:
@@ -380,6 +388,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harrison Grey Fiske |
 | Staging | Harrison Grey Fiske |
 | director (staging) | Harrison Grey Fiske |
 
@@ -441,3 +450,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Ladies of the Jury](https://en.wikipedia.org/wiki/Ladies_of_the_Jury) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/ladies-of-the-jury-10962): opening-night credits, orchestra and understudies.

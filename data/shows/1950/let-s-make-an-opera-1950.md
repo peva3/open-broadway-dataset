@@ -222,6 +222,14 @@ people:
       role: "Conductor"
       name: "Norman Del Mar"
       person_id: "85392"
+    - department: "music"
+      role: "Composer"
+      name: "Benjamin Britten"
+      person_id: "9378"
+    - department: "music"
+      role: "Lyricist"
+      name: "Eric Crozier"
+      person_id: "31137"
     - department: "writing"
       role: "Writer"
       name: "Eric Crozier"
@@ -254,6 +262,18 @@ people:
       role: "Costume Design"
       name: "Aline Bernstein"
       person_id: "3554"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Aline Bernstein"
+      person_id: "3554"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
   producers:
     - role: "producer"
       name: "Peter Lawrence"
@@ -274,6 +294,9 @@ people:
     - role: "Production Stage Manager"
       name: "Mortimer V Halpern"
       person_id: "81921"
+    - role: "Production Stage Manager"
+      name: "Mortimer Halpern"
+      person_id: "81912"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -401,7 +424,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Benjamin Britten |
 | Conductor | Norman Del Mar |
+| Lyricist | Eric Crozier |
 | Musical Director | Norman Del Mar |
 | composer | Benjamin Britten |
 | conductor | Norman Del Mar |
@@ -419,8 +444,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Aline Bernstein |
+| Costume Designer | Aline Bernstein |
 | Lighting Design | Ralph Alswang |
+| Lighting Designer | Ralph Alswang |
 | Scenic Design | Ralph Alswang |
+| Scenic Designer | Ralph Alswang |
 | costume designer | Aline Bernstein |
 | lighting designer | Ralph Alswang |
 
@@ -435,7 +463,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Production Stage Manager | Mortimer V Halpern |
+| Production Stage Manager | Mortimer Halpern, Mortimer V Halpern |
 | production stage manager | Mortimer Halpern |
 
 ## Orchestra
@@ -481,3 +509,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/lets-make-an-opera-1897): opening-night credits, orchestra and understudies.

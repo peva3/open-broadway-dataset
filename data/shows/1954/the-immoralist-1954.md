@@ -148,6 +148,18 @@ people:
       role: "Lighting Design"
       name: "Abe Feder"
       person_id: "99410"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Abe Feder"
+      person_id: "99410"
   producers:
     - role: "Producer"
       name: "Billy Rose"
@@ -183,6 +195,9 @@ people:
     - role: "National Press Representative"
       name: "Bill Doll"
       person_id: "11105"
+    - role: "Associate Press Representative"
+      name: "Robert Ullman"
+      person_id: "94916"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -337,8 +352,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Motley |
+| Costume Designer | Motley |
 | Lighting Design | Abe Feder |
+| Lighting Designer | Abe Feder |
 | Scenic Design | George Jenkins |
+| Scenic Designer | George Jenkins |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Abe Feder |
 | scenic designer | George Jenkins |
@@ -354,6 +372,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Bob Ullman, Richard Grayson |
+| Associate Press Representative | Robert Ullman |
 | Business Manager | Irving Cooper |
 | National Press Representative | Bill Doll |
 | Stage Manager | Lucia Victor |
@@ -411,4 +430,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Immoralist (play)](https://en.wikipedia.org/wiki/The_Immoralist_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-immoralist-2438): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

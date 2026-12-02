@@ -478,6 +478,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Servant"
+      performer: "Mr. Scourby"
+      person_id: "ibdbp-mrscourby"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -496,6 +503,10 @@ people:
       person_id: "32623"
     - department: "direction"
       role: "Staging"
+      name: "Eva LeGallienne"
+      person_id: "32624"
+    - department: "direction"
+      role: "Director"
       name: "Eva LeGallienne"
       person_id: "32624"
   producers:
@@ -648,6 +659,7 @@ No pre-Broadway engagement recorded.
 | Mrs. Powlett | Leona Roberts |
 | Servant | Hampshire |
 | Servant | Scourby |
+| Servant | Mr. Scourby |
 | Servant | Mr. Hampshire |
 | Servant | M. Scourby |
 | Sir John Evelyn | Joseph Schildkraut |
@@ -675,6 +687,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Eva LeGallienne |
 | Staging | Eva LeGallienne |
 | director (staging) | Eva Le Gallienne |
 
@@ -733,3 +746,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/dear-jane-11672): opening-night credits, orchestra and understudies.

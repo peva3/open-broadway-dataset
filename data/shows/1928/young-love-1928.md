@@ -86,6 +86,10 @@ people:
       role: "Scenic Design"
       name: "Watson Barratt"
       person_id: "109569"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Watson Barrett"
+      person_id: "109570"
   producers:
     - role: "producer"
       name: "Sidney Ross"
@@ -106,6 +110,9 @@ people:
     - role: "Stage Manager"
       name: "Julius Evans"
       person_id: "61339"
+    - role: "Business Manager"
+      name: "PD Kramer"
+      person_id: "86505"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -226,6 +233,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Watson Barratt |
+| Scenic Designer | Watson Barrett |
 | scenic designer | Watson Barrett |
 
 ## Producing and Management
@@ -239,6 +247,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Business Manager | PD Kramer |
 | Stage Manager | Julius Evans |
 | business manager | PD Kramer |
 | stage manager | Julius Evans |
@@ -287,3 +296,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/young-love-10759): opening-night credits, orchestra and understudies.

@@ -265,6 +265,26 @@ people:
       role: "Wig Design"
       name: "Alfred Barris"
       person_id: "2867"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Barris"
+      person_id: "ibdbp-barris"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Eddie Senz"
+      person_id: "26816"
   producers:
     - role: "producer"
       name: "John C Wilson"
@@ -530,10 +550,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Stewart Chaney |
+| Costume Designer | Stewart Chaney |
 | Lighting Design | Stewart Chaney |
+| Lighting Designer | Stewart Chaney |
 | Make-Up Design | Eddie Senz |
+| Make-up Designer | Eddie Senz |
 | Scenic Design | Stewart Chaney |
+| Scenic Designer | Stewart Chaney |
 | Wig Design | Alfred Barris |
+| Wig Designer | Barris |
 | lighting designer | Stewart Chaney |
 | make-up designer | Eddie Senz |
 | wig designer | Alfred Barris |
@@ -618,4 +643,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/i-know-my-love-2131): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

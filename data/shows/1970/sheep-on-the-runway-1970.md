@@ -149,7 +149,49 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Prince Gow, Colonel Num"
+      performer: "William Backer"
+      person_id: "110212"
+      covers: null
+      start: null
+      end: null
+    - character: "Ambassador Raymond Wilkins, General Fitzhugh"
+      performer: "Howard Fischer"
+      person_id: "47406"
+      covers: null
+      start: null
+      end: null
+    - character: "Fred Slayton, Edward Snelling"
+      performer: "Russell Horton"
+      person_id: "96964"
+      covers: null
+      start: null
+      end: null
+    - character: "Joseph Mayflower, Prince Gow"
+      performer: "Jeremiah Morris"
+      person_id: "54706"
+      covers: null
+      start: null
+      end: null
+    - character: "Sam"
+      performer: "Henry Proach"
+      person_id: "46331"
+      covers: null
+      start: null
+      end: null
+    - character: "Martha Wilkins"
+      performer: "Helen Stenborg"
+      person_id: "45616"
+      covers: null
+      start: null
+      end: null
+    - character: "Holly"
+      performer: "Eda Zahl"
+      person_id: "26675"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -157,8 +199,16 @@ people:
       role: "playwright"
       name: "Art Buchwald"
       person_id: "6778"
+    - department: "writing"
+      role: "Writer"
+      name: "Art Buchwald"
+      person_id: "6778"
     - department: "direction"
       role: "director"
+      name: "Gene Saks"
+      person_id: "38031"
+    - department: "direction"
+      role: "Director"
       name: "Gene Saks"
       person_id: "38031"
     - department: "design"
@@ -173,10 +223,31 @@ people:
       role: "scenic designer"
       name: "Peter Larkin"
       person_id: "89287"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
   producers:
     - role: "producer"
       name: "Robert Whitehead"
       person_id: "94992"
+    - role: "Producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
+    - role: "Producer"
+      name: "Robert Whitehead"
+      person_id: "94992"
+    - role: "Producer"
+      name: "Robert W Dowling"
+      person_id: "94942"
   crew:
     - role: "company manager"
       name: "David Hedges"
@@ -205,6 +276,33 @@ people:
     - role: "assistant stage manager"
       name: "William Becker"
       person_id: "110242"
+    - role: "Company Manager"
+      name: "David Hedges"
+      person_id: "21831"
+    - role: "General Manager"
+      name: "Oscar E Olesen"
+      person_id: "86216"
+    - role: "Production Stage Manager"
+      name: "Frederic de Wilde"
+      person_id: "36846"
+    - role: "Stage Manager"
+      name: "Howard Fischer"
+      person_id: "47406"
+    - role: "Assistant Stage Manager"
+      name: "William Becker"
+      person_id: "110242"
+    - role: "Casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "General Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "Press Representative"
+      name: "Fred Weterick"
+      person_id: "36711"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -241,12 +339,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -311,7 +407,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ambassador Raymond Wilkins, General Fitzhugh | Howard Fischer | Understudy/Swing |
+| Fred Slayton, Edward Snelling | Russell Horton | Understudy/Swing |
+| Holly | Eda Zahl | Understudy/Swing |
+| Joseph Mayflower, Prince Gow | Jeremiah Morris | Understudy/Swing |
+| Martha Wilkins | Helen Stenborg | Understudy/Swing |
+| Prince Gow, Colonel Num | William Backer | Understudy/Swing |
+| Sam | Henry Proach | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -329,12 +433,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gene Saks |
 | director | Gene Saks |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | Jane Greenwood |
+| Lighting Designer | Jules Fisher |
+| Scenic Designer | Peter Larkin |
 | costume designer | Jane Greenwood |
 | lighting designer | Jules Fisher |
 | scenic designer | Peter Larkin |
@@ -343,12 +451,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Robert W Dowling, Robert Whitehead, Roger L Stevens |
 | producer | Robert Whitehead |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
+| Assistant Stage Manager | William Becker |
+| Casting | Terry Fay |
+| Company Manager | David Hedges |
+| General Manager | Oscar E Olesen |
+| General Press Representative | Seymour Krawitz |
+| Press Representative | Fred Weterick |
+| Production Stage Manager | Frederic de Wilde |
+| Stage Manager | Howard Fischer |
 | advertising | Fred Golden |
 | assistant stage manager | William Becker |
 | casting | Terry Fay |
@@ -389,7 +507,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -397,8 +514,9 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/sheep-on-the-runway-3318): opening-night credits, orchestra and understudies.

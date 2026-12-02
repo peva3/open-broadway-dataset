@@ -112,6 +112,10 @@ people:
       role: "Source Material (from the novel)"
       name: "Alan Sullivan"
       person_id: "pbp-alansullivan"
+    - department: "writing"
+      role: "Writer"
+      name: "William E Barry"
+      person_id: "110536"
     - department: "direction"
       role: "director"
       name: "Walter Greenough"
@@ -120,6 +124,10 @@ people:
       role: "Director"
       name: "Walter Greenough"
       person_id: "109084"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Jacqueline Knight"
+      person_id: "ibdbp-jacquelineknight"
   producers:
     - role: "producer"
       name: "Ben F Stein"
@@ -127,7 +135,16 @@ people:
     - role: "Producer"
       name: "Ben F Stein"
       person_id: "9173"
-  crew: []
+    - role: "Producer"
+      name: "Ben Stein"
+      person_id: "ibdbp-benstein"
+  crew:
+    - role: "Stage Manager"
+      name: "Oscar Serlin"
+      person_id: "86268"
+    - role: "Press Representative"
+      name: "Edward B. Mullen"
+      person_id: "ibdbp-edwardbmullen"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -171,7 +188,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -247,6 +263,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Director | Walter Greenough |
+| Technical Director | Jacqueline Knight |
 | director | Walter Greenough |
 
 ## Design
@@ -257,12 +274,15 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Ben F Stein |
+| Producer | Ben F Stein, Ben Stein |
 | producer | Ben F Stein |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Press Representative | Edward B. Mullen |
+| Stage Manager | Oscar Serlin |
 
 ## Orchestra
 
@@ -293,7 +313,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -305,3 +324,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-jade-god-9398): opening-night credits, orchestra and understudies.

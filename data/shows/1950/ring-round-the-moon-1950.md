@@ -154,6 +154,10 @@ people:
       role: "Incidental Music"
       name: "Francis Poulenc"
       person_id: "35064"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Francis Poulenc"
+      person_id: "35064"
     - department: "writing"
       role: "playwright"
       name: "Jean Anouilh"
@@ -178,6 +182,10 @@ people:
       role: "Choreographer"
       name: "Ted Cappy"
       person_id: "103185"
+    - department: "direction"
+      role: "Director"
+      name: "Gilbert Miller"
+      person_id: "40491"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -185,7 +193,11 @@ people:
     - department: "design"
       role: "Costume Design"
       name: "Castillo"
-      person_id: "pbp-castillo"
+      person_id: "ibdbp-castillo"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Castillo"
+      person_id: "ibdbp-castillo"
   producers:
     - role: "Producer"
       name: "Gilbert Miller"
@@ -224,6 +236,9 @@ people:
     - role: "Press Representative"
       name: "Frank Goodman"
       person_id: "35496"
+    - role: "Production Stage Manager"
+      name: "BD Kranz"
+      person_id: "7987"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -352,6 +367,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Francis Poulenc |
+| Incidental music by | Francis Poulenc |
 | composer (incidental music) | Francis Poulenc |
 
 ## Direction and Choreography
@@ -359,6 +375,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Ted Cappy |
+| Director | Gilbert Miller |
 | Staging | Gilbert Miller |
 | choreographer | Ted Cappy |
 | director (staging) | Gilbert Miller |
@@ -368,6 +385,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Castillo |
+| Costume Designer | Castillo |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
@@ -384,7 +402,7 @@ No guest appearances recorded.
 | Company Manager | Harry Essex |
 | General Manager | Harry Fleischman |
 | Press Representative | Frank Goodman, Richard Maney |
-| Production Stage Manager | Ben Kranz |
+| Production Stage Manager | BD Kranz, Ben Kranz |
 | assistant stage manager | Boris Marshalov |
 | company manager | Harry Essex |
 | general manager | Harry Fleischman |
@@ -442,3 +460,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Ring Round the Moon](https://en.wikipedia.org/wiki/Ring_Round_the_Moon) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/ring-round-the-moon-1891): opening-night credits, orchestra and understudies.

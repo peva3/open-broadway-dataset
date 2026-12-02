@@ -177,6 +177,10 @@ people:
       role: "Scenic Design"
       name: "Samuel Leve"
       person_id: "98375"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Samuel Leve"
+      person_id: "98375"
   producers:
     - role: "Producer"
       name: "Terese Hayden"
@@ -200,6 +204,9 @@ people:
     - role: "Advertising"
       name: "Ingram Ash"
       person_id: "48294"
+    - role: "Production Manager"
+      name: "Al Goldin"
+      person_id: "1585"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -338,6 +345,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Samuel Leve |
+| Scenic Designer | Samuel Leve |
 | scenic designer | Samuel Leve |
 
 ## Producing and Management
@@ -353,6 +361,7 @@ No music credits recorded.
 | Advertising | Ingram Ash |
 | General Manager | Al Goldin |
 | Press Representative | David Tebet, Willard Keefe |
+| Production Manager | Al Goldin |
 | Production Stage Manager | Burry Fredrik |
 | production stage manager | Burry Fredrik |
 
@@ -408,4 +417,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/dinosaur-wharf-1973): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

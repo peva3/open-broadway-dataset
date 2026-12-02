@@ -590,8 +590,20 @@ people:
       role: "Orchestrator"
       name: "Hans Spialek"
       person_id: "43127"
+    - department: "music"
+      role: "Lyricist"
+      name: "EY Harburg"
+      person_id: "26327"
+    - department: "music"
+      role: "Composer"
+      name: "Lewis E Gensler"
+      person_id: "67013"
     - department: "writing"
       role: "bookwriter"
+      name: "Norman H Anthony"
+      person_id: "85415"
+    - department: "writing"
+      role: "Book Writer"
       name: "Norman H Anthony"
       person_id: "85415"
     - department: "direction"
@@ -624,6 +636,14 @@ people:
       person_id: "96987"
     - department: "design"
       role: "Costume Design"
+      name: "Russell Patterson"
+      person_id: "96987"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Russell Patterson"
+      person_id: "96987"
+    - department: "design"
+      role: "Costume Designer"
       name: "Russell Patterson"
       person_id: "96987"
   producers:
@@ -814,6 +834,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Lewis E Gensler |
+| Lyricist | EY Harburg |
 | Musical Director | Max Meth |
 | Orchestrator | Hans Spialek |
 | composer | Lewis E Gensler |
@@ -833,7 +855,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Russell Patterson |
+| Costume Designer | Russell Patterson |
 | Scenic Design | Russell Patterson |
+| Scenic Designer | Russell Patterson |
 | costume designer | Russell Patterson |
 
 ## Producing and Management
@@ -895,3 +919,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/ballyhoo-of-1932-11618): opening-night credits, orchestra and understudies.

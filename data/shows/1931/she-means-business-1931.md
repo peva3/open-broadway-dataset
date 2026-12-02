@@ -162,6 +162,10 @@ people:
       role: "Staging"
       name: "Frederick Stanhope"
       person_id: "37057"
+    - department: "direction"
+      role: "Director"
+      name: "Frederick Stanhope"
+      person_id: "37057"
   producers:
     - role: "producer"
       name: "James Elliott"
@@ -294,6 +298,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Frederick Stanhope |
 | Staging | Frederick Stanhope |
 | director (staging) | Frederick Stanhope |
 
@@ -353,3 +358,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/she-means-business-11310): opening-night credits, orchestra and understudies.

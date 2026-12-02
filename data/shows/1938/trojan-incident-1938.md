@@ -129,6 +129,10 @@ people:
       role: "composer"
       name: "Wallingford Riegger"
       person_id: "108864"
+    - department: "music"
+      role: "Composer"
+      name: "Wallingford Riegger"
+      person_id: "108864"
     - department: "writing"
       role: "playwright"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -157,12 +161,24 @@ people:
       role: "Staging"
       name: "Helen Tamiris"
       person_id: "45632"
+    - department: "direction"
+      role: "Director"
+      name: "Harold Bolton"
+      person_id: "43220"
+    - department: "direction"
+      role: "Director"
+      name: "Helen Tamiris"
+      person_id: "45632"
     - department: "design"
       role: "scenic designer"
       name: "Howard Bay"
       person_id: "47356"
     - department: "design"
       role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Howard Bay"
       person_id: "47356"
   producers:
@@ -293,12 +309,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Wallingford Riegger |
 | composer | Wallingford Riegger |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Harold Bolton, Helen Tamiris |
 | Staging | Harold Bolton, Helen Tamiris |
 | director (staging) | Helen Tamiris |
 
@@ -307,6 +325,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 | scenic designer | Howard Bay |
 
 ## Producing and Management
@@ -363,3 +382,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/trojan-incident-12368): opening-night credits, orchestra and understudies.

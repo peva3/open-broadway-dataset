@@ -155,12 +155,24 @@ people:
       role: "Staging"
       name: "Christopher Ede"
       person_id: "pbp-christopherede"
+    - department: "direction"
+      role: "Director"
+      name: "Donald Wolfit"
+      person_id: "24408"
+    - department: "direction"
+      role: "Director"
+      name: "Christopher Ede"
+      person_id: "pbp-christopherede"
     - department: "design"
       role: "scenic designer"
       name: "Donald Wolfit"
       person_id: "24408"
     - department: "design"
       role: "Scenic Design"
+      name: "Donald Wolfit"
+      person_id: "24408"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Donald Wolfit"
       person_id: "24408"
   producers:
@@ -304,6 +316,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Christopher Ede, Donald Wolfit |
 | Staging | Christopher Ede, Donald Wolfit |
 
 ## Design
@@ -311,6 +324,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Donald Wolfit |
+| Scenic Designer | Donald Wolfit |
 | scenic designer | Donald Wolfit |
 
 ## Producing and Management
@@ -372,3 +386,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Volpone](https://en.wikipedia.org/wiki/Volpone) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/volpone-1524): opening-night credits, orchestra and understudies.

@@ -202,6 +202,10 @@ people:
       role: "Incidental Music"
       name: "David Sheridan Spangler"
       person_id: "22278"
+    - department: "music"
+      role: "Incidental music by"
+      name: "David Sheridan Spangler"
+      person_id: "22278"
     - department: "writing"
       role: "playwright"
       name: "Paul Foster"
@@ -248,6 +252,22 @@ people:
       person_id: "95434"
     - department: "design"
       role: "Sound Design"
+      name: "Jack Shearing"
+      person_id: "50650"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robbie Anton"
+      person_id: "93643"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Susan Tsu"
+      person_id: "102211"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Roger Morgan"
+      person_id: "95434"
+    - department: "design"
+      role: "Sound Designer"
       name: "Jack Shearing"
       person_id: "50650"
   producers:
@@ -430,6 +450,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | David Sheridan Spangler |
+| Incidental music by | David Sheridan Spangler |
 | composer (incidental music) | David Sheridan Spangler |
 
 ## Direction and Choreography
@@ -444,9 +465,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Susan Tsu |
+| Costume Designer | Susan Tsu |
 | Lighting Design | Roger Morgan |
+| Lighting Designer | Roger Morgan |
 | Scenic Design | Robbie Anton |
+| Scenic Designer | Robbie Anton |
 | Sound Design | Jack Shearing |
+| Sound Designer | Jack Shearing |
 | costume designer | Susan Tsu |
 | lighting designer | Roger Morgan |
 | scenic designer | Robbie Anton |
@@ -515,4 +540,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/elizabeth-i-3527): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

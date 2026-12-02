@@ -171,6 +171,10 @@ people:
       role: "Scenic Design"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer"
       name: "Sam H Harris"
@@ -188,6 +192,9 @@ people:
     - role: "General Press Representative"
       name: "John Peter Toohey"
       person_id: "58333"
+    - role: "Stage Manager"
+      name: "William MacFadden"
+      person_id: "111110"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -329,6 +336,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
@@ -343,6 +351,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | General Press Representative | John Peter Toohey |
+| Stage Manager | William MacFadden |
 | general press representative | John Peter Toohey |
 | stage manager | William MacFadden |
 
@@ -391,3 +400,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Dark Tower (play)](https://en.wikipedia.org/wiki/The_Dark_Tower_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-dark-tower-11798): opening-night credits, orchestra and understudies.

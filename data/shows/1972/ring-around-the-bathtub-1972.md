@@ -166,6 +166,22 @@ people:
       role: "Sound Design"
       name: "Gary Harris"
       person_id: "37712"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ed Wittstein"
+      person_id: "26647"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Joseph G Aulisi"
+      person_id: "59605"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Roger Morgan"
+      person_id: "95434"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Gary Harris"
+      person_id: "37712"
   producers:
     - role: "producer"
       name: "Jay Wolf"
@@ -195,6 +211,9 @@ people:
     - role: "Press Representative"
       name: "Shirley Herz"
       person_id: "99918"
+    - role: "Production Stage Manager"
+      name: "Steve Zweigbaum"
+      person_id: "101613"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -322,9 +341,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Joseph G Aulisi |
+| Costume Designer | Joseph G Aulisi |
 | Lighting Design | Roger Morgan |
+| Lighting Designer | Roger Morgan |
 | Scenic Design | Ed Wittstein |
+| Scenic Designer | Ed Wittstein |
 | Sound Design | Gary Harris |
+| Sound Designer | Gary Harris |
 | costume designer | Joseph G Aulisi |
 | lighting designer | Roger Morgan |
 | scenic designer | Ed Wittstein |
@@ -342,7 +365,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Press Representative | Shirley Herz |
-| Production Stage Manager | Steven Zweigbaum |
+| Production Stage Manager | Steve Zweigbaum, Steven Zweigbaum |
 | Stage Manager | Joel Wolfe |
 | press representative | Shirley Herz |
 | production stage manager | Steve Zweigbaum |
@@ -388,3 +411,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/ring-around-the-bathtub-3538): opening-night credits, orchestra and understudies.

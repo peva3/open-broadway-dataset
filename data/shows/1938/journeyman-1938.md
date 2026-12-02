@@ -205,12 +205,24 @@ people:
       role: "Staging"
       name: "J Edward Shugrue"
       person_id: "49391"
+    - department: "direction"
+      role: "Director"
+      name: "Erskine Caldwell"
+      person_id: "pbp-erskinecaldwell"
+    - department: "direction"
+      role: "Director"
+      name: "J Edward Shugrue"
+      person_id: "49391"
     - department: "design"
       role: "scenic designer"
       name: "Nat Karson"
       person_id: "83728"
     - department: "design"
       role: "Scenic Design"
+      name: "Nat Karson"
+      person_id: "83728"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Nat Karson"
       person_id: "83728"
   producers:
@@ -350,6 +362,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Erskine Caldwell, J Edward Shugrue |
 | Staging | Erskine Caldwell, J Edward Shugrue |
 | director (staging) | J Edward Shugrue |
 
@@ -358,6 +371,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Nat Karson |
+| Scenic Designer | Nat Karson |
 | scenic designer | Nat Karson |
 
 ## Producing and Management
@@ -414,3 +428,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/journeyman-10438): opening-night credits, orchestra and understudies.

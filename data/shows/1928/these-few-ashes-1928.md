@@ -134,6 +134,10 @@ people:
       role: "Staging"
       name: "Clifford Brooke"
       person_id: "19059"
+    - department: "direction"
+      role: "Director"
+      name: "Clifford Brooke"
+      person_id: "19059"
   producers:
     - role: "producer"
       name: "Inc. Shaw-Nathan Productions"
@@ -262,6 +266,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Clifford Brooke |
 | Staging | Clifford Brooke |
 | director (staging) | Clifford Brooke |
 
@@ -321,3 +326,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/these-few-ashes-10763): opening-night credits, orchestra and understudies.

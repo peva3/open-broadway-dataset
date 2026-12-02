@@ -298,6 +298,14 @@ people:
       role: "Vocal Arrangements"
       name: "Harold Cooke"
       person_id: "pbp-haroldcooke"
+    - department: "music"
+      role: "Composer"
+      name: "Morgan Lewis"
+      person_id: "81801"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Harold Cooke"
+      person_id: "pbp-haroldcooke"
     - department: "writing"
       role: "director (sketches)"
       name: "Joshua Logan"
@@ -312,6 +320,14 @@ people:
       person_id: "83492"
     - department: "writing"
       role: "Direction of Sketches"
+      name: "Joshua Logan"
+      person_id: "60363"
+    - department: "writing"
+      role: "Sketches and lyrics by"
+      name: "Nancy Hamilton"
+      person_id: "83492"
+    - department: "writing"
+      role: "Sketches directed by"
       name: "Joshua Logan"
       person_id: "60363"
     - department: "direction"
@@ -338,6 +354,10 @@ people:
       role: "Technical Director"
       name: "Carlton Winckler"
       person_id: "14572"
+    - department: "direction"
+      role: "Director"
+      name: "John Murray Anderson"
+      person_id: "58216"
     - department: "design"
       role: "Lighting Design"
       name: "John Murray Anderson"
@@ -350,6 +370,10 @@ people:
       role: "Costume Design"
       name: "Raoul Pène+Du+Bois"
       person_id: "91409"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Murray Anderson"
+      person_id: "58216"
   producers:
     - role: "Producer"
       name: "Gertrude Macy"
@@ -523,13 +547,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Morgan Lewis |
 | Orchestrator | Don Walker, Hans Spialek |
 | Vocal Arrangements | Harold Cooke |
+| Vocal arrangements by | Harold Cooke |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | John Murray Anderson |
 | Musical Staging | Robert Alton |
 | Staging | John Murray Anderson |
 | Technical Director | Carlton Winckler |
@@ -543,6 +570,7 @@ No guest appearances recorded.
 | --- | --- |
 | Costume Design | Raoul Pène+Du+Bois |
 | Lighting Design | John Murray Anderson |
+| Lighting Designer | John Murray Anderson |
 | Scenic Design | Raoul Pène+Du+Bois |
 
 ## Producing and Management
@@ -610,3 +638,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Two for the Show (musical)](https://en.wikipedia.org/wiki/Two_for_the_Show_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/two-for-the-show-13230): opening-night credits, orchestra and understudies.

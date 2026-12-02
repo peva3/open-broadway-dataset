@@ -170,12 +170,24 @@ people:
       role: "Staging"
       name: "Gilbert Emery"
       person_id: "40470"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Birmingham"
+      person_id: "pbp-michaelbirmingham"
+    - department: "direction"
+      role: "Director"
+      name: "Gilbert Emery"
+      person_id: "40470"
     - department: "design"
       role: "scenic designer"
       name: "S Syrjala"
       person_id: "97679"
     - department: "design"
       role: "Scenic Design"
+      name: "S Syrjala"
+      person_id: "97679"
+    - department: "design"
+      role: "Scenic Designer"
       name: "S Syrjala"
       person_id: "97679"
   producers:
@@ -313,6 +325,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gilbert Emery, Michael Birmingham |
 | Staging | Gilbert Emery, Michael Birmingham |
 | director (staging) | Gilbert Emery |
 
@@ -321,6 +334,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | S Syrjala |
+| Scenic Designer | S Syrjala |
 | scenic designer | S Syrjala |
 
 ## Producing and Management
@@ -375,3 +389,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/far-away-horses-11743): opening-night credits, orchestra and understudies.

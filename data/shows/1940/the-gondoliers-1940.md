@@ -403,6 +403,10 @@ people:
       role: "Musical Director"
       name: "Joseph S Daltry"
       person_id: "59984"
+    - department: "music"
+      role: "Composer"
+      name: "Sir Arthur Sullivan"
+      person_id: "pbp-sirarthursullivan"
     - department: "writing"
       role: "librettist"
       name: "W S Gilbert"
@@ -437,6 +441,10 @@ people:
       person_id: "98375"
     - department: "design"
       role: "Scenic Design"
+      name: "Samuel Leve"
+      person_id: "98375"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Samuel Leve"
       person_id: "98375"
   producers:
@@ -618,6 +626,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Sir Arthur Sullivan |
 | Musical Director | Joseph S Daltry |
 
 ## Direction and Choreography
@@ -634,6 +643,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Samuel Leve |
+| Scenic Designer | Samuel Leve |
 | scenic designer | Samuel Leve |
 
 ## Producing and Management
@@ -694,3 +704,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Gondoliers](https://en.wikipedia.org/wiki/The_Gondoliers) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-gondoliers-1016): opening-night credits, orchestra and understudies.

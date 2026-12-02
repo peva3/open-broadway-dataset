@@ -38,6 +38,10 @@ people:
       role: "composer"
       name: "Vivian Fine"
       person_id: "108148"
+    - department: "music"
+      role: "Composer"
+      name: "Vivian Fine"
+      person_id: "108148"
     - department: "writing"
       role: "playwright"
       name: "Charles Weidman"
@@ -165,6 +169,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Vivian Fine |
 | composer | Vivian Fine |
 
 ## Direction and Choreography
@@ -230,3 +235,4 @@ Flags: `no-cast`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-race-of-life-12473): opening-night credits, orchestra and understudies.

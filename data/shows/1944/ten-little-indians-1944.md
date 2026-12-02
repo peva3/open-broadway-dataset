@@ -138,6 +138,10 @@ people:
       role: "Scenic Design"
       name: "Howard Bay"
       person_id: "47356"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Howard Bay"
+      person_id: "47356"
   producers:
     - role: "producer (by arrangement with)"
       name: "B A Meyer"
@@ -148,6 +152,9 @@ people:
     - role: "Producer"
       name: "Messrs Shubert"
       person_id: "78339"
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
   crew:
     - role: "company manager"
       name: "Gerson H Werner"
@@ -170,6 +177,9 @@ people:
     - role: "Press Representative"
       name: "Stanley Seiden"
       person_id: "100949"
+    - role: "Press Representative"
+      name: "CP Greneker"
+      person_id: "13932"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -297,13 +307,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 | scenic designer | Howard Bay |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Albert De Courville, Messrs Shubert |
+| Producer | Albert De Courville, Messrs Shubert, Messrs. Shubert (Lee and J. J.) |
 | producer (by arrangement with) | B A Meyer |
 
 ## Stage Crew
@@ -311,7 +322,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Company Manager | Gerson H Werner |
-| Press Representative | Claude Greneker, Stanley Seiden |
+| Press Representative | CP Greneker, Claude Greneker, Stanley Seiden |
 | Stage Manager | Patrick O'Connor |
 | company manager | Gerson H Werner |
 | press representative | Stanley Seiden |
@@ -363,3 +374,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/ten-little-indians-1316): opening-night credits, orchestra and understudies.

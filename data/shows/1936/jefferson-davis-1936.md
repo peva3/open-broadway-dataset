@@ -261,6 +261,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Varina Davis"
+      performer: "Mrs. William Courtleigh"
+      person_id: "ibdbp-mrswilliamcourtleigh"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -289,6 +296,14 @@ people:
       role: "Staging Supervisor"
       name: "Kay McKay"
       person_id: "62862"
+    - department: "direction"
+      role: "Director"
+      name: "Henry Stillman"
+      person_id: "46399"
+    - department: "direction"
+      role: "Director"
+      name: "Charles Schofield"
+      person_id: "16958"
     - department: "design"
       role: "scenic designer"
       name: "Cleon Throckmorton"
@@ -303,6 +318,14 @@ people:
       person_id: "19001"
     - department: "design"
       role: "Costume Design"
+      name: "Ivan Glidden"
+      person_id: "49108"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Cleon Throckmorton"
+      person_id: "19001"
+    - department: "design"
+      role: "Costume Designer"
       name: "Ivan Glidden"
       person_id: "49108"
   producers:
@@ -429,6 +452,7 @@ No pre-Broadway engagement recorded.
 | Senator Wigfall; William Yancey | Ray Rawlings |
 | Varina Davis | Virginia Harned |
 | Varina Davis | William Courtleigh |
+| Varina Davis | Mrs. William Courtleigh |
 | William Mallory | Lawrence Stanhope |
 | William Seward | James P Houston |
 
@@ -454,6 +478,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Charles Schofield, Henry Stillman |
 | Staging | Charles Schofield, Henry Stillman |
 | Staging Supervisor | Kay McKay |
 | director (staging) | Henry Stillman |
@@ -463,7 +488,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ivan Glidden |
+| Costume Designer | Ivan Glidden |
 | Scenic Design | Cleon Throckmorton |
+| Scenic Designer | Cleon Throckmorton |
 | costume designer | Ivan Glidden |
 | scenic designer | Cleon Throckmorton |
 
@@ -519,3 +546,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/jefferson-davis-12069): opening-night credits, orchestra and understudies.

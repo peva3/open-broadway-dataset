@@ -498,6 +498,38 @@ people:
       role: "Vocal Arrangements"
       name: "Trude Rittman"
       person_id: "106238"
+    - department: "music"
+      role: "Composer"
+      name: "Howard Dietz"
+      person_id: "47391"
+    - department: "music"
+      role: "Composer"
+      name: "Arthur Schwartz"
+      person_id: "7290"
+    - department: "music"
+      role: "Lyricist"
+      name: "Howard Dietz"
+      person_id: "47391"
+    - department: "music"
+      role: "Lyricist"
+      name: "Arthur Schwartz"
+      person_id: "7290"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Trude Rittman"
+      person_id: "106238"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "John Passaretti"
+      person_id: "58307"
     - department: "writing"
       role: "bookwriter"
       name: "Arnold Schulman"
@@ -506,6 +538,10 @@ people:
       role: "source material (suggested by book)"
       name: "Marguerite Courtney"
       person_id: "72932"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Arnold Schulman"
+      person_id: "6743"
     - department: "direction"
       role: "choreographer"
       name: "Matt Mattox"
@@ -540,6 +576,18 @@ people:
       person_id: "48549"
     - department: "design"
       role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Jean Rosenthal"
       person_id: "53730"
   producers:
@@ -580,6 +628,15 @@ people:
     - role: "Press Representative"
       name: "Ben Washer"
       person_id: "9332"
+    - role: "General Manager"
+      name: "Herman Bernstein"
+      person_id: "46776"
+    - role: "Company Manager"
+      name: "Thomas Kilpatrick"
+      person_id: "104588"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -752,9 +809,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | John Passaretti |
+| Composer | Arthur Schwartz, Howard Dietz |
+| Lyricist | Arthur Schwartz, Howard Dietz |
 | Music Orchestrations | Philip J Lang, Robert Russell Bennett |
 | Musical Director | John Lesko |
+| Orchestrator | Philip J Lang, Robert Russell Bennett |
 | Vocal Arrangements | Trude Rittman |
+| Vocal arrangements by | Trude Rittman |
 | dance music arranger | Trude Rittman |
 | lyricist | Howard Dietz |
 | musical director | John Lesko |
@@ -774,8 +836,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Irene Sharaff |
+| Costume Designer | Irene Sharaff |
 | Lighting Design | Jean Rosenthal |
+| Lighting Designer | Jean Rosenthal |
 | Scenic Design | George Jenkins |
+| Scenic Designer | George Jenkins |
 | lighting designer | Jean Rosenthal |
 | scenic designer | George Jenkins |
 
@@ -791,6 +856,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
+| Company Manager | Thomas Kilpatrick |
+| General Manager | Herman Bernstein |
 | Press Representative | Ben Washer |
 | Production Stage Manager | Randall Brooks |
 | Stage Manager | Paul Bertelsen, Richard Via, Steven Meyer |
@@ -846,3 +914,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Jennie (musical)](https://en.wikipedia.org/wiki/Jennie_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/jennie-3033): opening-night credits, orchestra and understudies.

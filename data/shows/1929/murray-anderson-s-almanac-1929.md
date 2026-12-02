@@ -212,10 +212,29 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Mme. Henriette"
+      person_id: "pbp-mmehenriette"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "Milton Ager"
+      person_id: "80048"
+    - department: "music"
+      role: "Composer"
+      name: "Henry Sullivan"
+      person_id: "46406"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jack Yellen"
+      person_id: "50770"
     - department: "writing"
       role: "bookwriter"
       name: "Anna Wynne"
@@ -377,6 +396,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Roy Atwell |
 | Ensemble | Roy Rice |
 | Ensemble | Anita |
+| Ensemble | Mme. Henriette |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -394,7 +414,10 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | Henry Sullivan, Milton Ager |
+| Lyricist | Jack Yellen |
 
 ## Direction and Choreography
 
@@ -464,3 +487,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Murray Anderson's Almanac](https://en.wikipedia.org/wiki/Murray_Anderson%27s_Almanac) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/murray-andersons-almanac-10917): opening-night credits, orchestra and understudies.

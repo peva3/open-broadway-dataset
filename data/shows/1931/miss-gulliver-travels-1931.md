@@ -208,6 +208,10 @@ people:
       role: "Staging"
       name: "Ethel Taylor"
       person_id: "32209"
+    - department: "direction"
+      role: "Director"
+      name: "Ethel Taylor"
+      person_id: "32209"
   producers:
     - role: "producer"
       name: "George Ford"
@@ -346,6 +350,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Ethel Taylor |
 | Staging | Ethel Taylor |
 | director (staging) | Ethel Taylor |
 
@@ -405,3 +410,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/miss-gulliver-travels-11451): opening-night credits, orchestra and understudies.

@@ -204,6 +204,14 @@ people:
       role: "Musical Director"
       name: "Macklin Morrow"
       person_id: "71210"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Addinsell"
+      person_id: "92459"
+    - department: "music"
+      role: "Lyricist"
+      name: "Clemence Dane"
+      person_id: "18957"
     - department: "writing"
       role: "Writer"
       name: "Clemence Dane"
@@ -216,12 +224,20 @@ people:
       role: "Staging"
       name: "Clemence Dane"
       person_id: "18957"
+    - department: "direction"
+      role: "Director"
+      name: "Clemence Dane"
+      person_id: "18957"
     - department: "design"
       role: "scenic designer"
       name: "James Reynolds"
       person_id: "52087"
     - department: "design"
       role: "Scenic Design"
+      name: "James Reynolds"
+      person_id: "52087"
+    - department: "design"
+      role: "Scenic Designer"
       name: "James Reynolds"
       person_id: "52087"
   producers:
@@ -358,6 +374,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Richard Addinsell |
+| Lyricist | Clemence Dane |
 | Musical Director | Macklin Morrow |
 | composer | Richard Addinsell |
 | lyricist | Clemence Dane |
@@ -367,6 +385,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Clemence Dane |
 | Staging | Clemence Dane |
 | director (staging) | Clemence Dane |
 
@@ -375,6 +394,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | James Reynolds |
+| Scenic Designer | James Reynolds |
 | scenic designer | James Reynolds |
 
 ## Producing and Management
@@ -434,3 +454,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/come-of-age-11820): opening-night credits, orchestra and understudies.

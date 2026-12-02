@@ -222,6 +222,10 @@ people:
       role: "Staging"
       name: "Charles MacArthur"
       person_id: "16673"
+    - department: "direction"
+      role: "Director"
+      name: "Charles MacArthur"
+      person_id: "16673"
     - department: "design"
       role: "costume designer"
       name: "Irene Aronson"
@@ -236,6 +240,14 @@ people:
       person_id: "83728"
     - department: "design"
       role: "Costume Design"
+      name: "Irene Aronson"
+      person_id: "48385"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Nat Karson"
+      person_id: "83728"
+    - department: "design"
+      role: "Costume Designer"
       name: "Irene Aronson"
       person_id: "48385"
   producers:
@@ -388,6 +400,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Charles MacArthur |
 | Staging | Charles MacArthur |
 | director (staging) | Charles MacArthur |
 
@@ -396,7 +409,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Irene Aronson |
+| Costume Designer | Irene Aronson |
 | Scenic Design | Nat Karson |
+| Scenic Designer | Nat Karson |
 | costume designer | Irene Aronson |
 | scenic designer | Nat Karson |
 
@@ -453,3 +468,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Front Page](https://en.wikipedia.org/wiki/The_Front_Page) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-front-page-royale-theatre-vault-0000010280): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-front-page-1451): opening-night credits, orchestra and understudies.

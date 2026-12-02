@@ -711,8 +711,32 @@ people:
       role: "Musical Director"
       name: "Herbert P Stothart"
       person_id: "46684"
+    - department: "music"
+      role: "Composer"
+      name: "Herbert P Stothart"
+      person_id: "46684"
+    - department: "music"
+      role: "Lyricist"
+      name: "Bert Kalmar"
+      person_id: "9878"
+    - department: "music"
+      role: "Lyricist"
+      name: "Harry Ruby"
+      person_id: "44357"
     - department: "writing"
       role: "bookwriter"
+      name: "Henry Myers"
+      person_id: "46296"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Otto Harbach"
+      person_id: "86350"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "writing"
+      role: "Book Writer"
       name: "Henry Myers"
       person_id: "46296"
     - department: "direction"
@@ -745,6 +769,14 @@ people:
       person_id: "58811"
     - department: "design"
       role: "Costume Design"
+      name: "Mark Mooring"
+      person_id: "74735"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Wenger"
+      person_id: "58811"
+    - department: "design"
+      role: "Costume Designer"
       name: "Mark Mooring"
       person_id: "74735"
   producers:
@@ -954,6 +986,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Herbert P Stothart |
+| Lyricist | Bert Kalmar, Harry Ruby |
 | Musical Director | Herbert P Stothart |
 | composer | Herbert P Stothart |
 | musical director | Herbert P Stothart |
@@ -972,7 +1006,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Mark Mooring |
+| Costume Designer | Mark Mooring |
 | Scenic Design | John Wenger |
+| Scenic Designer | John Wenger |
 | costume designer | Mark Mooring |
 | scenic designer | John Wenger |
 
@@ -1033,3 +1069,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/good-boy-10669): opening-night credits, orchestra and understudies.

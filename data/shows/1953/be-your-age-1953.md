@@ -193,6 +193,14 @@ people:
       role: "Costume Design"
       name: "Jocelyn"
       person_id: "pbp-jocelyn"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jocelyn"
+      person_id: "pbp-jocelyn"
   producers:
     - role: "assistant to the producers"
       name: "Clayre Ribner"
@@ -209,6 +217,9 @@ people:
     - role: "Producer"
       name: "Joseph Kipness"
       person_id: "59728"
+    - role: "Assistant to the Producers"
+      name: "Clayre Ribner"
+      person_id: "18920"
   crew:
     - role: "assistant stage manager"
       name: "Bill Story"
@@ -373,7 +384,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jocelyn |
+| Costume Designer | Jocelyn |
 | Scenic Design | Ralph Alswang |
+| Scenic Designer | Ralph Alswang |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Ralph Alswang |
 
@@ -381,6 +394,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producers | Clayre Ribner |
 | Producer | Alexander H Cohen, Joseph Kipness |
 | assistant to the producers | Clayre Ribner |
 | producer | Joseph Kipness |
@@ -455,4 +469,5 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/be-your-age-2207): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

@@ -354,6 +354,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Willie"
+      performer: "Michael King"
+      person_id: "78851"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -385,6 +391,26 @@ people:
       role: "Vocal Arrangements"
       name: "Arthur Norris"
       person_id: "7206"
+    - department: "music"
+      role: "Composer"
+      name: "Frederico Valerio"
+      person_id: "37111"
+    - department: "music"
+      role: "Lyricist"
+      name: "Elizabeth Miele"
+      person_id: "29678"
+    - department: "music"
+      role: "Vocal Arranger"
+      name: "Arthur Norris"
+      person_id: "7206"
+    - department: "music"
+      role: "Orchestrations by"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Frank O'Neill"
+      person_id: "35818"
     - department: "direction"
       role: "director"
       name: "Charles W. Christenberry Jr."
@@ -405,6 +431,10 @@ people:
       role: "Choreographer"
       name: "Gene Baylies"
       person_id: "37899"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Gene Bayliss"
+      person_id: "37900"
     - department: "design"
       role: "lighting designer"
       name: "Leo Kerz"
@@ -419,6 +449,18 @@ people:
       person_id: "66098"
     - department: "design"
       role: "Costume Design"
+      name: "Michi"
+      person_id: "pbp-michi"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Leo Kerz"
+      person_id: "66098"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Leo Kerz"
+      person_id: "66098"
+    - department: "design"
+      role: "Costume Designer"
       name: "Michi"
       person_id: "pbp-michi"
   producers:
@@ -459,6 +501,9 @@ people:
     - role: "Press Representative"
       name: "Nat N Dorfman"
       person_id: "83740"
+    - role: "Production Stage Manager"
+      name: "Neil Hartley"
+      person_id: "84128"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -595,6 +640,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Lucy Vernay | Eileen Shawley | Understudy/Swing |
 | Miller | James Schlader | Understudy/Swing |
 | Willie | John Michael King | Understudy/Swing |
+| Willie | Michael King | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -608,9 +654,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Frederico Valerio |
+| Lyricist | Elizabeth Miele |
 | Musical Director | Arthur Norris |
 | Orchestrations | Don Walker |
+| Orchestrations by | Don Walker |
 | Vocal Arrangements | Arthur Norris |
+| Vocal Arranger | Arthur Norris |
 | composer | Frederico Valerio |
 | lyricist | Elizabeth Miele |
 | orchestrator | Don Walker |
@@ -620,7 +670,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Choreographer | Gene Baylies |
+| Choreographer | Gene Baylies, Gene Bayliss |
 | Director | Byrie Carr, Charles W. Christenberry Jr. |
 | choreographer | Gene Baylies |
 | director | Charles W. Christenberry Jr. |
@@ -630,8 +680,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Michi |
+| Costume Designer | Michi |
 | Lighting Design | Leo Kerz |
+| Lighting Designer | Leo Kerz |
 | Scenic Design | Leo Kerz |
+| Scenic Designer | Leo Kerz |
 | lighting designer | Leo Kerz |
 
 ## Producing and Management
@@ -647,7 +700,7 @@ No guest appearances recorded.
 | --- | --- |
 | General Manager | Ben A Boyar |
 | Press Representative | Irvin Dorfman, Nat N Dorfman |
-| Production Stage Manager | Neil C Hartley |
+| Production Stage Manager | Neil C Hartley, Neil Hartley |
 | Stage Manager | John Moorehead, Philip E.Schrager |
 | general manager | Ben A Boyar |
 | press representative | Irvin Dorfman |
@@ -700,3 +753,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/hit-the-trail-2481): opening-night credits, orchestra and understudies.

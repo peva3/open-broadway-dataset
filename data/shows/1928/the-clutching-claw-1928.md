@@ -127,6 +127,10 @@ people:
       role: "Staging"
       name: "Rollo Lloyd"
       person_id: "95552"
+    - department: "direction"
+      role: "Director"
+      name: "Rollo Lloyd"
+      person_id: "95552"
   producers:
     - role: "producer"
       name: "Barbour and Bryant"
@@ -254,6 +258,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Rollo Lloyd |
 | Staging | Rollo Lloyd |
 | director (staging) | Rollo Lloyd |
 
@@ -313,3 +318,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-clutching-claw-10580): opening-night credits, orchestra and understudies.

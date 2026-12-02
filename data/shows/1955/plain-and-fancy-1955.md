@@ -651,6 +651,60 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Ruth Winters"
+      performer: "Beatrice Arthur"
+      person_id: "8733"
+      covers: null
+      start: null
+      end: null
+    - character: "Isaac Miller"
+      performer: "Alan North"
+      person_id: "1900"
+      covers: null
+      start: null
+      end: null
+    - character: "Papa Yoder"
+      performer: "Richard Sharretts"
+      person_id: "93140"
+      covers: null
+      start: null
+      end: null
+    - character: "Rachel"
+      performer: "Martha Flynn"
+      person_id: "75080"
+      covers: null
+      start: null
+      end: null
+    - character: "Dan King"
+      performer: "Jack Irwin"
+      person_id: "50352"
+      covers: null
+      start: null
+      end: null
+    - character: "Hilda Miller"
+      performer: "Ellen McCown"
+      person_id: "29974"
+      covers: null
+      start: null
+      end: null
+    - character: "Emma Miller"
+      performer: "Betty McGuire"
+      person_id: "10728"
+      covers: null
+      start: null
+      end: null
+    - character: "Samuel Zook"
+      performer: "William Weslow"
+      person_id: "111698"
+      covers: null
+      start: null
+      end: null
+    - character: "Katie Yoder"
+      performer: "Faye Winfield"
+      person_id: "ibdbp-fayewinfield"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -670,6 +724,34 @@ people:
       role: "Vocal Arrangements"
       name: "Crane Calder"
       person_id: "20015"
+    - department: "music"
+      role: "Composer"
+      name: "Albert Hague"
+      person_id: "2098"
+    - department: "music"
+      role: "Lyricist"
+      name: "Arnold B Horwitt"
+      person_id: "6696"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Crane Calder"
+      person_id: "20015"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Jay Chernis"
+      person_id: "53258"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Joseph Stein"
+      person_id: "60043"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Will Glickman"
+      person_id: "pbp-willglickman"
     - department: "direction"
       role: "Director"
       name: "Morton DaCosta"
@@ -690,6 +772,10 @@ people:
       role: "Lighting Design"
       name: "Peggy Clark"
       person_id: "88510"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peggy Clark"
+      person_id: "88510"
   producers:
     - role: "assistant to the producer"
       name: "Edward Blum"
@@ -700,6 +786,9 @@ people:
     - role: "Producer"
       name: "James W Gardiner"
       person_id: "52257"
+    - role: "Assistant to the Producer"
+      name: "Edward Blum"
+      person_id: "27709"
   crew:
     - role: "company manager"
       name: "Al Jones"
@@ -746,6 +835,9 @@ people:
     - role: "Press Assistant"
       name: "Seymour Krawitz"
       person_id: "99379"
+    - role: "Press Representative"
+      name: "Robert Ullman"
+      person_id: "94916"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -978,15 +1070,24 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Dan King | Jack Irwin | Understudy/Swing |
 | Dan King | Chris Robinson | Understudy/Swing |
+| Emma Miller | Betty McGuire | Understudy/Swing |
 | Emma Miller; Ruth Winters | Jo Hurt | Understudy/Swing |
 | Ezra Reber | Edgar F Thompson | Understudy/Swing |
 | Hilda Miller | Sybil Lamb | Understudy/Swing |
+| Hilda Miller | Ellen McCown | Understudy/Swing |
+| Isaac Miller | Alan North | Understudy/Swing |
 | Jacob Yoder | Robert St Clair | Understudy/Swing |
 | Katie Yoder | Renee Orin | Understudy/Swing |
+| Katie Yoder | Faye Winfield | Understudy/Swing |
+| Papa Yoder | Richard Sharretts | Understudy/Swing |
 | Peter Reber | Ray Hyson | Understudy/Swing |
+| Rachel | Martha Flynn | Understudy/Swing |
 | Ruth Winters | Bea Arthur | Understudy/Swing |
+| Ruth Winters | Beatrice Arthur | Understudy/Swing |
 | Samuel Lapp | Crandall Diehl | Understudy/Swing |
+| Samuel Zook | William Weslow | Understudy/Swing |
 | State Trooper | James Schlader | Understudy/Swing |
 
 ## Cast Replacements
@@ -1004,9 +1105,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Jay Chernis |
+| Composer | Albert Hague |
+| Lyricist | Arnold B Horwitt |
 | Musical Director | Frederick Dvonch |
 | Orchestrations | Philip J Lang |
+| Orchestrator | Philip J Lang |
 | Vocal Arrangements | Crane Calder |
+| Vocal arrangements by | Crane Calder |
 | musical director | Frederick Dvonch |
 
 ## Direction and Choreography
@@ -1022,12 +1128,14 @@ No guest appearances recorded.
 | --- | --- |
 | Costume Design | Raoul Pène+Du+Bois |
 | Lighting Design | Peggy Clark |
+| Lighting Designer | Peggy Clark |
 | Scenic Design | Raoul Pène+Du+Bois |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Edward Blum |
 | Producer | James W Gardiner, Richard Kollmar |
 | assistant to the producer | Edward Blum |
 
@@ -1040,7 +1148,7 @@ No guest appearances recorded.
 | General Manager | Al Jones |
 | National Press Representative | Bill Doll |
 | Press Assistant | Seymour Krawitz |
-| Press Representative | Bob Ullman |
+| Press Representative | Bob Ullman, Robert Ullman |
 | Production Stage Manager | John Cornell |
 | Stage Manager | Edward Strum |
 | assistant stage manager | Alan North |
@@ -1109,4 +1217,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Plain and Fancy](https://en.wikipedia.org/wiki/Plain_and_Fancy) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/plain-and-fancy-2496): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

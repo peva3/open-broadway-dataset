@@ -106,6 +106,10 @@ people:
       role: "Staging"
       name: "Leonard Doyle"
       person_id: "66363"
+    - department: "direction"
+      role: "Director"
+      name: "Leonard Doyle"
+      person_id: "66363"
   producers:
     - role: "Producer"
       name: "Leonard Doyle"
@@ -235,6 +239,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Leonard Doyle |
 | Staging | Leonard Doyle |
 | director (staging) | Leonard Doyle |
 
@@ -295,3 +300,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Family Upstairs](https://en.wikipedia.org/wiki/The_Family_Upstairs) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-family-upstairs-11781): opening-night credits, orchestra and understudies.

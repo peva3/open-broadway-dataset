@@ -488,6 +488,18 @@ people:
       role: "Lighting Design"
       name: "Thomas R Skelton"
       person_id: "104719"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Karl Eigsti"
+      person_id: "61887"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jeanne Button"
+      person_id: "53941"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Thomas Skelton"
+      person_id: "104756"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -513,6 +525,9 @@ people:
     - role: "Original Producer"
       name: "The American Shakespeare Theatre"
       person_id: "pbp-theamericanshakespearetheatre"
+    - role: "Producer"
+      name: "ANTA"
+      person_id: "ibdbp-anta"
   crew:
     - role: "Production Stage Manager"
       name: "R Derek Swire"
@@ -712,8 +727,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jeanne Button |
+| Costume Designer | Jeanne Button |
 | Lighting Design | Thomas R Skelton |
+| Lighting Designer | Thomas Skelton |
 | Scenic Design | Karl Eigsti |
+| Scenic Designer | Karl Eigsti |
 | costume designer | Jeanne Button |
 | lighting designer | Thomas Skelton |
 | scenic designer | Karl Eigsti |
@@ -725,7 +743,7 @@ No music credits recorded.
 | Executive Producer | Alfred De Liagre, Jr., Joseph Verner Reed |
 | Managing Producer | Berenice Weiler |
 | Original Producer | The American Shakespeare Theatre |
-| Producer | The American National Theatre and Academy |
+| Producer | ANTA, The American National Theatre and Academy |
 | executive producer | Joseph Verner Reed |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -785,4 +803,5 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/king-henry-v-3303): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

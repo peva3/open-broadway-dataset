@@ -855,6 +855,10 @@ people:
       role: "Incidental Music"
       name: "Hall Johnson"
       person_id: "42977"
+    - department: "music"
+      role: "Incidental music composed and arranged by"
+      name: "Hall Johnson"
+      person_id: "42977"
     - department: "writing"
       role: "Writer"
       name: "Hall Johnson"
@@ -885,6 +889,14 @@ people:
       person_id: "19001"
     - department: "design"
       role: "Costume Design"
+      name: "Helene Pons"
+      person_id: "45824"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Cleon Throckmorton"
+      person_id: "19001"
+    - department: "design"
+      role: "Costume Designer"
       name: "Helene Pons"
       person_id: "45824"
   producers:
@@ -1123,6 +1135,7 @@ No guest appearances recorded.
 | --- | --- |
 | Choral Director | Hall Johnson |
 | Incidental Music | Hall Johnson |
+| Incidental music composed and arranged by | Hall Johnson |
 | choral director | Hall Johnson |
 | composer | Hall Johnson |
 
@@ -1139,7 +1152,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Helene Pons |
+| Costume Designer | Helene Pons |
 | Scenic Design | Cleon Throckmorton |
+| Scenic Designer | Cleon Throckmorton |
 | costume designer | Helene Pons |
 | scenic designer | Cleon Throckmorton |
 
@@ -1196,3 +1211,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Run, Little Chillun](https://en.wikipedia.org/wiki/Run%2C_Little_Chillun) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/run-little-chillun-11728): opening-night credits, orchestra and understudies.

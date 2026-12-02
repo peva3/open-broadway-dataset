@@ -319,12 +319,20 @@ people:
       role: "Staging"
       name: "Clifford Fischer"
       person_id: "19077"
+    - department: "direction"
+      role: "Director"
+      name: "Clifford Fischer"
+      person_id: "19077"
     - department: "design"
       role: "scenic designer"
       name: "Frank W Stevens"
       person_id: "36063"
     - department: "design"
       role: "Scenic Design"
+      name: "Frank W Stevens"
+      person_id: "36063"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Frank W Stevens"
       person_id: "36063"
   producers:
@@ -490,6 +498,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Clifford Fischer |
 | Staging | Clifford Fischer |
 | director (staging) | Clifford Fischer |
 
@@ -498,6 +507,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Frank W Stevens |
+| Scenic Designer | Frank W Stevens |
 | scenic designer | Frank W Stevens |
 
 ## Producing and Management
@@ -557,3 +567,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/keep-em-laughing-1190): opening-night credits, orchestra and understudies.

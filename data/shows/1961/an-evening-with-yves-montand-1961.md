@@ -53,12 +53,20 @@ people:
       role: "Staging"
       name: "Yves Montand"
       person_id: "112367"
+    - department: "direction"
+      role: "Director"
+      name: "Yves Montand"
+      person_id: "112367"
     - department: "design"
       role: "lighting designer"
       name: "Yves Montand"
       person_id: "112367"
     - department: "design"
       role: "Lighting Design"
+      name: "Yves Montand"
+      person_id: "112367"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Yves Montand"
       person_id: "112367"
   producers:
@@ -250,6 +258,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Yves Montand |
 | Staging | Yves Montand |
 
 ## Design
@@ -257,6 +266,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Yves Montand |
+| Lighting Designer | Yves Montand |
 | lighting designer | Yves Montand |
 
 ## Producing and Management
@@ -362,3 +372,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/an-evening-with-yves-montand-2890): opening-night credits, orchestra and understudies.

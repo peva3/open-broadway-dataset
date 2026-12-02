@@ -437,6 +437,22 @@ people:
       role: "Orchestrator"
       name: "Harold Byrns"
       person_id: "43228"
+    - department: "music"
+      role: "Composer"
+      name: "Frederick Loewe"
+      person_id: "36975"
+    - department: "music"
+      role: "Lyricist"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Frederick Loewe"
+      person_id: "36975"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
     - department: "direction"
       role: "choreographer"
       name: "Anthony Tudor"
@@ -461,6 +477,10 @@ people:
       role: "Choreographer"
       name: "Anthony Tudor"
       person_id: "6273"
+    - department: "direction"
+      role: "Director"
+      name: "John C Wilson"
+      person_id: "57054"
     - department: "design"
       role: "costume designer"
       name: "Miles White"
@@ -475,6 +495,14 @@ people:
       person_id: "93965"
     - department: "design"
       role: "Costume Design"
+      name: "Miles White"
+      person_id: "79944"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Davison"
+      person_id: "93965"
+    - department: "design"
+      role: "Costume Designer"
       name: "Miles White"
       person_id: "79944"
   producers:
@@ -521,6 +549,12 @@ people:
     - role: "Press Representative"
       name: "David Tebet"
       person_id: "22337"
+    - role: "Stage Manager"
+      name: "John Sola"
+      person_id: "58574"
+    - role: "Press Representative"
+      name: "Willard Keefe"
+      person_id: "110103"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -702,9 +736,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Frederick Loewe |
+| Lyricist | Alan Jay Lerner |
 | Musical Director | Franz Allers, Maurice Abravanel |
 | Orchestrator | Harold Byrns |
 | Vocal Arrangements | Frederick Loewe |
+| Vocal arrangements by | Frederick Loewe |
 | lyricist | Alan Jay Lerner |
 | musical director | Franz Allers |
 | orchestrator | Harold Byrns |
@@ -716,6 +753,7 @@ No guest appearances recorded.
 | --- | --- |
 | Book Director | Edward Padula |
 | Choreographer | Anthony Tudor |
+| Director | John C Wilson |
 | Staging | John C Wilson |
 | choreographer | Anthony Tudor |
 | director (book direction) | Edward Padula |
@@ -726,7 +764,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Miles White |
+| Costume Designer | Miles White |
 | Scenic Design | Robert Davison |
+| Scenic Designer | Robert Davison |
 | costume designer | Miles White |
 | scenic designer | Robert Davison |
 
@@ -744,8 +784,8 @@ No guest appearances recorded.
 | Casting | Richard La Marr |
 | General Manager | C Edwin Knill |
 | General Stage Manager | Ward Bishop |
-| Press Representative | David Tebet, William Keefe |
-| Stage Manager | John E Sola |
+| Press Representative | David Tebet, Willard Keefe, William Keefe |
+| Stage Manager | John E Sola, John Sola |
 | assistant stage manager | Clarence Geiger |
 | casting | Richard La Marr |
 | general manager | C Edwin Knill |
@@ -806,4 +846,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Day Before Spring](https://en.wikipedia.org/wiki/The_Day_Before_Spring) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-day-before-spring-1745): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

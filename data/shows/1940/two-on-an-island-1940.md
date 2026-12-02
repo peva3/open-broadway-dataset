@@ -504,6 +504,10 @@ people:
       role: "Incidental Music"
       name: "Kurt Weill"
       person_id: "64241"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Kurt Weill"
+      person_id: "64241"
     - department: "writing"
       role: "playwright"
       name: "Elmer Rice"
@@ -518,6 +522,10 @@ people:
       person_id: "30168"
     - department: "direction"
       role: "Staging"
+      name: "Elmer Rice"
+      person_id: "30168"
+    - department: "direction"
+      role: "Director"
       name: "Elmer Rice"
       person_id: "30168"
     - department: "design"
@@ -538,6 +546,18 @@ people:
       person_id: "55771"
     - department: "design"
       role: "Costume Design"
+      name: "Helene Pons"
+      person_id: "45824"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
       name: "Helene Pons"
       person_id: "45824"
   producers:
@@ -587,6 +607,9 @@ people:
     - role: "Press Representative"
       name: "Phil Stevenson"
       person_id: "89632"
+    - role: "Assistant in Casting"
+      name: "Jane Broder"
+      person_id: "52490"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -757,12 +780,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Kurt Weill |
+| Incidental music by | Kurt Weill |
 | composer (incidental music) | Kurt Weill |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Elmer Rice |
 | Staging | Elmer Rice |
 | director (staging) | Elmer Rice |
 
@@ -771,8 +796,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Helene Pons |
+| Costume Designer | Helene Pons |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | Helene Pons |
 | lighting designer | Jo Mielziner |
 
@@ -788,6 +816,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Charles Polacheck, John Triggs |
+| Assistant in Casting | Jane Broder |
 | Business Manager | Victor Samrock |
 | Casting | Jane Broder |
 | Company Manager | John Tuerk |
@@ -841,3 +870,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/two-on-an-island-13226): opening-night credits, orchestra and understudies.

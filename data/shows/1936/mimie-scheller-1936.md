@@ -136,12 +136,20 @@ people:
       role: "Writer"
       name: "Alfred Golden"
       person_id: "2944"
+    - department: "writing"
+      role: "Writer"
+      name: "Alfred L Golden"
+      person_id: "2996"
     - department: "direction"
       role: "director (staging)"
       name: "Dickson Morgan"
       person_id: "23558"
     - department: "direction"
       role: "Staging"
+      name: "Dickson Morgan"
+      person_id: "23558"
+    - department: "direction"
+      role: "Director"
       name: "Dickson Morgan"
       person_id: "23558"
     - department: "design"
@@ -152,6 +160,10 @@ people:
       role: "Scenic Design"
       name: "Cirker &amp; Robbins"
       person_id: "pbp-cirkeramprobbins"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Cirker  Robbins"
+      person_id: "18277"
   producers:
     - role: "producer"
       name: "Ned Jakobs"
@@ -282,6 +294,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Dickson Morgan |
 | Staging | Dickson Morgan |
 | director (staging) | Dickson Morgan |
 
@@ -290,6 +303,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Cirker &amp; Robbins |
+| Scenic Designer | Cirker  Robbins |
 | scenic designer | Cirker  Robbins |
 
 ## Producing and Management
@@ -344,3 +358,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/mimie-scheller-12155): opening-night credits, orchestra and understudies.

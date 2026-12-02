@@ -324,7 +324,194 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Village Girl Who Sings"
+      performer: "Ilona Albok"
+      person_id: "ibdbp-ilonaalbok"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Village Girl Who Dances"
+      performer: "Aza Bard"
+      person_id: "7883"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Village Girl Who Sings"
+      performer: "Joan Barrett"
+      person_id: "ibdbp-joanbarrett"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Village Girl Who Dances"
+      performer: "Clara Courdery"
+      person_id: "ibdbp-claracourdery"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Village Boy Who Dances"
+      performer: "Alex Daunaeff"
+      person_id: "ibdbp-alexdaunaeff"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Village Boy Who Dances"
+      performer: "Don Farnworth"
+      person_id: "23957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Village Girl Who Dances"
+      performer: "Kate Friedlich"
+      person_id: "62036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Village Girl Who Dances"
+      performer: "Saida Gerrard"
+      person_id: "97820"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Village Girl Who Dances"
+      performer: "Carmella Gutierrez"
+      person_id: "ibdbp-carmellagutierrez"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Village Girl Who Sings"
+      performer: "Deda LaPetina"
+      person_id: "ibdbp-dedalapetina"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Village Boy Who Dances"
+      performer: "Jay Lloyd"
+      person_id: "53311"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Village Boy Who Sings"
+      performer: "Vincent Lubrano"
+      person_id: "ibdbp-vincentlubrano"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Village Boy Who Dances"
+      performer: "Remi Martel"
+      person_id: "92102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Village Girl Who Dances"
+      performer: "Margaret McCallion"
+      person_id: "72556"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Village Boy Who Dances"
+      performer: "Joseph Milan"
+      person_id: "ibdbp-josephmilan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joost"
+      performer: "John Russel"
+      person_id: "ibdbp-johnrussel"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Village Child"
+      performer: "Robin Sloane"
+      person_id: "ibdbp-robinsloane"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Village Girl Who Sings"
+      performer: "Janice Sprei"
+      person_id: "ibdbp-janicesprei"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Village Girl Who Dances"
+      performer: "Kaja Sumdsten"
+      person_id: "ibdbp-kajasumdsten"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Walt"
+      performer: "Alex Dunaeff"
+      person_id: "2477"
+      covers: null
+      start: null
+      end: null
+    - character: "Eva"
+      performer: "Peggy Ferris"
+      person_id: "88549"
+      covers: null
+      start: null
+      end: null
+    - character: "The Lady from New Haven"
+      performer: "Kate Friedlich"
+      person_id: "62036"
+      covers: null
+      start: null
+      end: null
+    - character: "Brom \"Bones\" Van Brunt"
+      performer: "Russell George"
+      person_id: "96944"
+      covers: null
+      start: null
+      end: null
+    - character: "Ichabod Crane"
+      performer: "Tyrone Kearney"
+      person_id: "106372"
+      covers: null
+      start: null
+      end: null
+    - character: "Hendrick"
+      performer: "Kenneth Remo"
+      person_id: "63426"
+      covers: null
+      start: null
+      end: null
+    - character: "Katrina Van Tassel"
+      performer: "Margaret Ritter"
+      person_id: "72624"
+      covers: null
+      start: null
+      end: null
+    - character: "Indian"
+      performer: "Larry Robbins"
+      person_id: "64783"
+      covers: null
+      start: null
+      end: null
+    - character: "Conscience"
+      performer: "John Russel"
+      person_id: "ibdbp-johnrussel"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -364,6 +551,46 @@ people:
       role: "Vocal Arrangements"
       name: "Elie Siegmaster"
       person_id: "29319"
+    - department: "music"
+      role: "Composer"
+      name: "George Lessner"
+      person_id: "39033"
+    - department: "music"
+      role: "Lyricist"
+      name: "Russell Maloney"
+      person_id: "96976"
+    - department: "music"
+      role: "Lyricist"
+      name: "Miriam Battista"
+      person_id: "80372"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Ted Royal"
+      person_id: "103270"
+    - department: "music"
+      role: "Orchestrator"
+      name: "George Lessner"
+      person_id: "39033"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Elie Siegmaster"
+      person_id: "29319"
+    - department: "music"
+      role: "Conductor"
+      name: "Irving Actman"
+      person_id: "48714"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Russell Maloney"
+      person_id: "96976"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Miriam Battista"
+      person_id: "80372"
     - department: "direction"
       role: "choreographer"
       name: "Anna Sokolow"
@@ -402,6 +629,18 @@ people:
       person_id: "55771"
     - department: "design"
       role: "Costume Design"
+      name: "David Ffolkes"
+      person_id: "21728"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
       name: "David Ffolkes"
       person_id: "21728"
   producers:
@@ -486,12 +725,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -561,6 +798,7 @@ No pre-Broadway engagement recorded.
 | Jacob Van Tassel | Bobby White |
 | Jenny | Ann Dunbar |
 | Joost | John Russell |
+| Joost | John Russel |
 | Katrina Van Tassel | Betty Jane Watson |
 | Lena | Peggy Ferris |
 | Luther | Russell George |
@@ -579,6 +817,24 @@ No pre-Broadway engagement recorded.
 | Stuyveling Van Doorn | Lewis Scholle |
 | Teena | Doreen Lane |
 | The Lady from New Haven | Dorothy Bird |
+| Village Boy Who Dances | Don Farnworth |
+| Village Boy Who Dances | Jay Lloyd |
+| Village Boy Who Dances | Remi Martel |
+| Village Boy Who Dances | Alex Daunaeff |
+| Village Boy Who Dances | Joseph Milan |
+| Village Boy Who Sings | Vincent Lubrano |
+| Village Child | Robin Sloane |
+| Village Girl Who Dances | Kate Friedlich |
+| Village Girl Who Dances | Margaret McCallion |
+| Village Girl Who Dances | Aza Bard |
+| Village Girl Who Dances | Saida Gerrard |
+| Village Girl Who Dances | Carmella Gutierrez |
+| Village Girl Who Dances | Clara Courdery |
+| Village Girl Who Dances | Kaja Sumdsten |
+| Village Girl Who Sings | Deda LaPetina |
+| Village Girl Who Sings | Ilona Albok |
+| Village Girl Who Sings | Janice Sprei |
+| Village Girl Who Sings | Joan Barrett |
 | Walt | James Starbuck |
 | Wilhelmina | Ellen Repp |
 | Willie Van Twiller | Walter Butterworth |
@@ -587,7 +843,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Brom "Bones" Van Brunt | Russell George | Understudy/Swing |
+| Conscience | John Russel | Understudy/Swing |
+| Eva | Peggy Ferris | Understudy/Swing |
+| Hendrick | Kenneth Remo | Understudy/Swing |
+| Ichabod Crane | Tyrone Kearney | Understudy/Swing |
+| Indian | Larry Robbins | Understudy/Swing |
+| Katrina Van Tassel | Margaret Ritter | Understudy/Swing |
+| The Lady from New Haven | Kate Friedlich | Understudy/Swing |
+| Walt | Alex Dunaeff | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -601,8 +867,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | George Lessner |
+| Conductor | Irving Actman |
+| Lyricist | Miriam Battista, Russell Maloney |
 | Orchestrations | George Lessner, Hans Spialek, Ted Royal |
+| Orchestrator | George Lessner, Hans Spialek, Ted Royal |
 | Vocal Arrangements | Elie Siegmaster |
+| Vocal arrangements by | Elie Siegmaster |
 | composer | George Lessner |
 | conductor | Irving Actman |
 | lyricist | Russell Maloney |
@@ -623,8 +894,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | David Ffolkes |
+| Costume Designer | David Ffolkes |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | David Ffolkes |
 | lighting designer | Jo Mielziner |
 
@@ -680,7 +954,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
@@ -688,10 +961,11 @@ No plot summary recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/sleepy-hollow-2012): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

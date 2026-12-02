@@ -179,6 +179,14 @@ people:
       role: "Costume Design"
       name: "Noel Taylor"
       person_id: "85110"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Melvin Bourne"
+      person_id: "78164"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Noel Taylor"
+      person_id: "85110"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -186,6 +194,9 @@ people:
     - role: "Producer"
       name: "John Golden"
       person_id: "57569"
+    - role: "Producer"
+      name: "New York City Theatre Company"
+      person_id: "pbp-newyorkcitytheatrecompany"
   crew:
     - role: "production stage manager"
       name: "Billy Matthews"
@@ -520,7 +531,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Noel Taylor |
+| Costume Designer | Noel Taylor |
 | Scenic Design | Melvin Bourne |
+| Scenic Designer | Melvin Bourne |
 | costume designer | Noel Taylor |
 | scenic designer | Melville Bourne |
 
@@ -528,7 +541,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | John Golden |
+| Producer | John Golden, New York City Theatre Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -594,4 +607,5 @@ The school's conservative trustees, led by Ed Keller, threaten to fire Tommy if 
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Male Animal](https://en.wikipedia.org/wiki/The_Male_Animal) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-male-animal-477533): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

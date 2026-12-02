@@ -114,6 +114,10 @@ people:
       role: "Scenic Design"
       name: "Mercedes"
       person_id: "pbp-mercedes"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Mercedes"
+      person_id: "pbp-mercedes"
   producers:
     - role: "producer"
       name: "Jack Kirkland"
@@ -249,6 +253,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Mercedes |
+| Scenic Designer | Mercedes |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
@@ -303,3 +308,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/tanyard-street-1074): opening-night credits, orchestra and understudies.

@@ -455,6 +455,50 @@ people:
       role: "Vocal Arrangements"
       name: "H Clay Warnick"
       person_id: "42547"
+    - department: "music"
+      role: "Composer"
+      name: "Irving Caesar"
+      person_id: "48728"
+    - department: "music"
+      role: "Composer"
+      name: "Samuel M Lerner"
+      person_id: "98386"
+    - department: "music"
+      role: "Composer"
+      name: "Gerald Marks"
+      person_id: "39906"
+    - department: "music"
+      role: "Lyricist"
+      name: "Irving Caesar"
+      person_id: "48728"
+    - department: "music"
+      role: "Lyricist"
+      name: "Samuel M Lerner"
+      person_id: "98386"
+    - department: "music"
+      role: "Lyricist"
+      name: "Gerald Marks"
+      person_id: "39906"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Ted Royal"
+      person_id: "103270"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Clay Warnick"
+      person_id: "18917"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Irving Caesar"
+      person_id: "48728"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Charles Gottesfeld"
+      person_id: "pbp-charlesgottesfeld"
     - department: "direction"
       role: "director (staging)"
       name: "Edgar MacGregor"
@@ -483,6 +527,18 @@ people:
       role: "Choreography Supervisor"
       name: "Loretta Jefferson"
       person_id: "68595"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Felicia Sorel"
+      person_id: "33588"
+    - department: "direction"
+      role: "Director"
+      name: "Edgar MacGregor"
+      person_id: "26928"
+    - department: "direction"
+      role: "Choreography Supervised by"
+      name: "Loretta Jefferson"
+      person_id: "68595"
     - department: "design"
       role: "lighting designer"
       name: "Al Alloy"
@@ -507,6 +563,18 @@ people:
       role: "Lighting Design"
       name: "Albert Alloy"
       person_id: "1997"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Al Alloy"
+      person_id: "1532"
   producers:
     - role: "producer"
       name: "Irving Caesar"
@@ -680,10 +748,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Composer | Irma Hollander |
+| Composer | Gerald Marks, Irma Hollander, Irving Caesar, Samuel M Lerner |
+| Lyricist | Gerald Marks, Irving Caesar, Samuel M Lerner |
 | Music Orchestration | Hans Spialek, Ted Royal |
 | Musical Director | Harry S Levant |
+| Orchestrator | Hans Spialek, Ted Royal |
 | Vocal Arrangements | H Clay Warnick |
+| Vocal arrangements by | Clay Warnick |
 | lyricist | Gerald Marks |
 | musical director | Harry S Levant |
 | orchestrator | Hans Spialek |
@@ -694,8 +765,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Choreographer | Henry LeTang |
+| Choreographer | Felicia Sorel |
 | Choreography | Felicia Sorel |
+| Choreography Supervised by | Loretta Jefferson |
 | Choreography Supervisor | Loretta Jefferson |
+| Director | Edgar MacGregor |
 | Staging | Edgar MacGregor |
 | assistant choreographer | Henry LeTang |
 | choreographer | Felicia Sorel |
@@ -706,8 +780,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lucinda Ballard |
+| Costume Designer | Lucinda Ballard |
 | Lighting Design | Albert Alloy |
+| Lighting Designer | Al Alloy |
 | Scenic Design | Albert R Johnson |
+| Scenic Designer | Albert R Johnson |
 | costume designer | Lucinda Ballard |
 | lighting designer | Al Alloy |
 | scenic designer | Albert R Johnson |
@@ -768,3 +845,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/my-dear-public-1331): opening-night credits, orchestra and understudies.

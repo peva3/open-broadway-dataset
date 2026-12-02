@@ -209,12 +209,24 @@ people:
       role: "General Stage Director"
       name: "Murray Jay Queen"
       person_id: "83041"
+    - department: "direction"
+      role: "Director"
+      name: "Kenyon Nicholson"
+      person_id: "63539"
+    - department: "direction"
+      role: "Director"
+      name: "Arthur Sircom"
+      person_id: "7309"
     - department: "design"
       role: "scenic designer"
       name: "P Dodd Ackerman"
       person_id: "86450"
     - department: "design"
       role: "Scenic Design"
+      name: "P Dodd Ackerman"
+      person_id: "86450"
+    - department: "design"
+      role: "Scenic Designer"
       name: "P Dodd Ackerman"
       person_id: "86450"
   producers:
@@ -394,6 +406,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arthur Sircom, Kenyon Nicholson |
 | General Stage Director | Murray Jay Queen |
 | Staging | Arthur Sircom, Kenyon Nicholson |
 | director (staging) | Arthur Sircom |
@@ -403,6 +416,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | P Dodd Ackerman |
+| Scenic Designer | P Dodd Ackerman |
 | scenic designer | P Dodd Ackerman |
 
 ## Producing and Management
@@ -467,3 +481,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sailor Beware](https://en.wikipedia.org/wiki/Sailor_Beware) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/sailor-beware-11761): opening-night credits, orchestra and understudies.

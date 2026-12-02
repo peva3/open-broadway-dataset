@@ -197,6 +197,10 @@ people:
       role: "Director"
       name: "Joseph Hardy"
       person_id: "59653"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Ben Gerard"
+      person_id: "9189"
     - department: "design"
       role: "lighting designer"
       name: "Jo Mielziner"
@@ -215,6 +219,18 @@ people:
       person_id: "55771"
     - department: "design"
       role: "Costume Design"
+      name: "Sara Brook"
+      person_id: "98610"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
       name: "Sara Brook"
       person_id: "98610"
   producers:
@@ -285,6 +301,9 @@ people:
     - role: "Advertising"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "Press Assistant"
+      name: "Sandra Manley"
+      person_id: "98497"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -592,6 +611,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Ben Gerard |
 | Director | Joseph Hardy |
 | assistant to the director | Ben Gerard |
 | director | Joseph Hardy |
@@ -601,8 +621,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Sara Brook |
+| Costume Designer | Sara Brook |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | Sara Brook |
 | lighting designer | Jo Mielziner |
 
@@ -625,6 +648,7 @@ No music credits recorded.
 | Company Manager | Hugh McGauley |
 | General Manager | Jack Schlissel |
 | General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Assistant | Sandra Manley |
 | Production Stage Manager | Mitchell Erickson |
 | Stage Manager | John Handy |
 | advertising | Fred Golden |
@@ -700,5 +724,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Child's Play (play)](https://en.wikipedia.org/wiki/Child%27s_Play_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/childs-play-3508): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

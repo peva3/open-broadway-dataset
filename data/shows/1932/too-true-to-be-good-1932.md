@@ -120,6 +120,10 @@ people:
       role: "Staging"
       name: "Leslie Banks"
       person_id: "66648"
+    - department: "direction"
+      role: "Director"
+      name: "Leslie Banks"
+      person_id: "66648"
   producers:
     - role: "producer"
       name: "Guild"
@@ -253,6 +257,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Leslie Banks |
 | Staging | Leslie Banks |
 | director (staging) | Leslie Banks |
 
@@ -315,3 +320,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Too True to Be Good](https://en.wikipedia.org/wiki/Too_True_to_Be_Good) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/too-true-to-be-good-guild-theatre-vault-0000005388): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/too-true-to-be-good-11525): opening-night credits, orchestra and understudies.

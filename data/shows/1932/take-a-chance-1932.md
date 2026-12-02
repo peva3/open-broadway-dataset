@@ -645,10 +645,54 @@ people:
       role: "Vocal Arrangements for Miss Merman's songs"
       name: "Roger Edens"
       person_id: "95378"
+    - department: "music"
+      role: "Composer"
+      name: "Nacio Herb Brown"
+      person_id: "83284"
+    - department: "music"
+      role: "Composer"
+      name: "Richard A Whiting"
+      person_id: "92455"
+    - department: "music"
+      role: "Lyricist"
+      name: "BG DeSylva"
+      person_id: "7993"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Stephen Jones"
+      person_id: "101302"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Edward Powell"
+      person_id: "28218"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Russell Bennett"
+      person_id: "96925"
+    - department: "music"
+      role: "Orchestrator"
+      name: "William Daly"
+      person_id: "110464"
+    - department: "music"
+      role: "Vocal Arrangements for Miss Merman's songs by"
+      name: "Roger Edens"
+      person_id: "95378"
+    - department: "music"
+      role: "Conductor"
+      name: "Max Meth"
+      person_id: "77372"
     - department: "writing"
       role: "bookwriter"
       name: "Sid Silvers"
       person_id: "100044"
+    - department: "writing"
+      role: "Book Writer"
+      name: "BG DeSylva"
+      person_id: "7993"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Laurence Schwab"
+      person_id: "65142"
     - department: "direction"
       role: "choreographer"
       name: "Bobby Connolly"
@@ -669,6 +713,10 @@ people:
       role: "Scenic Design"
       name: "Cleon Throckmorton"
       person_id: "19001"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Cleon Throckmorton"
+      person_id: "19001"
   producers:
     - role: "Producer"
       name: "Buddy DeSylva"
@@ -676,6 +724,9 @@ people:
     - role: "Producer"
       name: "Laurence Schwab"
       person_id: "65142"
+    - role: "Producer"
+      name: "BG DeSylva"
+      person_id: "7993"
   crew:
     - role: "general manager"
       name: "Charles L Hertzman"
@@ -914,8 +965,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Nacio Herb Brown, Richard A Whiting |
+| Conductor | Max Meth |
+| Lyricist | BG DeSylva |
 | Orchestration | Edward Powell, Robert Russell Bennett, Stephen Jones, William Daly |
+| Orchestrator | Edward Powell, Russell Bennett, Stephen Jones, William Daly |
 | Vocal Arrangements for Miss Merman's songs | Roger Edens |
+| Vocal Arrangements for Miss Merman's songs by | Roger Edens |
 | composer/lyricist (additional) | Vincent Youmans |
 | conductor | Max Meth |
 | lyricist | BG DeSylva |
@@ -934,13 +990,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Cleon Throckmorton |
+| Scenic Designer | Cleon Throckmorton |
 | costume designer | Charles Le Maire |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Buddy DeSylva, Laurence Schwab |
+| Producer | BG DeSylva, Buddy DeSylva, Laurence Schwab |
 
 ## Stage Crew
 
@@ -1004,3 +1061,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Take a Chance (musical)](https://en.wikipedia.org/wiki/Take_a_Chance_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/take-a-chance-11687): opening-night credits, orchestra and understudies.

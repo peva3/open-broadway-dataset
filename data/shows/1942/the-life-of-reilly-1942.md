@@ -156,6 +156,10 @@ people:
       role: "Scenic Design"
       name: "Samuel Leve"
       person_id: "98375"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Samuel Leve"
+      person_id: "98375"
   producers:
     - role: "producer"
       name: "Day Tuttle"
@@ -306,6 +310,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Samuel Leve |
+| Scenic Designer | Samuel Leve |
 | scenic designer | Samuel Leve |
 
 ## Producing and Management
@@ -368,3 +373,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Life of Reilly](https://en.wikipedia.org/wiki/The_Life_of_Reilly) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-life-of-reilly-1192): opening-night credits, orchestra and understudies.

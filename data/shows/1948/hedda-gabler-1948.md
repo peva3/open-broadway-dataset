@@ -121,6 +121,14 @@ people:
       role: "Costume Design"
       name: "Helene Pons"
       person_id: "45824"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Helene Pons"
+      person_id: "45824"
   producers:
     - role: "producer"
       name: "Louis J Singer"
@@ -131,6 +139,9 @@ people:
     - role: "Producer"
       name: "American Repertory Theater"
       person_id: "pbp-americanrepertorytheater"
+    - role: "Producer"
+      name: "The American Repertory Theatre"
+      person_id: "ibdbp-theamericanrepertorytheatre"
   crew: []
   orchestra: []
   replacements: []
@@ -263,7 +274,9 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Helene Pons |
+| Costume Designer | Helene Pons |
 | Scenic Design | Watson Barratt |
+| Scenic Designer | Watson Barratt |
 | costume designer | Helene Pons |
 | scenic designer | Watson Barratt |
 
@@ -271,7 +284,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | American Repertory Theater, Louis J Singer |
+| Producer | American Repertory Theater, Louis J Singer, The American Repertory Theatre |
 | producer | Louis J Singer |
 
 ## Stage Crew
@@ -327,3 +340,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hedda Gabler](https://en.wikipedia.org/wiki/Hedda_Gabler) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/hedda-gabler-1662): opening-night credits, orchestra and understudies.

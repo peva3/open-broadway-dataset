@@ -107,6 +107,10 @@ people:
       role: "Scenic Design"
       name: "Charles Elson"
       person_id: "16252"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Charles Elson"
+      person_id: "16252"
   producers:
     - role: "producer"
       name: "John C Wilson"
@@ -117,6 +121,9 @@ people:
     - role: "Producer"
       name: "Messrs Shubert"
       person_id: "78339"
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
   crew: []
   orchestra: []
   replacements: []
@@ -254,13 +261,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Charles Elson |
+| Scenic Designer | Charles Elson |
 | scenic designer | Charles Elson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | John C Wilson, Messrs Shubert |
+| Producer | John C Wilson, Messrs Shubert, Messrs. Shubert (Lee and J. J.) |
 | producer | John C Wilson |
 
 ## Stage Crew
@@ -320,4 +328,5 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Power Without Glory (play)](https://en.wikipedia.org/wiki/Power_Without_Glory_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/power-without-glory-1637): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

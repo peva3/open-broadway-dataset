@@ -155,6 +155,10 @@ people:
       role: "Staging"
       name: "Romney Brent"
       person_id: "95589"
+    - department: "direction"
+      role: "Director"
+      name: "Romney Brent"
+      person_id: "95589"
     - department: "design"
       role: "scenic designer"
       name: "Eldon Elder"
@@ -175,6 +179,18 @@ people:
       role: "Costume Design"
       name: "Virginia Volland"
       person_id: "108058"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Eldon Elder"
+      person_id: "28962"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Virginia Volland"
+      person_id: "108058"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Eldon Elder"
+      person_id: "28962"
   producers:
     - role: "producer"
       name: "Haila Stoddard"
@@ -311,6 +327,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Romney Brent |
 | Staging | Romney Brent |
 | director (staging) | Romney Brent |
 
@@ -319,8 +336,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Virginia Volland |
+| Costume Designer | Virginia Volland |
 | Lighting Design | Eldon Elder |
+| Lighting Designer | Eldon Elder |
 | Scenic Design | Eldon Elder |
+| Scenic Designer | Eldon Elder |
 | costume designer | Virginia Volland |
 | scenic designer | Eldon Elder |
 
@@ -378,3 +398,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/one-eye-closed-2479): opening-night credits, orchestra and understudies.

@@ -183,12 +183,20 @@ people:
       role: "Staging"
       name: "Frank Gregory"
       person_id: "35506"
+    - department: "direction"
+      role: "Director"
+      name: "Frank Gregory"
+      person_id: "35506"
     - department: "design"
       role: "scenic designer"
       name: "Cleon Throckmorton"
       person_id: "19001"
     - department: "design"
       role: "Scenic Design"
+      name: "Cleon Throckmorton"
+      person_id: "19001"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Cleon Throckmorton"
       person_id: "19001"
   producers:
@@ -326,6 +334,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Frank Gregory |
 | Staging | Frank Gregory |
 | director (staging) | Frank Gregory |
 
@@ -334,6 +343,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Cleon Throckmorton |
+| Scenic Designer | Cleon Throckmorton |
 | scenic designer | Cleon Throckmorton |
 
 ## Producing and Management
@@ -388,3 +398,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/eight-bells-11782): opening-night credits, orchestra and understudies.

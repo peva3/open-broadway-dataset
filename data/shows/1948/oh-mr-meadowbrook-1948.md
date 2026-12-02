@@ -96,6 +96,10 @@ people:
       role: "Staging"
       name: "Harry Ellerbe"
       person_id: "43934"
+    - department: "direction"
+      role: "Director"
+      name: "Harry Ellerbe"
+      person_id: "43934"
     - department: "design"
       role: "costume designer"
       name: "Lucille Little"
@@ -110,6 +114,14 @@ people:
       person_id: "112085"
     - department: "design"
       role: "Costume Design"
+      name: "Lucille Little"
+      person_id: "69912"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Wolfgang Roth"
+      person_id: "112085"
+    - department: "design"
+      role: "Costume Designer"
       name: "Lucille Little"
       person_id: "69912"
   producers:
@@ -240,6 +252,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harry Ellerbe |
 | Staging | Harry Ellerbe |
 | director (staging) | Harry Ellerbe |
 
@@ -248,7 +261,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lucille Little |
+| Costume Designer | Lucille Little |
 | Scenic Design | Wolfgang Roth |
+| Scenic Designer | Wolfgang Roth |
 | costume designer | Lucille Little |
 | scenic designer | Wolfgang Roth |
 
@@ -316,4 +331,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/oh-mr-meadowbrook-2049): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

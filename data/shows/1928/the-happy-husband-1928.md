@@ -142,6 +142,10 @@ people:
       role: "Scenic Design"
       name: "Nicholas Yellenti"
       person_id: "84631"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Yellenti"
+      person_id: "ibdbp-yellenti"
   producers:
     - role: "producer"
       name: "Gilbert Miller"
@@ -286,6 +290,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Nicholas Yellenti |
+| Scenic Designer | Yellenti |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
@@ -341,3 +346,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Happy Husband](https://en.wikipedia.org/wiki/The_Happy_Husband) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-happy-husband-10638): opening-night credits, orchestra and understudies.

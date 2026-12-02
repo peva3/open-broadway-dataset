@@ -436,6 +436,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Passer-by"
+      performer: "Alan Hale, Sr."
+      person_id: "ibdbp-alanhalesr"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -456,12 +463,20 @@ people:
       role: "Staging"
       name: "Elmer Rice"
       person_id: "30168"
+    - department: "direction"
+      role: "Director"
+      name: "Elmer Rice"
+      person_id: "30168"
     - department: "design"
       role: "scenic designer"
       name: "Aline Bernstein"
       person_id: "3554"
     - department: "design"
       role: "Scenic Design"
+      name: "Aline Bernstein"
+      person_id: "3554"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Aline Bernstein"
       person_id: "3554"
   producers:
@@ -600,6 +615,7 @@ No pre-Broadway engagement recorded.
 | Passer-by | Lawrence Ellinger |
 | Passer-by | Phil Sheridan |
 | Passer-by | R Birrell Rawls |
+| Passer-by | Alan Hale, Sr. |
 | Peter Hines | Sam Byrd |
 | Robert Marden | Forrest Taylor |
 | Sarah Collins | Katherine Emmett |
@@ -635,6 +651,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Elmer Rice |
 | Staging | Elmer Rice |
 | director (staging) | Elmer Rice |
 
@@ -643,6 +660,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Aline Bernstein |
+| Scenic Designer | Aline Bernstein |
 | scenic designer | Aline Bernstein |
 
 ## Producing and Management
@@ -696,3 +714,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/we-the-people-13291): opening-night credits, orchestra and understudies.

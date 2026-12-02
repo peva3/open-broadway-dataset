@@ -160,6 +160,10 @@ people:
       role: "Scenic Design"
       name: "Frances Von Bernuth"
       person_id: "34860"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Frances Von Bernuth"
+      person_id: "34860"
   producers:
     - role: "producer"
       name: "Walter Hartwig"
@@ -298,6 +302,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Frances Von Bernuth |
+| Scenic Designer | Frances Von Bernuth |
 | scenic designer | Frances Von Bernuth |
 
 ## Producing and Management
@@ -352,3 +357,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-mighty-nimrod-11366): opening-night credits, orchestra and understudies.

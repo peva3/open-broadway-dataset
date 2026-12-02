@@ -191,6 +191,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "George Wilkins"
+      performer: "Royal Stout"
+      person_id: "ibdbp-royalstout"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -203,6 +210,10 @@ people:
       role: "Writer"
       name: "Hugh Stanislaus Stange"
       person_id: "47739"
+    - department: "writing"
+      role: "Writer"
+      name: "Hugh Stange"
+      person_id: "47738"
     - department: "direction"
       role: "director (staging)"
       name: "Hugh Stanislaus Stange"
@@ -211,12 +222,20 @@ people:
       role: "Staging"
       name: "Hugh Stanislaus Stange"
       person_id: "47739"
+    - department: "direction"
+      role: "Director"
+      name: "Hugh Stange"
+      person_id: "47738"
     - department: "design"
       role: "scenic designer"
       name: "Harry Gordon Bennett"
       person_id: "43998"
     - department: "design"
       role: "Scenic Design"
+      name: "Harry Gordon Bennett"
+      person_id: "43998"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Harry Gordon Bennett"
       person_id: "43998"
   producers:
@@ -324,6 +343,7 @@ No pre-Broadway engagement recorded.
 | Eva Wilkins | Mae Shults |
 | Frank Schermer | Ralph Theodore |
 | George Wilkins | Stout |
+| George Wilkins | Royal Stout |
 | George Wilkins | Royal C. Stout |
 | Jenny Sykes | Virginia Runyon |
 | Judge Black | E J Blunkall |
@@ -359,6 +379,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Hugh Stange |
 | Staging | Hugh Stanislaus Stange |
 | director (staging) | Hugh Stanislaus Stange |
 
@@ -367,6 +388,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Harry Gordon Bennett |
+| Scenic Designer | Harry Gordon Bennett |
 | scenic designer | Harry Gordon Bennett |
 
 ## Producing and Management
@@ -422,3 +444,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/mother-sings-12023): opening-night credits, orchestra and understudies.

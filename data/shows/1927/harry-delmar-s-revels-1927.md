@@ -182,8 +182,32 @@ people:
       role: "composer"
       name: "Jimmy Monaco"
       person_id: "55683"
+    - department: "music"
+      role: "Composer"
+      name: "Jimmy Monaco"
+      person_id: "55683"
+    - department: "music"
+      role: "Composer"
+      name: "Jesse Greer"
+      person_id: "pbp-jessegreer"
+    - department: "music"
+      role: "Composer"
+      name: "Lester Lee"
+      person_id: "pbp-lesterlee"
+    - department: "music"
+      role: "Lyricist"
+      name: "Billy Rose"
+      person_id: "pbp-billyrose"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ballard MacDonald"
+      person_id: "8091"
     - department: "writing"
       role: "bookwriter"
+      name: "William K Wells"
+      person_id: "110976"
+    - department: "writing"
+      role: "Book Writer"
       name: "William K Wells"
       person_id: "110976"
   producers:
@@ -329,6 +353,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Jesse Greer, Jimmy Monaco, Lester Lee |
+| Lyricist | Ballard MacDonald, Billy Rose |
 | composer | Jimmy Monaco |
 | lyricist | Ballard MacDonald |
 
@@ -397,3 +423,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Harry Delmar's Revels](https://en.wikipedia.org/wiki/Harry_Delmar%27s_Revels) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/harry-delmars-revels-10504): opening-night credits, orchestra and understudies.

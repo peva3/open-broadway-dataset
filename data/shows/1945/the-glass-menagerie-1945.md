@@ -119,12 +119,20 @@ people:
       role: "Incidental Music"
       name: "Paul Bowles"
       person_id: "87470"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Paul Bowles"
+      person_id: "87470"
     - department: "writing"
       role: "playwright"
       name: "Tennessee Williams"
       person_id: "103405"
     - department: "writing"
       role: "Playwright"
+      name: "Tennessee Williams"
+      person_id: "103405"
+    - department: "writing"
+      role: "Writer"
       name: "Tennessee Williams"
       person_id: "103405"
     - department: "direction"
@@ -149,6 +157,14 @@ people:
       person_id: "55771"
     - department: "design"
       role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Jo Mielziner"
       person_id: "55771"
   producers:
@@ -198,6 +214,9 @@ people:
     - role: "Company Manager"
       name: "James Hughes"
       person_id: "51668"
+    - role: "General Manager"
+      name: "Alex Yokel"
+      person_id: "2562"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -336,6 +355,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Paul Bowles |
+| Incidental music by | Paul Bowles |
 | Musical Director | Max Marlin |
 | composer (incidental music) | Paul Bowles |
 | musical director | Max Marlin |
@@ -352,7 +372,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
@@ -368,7 +390,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Stage Manager | Harry Davis, Mary Jean Copeland, Richard Jones |
 | Company Manager | Al Lee, James Hughes |
-| General Manager | Alexander Yokel |
+| General Manager | Alex Yokel, Alexander Yokel |
 | Press Representative | Harry Davies |
 | Stage Manager | Randolph Echols, Tom Ward, Will Gould |
 | company manager | James Hughes |
@@ -426,4 +448,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Glass Menagerie](https://en.wikipedia.org/wiki/The_Glass_Menagerie) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-glass-menagerie-playhouse-theatre-vault-0000009400): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-glass-menagerie-1691): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

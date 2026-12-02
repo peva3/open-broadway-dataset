@@ -99,12 +99,20 @@ people:
       role: "Staging"
       name: "George S Kaufman"
       person_id: "39348"
+    - department: "direction"
+      role: "Director"
+      name: "George S Kaufman"
+      person_id: "39348"
     - department: "design"
       role: "scenic designer"
       name: "Edward Gilbert"
       person_id: "27913"
     - department: "design"
       role: "Scenic Design"
+      name: "Edward Gilbert"
+      person_id: "27913"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Edward Gilbert"
       person_id: "27913"
   producers:
@@ -114,7 +122,19 @@ people:
     - role: "Producer"
       name: "Max Gordon"
       person_id: "77337"
-  crew: []
+  crew:
+    - role: "General Manager"
+      name: "Ben A Boyar"
+      person_id: "9125"
+    - role: "Stage Manager"
+      name: "William McFadden"
+      person_id: "111148"
+    - role: "Press Representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
+    - role: "Press Representative"
+      name: "Mary Ward"
+      person_id: "76325"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -157,7 +177,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -237,6 +256,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George S Kaufman |
 | Staging | George S Kaufman |
 | director (staging) | George S Kaufman |
 
@@ -245,6 +265,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Edward Gilbert |
+| Scenic Designer | Edward Gilbert |
 | scenic designer | Edward Gilbert |
 
 ## Producing and Management
@@ -256,7 +277,11 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| General Manager | Ben A Boyar |
+| Press Representative | Mary Ward, Nat Dorfman |
+| Stage Manager | William McFadden |
 
 ## Orchestra
 
@@ -287,7 +312,6 @@ The action takes place over three acts in an apartment at Albany where the wealt
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
@@ -299,3 +323,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [While the Sun Shines (play)](https://en.wikipedia.org/wiki/While_the_Sun_Shines_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/while-the-sun-shines-1431): opening-night credits, orchestra and understudies.

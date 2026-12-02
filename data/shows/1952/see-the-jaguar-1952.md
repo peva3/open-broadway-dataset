@@ -161,6 +161,10 @@ people:
       role: "Incidental Music"
       name: "Alec Wilder"
       person_id: "2402"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Alec Wilder"
+      person_id: "2402"
     - department: "writing"
       role: "playwright"
       name: "N Richard Nash"
@@ -177,6 +181,10 @@ people:
       role: "Staging"
       name: "Michael Gordon"
       person_id: "78712"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Gordon"
+      person_id: "78712"
     - department: "design"
       role: "scenic designer"
       name: "Lemuel Ayers"
@@ -189,6 +197,14 @@ people:
       role: "Costume Design"
       name: "Lemuel Ayers"
       person_id: "65915"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lemuel Ayers"
+      person_id: "65915"
   producers:
     - role: "producer (in association with)"
       name: "Helen Jacobson"
@@ -196,7 +212,25 @@ people:
     - role: "Producer"
       name: "Lemuel Ayers"
       person_id: "65915"
-  crew: []
+  crew:
+    - role: "Company Manager"
+      name: "Morry Efron"
+      person_id: "81900"
+    - role: "Stage Manager"
+      name: "Ward Bishop"
+      person_id: "109429"
+    - role: "Stage Manager"
+      name: "Tony Kraber"
+      person_id: "105912"
+    - role: "Stage Manager"
+      name: "Harry Bergman"
+      person_id: "43764"
+    - role: "Press Representative"
+      name: "George Ross"
+      person_id: "39330"
+    - role: "Press Representative"
+      name: "Madelin Blitzstein"
+      person_id: "71285"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -240,7 +274,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -319,12 +352,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Alec Wilder |
+| Incidental music by | Alec Wilder |
 | composer (incidental music) | Alec Wilder |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Michael Gordon |
 | Staging | Michael Gordon |
 | director (staging) | Michael Gordon |
 
@@ -333,7 +368,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lemuel Ayers |
+| Costume Designer | Lemuel Ayers |
 | Scenic Design | Lemuel Ayers |
+| Scenic Designer | Lemuel Ayers |
 | scenic designer | Lemuel Ayers |
 
 ## Producing and Management
@@ -345,7 +382,11 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | Morry Efron |
+| Press Representative | George Ross, Madelin Blitzstein |
+| Stage Manager | Harry Bergman, Tony Kraber, Ward Bishop |
 
 ## Orchestra
 
@@ -378,7 +419,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -390,3 +430,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/see-the-jaguar-2368): opening-night credits, orchestra and understudies.

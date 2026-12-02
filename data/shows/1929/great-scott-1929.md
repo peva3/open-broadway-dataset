@@ -87,12 +87,20 @@ people:
       role: "Writer"
       name: "Howard Koch"
       person_id: "47454"
+    - department: "writing"
+      role: "Writer"
+      name: "Howard E. Koch"
+      person_id: "ibdbp-howardekoch"
     - department: "direction"
       role: "director (staging)"
       name: "Albert Bannister"
       person_id: "2009"
     - department: "direction"
       role: "Staging"
+      name: "Albert Bannister"
+      person_id: "2009"
+    - department: "direction"
+      role: "Director"
       name: "Albert Bannister"
       person_id: "2009"
   producers:
@@ -218,6 +226,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Albert Bannister |
 | Staging | Albert Bannister |
 | director (staging) | Albert Bannister |
 
@@ -277,3 +286,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/great-scott-10923): opening-night credits, orchestra and understudies.

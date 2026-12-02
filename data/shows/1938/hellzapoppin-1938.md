@@ -336,8 +336,32 @@ people:
       role: "Vocal Arrangements"
       name: "Phil Ellis"
       person_id: "89566"
+    - department: "music"
+      role: "Composer"
+      name: "Sammy Fain"
+      person_id: "98276"
+    - department: "music"
+      role: "Composer"
+      name: "Charles Tobias"
+      person_id: "17055"
+    - department: "music"
+      role: "Lyricist"
+      name: "Sammy Fain"
+      person_id: "98276"
+    - department: "music"
+      role: "Lyricist"
+      name: "Charles Tobias"
+      person_id: "17055"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Phil Ellis"
+      person_id: "89566"
     - department: "writing"
       role: "bookwriter"
+      name: "Olsen  Johnson"
+      person_id: "86048"
+    - department: "writing"
+      role: "Book Writer"
       name: "Olsen  Johnson"
       person_id: "86048"
     - department: "direction"
@@ -364,12 +388,20 @@ people:
       role: "Stage Director"
       name: "Dennis Murray"
       person_id: "23058"
+    - department: "direction"
+      role: "Director"
+      name: "Edward Duryea Dowling"
+      person_id: "27831"
     - department: "design"
       role: "costume designer"
       name: "Joan Personette"
       person_id: "56003"
     - department: "design"
       role: "Costume Design"
+      name: "Joan Personette"
+      person_id: "56003"
+    - department: "design"
+      role: "Costume Designer"
       name: "Joan Personette"
       person_id: "56003"
   producers:
@@ -382,6 +414,12 @@ people:
     - role: "(Uncredited) Producer"
       name: "Messrs Shubert"
       person_id: "78339"
+    - role: "Producer"
+      name: "Olsen  Johnson"
+      person_id: "86048"
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
   crew:
     - role: "company manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -407,6 +445,12 @@ people:
     - role: "General Press Representative"
       name: "Claude Greneker"
       person_id: "pbp-claudegreneker"
+    - role: "Company Manager"
+      name: "L. S. Lawrence, Jr."
+      person_id: "ibdbp-lslawrencejr"
+    - role: "General Press Representative"
+      name: "CP Greneker"
+      person_id: "13932"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -825,9 +869,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Musical Director | Edward A Hunt |
-| Composer | Annette Mills, Gonzalo Curiel, Paul Mann, Stephen Weiss, Teddy Hall |
+| Composer | Annette Mills, Charles Tobias, Gonzalo Curiel, Paul Mann, Sammy Fain, Stephen Weiss, Teddy Hall |
+| Lyricist | Charles Tobias, Sammy Fain |
 | Musical Director | Harold Stern |
 | Vocal Arrangements | Phil Ellis |
+| Vocal arrangements by | Phil Ellis |
 | assistant musical director | Edward A Hunt |
 | composer/lyricist (additional) | Annette Mills |
 | lyricist | Charles Tobias |
@@ -839,6 +885,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Edward Duryea Dowling |
 | Musical Staging | Gae Foster |
 | Stage Director | Dennis Murray |
 | choreographer (musical staging) | Gae Foster |
@@ -851,6 +898,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Joan Personette |
+| Costume Designer | Joan Personette |
 | costume designer | Joan Personette |
 
 ## Producing and Management
@@ -858,7 +906,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | (Uncredited) Producer | Messrs Shubert |
-| Producer | Olsen &amp; Johnson |
+| Producer | Messrs. Shubert (Lee and J. J.), Olsen  Johnson, Olsen &amp; Johnson |
 | producer | Messrs Shubert |
 
 ## Stage Crew
@@ -866,8 +914,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Fuzzy Lentz |
-| Company Manager | Lawrence Shubert Lawrence, Jr. |
-| General Press Representative | Claude Greneker |
+| Company Manager | L. S. Lawrence, Jr., Lawrence Shubert Lawrence, Jr. |
+| General Press Representative | CP Greneker, Claude Greneker |
 | Stage Manager | Milton Stern |
 | assistant stage manager | Fuzzy Lentz |
 | company manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -925,3 +973,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hellzapoppin'](https://en.wikipedia.org/wiki/Hellzapoppin%27) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/hellzapoppin-12378): opening-night credits, orchestra and understudies.

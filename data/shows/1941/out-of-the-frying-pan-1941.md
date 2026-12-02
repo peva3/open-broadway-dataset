@@ -148,6 +148,10 @@ people:
       role: "Staging"
       name: "Alexander Kirkland"
       person_id: "2649"
+    - department: "direction"
+      role: "Director"
+      name: "Alexander Kirkland"
+      person_id: "2649"
     - department: "design"
       role: "scenic designer"
       name: "Cirker  Robbins"
@@ -156,6 +160,10 @@ people:
       role: "Scenic Design"
       name: "Cirker &amp; Robbins"
       person_id: "pbp-cirkeramprobbins"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Cirker  Robbins"
+      person_id: "18277"
   producers:
     - role: "Producer"
       name: "Alexander Kirkland"
@@ -180,6 +188,9 @@ people:
       name: "Chandos Sweet"
       person_id: "15803"
     - role: "Press"
+      name: "Zac Freedman"
+      person_id: "112456"
+    - role: "Press Representative"
       name: "Zac Freedman"
       person_id: "112456"
   orchestra: []
@@ -303,6 +314,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alexander Kirkland |
 | Staging | Alexander Kirkland |
 | director (staging) | Alexander Kirkland |
 
@@ -311,6 +323,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Cirker &amp; Robbins |
+| Scenic Designer | Cirker  Robbins |
 | scenic designer | Cirker  Robbins |
 
 ## Producing and Management
@@ -325,6 +338,7 @@ No music credits recorded.
 | --- | --- |
 | Company Manager | Chandos Sweet |
 | Press | Zac Freedman |
+| Press Representative | Zac Freedman |
 | Stage Manager | Neylon Harris |
 | company manager | Chandos Sweet |
 | press representative | Zac Freedman |
@@ -370,3 +384,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/out-of-the-frying-pan-1079): opening-night credits, orchestra and understudies.

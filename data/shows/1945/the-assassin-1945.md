@@ -249,12 +249,20 @@ people:
       role: "Staging"
       name: "Martin Gabel"
       person_id: "75255"
+    - department: "direction"
+      role: "Director"
+      name: "Martin Gabel"
+      person_id: "75255"
     - department: "design"
       role: "scenic designer"
       name: "Boris Aronson"
       person_id: "12475"
     - department: "design"
       role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Boris Aronson"
       person_id: "12475"
   producers:
@@ -417,6 +425,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Martin Gabel |
 | Staging | Martin Gabel |
 
 ## Design
@@ -424,6 +433,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Boris Aronson |
+| Scenic Designer | Boris Aronson |
 | scenic designer | Boris Aronson |
 
 ## Producing and Management
@@ -482,3 +492,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Assassin (play)](https://en.wikipedia.org/wiki/The_Assassin_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-assassin-1733): opening-night credits, orchestra and understudies.

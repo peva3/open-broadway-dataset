@@ -254,6 +254,14 @@ people:
       role: "Musical Director"
       name: "Rudolph Thomas"
       person_id: "96803"
+    - department: "music"
+      role: "Composer"
+      name: "Johann Strauss"
+      person_id: "ibdbp-johannstrauss"
+    - department: "music"
+      role: "Lyricist"
+      name: "Robert A Simon"
+      person_id: "93670"
     - department: "writing"
       role: "librettist"
       name: "Carl Haffner"
@@ -266,6 +274,10 @@ people:
       role: "bookwriter"
       name: "Thomas Martin"
       person_id: "104632"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Alan Child"
+      person_id: "ibdbp-alanchild"
     - department: "direction"
       role: "director"
       name: "Monty Woolley"
@@ -288,6 +300,14 @@ people:
       person_id: "55771"
     - department: "design"
       role: "Costume Design"
+      name: "Brooks"
+      person_id: "82660"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
       name: "Brooks"
       person_id: "82660"
   producers:
@@ -437,6 +457,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Johann Strauss |
+| Lyricist | Robert A Simon |
 | Musical Director | Rudolph Thomas |
 | composer | Johann Strauss Jr. |
 | lyricist | Arthur Anderson |
@@ -454,7 +476,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Brooks |
+| Costume Designer | Brooks |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Jo Mielziner |
 
@@ -520,3 +544,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/champagne-sec-11767): opening-night credits, orchestra and understudies.

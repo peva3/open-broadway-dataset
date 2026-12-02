@@ -134,6 +134,10 @@ people:
       role: "Staging"
       name: "Donald Blackwell"
       person_id: "24178"
+    - department: "direction"
+      role: "Director"
+      name: "Donald Blackwell"
+      person_id: "24178"
   producers:
     - role: "producer"
       name: "Select Theatres Corporation"
@@ -269,6 +273,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Donald Blackwell |
 | Staging | Donald Blackwell |
 | director (staging) | Donald Blackwell |
 
@@ -328,3 +333,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Going Gay](https://en.wikipedia.org/wiki/Going_Gay) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/going-gay-7914): opening-night credits, orchestra and understudies.

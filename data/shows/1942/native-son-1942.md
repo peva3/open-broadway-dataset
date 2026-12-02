@@ -223,6 +223,10 @@ people:
       role: "Scenic Design"
       name: "James Morcom"
       person_id: "51935"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Morcom"
+      person_id: "51935"
   producers:
     - role: "producer"
       name: "The Brandts"
@@ -233,6 +237,9 @@ people:
     - role: "Producer"
       name: "Louis Brandt"
       person_id: "69002"
+    - role: "Producer"
+      name: "The Brandts"
+      person_id: "103695"
   crew:
     - role: "company manager"
       name: "Harold Walters"
@@ -252,6 +259,9 @@ people:
     - role: "Press Representative"
       name: "Vince McKnight"
       person_id: "107382"
+    - role: "Production Stage Manager"
+      name: "James Gelb"
+      person_id: "51555"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -398,13 +408,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | James Morcom |
+| Scenic Designer | James Morcom |
 | scenic designer | James Morcom |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | George W Brandt, Louis Brandt |
+| Producer | George W Brandt, Louis Brandt, The Brandts |
 | producer | The Brandts |
 
 ## Stage Crew
@@ -413,7 +424,7 @@ No music credits recorded.
 | --- | --- |
 | Company Manager | Harold Walters |
 | Press Representative | Vince McKnight |
-| Production Stage Manager | James S Gelb |
+| Production Stage Manager | James Gelb, James S Gelb |
 | company manager | Harold Walters |
 | press representative | Vince McKnight |
 | production stage manager | James Gelb |
@@ -461,3 +472,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Native Son (play)](https://en.wikipedia.org/wiki/Native_Son_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/native-son-1233): opening-night credits, orchestra and understudies.

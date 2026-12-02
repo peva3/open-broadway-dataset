@@ -200,6 +200,30 @@ people:
       role: "Composer"
       name: "Charles M Schwab"
       person_id: "16666"
+    - department: "music"
+      role: "Composer"
+      name: "Arthur Schwartz"
+      person_id: "7290"
+    - department: "music"
+      role: "Composer"
+      name: "Edgar Fairchild"
+      person_id: "26897"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jo Swerling"
+      person_id: "55783"
+    - department: "music"
+      role: "Lyricist"
+      name: "Henry Myers"
+      person_id: "46296"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Jo Swerling"
+      person_id: "55783"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Henry Myers"
+      person_id: "46296"
   producers:
     - role: "producer"
       name: "Milton Bender"
@@ -342,7 +366,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Composer | Charles M Schwab |
+| Composer | Arthur Schwartz, Charles M Schwab, Edgar Fairchild |
+| Lyricist | Henry Myers, Jo Swerling |
 | composer | Arthur Schwartz |
 | lyricist | Jo Swerling |
 
@@ -410,3 +435,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The New Yorkers](https://en.wikipedia.org/wiki/The_New_Yorkers) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-new-yorkers-10254): opening-night credits, orchestra and understudies.

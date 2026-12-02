@@ -138,6 +138,10 @@ people:
       role: "Director"
       name: "J Bernard Steele"
       person_id: "49283"
+    - department: "direction"
+      role: "Director"
+      name: "Bernard Steele"
+      person_id: "9690"
   producers:
     - role: "producer"
       name: "Inc. Bernard Steele"
@@ -145,6 +149,9 @@ people:
     - role: "Producer"
       name: "J Bernard Steele"
       person_id: "49283"
+    - role: "Producer"
+      name: "Bernard Steele, Inc."
+      person_id: "ibdbp-bernardsteeleinc"
   crew: []
   orchestra: []
   replacements: []
@@ -266,7 +273,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Director | J Bernard Steele |
+| Director | Bernard Steele, J Bernard Steele |
 | director | J Bernard Steele |
 
 ## Design
@@ -277,7 +284,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | J Bernard Steele |
+| Producer | Bernard Steele, Inc., J Bernard Steele |
 | producer | Inc. Bernard Steele |
 
 ## Stage Crew
@@ -325,3 +332,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/house-unguarded-10832): opening-night credits, orchestra and understudies.

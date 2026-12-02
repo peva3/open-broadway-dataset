@@ -231,6 +231,10 @@ people:
       role: "Incidental Music"
       name: "Raffaello De Banfield"
       person_id: "90955"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Raffaello De Banfield"
+      person_id: "90955"
     - department: "writing"
       role: "playwright"
       name: "William Shakespeare"
@@ -247,6 +251,10 @@ people:
       role: "Staging"
       name: "Antony Eustrel"
       person_id: "6388"
+    - department: "direction"
+      role: "Director"
+      name: "Antony Eustrel"
+      person_id: "6388"
     - department: "design"
       role: "costume designer"
       name: "Stewart Chaney"
@@ -261,6 +269,18 @@ people:
       person_id: "101745"
     - department: "design"
       role: "Lighting Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Stewart Chaney"
       person_id: "101745"
   producers:
@@ -437,12 +457,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Raffaello De Banfield |
+| Incidental music by | Raffaello De Banfield |
 | composer (incidental music) | Raffaello De Banfield |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Antony Eustrel |
 | Staging | Antony Eustrel |
 | director (staging) | Antony Eustrel |
 
@@ -451,8 +473,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Stewart Chaney |
+| Costume Designer | Stewart Chaney |
 | Lighting Design | Stewart Chaney |
+| Lighting Designer | Stewart Chaney |
 | Scenic Design | Stewart Chaney |
+| Scenic Designer | Stewart Chaney |
 | costume designer | Stewart Chaney |
 
 ## Producing and Management
@@ -520,4 +545,5 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Much Ado About Nothing](https://en.wikipedia.org/wiki/Much_Ado_About_Nothing) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/much-ado-about-nothing-music-box-theatre-vault-0000002646): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/much-ado-about-nothing-2325): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

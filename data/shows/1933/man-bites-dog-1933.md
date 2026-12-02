@@ -215,6 +215,10 @@ people:
       role: "Staging"
       name: "Arthur Barton"
       person_id: "6847"
+    - department: "direction"
+      role: "Director"
+      name: "Arthur Barton"
+      person_id: "6847"
   producers:
     - role: "producer"
       name: "Bernard Klawans"
@@ -357,6 +361,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arthur Barton |
 | Staging | Arthur Barton |
 | director (staging) | Arthur Barton |
 
@@ -416,3 +421,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/man-bites-dog-9692): opening-night credits, orchestra and understudies.

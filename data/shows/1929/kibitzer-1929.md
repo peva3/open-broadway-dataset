@@ -268,6 +268,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sarnov"
+      performer: "Louis Labey"
+      person_id: "69161"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -422,6 +429,7 @@ No pre-Broadway engagement recorded.
 | Photographer | Hunter Kaufman |
 | Reporter | Vincent Strain |
 | Sarnov | Louis La Bey |
+| Sarnov | Louis Labey |
 | Sarnov | Louis Le Bay |
 | Wescott | C J Williams |
 | Wescott | C Jay Williams |
@@ -508,3 +516,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Kibitzer](https://en.wikipedia.org/wiki/Kibitzer) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/kibitzer-10852): opening-night credits, orchestra and understudies.

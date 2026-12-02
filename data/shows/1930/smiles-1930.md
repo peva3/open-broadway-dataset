@@ -743,6 +743,26 @@ people:
       role: "Orchestration"
       name: "Paul Lannin"
       person_id: "87772"
+    - department: "music"
+      role: "Composer"
+      name: "Vincent Youmans"
+      person_id: "107487"
+    - department: "music"
+      role: "Lyricist"
+      name: "Clifford Grey"
+      person_id: "19079"
+    - department: "music"
+      role: "Lyricist"
+      name: "Harold Adamson"
+      person_id: "43200"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Paul Lannin"
+      person_id: "87772"
+    - department: "writing"
+      role: "Book Writer"
+      name: "William Anthony McGuire"
+      person_id: "110182"
     - department: "direction"
       role: "choreographer"
       name: "Ned Wayburn"
@@ -773,6 +793,14 @@ people:
       person_id: "60074"
     - department: "design"
       role: "Costume Design"
+      name: "John Harkrider"
+      person_id: "57660"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Joseph Urban"
+      person_id: "60074"
+    - department: "design"
+      role: "Costume Designer"
       name: "John Harkrider"
       person_id: "57660"
   producers:
@@ -986,8 +1014,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Vincent Youmans |
+| Lyricist | Clifford Grey, Harold Adamson |
 | Musical Director | Frank Tours |
 | Orchestration | Paul Lannin |
+| Orchestrator | Paul Lannin |
 | musical director | Frank Tours |
 | orchestrator | Paul Lannin |
 
@@ -1005,7 +1036,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John Harkrider |
+| Costume Designer | John Harkrider |
 | Scenic Design | Joseph Urban |
+| Scenic Designer | Joseph Urban |
 | costume designer | John Harkrider |
 | scenic designer | Joseph Urban |
 
@@ -1066,3 +1099,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/smiles-11267): opening-night credits, orchestra and understudies.

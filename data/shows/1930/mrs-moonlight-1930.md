@@ -110,6 +110,10 @@ people:
       role: "Scenic Design"
       name: "Thomas Farrar"
       person_id: "104464"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ellen Goldsborough"
+      person_id: "29932"
   producers:
     - role: "producer"
       name: "Charles Hopkins"
@@ -136,6 +140,9 @@ people:
     - role: "Press Representative"
       name: "Frank J Wilstach"
       person_id: "35604"
+    - role: "Company Manager"
+      name: "JA Curtis"
+      person_id: "49847"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -257,6 +264,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | Ellen Goldsborough |
 | Scenic Design | Thomas Farrar |
 | production designer | Thomas Farrar |
 
@@ -271,7 +279,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | J Archer Curtis |
+| Company Manager | J Archer Curtis, JA Curtis |
 | Press Representative | Frank J Wilstach |
 | Stage Manager | Guy Standing Jr. |
 | company manager | JA Curtis |
@@ -320,3 +328,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/mrs-moonlight-11151): opening-night credits, orchestra and understudies.

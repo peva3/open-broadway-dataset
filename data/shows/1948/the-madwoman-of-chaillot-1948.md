@@ -330,6 +330,14 @@ people:
       role: "Incidental Music"
       name: "Albert Hague"
       person_id: "2098"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Alexander Haas"
+      person_id: "2634"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Albert Hague"
+      person_id: "2098"
     - department: "writing"
       role: "playwright"
       name: "Jean Giraudoux"
@@ -364,6 +372,18 @@ people:
       person_id: "17806"
     - department: "design"
       role: "Lighting Design"
+      name: "Samuel Leve"
+      person_id: "98375"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Christian Berard"
+      person_id: "17806"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Christian Berard"
+      person_id: "17806"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Samuel Leve"
       person_id: "98375"
   producers:
@@ -682,6 +702,7 @@ No guest appearances recorded.
 | --- | --- |
 | Conductor | Alexander Haas |
 | Incidental Music | Albert Hague, Alexander Haas |
+| Incidental music by | Albert Hague, Alexander Haas |
 | composer (incidental music) | Albert Hague |
 
 ## Direction and Choreography
@@ -696,8 +717,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Christian Berard |
+| Costume Designer | Christian Berard |
 | Lighting Design | Samuel Leve |
+| Lighting Designer | Samuel Leve |
 | Scenic Design | Christian Berard |
+| Scenic Designer | Christian Berard |
 | costume designer | Christian Berard |
 | lighting designer | Samuel Leve |
 
@@ -786,6 +810,7 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Madwoman of Chaillot](https://en.wikipedia.org/wiki/The_Madwoman_of_Chaillot) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-madwoman-of-chaillot-2051): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

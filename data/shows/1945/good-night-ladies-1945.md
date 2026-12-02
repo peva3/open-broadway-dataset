@@ -166,6 +166,10 @@ people:
       role: "Staging"
       name: "Edward Clarke Lilley"
       person_id: "27770"
+    - department: "direction"
+      role: "Director"
+      name: "Edward Clarke Lilley"
+      person_id: "27770"
     - department: "design"
       role: "costume designer"
       name: "Billy Livingston"
@@ -186,6 +190,18 @@ people:
       role: "Costume Design"
       name: "Billy Livingston"
       person_id: "11564"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Billy Livingston"
+      person_id: "11564"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Frederick Fox"
+      person_id: "36919"
   producers:
     - role: "producer"
       name: "Al Rosen"
@@ -196,7 +212,16 @@ people:
     - role: "Producer"
       name: "Al Rosen"
       person_id: "1666"
-  crew: []
+  crew:
+    - role: "Company Manager"
+      name: "Louis Lissner"
+      person_id: "69174"
+    - role: "Stage Manager"
+      name: "J. Myles Putnam"
+      person_id: "ibdbp-jmylesputnam"
+    - role: "Press Representative"
+      name: "Zac Freedman"
+      person_id: "112456"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -240,7 +265,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -321,6 +345,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Edward Clarke Lilley |
 | Staging | Edward Clarke Lilley |
 | director (staging) | Edward Clarke Lilley |
 
@@ -329,8 +354,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Billy Livingston |
+| Costume Designer | Billy Livingston |
 | Lighting Design | Frederick Fox |
+| Lighting Designer | Frederick Fox |
 | Scenic Design | Frederick Fox |
+| Scenic Designer | Frederick Fox |
 | costume designer | Billy Livingston |
 | scenic designer | Frederick Fox |
 
@@ -343,7 +371,11 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | Louis Lissner |
+| Press Representative | Zac Freedman |
+| Stage Manager | J. Myles Putnam |
 
 ## Orchestra
 
@@ -376,7 +408,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -388,3 +419,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/good-night-ladies-1665): opening-night credits, orchestra and understudies.

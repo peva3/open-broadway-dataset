@@ -38,6 +38,10 @@ people:
       role: "composer"
       name: "Giacomo Puccini"
       person_id: "40407"
+    - department: "music"
+      role: "Composer"
+      name: "Giacomo Puccini"
+      person_id: "40407"
     - department: "writing"
       role: "source material (based on material)"
       name: "Henri Murger"
@@ -52,6 +56,14 @@ people:
       person_id: "40694"
     - department: "writing"
       role: "Libretto"
+      name: "Luigi Illica"
+      person_id: "70113"
+    - department: "writing"
+      role: "Libretto by"
+      name: "Giuseppe Giacosa"
+      person_id: "40694"
+    - department: "writing"
+      role: "Libretto by"
       name: "Luigi Illica"
       person_id: "70113"
   producers:
@@ -170,6 +182,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Giacomo Puccini |
 | composer | Giacomo Puccini |
 
 ## Direction and Choreography
@@ -240,3 +253,4 @@ Flags: `no-cast`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/la-boheme-center-theatre-vault-0000011998): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/la-boheme-13389): opening-night credits, orchestra and understudies.

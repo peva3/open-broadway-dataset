@@ -850,6 +850,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Royal Dancer \"Small House of Uncle Thomas\" Ballet"
+      performer: "Lee Becker"
+      person_id: "ibdbp-leebecker"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Anna Leonowens"
       performer: "Constance Carpenter"
@@ -905,6 +912,78 @@ people:
       covers: null
       start: null
       end: null
+    - character: "The Interpreter"
+      performer: "Jack Matthew"
+      person_id: "50472"
+      covers: null
+      start: null
+      end: null
+    - character: "Phra Alack"
+      performer: "Ed Preston"
+      person_id: "26617"
+      covers: null
+      start: null
+      end: null
+    - character: "Anna Leonowens"
+      performer: "Annamary Dickey"
+      person_id: "5765"
+      covers: null
+      start: null
+      end: null
+    - character: "Louis Leonowens"
+      performer: "Ronald Batz"
+      person_id: "pbp-ronaldbatz"
+      covers: null
+      start: null
+      end: null
+    - character: "King Simon"
+      performer: "Ina Hahn"
+      person_id: "48205"
+      covers: null
+      start: null
+      end: null
+    - character: "Tuptim"
+      performer: "Suzanne Lake"
+      person_id: "102354"
+      covers: null
+      start: null
+      end: null
+    - character: "Prince Chulalongkorn"
+      performer: "Salvatore Mineo"
+      person_id: "98019"
+      covers: null
+      start: null
+      end: null
+    - character: "Louis Leonowens"
+      performer: "Peter Monsen"
+      person_id: "89341"
+      covers: null
+      start: null
+      end: null
+    - character: "Prince Chulalongkorn"
+      performer: "Robert Ozores"
+      person_id: "pbp-robertozores"
+      covers: null
+      start: null
+      end: null
+    - character: "Tuptim"
+      performer: "Helena Schurgot"
+      person_id: "45753"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Orton, Sir Edward Ramsey"
+      performer: "Leon Shaw"
+      person_id: "66274"
+      covers: null
+      start: null
+      end: null
+    - character: "Louis Leonowens"
+      performer: "Rex Thompson"
+      person_id: "92336"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -932,10 +1011,26 @@ people:
       role: "Orchestrations"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "music"
+      role: "Lyricist"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Margaret Landon"
       person_id: "72510"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
     - department: "direction"
       role: "choreographer"
       name: "Jerome Robbins"
@@ -976,6 +1071,18 @@ people:
       role: "Assistant Designer to Mr. Mielziner"
       name: "John Harvey"
       person_id: "57667"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer"
       name: "Richard Rodgers"
@@ -983,6 +1090,9 @@ people:
     - role: "Producer"
       name: "Rodgers &amp; Hammerstein"
       person_id: "pbp-rodgersamphammerstein"
+    - role: "Producer"
+      name: "Rodgers  Hammerstein"
+      person_id: "95297"
   crew:
     - role: "stage manager"
       name: "Jerome Whyte"
@@ -1038,6 +1148,9 @@ people:
     - role: "Press Representative"
       name: "Ben Kornzweig"
       person_id: "9235"
+    - role: "Casting"
+      name: "John Fearnley"
+      person_id: "57436"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1846,6 +1959,7 @@ No pre-Broadway engagement recorded.
 | Royal Dancer | Mary Burr |
 | Royal Dancer | Nancy Lynch |
 | Royal Dancer | Prue Ward |
+| Royal Dancer "Small House of Uncle Thomas" Ballet | Lee Becker |
 | Royal Dancer (ballet) | Evelyn Giles |
 | Royal Dancer (ballet) | Helen Murrielle |
 | Royal Dancer (ballet) | Lee Theodore |
@@ -1892,14 +2006,26 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Anna Leonowens | Constance Carpenter | Understudy/Swing |
+| Anna Leonowens | Annamary Dickey | Understudy/Swing |
+| Captain Orton, Sir Edward Ramsey | Leon Shaw | Understudy/Swing |
 | Captain Orton; Sir Edward Ramsey; The Kralahome | Len Mence | Understudy/Swing |
+| King Simon | Ina Hahn | Understudy/Swing |
 | Lady Thiang | Norma Larkin | Understudy/Swing |
 | Louis Leonowens | Herbie Walsh | Understudy/Swing |
+| Louis Leonowens | Peter Monsen | Understudy/Swing |
+| Louis Leonowens | Rex Thompson | Understudy/Swing |
+| Louis Leonowens | Ronald Batz | Understudy/Swing |
 | Lun Tha | Joseph Caruso | Understudy/Swing |
+| Phra Alack | Ed Preston | Understudy/Swing |
 | Phra Alack | Edward Preston | Understudy/Swing |
+| Prince Chulalongkorn | Salvatore Mineo | Understudy/Swing |
+| Prince Chulalongkorn | Robert Ozores | Understudy/Swing |
+| The Interpreter | Jack Matthew | Understudy/Swing |
 | The Interpreter | Jack Matthews | Understudy/Swing |
 | The King of Siam | Leonard Graves | Understudy/Swing |
+| Tuptim | Suzanne Lake | Understudy/Swing |
 | Tuptim | Gloria Marlowe | Understudy/Swing |
+| Tuptim | Helena Schurgot | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1966,8 +2092,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Richard Rodgers |
+| Lyricist | Oscar Hammerstein II |
 | Musical Director | Frederick Dvonch |
 | Orchestrations | Robert Russell Bennett |
+| Orchestrator | Robert Russell Bennett |
 | composer | Richard Rodgers |
 | lyricist | Oscar Hammerstein II |
 | musical director | Frederick Dvonch |
@@ -1988,15 +2117,18 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Designer to Mr. Mielziner | John Harvey |
 | Costume Design | Irene Sharaff |
+| Costume Designer | Irene Sharaff |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | Irene Sharaff |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Rodgers &amp; Hammerstein |
+| Producer | Rodgers  Hammerstein, Rodgers &amp; Hammerstein |
 | producer | Richard Rodgers |
 
 ## Stage Crew
@@ -2005,6 +2137,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Lawrence Weiner |
 | Assistant Stage Manager | Edward Preston |
+| Casting | John Fearnley |
 | Company Manager | William G Norton |
 | General Manager | Morris Jacobs |
 | General Press Representative | Michel Mok |
@@ -2103,6 +2236,7 @@ In her room, Anna replays the confrontation in her mind, her anger building ("Sh
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The King and I](https://en.wikipedia.org/wiki/The_King_and_I) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-king-and-i-st-james-theatre-vault-0000004210): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-king-and-i-1935): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

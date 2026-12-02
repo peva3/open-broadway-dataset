@@ -82,12 +82,20 @@ people:
       role: "Staging"
       name: "Donald Blackwell"
       person_id: "24178"
+    - department: "direction"
+      role: "Director"
+      name: "Donald Blackwell"
+      person_id: "24178"
     - department: "design"
       role: "scenic designer"
       name: "Aline Bernstein"
       person_id: "3554"
     - department: "design"
       role: "Scenic Design"
+      name: "Aline Bernstein"
+      person_id: "3554"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Aline Bernstein"
       person_id: "3554"
   producers:
@@ -210,6 +218,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Donald Blackwell |
 | Staging | Donald Blackwell |
 | director (staging) | Donald Blackwell |
 
@@ -218,6 +227,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Aline Bernstein |
+| Scenic Designer | Aline Bernstein |
 | scenic designer | Aline Bernstein |
 
 ## Producing and Management
@@ -272,3 +282,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/night-in-the-house-12021): opening-night credits, orchestra and understudies.

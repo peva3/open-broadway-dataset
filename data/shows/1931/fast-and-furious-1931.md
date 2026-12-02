@@ -144,7 +144,7 @@ people:
       note: null
     - character: "Performer"
       performer: "Clinton \"Dusty\" Fletcher"
-      person_id: "pbp-clintondustyfletcher"
+      person_id: "ibdbp-clintondustyfletcher"
       billing: null
       start: null
       end: null
@@ -186,7 +186,7 @@ people:
     - department: "writing"
       role: "Sketches"
       name: "Clinton \"Dusty\" Fletcher"
-      person_id: "pbp-clintondustyfletcher"
+      person_id: "ibdbp-clintondustyfletcher"
     - department: "writing"
       role: "Sketches"
       name: "Sigmund Herzig"
@@ -337,8 +337,8 @@ No pre-Broadway engagement recorded.
 | Performer | Midgie Lane |
 | Performer | Baby Goins |
 | Performer | Neeka Shaw |
-| Performer | Al Richard |
 | Performer | Clinton "Dusty" Fletcher |
+| Performer | Al Richard |
 | Performer | Moms Mabley |
 
 Roles are alphabetical; the source does not preserve billing order.

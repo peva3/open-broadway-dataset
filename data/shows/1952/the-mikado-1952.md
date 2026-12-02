@@ -108,6 +108,223 @@ people:
       start: null
       end: null
       note: null
+    - character: "School Girl"
+      performer: "Mary Louise Beatie"
+      person_id: "ibdbp-marylouisebeatie"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Noble"
+      performer: "Anthony Cerami"
+      person_id: "ibdbp-anthonycerami"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "School Girl"
+      performer: "Catherine Currie"
+      person_id: "ibdbp-catherinecurrie"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "School Girl"
+      performer: "Dolores DePuglia"
+      person_id: "ibdbp-doloresdepuglia"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "School Girl"
+      performer: "Helen Dodge"
+      person_id: "45135"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Noble"
+      performer: "John Dorrin"
+      person_id: "57294"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Noble"
+      performer: "Herbert Estrow"
+      person_id: "ibdbp-herbertestrow"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Noble"
+      performer: "Roger Franklin"
+      person_id: "95380"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "School Girl"
+      performer: "Bonnie Grevatt"
+      person_id: "ibdbp-bonniegrevatt"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Noble"
+      performer: "Vincent Henry"
+      person_id: "107433"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "School Girl"
+      performer: "Glynn Hill"
+      person_id: "41182"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Noble"
+      performer: "Don Kaplan"
+      person_id: "ibdbp-donkaplan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Noble"
+      performer: "Don LaMon"
+      person_id: "ibdbp-donlamon"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "School Girl"
+      performer: "Grace Lang"
+      person_id: "ibdbp-gracelang"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "School Girl"
+      performer: "Stella Matthews"
+      person_id: "ibdbp-stellamatthews"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "School Girl"
+      performer: "Eileen Moran"
+      person_id: "28781"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Noble"
+      performer: "Ray Morrissey"
+      person_id: "91589"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Noble"
+      performer: "Irl Mowery"
+      person_id: "48649"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "School Girl"
+      performer: "Jan Newby"
+      person_id: "ibdbp-jannewby"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Noble"
+      performer: "Bill Nuss"
+      person_id: "11230"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "School Girl"
+      performer: "Athena Pappas"
+      person_id: "7533"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "School Girl"
+      performer: "Shirley Pringle"
+      person_id: "99947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Noble"
+      performer: "Stanley Propper"
+      person_id: "ibdbp-stanleypropper"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Noble"
+      performer: "Michael Rich"
+      person_id: "ibdbp-michaelrich"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "School Girl"
+      performer: "Gloria Sacks"
+      person_id: "41131"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "School Girl"
+      performer: "Jeanne Schlegel"
+      person_id: "54028"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "School Girl"
+      performer: "Rita Schoen"
+      person_id: "ibdbp-ritaschoen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Noble"
+      performer: "Ken Smith"
+      person_id: "63233"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Noble"
+      performer: "Feodore Tedick"
+      person_id: "33656"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "School Girl"
+      performer: "Helen Whitfield"
+      person_id: "ibdbp-helenwhitfield"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Noble"
+      performer: "Chase Willard"
+      person_id: "ibdbp-chasewillard"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -128,6 +345,10 @@ people:
       role: "Assistant Conductor"
       name: "Eugene Kusmiak"
       person_id: "32375"
+    - department: "music"
+      role: "Composer"
+      name: "Sir Arthur Sullivan"
+      person_id: "pbp-sirarthursullivan"
     - department: "writing"
       role: "librettist"
       name: "W S Gilbert"
@@ -148,6 +369,10 @@ people:
       role: "Staging"
       name: "SM Chartock"
       person_id: "97708"
+    - department: "direction"
+      role: "Director"
+      name: "SM Chartock"
+      person_id: "97708"
     - department: "design"
       role: "costume designer"
       name: "Peggy Morrison"
@@ -164,11 +389,46 @@ people:
       role: "Costume Design"
       name: "Peggy Morrison"
       person_id: "88638"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Peggy Morrison"
+      person_id: "88638"
   producers:
     - role: "Producer"
       name: "SM Chartock"
       person_id: "97708"
-  crew: []
+  crew:
+    - role: "Company Manager"
+      name: "Leon Spachner"
+      person_id: "66276"
+    - role: "Stage Manager"
+      name: "Lewis Pierce"
+      person_id: "67051"
+    - role: "Stage Manager"
+      name: "Radley Flynn"
+      person_id: "90903"
+    - role: "Stage Manager"
+      name: "Athena Pappas"
+      person_id: "7533"
+    - role: "Production Stage Manager"
+      name: "Radley Flynn"
+      person_id: "90903"
+    - role: "Production Stage Manager"
+      name: "Athena Pappas"
+      person_id: "7533"
+    - role: "Production Stage Manager"
+      name: "Lewis Pierce"
+      person_id: "67051"
+    - role: "Press Representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
+    - role: "Press Representative"
+      name: "Irvin Dorfman"
+      person_id: "48704"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -211,7 +471,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -266,10 +525,41 @@ No pre-Broadway engagement recorded.
 | Katisha | Ella Halman |
 | Ko-Ko | Martyn Green |
 | Nanki-Poo | Robert Rounseville |
+| Noble | Vincent Henry |
+| Noble | Bill Nuss |
+| Noble | Feodore Tedick |
+| Noble | Irl Mowery |
+| Noble | John Dorrin |
+| Noble | Ken Smith |
+| Noble | Ray Morrissey |
+| Noble | Roger Franklin |
+| Noble | Anthony Cerami |
+| Noble | Chase Willard |
+| Noble | Don Kaplan |
+| Noble | Don LaMon |
+| Noble | Herbert Estrow |
+| Noble | Michael Rich |
+| Noble | Stanley Propper |
 | Peep-Bo | Dorothy MacNeill |
 | Pish-Tush | Frank Rogier |
 | Pitti-Sing | Mary Roche |
 | Pooh-Bah | Robert Eckles |
+| School Girl | Eileen Moran |
+| School Girl | Gloria Sacks |
+| School Girl | Glynn Hill |
+| School Girl | Helen Dodge |
+| School Girl | Jeanne Schlegel |
+| School Girl | Athena Pappas |
+| School Girl | Shirley Pringle |
+| School Girl | Bonnie Grevatt |
+| School Girl | Catherine Currie |
+| School Girl | Dolores DePuglia |
+| School Girl | Grace Lang |
+| School Girl | Helen Whitfield |
+| School Girl | Jan Newby |
+| School Girl | Mary Louise Beatie |
+| School Girl | Rita Schoen |
+| School Girl | Stella Matthews |
 | The Mikado of Japan | Joseph Macaulay |
 | The Mikado of Japan | Joseph Macauley |
 | Yum-Yum | Lillian Murphy |
@@ -293,6 +583,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Eugene Kusmiak |
+| Composer | Sir Arthur Sullivan |
 | Musical Director | Lehman Engel |
 | assistant conductor | Eugene Kusmiak |
 | musical director | Lehman Engel |
@@ -301,6 +592,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | SM Chartock |
 | Staging | SM Chartock |
 | director (staging) | SM Chartock |
 
@@ -309,7 +601,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Peggy Morrison |
+| Costume Designer | Peggy Morrison |
 | Scenic Design | Ralph Alswang |
+| Scenic Designer | Ralph Alswang |
 | costume designer | Peggy Morrison |
 | scenic designer | Ralph Alswang |
 
@@ -321,7 +615,12 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | Leon Spachner |
+| Press Representative | Irvin Dorfman, Nat Dorfman |
+| Production Stage Manager | Athena Pappas, Lewis Pierce, Radley Flynn |
+| Stage Manager | Athena Pappas, Lewis Pierce, Radley Flynn |
 
 ## Orchestra
 
@@ -363,7 +662,6 @@ Yum-Yum's friends are preparing her for her wedding ("Braid the raven hair"). Sh
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
@@ -376,3 +674,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Mikado](https://en.wikipedia.org/wiki/The_Mikado) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-mikado-mark-hellinger-theatre-vault-0000005824): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-mikado-2345): opening-night credits, orchestra and understudies.

@@ -477,6 +477,10 @@ people:
       role: "composer"
       name: "Sigmund Romberg"
       person_id: "100216"
+    - department: "music"
+      role: "Composer"
+      name: "Sigmund Romberg"
+      person_id: "100216"
     - department: "writing"
       role: "librettist"
       name: "Dorothy Donnelly"
@@ -487,6 +491,10 @@ people:
       person_id: "109899"
     - department: "writing"
       role: "Libretto"
+      name: "Dorothy Donnelly"
+      person_id: "25031"
+    - department: "writing"
+      role: "Libretto by"
       name: "Dorothy Donnelly"
       person_id: "25031"
     - department: "direction"
@@ -509,6 +517,14 @@ people:
       role: "Choreographer"
       name: "Alexis Dolinoff"
       person_id: "2805"
+    - department: "direction"
+      role: "Director"
+      name: "Jacob J Shubert"
+      person_id: "50877"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Ruthanne Boris"
+      person_id: "97506"
     - department: "design"
       role: "lighting designer"
       name: "John Davis"
@@ -533,6 +549,18 @@ people:
       role: "Lighting Design"
       name: "John Davis"
       person_id: "57237"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Stage Costumes, Inc."
+      person_id: "pbp-stagecostumesinc"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Davis"
+      person_id: "57237"
   producers:
     - role: "producer"
       name: "Messrs Shubert"
@@ -543,6 +571,9 @@ people:
     - role: "Producer"
       name: "Lee Shubert"
       person_id: "65730"
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
   crew:
     - role: "press representative"
       name: "C P Greneker"
@@ -568,6 +599,12 @@ people:
     - role: "Associate Press Representative"
       name: "Howard Newman"
       person_id: "47494"
+    - role: "Company Manager"
+      name: "Edward J Scanlon"
+      person_id: "28012"
+    - role: "Press Representative"
+      name: "CP Greneker"
+      person_id: "13932"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -740,6 +777,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Sigmund Romberg |
 | bookwriter/lyricist | "i" Dorothy Donnelly |
 | composer | Sigmund Romberg |
 
@@ -747,9 +785,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Choreographer | Alexis Dolinoff |
+| Choreographer | Alexis Dolinoff, Ruthanne Boris |
 | Choreography | Ruthanna Boris |
-| Director | JJ Shubert |
+| Director | JJ Shubert, Jacob J Shubert |
 | choreographer | Alexis Dolinoff |
 | director | Jacob J Shubert |
 
@@ -758,8 +796,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Stage Costumes, Inc. |
+| Costume Designer | Stage Costumes, Inc. |
 | Lighting Design | John Davis |
+| Lighting Designer | John Davis |
 | Scenic Design | Watson Barratt |
+| Scenic Designer | Watson Barratt |
 | costume designer | Inc. Stage Costumes |
 | lighting designer | John Davis |
 | scenic designer | Watson Barratt |
@@ -768,7 +809,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | JJ Shubert, Lee Shubert |
+| Producer | JJ Shubert, Lee Shubert, Messrs. Shubert (Lee and J. J.) |
 | producer | Messrs Shubert |
 
 ## Stage Crew
@@ -776,8 +817,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Press Representative | Howard Newman |
-| Company Manager | Edward Scanlon |
-| Press Representative | Claude Greneker |
+| Company Manager | Edward J Scanlon, Edward Scanlon |
+| Press Representative | CP Greneker, Claude Greneker |
 | Stage Manager | Walter Johnson |
 | associate press representative | Howard Newman |
 | company manager | Edward J Scanlon |
@@ -839,3 +880,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Student Prince](https://en.wikipedia.org/wiki/The_Student_Prince) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-student-prince-1293): opening-night credits, orchestra and understudies.

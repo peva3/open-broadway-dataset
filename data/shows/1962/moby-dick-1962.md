@@ -223,6 +223,10 @@ people:
       role: "Incidental Music"
       name: "Harold Glick"
       person_id: "43286"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Harold Glick"
+      person_id: "43286"
     - department: "writing"
       role: "playwright"
       name: "Orson Welles"
@@ -245,6 +249,10 @@ people:
       person_id: "64071"
     - department: "design"
       role: "Lighting Design"
+      name: "Klaus Holm"
+      person_id: "64071"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Klaus Holm"
       person_id: "64071"
   producers:
@@ -415,6 +423,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Harold Glick |
+| Incidental music by | Harold Glick |
 | composer (incidental music) | Harold Glick |
 
 ## Direction and Choreography
@@ -429,6 +438,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Klaus Holm |
+| Lighting Designer | Klaus Holm |
 | lighting designer | Klaus Holm |
 
 ## Producing and Management
@@ -492,3 +502,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/moby-dick-2968): opening-night credits, orchestra and understudies.

@@ -275,6 +275,10 @@ people:
       role: "Scenic Design"
       name: "Boris Aronson"
       person_id: "12475"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Boris Aronson"
+      person_id: "12475"
   producers:
     - role: "producer"
       name: "Blevins Davis"
@@ -323,6 +327,9 @@ people:
       name: "Bill Doll"
       person_id: "11105"
     - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "Advertising Representative"
       name: "Fred Golden"
       person_id: "36413"
   orchestra: []
@@ -480,6 +487,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Boris Aronson |
+| Scenic Designer | Boris Aronson |
 | scenic designer | Boris Aronson |
 
 ## Producing and Management
@@ -494,6 +502,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Fred Golden |
+| Advertising Representative | Fred Golden |
 | Assistant Stage Manager | Abe Newborn, Sally Dwight |
 | Company Manager | Harold Kusell |
 | Company Press Agent | Dick Williams |
@@ -555,3 +564,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Skipper Next to God (play)](https://en.wikipedia.org/wiki/Skipper_Next_to_God_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/skipper-next-to-god-1630): opening-night credits, orchestra and understudies.

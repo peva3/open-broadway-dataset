@@ -193,6 +193,10 @@ people:
       role: "Writer"
       name: "Joel Schenker"
       person_id: "56611"
+    - department: "writing"
+      role: "Writer"
+      name: "Joel W Schenker"
+      person_id: "56628"
     - department: "direction"
       role: "director (staging)"
       name: "James Light"
@@ -201,12 +205,20 @@ people:
       role: "Staging"
       name: "James Light"
       person_id: "51810"
+    - department: "direction"
+      role: "Director"
+      name: "James Light"
+      person_id: "51810"
     - department: "design"
       role: "scenic designer"
       name: "Edward Eddy"
       person_id: "27838"
     - department: "design"
       role: "Scenic Design"
+      name: "Edward Eddy"
+      person_id: "27838"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Edward Eddy"
       person_id: "27838"
   producers:
@@ -347,6 +359,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | James Light |
 | Staging | James Light |
 | director (staging) | James Light |
 
@@ -355,6 +368,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Edward Eddy |
+| Scenic Designer | Edward Eddy |
 | scenic designer | Edward Eddy |
 
 ## Producing and Management
@@ -410,3 +424,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/this-our-house-12043): opening-night credits, orchestra and understudies.

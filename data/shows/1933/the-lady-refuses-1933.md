@@ -120,6 +120,10 @@ people:
       role: "Staging"
       name: "Saxon Kling"
       person_id: "98895"
+    - department: "direction"
+      role: "Director"
+      name: "Saxon Kling"
+      person_id: "98895"
   producers:
     - role: "producer"
       name: "H Clayborne"
@@ -253,6 +257,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Saxon Kling |
 | Staging | Saxon Kling |
 | director (staging) | Saxon Kling |
 
@@ -316,3 +321,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Lady Refuses](https://en.wikipedia.org/wiki/The_Lady_Refuses) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-lady-refuses-11736): opening-night credits, orchestra and understudies.

@@ -275,10 +275,34 @@ people:
       role: "Music Orchestrations"
       name: "Louis Katzman"
       person_id: "69146"
+    - department: "music"
+      role: "Composer"
+      name: "J Fred Coots"
+      person_id: "49434"
+    - department: "music"
+      role: "Lyricist"
+      name: "Al Dubin"
+      person_id: "1562"
+    - department: "music"
+      role: "Lyricist"
+      name: "Dolph Singer"
+      person_id: "23847"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Louis Katzman"
+      person_id: "69146"
     - department: "writing"
       role: "bookwriter"
       name: "Paul Gerard Smith"
       person_id: "87633"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Paul Gerard Smith"
+      person_id: "87633"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Leo Donnelly"
+      person_id: "66061"
     - department: "direction"
       role: "choreographer"
       name: "Ray Perez"
@@ -305,6 +329,14 @@ people:
       person_id: "109099"
     - department: "design"
       role: "Costume Design"
+      name: "Brooks Costume Company"
+      person_id: "13092"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Walter Harvey"
+      person_id: "109099"
+    - department: "design"
+      role: "Costume Designer"
       name: "Brooks Costume Company"
       person_id: "13092"
   producers:
@@ -450,8 +482,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | J Fred Coots |
+| Lyricist | Al Dubin, Dolph Singer |
 | Music Orchestrations | Louis Katzman |
 | Musical Director | Tom Jones |
+| Orchestrator | Louis Katzman |
 | composer | J Fred Coots |
 | lyricist | Dolph Singer |
 | musical director | "ii" Tom Jones |
@@ -469,7 +504,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Brooks Costume Company |
+| Costume Designer | Brooks Costume Company |
 | Scenic Design | Walter Harvey |
+| Scenic Designer | Walter Harvey |
 | costume designer | Brooks Costume Company |
 | scenic designer | Walter Harvey |
 
@@ -529,3 +566,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/white-lights-7878): opening-night credits, orchestra and understudies.

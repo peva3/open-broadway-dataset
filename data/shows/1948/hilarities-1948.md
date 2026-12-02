@@ -210,6 +210,30 @@ people:
       role: "Musical Director"
       name: "Ruby Zwerling"
       person_id: "pbp-rubyzwerling"
+    - department: "music"
+      role: "Composer"
+      name: "Buddy Kaye"
+      person_id: "pbp-buddykaye"
+    - department: "music"
+      role: "Composer"
+      name: "Stanley Arnold"
+      person_id: "pbp-stanleyarnold"
+    - department: "music"
+      role: "Composer"
+      name: "Carl Lampl"
+      person_id: "14323"
+    - department: "music"
+      role: "Lyricist"
+      name: "Buddy Kaye"
+      person_id: "pbp-buddykaye"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stanley Arnold"
+      person_id: "pbp-stanleyarnold"
+    - department: "music"
+      role: "Lyricist"
+      name: "Carl Lampl"
+      person_id: "14323"
     - department: "writing"
       role: "playwright"
       name: "Sidney Zelinka"
@@ -240,6 +264,10 @@ people:
       person_id: "pbp-kenrobey"
     - department: "direction"
       role: "choreographer"
+      name: "George Tapps"
+      person_id: "39468"
+    - department: "direction"
+      role: "Choreographer"
       name: "George Tapps"
       person_id: "39468"
     - department: "design"
@@ -399,6 +427,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Buddy Kaye, Carl Lampl, Stanley Arnold |
+| Lyricist | Buddy Kaye, Carl Lampl, Stanley Arnold |
 | Musical Director | Ruby Zwerling |
 | lyricist | Carl Lampl |
 
@@ -406,6 +436,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | George Tapps |
 | choreographer | George Tapps |
 
 ## Design
@@ -488,4 +519,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/hilarities-2015): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

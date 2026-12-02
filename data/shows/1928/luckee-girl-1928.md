@@ -415,6 +415,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Elizabeth Whitehead"
+      person_id: "ibdbp-elizabethwhitehead"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -443,6 +450,10 @@ people:
       role: "Lyricist"
       name: "Nathaniel Lief"
       person_id: "83970"
+    - department: "music"
+      role: "Composer"
+      name: "Maurice Yvain"
+      person_id: "77254"
     - department: "writing"
       role: "Adaptation"
       name: "Gertrude Purcell"
@@ -487,6 +498,14 @@ people:
       role: "Costume Design"
       name: "Ernest Schrapps"
       person_id: "31577"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ernest Schrapps"
+      person_id: "31577"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -497,6 +516,9 @@ people:
     - role: "Producer"
       name: "JJ Shubert"
       person_id: "49938"
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
   crew: []
   orchestra: []
   replacements: []
@@ -617,6 +639,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Malease Bisland |
 | Ensemble | Neva Lynn |
 | Ensemble | Roberta Parnell |
+| Ensemble | Elizabeth Whitehead |
 | Ensemble | Mildred Lyons |
 | Hercules | Billy House |
 | Jean; Man | Clifford Smith |
@@ -657,6 +680,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Maurice Yvain |
 | Lyricist | Max Lief, Nathaniel Lief |
 | Musical Director | Earl Busby |
 | composer | Maurice Yvain |
@@ -677,7 +701,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ernest Schrapps |
+| Costume Designer | Ernest Schrapps |
 | Scenic Design | Watson Barratt |
+| Scenic Designer | Watson Barratt |
 | costume designer | Ernest Schrapps |
 | scenic designer | Watson Barratt |
 
@@ -685,7 +711,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | JJ Shubert, Lee Shubert |
+| Producer | JJ Shubert, Lee Shubert, Messrs. Shubert (Lee and J. J.) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -737,3 +763,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/luckee-girl-10715): opening-night credits, orchestra and understudies.

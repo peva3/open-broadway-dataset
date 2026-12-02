@@ -155,6 +155,10 @@ people:
       role: "Staging"
       name: "John Larson"
       person_id: "57950"
+    - department: "direction"
+      role: "Director"
+      name: "John Larson"
+      person_id: "57950"
     - department: "design"
       role: "scenic designer"
       name: "John Blankenchip"
@@ -171,6 +175,18 @@ people:
       role: "Lighting Design"
       name: "John Blankenchip"
       person_id: "89524"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Blankenchip"
+      person_id: "89524"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John Blankenchip"
+      person_id: "89524"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Blankenchip"
+      person_id: "89524"
   producers:
     - role: "producer"
       name: "Anthony Brady Farrell"
@@ -178,6 +194,9 @@ people:
     - role: "Producer"
       name: "Charles Coburn"
       person_id: "82667"
+    - role: "Producer"
+      name: "Anthony Brady Farrell"
+      person_id: "6133"
   crew:
     - role: "general stage manager"
       name: "Alden Aldrich"
@@ -307,6 +326,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Larson |
 | Staging | John Larson |
 | director (staging) | John Larson |
 
@@ -315,15 +335,18 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John Blankenchip |
+| Costume Designer | John Blankenchip |
 | Lighting Design | John Blankenchip |
+| Lighting Designer | John Blankenchip |
 | Scenic Design | John Blankenchip |
+| Scenic Designer | John Blankenchip |
 | scenic designer | John Blankenchip |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Charles Coburn |
+| Producer | Anthony Brady Farrell, Charles Coburn |
 | producer | Anthony Brady Farrell |
 
 ## Stage Crew
@@ -373,3 +396,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-long-watch-2187): opening-night credits, orchestra and understudies.

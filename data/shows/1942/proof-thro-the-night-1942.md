@@ -121,6 +121,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Native Woman"
+      performer: "Teresa Teves"
+      person_id: "ibdbp-teresateves"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -147,6 +154,10 @@ people:
       person_id: "2202"
     - department: "design"
       role: "Scenic Design"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Albert R Johnson"
       person_id: "2202"
   producers:
@@ -249,6 +260,7 @@ No pre-Broadway engagement recorded.
 | Grace | Muriel Hutchison |
 | Helen | Julie Stevens |
 | Native Woman | Tevesa Teres |
+| Native Woman | Teresa Teves |
 | Nydia | Florence MacMichael |
 | Pat | Thelma Schnee |
 | Sadie | Ruth Conley |
@@ -286,6 +298,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Albert R Johnson |
+| Scenic Designer | Albert R Johnson |
 | scenic designer | Albert R Johnson |
 
 ## Producing and Management
@@ -340,3 +353,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/proof-thro-the-night-1256): opening-night credits, orchestra and understudies.

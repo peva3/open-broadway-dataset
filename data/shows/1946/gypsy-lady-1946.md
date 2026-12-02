@@ -189,8 +189,24 @@ people:
       role: "composer"
       name: "Victor Herbert"
       person_id: "107173"
+    - department: "music"
+      role: "Composer"
+      name: "Victor Herbert"
+      person_id: "107173"
+    - department: "music"
+      role: "Lyricist"
+      name: "George Forrest"
+      person_id: "38737"
+    - department: "music"
+      role: "Lyricist"
+      name: "Robert Wright"
+      person_id: "95018"
     - department: "writing"
       role: "bookwriter"
+      name: "Henry Myers"
+      person_id: "46296"
+    - department: "writing"
+      role: "Book Writer"
       name: "Henry Myers"
       person_id: "46296"
     - department: "direction"
@@ -239,6 +255,18 @@ people:
       person_id: "79944"
     - department: "design"
       role: "Lighting Design"
+      name: "Adrian Awan"
+      person_id: "1152"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Miles White"
+      person_id: "79944"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Adrian Awan"
       person_id: "1152"
   producers:
@@ -374,6 +402,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Victor Herbert |
+| Lyricist | George Forrest, Robert Wright |
 | composer | Victor Herbert |
 | lyricist | Robert Wright |
 
@@ -392,8 +422,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Miles White |
+| Costume Designer | Miles White |
 | Lighting Design | Adrian Awan |
+| Lighting Designer | Adrian Awan |
 | Scenic Design | Boris Aronson |
+| Scenic Designer | Boris Aronson |
 | costume designer | Miles White |
 | lighting designer | Adrian Awan |
 | scenic designer | Boris Aronson |
@@ -454,3 +487,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/gypsy-lady-1454): opening-night credits, orchestra and understudies.

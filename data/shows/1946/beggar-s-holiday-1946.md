@@ -447,10 +447,26 @@ people:
       role: "Musical Director"
       name: "Max Meth"
       person_id: "77372"
+    - department: "music"
+      role: "Composer"
+      name: "Duke Ellington"
+      person_id: "pbp-dukeellington"
+    - department: "music"
+      role: "Lyricist"
+      name: "John Latouche"
+      person_id: "57953"
+    - department: "music"
+      role: "Orchestrations under personal supervision of"
+      name: "Billy Strayhorn"
+      person_id: "ibdbp-billystrayhorn"
     - department: "writing"
       role: "source material (based on operetta)"
       name: "John Gay"
       person_id: "57539"
+    - department: "writing"
+      role: "Book Writer"
+      name: "John Latouche"
+      person_id: "57953"
     - department: "direction"
       role: "director (book direction)"
       name: "Nicholas Ray"
@@ -483,6 +499,14 @@ people:
       role: "Lighting Design"
       name: "Peggy Clark"
       person_id: "88510"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Walter Florell"
+      person_id: "109058"
   producers:
     - role: "producer"
       name: "Perry Watkins"
@@ -687,7 +711,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Duke Ellington |
+| Lyricist | John Latouche |
 | Musical Director | Max Meth |
+| Orchestrations under personal supervision of | Billy Strayhorn |
 | bookwriter/lyricist | John Latouche |
 | composer | Ellington |
 | lyricist | John La Touche |
@@ -706,7 +733,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Walter Florrell |
+| Costume Designer | Walter Florell |
 | Lighting Design | Peggy Clark |
+| Lighting Designer | Peggy Clark |
 | costume designer | Walter Florrell |
 | lighting designer | Peggy Clark |
 | production designer | Oliver Smith |
@@ -784,3 +813,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Beggar's Holiday](https://en.wikipedia.org/wiki/Beggar%27s_Holiday) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/beggars-holiday-1498): opening-night credits, orchestra and understudies.

@@ -107,6 +107,10 @@ people:
       role: "Scenic Design"
       name: "Watson Barratt"
       person_id: "109569"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Watson Barratt"
+      person_id: "109569"
   producers:
     - role: "producer"
       name: "Louis J Singer"
@@ -117,6 +121,9 @@ people:
     - role: "Producer"
       name: "American Repertory Theater"
       person_id: "pbp-americanrepertorytheater"
+    - role: "Producer"
+      name: "The American Repertory Theatre"
+      person_id: "ibdbp-theamericanrepertorytheatre"
   crew: []
   orchestra: []
   replacements: []
@@ -253,13 +260,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Watson Barratt |
+| Scenic Designer | Watson Barratt |
 | scenic designer | Watson Barratt |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | American Repertory Theater, Louis J Singer |
+| Producer | American Repertory Theater, Louis J Singer, The American Repertory Theatre |
 | producer | Louis J Singer |
 
 ## Stage Crew
@@ -310,3 +318,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Ghosts (play)](https://en.wikipedia.org/wiki/Ghosts_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/ghosts-1656): opening-night credits, orchestra and understudies.

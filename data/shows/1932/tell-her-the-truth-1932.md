@@ -176,6 +176,22 @@ people:
       role: "Musical Director"
       name: "Gene Salzer"
       person_id: "38032"
+    - department: "music"
+      role: "Composer"
+      name: "Jack Waller"
+      person_id: "pbp-jackwaller"
+    - department: "music"
+      role: "Composer"
+      name: "Joseph Tunbridge"
+      person_id: "pbp-josephtunbridge"
+    - department: "music"
+      role: "Lyricist"
+      name: "RP Weston"
+      person_id: "90802"
+    - department: "music"
+      role: "Lyricist"
+      name: "Bert Lee"
+      person_id: "pbp-bertlee"
     - department: "writing"
       role: "bookwriter"
       name: "R P Weston"
@@ -188,6 +204,14 @@ people:
       role: "Source Material (\"Nothing But the Truth\")"
       name: "James Montgomery"
       person_id: "51930"
+    - department: "writing"
+      role: "Book Writer"
+      name: "RP Weston"
+      person_id: "90802"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Bert Lee"
+      person_id: "pbp-bertlee"
     - department: "direction"
       role: "director"
       name: "Henry Thomas"
@@ -214,6 +238,14 @@ people:
       person_id: "60053"
     - department: "design"
       role: "Costume Design"
+      name: "Jay-Thorpe"
+      person_id: "pbp-jaythorpe"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Joseph Teichner Studios"
+      person_id: "60053"
+    - department: "design"
+      role: "Costume Designer"
       name: "Jay-Thorpe"
       person_id: "pbp-jaythorpe"
   producers:
@@ -349,6 +381,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Jack Waller, Joseph Tunbridge |
+| Lyricist | Bert Lee, RP Weston |
 | Musical Director | Gene Salzer |
 | bookwriter/lyricist | RP Weston |
 | lyricist | R P Weston |
@@ -366,7 +400,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jay-Thorpe |
+| Costume Designer | Jay-Thorpe |
 | Scenic Design | Joseph Teichner Studios |
+| Scenic Designer | Joseph Teichner Studios |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Joseph Teichner Studios |
 
@@ -426,3 +462,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/tell-her-the-truth-11661): opening-night credits, orchestra and understudies.

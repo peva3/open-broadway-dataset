@@ -233,6 +233,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Wrath"
+      performer: "Helena Rapport"
+      person_id: "45751"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -253,6 +260,10 @@ people:
       role: "Incidental Music"
       name: "Edward Bowles"
       person_id: "27719"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Edward Bowles"
+      person_id: "27719"
     - department: "writing"
       role: "playwright"
       name: "Christopher Marlowe"
@@ -267,6 +278,10 @@ people:
       person_id: "86176"
     - department: "direction"
       role: "Staging"
+      name: "Orson Welles"
+      person_id: "86176"
+    - department: "direction"
+      role: "Director"
       name: "Orson Welles"
       person_id: "86176"
     - department: "design"
@@ -289,6 +304,10 @@ people:
       role: "Lighting Design"
       name: "Feder"
       person_id: "pbp-feder"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Feder"
+      person_id: "pbp-feder"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -301,6 +320,9 @@ people:
       name: "William L Greenbaum"
       person_id: "111020"
     - role: "Stage Manager"
+      name: "William L Greenbaum"
+      person_id: "111020"
+    - role: "General Stage Manager"
       name: "William L Greenbaum"
       person_id: "111020"
   orchestra: []
@@ -416,6 +438,7 @@ No pre-Broadway engagement recorded.
 | Vintner | George Smithfield |
 | Wagner | Arthur Spencer |
 | Wrath | Helena Rappaport |
+| Wrath | Helena Rapport |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -437,6 +460,7 @@ No guest appearances recorded.
 | --- | --- |
 | Conductor | Joseph Klein |
 | Incidental Music | Edward Bowles |
+| Incidental music by | Edward Bowles |
 | composer (incidental music) | Edward Bowles |
 | conductor | Joseph Klein |
 
@@ -444,6 +468,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Orson Welles |
 | Staging | Orson Welles |
 | director (staging) | Orson Welles |
 
@@ -452,6 +477,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Feder |
+| Lighting Designer | Feder |
 | Scenic Design | Kirk Glover |
 | mask designer | James Cochrane |
 | production designer | Kirk Glover |
@@ -468,6 +494,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| General Stage Manager | William L Greenbaum |
 | Stage Manager | William L Greenbaum |
 | general stage manager | William L Greenbaum |
 
@@ -514,3 +541,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/dr-faustus-12233): opening-night credits, orchestra and understudies.

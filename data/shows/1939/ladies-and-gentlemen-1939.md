@@ -205,12 +205,24 @@ people:
       role: "Staging"
       name: "Lewis Allen"
       person_id: "66985"
+    - department: "direction"
+      role: "Director"
+      name: "Charles MacArthur"
+      person_id: "16673"
+    - department: "direction"
+      role: "Director"
+      name: "Lewis Allen"
+      person_id: "66985"
     - department: "design"
       role: "scenic designer"
       name: "Boris Aronson"
       person_id: "12475"
     - department: "design"
       role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Boris Aronson"
       person_id: "12475"
   producers:
@@ -361,6 +373,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Charles MacArthur, Lewis Allen |
 | Staging | Charles MacArthur, Lewis Allen |
 | director (staging) | Charles MacArthur |
 
@@ -369,6 +382,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Boris Aronson |
+| Scenic Designer | Boris Aronson |
 | scenic designer | Boris Aronson |
 
 ## Producing and Management
@@ -426,3 +440,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Ladies and Gentlemen (play)](https://en.wikipedia.org/wiki/Ladies_and_Gentlemen_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/ladies-and-gentlemen-13194): opening-night credits, orchestra and understudies.

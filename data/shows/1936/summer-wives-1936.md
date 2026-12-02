@@ -333,6 +333,14 @@ people:
       role: "Conductor"
       name: "Sid Sayre"
       person_id: "100042"
+    - department: "music"
+      role: "Composer"
+      name: "Sam Morrison"
+      person_id: "98163"
+    - department: "music"
+      role: "Lyricist"
+      name: "Dolph Singer"
+      person_id: "23847"
     - department: "writing"
       role: "playwright"
       name: "Dolph Singer"
@@ -353,6 +361,10 @@ people:
       role: "Staging"
       name: "Ira Hards"
       person_id: "48355"
+    - department: "direction"
+      role: "Director"
+      name: "Ira Hards"
+      person_id: "48355"
     - department: "design"
       role: "scenic designer"
       name: "Mabel Buell Studio"
@@ -361,6 +373,10 @@ people:
       role: "Scenic Design"
       name: "Buell Scenic Studio"
       person_id: "13452"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Mabel Buell Studio"
+      person_id: "70939"
   producers:
     - role: "producer"
       name: "D F Wolfson"
@@ -517,7 +533,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Sam Morrison |
 | Conductor | Sid Sayre |
+| Lyricist | Dolph Singer |
 | composer | Sam Morrison |
 | conductor | Sid Sayre |
 
@@ -525,6 +543,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Ira Hards |
 | Staging | Ira Hards |
 | director (staging) | Ira Hards |
 
@@ -533,6 +552,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Buell Scenic Studio |
+| Scenic Designer | Mabel Buell Studio |
 | scenic designer | Mabel Buell Studio |
 
 ## Producing and Management
@@ -592,3 +612,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/summer-wives-12116): opening-night credits, orchestra and understudies.

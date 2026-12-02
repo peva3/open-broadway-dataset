@@ -491,10 +491,22 @@ people:
       role: "composer"
       name: "Franz Lehár"
       person_id: "36252"
+    - department: "music"
+      role: "Lyricist"
+      name: "Adrian Ross"
+      person_id: "1173"
     - department: "writing"
       role: "bookwriter"
       name: "Leo Stein"
       person_id: "66143"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Sidney Sheldon"
+      person_id: "100169"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Ben Roberts"
+      person_id: "9279"
     - department: "direction"
       role: "choreographer"
       name: "George Balanchine"
@@ -511,6 +523,10 @@ people:
       role: "Costume Design"
       name: "Walter Florrell"
       person_id: "109059"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Walter Florell"
+      person_id: "109058"
   producers:
     - role: "producer"
       name: "Yolanda Mero-Irian"
@@ -698,6 +714,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Lyricist | Adrian Ross |
 | composer | Franz Lehár |
 | lyricist | Adrian Ross |
 
@@ -713,6 +730,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Walter Florrell |
+| Costume Designer | Walter Florell |
 | costume designer | Walter Florrell |
 
 ## Producing and Management
@@ -773,3 +791,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Merry Widow](https://en.wikipedia.org/wiki/The_Merry_Widow) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-merry-widow-1302): opening-night credits, orchestra and understudies.

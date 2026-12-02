@@ -727,6 +727,26 @@ people:
       role: "Musical Director"
       name: "Nicholas Kempner"
       person_id: "84584"
+    - department: "music"
+      role: "Composer"
+      name: "Vincent Youmans"
+      person_id: "107487"
+    - department: "music"
+      role: "Lyricist"
+      name: "William Rose"
+      person_id: "pbp-williamrose"
+    - department: "music"
+      role: "Lyricist"
+      name: "Edward Eliscu"
+      person_id: "27841"
+    - department: "writing"
+      role: "Book Writer"
+      name: "William Carey Duncan"
+      person_id: "110361"
+    - department: "writing"
+      role: "Book Writer"
+      name: "John Wells"
+      person_id: "58809"
     - department: "direction"
       role: "director"
       name: "Frank M Gillespie"
@@ -765,6 +785,18 @@ people:
       person_id: "27645"
     - department: "design"
       role: "Costume Design"
+      name: "Mabel E Johnston"
+      person_id: "70978"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Frank E Gates"
+      person_id: "35413"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "E A Morange"
+      person_id: "26021"
+    - department: "design"
+      role: "Costume Designer"
       name: "Mabel E Johnston"
       person_id: "70978"
   producers:
@@ -975,6 +1007,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Vincent Youmans |
+| Lyricist | Edward Eliscu, William Rose |
 | Musical Director | Nicholas Kempner, Paul Lannin |
 | composer | Vincent Youmans |
 | lyricist | "ii" William Rose |
@@ -994,7 +1028,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Mabel E Johnston |
+| Costume Designer | Mabel E Johnston |
 | Scenic Design | Edward A Morange, Frank E Gates |
+| Scenic Designer | E A Morange, Frank E Gates |
 | costume designer | Mabel E Johnston |
 | scenic designer | E A Morange |
 
@@ -1054,3 +1090,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/great-day-10960): opening-night credits, orchestra and understudies.

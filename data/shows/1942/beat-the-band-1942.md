@@ -221,6 +221,26 @@ people:
       role: "Music Orchestration"
       name: "Don Walker"
       person_id: "24133"
+    - department: "music"
+      role: "Composer"
+      name: "Johnny Green"
+      person_id: "58935"
+    - department: "music"
+      role: "Lyricist"
+      name: "George Marion Jr."
+      person_id: "39092"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "writing"
+      role: "Book Writer"
+      name: "George Marion Jr."
+      person_id: "39092"
+    - department: "writing"
+      role: "Book Writer"
+      name: "George Abbott"
+      person_id: "38274"
     - department: "direction"
       role: "choreographer"
       name: "David Lichine"
@@ -247,6 +267,14 @@ people:
       person_id: "98375"
     - department: "design"
       role: "Costume Design"
+      name: "Freddy Wittop"
+      person_id: "36774"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Samuel Leve"
+      person_id: "98375"
+    - department: "design"
+      role: "Costume Designer"
       name: "Freddy Wittop"
       person_id: "36774"
   producers:
@@ -394,7 +422,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Johnny Green |
+| Lyricist | George Marion Jr. |
 | Music Orchestration | Don Walker |
+| Orchestrator | Don Walker |
 | composer | Johnny Green |
 | orchestrator | Don Walker |
 
@@ -411,7 +442,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Freddy Wittop |
+| Costume Designer | Freddy Wittop |
 | Scenic Design | Samuel Leve |
+| Scenic Designer | Samuel Leve |
 | costume designer | Freddy Wittop |
 | scenic designer | Samuel Leve |
 
@@ -472,3 +505,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Beat the Band (musical)](https://en.wikipedia.org/wiki/Beat_the_Band_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/beat-the-band-1229): opening-night credits, orchestra and understudies.

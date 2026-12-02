@@ -119,6 +119,18 @@ people:
       role: "Costume Design"
       name: "Saul Bolasni"
       person_id: "pbp-saulbolasni"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bolasni"
+      person_id: "12366"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
   producers:
     - role: "producer"
       name: "Ethel Linder Reiner"
@@ -129,6 +141,9 @@ people:
     - role: "Producer"
       name: "Ethel Reiner"
       person_id: "32170"
+    - role: "Producer"
+      name: "Ethel Linder Reiner"
+      person_id: "32100"
   crew:
     - role: "press representative"
       name: "Ben Washer"
@@ -281,8 +296,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Saul Bolasni |
+| Costume Designer | Bolasni |
 | Lighting Design | Ralph Alswang |
+| Lighting Designer | Ralph Alswang |
 | Scenic Design | Ralph Alswang |
+| Scenic Designer | Ralph Alswang |
 | costume designer | Bolasni |
 | scenic designer | Ralph Alswang |
 
@@ -290,7 +308,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Ethel Reiner |
+| Producer | Ethel Linder Reiner, Ethel Reiner |
 | producer | Ethel Linder Reiner |
 | producer (in association with) | Hope Abelson |
 
@@ -355,3 +373,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/the-rainmaker-cort-theatre-vault-0000003552): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-rainmaker-2472): opening-night credits, orchestra and understudies.

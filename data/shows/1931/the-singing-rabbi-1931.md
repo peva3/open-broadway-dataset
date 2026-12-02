@@ -201,8 +201,24 @@ people:
       role: "Composer"
       name: "Joseph Rumshinsky"
       person_id: "59981"
+    - department: "music"
+      role: "Composer"
+      name: "Harry Lubin"
+      person_id: "44192"
+    - department: "music"
+      role: "Lyricist"
+      name: "L Wolfe Gilbert"
+      person_id: "64411"
     - department: "writing"
       role: "bookwriter"
+      name: "Harry Thomashefsky"
+      person_id: "44451"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Boris Thomashefsky"
+      person_id: "12505"
+    - department: "writing"
+      role: "Book Writer"
       name: "Harry Thomashefsky"
       person_id: "44451"
     - department: "direction"
@@ -211,6 +227,10 @@ people:
       person_id: "110548"
     - department: "direction"
       role: "Staging"
+      name: "William E Morris"
+      person_id: "110548"
+    - department: "direction"
+      role: "Director"
       name: "William E Morris"
       person_id: "110548"
     - department: "design"
@@ -243,6 +263,26 @@ people:
       person_id: "pbp-methampgropper"
     - department: "design"
       role: "Lighting Design"
+      name: "Louis Marmorstein"
+      person_id: "69187"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Orestes Rainieri"
+      person_id: "86123"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David Spero"
+      person_id: "pbp-davidspero"
+    - department: "design"
+      role: "Costume Designer"
+      name: "M Teitelbaum"
+      person_id: "70834"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Meth & Gropper"
+      person_id: "ibdbp-methgropper"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Louis Marmorstein"
       person_id: "69187"
   producers:
@@ -378,7 +418,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Composer | Joseph Rumshinsky |
+| Composer | Harry Lubin, Joseph Rumshinsky |
+| Lyricist | L Wolfe Gilbert |
 | Musical Director | Harry Lubin |
 | composer | Joseph Rumshinsky |
 | lyricist | L Wolfe Gilbert |
@@ -388,6 +429,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | William E Morris |
 | Staging | William E Morris |
 | director (staging) | William E Morris |
 
@@ -396,8 +438,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | David Spero, M Teitelbaum, Meth &amp; Gropper |
+| Costume Designer | David Spero, M Teitelbaum, Meth & Gropper |
 | Lighting Design | Louis Marmorstein |
+| Lighting Designer | Louis Marmorstein |
 | Scenic Design | Orestes Rainieri |
+| Scenic Designer | Orestes Rainieri |
 | costume designer | M Teitelbaum |
 | lighting designer | Louis Marmorstein |
 | scenic designer | Orestes Rainieri |
@@ -459,3 +504,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-singing-rabbi-11408): opening-night credits, orchestra and understudies.

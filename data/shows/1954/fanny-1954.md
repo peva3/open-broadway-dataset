@@ -627,6 +627,78 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Fanny"
+      performer: "Norma Doggett"
+      person_id: "85284"
+      covers: null
+      start: null
+      end: null
+    - character: "Fishwife"
+      performer: "Patricia Finch"
+      person_id: "86978"
+      covers: null
+      start: null
+      end: null
+    - character: "M. Brun, The Admiral"
+      performer: "Tom Gleason"
+      person_id: "105406"
+      covers: null
+      start: null
+      end: null
+    - character: "Panisse"
+      performer: "Alan Carney"
+      person_id: "1780"
+      covers: null
+      start: null
+      end: null
+    - character: "Cesario"
+      performer: "Barry Clifford"
+      person_id: "pbp-barryclifford"
+      covers: null
+      start: null
+      end: null
+    - character: "Honorine"
+      performer: "Dulcie Cooper"
+      person_id: "25914"
+      covers: null
+      start: null
+      end: null
+    - character: "Honorine"
+      performer: "Florence Dunlap"
+      person_id: "34015"
+      covers: null
+      start: null
+      end: null
+    - character: "Cesario"
+      performer: "Daniel Labielle"
+      person_id: "20977"
+      covers: null
+      start: null
+      end: null
+    - character: "Panisse"
+      performer: "Henry Lascoe"
+      person_id: "46228"
+      covers: null
+      start: null
+      end: null
+    - character: "Fanny"
+      performer: "Janet Pavek"
+      person_id: "52924"
+      covers: null
+      start: null
+      end: null
+    - character: "Marius"
+      performer: "Kevin Scott"
+      person_id: "63714"
+      covers: null
+      start: null
+      end: null
+    - character: "Marius"
+      performer: "Jack Washburn"
+      person_id: "50732"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -662,6 +734,22 @@ people:
       role: "Vocal Arrangements"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "music"
+      role: "Composer"
+      name: "Harold Rome"
+      person_id: "43412"
+    - department: "music"
+      role: "Lyricist"
+      name: "Harold Rome"
+      person_id: "43412"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Lehman Engel"
+      person_id: "65787"
     - department: "writing"
       role: "bookwriter"
       name: "Joshua Logan"
@@ -670,6 +758,14 @@ people:
       role: "source material (based on novels)"
       name: "Marcel Pagnol"
       person_id: "72089"
+    - department: "writing"
+      role: "Book Writer"
+      name: "SN Behrman"
+      person_id: "97710"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Joshua Logan"
+      person_id: "60363"
     - department: "direction"
       role: "publicity director"
       name: "Dick Weaver"
@@ -734,6 +830,26 @@ people:
       role: "Assistant Designer to Mr. Mielziner"
       name: "Warren Clymer"
       person_id: "109484"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Ernest Adler"
+      person_id: "31438"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Ernest Adler"
+      person_id: "31438"
   producers:
     - role: "producer"
       name: "David Merrick"
@@ -1106,9 +1222,21 @@ Roles are alphabetical; the source does not preserve billing order.
 | Arab Dancing Girl | Dolores Smith | Understudy/Swing |
 | Arab Singer | Charles Blackwell | Understudy/Swing |
 | Cesar; Escartifique | Henry Michel | Understudy/Swing |
+| Cesario | Daniel Labielle | Understudy/Swing |
+| Cesario | Barry Clifford | Understudy/Swing |
+| Fanny | Janet Pavek | Understudy/Swing |
+| Fanny | Norma Doggett | Understudy/Swing |
 | Fishwife | Pat Finch | Understudy/Swing |
+| Fishwife | Patricia Finch | Understudy/Swing |
+| Honorine | Dulcie Cooper | Understudy/Swing |
+| Honorine | Florence Dunlap | Understudy/Swing |
+| M. Brun, The Admiral | Tom Gleason | Understudy/Swing |
 | M. Brun; The Admiral | Thomas Gleason | Understudy/Swing |
+| Marius | Jack Washburn | Understudy/Swing |
+| Marius | Kevin Scott | Understudy/Swing |
 | Panisse | C K Alexander | Understudy/Swing |
+| Panisse | Alan Carney | Understudy/Swing |
+| Panisse | Henry Lascoe | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1149,10 +1277,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Harold Rome |
 | Conductor | Pembroke Davenport |
+| Lyricist | Harold Rome |
 | Musical Director | Lehman Engel |
 | Orchestrations | Philip J Lang |
+| Orchestrator | Philip J Lang |
 | Vocal Arrangements | Lehman Engel |
+| Vocal arrangements by | Lehman Engel |
 | conductor | Pembroke Davenport |
 | lyricist | Harold Rome |
 | orchestrator | Philip J Lang |
@@ -1176,10 +1308,15 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Designer to Mr. Mielziner | John Harvey, Warren Clymer |
 | Costume Design | Alvin Colt |
+| Costume Designer | Alvin Colt |
 | Hair Design | Ernest Adler |
+| Hair Designer | Ernest Adler |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Make-Up Design | Ernest Adler |
+| Make-up Designer | Ernest Adler |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | Alvin Colt |
 | make-up designer | Ernest Adler |
 
@@ -1273,4 +1410,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Fanny (musical)](https://en.wikipedia.org/wiki/Fanny_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/fanny-2475): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

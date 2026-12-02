@@ -73,8 +73,16 @@ people:
       role: "composer"
       name: "Ruggiero Leoncavallo"
       person_id: "96856"
+    - department: "music"
+      role: "Composer"
+      name: "Ruggiero Leoncavallo"
+      person_id: "96856"
     - department: "writing"
       role: "Libretto"
+      name: "Ruggiero Leoncavallo"
+      person_id: "96856"
+    - department: "writing"
+      role: "Libretto by"
       name: "Ruggiero Leoncavallo"
       person_id: "96856"
   producers:
@@ -194,6 +202,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Ruggiero Leoncavallo |
 | composer | Ruggiero Leoncavallo |
 
 ## Direction and Choreography
@@ -258,3 +267,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/pagliacci-473458): opening-night credits, orchestra and understudies.

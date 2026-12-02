@@ -225,6 +225,14 @@ people:
       role: "composer"
       name: "Walter Schumann"
       person_id: "109305"
+    - department: "music"
+      role: "Lyricist"
+      name: "Robert Wells"
+      person_id: "94983"
+    - department: "music"
+      role: "Conductor"
+      name: "Richard Pribor"
+      person_id: "93057"
     - department: "direction"
       role: "director"
       name: "Gower Champion"
@@ -278,6 +286,18 @@ people:
     - role: "Press Representative"
       name: "Robert Ganshaw"
       person_id: "94139"
+    - role: "Company Manager"
+      name: "Emmett Callahan"
+      person_id: "30956"
+    - role: "Assistant Stage Manager"
+      name: "Thomas Wright"
+      person_id: "104827"
+    - role: "General Press Representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
+    - role: "Press Representative"
+      name: "Harvey Sabinson"
+      person_id: "ibdbp-harveysabinson"
   orchestra:
     - instrument: "percussion"
       performer: "Bob Morrison"
@@ -461,6 +481,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Conductor | Richard Pribor |
+| Lyricist | Robert Wells |
 | composer | Walter Schumann |
 | composer (additional music) | Jack Norworth |
 | conductor | Richard Pribor |
@@ -489,9 +511,10 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Stage Manager | Tom Wright |
-| General Press Representative | Karl N Bernstein |
-| Press Representative | Harvey B Sabinson, Robert Ganshaw |
+| Assistant Stage Manager | Thomas Wright, Tom Wright |
+| Company Manager | Emmett Callahan |
+| General Press Representative | Karl Bernstein, Karl N Bernstein |
+| Press Representative | Harvey B Sabinson, Harvey Sabinson, Robert Ganshaw |
 | Stage Manager | Irving Sudrow |
 | assistant stage manager | Thomas Wright |
 | company manager | Emmett Callahan |
@@ -567,4 +590,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [3 for Tonight](https://en.wikipedia.org/wiki/3_for_Tonight) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/3-for-tonight-2509): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

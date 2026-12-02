@@ -115,12 +115,20 @@ people:
       role: "Writer"
       name: "John A Kirkpatrick"
       person_id: "56722"
+    - department: "writing"
+      role: "Writer"
+      name: "John Kirkpatrick"
+      person_id: "57892"
     - department: "direction"
       role: "director (staging)"
       name: "Gustav Blum"
       person_id: "42246"
     - department: "direction"
       role: "Staging"
+      name: "Gustav Blum"
+      person_id: "42246"
+    - department: "direction"
+      role: "Director"
       name: "Gustav Blum"
       person_id: "42246"
   producers:
@@ -250,6 +258,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gustav Blum |
 | Staging | Gustav Blum |
 | director (staging) | Gustav Blum |
 
@@ -311,3 +320,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-love-expert-10931): opening-night credits, orchestra and understudies.

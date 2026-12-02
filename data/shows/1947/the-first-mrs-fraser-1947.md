@@ -129,6 +129,14 @@ people:
       role: "Costume Design"
       name: "Natalie Barth Walker"
       person_id: "83782"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Charles Elson"
+      person_id: "16252"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Natalie Barth Walker"
+      person_id: "83782"
   producers:
     - role: "producer"
       name: "Gant Gaither"
@@ -139,6 +147,9 @@ people:
     - role: "Producer"
       name: "Gant Gaither"
       person_id: "37574"
+    - role: "Assistant to the Producer"
+      name: "Margaret Perry"
+      person_id: "72609"
   crew:
     - role: "press representative"
       name: "David Lipsky"
@@ -164,6 +175,9 @@ people:
     - role: "Press Representative"
       name: "Phillip Bloom"
       person_id: "89896"
+    - role: "Press Representative"
+      name: "Philip Bloom"
+      person_id: "ibdbp-philipbloom"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -296,7 +310,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Natalie Barth Walker |
+| Costume Designer | Natalie Barth Walker |
 | Scenic Design | Charles Elson |
+| Scenic Designer | Charles Elson |
 | costume designer | Natalie Barth Walker |
 | scenic designer | Charles Elson |
 
@@ -304,6 +320,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Margaret Perry |
 | Producer | Gant Gaither |
 | assistant to the producer | Margaret Perry |
 | producer | Gant Gaither |
@@ -314,7 +331,7 @@ No music credits recorded.
 | --- | --- |
 | Assistant Stage Manager | Charles Snyder |
 | General Manager | Paul Vroom |
-| Press Representative | David Lipsky, Phillip Bloom |
+| Press Representative | David Lipsky, Philip Bloom, Phillip Bloom |
 | Production Stage Manager | Hugh Rennie |
 | general manager | Paul Vroom |
 | press representative | David Lipsky |
@@ -361,3 +378,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The First Mrs. Fraser (play)](https://en.wikipedia.org/wiki/The_First_Mrs._Fraser_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-first-mrs-fraser-1799): opening-night credits, orchestra and understudies.

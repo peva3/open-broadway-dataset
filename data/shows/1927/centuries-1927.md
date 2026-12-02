@@ -227,12 +227,23 @@ people:
       role: "playwright"
       name: "Emjo Basshe"
       person_id: "30815"
+    - department: "writing"
+      role: "Writer"
+      name: "Emjo Basshe"
+      person_id: "30815"
     - department: "direction"
       role: "director"
       name: "Emjo Basshe"
       person_id: "30815"
+    - department: "direction"
+      role: "Director"
+      name: "Emjo Basshe"
+      person_id: "30815"
   producers:
     - role: "producer"
+      name: "New Playwrights Theatre"
+      person_id: "84485"
+    - role: "Producer"
       name: "New Playwrights Theatre"
       person_id: "84485"
   crew: []
@@ -372,6 +383,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Emjo Basshe |
 | director | Emjo Basshe |
 
 ## Design
@@ -382,6 +394,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | New Playwrights Theatre |
 | producer | New Playwrights Theatre |
 
 ## Stage Crew
@@ -430,3 +443,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/centuries-10506): opening-night credits, orchestra and understudies.

@@ -1016,8 +1016,24 @@ people:
       role: "Orchestration"
       name: "Hans Spialek"
       person_id: "43127"
+    - department: "music"
+      role: "Composer"
+      name: "Kay Swift"
+      person_id: "62889"
+    - department: "music"
+      role: "Lyricist"
+      name: "Paul James"
+      person_id: "87720"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
     - department: "writing"
       role: "bookwriter"
+      name: "Donald Ogden Stewart"
+      person_id: "24344"
+    - department: "writing"
+      role: "Book Writer"
       name: "Donald Ogden Stewart"
       person_id: "24344"
     - department: "direction"
@@ -1068,6 +1084,10 @@ people:
       role: "Choreography (Mechanical Ballet)"
       name: "Eugene Van Grona"
       person_id: "pbp-eugenevangrona"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Tom Nip"
+      person_id: "105536"
     - department: "design"
       role: "costume designer"
       name: "Charles Le Maire"
@@ -1082,6 +1102,14 @@ people:
       person_id: "46095"
     - department: "design"
       role: "Costume Design"
+      name: "Charles LeMaire"
+      person_id: "16631"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Henry Dreyfuss"
+      person_id: "46095"
+    - department: "design"
+      role: "Costume Designer"
       name: "Charles LeMaire"
       person_id: "16631"
   producers:
@@ -1372,7 +1400,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Kay Swift |
+| Lyricist | Paul James |
 | Orchestration | Hans Spialek |
+| Orchestrator | Hans Spialek |
 | composer | Kay Swift |
 | lyricist | Paul James |
 | orchestrator | Hans Spialek |
@@ -1381,7 +1412,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Choreographer | Dave Gould |
+| Choreographer | Dave Gould, Tom Nip |
 | Choreography | Tom Nip |
 | Choreography (Abbot Dancers) | Merriel Abbott |
 | Choreography (Mechanical Ballet) | Eugene Van Grona |
@@ -1399,7 +1430,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Charles LeMaire |
+| Costume Designer | Charles LeMaire |
 | Scenic Design | Henry Dreyfuss |
+| Scenic Designer | Henry Dreyfuss |
 | costume designer | Charles Le Maire |
 | scenic designer | Henry Dreyfuss |
 
@@ -1468,3 +1501,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Fine and Dandy (musical)](https://en.wikipedia.org/wiki/Fine_and_Dandy_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/fine-and-dandy-9442): opening-night credits, orchestra and understudies.

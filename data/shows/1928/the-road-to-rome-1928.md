@@ -217,12 +217,20 @@ people:
       role: "Writer"
       name: "Robert E Sherwood"
       person_id: "94033"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert Emmet Sherwood"
+      person_id: "ibdbp-robertemmetsherwood"
     - department: "direction"
       role: "director (staging)"
       name: "Lester Lonergan"
       person_id: "66844"
     - department: "direction"
       role: "Staging"
+      name: "Lester Lonergan"
+      person_id: "66844"
+    - department: "direction"
+      role: "Director"
       name: "Lester Lonergan"
       person_id: "66844"
   producers:
@@ -380,6 +388,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Lester Lonergan |
 | Staging | Lester Lonergan |
 | director (staging) | Lester Lonergan |
 
@@ -443,3 +452,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Road to Rome](https://en.wikipedia.org/wiki/The_Road_to_Rome) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-road-to-rome-9804): opening-night credits, orchestra and understudies.

@@ -151,12 +151,20 @@ people:
       role: "Staging"
       name: "James Neilson"
       person_id: "51964"
+    - department: "direction"
+      role: "Director"
+      name: "James Neilson"
+      person_id: "51964"
     - department: "design"
       role: "scenic designer"
       name: "James Russell"
       person_id: "52108"
     - department: "design"
       role: "Scenic Design"
+      name: "James Russell"
+      person_id: "52108"
+    - department: "design"
+      role: "Scenic Designer"
       name: "James Russell"
       person_id: "52108"
   producers:
@@ -191,6 +199,9 @@ people:
     - role: "Press Representative"
       name: "Lewis Harmon"
       person_id: "67025"
+    - role: "Company Manager"
+      name: "William Tisdale"
+      person_id: "111605"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -311,6 +322,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | James Neilson |
 | Staging | James Neilson |
 | director (staging) | James Neilson |
 
@@ -319,6 +331,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | James Russell |
+| Scenic Designer | James Russell |
 | scenic designer | James Russell |
 
 ## Producing and Management
@@ -333,6 +346,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | David Weaver |
+| Company Manager | William Tisdale |
 | Press Representative | Lewis Harmon, Sol Jacobson |
 | Stage Manager | Shelly Hull |
 | assistant stage manager | David Weaver |
@@ -381,3 +395,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-happiest-years-1833): opening-night credits, orchestra and understudies.

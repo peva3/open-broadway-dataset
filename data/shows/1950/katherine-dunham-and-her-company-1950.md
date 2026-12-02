@@ -202,6 +202,10 @@ people:
       role: "Costume Design"
       name: "John Pratt"
       person_id: "58360"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John Pratt"
+      person_id: "58360"
   producers:
     - role: "producer"
       name: "S Hurok"
@@ -350,6 +354,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John Pratt |
+| Costume Designer | John Pratt |
 | costume designer | John Pratt |
 
 ## Producing and Management
@@ -404,3 +409,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/katherine-dunham-and-her-company-2142): opening-night credits, orchestra and understudies.

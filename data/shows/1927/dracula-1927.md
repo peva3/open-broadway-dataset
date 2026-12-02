@@ -114,6 +114,10 @@ people:
       role: "Staging"
       name: "Ira Hards"
       person_id: "48355"
+    - department: "direction"
+      role: "Director"
+      name: "Ira Hards"
+      person_id: "48355"
     - department: "design"
       role: "scenic designer"
       name: "Joseph A Physioc"
@@ -145,6 +149,9 @@ people:
     - role: "General Manager"
       name: "Louis Cline"
       person_id: "69021"
+    - role: "Company Manager"
+      name: "Warren O'Hara"
+      person_id: "109539"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -265,6 +272,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Ira Hards |
 | Staging | Ira Hards |
 | director (staging) | Ira Hards |
 
@@ -286,6 +294,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Warren O'Hara |
 | General Manager | Louis Cline |
 | Stage Manager | Carl Reed |
 | company manager | Warren O'Hara |
@@ -337,3 +346,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/dracula-fulton-theatre-vault-0000004591): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/dracula-10463): opening-night credits, orchestra and understudies.

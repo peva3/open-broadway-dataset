@@ -134,6 +134,10 @@ people:
       role: "Staging"
       name: "Marshall Jamison"
       person_id: "74989"
+    - department: "direction"
+      role: "Director"
+      name: "Marshall Jamison"
+      person_id: "74989"
     - department: "design"
       role: "scenic designer"
       name: "Paul Morrison"
@@ -150,6 +154,18 @@ people:
       role: "Lighting Design"
       name: "Paul Morrison"
       person_id: "87854"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Morrison"
+      person_id: "87854"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -163,6 +179,9 @@ people:
     - role: "Producer"
       name: "Randolph Hale"
       person_id: "91326"
+    - role: "Producer"
+      name: "Richard W. Krakeur"
+      person_id: "ibdbp-richardwkrakeur"
   crew:
     - role: "press representative"
       name: "Harvey B Sabinson"
@@ -185,6 +204,12 @@ people:
     - role: "Press Representative"
       name: "Harvey B Sabinson"
       person_id: "44551"
+    - role: "Press Representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
+    - role: "Press Representative"
+      name: "Harvey Sabinson"
+      person_id: "ibdbp-harveysabinson"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -312,6 +337,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Marshall Jamison |
 | Staging | Marshall Jamison |
 | director (staging) | Marshall Jamison |
 
@@ -320,15 +346,18 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Paul Morrison |
+| Costume Designer | Paul Morrison |
 | Lighting Design | Paul Morrison |
+| Lighting Designer | Paul Morrison |
 | Scenic Design | Paul Morrison |
+| Scenic Designer | Paul Morrison |
 | scenic designer | Paul Morrison |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Randolph Hale, Richard W Krakauer |
+| Producer | Randolph Hale, Richard W Krakauer, Richard W. Krakeur |
 | producer | Richard W Krakauer |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -337,7 +366,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | General Manager | Paul Vroom |
-| Press Representative | Harvey B Sabinson, Karl N Bernstein |
+| Press Representative | Harvey B Sabinson, Harvey Sabinson, Karl Bernstein, Karl N Bernstein |
 | Stage Manager | Herman Shapiro |
 | general manager | Paul Vroom |
 | press representative | Harvey B Sabinson |
@@ -394,3 +423,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [On Borrowed Time](https://en.wikipedia.org/wiki/On_Borrowed_Time) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/on-borrowed-time-2215): opening-night credits, orchestra and understudies.

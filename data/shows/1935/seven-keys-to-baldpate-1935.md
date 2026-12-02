@@ -169,6 +169,10 @@ people:
       role: "Staging"
       name: "Sam Forrest"
       person_id: "98082"
+    - department: "direction"
+      role: "Director"
+      name: "Sam Forrest"
+      person_id: "98082"
     - department: "design"
       role: "scenic designer"
       name: "W Oden Waller"
@@ -177,6 +181,10 @@ people:
       role: "Scenic Designer"
       name: "William Oden Waller"
       person_id: "111263"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "W Oden Waller"
+      person_id: "108560"
   producers:
     - role: "producer"
       name: "The Players"
@@ -317,6 +325,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Sam Forrest |
 | Staging | Sam Forrest |
 | director (staging) | Sam Forrest |
 
@@ -324,7 +333,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Scenic Designer | William Oden Waller |
+| Scenic Designer | W Oden Waller, William Oden Waller |
 | scenic designer | W Oden Waller |
 
 ## Producing and Management
@@ -383,3 +392,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Seven Keys to Baldpate (play)](https://en.wikipedia.org/wiki/Seven_Keys_to_Baldpate_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/seven-keys-to-baldpate-11573): opening-night credits, orchestra and understudies.

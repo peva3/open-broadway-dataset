@@ -395,8 +395,32 @@ people:
       role: "Music Orchestrator"
       name: "Don Walker"
       person_id: "24133"
+    - department: "music"
+      role: "Lyricist"
+      name: "Edward Heyman"
+      person_id: "27969"
+    - department: "music"
+      role: "Composer"
+      name: "Harden Church"
+      person_id: "43162"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Edward Powell"
+      person_id: "28218"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "writing"
       role: "bookwriter"
+      name: "Leo Randole"
+      person_id: "66130"
+    - department: "writing"
+      role: "Book Writer"
       name: "Leo Randole"
       person_id: "66130"
     - department: "direction"
@@ -415,6 +439,10 @@ people:
       role: "Choreographer"
       name: "John Lonergan"
       person_id: "57998"
+    - department: "direction"
+      role: "Director"
+      name: "Clifford Brooke"
+      person_id: "19059"
     - department: "design"
       role: "scenic designer"
       name: "Steele Savage"
@@ -425,6 +453,14 @@ people:
       person_id: "101011"
     - department: "design"
       role: "Costume Design"
+      name: "Steele Savage"
+      person_id: "101011"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Steele Savage"
+      person_id: "101011"
+    - department: "design"
+      role: "Costume Designer"
       name: "Steele Savage"
       person_id: "101011"
   producers:
@@ -586,8 +622,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Harden Church |
+| Lyricist | Edward Heyman |
 | Music Orchestrator | Don Walker, Edward Powell, Hans Spialek |
 | Musical Director | Ivan Rudisill |
+| Orchestrator | Don Walker, Edward Powell, Hans Spialek |
 | composer | Harden Church |
 | lyricist | Edward Heyman |
 | musical director | Ivan Rudisill |
@@ -598,6 +637,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | John Lonergan |
+| Director | Clifford Brooke |
 | Staging | Clifford Brooke |
 | choreographer | John Lonergan |
 | director (staging) | Clifford Brooke |
@@ -607,7 +647,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Steele Savage |
+| Costume Designer | Steele Savage |
 | Scenic Design | Steele Savage |
+| Scenic Designer | Steele Savage |
 | scenic designer | Steele Savage |
 
 ## Producing and Management
@@ -666,3 +708,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/caviar-11885): opening-night credits, orchestra and understudies.

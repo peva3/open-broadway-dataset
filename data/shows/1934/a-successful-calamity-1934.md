@@ -122,11 +122,22 @@ people:
       role: "playwright"
       name: "Clare Kummer"
       person_id: "18577"
+    - department: "writing"
+      role: "Writer"
+      name: "Clare Kummer"
+      person_id: "18577"
     - department: "direction"
       role: "director (staging)"
       name: "Paul Gilmore"
       person_id: "87641"
-  producers: []
+    - department: "direction"
+      role: "Director"
+      name: "Paul Gilmore"
+      person_id: "87641"
+  producers:
+    - role: "Producer"
+      name: "Paul Gilmore"
+      person_id: "87641"
   crew: []
   orchestra: []
   replacements: []
@@ -256,6 +267,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Paul Gilmore |
 | director (staging) | Paul Gilmore |
 
 ## Design
@@ -264,7 +276,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Paul Gilmore |
 
 ## Stage Crew
 
@@ -313,3 +327,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Successful Calamity](https://en.wikipedia.org/wiki/A_Successful_Calamity) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-successful-calamity-11834): opening-night credits, orchestra and understudies.

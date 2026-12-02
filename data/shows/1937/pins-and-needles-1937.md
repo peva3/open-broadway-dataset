@@ -596,6 +596,42 @@ people:
       role: "bookwriter"
       name: "Joseph Schrank"
       person_id: "60001"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Arthur Arent"
+      person_id: "6824"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Marc Blitzstein"
+      person_id: "71981"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Emmanuel Eisenberg"
+      person_id: "30933"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Charles Friedman"
+      person_id: "16313"
+    - department: "writing"
+      role: "Book Writer"
+      name: "David Gregory"
+      person_id: "pbp-davidgregory"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Joseph Schrank"
+      person_id: "60001"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Arnold B Horwitt"
+      person_id: "6696"
+    - department: "writing"
+      role: "Book Writer"
+      name: "John Latouche"
+      person_id: "57953"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Harold J Rome"
+      person_id: "43326"
     - department: "direction"
       role: "director"
       name: "Robert H Gordon"
@@ -618,6 +654,10 @@ people:
       person_id: "33588"
     - department: "design"
       role: "Scenic Design"
+      name: "S Syrjala"
+      person_id: "97679"
+    - department: "design"
+      role: "Scenic Designer"
       name: "S Syrjala"
       person_id: "97679"
   producers:
@@ -849,6 +889,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | S Syrjala |
+| Scenic Designer | S Syrjala |
 
 ## Producing and Management
 
@@ -920,3 +961,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Pins and Needles](https://en.wikipedia.org/wiki/Pins_and_Needles) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/pins-and-needles-1066): opening-night credits, orchestra and understudies.

@@ -614,6 +614,30 @@ people:
       role: "Choral Arrangements and Direction"
       name: "Hugh Martin"
       person_id: "47705"
+    - department: "music"
+      role: "Composer"
+      name: "Jule Styne"
+      person_id: "60836"
+    - department: "music"
+      role: "Lyricist"
+      name: "Bob Hilliard"
+      person_id: "12029"
+    - department: "music"
+      role: "Choral arrangements and direction by"
+      name: "Hugh Martin"
+      person_id: "47705"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Jack Mason"
+      person_id: "50467"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Joe Glover"
+      person_id: "56331"
     - department: "writing"
       role: "source material (based on screenplay)"
       name: "Ben Hecht"
@@ -622,6 +646,10 @@ people:
       role: "source material (based on story)"
       name: "James Street"
       person_id: "52186"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Ben Hecht"
+      person_id: "9209"
     - department: "direction"
       role: "director (book direction)"
       name: "David Alexander"
@@ -660,6 +688,18 @@ people:
       person_id: "99427"
     - department: "design"
       role: "Costume Design"
+      name: "Miles White"
+      person_id: "79944"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Harry Horner"
+      person_id: "99427"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Harry Horner"
+      person_id: "99427"
+    - department: "design"
+      role: "Costume Designer"
       name: "Miles White"
       person_id: "79944"
   producers:
@@ -718,6 +758,12 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner"
       person_id: "65400"
+    - role: "Production Stage Manager"
+      name: "Neil Hartley"
+      person_id: "84128"
+    - role: "Stage Manager"
+      name: "Freddie Nay"
+      person_id: "36758"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -973,9 +1019,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestrator | Jack Mason, Joe Glover |
+| Additional orchestrations by | Jack Mason, Joe Glover |
 | Choral Arrangements and Direction | Hugh Martin |
+| Choral arrangements and direction by | Hugh Martin |
+| Composer | Jule Styne |
+| Lyricist | Bob Hilliard |
 | Music Orchestrator | Don Walker |
 | Musical Director | Oscar Kosarin, Pembroke Davenport |
+| Orchestrator | Don Walker |
 | composer | Jule Styne |
 | lyricist | Bob Hilliard |
 | orchestrator | Don Walker |
@@ -996,8 +1047,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Miles White |
+| Costume Designer | Miles White |
 | Lighting Design | Harry Horner |
+| Lighting Designer | Harry Horner |
 | Scenic Design | Harry Horner |
+| Scenic Designer | Harry Horner |
 | costume designer | Miles White |
 | lighting designer | Harry Horner |
 
@@ -1018,8 +1072,8 @@ No guest appearances recorded.
 | General Manager | Rose Goldstein |
 | Press Assistant | Harriette Gelb |
 | Press Representative | Arthur Cantor, John L Toohey |
-| Production Stage Manager | Neil C Hartley |
-| Stage Manager | Fred Nay |
+| Production Stage Manager | Neil C Hartley, Neil Hartley |
+| Stage Manager | Fred Nay, Freddie Nay |
 | advertising | Lawrence Weiner |
 | company manager | Michael Goldreyer |
 | general manager | Rose Goldstein |
@@ -1098,5 +1152,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hazel Flagg](https://en.wikipedia.org/wiki/Hazel_Flagg) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/hazel-flagg-2216): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

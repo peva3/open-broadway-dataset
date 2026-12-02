@@ -618,6 +618,42 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Steve Bullnack"
+      performer: "John Anderson"
+      person_id: "56774"
+      covers: null
+      start: null
+      end: null
+    - character: "Sandy Twist"
+      performer: "Edward Becker"
+      person_id: "27690"
+      covers: null
+      start: null
+      end: null
+    - character: "Jennifer Rumson, Elizabeth Woodling"
+      performer: "Peggy Engel"
+      person_id: "ibdbp-peggyengel"
+      covers: null
+      start: null
+      end: null
+    - character: "Ben Rumson"
+      performer: "Jack Sheehan"
+      person_id: "50651"
+      covers: null
+      start: null
+      end: null
+    - character: "Steve Bullnack"
+      performer: "John Spach"
+      person_id: "58581"
+      covers: null
+      start: null
+      end: null
+    - character: "Yvonne Sorel"
+      performer: "Evelyn Taylor"
+      person_id: "33016"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -657,6 +693,26 @@ people:
       role: "Orchestrations"
       name: "Ted Royal"
       person_id: "103270"
+    - department: "music"
+      role: "Composer"
+      name: "Frederick Loewe"
+      person_id: "36975"
+    - department: "music"
+      role: "Lyricist"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Ted Royal"
+      person_id: "103270"
+    - department: "music"
+      role: "Assistant Choral Dir"
+      name: "John Schmidt"
+      person_id: "58518"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
     - department: "direction"
       role: "choreographer"
       name: "Agnes De Mille"
@@ -677,6 +733,10 @@ people:
       role: "Asst. to the Choreographer"
       name: "James Mitchell"
       person_id: "51925"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "James Mitchell"
+      person_id: "51925"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -691,6 +751,18 @@ people:
       person_id: "pbp-motley"
     - department: "design"
       role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Peggy Clark"
       person_id: "88510"
   producers:
@@ -731,6 +803,9 @@ people:
     - role: "Press Assistant"
       name: "Merle Debuskey"
       person_id: "78261"
+    - role: "Assistant Stage Manager"
+      name: "John Schmidt"
+      person_id: "58518"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1045,6 +1120,7 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Ben Rumson | Jack Sheehan | Understudy/Swing |
 | Ben Rumson | Bert Mathews | Understudy/Swing |
 | Carmelita; Cherry | Carmelita Lanza | Understudy/Swing |
 | Dr. Newcomb; Dutchie | Norman Weise | Understudy/Swing |
@@ -1052,13 +1128,18 @@ Roles are alphabetical; the source does not preserve billing order.
 | Elizabeth Woodling; Sarah Woodling | Lorraine Havercroft | Understudy/Swing |
 | Jacob Woodling | Jack Dabdoub | Understudy/Swing |
 | Jennifer Rumson | Nola Fairbanks | Understudy/Swing |
+| Jennifer Rumson, Elizabeth Woodling | Peggy Engel | Understudy/Swing |
 | Julio Valveras | Gino Baldi | Understudy/Swing |
 | Mike Mooney | John Schmidt | Understudy/Swing |
 | Pete Billings | Stuart Hodes | Understudy/Swing |
 | Raymond Janney; Reuben Sloane; Salem Trumbull | David Thomas | Understudy/Swing |
 | Rocky | John Smolko | Understudy/Swing |
+| Sandy Twist | Edward Becker | Understudy/Swing |
 | Sandy Twist | Newton Sullivan | Understudy/Swing |
+| Steve Bullnack | John Anderson | Understudy/Swing |
+| Steve Bullnack | John Spach | Understudy/Swing |
 | Suzanne Duval | Ilona Murai | Understudy/Swing |
+| Yvonne Sorel | Evelyn Taylor | Understudy/Swing |
 | Yvonne Sorel | Mavis Ray | Understudy/Swing |
 
 ## Cast Replacements
@@ -1076,11 +1157,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choral Dir | John Schmidt |
 | Assistant Choral Director | John Schmidt |
 | Assistant Conductor | David Sackson |
 | Choral Director | Franz Allers |
+| Composer | Frederick Loewe |
 | Conductor | Franz Allers |
+| Lyricist | Alan Jay Lerner |
 | Orchestrations | Ted Royal |
+| Orchestrator | Ted Royal |
 | assistant conductor | David Sackson |
 | bookwriter/lyricist | Alan Jay Lerner |
 | composer | Frederick Lowe |
@@ -1090,6 +1175,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant. to the Choreographer | James Mitchell |
 | Asst. to the Choreographer | James Mitchell |
 | Choreographer | Agnes de+Mille |
 | Director | Daniel Mann |
@@ -1101,8 +1187,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Motley |
+| Costume Designer | Motley |
 | Lighting Design | Peggy Clark |
+| Lighting Designer | Peggy Clark |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
@@ -1115,6 +1204,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | John Schmidt |
 | General Manager | John Yorke |
 | General Press Representative | Wolfe Kaufman |
 | Press Assistant | Merle Debuskey |
@@ -1199,5 +1289,6 @@ Word comes of another strike 40 miles south of Rumson and the rest of the town p
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Paint Your Wagon (musical)](https://en.wikipedia.org/wiki/Paint_Your_Wagon_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/paint-your-wagon-1974): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

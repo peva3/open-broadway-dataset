@@ -289,6 +289,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Patsy Ross"
+      performer: "Theresa Merritte"
+      person_id: "104255"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -303,6 +310,10 @@ people:
       person_id: "60362"
     - department: "music"
       role: "Vocal Arrangements"
+      name: "Joshua Lee"
+      person_id: "60362"
+    - department: "music"
+      role: "Vocal arrangements by"
       name: "Joshua Lee"
       person_id: "60362"
     - department: "writing"
@@ -325,6 +336,14 @@ people:
       role: "Staging"
       name: "Edward R Mitchell"
       person_id: "28231"
+    - department: "direction"
+      role: "Director"
+      name: "Eddie Dowling"
+      person_id: "pbp-eddiedowling"
+    - department: "direction"
+      role: "Director"
+      name: "Edward R Mitchell"
+      person_id: "28231"
     - department: "design"
       role: "lighting designer"
       name: "Ralph Alswang"
@@ -335,6 +354,14 @@ people:
       person_id: "90994"
     - department: "design"
       role: "Lighting Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Ralph Alswang"
       person_id: "90994"
   producers:
@@ -464,6 +491,7 @@ No pre-Broadway engagement recorded.
 | Oliver Webster | James Harwood |
 | Ollie Webster | Richard Angarola |
 | Patsy Ross | Theresa Merritt |
+| Patsy Ross | Theresa Merritte |
 | Performer | William Veasey |
 | Roxanna | Margo Washington |
 | Ruth | Martha Evans |
@@ -491,12 +519,14 @@ No guest appearances recorded.
 | --- | --- |
 | Musical Director | Joshua Lee |
 | Vocal Arrangements | Joshua Lee |
+| Vocal arrangements by | Joshua Lee |
 | vocal music arranger | Joshua Lee |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Eddie Dowling, Edward R Mitchell |
 | Staging | Eddie Dowling, Edward R Mitchell |
 | director (staging) | Edward R Mitchell |
 
@@ -505,7 +535,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Ralph Alswang |
+| Lighting Designer | Ralph Alswang |
 | Scenic Design | Ralph Alswang |
+| Scenic Designer | Ralph Alswang |
 | lighting designer | Ralph Alswang |
 
 ## Producing and Management
@@ -560,3 +592,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/our-lan-1565): opening-night credits, orchestra and understudies.

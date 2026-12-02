@@ -173,6 +173,10 @@ people:
       role: "Staging"
       name: "H C Potter"
       person_id: "42541"
+    - department: "direction"
+      role: "Director"
+      name: "H C Potter"
+      person_id: "42541"
     - department: "design"
       role: "costume designer"
       name: "Mary Merrill"
@@ -187,6 +191,14 @@ people:
       person_id: "91802"
     - department: "design"
       role: "Costume Design"
+      name: "Mary Merrill"
+      person_id: "76110"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Costume Designer"
       name: "Mary Merrill"
       person_id: "76110"
   producers:
@@ -360,6 +372,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | H C Potter |
 | Staging | H C Potter |
 | director (staging) | H C Potter |
 
@@ -368,7 +381,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Mary Merrill |
+| Costume Designer | Mary Merrill |
 | Scenic Design | Raymond Sovey |
+| Scenic Designer | Raymond Sovey |
 | costume designer | Mary Merrill |
 | scenic designer | Raymond Sovey |
 
@@ -432,3 +447,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Post Road (play)](https://en.wikipedia.org/wiki/Post_Road_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/post-road-9391): opening-night credits, orchestra and understudies.

@@ -112,6 +112,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "Sir Arthur Sullivan"
+      person_id: "pbp-sirarthursullivan"
     - department: "writing"
       role: "librettist"
       name: "W S Gilbert"
@@ -122,6 +126,10 @@ people:
       person_id: "111432"
     - department: "writing"
       role: "Libretto"
+      name: "W S Gilbert"
+      person_id: "108590"
+    - department: "writing"
+      role: "Writer"
       name: "W S Gilbert"
       person_id: "108590"
     - department: "direction"
@@ -146,6 +154,14 @@ people:
       person_id: "39397"
     - department: "design"
       role: "Costume Design"
+      name: "Hugo Rumbold"
+      person_id: "47778"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "George Sheringham"
+      person_id: "39397"
+    - department: "design"
+      role: "Costume Designer"
       name: "Hugo Rumbold"
       person_id: "47778"
   producers:
@@ -269,7 +285,9 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | Sir Arthur Sullivan |
 
 ## Direction and Choreography
 
@@ -283,7 +301,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Hugo Rumbold |
+| Costume Designer | Hugo Rumbold |
 | Scenic Design | George Sheringham |
+| Scenic Designer | George Sheringham |
 | costume designer | Hugo Rumbold |
 | scenic designer | George Sheringham |
 
@@ -341,3 +361,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/patience-1653): opening-night credits, orchestra and understudies.

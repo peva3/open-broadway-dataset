@@ -142,6 +142,10 @@ people:
       role: "Scenic Design"
       name: "Clement M Williams"
       person_id: "18968"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Clement M Williams"
+      person_id: "18968"
   producers:
     - role: "producer"
       name: "Hal Skelly"
@@ -301,6 +305,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Clement M Williams |
+| Scenic Designer | Clement M Williams |
 | scenic designer | Clement M Williams |
 
 ## Producing and Management
@@ -365,3 +370,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/come-what-may-11880): opening-night credits, orchestra and understudies.

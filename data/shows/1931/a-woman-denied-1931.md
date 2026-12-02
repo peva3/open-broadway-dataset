@@ -110,6 +110,10 @@ people:
       role: "Staging"
       name: "Lee Elmore"
       person_id: "65608"
+    - department: "direction"
+      role: "Director"
+      name: "Lee Elmore"
+      person_id: "65608"
   producers:
     - role: "producer"
       name: "Jimmie Cooper"
@@ -234,6 +238,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Lee Elmore |
 | Staging | Lee Elmore |
 | director (staging) | Lee Elmore |
 
@@ -293,3 +298,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-woman-denied-11328): opening-night credits, orchestra and understudies.

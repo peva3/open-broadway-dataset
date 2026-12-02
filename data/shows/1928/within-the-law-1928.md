@@ -201,6 +201,14 @@ people:
       role: "Staging"
       name: "Mabel Brownell"
       person_id: "70936"
+    - department: "direction"
+      role: "Director"
+      name: "Clifford Brook"
+      person_id: "19058"
+    - department: "direction"
+      role: "Director"
+      name: "Mabel Brownell"
+      person_id: "70936"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -346,6 +354,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Clifford Brook, Mabel Brownell |
 | Staging | Clifford Brooke, Mabel Brownell |
 | director (staging) | Mabel Brownell |
 
@@ -406,3 +415,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Within the Law (play)](https://en.wikipedia.org/wiki/Within_the_Law_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/within-the-law-10598): opening-night credits, orchestra and understudies.

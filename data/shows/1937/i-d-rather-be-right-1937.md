@@ -709,6 +709,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "A Seal American Couple"
+      performer: "Don Carter"
+      person_id: "23924"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Kate Fredric"
+      person_id: "ibdbp-katefredric"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -721,10 +735,26 @@ people:
       role: "Conductor"
       name: "David Allman"
       person_id: "21490"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lorenz Hart"
+      person_id: "68556"
     - department: "writing"
       role: "bookwriter"
       name: "George S Kaufman"
       person_id: "39348"
+    - department: "writing"
+      role: "Book Writer"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Moss Hart"
+      person_id: "81986"
     - department: "direction"
       role: "choreographer"
       name: "Charles Weidman"
@@ -755,6 +785,14 @@ people:
       person_id: "24343"
     - department: "design"
       role: "Costume Design"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Designer"
       name: "Irene Sharaff"
       person_id: "48549"
   producers:
@@ -863,6 +901,7 @@ No pre-Broadway engagement recorded.
 | A Flower Girl; Dancing Girl | Clarise Sitomer |
 | A Photographer | Jack Whitney |
 | A Photographer; Ringmaster | Jack Whitney |
+| A Seal American Couple | Don Carter |
 | A Seal; Dancing Boy | Donald C Carter |
 | Acrobat | Sol Black |
 | Acrobat | Jack Reynolds |
@@ -894,6 +933,7 @@ No pre-Broadway engagement recorded.
 | Dancing Girl | Austra Neiman |
 | Dancing Girl | Patsy Schenk |
 | Dancing Girl | Ruth Gormley |
+| Dancing Girl | Kate Fredric |
 | Federal Theatre Director; Tony | Joseph Macauley |
 | James B. Maxwell | Florenz Ames |
 | Joe | Joe Verdi |
@@ -974,7 +1014,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Richard Rodgers |
 | Conductor | David Allman |
+| Lyricist | Lorenz Hart |
 | conductor | David Allman |
 
 ## Direction and Choreography
@@ -992,7 +1034,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Irene Sharaff |
+| Costume Designer | Irene Sharaff |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management
@@ -1054,3 +1098,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [I'd Rather Be Right](https://en.wikipedia.org/wiki/I%27d_Rather_Be_Right) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/id-rather-be-right-12307): opening-night credits, orchestra and understudies.

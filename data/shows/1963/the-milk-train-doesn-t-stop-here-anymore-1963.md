@@ -110,6 +110,10 @@ people:
       role: "Incidental Music"
       name: "Paul Bowles"
       person_id: "87470"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Paul Bowles"
+      person_id: "87470"
     - department: "writing"
       role: "playwright"
       name: "Tennessee Williams"
@@ -122,12 +126,20 @@ people:
       role: "Design from sketches by"
       name: "Peter Hall"
       person_id: "89204"
+    - department: "writing"
+      role: "from sketches by"
+      name: "Peter Hall"
+      person_id: "89204"
     - department: "direction"
       role: "director (staging)"
       name: "Herbert Machiz"
       person_id: "46662"
     - department: "direction"
       role: "Staging"
+      name: "Herbert Machiz"
+      person_id: "46662"
+    - department: "direction"
+      role: "Director"
       name: "Herbert Machiz"
       person_id: "46662"
     - department: "design"
@@ -150,6 +162,18 @@ people:
       role: "Costume Design"
       name: "Fred Voelpel"
       person_id: "36679"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Fred Voelpel"
+      person_id: "36679"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer"
       name: "Roger L Stevens"
@@ -182,6 +206,9 @@ people:
     - role: "Press Representative"
       name: "Lee Solters"
       person_id: "65735"
+    - role: "Stage Manager"
+      name: "Daniel S Broun"
+      person_id: "21054"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -318,12 +345,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Paul Bowles |
+| Incidental music by | Paul Bowles |
 | composer (incidental music) | Paul Bowles |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Herbert Machiz |
 | Staging | Herbert Machiz |
 | director (staging) | Herbert Machiz |
 
@@ -332,8 +361,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Fred Voelpel |
+| Costume Designer | Fred Voelpel |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | Fred Voelpel |
 | lighting designer | Jo Mielziner |
 
@@ -351,7 +383,7 @@ No guest appearances recorded.
 | --- | --- |
 | Press Representative | Harvey B Sabinson, Lee Solters |
 | Production Stage Manager | Fred Hebert |
-| Stage Manager | Daniel Broun |
+| Stage Manager | Daniel Broun, Daniel S Broun |
 | press representative | Lee Solters |
 | production stage manager | Fred Hebert |
 | stage manager | Daniel S Broun |
@@ -402,4 +434,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Milk Train Doesn't Stop Here Anymore](https://en.wikipedia.org/wiki/The_Milk_Train_Doesn%27t_Stop_Here_Anymore) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-milk-train-doesnt-stop-here-anymore-morosco-theatre-vault-0000002421): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-milk-train-doesnt-stop-here-anymore-2978): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

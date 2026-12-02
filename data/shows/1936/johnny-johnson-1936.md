@@ -394,6 +394,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mayor"
+      performer: "Bob Lewis"
+      person_id: "ibdbp-boblewis"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -410,6 +417,10 @@ people:
       role: "Musical Director"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "music"
+      role: "Composer"
+      name: "Kurt Weill"
+      person_id: "64241"
     - department: "writing"
       role: "Writer"
       name: "Paul Green"
@@ -430,6 +441,10 @@ people:
       role: "Staging"
       name: "Lee Strasberg"
       person_id: "65741"
+    - department: "direction"
+      role: "Director"
+      name: "Lee Strasberg"
+      person_id: "65741"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
@@ -446,6 +461,14 @@ people:
       role: "Costume Design"
       name: "Paul Du+Pont"
       person_id: "87569"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Paul Du+Pont"
+      person_id: "87569"
   producers:
     - role: "producer"
       name: "Theatre"
@@ -453,6 +476,9 @@ people:
     - role: "Producer"
       name: "The Group Theatre Company"
       person_id: "pbp-thegrouptheatrecompany"
+    - role: "Producer"
+      name: "The Group Theatre"
+      person_id: "ibdbp-thegrouptheatre"
   crew:
     - role: "assistant stage manager"
       name: "Alfred Saxe"
@@ -634,6 +660,7 @@ No pre-Broadway engagement recorded.
 | Johann Lang | Jules Garfield |
 | Johnny Johnson | Russell Collins |
 | Liason Officer | Jack Saltzman |
+| Mayor | Bob Lewis |
 | Minny Belle Tompkins | Phoebe Brand |
 | Orderly | Paul Mann |
 | Photographer; Private Goldberger | Will Lee |
@@ -666,6 +693,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Kurt Weill |
 | Musical Director | Lehman Engel |
 | bookwriter/lyricist | "i" Paul Green |
 | musical director | Lehman Engel |
@@ -674,6 +702,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Lee Strasberg |
 | Staging | Lee Strasberg |
 | Technical Director | Isaac Benesch |
 | director (staging) | Lee Strasberg |
@@ -684,7 +713,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Paul Du+Pont |
+| Costume Designer | Paul Du+Pont |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | costume designer | Paul Du+Pont |
 | scenic designer | Donald Oenslager |
 
@@ -692,7 +723,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | The Group Theatre Company |
+| Producer | The Group Theatre, The Group Theatre Company |
 | producer | Theatre |
 
 ## Stage Crew
@@ -757,4 +788,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Johnny Johnson (musical)](https://en.wikipedia.org/wiki/Johnny_Johnson_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/johnny-johnson-12166): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

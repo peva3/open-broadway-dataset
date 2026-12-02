@@ -215,12 +215,20 @@ people:
       role: "Staging"
       name: "Jerome Mayer"
       person_id: "54825"
+    - department: "direction"
+      role: "Director"
+      name: "Jerome Mayer"
+      person_id: "54825"
     - department: "design"
       role: "scenic designer"
       name: "Norris Houghton"
       person_id: "85540"
     - department: "design"
       role: "Scenic Design"
+      name: "Norris Houghton"
+      person_id: "85540"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Norris Houghton"
       person_id: "85540"
   producers:
@@ -373,6 +381,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jerome Mayer |
 | Staging | Jerome Mayer |
 | director (staging) | Jerome Mayer |
 
@@ -381,6 +390,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Norris Houghton |
+| Scenic Designer | Norris Houghton |
 | scenic designer | Norris Houghton |
 
 ## Producing and Management
@@ -435,3 +445,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Good Hunting](https://en.wikipedia.org/wiki/Good_Hunting) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/good-hunting-12395): opening-night credits, orchestra and understudies.

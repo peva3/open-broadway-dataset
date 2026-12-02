@@ -563,6 +563,14 @@ people:
       role: "Orchestrator"
       name: "Ted Royal"
       person_id: "103270"
+    - department: "music"
+      role: "Composer"
+      name: "Sammy Fain"
+      person_id: "98276"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jack Yellen"
+      person_id: "50770"
     - department: "writing"
       role: "sketches"
       name: "George White"
@@ -579,6 +587,18 @@ people:
       role: "Sketches"
       name: "George White"
       person_id: "39604"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Matt Brooks"
+      person_id: "76556"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Eddie Davis"
+      person_id: "26719"
+    - department: "writing"
+      role: "Sketches by"
+      name: "George White"
+      person_id: "39604"
     - department: "direction"
       role: "director (dialogue director)"
       name: "William K Wells"
@@ -589,6 +609,10 @@ people:
       person_id: "39604"
     - department: "direction"
       role: "Choreographer"
+      name: "George White"
+      person_id: "39604"
+    - department: "direction"
+      role: "Director"
       name: "George White"
       person_id: "39604"
     - department: "design"
@@ -605,6 +629,14 @@ people:
       person_id: "2202"
     - department: "design"
       role: "Costume Design"
+      name: "Charles LeMaire"
+      person_id: "16631"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Costume Designer"
       name: "Charles LeMaire"
       person_id: "16631"
   producers:
@@ -796,7 +828,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Sammy Fain |
 | Conductor | Charles Drury |
+| Lyricist | Jack Yellen |
 | Orchestrator | Don Walker, Hans Spialek, Lew Harris, Ted Royal |
 | conductor | Charles Drury |
 | lyricist | Jack Yellen |
@@ -807,6 +841,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | George White |
+| Director | George White |
 | Staging | George White |
 | director (dialogue director) | William K Wells |
 
@@ -815,7 +850,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Charles LeMaire |
+| Costume Designer | Charles LeMaire |
 | Scenic Design | Albert R Johnson |
+| Scenic Designer | Albert R Johnson |
 | costume designer | Charles Le Maire |
 | scenic designer | Albert R Johnson |
 
@@ -876,3 +913,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [George White's Scandals](https://en.wikipedia.org/wiki/George_White%27s_Scandals) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/george-whites-scandals-1939-13188): opening-night credits, orchestra and understudies.

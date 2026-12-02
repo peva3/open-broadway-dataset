@@ -176,6 +176,10 @@ people:
       role: "Staging"
       name: "Chester Erskin"
       person_id: "17538"
+    - department: "direction"
+      role: "Director"
+      name: "Chester Erskin"
+      person_id: "17538"
     - department: "design"
       role: "costume designer"
       name: "Frances Waite"
@@ -192,11 +196,31 @@ people:
       role: "Costume Design"
       name: "Frances Waite"
       person_id: "34865"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Norman Bel Geddes"
+      person_id: "85359"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Frances Waite"
+      person_id: "34865"
   producers:
     - role: "Producer"
       name: "Norman Bel Geddes"
       person_id: "85359"
-  crew: []
+  crew:
+    - role: "General Manager"
+      name: "Nick Holde"
+      person_id: "84668"
+    - role: "Stage Manager"
+      name: "Wiley Adams"
+      person_id: "109857"
+    - role: "Assistant Stage Manager"
+      name: "Joseph Olney"
+      person_id: "59894"
+    - role: "Press Representative"
+      name: "Jean Dalrymple"
+      person_id: "53503"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -240,7 +264,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -323,6 +346,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Chester Erskin |
 | Staging | Chester Erskin |
 | director (staging) | Chester Erskin |
 
@@ -331,7 +355,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Frances Waite |
+| Costume Designer | Frances Waite |
 | Scenic Design | Norman Bel Geddes |
+| Scenic Designer | Norman Bel Geddes |
 | costume designer | Frances Waite |
 | scenic designer | Norman Bel Geddes |
 
@@ -343,7 +369,12 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Joseph Olney |
+| General Manager | Nick Holde |
+| Press Representative | Jean Dalrymple |
+| Stage Manager | Wiley Adams |
 
 ## Orchestra
 
@@ -374,7 +405,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -386,3 +416,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/siege-12328): opening-night credits, orchestra and understudies.

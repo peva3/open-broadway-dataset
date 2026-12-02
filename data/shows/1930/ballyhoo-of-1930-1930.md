@@ -624,6 +624,26 @@ people:
       role: "Musical Director"
       name: "Oscar Bradley"
       person_id: "86209"
+    - department: "music"
+      role: "Composer"
+      name: "Louis Alter"
+      person_id: "68983"
+    - department: "music"
+      role: "Lyricist"
+      name: "Harry Ruskin"
+      person_id: "44359"
+    - department: "music"
+      role: "Lyricist"
+      name: "Leighton K Brill"
+      person_id: "65821"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Harry Ruskin"
+      person_id: "44359"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Leighton K Brill"
+      person_id: "65821"
     - department: "direction"
       role: "choreographer"
       name: "Earl Lindsey"
@@ -640,6 +660,10 @@ people:
       role: "Choreography"
       name: "Earl Lindsey"
       person_id: "26406"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Earl Lindsey"
+      person_id: "26406"
     - department: "design"
       role: "costume designer"
       name: "Charles LeMaire"
@@ -654,6 +678,14 @@ people:
       person_id: "pbp-cirkeramprobbins"
     - department: "design"
       role: "Costume Design"
+      name: "Charles LeMaire"
+      person_id: "16631"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Cirker  Robbins"
+      person_id: "18277"
+    - department: "design"
+      role: "Costume Designer"
       name: "Charles LeMaire"
       person_id: "16631"
   producers:
@@ -850,6 +882,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Louis Alter |
+| Lyricist | Harry Ruskin, Leighton K Brill |
 | Musical Director | Oscar Bradley |
 | composer | Louis Alter |
 | lyricist | Harry Ruskin |
@@ -859,6 +893,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Earl Lindsey |
 | Choreography | Earl Lindsey |
 | Director | Reginald Hammerstein |
 | choreographer | Earl Lindsey |
@@ -869,7 +904,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Charles LeMaire |
+| Costume Designer | Charles LeMaire |
 | Scenic Design | Cirker &amp; Robbins |
+| Scenic Designer | Cirker  Robbins |
 | costume designer | Charles LeMaire |
 | scenic designer | Cirker  Robbins |
 
@@ -932,3 +969,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/ballyhoo-of-1930-11284): opening-night credits, orchestra and understudies.

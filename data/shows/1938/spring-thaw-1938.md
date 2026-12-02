@@ -120,6 +120,10 @@ people:
       role: "Staging"
       name: "Arthur Hopkins"
       person_id: "7072"
+    - department: "direction"
+      role: "Director"
+      name: "Arthur Hopkins"
+      person_id: "7072"
     - department: "design"
       role: "costume designer"
       name: "Bianca Stroock"
@@ -134,6 +138,14 @@ people:
       person_id: "24343"
     - department: "design"
       role: "Costume Design"
+      name: "Bianca Stroock"
+      person_id: "10996"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Designer"
       name: "Bianca Stroock"
       person_id: "10996"
   producers:
@@ -271,6 +283,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arthur Hopkins |
 | Staging | Arthur Hopkins |
 | director (staging) | Arthur Hopkins |
 
@@ -279,7 +292,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Bianca Stroock |
+| Costume Designer | Bianca Stroock |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | costume designer | Bianca Stroock |
 | scenic designer | Donald Oenslager |
 
@@ -336,3 +351,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Spring Thaw](https://en.wikipedia.org/wiki/Spring_Thaw) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/spring-thaw-7941): opening-night credits, orchestra and understudies.

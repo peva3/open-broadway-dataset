@@ -765,6 +765,26 @@ people:
       role: "Conductor"
       name: "David Mendoza"
       person_id: "22056"
+    - department: "music"
+      role: "Composer"
+      name: "Vernon Duke"
+      person_id: "106998"
+    - department: "music"
+      role: "Composer"
+      name: "Fred E. Ahlert"
+      person_id: "pbp-fredeahlert"
+    - department: "music"
+      role: "Composer"
+      name: "Peter De Rose"
+      person_id: "89102"
+    - department: "music"
+      role: "Lyricist"
+      name: "Albert Stillman"
+      person_id: "2255"
+    - department: "music"
+      role: "Lyricist"
+      name: "Mitchell Parish"
+      person_id: "81209"
     - department: "direction"
       role: "choreographer"
       name: "Catherine Littlefield"
@@ -799,6 +819,18 @@ people:
       person_id: "85359"
     - department: "design"
       role: "Lighting Design"
+      name: "Norman Bel Geddes"
+      person_id: "85359"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Norman Bel Geddes"
+      person_id: "85359"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Norman Bel Geddes"
+      person_id: "85359"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Norman Bel Geddes"
       person_id: "85359"
   producers:
@@ -1020,7 +1052,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Fred E. Ahlert, Peter De Rose, Vernon Duke |
 | Conductor | David Mendoza |
+| Lyricist | Albert Stillman, Mitchell Parish |
 | Musical Director | Erno Rapee |
 | composer | Peter De Rose |
 | conductor | David Mendoza |
@@ -1043,8 +1077,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Norman Bel Geddes |
+| Costume Designer | Norman Bel Geddes |
 | Lighting Design | Norman Bel Geddes |
+| Lighting Designer | Norman Bel Geddes |
 | Scenic Design | Norman Bel Geddes |
+| Scenic Designer | Norman Bel Geddes |
 
 ## Producing and Management
 
@@ -1102,3 +1139,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/it-happens-on-ice-1019): opening-night credits, orchestra and understudies.

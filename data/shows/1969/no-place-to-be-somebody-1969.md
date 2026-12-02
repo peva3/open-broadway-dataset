@@ -213,6 +213,14 @@ people:
       role: "Lighting Design"
       name: "Michael Davidson"
       person_id: "78589"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Michael Davidson"
+      person_id: "78589"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Michael Davidson"
+      person_id: "78589"
   producers:
     - role: "producer"
       name: "Jeanne Warner"
@@ -232,6 +240,9 @@ people:
     - role: "Associate Producer"
       name: "Bernard Gersten"
       person_id: "9601"
+    - role: "Producer"
+      name: "The American National Theater and Academy"
+      person_id: "ibdbp-theamericannationaltheaterandacademy"
   crew:
     - role: "Stage Manager"
       name: "Adam G. Perl"
@@ -465,7 +476,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Michael Davidson |
+| Lighting Designer | Michael Davidson |
 | Scenic Design | Michael Davidson |
+| Scenic Designer | Michael Davidson |
 | scenic designer | John Retsek |
 
 ## Producing and Management
@@ -475,7 +488,7 @@ No music credits recorded.
 | Associate Producer | Bernard Gersten |
 | Executive Producer | Alfred De Liagre, Jr. |
 | Original Producer | New York Shakespeare Festival |
-| Producer | Joseph Papp, The American National Theatre and Academy |
+| Producer | Joseph Papp, The American National Theater and Academy, The American National Theatre and Academy |
 | producer | Jeanne Warner |
 
 ## Stage Crew
@@ -536,4 +549,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [No Place to Be Somebody](https://en.wikipedia.org/wiki/No_Place_to_Be_Somebody) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/no-place-to-be-somebody-anta-playhouse-vault-0000005279): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/no-place-to-be-somebody-3312): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

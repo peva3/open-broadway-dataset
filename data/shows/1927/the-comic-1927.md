@@ -85,6 +85,10 @@ people:
       role: "Staging"
       name: "J C Nugent"
       person_id: "49307"
+    - department: "direction"
+      role: "Director"
+      name: "J C Nugent"
+      person_id: "49307"
   producers:
     - role: "producer"
       name: "John Jay Scholl"
@@ -216,6 +220,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | J C Nugent |
 | Staging | J C Nugent |
 | director (staging) | J C Nugent |
 
@@ -281,3 +286,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Comic](https://en.wikipedia.org/wiki/The_Comic) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-comic-10287): opening-night credits, orchestra and understudies.

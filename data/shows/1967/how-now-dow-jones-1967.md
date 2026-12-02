@@ -513,6 +513,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Wingate"
+      performer: "Ted Tiller"
+      person_id: "103296"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -544,8 +550,28 @@ people:
       role: "Vocal Arrangements"
       name: "Peter Howard"
       person_id: "89231"
+    - department: "music"
+      role: "Composer"
+      name: "Elmer Bernstein"
+      person_id: "30145"
+    - department: "music"
+      role: "Lyricist"
+      name: "Carolyn Leigh"
+      person_id: "15036"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Peter Howard"
+      person_id: "89231"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Philip J Lang"
+      person_id: "89751"
     - department: "writing"
       role: "bookwriter"
+      name: "Max Shulman"
+      person_id: "77411"
+    - department: "writing"
+      role: "Book Writer"
       name: "Max Shulman"
       person_id: "77411"
     - department: "direction"
@@ -604,6 +630,34 @@ people:
       role: "Hair Design"
       name: "Joe Tubens"
       person_id: "56528"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Robert Mackintosh"
+      person_id: "pbp-robertmackintosh"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Joe Tubens"
+      person_id: "56528"
+    - department: "design"
+      role: "Assistant to the Scenic Designer"
+      name: "Richard Burns"
+      person_id: "92565"
+    - department: "design"
+      role: "Assistant to the Lighting Designer"
+      name: "Lawrence Metzler"
+      person_id: "65355"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Herb Cole"
+      person_id: "46485"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -952,6 +1006,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Mrs. Millhauser | Fran Stevens | Understudy/Swing |
 | Senator McFetridge | Martin Ambrose | Understudy/Swing |
 | Sue Ellen | Patricia Cope | Understudy/Swing |
+| Wingate | Ted Tiller | Understudy/Swing |
 | Wingate | Alexander Orfaly | Understudy/Swing |
 
 ## Cast Replacements
@@ -971,9 +1026,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Elmer Bernstein |
+| Lyricist | Carolyn Leigh |
 | Music Orchestrations | Philip J Lang |
 | Musical Director | Peter Howard |
+| Orchestrator | Philip J Lang |
 | Vocal Arrangements | Peter Howard |
+| Vocal arrangements by | Peter Howard |
 | composer | Elmer Bernstein |
 | lyricist | Carolyn Leigh |
 | orchestrator | Philip J Lang |
@@ -992,10 +1051,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Costume Designer | Herb Cole |
+| Assistant to the Lighting Designer | Lawrence Metzler |
+| Assistant to the Scenic Designer | Richard Burns |
 | Costume Design | Robert Mackintosh |
+| Costume Designer | Robert Mackintosh |
 | Hair Design | Joe Tubens |
+| Hair Designer | Joe Tubens |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | assistant to the costume designer | Herb Cole |
 | assistant to the lighting designer | Lawrence Metzler |
 | assistant to the scenic designer | Richard Burns |
@@ -1098,4 +1164,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [How Now, Dow Jones](https://en.wikipedia.org/wiki/How_Now%2C_Dow_Jones) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/how-now-dow-jones-3063): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

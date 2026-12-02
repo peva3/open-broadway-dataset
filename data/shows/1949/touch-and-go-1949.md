@@ -474,6 +474,26 @@ people:
       role: "Vocal Arrangements"
       name: "Antonio Morelli"
       person_id: "pbp-antoniomorelli"
+    - department: "music"
+      role: "Composer"
+      name: "Jay Gorney"
+      person_id: "53280"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jean Kerr"
+      person_id: "53612"
+    - department: "music"
+      role: "Lyricist"
+      name: "Walter Kerr"
+      person_id: "109151"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Antonio Morelli"
+      person_id: "pbp-antoniomorelli"
     - department: "writing"
       role: "bookwriter"
       name: "Walter Kerr"
@@ -484,6 +504,14 @@ people:
       person_id: "53612"
     - department: "writing"
       role: "Sketches"
+      name: "Walter Kerr"
+      person_id: "109151"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Jean Kerr"
+      person_id: "53612"
+    - department: "writing"
+      role: "Sketches by"
       name: "Walter Kerr"
       person_id: "109151"
     - department: "direction"
@@ -500,6 +528,10 @@ people:
       person_id: "58444"
     - department: "design"
       role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Peggy Clark"
       person_id: "88510"
   producers:
@@ -762,9 +794,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Jay Gorney |
+| Lyricist | Jean Kerr, Walter Kerr |
 | Musical Director | Antonio Morelli |
 | Orchestrations | Don Walker |
+| Orchestrator | Don Walker |
 | Vocal Arrangements | Antonio Morelli |
+| Vocal arrangements by | Antonio Morelli |
 | composer | Genevieve Pitot |
 | dance music (ballet) | Genevieve Pitot |
 
@@ -780,6 +816,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Peggy Clark |
+| Lighting Designer | Peggy Clark |
 | production designer | John Robert Lloyd |
 
 ## Producing and Management
@@ -857,6 +894,7 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/touch-and-go-2124): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

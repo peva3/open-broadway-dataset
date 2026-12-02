@@ -122,6 +122,18 @@ people:
       role: "Lighting Design"
       name: "Paul Morrison"
       person_id: "87854"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Morrison"
+      person_id: "87854"
   producers:
     - role: "producer"
       name: "The Producers Theatre"
@@ -173,6 +185,12 @@ people:
       name: "Barry Hyams"
       person_id: "8543"
     - role: "Press"
+      name: "Martin Shwartz"
+      person_id: "75364"
+    - role: "Company Manager"
+      name: "Thomas Bodkin"
+      person_id: "104362"
+    - role: "Press Representative"
       name: "Martin Shwartz"
       person_id: "75364"
   orchestra: []
@@ -305,8 +323,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Paul Morrison |
+| Costume Designer | Paul Morrison |
 | Lighting Design | Paul Morrison |
+| Lighting Designer | Paul Morrison |
 | Scenic Design | Paul Morrison |
+| Scenic Designer | Paul Morrison |
 | scenic designer | Paul Morrison |
 
 ## Producing and Management
@@ -322,10 +343,11 @@ No music credits recorded.
 | --- | --- |
 | Assistant Stage Manager | Stuart Vaughan |
 | Casting | Terry Fay |
-| Company Manager | Thomas V Bodkin |
+| Company Manager | Thomas Bodkin, Thomas V Bodkin |
 | General Manager | Oscar E Olesen |
 | General Press Representative | Barry Hyams |
 | Press | Martin Shwartz |
+| Press Representative | Martin Shwartz |
 | Production Stage Manager | Del Hughes |
 | assistant stage manager | Stuart Vaughan |
 | casting | Terry Fay |
@@ -379,3 +401,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Confidential Clerk](https://en.wikipedia.org/wiki/The_Confidential_Clerk) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-confidential-clerk-2439): opening-night credits, orchestra and understudies.

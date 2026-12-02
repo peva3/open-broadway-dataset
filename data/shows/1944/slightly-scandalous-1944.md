@@ -171,6 +171,14 @@ people:
       role: "Costume Design"
       name: "Adrian"
       person_id: "pbp-adrian"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Harry Dworkin"
+      person_id: "43924"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Adrian"
+      person_id: "pbp-adrian"
   producers:
     - role: "producer"
       name: "Charles Leonard"
@@ -181,7 +189,22 @@ people:
     - role: "Producer"
       name: "Charles Leonard"
       person_id: "16641"
-  crew: []
+  crew:
+    - role: "General Manager"
+      name: "Phil Adler"
+      person_id: "89545"
+    - role: "Company Manager"
+      name: "Jack Small"
+      person_id: "50659"
+    - role: "Stage Manager"
+      name: "Ben Shaw"
+      person_id: "9295"
+    - role: "Press Representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
+    - role: "Press Representative"
+      name: "Mary Ward"
+      person_id: "76325"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -225,7 +248,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -313,7 +335,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Adrian |
+| Costume Designer | Adrian |
 | Scenic Design | Harry Dworkin |
+| Scenic Designer | Harry Dworkin |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Harry Dworkin |
 
@@ -327,7 +351,12 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | Jack Small |
+| General Manager | Phil Adler |
+| Press Representative | Mary Ward, Nat Dorfman |
+| Stage Manager | Ben Shaw |
 
 ## Orchestra
 
@@ -361,7 +390,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -373,3 +401,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/slightly-scandalous-1311): opening-night credits, orchestra and understudies.

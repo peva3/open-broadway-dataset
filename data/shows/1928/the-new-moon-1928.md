@@ -831,8 +831,40 @@ people:
       role: "Orchestration"
       name: "Al Goodman"
       person_id: "1586"
+    - department: "music"
+      role: "Composer"
+      name: "Sigmund Romberg"
+      person_id: "100216"
+    - department: "music"
+      role: "Lyricist"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Emil Gerstenberger"
+      person_id: "30584"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Alfred Goodman"
+      person_id: "2946"
+    - department: "music"
+      role: "Musical Director"
+      name: "Alfred Goodman"
+      person_id: "2946"
     - department: "writing"
       role: "bookwriter"
+      name: "Laurence Schwab"
+      person_id: "65142"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Frank Mandel"
+      person_id: "35716"
+    - department: "writing"
+      role: "Book Writer"
       name: "Laurence Schwab"
       person_id: "65142"
     - department: "direction"
@@ -857,6 +889,14 @@ people:
       person_id: "24343"
     - department: "design"
       role: "Costume Design"
+      name: "Charles LeMaire"
+      person_id: "16631"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Designer"
       name: "Charles LeMaire"
       person_id: "16631"
   producers:
@@ -1093,8 +1133,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Musical Director | Al Goodman |
+| Composer | Sigmund Romberg |
+| Lyricist | Oscar Hammerstein II |
+| Musical Director | Al Goodman, Alfred Goodman |
 | Orchestration | Al Goodman, Emil Gerstenberger |
+| Orchestrator | Alfred Goodman, Emil Gerstenberger |
 | composer | Sigmund Romberg |
 | orchestrator | Alfred Goodman |
 
@@ -1110,7 +1153,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Charles LeMaire |
+| Costume Designer | Charles LeMaire |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | costume designer | Charles LeMaire |
 | scenic designer | Donald Oenslager |
 
@@ -1171,3 +1216,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The New Moon](https://en.wikipedia.org/wiki/The_New_Moon) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-new-moon-10719): opening-night credits, orchestra and understudies.

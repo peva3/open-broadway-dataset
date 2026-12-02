@@ -632,10 +632,34 @@ people:
       role: "Vocal Arrangements"
       name: "Hugh Martin"
       person_id: "47705"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lorenz Hart"
+      person_id: "68556"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Hugh Martin"
+      person_id: "47705"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "Conductor"
+      name: "Harry S Levant"
+      person_id: "44364"
     - department: "writing"
       role: "source material (based on play)"
       name: "William Shakespeare"
       person_id: "111483"
+    - department: "writing"
+      role: "Book Writer"
+      name: "George Abbott"
+      person_id: "38274"
     - department: "direction"
       role: "director"
       name: "George Abbott"
@@ -672,6 +696,18 @@ people:
       role: "Costume Design"
       name: "Irene Sharaff"
       person_id: "48549"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "Producer"
       name: "George Abbott"
@@ -710,6 +746,9 @@ people:
     - role: "Press Representative"
       name: "Ted Goldsmith"
       person_id: "103209"
+    - role: "Assistant Stage Manager"
+      name: "Robert Griffith"
+      person_id: "94178"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -903,9 +942,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Richard Rodgers |
+| Conductor | Harry S Levant |
+| Lyricist | Lorenz Hart |
 | Music Orchestrations | Hans Spialek |
 | Musical Director | Harry S Levant |
+| Orchestrator | Hans Spialek |
 | Vocal Arrangements | Hugh Martin |
+| Vocal arrangements by | Hugh Martin |
 | musical director | Harry S Levant |
 | orchestrator | Hans Spialek |
 | vocal music arranger | Hugh Martin |
@@ -924,8 +968,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Irene Sharaff |
+| Costume Designer | Irene Sharaff |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | Irene Sharaff |
 | lighting designer | Jo Mielziner |
 
@@ -939,7 +986,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Stage Manager | Edison Rice, Robert E Griffith |
+| Assistant Stage Manager | Edison Rice, Robert E Griffith, Robert Griffith |
 | Business Manager | Carl Fisher, Charles Harris |
 | Press Representative | Barclay McCarty, Ted Goldsmith |
 | Stage Manager | Jerome Whyte |
@@ -999,3 +1046,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Boys from Syracuse](https://en.wikipedia.org/wiki/The_Boys_from_Syracuse) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-boys-from-syracuse-alvin-theatre-vault-0000000949): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-boys-from-syracuse-12397): opening-night credits, orchestra and understudies.

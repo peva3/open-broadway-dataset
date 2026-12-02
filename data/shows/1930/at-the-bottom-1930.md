@@ -180,6 +180,10 @@ people:
       role: "Staging"
       name: "Leo Bulgakov"
       person_id: "66044"
+    - department: "direction"
+      role: "Director"
+      name: "Leo Bulgakov"
+      person_id: "66044"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -314,6 +318,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Leo Bulgakov |
 | Staging | Leo Bulgakov |
 | director (staging) | Leo Bulgakov |
 
@@ -373,3 +378,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/at-the-bottom-11027): opening-night credits, orchestra and understudies.

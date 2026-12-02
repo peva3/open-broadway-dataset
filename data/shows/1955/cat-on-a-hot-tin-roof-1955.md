@@ -170,7 +170,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Big Daddy"
+      performer: "R G Armstrong"
+      person_id: "90665"
+      covers: null
+      start: null
+      end: null
+    - character: "Big Mama"
+      performer: "Nancy Cushman"
+      person_id: "83450"
+      covers: null
+      start: null
+      end: null
+    - character: "Margaret"
+      performer: "Lois Nettleton"
+      person_id: "68366"
+      covers: null
+      start: null
+      end: null
+    - character: "Brick"
+      performer: "Cliff Robertson"
+      person_id: "19045"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -184,6 +208,10 @@ people:
       person_id: "103405"
     - department: "direction"
       role: "Staging"
+      name: "Elia Kazan"
+      person_id: "29305"
+    - department: "direction"
+      role: "Director"
       name: "Elia Kazan"
       person_id: "29305"
     - department: "design"
@@ -214,6 +242,18 @@ people:
       role: "Assistant Designer to Jo Mielziner"
       name: "John Harvey"
       person_id: "57667"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lucinda Ballard"
+      person_id: "69975"
   producers:
     - role: "producer"
       name: "John F Wharton"
@@ -408,11 +448,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -495,7 +533,12 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Big Daddy | R G Armstrong | Understudy/Swing |
+| Big Mama | Nancy Cushman | Understudy/Swing |
+| Brick | Cliff Robertson | Understudy/Swing |
+| Margaret | Lois Nettleton | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -517,6 +560,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Elia Kazan |
 | Staging | Elia Kazan |
 
 ## Design
@@ -525,8 +569,11 @@ No music credits recorded.
 | --- | --- |
 | Assistant Designer to Jo Mielziner | John Harvey |
 | Costume Design | Lucinda Ballard |
+| Costume Designer | Lucinda Ballard |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | assistant designer (to jo mielziner) | John Harvey |
 | costume designer | Lucinda Ballard |
 | scenic designer | Jo Mielziner |
@@ -606,18 +653,18 @@ Big Daddy reappears and makes known his plans to die peacefully. Attempting to s
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Cat on a Hot Tin Roof](https://en.wikipedia.org/wiki/Cat_on_a_Hot_Tin_Roof) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/cat-on-a-hot-tin-roof-morosco-theatre-vault-0000002435): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/cat-on-a-hot-tin-roof-2508/): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

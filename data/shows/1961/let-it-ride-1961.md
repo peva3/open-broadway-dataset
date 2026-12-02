@@ -394,7 +394,61 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Erwin"
+      performer: "Edwin Bruce"
+      person_id: "28443"
+      covers: null
+      start: null
+      end: null
+    - character: "Patsy"
+      performer: "Harold Gary"
+      person_id: "43284"
+      covers: null
+      start: null
+      end: null
+    - character: "Mother"
+      performer: "Helen Baisley"
+      person_id: "44986"
+      covers: null
+      start: null
+      end: null
+    - character: "Audrey"
+      performer: "Francine Bond"
+      person_id: "34941"
+      covers: null
+      start: null
+      end: null
+    - character: "Carver"
+      performer: "Austin Colyer"
+      person_id: "7779"
+      covers: null
+      start: null
+      end: null
+    - character: "Repulski, Charlie"
+      performer: "John Ford"
+      person_id: "90518"
+      covers: null
+      start: null
+      end: null
+    - character: "Mabel"
+      performer: "Virginia Perlowin"
+      person_id: "107993"
+      covers: null
+      start: null
+      end: null
+    - character: "Harry, Father"
+      performer: "Michael Roberts"
+      person_id: "79117"
+      covers: null
+      start: null
+      end: null
+    - character: "Frankie"
+      performer: "Stanley Simmonds"
+      person_id: "100955"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -426,6 +480,30 @@ people:
       role: "Orchestrator"
       name: "Ray Jaimes"
       person_id: "pbp-rayjaimes"
+    - department: "music"
+      role: "Composer"
+      name: "Jay Livingston"
+      person_id: "53310"
+    - department: "music"
+      role: "Composer"
+      name: "Ray Evans"
+      person_id: "pbp-rayevans"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jay Livingston"
+      person_id: "53310"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ray Evans"
+      person_id: "pbp-rayevans"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Raymond Jaimes"
+      person_id: "91733"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Don Plumby"
+      person_id: "24070"
     - department: "writing"
       role: "bookwriter"
       name: "Abram S Ginnes"
@@ -434,6 +512,10 @@ people:
       role: "source material (based on play)"
       name: "John Cecil Holm"
       person_id: "57104"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Abram S Ginnes"
+      person_id: "631"
     - department: "direction"
       role: "choreographer"
       name: "Onna White"
@@ -454,6 +536,10 @@ people:
       role: "Choreographer"
       name: "Onna White"
       person_id: "86080"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Eugene Louis"
+      person_id: "32388"
     - department: "design"
       role: "lighting designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -474,6 +560,22 @@ people:
       role: "Costume Design"
       name: "Guy Kent"
       person_id: "42343"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Guy Kent"
+      person_id: "42343"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Hairstyles by"
+      name: "Kenneth (at Lilly Daché)"
+      person_id: "ibdbp-kennethatlillydache"
   producers:
     - role: "producer"
       name: "Joel Spector"
@@ -503,6 +605,18 @@ people:
     - role: "Press Representative"
       name: "Chester Fox"
       person_id: "pbp-chesterfox"
+    - role: "General Manager"
+      name: "Paul Vroom"
+      person_id: "88067"
+    - role: "Company Manager"
+      name: "Herb Cherin"
+      person_id: "46484"
+    - role: "Production Stage Manager"
+      name: "Terence Little"
+      person_id: "103420"
+    - role: "Assistant Stage Manager"
+      name: "John Ford"
+      person_id: "90518"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -539,12 +653,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -644,7 +756,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Audrey | Francine Bond | Understudy/Swing |
+| Carver | Austin Colyer | Understudy/Swing |
+| Erwin | Edwin Bruce | Understudy/Swing |
+| Frankie | Stanley Simmonds | Understudy/Swing |
+| Harry, Father | Michael Roberts | Understudy/Swing |
+| Mabel | Virginia Perlowin | Understudy/Swing |
+| Mother | Helen Baisley | Understudy/Swing |
+| Patsy | Harold Gary | Understudy/Swing |
+| Repulski, Charlie | John Ford | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -658,8 +780,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Don Plumby |
+| Composer | Jay Livingston, Ray Evans |
+| Lyricist | Jay Livingston, Ray Evans |
 | Musical Director | Jay Blackton |
-| Orchestrator | Ray Jaimes |
+| Orchestrator | Ray Jaimes, Raymond Jaimes |
 | composer | Jay Livingston |
 | dance music arranger | Billy Goldenberg |
 | musical director | Jay Blackton |
@@ -670,6 +795,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Eugene Louis |
 | Choreographer | Onna White |
 | Director | Stanley Prager |
 | Vocal Director | Jerry Packer |
@@ -681,8 +807,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Guy Kent |
+| Costume Designer | Guy Kent |
+| Hairstyles by | Kenneth (at Lilly Daché) |
 | Lighting Design | William and Jean Eckart |
+| Lighting Designer | William and Jean Eckart |
 | Scenic Design | William and Jean Eckart |
+| Scenic Designer | William and Jean Eckart |
 | costume designer | Guy Kent |
 | lighting designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -697,8 +827,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | John Ford |
+| Company Manager | Herb Cherin |
+| General Manager | Paul Vroom |
 | Press Representative | Chester Fox, David Lipsky |
-| Production Stage Manager | Terence J. Little |
+| Production Stage Manager | Terence J. Little, Terence Little |
 | Stage Manager | Ralph Linn |
 | press | Chester Pox |
 | production stage manager | Terence Little |
@@ -740,7 +873,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -748,8 +880,9 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/let-it-ride-2884): opening-night credits, orchestra and understudies.

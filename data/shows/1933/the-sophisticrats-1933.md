@@ -148,12 +148,20 @@ people:
       role: "Staging"
       name: "Shepard Traube"
       person_id: "99749"
+    - department: "direction"
+      role: "Director"
+      name: "Shepard Traube"
+      person_id: "99749"
     - department: "design"
       role: "scenic designer"
       name: "Isaac Benesch"
       person_id: "48851"
     - department: "design"
       role: "Scenic Design"
+      name: "Isaac Benesch"
+      person_id: "48851"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Isaac Benesch"
       person_id: "48851"
   producers:
@@ -283,6 +291,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Shepard Traube |
 | Staging | Shepard Traube |
 | director (staging) | Shepard Traube |
 
@@ -291,6 +300,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Isaac Benesch |
+| Scenic Designer | Isaac Benesch |
 | scenic designer | Isaac Benesch |
 
 ## Producing and Management
@@ -344,3 +354,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-sophisticrats-11717): opening-night credits, orchestra and understudies.

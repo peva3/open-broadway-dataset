@@ -120,6 +120,10 @@ people:
       role: "Staging"
       name: "Lionel Atwill"
       person_id: "67895"
+    - department: "direction"
+      role: "Director"
+      name: "Lionel Atwill"
+      person_id: "67895"
   producers:
     - role: "producer"
       name: "John Tuerk"
@@ -246,6 +250,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Lionel Atwill |
 | Staging | Lionel Atwill |
 | director (staging) | Lionel Atwill |
 
@@ -305,3 +310,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-strong-mans-house-9427): opening-night credits, orchestra and understudies.

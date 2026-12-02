@@ -268,12 +268,20 @@ people:
       role: "Assistant Director"
       name: "Robert B Sinclair"
       person_id: "93721"
+    - department: "direction"
+      role: "Director"
+      name: "George S Kaufman"
+      person_id: "39348"
     - department: "design"
       role: "scenic designer"
       name: "Livingston Platt"
       person_id: "68124"
     - department: "design"
       role: "Scenic Design"
+      name: "Livingston Platt"
+      person_id: "68124"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Livingston Platt"
       person_id: "68124"
   producers:
@@ -308,6 +316,9 @@ people:
     - role: "Press Representative"
       name: "John Peter Toohey"
       person_id: "58333"
+    - role: "Assistant Stage Manager"
+      name: "David Pardoll"
+      person_id: "22121"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -453,6 +464,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Robert B Sinclair |
+| Director | George S Kaufman |
 | Staging | George S Kaufman |
 | director (staging) | George S Kaufman |
 
@@ -461,6 +473,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Livingston Platt |
+| Scenic Designer | Livingston Platt |
 | scenic designer | Livingston Platt |
 
 ## Producing and Management
@@ -474,7 +487,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Stage Manager | David M Pardoll |
+| Assistant Stage Manager | David M Pardoll, David Pardoll |
 | Company Manager | William G Norton |
 | General Stage Manager | William McFadden |
 | Press Representative | John Peter Toohey |
@@ -526,3 +539,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Dinner at Eight (play)](https://en.wikipedia.org/wiki/Dinner_at_Eight_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/dinner-at-eight-music-box-theatre-vault-0000002685): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/dinner-at-eight-11655): opening-night credits, orchestra and understudies.

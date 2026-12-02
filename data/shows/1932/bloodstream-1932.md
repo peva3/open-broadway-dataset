@@ -127,6 +127,10 @@ people:
       role: "Staging"
       name: "Sidney Salkow"
       person_id: "100161"
+    - department: "direction"
+      role: "Director"
+      name: "Sidney Salkow"
+      person_id: "100161"
   producers:
     - role: "producer"
       name: "Sidney Harmon"
@@ -254,6 +258,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Sidney Salkow |
 | Staging | Sidney Salkow |
 | director (staging) | Sidney Salkow |
 
@@ -313,3 +318,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/bloodstream-11518): opening-night credits, orchestra and understudies.

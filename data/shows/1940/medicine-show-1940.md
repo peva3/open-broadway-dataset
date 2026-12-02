@@ -266,6 +266,10 @@ people:
       role: "Incidental Music"
       name: "Hanns Eisler"
       person_id: "43086"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Hanns Eisler"
+      person_id: "43086"
     - department: "writing"
       role: "playwright"
       name: "Oscar Saul"
@@ -286,12 +290,20 @@ people:
       role: "Staging"
       name: "Jules Dassin"
       person_id: "60849"
+    - department: "direction"
+      role: "Director"
+      name: "Jules Dassin"
+      person_id: "60849"
     - department: "design"
       role: "scenic designer"
       name: "Samuel Leve"
       person_id: "98375"
     - department: "design"
       role: "Scenic Design"
+      name: "Samuel Leve"
+      person_id: "98375"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Samuel Leve"
       person_id: "98375"
   producers:
@@ -451,12 +463,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Hanns Eisler |
+| Incidental music by | Hanns Eisler |
 | composer (incidental music) | Hanns Eisler |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Jules Dassin |
 | Staging | Jules Dassin |
 | director (staging) | Jules Dassin |
 
@@ -465,6 +479,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Samuel Leve |
+| Scenic Designer | Samuel Leve |
 | scenic designer | Samuel Leve |
 
 ## Producing and Management
@@ -520,3 +535,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Medicine Show (play)](https://en.wikipedia.org/wiki/Medicine_Show_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/medicine-show-13251): opening-night credits, orchestra and understudies.

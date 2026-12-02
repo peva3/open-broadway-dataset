@@ -99,12 +99,20 @@ people:
       role: "Staging"
       name: "Auriol Lee"
       person_id: "7767"
+    - department: "direction"
+      role: "Director"
+      name: "Auriol Lee"
+      person_id: "7767"
     - department: "design"
       role: "scenic designer"
       name: "Richard Whorf"
       person_id: "93261"
     - department: "design"
       role: "Scenic Design"
+      name: "Richard Whorf"
+      person_id: "93261"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Richard Whorf"
       person_id: "93261"
   producers:
@@ -151,6 +159,9 @@ people:
     - role: "Assistant Press Representative"
       name: "Howard Newman"
       person_id: "47494"
+    - role: "Business Manager"
+      name: "JH Del Bondio"
+      person_id: "49908"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -273,6 +284,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Auriol Lee |
 | Staging | Auriol Lee |
 | director (staging) | Auriol Lee |
 
@@ -281,6 +293,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Richard Whorf |
+| Scenic Designer | Richard Whorf |
 | scenic designer | Richard Whorf |
 
 ## Producing and Management
@@ -296,7 +309,7 @@ No music credits recorded.
 | --- | --- |
 | Assistant Press Representative | Howard Newman |
 | Assistant Stage Manager | Andy Anderson |
-| Business Manager | John H. Del Bondio |
+| Business Manager | JH Del Bondio, John H. Del Bondio |
 | General Manager | Forrest C Haring |
 | Press Representative | Tom Weatherly |
 | Stage Manager | John E Sola |
@@ -356,3 +369,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Old Acquaintance (play)](https://en.wikipedia.org/wiki/Old_Acquaintance_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/old-acquaintance-1044): opening-night credits, orchestra and understudies.

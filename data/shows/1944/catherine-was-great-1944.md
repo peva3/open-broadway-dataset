@@ -548,6 +548,10 @@ people:
       role: "Choreographer"
       name: "Margaret Sande"
       person_id: "72639"
+    - department: "direction"
+      role: "Director"
+      name: "Roy Hargrave"
+      person_id: "96546"
     - department: "design"
       role: "costume designer"
       name: "Ernest Schrapps"
@@ -568,6 +572,18 @@ people:
       role: "Costume Design"
       name: "Ernest Schrapps"
       person_id: "31577"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Mary Percy Schenck"
+      person_id: "76173"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ernest Schrapps"
+      person_id: "31577"
   producers:
     - role: "producer"
       name: "Michael Todd"
@@ -575,7 +591,19 @@ people:
     - role: "Producer"
       name: "Michael Todd"
       person_id: "79229"
-  crew: []
+  crew:
+    - role: "Company Manager"
+      name: "Al Rosen"
+      person_id: "1666"
+    - role: "Stage Manager"
+      name: "Robert Downing"
+      person_id: "93998"
+    - role: "Press Representative"
+      name: "Lewis Harmon"
+      person_id: "67025"
+    - role: "Press Representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -618,7 +646,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -766,6 +793,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Margaret Sande |
+| Director | Roy Hargrave |
 | Staging | Roy Hargrave |
 | choreographer | Margaret Sande |
 | director (staging) | Roy Hargrave |
@@ -775,7 +803,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ernest Schrapps, Mary Percy Schenck |
+| Costume Designer | Ernest Schrapps, Mary Percy Schenck |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 | costume designer | Ernest Schrapps |
 | scenic designer | Howard Bay |
 
@@ -788,7 +818,11 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | Al Rosen |
+| Press Representative | Ben Kornzweig, Lewis Harmon |
+| Stage Manager | Robert Downing |
 
 ## Orchestra
 
@@ -819,7 +853,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
@@ -832,3 +865,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Catherine Was Great](https://en.wikipedia.org/wiki/Catherine_Was_Great) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/catherine-was-great-1318): opening-night credits, orchestra and understudies.

@@ -142,6 +142,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Tom Tom Player"
+      performer: "J. Marshall De Silva"
+      person_id: "pbp-jmarshalldesilva"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -162,12 +169,20 @@ people:
       role: "Staging"
       name: "Lee Elmore"
       person_id: "65608"
+    - department: "direction"
+      role: "Director"
+      name: "Lee Elmore"
+      person_id: "65608"
     - department: "design"
       role: "scenic designer"
       name: "Edward Eddy"
       person_id: "27838"
     - department: "design"
       role: "Scenic Design"
+      name: "Edward Eddy"
+      person_id: "27838"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Edward Eddy"
       person_id: "27838"
   producers:
@@ -278,6 +293,7 @@ No pre-Broadway engagement recorded.
 | Ricksha Boy | Richard Wang |
 | Sir Almoktasim | Edward Raquello |
 | Tom Tom Player | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Tom Tom Player | J. Marshall De Silva |
 | Yvonne de Lacretelle | Elizabeth Mears |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -302,6 +318,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Lee Elmore |
 | Staging | Lee Elmore |
 | director (staging) | Lee Elmore |
 
@@ -310,6 +327,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Edward Eddy |
+| Scenic Designer | Edward Eddy |
 | scenic designer | Edward Eddy |
 
 ## Producing and Management
@@ -364,3 +382,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/singapore-11673): opening-night credits, orchestra and understudies.

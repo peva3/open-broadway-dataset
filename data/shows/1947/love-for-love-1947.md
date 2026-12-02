@@ -162,6 +162,10 @@ people:
       role: "Staging"
       name: "John Gielgud"
       person_id: "100351"
+    - department: "direction"
+      role: "Director"
+      name: "John Gielgud"
+      person_id: "100351"
     - department: "design"
       role: "costume designer"
       name: "Jeannetta Cochrane"
@@ -184,6 +188,18 @@ people:
       person_id: "54058"
     - department: "design"
       role: "Lighting Design"
+      name: "William Conway"
+      person_id: "110418"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Rex Whistler"
+      person_id: "92338"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jeannetta Cochrane"
+      person_id: "54058"
+    - department: "design"
+      role: "Lighting Designer"
       name: "William Conway"
       person_id: "110418"
   producers:
@@ -331,6 +347,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Gielgud |
 | Staging | John Gielgud |
 | director (staging) | John Gielgud |
 
@@ -339,8 +356,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jeannetta Cochrane |
+| Costume Designer | Jeannetta Cochrane |
 | Lighting Design | William Conway |
+| Lighting Designer | William Conway |
 | Scenic Design | Rex Whistler |
+| Scenic Designer | Rex Whistler |
 | costume designer | Jeannetta Cochrane |
 | lighting designer | William Conway |
 | scenic designer | Rex Whistler |
@@ -399,3 +419,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Love for Love](https://en.wikipedia.org/wiki/Love_for_Love) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/love-for-love-1553): opening-night credits, orchestra and understudies.

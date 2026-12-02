@@ -926,6 +926,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Manon La Crevette"
+      performer: "Mireille"
+      person_id: "ibdbp-mireille"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -960,6 +967,14 @@ people:
       person_id: "40763"
     - department: "design"
       role: "Costume Design"
+      name: "Gladys E Calthrop"
+      person_id: "40763"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Gladys E Calthrop"
+      person_id: "40763"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Gladys E Calthrop"
       person_id: "40763"
   producers:
@@ -1166,6 +1181,7 @@ No pre-Broadway engagement recorded.
 | Lord Edgar James | Richard Thorpe |
 | Lotte | Zoe Gordon |
 | Manon | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Manon La Crevette | Mireille |
 | Mr. Vale | Leslie Bannister |
 | Mrs. Millick; Chorus | Isabel Ohmead |
 | Musician | Sydney Perlstone |
@@ -1223,7 +1239,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Gladys E Calthrop |
+| Costume Designer | Gladys E Calthrop |
 | Scenic Design | Gladys E Calthrop |
+| Scenic Designer | Gladys E Calthrop |
 | costume designer | Gladys E Calthrop |
 
 ## Producing and Management
@@ -1284,3 +1302,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/bitter-sweet-9826): opening-night credits, orchestra and understudies.

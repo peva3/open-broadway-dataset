@@ -210,6 +210,10 @@ people:
       role: "Music Orchestrations"
       name: "Charles Gross"
       person_id: "16376"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Charles Gross"
+      person_id: "16376"
     - department: "writing"
       role: "playwright"
       name: "Gore Vidal"
@@ -286,6 +290,26 @@ people:
       role: "Make-Up Design"
       name: "Robert O'Bradovich"
       person_id: "94606"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Joseph G Aulisi"
+      person_id: "59605"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "H R Poindexter"
+      person_id: "42697"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jack Shearing"
+      person_id: "50650"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Robert O'Bradovich"
+      person_id: "94606"
   producers:
     - role: "associate producer"
       name: "George Platt"
@@ -336,6 +360,9 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -480,6 +507,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Music Orchestrations | Charles Gross |
+| Orchestrator | Charles Gross |
 | orchestrator | Charles Gross |
 
 ## Direction and Choreography
@@ -496,11 +524,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Joseph G Aulisi |
+| Costume Designer | Joseph G Aulisi |
 | Lighting Design | H R Poindexter |
+| Lighting Designer | H R Poindexter |
 | Make-Up Design | Robert O'Bradovich |
+| Make-up Designer | Robert O'Bradovich |
 | Projection Consultant | William H Batchelder |
 | Scenic Design | William Ritman |
+| Scenic Designer | William Ritman |
 | Sound Design | Jack Shearing |
+| Sound Designer | Jack Shearing |
 | costume designer | Joseph G Aulisi |
 | lighting designer | H R Poindexter |
 | make-up designer | Robert O'Bradovich |
@@ -522,7 +555,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Matthew Serino, The Blaine Thompson Agency |
+| Advertising | Matthew Serino, The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | Victor Straus |
 | Company Manager | G Warren McClane |
 | General Manager | Bill Liberman |
@@ -584,4 +617,5 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/an-evening-with-richard-nixon-and-3539): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -136,6 +136,14 @@ people:
       role: "Lighting Design"
       name: "Frederick Fox"
       person_id: "36919"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Carolyn Hancock"
+      person_id: "15016"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Frederick Fox"
+      person_id: "36919"
   producers:
     - role: "producer (in association with)"
       name: "Haila Stoddard"
@@ -276,7 +284,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Frederick Fox |
+| Lighting Designer | Frederick Fox |
 | Scenic Design | Carolyn Hancock |
+| Scenic Designer | Carolyn Hancock |
 | lighting designer | Frederick Fox |
 | scenic designer | Carolyn Hancock |
 
@@ -335,3 +345,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-secret-room-1736): opening-night credits, orchestra and understudies.

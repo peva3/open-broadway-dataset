@@ -222,6 +222,22 @@ people:
       role: "Music Orchestrations"
       name: "Mike Lake"
       person_id: "79608"
+    - department: "music"
+      role: "Lyricist"
+      name: "George M Cohan"
+      person_id: "39064"
+    - department: "music"
+      role: "Composer"
+      name: "George M Cohan"
+      person_id: "39064"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Mike Lake"
+      person_id: "79608"
+    - department: "writing"
+      role: "Book Writer"
+      name: "George M Cohan"
+      person_id: "39064"
     - department: "direction"
       role: "director (staging)"
       name: "Edward Royce"
@@ -242,6 +258,14 @@ people:
       role: "Choreographer"
       name: "Jack Mason"
       person_id: "50467"
+    - department: "direction"
+      role: "Director"
+      name: "Edward Royce"
+      person_id: "28261"
+    - department: "direction"
+      role: "Director"
+      name: "Sam Forrest"
+      person_id: "98082"
     - department: "design"
       role: "costume designer"
       name: "Cora MacGeachy"
@@ -266,6 +290,10 @@ people:
       role: "Costume Designer"
       name: "E. J. Heuet"
       person_id: "pbp-ejheuet"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Mabel Johnstone"
+      person_id: "71024"
   producers:
     - role: "producer"
       name: "George M Cohan"
@@ -402,8 +430,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | George M Cohan |
+| Lyricist | George M Cohan |
 | Music Orchestrations | Mike Lake |
 | Musical Director | Charles J Gebest |
+| Orchestrator | Mike Lake |
 | lyricist | George M Cohan |
 | musical director | Charles J Gebest |
 | orchestrator | Mike Lake |
@@ -413,6 +444,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Jack Mason |
+| Director | Edward Royce, Sam Forrest |
 | Staging | Edward Royce, Sam Forrest |
 | choreographer | Jack Mason |
 | director (staging) | Edward Royce |
@@ -421,7 +453,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Costume Designer | Cora MacGeachy, E. J. Heuet, Mabel E Johnston |
+| Costume Designer | Cora MacGeachy, E. J. Heuet, Mabel E Johnston, Mabel Johnstone |
 | Scenic Designer | Joseph Wickes |
 | costume designer | Cora MacGeachy |
 | scenic designer | Joseph Wickes |
@@ -482,3 +514,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-merry-malones-10377): opening-night credits, orchestra and understudies.

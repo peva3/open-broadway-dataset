@@ -29,11 +29,29 @@ venues:
     engagements: []
   tours: []
 people:
-  cast: []
+  cast:
+    - character: "Flamenco Singer"
+      performer: "Chinin de Triana"
+      person_id: "ibdbp-chinindetriana"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest Artist"
+      performer: "Carola Goya"
+      person_id: "ibdbp-carolagoya"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "Roger Machado"
+      person_id: "ibdbp-rogermachado"
     - department: "direction"
       role: "choreographer"
       name: "José Greco"
@@ -49,8 +67,32 @@ people:
     - role: "Producer"
       name: "Charles E Green"
       person_id: "16223"
-  crew: []
-  orchestra: []
+  crew:
+    - role: "Company Manager"
+      name: "Bill Wilson"
+      person_id: "11323"
+    - role: "Stage Manager"
+      name: "William Marlatt"
+      person_id: "ibdbp-williammarlatt"
+    - role: "Stage Manager"
+      name: "Jack Melvin"
+      person_id: "ibdbp-jackmelvin"
+    - role: "Press Representative"
+      name: "Isadora Bennett"
+      person_id: "49005"
+  orchestra:
+    - instrument: "Guitarist"
+      performer: "Jeronimo Villarino"
+      person_id: "ibdbp-jeronimovillarino"
+      chair: null
+    - instrument: "Guitarist"
+      performer: "Juan Hidalgo"
+      person_id: "ibdbp-juanhidalgo"
+      chair: null
+    - instrument: "Guitarist"
+      performer: "Manuel Hidalgo"
+      person_id: "ibdbp-manuelhidalgo"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -86,16 +128,12 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-cast"
   - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -135,7 +173,12 @@ No pre-Broadway engagement recorded.
 
 ## Cast
 
-No cast credits recorded.
+| Character | Performer |
+| --- | --- |
+| Flamenco Singer | Chinin de Triana |
+| Guest Artist | Carola Goya |
+
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
@@ -151,7 +194,9 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | Roger Machado |
 
 ## Direction and Choreography
 
@@ -173,11 +218,17 @@ No design credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | Bill Wilson |
+| Press Representative | Isadora Bennett |
+| Stage Manager | Jack Melvin, William Marlatt |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Guitarist | Jeronimo Villarino, Juan Hidalgo, Manuel Hidalgo |
 
 ## Other Credits
 
@@ -202,18 +253,16 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No cast credits recorded.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-cast`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/jose-greco-2206): opening-night credits, orchestra and understudies.

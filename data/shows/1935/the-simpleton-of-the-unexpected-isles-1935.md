@@ -148,12 +148,20 @@ people:
       role: "Staging"
       name: "Harry Wagstaff Gribble"
       person_id: "44489"
+    - department: "direction"
+      role: "Director"
+      name: "Harry Wagstaff Gribble"
+      person_id: "44489"
     - department: "design"
       role: "scenic designer"
       name: "Lee Simonson"
       person_id: "65733"
     - department: "design"
       role: "Scenic Design"
+      name: "Lee Simonson"
+      person_id: "65733"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Lee Simonson"
       person_id: "65733"
   producers:
@@ -294,6 +302,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harry Wagstaff Gribble |
 | Staging | Harry Wagstaff Gribble |
 | director (staging) | Harry Wagstaff Gribble |
 
@@ -302,6 +311,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Lee Simonson |
+| Scenic Designer | Lee Simonson |
 | scenic designer | Lee Simonson |
 
 ## Producing and Management
@@ -358,3 +368,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Simpleton of the Unexpected Isles](https://en.wikipedia.org/wiki/The_Simpleton_of_the_Unexpected_Isles) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-simpleton-of-the-unexpected-isles-11953): opening-night credits, orchestra and understudies.

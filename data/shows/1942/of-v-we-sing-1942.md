@@ -190,7 +190,7 @@ people:
     - department: "music"
       role: "Composer"
       name: "Ned Lehac"
-      person_id: "pbp-nedlehac"
+      person_id: "ibdbp-nedlehac"
     - department: "music"
       role: "Composer"
       name: "Alex North"
@@ -203,6 +203,18 @@ people:
       role: "bookwriter"
       name: "Mel Tolkin"
       person_id: "78027"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Sam Locke"
+      person_id: "98148"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Mel Tolkin"
+      person_id: "78027"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Al Geto"
+      person_id: "pbp-algeto"
     - department: "direction"
       role: "director (staging)"
       name: "Perry Bruskin"
@@ -217,6 +229,14 @@ people:
       person_id: "88929"
     - department: "direction"
       role: "Choreography"
+      name: "Susanne Remos"
+      person_id: "102252"
+    - department: "direction"
+      role: "Director"
+      name: "Perry Bruskin"
+      person_id: "88929"
+    - department: "direction"
+      role: "Choreographer"
       name: "Susanne Remos"
       person_id: "102252"
   producers:
@@ -371,7 +391,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Susanne Remos |
 | Choreography | Susanne Remos |
+| Director | Perry Bruskin |
 | Staging | Perry Bruskin |
 | choreographer | Susanne Remos |
 | director (staging) | Perry Bruskin |
@@ -437,3 +459,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Of V We Sing](https://en.wikipedia.org/wiki/Of_V_We_Sing) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/of-v-we-sing-13402): opening-night credits, orchestra and understudies.

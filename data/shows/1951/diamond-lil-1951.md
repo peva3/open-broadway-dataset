@@ -398,6 +398,10 @@ people:
       role: "Staging"
       name: "Charles K Freeman"
       person_id: "16543"
+    - department: "direction"
+      role: "Director"
+      name: "Charles K Freeman"
+      person_id: "16543"
   producers:
     - role: "producer"
       name: "George Brandt"
@@ -405,6 +409,9 @@ people:
     - role: "Producer"
       name: "George W Brandt"
       person_id: "39535"
+    - role: "Producer"
+      name: "George Brandt"
+      person_id: "38414"
   crew:
     - role: "stage manager"
       name: "Michael Ellis"
@@ -648,6 +655,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Charles K Freeman |
 | Staging | Charles K Freeman |
 | director (staging) | Charles K Freeman |
 
@@ -659,7 +667,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | George W Brandt |
+| Producer | George Brandt, George W Brandt |
 | producer | George Brandt |
 
 ## Stage Crew
@@ -731,4 +739,5 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Diamond Lil (play)](https://en.wikipedia.org/wiki/Diamond_Lil_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/diamond-lil-1955): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

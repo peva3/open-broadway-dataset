@@ -161,6 +161,10 @@ people:
       role: "Incidental Music"
       name: "Alex North"
       person_id: "2530"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Alex North"
+      person_id: "2530"
     - department: "writing"
       role: "playwright"
       name: "Arthur Miller"
@@ -181,6 +185,14 @@ people:
       role: "Staging"
       name: "Elia Kazan"
       person_id: "29305"
+    - department: "direction"
+      role: "Director"
+      name: "Elia Kazan"
+      person_id: "29305"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Robert Simon"
+      person_id: "94818"
     - department: "design"
       role: "lighting designer"
       name: "Jo Mielziner"
@@ -199,6 +211,18 @@ people:
       person_id: "55771"
     - department: "design"
       role: "Costume Design"
+      name: "Julia Sze"
+      person_id: "61037"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
       name: "Julia Sze"
       person_id: "61037"
   producers:
@@ -780,12 +804,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Alex North |
+| Incidental music by | Alex North |
 | composer (incidental music) | Alex North |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Robert Simon |
+| Director | Elia Kazan |
 | Staging | Elia Kazan |
 | assistant to the director | Robert Simon |
 | director (staging) | Elia Kazan |
@@ -795,8 +822,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Julia Sze |
+| Costume Designer | Julia Sze |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | Julia Sze |
 | lighting designer | Jo Mielziner |
 
@@ -905,6 +935,7 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Death of a Salesman](https://en.wikipedia.org/wiki/Death_of_a_Salesman) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/death-of-a-salesman-morosco-theatre-vault-0000002446): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/death-of-a-salesman-2111): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

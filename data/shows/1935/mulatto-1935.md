@@ -134,6 +134,10 @@ people:
       role: "Staging"
       name: "Martin Jones"
       person_id: "75287"
+    - department: "direction"
+      role: "Director"
+      name: "Martin Jones"
+      person_id: "75287"
     - department: "design"
       role: "scenic designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -142,11 +146,21 @@ people:
       role: "Scenic Design"
       name: "Golden"
       person_id: "82252"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Golden"
+      person_id: "82252"
   producers:
     - role: "Producer"
       name: "Martin Jones"
       person_id: "75287"
-  crew: []
+  crew:
+    - role: "Stage Manager"
+      name: "Patrick Hallaran"
+      person_id: "ibdbp-patrickhallaran"
+    - role: "Press Representative"
+      name: "Mack Millar"
+      person_id: "ibdbp-mackmillar"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -189,7 +203,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -274,6 +287,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Martin Jones |
 | Staging | Martin Jones |
 | director (staging) | Martin Jones |
 
@@ -282,6 +296,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Golden |
+| Scenic Designer | Golden |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
@@ -292,7 +307,10 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Press Representative | Mack Millar |
+| Stage Manager | Patrick Hallaran |
 
 ## Orchestra
 
@@ -329,7 +347,6 @@ Scene 2: Sam leads the undertaker into the house to retrieve Colonel Norwood's b
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
@@ -341,3 +358,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Mulatto (play)](https://en.wikipedia.org/wiki/Mulatto_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/mulatto-12008): opening-night credits, orchestra and understudies.

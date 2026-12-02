@@ -203,6 +203,18 @@ people:
       role: "Lighting Design"
       name: "Klaus Holm"
       person_id: "64071"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Klaus Holm"
+      person_id: "64071"
   producers:
     - role: "producer (in association with)"
       name: "Justin Sturm"
@@ -377,8 +389,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Tony Walton |
+| Costume Designer | Tony Walton |
 | Lighting Design | Klaus Holm |
+| Lighting Designer | Klaus Holm |
 | Scenic Design | Tony Walton |
+| Scenic Designer | Tony Walton |
 | lighting designer | Klaus Holm |
 | scenic designer | Tony Walton |
 
@@ -442,3 +457,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/once-there-was-a-russian-2292): opening-night credits, orchestra and understudies.

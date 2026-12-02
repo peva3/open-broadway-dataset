@@ -638,10 +638,26 @@ people:
       role: "Music Orchestrations"
       name: "Robert Ginzler"
       person_id: "94155"
+    - department: "music"
+      role: "Composer"
+      name: "Charles Strouse"
+      person_id: "17016"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lee Adams"
+      person_id: "65547"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Robert Ginzler"
+      person_id: "94155"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Robert Lewis Taylor"
       person_id: "94420"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Mel Brooks"
+      person_id: "78002"
     - department: "direction"
       role: "choreographer"
       name: "Danny Daniels"
@@ -698,6 +714,22 @@ people:
       role: "Assistant Scenic Design"
       name: "Richard Bianchi"
       person_id: "92524"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patton Campbell"
+      person_id: "87378"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Ronald Demann"
+      person_id: "95743"
   producers:
     - role: "producer"
       name: "Edward Padula"
@@ -772,6 +804,9 @@ people:
     - role: "Advertising"
       name: "Ingram Ash"
       person_id: "48294"
+    - role: "Assistant Stage Manager"
+      name: "Bob Bakanic"
+      person_id: "11921"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -997,8 +1032,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Don Plumby |
+| Composer | Charles Strouse |
+| Lyricist | Lee Adams |
 | Music Orchestrations | Robert Ginzler |
 | Musical Director | John Morris |
+| Orchestrator | Robert Ginzler |
 | assistant conductor | Don Plumby |
 | composer | Charles Strouse |
 | composer (incidental music) | Trude Rittman |
@@ -1021,9 +1059,13 @@ No guest appearances recorded.
 | Assistant Scenic Design | Richard Bianchi |
 | Associate Scenic Design | Richard Casler |
 | Costume Design | Patton Campbell |
+| Costume Designer | Patton Campbell |
 | Hair Design | Ronald Demann |
+| Hair Designer | Ronald Demann |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | assistant scenic designer | Richard Bianchi |
 | associate scenic designer | Richard Casler |
 | costume designer | Patton Campbell |
@@ -1043,7 +1085,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Ingram Ash |
 | Assistant Company Manager | Frank Hopkins |
-| Assistant Stage Manager | Fred Kimbrough, Robert Bakanic |
+| Assistant Stage Manager | Bob Bakanic, Fred Kimbrough, Robert Bakanic |
 | Company Manager | David Lawlor |
 | General Manager | Michael Goldreyer |
 | General Press Representative | Bill Doll |
@@ -1132,4 +1174,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [All American (musical)](https://en.wikipedia.org/wiki/All_American_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/all-american-2772): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

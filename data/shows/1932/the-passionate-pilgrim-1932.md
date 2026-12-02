@@ -163,6 +163,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Phillida"
+      performer: "Norvell Barry"
+      person_id: "85553"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -181,6 +188,10 @@ people:
       person_id: "47439"
     - department: "direction"
       role: "Staging"
+      name: "Howard Inches"
+      person_id: "47439"
+    - department: "direction"
+      role: "Director"
       name: "Howard Inches"
       person_id: "47439"
   producers:
@@ -294,6 +305,7 @@ No pre-Broadway engagement recorded.
 | Mistress Elizabeth Vernon | Ara Gerald |
 | Nicholas Tooley | Wilbur Cox |
 | Peter Dumpser | Burford Hampden |
+| Phillida | Norvell Barry |
 | Phillida | Norville Barry |
 | Robert Armin | Charles W Homer |
 | Sir Thomas Lucy | Thomas F Tracey |
@@ -323,6 +335,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Howard Inches |
 | Staging | Howard Inches |
 | director (staging) | Howard Inches |
 
@@ -382,3 +395,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Passionate Pilgrim](https://en.wikipedia.org/wiki/The_Passionate_Pilgrim) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-passionate-pilgrim-11652): opening-night credits, orchestra and understudies.

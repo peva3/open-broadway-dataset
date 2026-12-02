@@ -292,6 +292,10 @@ people:
       role: "Director"
       name: "Herman Shumlin"
       person_id: "46845"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Rhys Williams"
+      person_id: "92400"
     - department: "design"
       role: "costume designer"
       name: "Ernest Schrapps"
@@ -306,6 +310,14 @@ people:
       person_id: "47356"
     - department: "design"
       role: "Costume Design"
+      name: "Ernest Schrapps"
+      person_id: "31577"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Designer"
       name: "Ernest Schrapps"
       person_id: "31577"
   producers:
@@ -526,6 +538,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Rhys Williams |
 | Director | Herman Shumlin |
 | assistant to the director | Rhys Williams |
 | director | Herman Shumlin |
@@ -535,7 +548,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ernest Schrapps |
+| Costume Designer | Ernest Schrapps |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 | costume designer | Ernest Schrapps |
 | scenic designer | Howard Bay |
 
@@ -603,4 +618,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Corn Is Green](https://en.wikipedia.org/wiki/The_Corn_Is_Green) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-corn-is-green-1069): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

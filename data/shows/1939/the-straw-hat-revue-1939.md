@@ -234,8 +234,32 @@ people:
       role: "composer"
       name: "James Shelton"
       person_id: "52147"
+    - department: "music"
+      role: "Composer"
+      name: "James Shelton"
+      person_id: "52147"
+    - department: "music"
+      role: "Composer"
+      name: "Sylvia Fine"
+      person_id: "pbp-sylviafine"
+    - department: "music"
+      role: "Lyricist"
+      name: "James Shelton"
+      person_id: "52147"
+    - department: "music"
+      role: "Lyricist"
+      name: "Sylvia Fine"
+      person_id: "pbp-sylviafine"
     - department: "writing"
       role: "bookwriter"
+      name: "Sam Locke"
+      person_id: "98148"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Max Liebman"
+      person_id: "77361"
+    - department: "writing"
+      role: "Book Writer"
       name: "Sam Locke"
       person_id: "98148"
     - department: "direction"
@@ -254,12 +278,20 @@ people:
       role: "Choreographer"
       name: "Jerome Andrews"
       person_id: "54782"
+    - department: "direction"
+      role: "Director"
+      name: "Max Liebman"
+      person_id: "77361"
     - department: "design"
       role: "scenic designer"
       name: "Edward Gilbert"
       person_id: "27913"
     - department: "design"
       role: "Scenic Design"
+      name: "Edward Gilbert"
+      person_id: "27913"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Edward Gilbert"
       person_id: "27913"
   producers:
@@ -272,6 +304,9 @@ people:
     - role: "Producer"
       name: "Harry Kaufman"
       person_id: "44110"
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
   crew: []
   orchestra: []
   replacements: []
@@ -413,6 +448,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | James Shelton, Sylvia Fine |
+| Lyricist | James Shelton, Sylvia Fine |
 | composer | James Shelton |
 
 ## Direction and Choreography
@@ -420,6 +457,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Jerome Andrews |
+| Director | Max Liebman |
 | Staging | Max Liebman |
 | choreographer | Jerome Andrews |
 | director (staging) | Max Liebman |
@@ -429,13 +467,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Edward Gilbert |
+| Scenic Designer | Edward Gilbert |
 | scenic designer | Edward Gilbert |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Harry Kaufman, Messrs Shubert |
+| Producer | Harry Kaufman, Messrs Shubert, Messrs. Shubert (Lee and J. J.) |
 | producer | Harry Kaufman |
 
 ## Stage Crew
@@ -488,3 +527,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Straw Hat Revue](https://en.wikipedia.org/wiki/The_Straw_Hat_Revue) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-straw-hat-revue-12987): opening-night credits, orchestra and understudies.

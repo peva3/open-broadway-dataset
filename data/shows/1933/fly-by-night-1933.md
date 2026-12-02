@@ -141,6 +141,10 @@ people:
       role: "Staging"
       name: "Murray Phillips"
       person_id: "83055"
+    - department: "direction"
+      role: "Director"
+      name: "Murray Phillips"
+      person_id: "83055"
   producers:
     - role: "producer"
       name: "Charles E Sullivan"
@@ -271,6 +275,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Murray Phillips |
 | Staging | Murray Phillips |
 | director (staging) | Murray Phillips |
 
@@ -331,3 +336,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/fly-by-night-9709): opening-night credits, orchestra and understudies.

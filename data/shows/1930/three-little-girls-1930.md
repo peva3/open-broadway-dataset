@@ -463,6 +463,14 @@ people:
       role: "Musical Director"
       name: "Louis Kroll"
       person_id: "69156"
+    - department: "music"
+      role: "Composer"
+      name: "Walter Kollo"
+      person_id: "109161"
+    - department: "music"
+      role: "Lyricist"
+      name: "Harry B Smith"
+      person_id: "43738"
     - department: "writing"
       role: "bookwriter"
       name: "Bruno Hardt Warden"
@@ -475,10 +483,22 @@ people:
       role: "Book Adaptation"
       name: "Gertrude Purcell"
       person_id: "40340"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Herman Feiner"
+      person_id: "pbp-hermanfeiner"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Bruno Hardt Warden"
+      person_id: "13278"
     - department: "direction"
       role: "director (staging)"
       name: "J J Shubert"
       person_id: "49550"
+    - department: "direction"
+      role: "Director"
+      name: "JJ Shubert"
+      person_id: "49938"
     - department: "design"
       role: "costume designer"
       name: "Ernest Schrapps"
@@ -495,6 +515,14 @@ people:
       role: "Costume Design"
       name: "Ernest Schrapps"
       person_id: "31577"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ernest Schrapps"
+      person_id: "31577"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -502,6 +530,9 @@ people:
     - role: "Producer"
       name: "Messrs Shubert"
       person_id: "78339"
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
   crew: []
   orchestra: []
   replacements: []
@@ -666,6 +697,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Walter Kollo |
+| Lyricist | Harry B Smith |
 | Musical Director | Louis Kroll |
 | composer | Walter Kollo |
 | lyricist | Harry B Smith |
@@ -675,6 +708,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | JJ Shubert |
 | director (staging) | J J Shubert |
 
 ## Design
@@ -682,7 +716,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ernest Schrapps |
+| Costume Designer | Ernest Schrapps |
 | Scenic Design | Watson Barratt |
+| Scenic Designer | Watson Barratt |
 | costume designer | Ernest Schrapps |
 | scenic designer | Watson Barratt |
 
@@ -690,7 +726,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Messrs Shubert |
+| Producer | Messrs Shubert, Messrs. Shubert (Lee and J. J.) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -742,3 +778,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/three-little-girls-11101): opening-night credits, orchestra and understudies.

@@ -689,6 +689,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mrs. Goodhue's Daughter"
+      performer: "April"
+      person_id: "ibdbp-april"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -713,6 +720,26 @@ people:
       role: "Orchestrations"
       name: "Don Walker"
       person_id: "24133"
+    - department: "music"
+      role: "Composer"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "music"
+      role: "Lyricist"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Donald J Walker"
+      person_id: "24283"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Bella Spewack"
+      person_id: "9052"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Sam Spewack"
+      person_id: "98206"
     - department: "direction"
       role: "choreographer"
       name: "\"i\" Robert Alton"
@@ -733,6 +760,10 @@ people:
       role: "Stage Director"
       name: "Harry Howell"
       person_id: "44065"
+    - department: "direction"
+      role: "Director"
+      name: "Sam Spewack"
+      person_id: "98206"
     - department: "design"
       role: "scenic designer"
       name: "Albert R Johnson"
@@ -749,6 +780,10 @@ people:
       role: "Costume Design"
       name: "Raoul Pène+Du+Bois"
       person_id: "91409"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Albert R Johnson"
+      person_id: "2202"
   producers:
     - role: "producer"
       name: "Vinton Freedley"
@@ -772,6 +807,9 @@ people:
     - role: "Advertising"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -915,6 +953,7 @@ No pre-Broadway engagement recorded.
 | Mrs. Goodhue's Daughter | Audrey Palmer |
 | Mrs. Goodhue's Daughter | Mildred Chenaval |
 | Mrs. Goodhue's Daughter | Ruth Daye |
+| Mrs. Goodhue's Daughter | April |
 | Naval Attache; One of The Buccaneers | John Panter |
 | One of Les Girls | Vicki Belling |
 | One of Les Girls | Zynaid Spencer |
@@ -999,8 +1038,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Cole Porter |
+| Lyricist | Cole Porter |
 | Musical Director | Max Meth, Robert Emmett Dolan |
 | Orchestrations | Don Walker |
+| Orchestrator | Donald J Walker |
 | composer | Cole Porter |
 | musical director | Max Meth |
 
@@ -1009,6 +1051,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Robert Alton |
+| Director | Sam Spewack |
 | Stage Director | Harry Howell |
 | Staging | Sam Spewack |
 | choreographer | "i" Robert Alton |
@@ -1020,6 +1063,7 @@ No guest appearances recorded.
 | --- | --- |
 | Costume Design | Raoul Pène+Du+Bois |
 | Scenic Design | Albert R Johnson |
+| Scenic Designer | Albert R Johnson |
 | costume designer | Raoul Pène+Du+Bois |
 | scenic designer | Albert R Johnson |
 
@@ -1034,7 +1078,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, Fred Golden, The Blaine Thompson Agency |
 | Business Manager | John Yorke |
 | Press Representative | Karl N Bernstein |
 | Stage Manager | James W Carr |
@@ -1089,3 +1133,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Leave It to Me!](https://en.wikipedia.org/wiki/Leave_It_to_Me%21) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/leave-it-to-me-imperial-theatre-vault-0000006074): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/leave-it-to-me-12393): opening-night credits, orchestra and understudies.

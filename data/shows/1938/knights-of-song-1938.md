@@ -656,8 +656,20 @@ people:
       role: "Additional Orchestrations"
       name: "Harold Sanford"
       person_id: "43420"
+    - department: "music"
+      role: "Orchestrations furnished by"
+      name: "Tams-Witmark Music Library, Inc."
+      person_id: "pbp-tamswitmarkmusiclibraryinc"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Harold Sanford"
+      person_id: "43420"
     - department: "writing"
       role: "bookwriter"
+      name: "Glendon Allvine"
+      person_id: "40945"
+    - department: "writing"
+      role: "Book Writer"
       name: "Glendon Allvine"
       person_id: "40945"
     - department: "direction"
@@ -666,6 +678,10 @@ people:
       person_id: "86224"
     - department: "direction"
       role: "Staging"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "direction"
+      role: "Director"
       name: "Oscar Hammerstein II"
       person_id: "86224"
     - department: "design"
@@ -684,6 +700,14 @@ people:
       role: "Costume Design"
       name: "Kate Drain Lawson"
       person_id: "62023"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Kate Lawson"
+      person_id: "62068"
   producers:
     - role: "producer"
       name: "Laurence Schwab"
@@ -883,8 +907,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestrations | Harold Sanford |
+| Additional orchestrations by | Harold Sanford |
 | Musical Director | George Hirst |
 | Orchestrations | Tams-Witmark Music Library, Inc. |
+| Orchestrations furnished by | Tams-Witmark Music Library, Inc. |
 | musical director | George Hirst |
 | orchestrator (additional orchestrations) | Harold Sanford |
 
@@ -892,6 +918,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Oscar Hammerstein II |
 | Staging | Oscar Hammerstein II |
 | director (staging) | Oscar Hammerstein II |
 
@@ -900,7 +927,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Kate Drain Lawson |
+| Costume Designer | Kate Lawson |
 | Scenic Design | Raymond Sovey |
+| Scenic Designer | Raymond Sovey |
 | costume designer | Kate Lawson |
 | scenic designer | Raymond Sovey |
 
@@ -960,3 +989,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/knights-of-song-11585): opening-night credits, orchestra and understudies.

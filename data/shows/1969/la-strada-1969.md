@@ -345,6 +345,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "The Old Man"
+      performer: "John Coe"
+      person_id: "57144"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -385,6 +392,18 @@ people:
       role: "Music Orchestrations"
       name: "Eddie Sauter"
       person_id: "26814"
+    - department: "music"
+      role: "Composer"
+      name: "Lionel Bart"
+      person_id: "67897"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lionel Bart"
+      person_id: "67897"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Eddie Sauter"
+      person_id: "26814"
     - department: "writing"
       role: "bookwriter"
       name: "Charles K. Peck Jr."
@@ -393,6 +412,10 @@ people:
       role: "source material (based on film)"
       name: "Federico Fellini"
       person_id: "33569"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Charles K. Peck Jr."
+      person_id: "16547"
     - department: "direction"
       role: "director"
       name: "Alan Schneider"
@@ -437,6 +460,18 @@ people:
       role: "Lighting Design"
       name: "Martin Aronstein"
       person_id: "75210"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ming Cho Lee"
+      person_id: "80250"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer"
       name: "Canyon Productions"
@@ -460,6 +495,9 @@ people:
     - role: "General Press Representative"
       name: "Les Schecter"
       person_id: "66609"
+    - role: "Production Stage Manager"
+      name: "Terence Little"
+      person_id: "103420"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -595,6 +633,7 @@ No pre-Broadway engagement recorded.
 | Performer | Robert Carle |
 | Performer | Bernadette Peters |
 | Sister Claudia; Sophia; Ensemble | Susan Goeppinger |
+| The Old Man | John Coe |
 | Zampano | Stephen Pearlman |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -615,8 +654,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Lionel Bart |
+| Lyricist | Lionel Bart |
 | Music Orchestrations | Eddie Sauter |
 | Musical Director | Harold Hastings |
+| Orchestrator | Eddie Sauter |
 | composer | Lionel Bart |
 | composer (additional music) | Elliot Lawrence |
 | composer (additional) | Elliot Lawrence |
@@ -639,8 +681,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Nancy Potts |
+| Costume Designer | Nancy Potts |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | Scenic Design | Ming Cho Lee |
+| Scenic Designer | Ming Cho Lee |
 | costume designer | Nancy Potts |
 | lighting designer | Martin Aronstein |
 | scenic designer | Ming Cho Lee |
@@ -657,7 +702,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | General Press Representative | Frank Goodman, Les Schecter |
-| Production Stage Manager | Terence J. Little |
+| Production Stage Manager | Terence J. Little, Terence Little |
 | Stage Manager | William Callan |
 
 ## Orchestra
@@ -708,3 +753,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [La Strada (musical)](https://en.wikipedia.org/wiki/La_Strada_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/la-strada-3308): opening-night credits, orchestra and understudies.

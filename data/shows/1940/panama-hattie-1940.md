@@ -529,10 +529,30 @@ people:
       role: "Vocal Arrangements"
       name: "Lyn Murray"
       person_id: "70363"
+    - department: "music"
+      role: "Composer"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "music"
+      role: "Lyricist"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Lyn Murray"
+      person_id: "70363"
     - department: "writing"
       role: "bookwriter"
       name: "Herbert Fields"
       person_id: "46593"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Herbert Fields"
+      person_id: "46593"
+    - department: "writing"
+      role: "Book Writer"
+      name: "BG DeSylva"
+      person_id: "7993"
     - department: "direction"
       role: "director (staging)"
       name: "Edgar MacGregor"
@@ -557,6 +577,10 @@ people:
       role: "General Stage Director"
       name: "Sam Ledner"
       person_id: "98134"
+    - department: "direction"
+      role: "Director"
+      name: "Edgar MacGregor"
+      person_id: "26928"
     - department: "design"
       role: "Scenic Design"
       name: "Raoul Pène+Du+Bois"
@@ -569,6 +593,10 @@ people:
       role: "Lighting Design"
       name: "Albert Alloy"
       person_id: "1997"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Al Alloy"
+      person_id: "1532"
   producers:
     - role: "producer"
       name: "BG DeSylva"
@@ -576,6 +604,9 @@ people:
     - role: "Producer"
       name: "Buddy DeSylva"
       person_id: "13416"
+    - role: "Producer"
+      name: "BG DeSylva"
+      person_id: "7993"
   crew:
     - role: "press representative"
       name: "Jack Charash"
@@ -607,6 +638,12 @@ people:
     - role: "Press Representative"
       name: "Jack Charash"
       person_id: "50134"
+    - role: "Assistant Stage Manager"
+      name: "Willie Torpey"
+      person_id: "111782"
+    - role: "General Press Representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -813,7 +850,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Cole Porter |
+| Lyricist | Cole Porter |
 | Vocal Arrangements | Lyn Murray |
+| Vocal arrangements by | Lyn Murray |
 | lyricist | Cole Porter |
 | orchestrator | Don Walker |
 
@@ -822,6 +862,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Robert Alton |
+| Director | Edgar MacGregor |
 | General Stage Director | Sam Ledner |
 | Staging | Edgar MacGregor |
 | choreographer | "i" Robert Alton |
@@ -834,22 +875,23 @@ No guest appearances recorded.
 | --- | --- |
 | Costume Design | Raoul Pène+Du+Bois |
 | Lighting Design | Albert Alloy |
+| Lighting Designer | Al Alloy |
 | Scenic Design | Raoul Pène+Du+Bois |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Buddy DeSylva |
+| Producer | BG DeSylva, Buddy DeSylva |
 | producer | BG DeSylva |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Assistant Stage Manager | Willie Torpery |
+| Assistant Stage Manager | Willie Torpery, Willie Torpey |
 | Company Manager | Warren O'Hara |
-| General Press Representative | Nat N Dorfman |
+| General Press Representative | Nat Dorfman, Nat N Dorfman |
 | Press Representative | Jack Charash |
 | Stage Manager | Murray Queen |
 | assistant stage manager | Willie Torpey |
@@ -913,3 +955,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Panama Hattie](https://en.wikipedia.org/wiki/Panama_Hattie) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/panama-hattie-1028): opening-night credits, orchestra and understudies.

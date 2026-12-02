@@ -249,6 +249,18 @@ people:
       role: "Costume Design"
       name: "Rose Bogdanoff"
       person_id: "96060"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Leo Kerz"
+      person_id: "66098"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Rose Bogdanoff"
+      person_id: "96060"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Leo Kerz"
+      person_id: "66098"
   producers:
     - role: "producer"
       name: "Nat Karson"
@@ -262,6 +274,9 @@ people:
     - role: "Producer"
       name: "Nat Karson"
       person_id: "83728"
+    - role: "Producer"
+      name: "ANTA"
+      person_id: "ibdbp-anta"
   crew: []
   orchestra: []
   replacements: []
@@ -404,8 +419,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Rose Bogdanoff |
+| Costume Designer | Rose Bogdanoff |
 | Lighting Design | Leo Kerz |
+| Lighting Designer | Leo Kerz |
 | Scenic Design | Leo Kerz |
+| Scenic Designer | Leo Kerz |
 | costume designer | Rose Bogdanoff |
 | scenic designer | Leo Kerz |
 
@@ -413,7 +431,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Nat Karson, The American National Theatre and Academy, The Experimental Theatre, Inc. |
+| Producer | ANTA, Nat Karson, The American National Theatre and Academy, The Experimental Theatre, Inc. |
 | producer | Nat Karson |
 
 ## Stage Crew
@@ -463,3 +481,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-long-way-from-home-1652): opening-night credits, orchestra and understudies.

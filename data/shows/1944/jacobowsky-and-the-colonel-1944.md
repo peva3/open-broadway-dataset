@@ -287,6 +287,10 @@ people:
       role: "Incidental Music"
       name: "Paul Bowles"
       person_id: "87470"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Paul Bowles"
+      person_id: "87470"
     - department: "writing"
       role: "playwright"
       name: "SN Behrman"
@@ -305,6 +309,10 @@ people:
       person_id: "29305"
     - department: "direction"
       role: "Staging"
+      name: "Elia Kazan"
+      person_id: "29305"
+    - department: "direction"
+      role: "Director"
       name: "Elia Kazan"
       person_id: "29305"
     - department: "design"
@@ -355,6 +363,9 @@ people:
     - role: "Press Representative"
       name: "Lorella Val Mery"
       person_id: "68534"
+    - role: "General Press Representative"
+      name: "Alfred H Tamarin"
+      person_id: "2953"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -526,12 +537,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Paul Bowles |
+| Incidental music by | Paul Bowles |
 | composer (incidental music) | Paul Bowles |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Elia Kazan |
 | Staging | Elia Kazan |
 | director (staging) | Elia Kazan |
 
@@ -556,6 +569,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Stage Manager | Bettina Cerf |
 | Company Manager | Max Allentuck |
+| General Press Representative | Alfred H Tamarin |
 | General Stage Manager | Coby Ruskin |
 | Press Representative | Alfred H Tamarin, Lorella Val Mery |
 | assistant stage manager | Bettina Cerf |
@@ -617,4 +631,5 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/jacobowsky-and-the-colonel-1403): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

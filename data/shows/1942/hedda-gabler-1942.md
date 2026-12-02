@@ -99,8 +99,16 @@ people:
       role: "Staging"
       name: "Luther Greene"
       person_id: "70249"
+    - department: "direction"
+      role: "Director"
+      name: "Luther Greene"
+      person_id: "70249"
     - department: "design"
       role: "Scenic Design"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Paul Morrison"
       person_id: "87854"
   producers:
@@ -232,6 +240,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Luther Greene |
 | Staging | Luther Greene |
 | director (staging) | Luther Greene |
 
@@ -240,6 +249,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Paul Morrison |
+| Scenic Designer | Paul Morrison |
 
 ## Producing and Management
 
@@ -298,3 +308,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hedda Gabler](https://en.wikipedia.org/wiki/Hedda_Gabler) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/hedda-gabler-1167): opening-night credits, orchestra and understudies.

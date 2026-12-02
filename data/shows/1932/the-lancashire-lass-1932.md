@@ -169,6 +169,10 @@ people:
       role: "Staging"
       name: "Walter Hartwig"
       person_id: "109098"
+    - department: "direction"
+      role: "Director"
+      name: "Walter Hartwig"
+      person_id: "109098"
   producers:
     - role: "Producer"
       name: "Walter Hartwig"
@@ -300,6 +304,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Walter Hartwig |
 | Staging | Walter Hartwig |
 | director (staging) | Walter Hartwig |
 
@@ -359,3 +364,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-lancashire-lass-11476): opening-night credits, orchestra and understudies.

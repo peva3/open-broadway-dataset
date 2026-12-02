@@ -563,6 +563,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Mary-Frances"
+      performer: "Margie Jackson"
+      person_id: "72826"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -602,10 +608,46 @@ people:
       role: "Choral Arrangements"
       name: "William Parson"
       person_id: "111296"
+    - department: "music"
+      role: "Composer"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "music"
+      role: "Lyricist"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "music"
+      role: "Choral arrangements by"
+      name: "William Parson"
+      person_id: "111296"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Ted Royal"
+      person_id: "103270"
     - department: "writing"
       role: "bookwriter"
       name: "Herbert Fields"
       person_id: "46593"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Herbert Fields"
+      person_id: "46593"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Dorothy Fields"
+      person_id: "25071"
     - department: "direction"
       role: "director (staging)"
       name: "Hassard Short"
@@ -630,6 +672,10 @@ people:
       role: "Choreographer"
       name: "Jack Cole"
       person_id: "50150"
+    - department: "direction"
+      role: "Director"
+      name: "Hassard Short"
+      person_id: "44615"
     - department: "design"
       role: "costume designer"
       name: "Billy Livingston"
@@ -650,6 +696,18 @@ people:
       role: "Costume Design"
       name: "Billy Livingston"
       person_id: "11564"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Billy Livingston"
+      person_id: "11564"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Hassard Short"
+      person_id: "44615"
   producers:
     - role: "producer"
       name: "Michael Todd"
@@ -987,6 +1045,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Blossom Hart | Betty Garrett | Understudy/Swing |
+| Mary-Frances | Margie Jackson | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1030,8 +1089,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choral Arrangements | William Parson |
+| Choral arrangements by | William Parson |
+| Composer | Cole Porter |
 | Conductor | William Parson |
+| Lyricist | Cole Porter |
 | Orchestrations | Don Walker, Hans Spialek, Robert Russell Bennett, Ted Royal |
+| Orchestrator | Don Walker, Hans Spialek, Robert Russell Bennett, Ted Royal |
 | conductor | William Parson |
 | lyricist | Cole Porter |
 | orchestrator | Don Walker |
@@ -1042,6 +1105,7 @@ No guest appearances recorded.
 | --- | --- |
 | Additional Staging | Lew Kesler |
 | Choreographer | Jack Cole |
+| Director | Hassard Short |
 | Staging | Hassard Short |
 | choreographer | Jack Cole |
 | director (book direction) | Herbert Fields |
@@ -1052,8 +1116,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Billy Livingston |
+| Costume Designer | Billy Livingston |
 | Lighting Design | Hassard Short |
+| Lighting Designer | Hassard Short |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 | costume designer | Billy Livingston |
 | scenic designer | Howard Bay |
 
@@ -1132,3 +1199,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Something for the Boys](https://en.wikipedia.org/wiki/Something_for_the_Boys) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/something-for-the-boys-1263): opening-night credits, orchestra and understudies.

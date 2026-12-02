@@ -142,6 +142,10 @@ people:
       role: "Scenic Design"
       name: "Watson Barratt"
       person_id: "109569"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Watson Barratt"
+      person_id: "109569"
   producers:
     - role: "producer (in association with)"
       name: "Gilda Dahlberg"
@@ -152,7 +156,19 @@ people:
     - role: "Producer"
       name: "Victor Payne Jennings"
       person_id: "107218"
-  crew: []
+  crew:
+    - role: "General Manager"
+      name: "Peter Davis"
+      person_id: "89097"
+    - role: "Company Manager"
+      name: "Joseph Roth"
+      person_id: "pbp-josephroth"
+    - role: "Stage Manager"
+      name: "Donald Keyes"
+      person_id: "24292"
+    - role: "Press Representative"
+      name: "Helen Hoerle"
+      person_id: "45288"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -200,7 +216,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -286,6 +301,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Watson Barratt |
+| Scenic Designer | Watson Barratt |
 | scenic designer | Watson Barratt |
 
 ## Producing and Management
@@ -298,7 +314,12 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | Joseph Roth |
+| General Manager | Peter Davis |
+| Press Representative | Helen Hoerle |
+| Stage Manager | Donald Keyes |
 
 ## Orchestra
 
@@ -333,7 +354,6 @@ A British landowner's second marriage is threatened by his housekeeper's obsessi
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
@@ -345,3 +365,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/rebecca-ethel-barrymore-theatre-vault-0000004412): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/rebecca-1666): opening-night credits, orchestra and understudies.

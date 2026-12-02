@@ -99,12 +99,20 @@ people:
       role: "Staging"
       name: "John Haggott"
       person_id: "57634"
+    - department: "direction"
+      role: "Director"
+      name: "John Haggott"
+      person_id: "57634"
     - department: "design"
       role: "scenic designer"
       name: "Lee Simonson"
       person_id: "65733"
     - department: "design"
       role: "Scenic Design"
+      name: "Lee Simonson"
+      person_id: "65733"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Lee Simonson"
       person_id: "65733"
   producers:
@@ -114,7 +122,16 @@ people:
     - role: "Producer"
       name: "Harry Bloomfield"
       person_id: "43772"
-  crew: []
+  crew:
+    - role: "Company Manager"
+      name: "James McKechnie"
+      person_id: "ibdbp-jamesmckechnie"
+    - role: "Stage Manager"
+      name: "John Effrat"
+      person_id: "57372"
+    - role: "Press Representative"
+      name: "Wolfe Kaufman"
+      person_id: "112078"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -158,7 +175,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -230,6 +246,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Haggott |
 | Staging | John Haggott |
 | director (staging) | John Haggott |
 
@@ -238,6 +255,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Lee Simonson |
+| Scenic Designer | Lee Simonson |
 | scenic designer | Lee Simonson |
 
 ## Producing and Management
@@ -249,7 +267,11 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | James McKechnie |
+| Press Representative | Wolfe Kaufman |
+| Stage Manager | John Effrat |
 
 ## Orchestra
 
@@ -280,7 +302,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -292,3 +313,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/foxhole-in-the-parlor-1702): opening-night credits, orchestra and understudies.

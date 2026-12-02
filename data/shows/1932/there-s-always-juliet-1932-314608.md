@@ -78,6 +78,10 @@ people:
       role: "Staging"
       name: "John Van+Druten"
       person_id: "58724"
+    - department: "direction"
+      role: "Director"
+      name: "John Van+Druten"
+      person_id: "58724"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -88,6 +92,9 @@ people:
     - role: "Producer"
       name: "JJ Shubert"
       person_id: "49938"
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
   crew: []
   orchestra: []
   replacements: []
@@ -212,6 +219,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Van+Druten |
 | Staging | John Van+Druten |
 | director (staging) | John Van+Druten |
 
@@ -223,7 +231,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | JJ Shubert, Lee Shubert |
+| Producer | JJ Shubert, Lee Shubert, Messrs. Shubert (Lee and J. J.) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -272,3 +280,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [There's Always Juliet](https://en.wikipedia.org/wiki/There%27s_Always_Juliet) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/theres-always-juliet-11662): opening-night credits, orchestra and understudies.

@@ -103,6 +103,14 @@ people:
       role: "Staging"
       name: "Dwight Deere Wiman"
       person_id: "25974"
+    - department: "direction"
+      role: "Director"
+      name: "William A Brady"
+      person_id: "110147"
+    - department: "direction"
+      role: "Director"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -232,6 +240,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Dwight Deere Wiman, William A Brady |
 | Staging | Dwight Deere Wiman, William A Brady |
 
 ## Design
@@ -292,3 +301,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/bad-manners-11187): opening-night credits, orchestra and understudies.

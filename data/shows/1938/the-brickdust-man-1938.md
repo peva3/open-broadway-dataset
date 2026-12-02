@@ -68,6 +68,18 @@ people:
       role: "Arrangements and adaptations"
       name: "Gwenn Knight"
       person_id: "pbp-gwennknight"
+    - department: "writing"
+      role: "Arrangements and adaptations by"
+      name: "Frederick Woodhouse"
+      person_id: "37100"
+    - department: "writing"
+      role: "Arrangements and adaptations by"
+      name: "Geoffrey Dunn"
+      person_id: "38191"
+    - department: "writing"
+      role: "Arrangements and adaptations by"
+      name: "Gwenn Knight"
+      person_id: "pbp-gwennknight"
   producers:
     - role: "producer"
       name: "Wendell Phillips Dodge"
@@ -250,3 +262,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-brickdust-man-10693): opening-night credits, orchestra and understudies.

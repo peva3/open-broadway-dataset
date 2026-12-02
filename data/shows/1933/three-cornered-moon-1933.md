@@ -112,6 +112,10 @@ people:
       role: "Writer"
       name: "Gertrude Tokonogy"
       person_id: "40380"
+    - department: "writing"
+      role: "Writer"
+      name: "Gertrude Tonkonogy"
+      person_id: "ibdbp-gertrudetonkonogy"
     - department: "direction"
       role: "director (staging)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -120,12 +124,20 @@ people:
       role: "Staging"
       name: "Alfred De Liagre, Jr."
       person_id: "pbp-alfreddeliagrejr"
+    - department: "direction"
+      role: "Director"
+      name: "Alfred De Liagre, Jr."
+      person_id: "pbp-alfreddeliagrejr"
     - department: "design"
       role: "scenic designer"
       name: "Arthur P Segal"
       person_id: "7223"
     - department: "design"
       role: "Scenic Design"
+      name: "Arthur P Segal"
+      person_id: "7223"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Arthur P Segal"
       person_id: "7223"
   producers:
@@ -264,6 +276,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alfred De Liagre, Jr. |
 | Staging | Alfred De Liagre, Jr. |
 | director (staging) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -272,6 +285,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Arthur P Segal |
+| Scenic Designer | Arthur P Segal |
 | scenic designer | Arthur P Segal |
 
 ## Producing and Management
@@ -326,3 +340,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Three-Cornered Moon](https://en.wikipedia.org/wiki/Three-Cornered_Moon) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/three-cornered-moon-11741): opening-night credits, orchestra and understudies.

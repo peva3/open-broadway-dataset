@@ -197,6 +197,10 @@ people:
       role: "Staging"
       name: "Ellen Van Volkenburg"
       person_id: "30021"
+    - department: "direction"
+      role: "Director"
+      name: "Ellen Van Volkenburg"
+      person_id: "30021"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -353,6 +357,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Ellen Van Volkenburg |
 | Staging | Ellen Van Volkenburg |
 | director (staging) | Ellen Van Volkenburg |
 
@@ -415,3 +420,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Venetian (play)](https://en.wikipedia.org/wiki/The_Venetian_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-venetian-11436): opening-night credits, orchestra and understudies.

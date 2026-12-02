@@ -178,6 +178,14 @@ people:
       role: "composer"
       name: "Harold Stern"
       person_id: "43441"
+    - department: "music"
+      role: "Composer"
+      name: "Harold Stern"
+      person_id: "43441"
+    - department: "music"
+      role: "Composer"
+      name: "Ernie Golden"
+      person_id: "pbp-erniegolden"
     - department: "direction"
       role: "director"
       name: "Frank Smithson"
@@ -200,6 +208,9 @@ people:
     - role: "Producer"
       name: "JJ Shubert"
       person_id: "49938"
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
   crew: []
   orchestra: []
   replacements: []
@@ -332,6 +343,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Ernie Golden, Harold Stern |
 | composer | Harold Stern |
 
 ## Direction and Choreography
@@ -349,7 +361,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | JJ Shubert, Lee Shubert |
+| Producer | JJ Shubert, Lee Shubert, Messrs. Shubert (Lee and J. J.) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -403,3 +415,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Artists and Models](https://en.wikipedia.org/wiki/Artists_and_Models) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/artists-and-models-1930-11127): opening-night credits, orchestra and understudies.

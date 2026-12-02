@@ -173,12 +173,20 @@ people:
       role: "Staging"
       name: "John Cameron"
       person_id: "57064"
+    - department: "direction"
+      role: "Director"
+      name: "John Cameron"
+      person_id: "57064"
     - department: "design"
       role: "scenic designer"
       name: "A W Street"
       person_id: "374"
     - department: "design"
       role: "Scenic Design"
+      name: "A W Street"
+      person_id: "374"
+    - department: "design"
+      role: "Scenic Designer"
       name: "A W Street"
       person_id: "374"
   producers:
@@ -317,6 +325,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Cameron |
 | Staging | John Cameron |
 | director (staging) | John Cameron |
 
@@ -325,6 +334,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | A W Street |
+| Scenic Designer | A W Street |
 | scenic designer | A W Street |
 
 ## Producing and Management
@@ -379,3 +389,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/satellite-12027): opening-night credits, orchestra and understudies.

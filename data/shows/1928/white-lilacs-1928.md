@@ -365,6 +365,18 @@ people:
       role: "Musical Director"
       name: "Pierce de Reeder"
       person_id: "90148"
+    - department: "music"
+      role: "Composer"
+      name: "Karl Hajos"
+      person_id: "61892"
+    - department: "music"
+      role: "Lyricist"
+      name: "Harry B Smith"
+      person_id: "43738"
+    - department: "music"
+      role: "Musical Director"
+      name: "Pierre Dereeder"
+      person_id: "90164"
     - department: "writing"
       role: "bookwriter"
       name: "Harry B Smith"
@@ -377,6 +389,10 @@ people:
       role: "Source Material (from the German)"
       name: "Sigurd Johannsen"
       person_id: "pbp-sigurdjohannsen"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Harry B Smith"
+      person_id: "43738"
     - department: "direction"
       role: "director"
       name: "George Marion"
@@ -389,6 +405,10 @@ people:
       role: "Ensemble Staging"
       name: "Vaughn Godfrey"
       person_id: "106761"
+    - department: "direction"
+      role: "Director"
+      name: "George Marion"
+      person_id: "39091"
     - department: "design"
       role: "costume designer"
       name: "Ernest Schrapps"
@@ -409,6 +429,18 @@ people:
       role: "Costume Design"
       name: "Ernest Schrapps"
       person_id: "31577"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Rollo Wayne"
+      person_id: "95554"
+    - department: "design"
+      role: "Costume Designer"
+      name: "George Barbier"
+      person_id: "38341"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ernest Schrapps"
+      person_id: "31577"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -419,6 +451,9 @@ people:
     - role: "Producer"
       name: "Lee Shubert"
       person_id: "65730"
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
   crew: []
   orchestra: []
   replacements: []
@@ -569,7 +604,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Musical Director | Pierce de Reeder |
+| Composer | Karl Hajos |
+| Lyricist | Harry B Smith |
+| Musical Director | Pierce de Reeder, Pierre Dereeder |
 | composer | Karl Hajos |
 | composer (additional music) | Sam Timberg |
 | musical director | Pierce de Reeder |
@@ -578,7 +615,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Director | George F Marion |
+| Director | George F Marion, George Marion |
 | Ensemble Staging | Vaughn Godfrey |
 | director | George Marion |
 
@@ -587,7 +624,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ernest Schrapps, George Barbier |
+| Costume Designer | Ernest Schrapps, George Barbier |
 | Scenic Design | Rollo Wayne |
+| Scenic Designer | Rollo Wayne |
 | costume designer | Ernest Schrapps |
 | scenic designer | Rollo Wayne |
 
@@ -595,7 +634,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | JJ Shubert, Lee Shubert |
+| Producer | JJ Shubert, Lee Shubert, Messrs. Shubert (Lee and J. J.) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -650,3 +689,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/white-lilacs-10672): opening-night credits, orchestra and understudies.

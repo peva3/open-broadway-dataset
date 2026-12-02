@@ -197,6 +197,10 @@ people:
       role: "Staging"
       name: "Robert B Sinclair"
       person_id: "93721"
+    - department: "direction"
+      role: "Director"
+      name: "Robert B Sinclair"
+      person_id: "93721"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
@@ -211,6 +215,14 @@ people:
       person_id: "55771"
     - department: "design"
       role: "Costume Design"
+      name: "John Hambleton"
+      person_id: "57643"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
       name: "John Hambleton"
       person_id: "57643"
   producers:
@@ -353,6 +365,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert B Sinclair |
 | Staging | Robert B Sinclair |
 | director (staging) | Robert B Sinclair |
 
@@ -361,7 +374,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John Hambleton |
+| Costume Designer | John Hambleton |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | John Hambleton |
 | scenic designer | Jo Mielziner |
 
@@ -420,3 +435,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/save-me-the-waltz-10450): opening-night credits, orchestra and understudies.

@@ -358,6 +358,10 @@ people:
       role: "Choreography"
       name: "Leonard Harper"
       person_id: "66384"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Leonard Harper"
+      person_id: "66384"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -376,6 +380,18 @@ people:
       person_id: "26640"
     - department: "design"
       role: "Costume Design"
+      name: "Veronica"
+      person_id: "pbp-veronica"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ed Sullivan"
+      person_id: "26640"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Noble Sissle"
+      person_id: "85070"
+    - department: "design"
+      role: "Costume Designer"
       name: "Veronica"
       person_id: "pbp-veronica"
   producers:
@@ -535,6 +551,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Leonard Harper |
 | Choreography | Leonard Harper |
 | Director | Ed Sullivan, Noble Sissle |
 | choreographer | Leonard Harper |
@@ -544,7 +561,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Veronica |
+| Costume Designer | Veronica |
 | Scenic Design | Ed Sullivan, Noble Sissle |
+| Scenic Designer | Ed Sullivan, Noble Sissle |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Ed Sullivan |
 
@@ -599,3 +618,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/harlem-cavalcade-1193): opening-night credits, orchestra and understudies.

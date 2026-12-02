@@ -1005,7 +1005,7 @@ people:
       note: null
     - character: "\"An Apartment in 1980\" Ensemble; \"In a Radio Station\" Ensemble; \"Pocatello, Idaho\" Performer; \"The Ghost Train\" Performer; Guest/Tourist"
       performer: "Joe Young"
-      person_id: "pbp-joeyoung"
+      person_id: "ibdbp-joeyoung"
       billing: null
       start: null
       end: null
@@ -1033,10 +1033,46 @@ people:
       role: "Conductor"
       name: "John L McManus"
       person_id: "57928"
+    - department: "music"
+      role: "Composer"
+      name: "Burton Lane"
+      person_id: "13578"
+    - department: "music"
+      role: "Lyricist"
+      name: "Burton Lane"
+      person_id: "13578"
+    - department: "music"
+      role: "Arranger for Glee Club"
+      name: "Pam Davenport"
+      person_id: "pbp-pamdavenport"
+    - department: "music"
+      role: "Arranger for Glee Club"
+      name: "Roy Ringwald"
+      person_id: "pbp-royringwald"
+    - department: "music"
+      role: "Arranger for Glee Club"
+      name: "Robert Shaw"
+      person_id: "94803"
+    - department: "music"
+      role: "Conductor"
+      name: "John McManus"
+      person_id: "58129"
     - department: "writing"
       role: "bookwriter"
       name: "Ole Olsen"
       person_id: "85708"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Ole Olsen"
+      person_id: "85708"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Chic Johnson"
+      person_id: "17590"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Eugene Conrad"
+      person_id: "32331"
     - department: "direction"
       role: "director (stage director)"
       name: "Dennis Murray"
@@ -1061,6 +1097,10 @@ people:
       role: "Stage Director"
       name: "Dennis Murray"
       person_id: "23058"
+    - department: "direction"
+      role: "General Director for Olsen and Johnson"
+      name: "David Murray"
+      person_id: "22090"
     - department: "design"
       role: "costume designer"
       name: "Billy Livingston"
@@ -1077,6 +1117,14 @@ people:
       role: "Costume Design"
       name: "Billy Livingston"
       person_id: "11564"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Billy Livingston"
+      person_id: "11564"
   producers:
     - role: "producer"
       name: "Ole Olsen"
@@ -1090,6 +1138,9 @@ people:
     - role: "Producer"
       name: "Messrs Shubert"
       person_id: "78339"
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
   crew:
     - role: "assistant stage manager"
       name: "Cliff Crist"
@@ -1380,7 +1431,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Conductor | John L McManus |
+| Arranger for Glee Club | Pam Davenport, Robert Shaw, Roy Ringwald |
+| Composer | Burton Lane |
+| Conductor | John L McManus, John McManus |
+| Lyricist | Burton Lane |
 | composer/lyricist | Burton Lane |
 | conductor | John McManus |
 
@@ -1390,6 +1444,7 @@ No guest appearances recorded.
 | --- | --- |
 | Choreographer | Robert Alton |
 | Director for Olsen and Johnson | David Murray |
+| General Director for Olsen and Johnson | David Murray |
 | Production Staging | John Murray Anderson |
 | Stage Director | Dennis Murray |
 | choreographer | Robert Alton |
@@ -1400,7 +1455,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Billy Livingston |
+| Costume Designer | Billy Livingston |
 | Scenic Design | Stewart Chaney |
+| Scenic Designer | Stewart Chaney |
 | costume designer | Billy Livingston |
 | scenic designer | Stewart Chaney |
 
@@ -1408,7 +1465,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Chic Johnson, Messrs Shubert, Ole Olsen |
+| Producer | Chic Johnson, Messrs Shubert, Messrs. Shubert (Lee and J. J.), Ole Olsen |
 | producer | Ole Olsen |
 
 ## Stage Crew
@@ -1478,3 +1535,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Laffing Room Only](https://en.wikipedia.org/wiki/Laffing_Room_Only) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/laffing-room-only-1609): opening-night credits, orchestra and understudies.

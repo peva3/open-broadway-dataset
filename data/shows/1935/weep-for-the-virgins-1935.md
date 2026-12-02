@@ -253,12 +253,20 @@ people:
       role: "Staging"
       name: "Cheryl Crawford"
       person_id: "17495"
+    - department: "direction"
+      role: "Director"
+      name: "Cheryl Crawford"
+      person_id: "17495"
     - department: "design"
       role: "scenic designer"
       name: "Boris Aronson"
       person_id: "12475"
     - department: "design"
       role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Boris Aronson"
       person_id: "12475"
   producers:
@@ -268,6 +276,9 @@ people:
     - role: "Producer"
       name: "The Group Theatre Company"
       person_id: "pbp-thegrouptheatrecompany"
+    - role: "Producer"
+      name: "The Group Theatre, Inc."
+      person_id: "ibdbp-thegrouptheatreinc"
   crew: []
   orchestra:
     - instrument: "Piano Player"
@@ -409,6 +420,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Cheryl Crawford |
 | Staging | Cheryl Crawford |
 | director (staging) | Cheryl Crawford |
 
@@ -417,13 +429,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Boris Aronson |
+| Scenic Designer | Boris Aronson |
 | scenic designer | Boris Aronson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | The Group Theatre Company |
+| Producer | The Group Theatre Company, The Group Theatre, Inc. |
 | producer | Theatre |
 
 ## Stage Crew
@@ -472,3 +485,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/weep-for-the-virgins-12036): opening-night credits, orchestra and understudies.

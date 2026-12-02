@@ -112,6 +112,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "Sir Arthur Sullivan"
+      person_id: "pbp-sirarthursullivan"
     - department: "writing"
       role: "librettist"
       name: "W S Gilbert"
@@ -122,6 +126,10 @@ people:
       person_id: "111432"
     - department: "writing"
       role: "Libretto"
+      name: "W S Gilbert"
+      person_id: "108590"
+    - department: "writing"
+      role: "Writer"
       name: "W S Gilbert"
       person_id: "108590"
     - department: "direction"
@@ -138,6 +146,10 @@ people:
       person_id: "85525"
     - department: "design"
       role: "Costume Design"
+      name: "Norman Wilkinson"
+      person_id: "85525"
+    - department: "design"
+      role: "Costume Designer"
       name: "Norman Wilkinson"
       person_id: "85525"
   producers:
@@ -267,7 +279,9 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | Sir Arthur Sullivan |
 
 ## Direction and Choreography
 
@@ -281,6 +295,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Norman Wilkinson |
+| Costume Designer | Norman Wilkinson |
 | costume designer | Norman Wilkinson |
 
 ## Producing and Management
@@ -349,4 +364,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/iolanthe-1636): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

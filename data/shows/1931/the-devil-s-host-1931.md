@@ -148,6 +148,10 @@ people:
       role: "Staging"
       name: "Bernard Steele"
       person_id: "9690"
+    - department: "direction"
+      role: "Director"
+      name: "Bernard Steele"
+      person_id: "9690"
   producers: []
   crew: []
   orchestra: []
@@ -272,6 +276,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Bernard Steele |
 | Staging | Bernard Steele |
 | director (staging) | Bernard Steele |
 
@@ -328,3 +333,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-devils-host-11447): opening-night credits, orchestra and understudies.

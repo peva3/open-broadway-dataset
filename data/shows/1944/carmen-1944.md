@@ -163,6 +163,10 @@ people:
       role: "Musical Director"
       name: "Hans Wolmut"
       person_id: "43134"
+    - department: "music"
+      role: "Composer"
+      name: "Georges Bizet"
+      person_id: "39646"
     - department: "direction"
       role: "director"
       name: "G S Eyssell"
@@ -177,6 +181,10 @@ people:
       person_id: "37370"
     - department: "direction"
       role: "Staging"
+      name: "Laszlo Halasz"
+      person_id: "64841"
+    - department: "direction"
+      role: "Director"
       name: "Laszlo Halasz"
       person_id: "64841"
   producers:
@@ -309,6 +317,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Georges Bizet |
 | Conductor | Emerson Buckley, Paolo Giaquinto |
 | Musical Director | Hans Wolmut |
 | composer | Georges Bizet |
@@ -319,7 +328,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Director | G S Eyssell |
+| Director | G S Eyssell, Laszlo Halasz |
 | Staging | Laszlo Halasz |
 | director | G S Eyssell |
 | director (staging) | Laszlo Halasz |
@@ -383,3 +392,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/carmen-1418): opening-night credits, orchestra and understudies.

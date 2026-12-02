@@ -205,6 +205,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Passer-by"
+      performer: "Gene Perlowin"
+      person_id: "38015"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -217,6 +224,10 @@ people:
       role: "Writer"
       name: "A B Sheffrin"
       person_id: "122"
+    - department: "writing"
+      role: "Writer"
+      name: "A. B. Shiffrin"
+      person_id: "ibdbp-abshiffrin"
     - department: "direction"
       role: "director"
       name: "Paul Stewart"
@@ -233,6 +244,10 @@ people:
       role: "Scenic Design"
       name: "Paul Morrison"
       person_id: "87854"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Paul Morrison"
+      person_id: "87854"
   producers:
     - role: "producer"
       name: "Richard W Krakauer"
@@ -240,6 +255,9 @@ people:
     - role: "Producer"
       name: "Richard W Krakauer"
       person_id: "93230"
+    - role: "Producer"
+      name: "Richard W. Krakeur"
+      person_id: "ibdbp-richardwkrakeur"
   crew:
     - role: "stage manager"
       name: "Gene Perlowin"
@@ -277,6 +295,12 @@ people:
     - role: "Press Representative"
       name: "Sol Jacobson"
       person_id: "100469"
+    - role: "Press Representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
+    - role: "Press Representative"
+      name: "Harvey Sabinson"
+      person_id: "ibdbp-harveysabinson"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -388,6 +412,7 @@ No pre-Broadway engagement recorded.
 | Passer-by | Carol Steers |
 | Passer-by | Christopher Barbero |
 | Passer-by | Edward Bucsko |
+| Passer-by | Gene Perlowin |
 | Passer-by | John Pavelko |
 | Passer-by | Lynne Lyons |
 | Passer-by | Morris Kamhi |
@@ -434,13 +459,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Paul Morrison |
+| Scenic Designer | Paul Morrison |
 | scenic designer | Paul Morrison |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Richard W Krakauer |
+| Producer | Richard W Krakauer, Richard W. Krakeur |
 | producer | Richard W Krakauer |
 
 ## Stage Crew
@@ -449,7 +475,7 @@ No music credits recorded.
 | --- | --- |
 | Company Manager | Harry Essex |
 | General Manager | Paul Vroom |
-| Press Representative | Harvey B Sabinson, Karl N Bernstein, Sol Jacobson |
+| Press Representative | Harvey B Sabinson, Harvey Sabinson, Karl Bernstein, Karl N Bernstein, Sol Jacobson |
 | Production Stage Manager | Herman Shapiro |
 | Stage Manager | Gene Perlowin |
 | company manager | Harry Essex |
@@ -506,4 +532,5 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/twilight-walk-1958): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

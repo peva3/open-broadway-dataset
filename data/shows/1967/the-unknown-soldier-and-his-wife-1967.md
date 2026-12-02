@@ -194,6 +194,48 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Rebel, 94343"
+      performer: "Andrew R Amic Angelo"
+      person_id: "4777"
+      covers: null
+      start: null
+      end: null
+    - character: "35914"
+      performer: "Gary Barton"
+      person_id: "37672"
+      covers: null
+      start: null
+      end: null
+    - character: "Sergeant"
+      performer: "Andrew Johns"
+      person_id: "4728"
+      covers: null
+      start: null
+      end: null
+    - character: "14768, 71696"
+      performer: "Eugene Blythe"
+      person_id: "ibdbp-eugeneblythe"
+      covers: null
+      start: null
+      end: null
+    - character: "Rebel"
+      performer: "Palmer Deane"
+      person_id: "ibdbp-palmerdeane"
+      covers: null
+      start: null
+      end: null
+    - character: "Unknown Soldier, 94343"
+      performer: "Tom Fuccello"
+      person_id: "105396"
+      covers: null
+      start: null
+      end: null
+    - character: "Reinforcement"
+      performer: "Michael Loman"
+      person_id: "pbp-michaelloman"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -207,6 +249,10 @@ people:
       person_id: "94746"
     - department: "music"
       role: "Incidental Music"
+      name: "David Shire"
+      person_id: "22282"
+    - department: "music"
+      role: "Incidental music by"
       name: "David Shire"
       person_id: "22282"
     - department: "writing"
@@ -243,6 +289,18 @@ people:
       person_id: "pbp-motley"
     - department: "design"
       role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Jules Fisher"
       person_id: "60857"
   producers:
@@ -283,6 +341,21 @@ people:
     - role: "Press Representative"
       name: "James D Proctor"
       person_id: "51383"
+    - role: "Company Manager"
+      name: "Seymour Herscher"
+      person_id: "99375"
+    - role: "Stage Manager"
+      name: "BJ DeSimone"
+      person_id: "7999"
+    - role: "Press Representative"
+      name: "David Roggensack"
+      person_id: "22206"
+    - role: "Press Representative"
+      name: "Lila King"
+      person_id: "67201"
+    - role: "Casting"
+      name: "Linda Otto"
+      person_id: "67805"
   orchestra:
     - instrument: "Percussion"
       performer: "Irwin Farberman"
@@ -295,6 +368,14 @@ people:
     - instrument: "Trumpet"
       performer: "William Kirby"
       person_id: "pbp-williamkirby"
+      chair: null
+    - instrument: "Organ"
+      performer: "Robert Rogers"
+      person_id: "94746"
+      chair: null
+    - instrument: "Piccolo, Flute, and Clairnet"
+      performer: "Bernard Berger"
+      person_id: "9568"
       chair: null
   replacements: []
   guest_appearances: []
@@ -409,10 +490,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| 14768, 71696 | Eugene Blythe | Understudy/Swing |
+| 35914 | Gary Barton | Understudy/Swing |
 | Enemy Leader | BJ DeSimone | Understudy/Swing |
 | General | Larry Swanson | Understudy/Swing |
 | Inventor | William Dolive | Understudy/Swing |
+| Rebel | Palmer Deane | Understudy/Swing |
+| Rebel, 94343 | Andrew R Amic Angelo | Understudy/Swing |
+| Reinforcement | Michael Loman | Understudy/Swing |
+| Sergeant | Andrew Johns | Understudy/Swing |
 | Unknown Soldier | James Storm | Understudy/Swing |
+| Unknown Soldier, 94343 | Tom Fuccello | Understudy/Swing |
 | Wife; Woman | Kathleen Dabney | Understudy/Swing |
 
 ## Cast Replacements
@@ -429,6 +517,7 @@ No guest appearances recorded.
 | --- | --- |
 | Conductor | Robert Rogers |
 | Incidental Music | David Shire |
+| Incidental music by | David Shire |
 | composer (incidental music) | David Shire |
 
 ## Direction and Choreography
@@ -443,8 +532,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Motley |
+| Costume Designer | Motley |
 | Lighting Design | Jules Fisher |
+| Lighting Designer | Jules Fisher |
 | Scenic Design | Motley |
+| Scenic Designer | Motley |
 | lighting designer | Jules Fisher |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -461,10 +553,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Linda Otto |
+| Company Manager | Seymour Herscher |
 | General Manager | Roy A Somlyo |
-| Press Representative | James D Proctor |
+| Press Representative | David Roggensack, James D Proctor, Lila King |
 | Production Stage Manager | Ben Janney |
-| Stage Manager | Robert L Borod |
+| Stage Manager | BJ DeSimone, Robert L Borod |
 | general manager | Roy A Somlyo |
 | press representative | James D Proctor |
 | production stage manager | Ben Janney |
@@ -474,7 +568,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Organ | Robert Rogers |
 | Percussion | Irwin Farberman |
+| Piccolo, Flute, and Clairnet | Bernard Berger |
 | Reeds | Bernard Berger |
 | Trumpet | William Kirby |
 
@@ -518,3 +614,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Unknown Soldier and His Wife](https://en.wikipedia.org/wiki/The_Unknown_Soldier_and_His_Wife) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/the-unknown-soldier-and-his-wife-vivian-beaumont-theatre-vault-0000011307): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-unknown-soldier-and-his-wife-2946): opening-night credits, orchestra and understudies.

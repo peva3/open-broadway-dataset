@@ -430,6 +430,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Chorus"
+      performer: "Hilda Withers"
+      person_id: "47038"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -454,12 +461,20 @@ people:
       role: "Conductor"
       name: "Max Hirschfeld"
       person_id: "77348"
+    - department: "music"
+      role: "Composer"
+      name: "Sir Arthur Sullivan"
+      person_id: "pbp-sirarthursullivan"
     - department: "writing"
       role: "librettist"
       name: "W S Gilbert"
       person_id: "108590"
     - department: "writing"
       role: "Libretto"
+      name: "W S Gilbert"
+      person_id: "108590"
+    - department: "writing"
+      role: "Libretto by"
       name: "W S Gilbert"
       person_id: "108590"
     - department: "direction"
@@ -476,6 +491,10 @@ people:
       person_id: "95554"
     - department: "design"
       role: "Scenic Design"
+      name: "Rollo Wayne"
+      person_id: "95554"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Rollo Wayne"
       person_id: "95554"
   producers:
@@ -584,6 +603,7 @@ No pre-Broadway engagement recorded.
 | Chorus | Helen Lehman |
 | Chorus | Andrew Burjoyne |
 | Chorus | Herbert Rothwell |
+| Chorus | Hilda Withers |
 | Chorus | Hilda Withes |
 | Chorus | Hugh Sorenson |
 | Chorus | Jack Edmunds |
@@ -645,6 +665,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choral Director | Harry Gilbert |
+| Composer | Sir Arthur Sullivan |
 | Conductor | Max Hirschfeld |
 | bookwriter/lyricist | William S Gilbert |
 | choral director | Harry Gilbert |
@@ -662,6 +683,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Rollo Wayne |
+| Scenic Designer | Rollo Wayne |
 | scenic designer | Rollo Wayne |
 
 ## Producing and Management
@@ -719,3 +741,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/ruddigore-10326): opening-night credits, orchestra and understudies.

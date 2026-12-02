@@ -146,10 +146,17 @@ people:
       role: "Scenic Design"
       name: "Lester Polakov"
       person_id: "66863"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lester Polakov"
+      person_id: "66863"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Playwrights' Company"
+      person_id: "103876"
   crew:
     - role: "stage manager"
       name: "David Clive"
@@ -317,12 +324,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Lester Polakov |
+| Scenic Designer | Lester Polakov |
 | scenic designer | Lester Polakov |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Playwrights' Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -384,3 +393,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-winner-2440): opening-night credits, orchestra and understudies.

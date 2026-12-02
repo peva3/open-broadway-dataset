@@ -450,7 +450,7 @@ awards:
     result: "won"
     recipient: "John Wood"
     recipient_type: "person"
-    person_id: "58856"
+    person_id: "82765"
     productions:
       - "Deathtrap"
     production_ids:

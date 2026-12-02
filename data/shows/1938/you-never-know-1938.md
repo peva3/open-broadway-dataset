@@ -423,6 +423,34 @@ people:
       role: "Additional Orchestrations"
       name: "Minati Salta"
       person_id: "pbp-minatisalta"
+    - department: "music"
+      role: "Composer"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "music"
+      role: "Lyricist"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Maurice DePackh"
+      person_id: "77127"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Minati Salta"
+      person_id: "pbp-minatisalta"
+    - department: "music"
+      role: "Musical Director"
+      name: "John McManus"
+      person_id: "58129"
     - department: "writing"
       role: "playwright"
       name: "Robert Katscher"
@@ -443,6 +471,10 @@ people:
       role: "Source Material (from the Viennese Operetta \"Bei Kerzenleicht\")"
       name: "Karl Farkas"
       person_id: "61889"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Rowland Leigh"
+      person_id: "96455"
     - department: "direction"
       role: "choreographer"
       name: "\"i\" Robert Alton"
@@ -483,6 +515,34 @@ people:
       role: "Costume Design"
       name: "Charles LeMaire"
       person_id: "16631"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jenkins"
+      person_id: "82315"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Wilma"
+      person_id: "pbp-wilma"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Veronica"
+      person_id: "pbp-veronica"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Brooks"
+      person_id: "82660"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Charles LeMaire"
+      person_id: "16631"
   producers:
     - role: "producer (in association with)"
       name: "John Shubert"
@@ -496,6 +556,9 @@ people:
     - role: "Associated Producer"
       name: "John Shubert"
       person_id: "58555"
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
   crew: []
   orchestra: []
   replacements: []
@@ -661,8 +724,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestrations | Don Walker, Maurice DePackh, Minati Salta |
-| Musical Director | John L McManus |
+| Additional orchestrations by | Don Walker, Maurice DePackh, Minati Salta |
+| Composer | Cole Porter |
+| Lyricist | Cole Porter |
+| Musical Director | John L McManus, John McManus |
 | Orchestrations | Hans Spialek |
+| Orchestrator | Hans Spialek |
 | composer (additional music) | Dana Suesse |
 | composer (additional) | Dana Suesse |
 | composer/lyricist | Cole Porter |
@@ -680,14 +747,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Brooks, Charles LeMaire, Jenkins, Veronica, Wilma |
+| Costume Designer | Brooks, Charles LeMaire, Jenkins, Veronica, Wilma |
 | Scenic Design | Albert R Johnson, Watson Barratt |
+| Scenic Designer | Albert R Johnson, Watson Barratt |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | Associated Producer | John Shubert |
-| Producer | Messrs Shubert |
+| Producer | Messrs Shubert, Messrs. Shubert (Lee and J. J.) |
 | producer | Messrs Shubert |
 | producer (in association with) | John Shubert |
 
@@ -743,3 +812,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [You Never Know (musical)](https://en.wikipedia.org/wiki/You_Never_Know_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/you-never-know-12377): opening-night credits, orchestra and understudies.

@@ -275,6 +275,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "The Eva Jessye Choir (Eva Jessye, Choral Conductor)"
+      person_id: "ibdbp-theevajessyechoirevajessyechoralconductor"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -303,12 +310,28 @@ people:
       role: "Conductor"
       name: "Alexander Smallens"
       person_id: "2701"
+    - department: "music"
+      role: "Composer"
+      name: "George Gershwin"
+      person_id: "38779"
+    - department: "music"
+      role: "Lyricist"
+      name: "DuBose Heyward"
+      person_id: "25854"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ira Gershwin"
+      person_id: "48353"
     - department: "writing"
       role: "librettist"
       name: "DuBose Heyward"
       person_id: "25854"
     - department: "writing"
       role: "Libretto"
+      name: "DuBose Heyward"
+      person_id: "25854"
+    - department: "writing"
+      role: "Libretto by"
       name: "DuBose Heyward"
       person_id: "25854"
     - department: "direction"
@@ -333,6 +356,14 @@ people:
       person_id: "46516"
     - department: "design"
       role: "Costume Design"
+      name: "Paul Du+Pont"
+      person_id: "87569"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Herbert Andrews"
+      person_id: "46516"
+    - department: "design"
+      role: "Costume Designer"
       name: "Paul Du+Pont"
       person_id: "87569"
   producers:
@@ -494,6 +525,7 @@ No pre-Broadway engagement recorded.
 | Crown | Warren Coleman |
 | Detective | Gibbs Penrose |
 | Ensemble | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Ensemble | The Eva Jessye Choir (Eva Jessye, Choral Conductor) |
 | Ensemble | The Eva Jessye Choir |
 | Frazier | J Rosamond Johnson |
 | Jake | Edward Matthews |
@@ -531,7 +563,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choral Director | Eva Jessye |
+| Composer | George Gershwin |
 | Conductor | Alexander Smallens |
+| Lyricist | DuBose Heyward, Ira Gershwin |
 | choral director | Eva Jessye |
 | composer | George Gershwin |
 | conductor | Alexander Smallens |
@@ -549,7 +583,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Paul Du+Pont |
+| Costume Designer | Paul Du+Pont |
 | Scenic Design | Herbert Andrews |
+| Scenic Designer | Herbert Andrews |
 | costume designer | Paul Du+Pont |
 | scenic designer | Herbert Andrews |
 
@@ -625,3 +661,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Porgy and Bess](https://en.wikipedia.org/wiki/Porgy_and_Bess) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/porgy-and-bess-1163): opening-night credits, orchestra and understudies.

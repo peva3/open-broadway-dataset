@@ -115,6 +115,223 @@ people:
       start: null
       end: null
       note: null
+    - character: "General Stanley's Ward"
+      performer: "Mary Louise Beatie"
+      person_id: "ibdbp-marylouisebeatie"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pirate"
+      performer: "Anthony Cerami"
+      person_id: "ibdbp-anthonycerami"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Stanley's Ward"
+      performer: "Catherine Currie"
+      person_id: "ibdbp-catherinecurrie"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Stanley's Ward"
+      performer: "Dolores DePuglia"
+      person_id: "ibdbp-doloresdepuglia"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Stanley's Ward"
+      performer: "Helen Dodge"
+      person_id: "45135"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pirate"
+      performer: "John Dorrin"
+      person_id: "57294"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pirate"
+      performer: "Herbert Estrow"
+      person_id: "ibdbp-herbertestrow"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pirate"
+      performer: "Radley Flynn"
+      person_id: "90903"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pirate"
+      performer: "Roger Franklin"
+      person_id: "95380"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Stanley's Ward"
+      performer: "Bonnie Grevatt"
+      person_id: "ibdbp-bonniegrevatt"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pirate"
+      performer: "Vincent Henry"
+      person_id: "107433"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Stanley's Ward"
+      performer: "Glynn Hill"
+      person_id: "41182"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pirate"
+      performer: "Don Kaplan"
+      person_id: "ibdbp-donkaplan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pirate"
+      performer: "Don LaMon"
+      person_id: "ibdbp-donlamon"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Stanley's Ward"
+      performer: "Grace Lang"
+      person_id: "ibdbp-gracelang"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Stanley's Ward"
+      performer: "Sheila Matthews"
+      person_id: "99646"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Stanley's Ward"
+      performer: "Eileen Moran"
+      person_id: "28781"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pirate"
+      performer: "Ray Morrissey"
+      person_id: "91589"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pirate"
+      performer: "Irl Mowry"
+      person_id: "ibdbp-irlmowry"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Stanley's Ward"
+      performer: "Han Newby"
+      person_id: "ibdbp-hannewby"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pirate"
+      performer: "Bill Nuss"
+      person_id: "11230"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Stanley's Ward"
+      performer: "Athena Pappas"
+      person_id: "7533"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pirate"
+      performer: "Stanley Propper"
+      person_id: "ibdbp-stanleypropper"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pirate"
+      performer: "Michael Rich"
+      person_id: "ibdbp-michaelrich"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Stanley's Ward"
+      performer: "Gloria Sacks"
+      person_id: "41131"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Stanley's Ward"
+      performer: "Jeanne Schlegel"
+      person_id: "54028"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Stanley's Ward"
+      performer: "Rita Schoen"
+      person_id: "ibdbp-ritaschoen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pirate"
+      performer: "Ken Smith"
+      person_id: "63233"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pirate"
+      performer: "Feodore Tedick"
+      person_id: "33656"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Stanley's Ward"
+      performer: "Helen Whitfield"
+      person_id: "ibdbp-helenwhitfield"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pirate"
+      performer: "Chase Willard"
+      person_id: "ibdbp-chasewillard"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -135,6 +352,10 @@ people:
       role: "Assistant Conductor"
       name: "Eugene Kusmiak"
       person_id: "32375"
+    - department: "music"
+      role: "Composer"
+      name: "Sir Arthur Sullivan"
+      person_id: "pbp-sirarthursullivan"
     - department: "writing"
       role: "librettist"
       name: "W S Gilbert"
@@ -143,6 +364,10 @@ people:
       role: "libretto"
       name: "William S Gilbert"
       person_id: "111432"
+    - department: "writing"
+      role: "Writer"
+      name: "W S Gilbert"
+      person_id: "108590"
     - department: "direction"
       role: "director (staging)"
       name: "SM Chartock"
@@ -153,6 +378,10 @@ people:
       person_id: "93665"
     - department: "direction"
       role: "Staging"
+      name: "SM Chartock"
+      person_id: "97708"
+    - department: "direction"
+      role: "Director"
       name: "SM Chartock"
       person_id: "97708"
     - department: "design"
@@ -171,11 +400,37 @@ people:
       role: "Costume Design"
       name: "Peggy Morrison"
       person_id: "88638"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Peggy Morrison"
+      person_id: "88638"
   producers:
     - role: "Producer"
       name: "SM Chartock"
       person_id: "97708"
-  crew: []
+  crew:
+    - role: "Company Manager"
+      name: "Leon Spachner"
+      person_id: "66276"
+    - role: "Stage Manager"
+      name: "Lewis Pierce"
+      person_id: "67051"
+    - role: "Stage Manager"
+      name: "Radley Flynn"
+      person_id: "90903"
+    - role: "Stage Manager"
+      name: "Athena Pappas"
+      person_id: "7533"
+    - role: "Press Representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
+    - role: "Press Representative"
+      name: "Irvin Dorfman"
+      person_id: "48704"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -218,7 +473,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -273,11 +527,42 @@ No pre-Broadway engagement recorded.
 | Edith | Lillian Murphy |
 | Edward | Robert Eckles |
 | Frederic | Robert Rounseville |
+| General Stanley's Ward | Eileen Moran |
+| General Stanley's Ward | Gloria Sacks |
+| General Stanley's Ward | Glynn Hill |
+| General Stanley's Ward | Helen Dodge |
+| General Stanley's Ward | Jeanne Schlegel |
+| General Stanley's Ward | Athena Pappas |
+| General Stanley's Ward | Sheila Matthews |
+| General Stanley's Ward | Bonnie Grevatt |
+| General Stanley's Ward | Catherine Currie |
+| General Stanley's Ward | Dolores DePuglia |
+| General Stanley's Ward | Grace Lang |
+| General Stanley's Ward | Han Newby |
+| General Stanley's Ward | Helen Whitfield |
+| General Stanley's Ward | Mary Louise Beatie |
+| General Stanley's Ward | Rita Schoen |
 | Isabel | Shirley Pringle |
 | Kate | Mary Roche |
 | Mabel | Dorothy MacNeill |
 | Major General Stanley | Martyn Green |
 | Major-General Stanley | Martyn Green |
+| Pirate | Vincent Henry |
+| Pirate | Bill Nuss |
+| Pirate | Feodore Tedick |
+| Pirate | John Dorrin |
+| Pirate | Ken Smith |
+| Pirate | Radley Flynn |
+| Pirate | Ray Morrissey |
+| Pirate | Roger Franklin |
+| Pirate | Anthony Cerami |
+| Pirate | Chase Willard |
+| Pirate | Don Kaplan |
+| Pirate | Don LaMon |
+| Pirate | Herbert Estrow |
+| Pirate | Irl Mowry |
+| Pirate | Michael Rich |
+| Pirate | Stanley Propper |
 | Richard | Joseph Macaulay |
 | Richard | Joseph Macauley |
 | Ruth | Ella Halman |
@@ -302,6 +587,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Eugene Kusmiak |
+| Composer | Sir Arthur Sullivan |
 | Musical Director | Lehman Engel |
 | assistant conductor | Eugene Kusmiak |
 | musical director | Lehman Engel |
@@ -310,7 +596,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Director | Robert A Gibson |
+| Director | Robert A Gibson, SM Chartock |
 | Staging | SM Chartock |
 | director (staging) | SM Chartock |
 
@@ -319,7 +605,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Peggy Morrison |
+| Costume Designer | Peggy Morrison |
 | Scenic Design | Ralph Alswang |
+| Scenic Designer | Ralph Alswang |
 | costume designer | Peggy Morrison |
 | scenic designer | Ralph Alswang |
 
@@ -331,7 +619,11 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | Leon Spachner |
+| Press Representative | Irvin Dorfman, Nat Dorfman |
+| Stage Manager | Athena Pappas, Lewis Pierce, Radley Flynn |
 
 ## Orchestra
 
@@ -374,7 +666,6 @@ Left alone, Frederic, who is to lead the police, reflects on his opportunity to 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
@@ -387,3 +678,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Pirates of Penzance](https://en.wikipedia.org/wiki/The_Pirates_of_Penzance) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-pirates-of-penzance-mark-hellinger-theatre-vault-0000005823): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-pirates-of-penzance-2349): opening-night credits, orchestra and understudies.

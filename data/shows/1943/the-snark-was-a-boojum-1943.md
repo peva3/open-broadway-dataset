@@ -180,6 +180,10 @@ people:
       role: "Staging"
       name: "Alexander Kirkland"
       person_id: "2649"
+    - department: "direction"
+      role: "Director"
+      name: "Alexander Kirkland"
+      person_id: "2649"
     - department: "design"
       role: "scenic designer"
       name: "Frederick Fox"
@@ -194,6 +198,14 @@ people:
       person_id: "36919"
     - department: "design"
       role: "Costume Design"
+      name: "Michael Paul"
+      person_id: "79054"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Costume Designer"
       name: "Michael Paul"
       person_id: "79054"
   producers:
@@ -336,6 +348,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alexander Kirkland |
 | Staging | Alexander Kirkland |
 | director (staging) | Alexander Kirkland |
 
@@ -344,7 +357,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Michael Paul |
+| Costume Designer | Michael Paul |
 | Scenic Design | Frederick Fox |
+| Scenic Designer | Frederick Fox |
 | costume designer | Michael Paul |
 | scenic designer | Frederick Fox |
 
@@ -402,3 +417,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-snark-was-a-boojum-1326): opening-night credits, orchestra and understudies.

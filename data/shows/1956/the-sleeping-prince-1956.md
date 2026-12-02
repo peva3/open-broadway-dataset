@@ -161,6 +161,14 @@ people:
       role: "Costume Design"
       name: "Alvin Colt"
       person_id: "4089"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Norris Houghton"
+      person_id: "85540"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Alvin Colt"
+      person_id: "4089"
   producers:
     - role: "producer"
       name: "The Producers Theatre"
@@ -199,6 +207,12 @@ people:
     - role: "Press Representative"
       name: "Lila Glaser King"
       person_id: "pbp-lilaglaserking"
+    - role: "Production Stage Manager"
+      name: "James Gelb"
+      person_id: "51555"
+    - role: "Press Representative"
+      name: "Lila Glaser"
+      person_id: "67196"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -355,7 +369,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Alvin Colt |
+| Costume Designer | Alvin Colt |
 | Scenic Design | Norris Houghton |
+| Scenic Designer | Norris Houghton |
 | costume designer | Alvin Colt |
 | scenic designer | Norris Houghton |
 
@@ -371,8 +387,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Company Manager | Morton Gottlieb |
-| Press Representative | Lila Glaser King, Martin Shwartz, Richard Maney |
-| Production Stage Manager | James S Gelb |
+| Press Representative | Lila Glaser, Lila Glaser King, Martin Shwartz, Richard Maney |
+| Production Stage Manager | James Gelb, James S Gelb |
 | Stage Manager | Michael Chase |
 | press representative | Martin Shwartz |
 | production stage manager | James Gelb |
@@ -432,4 +448,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Sleeping Prince (play)](https://en.wikipedia.org/wiki/The_Sleeping_Prince_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-sleeping-prince-2578): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

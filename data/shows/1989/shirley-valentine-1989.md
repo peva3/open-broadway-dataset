@@ -96,6 +96,10 @@ people:
       role: "Lighting Design"
       name: "Nick Chelton"
       person_id: "84652"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Nick Chelton"
+      person_id: "84652"
   producers:
     - role: "producer"
       name: "Bob Swash"
@@ -106,6 +110,9 @@ people:
     - role: "Producer"
       name: "Bob Swash"
       person_id: "12164"
+    - role: "Producer"
+      name: "The Really Useful Theatre Company Ltd."
+      person_id: "ibdbp-thereallyusefultheatrecompanyltd"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -137,6 +144,15 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "General Manager"
+      name: "Gatchell & Neufeld, Ltd."
+      person_id: "ibdbp-gatchellneufeldltd"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Press Associate"
+      name: "Dennis Crowley"
+      person_id: "23021"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -583,6 +599,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Nick Chelton |
+| Lighting Designer | Nick Chelton |
 | lighting designer | Nick Chelton |
 | production designer | Bruno Santini |
 
@@ -590,16 +607,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Bob Swash, LW Entertainment |
+| Producer | Bob Swash, LW Entertainment, The Really Useful Theatre Company Ltd. |
 | producer | Bob Swash |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
+| General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
 | General Press Representative | Philip+Rinaldi+Publicity |
+| Press Associate | Dennis Crowley |
 | Production Stage Manager | Jeff Lee |
 | Stage Manager | Michael McEowen |
 | advertising | Inc. Serino Coyne |
@@ -673,6 +691,7 @@ Wondering what has happened to her youth and feeling stagnant and in a rut, Shir
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Shirley Valentine](https://en.wikipedia.org/wiki/Shirley_Valentine) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/shirley-valentine-4530): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

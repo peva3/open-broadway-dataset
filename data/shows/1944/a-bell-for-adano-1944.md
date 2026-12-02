@@ -312,6 +312,18 @@ people:
       role: "Lighting Design"
       name: "William Richardson"
       person_id: "111392"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "William Richardson"
+      person_id: "111392"
   producers:
     - role: "producer"
       name: "Leland Hayward"
@@ -516,8 +528,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Motley |
+| Costume Designer | Motley |
 | Lighting Design | William Richardson |
+| Lighting Designer | William Richardson |
 | Scenic Design | Motley |
+| Scenic Designer | Motley |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | William Richardson |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -590,3 +605,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Bell for Adano](https://en.wikipedia.org/wiki/A_Bell_for_Adano) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-bell-for-adano-1603): opening-night credits, orchestra and understudies.

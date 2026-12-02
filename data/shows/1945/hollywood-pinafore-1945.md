@@ -413,6 +413,18 @@ people:
       role: "Additional Orchestrations"
       name: "Stephen Jones"
       person_id: "101302"
+    - department: "music"
+      role: "Composer"
+      name: "Sir Arthur Sullivan"
+      person_id: "pbp-sirarthursullivan"
+    - department: "music"
+      role: "Ballet orchestrated by"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Stephen Jones"
+      person_id: "101302"
     - department: "direction"
       role: "choreographer"
       name: "Anthony Tudor"
@@ -433,6 +445,10 @@ people:
       role: "Choreographer"
       name: "Anthony Tudor"
       person_id: "6273"
+    - department: "direction"
+      role: "Director"
+      name: "George S Kaufman"
+      person_id: "39348"
     - department: "design"
       role: "lighting designer"
       name: "Jo Mielziner"
@@ -457,6 +473,22 @@ people:
       role: "Costume Design"
       name: "Mary Percy Schenck"
       person_id: "76173"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Kathryn Kuhn"
+      person_id: "62645"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Mary Percy Schenck"
+      person_id: "76173"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer"
       name: "Max Gordon"
@@ -467,7 +499,19 @@ people:
     - role: "Producer"
       name: "Max Gordon"
       person_id: "77337"
-  crew: []
+  crew:
+    - role: "General Manager"
+      name: "Ben A Boyar"
+      person_id: "9125"
+    - role: "General Stage Manager"
+      name: "Yola Miller"
+      person_id: "ibdbp-yolamiller"
+    - role: "Stage Manager"
+      name: "Mortimer O'Brien"
+      person_id: "81918"
+    - role: "Press Representative"
+      name: "John Peter Toohey"
+      person_id: "58333"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -510,7 +554,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -632,7 +675,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestrations | Stephen Jones |
+| Additional orchestrations by | Stephen Jones |
+| Ballet orchestrated by | Hans Spialek |
 | Choral Assistant | Silas Engum |
+| Composer | Sir Arthur Sullivan |
 | Conductor | George Hirst |
 | composer | Arthur Sullivan |
 | conductor | George Hirst |
@@ -644,6 +690,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Anthony Tudor, Douglas Coudy |
+| Director | George S Kaufman |
 | Staging | George S Kaufman |
 | choreographer | Anthony Tudor |
 | director (staging) | George S Kaufman |
@@ -653,8 +700,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Kathryn Kuhn, Mary Percy Schenck |
+| Costume Designer | Kathryn Kuhn, Mary Percy Schenck |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | Mary Percy Schenck |
 | lighting designer | Jo Mielziner |
 
@@ -668,7 +718,12 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| General Manager | Ben A Boyar |
+| General Stage Manager | Yola Miller |
+| Press Representative | John Peter Toohey |
+| Stage Manager | Mortimer O'Brien |
 
 ## Orchestra
 
@@ -707,7 +762,6 @@ Starlet Brenda Blossom, pining for a lowly writer, Ralph, is promised in marriag
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
@@ -719,3 +773,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hollywood Pinafore](https://en.wikipedia.org/wiki/Hollywood_Pinafore) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/hollywood-pinafore-1705): opening-night credits, orchestra and understudies.

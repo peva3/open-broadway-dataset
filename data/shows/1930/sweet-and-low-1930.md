@@ -366,6 +366,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lady"
+      performer: "Lucille Osborn"
+      person_id: "ibdbp-lucilleosborn"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -394,6 +401,10 @@ people:
       role: "Sketches"
       name: "David Freedman"
       person_id: "21742"
+    - department: "writing"
+      role: "Sketches by"
+      name: "David Freedman"
+      person_id: "21742"
     - department: "direction"
       role: "director (staging)"
       name: "Alexander Leftwich"
@@ -410,6 +421,10 @@ people:
       role: "Choreographer"
       name: "Danny Dare"
       person_id: "21156"
+    - department: "direction"
+      role: "Director"
+      name: "Alexander Leftwich"
+      person_id: "2653"
     - department: "design"
       role: "costume designer"
       name: "James Reynolds"
@@ -426,6 +441,14 @@ people:
       role: "Costume Design"
       name: "James Reynolds"
       person_id: "52087"
+    - department: "design"
+      role: "Costume Designer"
+      name: "James Reynolds"
+      person_id: "52087"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "Producer"
       name: "Billy Rose"
@@ -455,6 +478,9 @@ people:
     - role: "Press Representative"
       name: "John Harkins"
       person_id: "57659"
+    - role: "Stage Manager"
+      name: "Edwin Saulpaugh"
+      person_id: "28575"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -590,6 +616,7 @@ No pre-Broadway engagement recorded.
 | Lady | Rita Jason |
 | Lady | Ruth Dana |
 | Lady | Ruth Sato |
+| Lady | Lucille Osborn |
 | Performer | Borrah Minevitch |
 | Performer | Cy Landry |
 | Performer | Fanny Brice |
@@ -632,6 +659,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Danny Dare |
+| Director | Alexander Leftwich |
 | Staging | Alexander Leftwich |
 | choreographer | Danny Dare |
 | director (staging) | Alexander Leftwich |
@@ -641,7 +669,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | James Reynolds |
+| Costume Designer | James Reynolds |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | James Reynolds |
 | scenic designer | Jo Mielziner |
 
@@ -658,7 +688,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | Charles Williams |
 | General Manager | Al Spink Jr. |
 | Press Representative | John Harkins |
-| Stage Manager | Edward Saulspaugh |
+| Stage Manager | Edward Saulspaugh, Edwin Saulpaugh |
 | assistant stage manager | Charles Williams |
 | general manager | Al Spink Jr. |
 | press representative | John Harkins |
@@ -709,3 +739,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sweet and Low](https://en.wikipedia.org/wiki/Sweet_and_Low) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/sweet-and-low-11265): opening-night credits, orchestra and understudies.

@@ -557,6 +557,14 @@ people:
       role: "Musical Director"
       name: "Dell Lampe"
       person_id: "22848"
+    - department: "music"
+      role: "Composer"
+      name: "Max Rich"
+      person_id: "77389"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jack Scholl"
+      person_id: "50637"
     - department: "writing"
       role: "bookwriter"
       name: "Jack Scholl"
@@ -568,7 +576,7 @@ people:
     - department: "writing"
       role: "Sketches"
       name: "Newman Levy"
-      person_id: "pbp-newmanlevy"
+      person_id: "ibdbp-newmanlevy"
     - department: "writing"
       role: "Sketches"
       name: "Jack Scholl"
@@ -577,6 +585,22 @@ people:
       role: "Sketches"
       name: "George Rosener"
       person_id: "39329"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Newman Levy"
+      person_id: "ibdbp-newmanlevy"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Jack Scholl"
+      person_id: "50637"
+    - department: "writing"
+      role: "Sketches by"
+      name: "George Rosener"
+      person_id: "39329"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Tom Howard"
+      person_id: "105447"
     - department: "direction"
       role: "Dialogue Staging"
       name: "George Rosener"
@@ -613,6 +637,14 @@ people:
       role: "Costume Design"
       name: "Raoul Pène+Du+Bois"
       person_id: "91409"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Clark Robinson"
+      person_id: "18727"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Robert Stevenson"
+      person_id: "94848"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -620,6 +652,9 @@ people:
     - role: "Producer"
       name: "White House Productions, Inc."
       person_id: "pbp-whitehouseproductionsinc"
+    - role: "Producer"
+      name: "White Horse Productions, Inc."
+      person_id: "ibdbp-whitehorseproductionsinc"
   crew: []
   orchestra: []
   replacements: []
@@ -798,6 +833,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Max Rich |
+| Lyricist | Jack Scholl |
 | Musical Director | Dell Lampe |
 | composer | Billy Taylor |
 | musical director | Dell Lampe |
@@ -816,7 +853,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Raoul Pène+Du+Bois, Robert Stevenson |
+| Costume Designer | Robert Stevenson |
 | Scenic Design | Clark Robinson |
+| Scenic Designer | Clark Robinson |
 | costume designer | Robert Stevenson |
 | scenic designer | Clark Robinson |
 
@@ -824,7 +863,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | White House Productions, Inc. |
+| Producer | White Horse Productions, Inc., White House Productions, Inc. |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -878,3 +917,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/keep-moving-11890): opening-night credits, orchestra and understudies.

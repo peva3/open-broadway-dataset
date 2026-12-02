@@ -288,6 +288,10 @@ people:
       role: "Staging"
       name: "Charles Hopkins"
       person_id: "82668"
+    - department: "direction"
+      role: "Director"
+      name: "Charles Hopkins"
+      person_id: "82668"
     - department: "design"
       role: "costume designer"
       name: "Ben Edwards"
@@ -302,6 +306,18 @@ people:
       person_id: "9169"
     - department: "design"
       role: "Lighting Design"
+      name: "Feder"
+      person_id: "pbp-feder"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Feder"
       person_id: "pbp-feder"
   producers:
@@ -462,6 +478,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Charles Hopkins |
 | Staging | Charles Hopkins |
 | director (staging) | Charles Hopkins |
 
@@ -470,8 +487,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ben Edwards |
+| Costume Designer | Ben Edwards |
 | Lighting Design | Feder |
+| Lighting Designer | Feder |
 | Scenic Design | Ben Edwards |
+| Scenic Designer | Ben Edwards |
 | costume designer | Ben Edwards |
 
 ## Producing and Management
@@ -533,3 +553,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Coriolanus](https://en.wikipedia.org/wiki/Coriolanus) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/coriolanus-12365): opening-night credits, orchestra and understudies.

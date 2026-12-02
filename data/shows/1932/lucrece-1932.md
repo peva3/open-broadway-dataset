@@ -149,12 +149,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Third Servant"
+      performer: "Charles Thorne"
+      person_id: "ibdbp-charlesthorne"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer"
+      name: "Deems Taylor"
+      person_id: "22783"
+    - department: "music"
+      role: "Composer"
       name: "Deems Taylor"
       person_id: "22783"
     - department: "writing"
@@ -169,6 +180,10 @@ people:
       role: "Staging"
       name: "Guthrie McClintic"
       person_id: "42299"
+    - department: "direction"
+      role: "Director"
+      name: "Guthrie McClintic"
+      person_id: "42299"
     - department: "design"
       role: "scenic designer"
       name: "Robert Edmond Jones"
@@ -179,6 +194,14 @@ people:
       person_id: "94044"
     - department: "design"
       role: "Costume Design"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
+    - department: "design"
+      role: "Costume Designer"
       name: "Robert Edmond Jones"
       person_id: "94044"
   producers:
@@ -315,6 +338,7 @@ No pre-Broadway engagement recorded.
 | Sidonia | Harriet Ingersoll |
 | Tarquin | Brian Aherne |
 | Third Servant | Charles R Thorne |
+| Third Servant | Charles Thorne |
 | Valerius | George Macready |
 | Valerius; Second Solider | George Macready |
 
@@ -336,12 +360,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Deems Taylor |
 | composer | Deems Taylor |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Guthrie McClintic |
 | Staging | Guthrie McClintic |
 | director (staging) | Guthrie McClintic |
 
@@ -350,7 +376,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Robert Edmond Jones |
+| Costume Designer | Robert Edmond Jones |
 | Scenic Design | Robert Edmond Jones |
+| Scenic Designer | Robert Edmond Jones |
 | scenic designer | Robert Edmond Jones |
 
 ## Producing and Management
@@ -416,3 +444,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Lucrece (play)](https://en.wikipedia.org/wiki/Lucrece_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/lucrece-11544): opening-night credits, orchestra and understudies.

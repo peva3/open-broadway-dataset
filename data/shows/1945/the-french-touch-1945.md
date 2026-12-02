@@ -192,6 +192,14 @@ people:
       role: "Lighting Design"
       name: "George Jenkins"
       person_id: "38939"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "George Jenkins"
+      person_id: "38939"
   producers:
     - role: "producer"
       name: "Herbert H Harris"
@@ -363,7 +371,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | George Jenkins |
+| Lighting Designer | George Jenkins |
 | Scenic Design | George Jenkins |
+| Scenic Designer | George Jenkins |
 | lighting designer | George Jenkins |
 
 ## Producing and Management
@@ -428,3 +438,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-french-touch-1749): opening-night credits, orchestra and understudies.

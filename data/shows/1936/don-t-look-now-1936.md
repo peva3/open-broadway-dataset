@@ -134,12 +134,20 @@ people:
       role: "Staging"
       name: "Gustav Blum"
       person_id: "42246"
+    - department: "direction"
+      role: "Director"
+      name: "Gustav Blum"
+      person_id: "42246"
     - department: "design"
       role: "scenic designer"
       name: "Lou Bromley"
       person_id: "68870"
     - department: "design"
       role: "Scenic Design"
+      name: "Lou Bromley"
+      person_id: "68870"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Lou Bromley"
       person_id: "68870"
   producers:
@@ -267,6 +275,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gustav Blum |
 | Staging | Gustav Blum |
 | director (staging) | Gustav Blum |
 
@@ -275,6 +284,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Lou Bromley |
+| Scenic Designer | Lou Bromley |
 | scenic designer | Lou Bromley |
 
 ## Producing and Management
@@ -328,3 +338,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/dont-look-now-12159): opening-night credits, orchestra and understudies.

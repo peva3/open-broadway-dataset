@@ -379,6 +379,10 @@ people:
       role: "Staging"
       name: "Lester Lonergan"
       person_id: "66844"
+    - department: "direction"
+      role: "Director"
+      name: "Lester Lonergan"
+      person_id: "66844"
   producers:
     - role: "producer"
       name: "Harry Lang"
@@ -554,6 +558,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Lester Lonergan |
 | Staging | Lester Lonergan |
 | director (staging) | Lester Lonergan |
 
@@ -614,3 +619,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Tin Pan Alley](https://en.wikipedia.org/wiki/Tin_Pan_Alley) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/tin-pan-alley-10765): opening-night credits, orchestra and understudies.

@@ -183,6 +183,10 @@ people:
       role: "Staging"
       name: "Herman Shumlin"
       person_id: "46845"
+    - department: "direction"
+      role: "Director"
+      name: "Herman Shumlin"
+      person_id: "46845"
     - department: "design"
       role: "costume designer"
       name: "Aline Bernstein"
@@ -197,6 +201,14 @@ people:
       person_id: "47356"
     - department: "design"
       role: "Costume Design"
+      name: "Aline Bernstein"
+      person_id: "3554"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Designer"
       name: "Aline Bernstein"
       person_id: "3554"
   producers:
@@ -234,6 +246,9 @@ people:
     - role: "Press Representative"
       name: "Richard Maney"
       person_id: "92951"
+    - role: "Production Stage Manager"
+      name: "BD Kranz"
+      person_id: "7987"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -367,6 +382,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Herman Shumlin |
 | Staging | Herman Shumlin |
 | director (staging) | Herman Shumlin |
 
@@ -375,7 +391,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Aline Bernstein |
+| Costume Designer | Aline Bernstein |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 | costume designer | Aline Bernstein |
 | scenic designer | Howard Bay |
 
@@ -392,7 +410,7 @@ No music credits recorded.
 | Assistant Stage Manager | Lucia Victor, Marshall Reid |
 | General Manager | Kermit Bloomgarden |
 | Press Representative | Richard Maney, Samuel J Friedman |
-| Production Stage Manager | Ben Kranz |
+| Production Stage Manager | BD Kranz, Ben Kranz |
 | assistant stage manager | Lucia Victor |
 | general manager | Kermit Bloomgarden |
 | press representative | Richard Maney |
@@ -441,3 +459,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Searching Wind](https://en.wikipedia.org/wiki/The_Searching_Wind) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-searching-wind-fulton-theatre-vault-0000004539): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-searching-wind-1412): opening-night credits, orchestra and understudies.

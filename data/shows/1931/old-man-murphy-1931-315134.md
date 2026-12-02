@@ -128,6 +128,14 @@ people:
       role: "Staging"
       name: "Lawrence Bolton"
       person_id: "65253"
+    - department: "direction"
+      role: "Director"
+      name: "Harry Wagstaff Gribble"
+      person_id: "44489"
+    - department: "direction"
+      role: "Director"
+      name: "Lawrence Bolton"
+      person_id: "65253"
   producers:
     - role: "producer"
       name: "Robert V Newman"
@@ -254,6 +262,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harry Wagstaff Gribble, Lawrence Bolton |
 | Staging | Harry Wagstaff Gribble, Lawrence Bolton |
 | director (staging) | Harry Wagstaff Gribble |
 
@@ -313,3 +322,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/old-man-murphy-384709): opening-night credits, orchestra and understudies.

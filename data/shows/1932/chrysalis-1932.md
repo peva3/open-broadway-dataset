@@ -275,6 +275,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Louis"
+      performer: "E. Kazan"
+      person_id: "ibdbp-ekazan"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -291,12 +298,20 @@ people:
       role: "Staging"
       name: "Theresa Helburn"
       person_id: "104241"
+    - department: "direction"
+      role: "Director"
+      name: "Theresa Helburn"
+      person_id: "104241"
     - department: "design"
       role: "scenic designer"
       name: "Cleon Throckmorton"
       person_id: "19001"
     - department: "design"
       role: "Scenic Design"
+      name: "Cleon Throckmorton"
+      person_id: "19001"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Cleon Throckmorton"
       person_id: "19001"
   producers:
@@ -418,6 +433,7 @@ No pre-Broadway engagement recorded.
 | Lil | Jean MacIntyre |
 | Lottie | Florence Heller |
 | Louis | Elia Kazan |
+| Louis | E. Kazan |
 | Lyda Cose | Margaret Sullavan |
 | Mabel | Phyllis Loughton |
 | Mary | Beta Rothafel |
@@ -459,6 +475,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Theresa Helburn |
 | Staging | Theresa Helburn |
 
 ## Design
@@ -466,6 +483,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Cleon Throckmorton |
+| Scenic Designer | Cleon Throckmorton |
 | scenic designer | Cleon Throckmorton |
 
 ## Producing and Management
@@ -522,3 +540,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/chrysalis-11674): opening-night credits, orchestra and understudies.

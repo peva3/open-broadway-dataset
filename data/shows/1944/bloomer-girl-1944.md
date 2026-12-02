@@ -604,6 +604,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dancer"
+      performer: "Paul Olson"
+      person_id: "87885"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -636,6 +643,18 @@ people:
       role: "Orchestrator"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "music"
+      role: "Composer"
+      name: "Harold Arlen"
+      person_id: "43203"
+    - department: "music"
+      role: "Lyricist"
+      name: "EY Harburg"
+      person_id: "26327"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Russell Bennett"
+      person_id: "96925"
     - department: "writing"
       role: "bookwriter"
       name: "Fred Saidy"
@@ -644,6 +663,14 @@ people:
       role: "source material (based on play)"
       name: "Lilith James"
       person_id: "67252"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Sig Herzig"
+      person_id: "ibdbp-sigherzig"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Fred Saidy"
+      person_id: "36625"
     - department: "direction"
       role: "choreographer"
       name: "Agnes De Mille"
@@ -668,6 +695,10 @@ people:
       role: "Choreographer"
       name: "Agnes de+Mille"
       person_id: "1397"
+    - department: "direction"
+      role: "Director"
+      name: "EY Harburg"
+      person_id: "26327"
     - department: "design"
       role: "assistant costume designer"
       name: "John Birchenall"
@@ -694,6 +725,22 @@ people:
       person_id: "79944"
     - department: "design"
       role: "Assistant Costume Designer"
+      name: "John Birchenall"
+      person_id: "56910"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Miles White"
+      person_id: "79944"
+    - department: "design"
+      role: "Assistant Costume Design"
       name: "John Birchenall"
       person_id: "56910"
   producers:
@@ -889,6 +936,7 @@ No pre-Broadway engagement recorded.
 | Dancer | Lucas Hoving |
 | Dancer | Arthur Grahl |
 | Dancer | Paul Olsen |
+| Dancer | Paul Olson |
 | Dancer | Phyllis Gehrig |
 | Delia | Nancy Douglass |
 | Dolly | Margaret Douglass |
@@ -969,8 +1017,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Harold Arlen |
+| Lyricist | EY Harburg |
 | Musical Director | Frank Cork, Leon Leonardi |
-| Orchestrator | Robert Russell Bennett |
+| Orchestrator | Robert Russell Bennett, Russell Bennett |
 | composer | Harold Arlen |
 | lyricist | EY Harburg |
 | musical director | Leon Leonardi |
@@ -981,6 +1031,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Agnes de+Mille |
+| Director | EY Harburg |
 | Staging | EY Harburg |
 | choreographer | Agnes De Mille |
 | director | E Y Harburg |
@@ -991,10 +1042,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | John Birchenall |
 | Assistant Costume Designer | John Birchenall |
 | Costume Design | Miles White |
+| Costume Designer | Miles White |
 | Lighting Design | Lemuel Ayers |
+| Lighting Designer | Lemuel Ayers |
 | Scenic Design | Lemuel Ayers |
+| Scenic Designer | Lemuel Ayers |
 | assistant costume designer | John Birchenall |
 | costume designer | Miles White |
 | scenic designer | Lemuel Ayers |
@@ -1075,3 +1130,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Bloomer Girl](https://en.wikipedia.org/wiki/Bloomer_Girl) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/bloomer-girl-1583): opening-night credits, orchestra and understudies.

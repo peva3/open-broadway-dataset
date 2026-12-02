@@ -233,10 +233,38 @@ people:
       role: "Vocal Arrangements"
       name: "Jacques Belasco"
       person_id: "51003"
+    - department: "music"
+      role: "Composer"
+      name: "Jacques Belasco"
+      person_id: "51003"
+    - department: "music"
+      role: "Lyricist"
+      name: "Kay Twomey"
+      person_id: "62897"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Jacques Belasco"
+      person_id: "51003"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Jacques Belasco"
+      person_id: "51003"
     - department: "writing"
       role: "source material (based on book)"
       name: "Fred Thompson"
       person_id: "36666"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Paul Stamford"
+      person_id: "pbp-paulstamford"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Harold Sherman"
+      person_id: "43427"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Hi Cooper"
+      person_id: "pbp-hicooper"
     - department: "direction"
       role: "Director"
       name: "Henry Adrian"
@@ -265,6 +293,18 @@ people:
       role: "Costume Design"
       name: "Lou Eisele"
       person_id: "68881"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lou Eisele"
+      person_id: "68881"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Albert R Johnson"
+      person_id: "2202"
   producers:
     - role: "Producer"
       name: "Henry Adrian"
@@ -407,8 +447,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Jacques Belasco |
+| Lyricist | Kay Twomey |
 | Music Orchestrations | Jacques Belasco |
+| Orchestrator | Jacques Belasco |
 | Vocal Arrangements | Jacques Belasco |
+| Vocal arrangements by | Jacques Belasco |
 | composer | Jacques Belasco |
 | composer (additional music) | Rick Rogers |
 | lyricist | Kay Twomey |
@@ -426,8 +470,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lou Eisele |
+| Costume Designer | Lou Eisele |
 | Lighting Design | Albert R Johnson |
+| Lighting Designer | Albert R Johnson |
 | Scenic Design | Albert R Johnson |
+| Scenic Designer | Albert R Johnson |
 | lighting designer | Albert R Johnson |
 
 ## Producing and Management
@@ -489,3 +536,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Girl from Nantucket](https://en.wikipedia.org/wiki/The_Girl_from_Nantucket) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-girl-from-nantucket-1737): opening-night credits, orchestra and understudies.

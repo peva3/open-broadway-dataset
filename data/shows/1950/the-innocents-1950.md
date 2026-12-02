@@ -58,6 +58,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Broadway debut Ghost"
+      performer: "Andrew Duggan"
+      person_id: "4690"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Broadway debut Ghost"
+      performer: "Ella Playwin"
+      person_id: "ibdbp-ellaplaywin"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -68,6 +82,10 @@ people:
       person_id: "2530"
     - department: "music"
       role: "Incidental Music"
+      name: "Alex North"
+      person_id: "2530"
+    - department: "music"
+      role: "Incidental music by"
       name: "Alex North"
       person_id: "2530"
     - department: "writing"
@@ -106,6 +124,18 @@ people:
       role: "Costume Design"
       name: "Motley"
       person_id: "pbp-motley"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer"
       name: "Peter Cookson"
@@ -290,6 +320,8 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Broadway debut Ghost | Andrew Duggan |
+| Broadway debut Ghost | Ella Playwin |
 | Flora | Iris Mann |
 | Miles | David Cole |
 | Miss Giddens | Beatrice Straight |
@@ -314,6 +346,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Alex North |
+| Incidental music by | Alex North |
 | composer (incidental music) | Alex North |
 
 ## Direction and Choreography
@@ -328,8 +361,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Motley |
+| Costume Designer | Motley |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Jo Mielziner |
 
@@ -415,5 +451,6 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-innocents-1863): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

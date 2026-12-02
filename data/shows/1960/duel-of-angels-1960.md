@@ -274,6 +274,14 @@ people:
       role: "Lighting Design"
       name: "Paul Morrison"
       person_id: "87854"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Roger Furse"
+      person_id: "95381"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Morrison"
+      person_id: "87854"
   producers:
     - role: "producer"
       name: "Roger L Stevens"
@@ -313,6 +321,12 @@ people:
       name: "Oscar E Olesen"
       person_id: "86216"
     - role: "Press"
+      name: "William Fields"
+      person_id: "110608"
+    - role: "Company Manager"
+      name: "Oscar Olesen"
+      person_id: "86252"
+    - role: "Press Representative"
       name: "William Fields"
       person_id: "110608"
   orchestra: []
@@ -484,7 +498,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Paul Morrison |
+| Lighting Designer | Paul Morrison |
 | Scenic Design | Roger K Furse |
+| Scenic Designer | Roger Furse |
 | lighting designer | Paul Morrison |
 | scenic designer | Roger Furse |
 
@@ -500,8 +516,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Casting | Terry Fay |
-| Company Manager | Oscar E Olesen |
+| Company Manager | Oscar E Olesen, Oscar Olesen |
 | Press | William Fields |
+| Press Representative | William Fields |
 | Production Stage Manager | John Maxtone Graham |
 | Stage Manager | Jonathan Anderson |
 | casting | Terry Fay |
@@ -558,4 +575,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Duel of Angels](https://en.wikipedia.org/wiki/Duel_of_Angels) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/duel-of-angels-2200): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

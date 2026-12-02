@@ -305,6 +305,14 @@ people:
       role: "Incidental Music"
       name: "Roger Adams"
       person_id: "95337"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Roger Adams"
+      person_id: "95337"
+    - department: "music"
+      role: "Conductor"
+      name: "William Brooks"
+      person_id: "110304"
     - department: "writing"
       role: "playwright"
       name: "William Shakespeare"
@@ -321,6 +329,10 @@ people:
       role: "Staging"
       name: "George Schaefer"
       person_id: "39374"
+    - department: "direction"
+      role: "Director"
+      name: "George Schaefer"
+      person_id: "39374"
     - department: "design"
       role: "scenic designer"
       name: "Frederick Stover"
@@ -335,6 +347,14 @@ people:
       person_id: "37059"
     - department: "design"
       role: "Costume Design"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Frederick Stover"
+      person_id: "37059"
+    - department: "design"
+      role: "Costume Designer"
       name: "Irene Sharaff"
       person_id: "48549"
   producers:
@@ -563,7 +583,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Conductor | William Brooks |
 | Incidental Music | Roger Adams |
+| Incidental music by | Roger Adams |
 | composer (incidental music) | Roger Adams |
 | conductor | William Brooks |
 
@@ -571,6 +593,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Schaefer |
 | Staging | George Schaefer |
 | director (staging) | George Schaefer |
 
@@ -579,7 +602,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Irene Sharaff |
+| Costume Designer | Irene Sharaff |
 | Scenic Design | Frederick Stover |
+| Scenic Designer | Frederick Stover |
 | costume designer | Irene Sharaff |
 | scenic designer | Frederick Stover |
 
@@ -676,3 +701,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hamlet](https://en.wikipedia.org/wiki/Hamlet) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/hamlet-columbus-circle-vault-0000007696): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/hamlet-1751): opening-night credits, orchestra and understudies.

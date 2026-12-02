@@ -192,6 +192,14 @@ people:
       role: "composer"
       name: "Benjamin Britten"
       person_id: "9378"
+    - department: "music"
+      role: "Composer"
+      name: "Benjamin Britten"
+      person_id: "9378"
+    - department: "music"
+      role: "Musical Director"
+      name: "Paul Breisach"
+      person_id: "87475"
     - department: "writing"
       role: "librettist"
       name: "Ronald Duncan"
@@ -200,12 +208,20 @@ people:
       role: "Libretto"
       name: "Ronald Duncan"
       person_id: "95748"
+    - department: "writing"
+      role: "Libretto by"
+      name: "Ronald Duncan"
+      person_id: "95748"
     - department: "direction"
       role: "director (staging)"
       name: "Agnes De Mille"
       person_id: "1295"
     - department: "direction"
       role: "Staging"
+      name: "Agnes de+Mille"
+      person_id: "1397"
+    - department: "direction"
+      role: "Director"
       name: "Agnes de+Mille"
       person_id: "1397"
     - department: "design"
@@ -226,6 +242,18 @@ people:
       person_id: "58351"
     - department: "design"
       role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Piper"
+      person_id: "58351"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John Piper"
+      person_id: "58351"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Peggy Clark"
       person_id: "88510"
   producers:
@@ -381,12 +409,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Benjamin Britten |
+| Musical Director | Paul Breisach |
 | composer | Benjamin Britten |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Agnes de+Mille |
 | Staging | Agnes de+Mille |
 | director (staging) | Agnes De Mille |
 
@@ -395,8 +426,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John Piper |
+| Costume Designer | John Piper |
 | Lighting Design | Peggy Clark |
+| Lighting Designer | Peggy Clark |
 | Scenic Design | John Piper |
+| Scenic Designer | John Piper |
 | lighting designer | Peggy Clark |
 | scenic designer | John Piper |
 
@@ -473,4 +507,5 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Rape of Lucretia](https://en.wikipedia.org/wiki/The_Rape_of_Lucretia) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-rape-of-lucretia-2053): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

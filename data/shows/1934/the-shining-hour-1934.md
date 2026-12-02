@@ -92,12 +92,20 @@ people:
       role: "Staging"
       name: "Raymond Massey"
       person_id: "91759"
+    - department: "direction"
+      role: "Director"
+      name: "Raymond Massey"
+      person_id: "91759"
     - department: "design"
       role: "scenic designer"
       name: "Aubrey Hammond"
       person_id: "7566"
     - department: "design"
       role: "Scenic Design"
+      name: "Aubrey Hammond"
+      person_id: "7566"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Aubrey Hammond"
       person_id: "7566"
   producers:
@@ -258,6 +266,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Raymond Massey |
 | Staging | Raymond Massey |
 | director (staging) | Raymond Massey |
 
@@ -266,6 +275,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Aubrey Hammond |
+| Scenic Designer | Aubrey Hammond |
 | scenic designer | Aubrey Hammond |
 
 ## Producing and Management
@@ -331,3 +341,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Shining Hour (play)](https://en.wikipedia.org/wiki/The_Shining_Hour_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-shining-hour-11835): opening-night credits, orchestra and understudies.

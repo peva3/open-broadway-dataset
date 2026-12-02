@@ -169,12 +169,20 @@ people:
       role: "Staging"
       name: "Oscar Hammerstein II"
       person_id: "86224"
+    - department: "direction"
+      role: "Director"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
     - department: "design"
       role: "scenic designer"
       name: "John Koenig"
       person_id: "57901"
     - department: "design"
       role: "Scenic Design"
+      name: "John Koenig"
+      person_id: "90520"
+    - department: "design"
+      role: "Scenic Designer"
       name: "John Koenig"
       person_id: "90520"
   producers:
@@ -310,6 +318,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Oscar Hammerstein II |
 | Staging | Oscar Hammerstein II |
 | director (staging) | Oscar Hammerstein II |
 
@@ -318,6 +327,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | John Koenig |
+| Scenic Designer | John Koenig |
 | scenic designer | John Koenig |
 
 ## Producing and Management
@@ -374,3 +384,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/glorious-morning-11217): opening-night credits, orchestra and understudies.

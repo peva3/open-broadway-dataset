@@ -120,6 +120,10 @@ people:
       role: "Director"
       name: "J. Harry Benrimo"
       person_id: "pbp-jharrybenrimo"
+    - department: "direction"
+      role: "Director"
+      name: "Benrimo"
+      person_id: "9508"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -127,6 +131,9 @@ people:
     - role: "Producer"
       name: "DuRoy &amp; LeMiastre, Inc."
       person_id: "pbp-duroyamplemiastreinc"
+    - role: "Producer"
+      name: "DuRoy & LeMiastre, Inc."
+      person_id: "ibdbp-duroylemiastreinc"
   crew: []
   orchestra: []
   replacements: []
@@ -247,7 +254,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Director | J. Harry Benrimo |
+| Director | Benrimo, J. Harry Benrimo |
 | director | Benrimo |
 
 ## Design
@@ -258,7 +265,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | DuRoy &amp; LeMiastre, Inc. |
+| Producer | DuRoy & LeMiastre, Inc., DuRoy &amp; LeMiastre, Inc. |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -307,3 +314,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/right-of-happiness-11345): opening-night credits, orchestra and understudies.

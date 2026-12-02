@@ -120,6 +120,10 @@ people:
       role: "Staging"
       name: "James Light"
       person_id: "51810"
+    - department: "direction"
+      role: "Director"
+      name: "James Light"
+      person_id: "51810"
   producers:
     - role: "producer"
       name: "Morris Green"
@@ -249,6 +253,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | James Light |
 | Staging | James Light |
 | director (staging) | James Light |
 
@@ -308,3 +313,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/rock-me-julie-11315): opening-night credits, orchestra and understudies.

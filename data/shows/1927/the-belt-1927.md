@@ -164,8 +164,16 @@ people:
       role: "playwright"
       name: "Paul Sifton"
       person_id: "87988"
+    - department: "writing"
+      role: "Writer"
+      name: "Paul Sifton"
+      person_id: "87988"
     - department: "direction"
       role: "director"
+      name: "Edward Massey"
+      person_id: "28119"
+    - department: "direction"
+      role: "Director"
       name: "Edward Massey"
       person_id: "28119"
   producers: []
@@ -297,6 +305,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Edward Massey |
 | director | Edward Massey |
 
 ## Design
@@ -353,3 +362,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-belt-7889): opening-night credits, orchestra and understudies.

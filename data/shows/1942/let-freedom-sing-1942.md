@@ -214,8 +214,20 @@ people:
       role: "composer/lyricist"
       name: "Harold Rome"
       person_id: "43412"
+    - department: "music"
+      role: "Composer"
+      name: "Harold J Rome"
+      person_id: "43326"
+    - department: "music"
+      role: "Lyricist"
+      name: "Harold J Rome"
+      person_id: "43326"
     - department: "writing"
       role: "bookwriter"
+      name: "Sam Locke"
+      person_id: "98148"
+    - department: "writing"
+      role: "Book Writer"
       name: "Sam Locke"
       person_id: "98148"
     - department: "direction"
@@ -234,6 +246,10 @@ people:
       role: "Choreographer"
       name: "Dan Eckley"
       person_id: "20638"
+    - department: "direction"
+      role: "Director"
+      name: "Joseph C Pevney"
+      person_id: "59457"
     - department: "design"
       role: "scenic designer"
       name: "Herbert Andrews"
@@ -248,6 +264,14 @@ people:
       person_id: "46516"
     - department: "design"
       role: "Costume Design"
+      name: "Paul Du+Pont"
+      person_id: "87569"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Herbert Andrews"
+      person_id: "46516"
+    - department: "design"
+      role: "Costume Designer"
       name: "Paul Du+Pont"
       person_id: "87569"
   producers:
@@ -386,6 +410,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Harold J Rome |
+| Lyricist | Harold J Rome |
 | composer | Harold J Rome |
 | composer/lyricist | Harold Rome |
 | lyricist | Harold J Rome |
@@ -395,7 +421,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Dan Eckley |
-| Director | Joseph Pevney |
+| Director | Joseph C Pevney, Joseph Pevney |
 | choreographer | Dan Eckley |
 | director | Joseph C Pevney |
 
@@ -404,7 +430,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Paul Du+Pont |
+| Costume Designer | Paul Du+Pont |
 | Scenic Design | Herbert Andrews |
+| Scenic Designer | Herbert Andrews |
 | costume designer | Paul Du+Pont |
 | scenic designer | Herbert Andrews |
 
@@ -464,3 +492,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/let-freedom-sing-1224): opening-night credits, orchestra and understudies.

@@ -149,6 +149,26 @@ people:
       role: "Wig Design"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Miss Harris's Hair Styles by"
+      name: "Ray Iagnocco"
+      person_id: "91545"
   producers:
     - role: "producer"
       name: "Arthur Cantor"
@@ -196,6 +216,15 @@ people:
     - role: "Advertising"
       name: "Mike Mones"
       person_id: "79621"
+    - role: "Production Stage Manager"
+      name: "Mortimer Halpern"
+      person_id: "81912"
+    - role: "General Press Representative"
+      name: "C George Willard"
+      person_id: "13742"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -362,10 +391,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Miss Harris's Hair Styles | Ray Iagnocco |
+| Miss Harris's Hair Styles by | Ray Iagnocco |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | Wig Design | Paul Huntley |
+| Wig Designer | Paul Huntley |
 | costume designer | Theoni V Aldredge |
 | scenic designer | Jo Mielziner |
 | wig designer | Paul Huntley |
@@ -381,11 +415,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Mike Mones, The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, Mike Mones, The Blaine Thompson Agency |
 | Company Manager | Maurice Schaded |
-| General Press Representative | Arthur Cantor Associates, Carl Samrock |
+| General Press Representative | Arthur Cantor Associates, C George Willard, Carl Samrock |
 | Press | C George Willard |
-| Production Stage Manager | Mortimer V Halpern |
+| Production Stage Manager | Mortimer Halpern, Mortimer V Halpern |
 | Stage Manager | Bill Biskup |
 | advertising | Mike Mones |
 | company manager | Maurice Schaded |
@@ -444,4 +478,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [In Praise of Love (play)](https://en.wikipedia.org/wiki/In_Praise_of_Love_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/in-praise-of-love-3502): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

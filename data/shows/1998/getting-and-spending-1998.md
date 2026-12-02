@@ -175,6 +175,22 @@ people:
       role: "Assistant Lighting Design"
       name: "Ted Sullivan"
       person_id: "103288"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Noone"
+      person_id: "51977"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Michael Krass"
+      person_id: "78863"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kevin Adams"
+      person_id: "63579"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jeff Ladman"
+      person_id: "54192"
   producers:
     - role: "producer"
       name: "Allen M Shore"
@@ -194,6 +210,9 @@ people:
     - role: "Producer"
       name: "Sheilah Goldman"
       person_id: "pbp-sheilahgoldman"
+    - role: "Producer"
+      name: "Elsa Daspin Haft"
+      person_id: "ibdbp-elsadaspinhaft"
   crew:
     - role: "press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -252,6 +271,21 @@ people:
     - role: "Advertising"
       name: "LeDonne, Wilner &amp; Weiner, Inc."
       person_id: "pbp-ledonnewilnerampweinerinc"
+    - role: "Press Representative"
+      name: "The Pete Sanders Group"
+      person_id: "pbp-thepetesandersgroup"
+    - role: "Press Representative"
+      name: "Pete Sanders"
+      person_id: "88982"
+    - role: "Marketing"
+      name: "The Richards Group"
+      person_id: "103895"
+    - role: "Advertising"
+      name: "LeDonne, Wilner, & Weiner, Inc."
+      person_id: "ibdbp-ledonnewilnerweinerinc"
+    - role: "Press Associate"
+      name: "Glenna Freedman"
+      person_id: "41009"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -421,9 +455,13 @@ No music credits recorded.
 | Assistant Lighting Design | Ted Sullivan |
 | Assistant Scenic Design | David Ledsinger, William Moser |
 | Costume Design | Michael Krass |
+| Costume Designer | Michael Krass |
 | Lighting Design | Kevin Adams |
+| Lighting Designer | Kevin Adams |
 | Scenic Design | James Noone |
+| Scenic Designer | James Noone |
 | Sound Design | Jeff Ladman |
+| Sound Designer | Jeff Ladman |
 | costume designer | Michael Krass |
 | lighting designer | Kevin Adams |
 | scenic designer | James Noone |
@@ -433,20 +471,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Allen M Shore, Elsa Daspin Suisman, Martin Markinson, Norma Langworthy, Sheilah Goldman |
+| Producer | Allen M Shore, Elsa Daspin Haft, Elsa Daspin Suisman, Martin Markinson, Norma Langworthy, Sheilah Goldman |
 | producer | Allen M Shore |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
 | Casting | Elissa Myers, Paul Fouquet |
 | Company Manager | Chris Morey |
 | General Manager | Brent Peek Productions |
 | General Press Representative | The Pete Sanders Group |
-| Marketing | The Nancy Richards Group |
-| Press Representative | Ash Curtis, Glenna Freedman |
+| Marketing | The Nancy Richards Group, The Richards Group |
+| Press Associate | Glenna Freedman |
+| Press Representative | Ash Curtis, Glenna Freedman, Pete Sanders, The Pete Sanders Group |
 | Production Stage Manager | Kelley Kirkpatrick |
 | Stage Manager | Kirsten Mooney |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -514,4 +553,5 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/getting-and-spending-4876): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -212,6 +212,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mr. Woods"
+      performer: "John Seymour"
+      person_id: "58534"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -224,6 +231,10 @@ people:
       role: "Writer"
       name: "Ladislaus Fodor"
       person_id: "pbp-ladislausfodor"
+    - department: "writing"
+      role: "Writer"
+      name: "Ladislas Fodor"
+      person_id: "ibdbp-ladislasfodor"
     - department: "direction"
       role: "Director"
       name: "Alexander Markey"
@@ -244,6 +255,14 @@ people:
       role: "Lighting Design"
       name: "Nicholas Yellenti"
       person_id: "84631"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Nicholas Yellenti"
+      person_id: "84631"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Yellenti"
+      person_id: "ibdbp-yellenti"
   producers:
     - role: "producer"
       name: "Alexander Markey"
@@ -355,6 +374,7 @@ No pre-Broadway engagement recorded.
 | Mary Magdalene | Maria Palmer |
 | Mr. Pinchas | Joe E Marks |
 | Mr. Woods | John Davenport Seymour |
+| Mr. Woods | John Seymour |
 | Pontius Pilate | Guy Spaull |
 | Prof. Thaddeus | Daniel Reed |
 | Prosecutor | Henry Wilcoxon |
@@ -396,7 +416,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Nicholas Yellenti |
+| Lighting Designer | Yellenti |
 | Scenic Design | Nicholas Yellenti |
+| Scenic Designer | Nicholas Yellenti |
 | lighting designer | Nicholas Yellenti |
 | scenic designer | Nicholas Yellenti |
 
@@ -455,3 +477,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-vigil-2009): opening-night credits, orchestra and understudies.

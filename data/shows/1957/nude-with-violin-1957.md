@@ -144,6 +144,10 @@ people:
       role: "General Manager for The Playwrights\\' Company"
       name: "Victor Samrock"
       person_id: "107230"
+    - department: "writing"
+      role: "General Manager for The Playwrights' Company"
+      name: "Victor Samrock"
+      person_id: "107230"
     - department: "direction"
       role: "director"
       name: "Noel Coward"
@@ -172,6 +176,14 @@ people:
       role: "Costume Design"
       name: "Frank Thompson"
       person_id: "36014"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Frank Thompson"
+      person_id: "36014"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peggy Clark"
+      person_id: "88510"
   producers:
     - role: "producer"
       name: "Charles Russell"
@@ -392,7 +404,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Frank Thompson |
+| Costume Designer | Frank Thompson |
 | Lighting Design | Peggy Clark |
+| Lighting Designer | Peggy Clark |
 | costume designer | Frank Thompson |
 | lighting designer | Peggy Clark |
 | production designer | Oliver Smith |
@@ -472,4 +486,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Nude with Violin](https://en.wikipedia.org/wiki/Nude_with_Violin) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/nude-with-violin-2657): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

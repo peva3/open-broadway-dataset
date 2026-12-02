@@ -282,6 +282,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sob Sister"
+      performer: "Nondas Metcalf"
+      person_id: "85154"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -302,6 +309,10 @@ people:
       role: "Staging"
       name: "Arthur Sircom"
       person_id: "7309"
+    - department: "direction"
+      role: "Director"
+      name: "Arthur Sircom"
+      person_id: "7309"
     - department: "design"
       role: "scenic designer"
       name: "Bradford Ashworth"
@@ -310,6 +321,10 @@ people:
       role: "Scenic Design"
       name: "G Bradford Ashworth"
       person_id: "37272"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Bradford Ashworth"
+      person_id: "12594"
   producers:
     - role: "producer (crosby gaige, inc.)"
       name: "Crosby Gaige"
@@ -433,6 +448,7 @@ No pre-Broadway engagement recorded.
 | Second Customer | Natalie Carpenter |
 | Second Detective | Gordon Hamilton |
 | Second Loafer | Philip Van Zandt |
+| Sob Sister | Nondas Metcalf |
 | Sob Sister | Nordas Metcalfe |
 | T. Russell Phelps | Raymond Bramley |
 | Terrance J. Sweeney | Ernest Truex |
@@ -462,6 +478,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arthur Sircom |
 | Staging | Arthur Sircom |
 | director (staging) | Arthur Sircom |
 
@@ -470,6 +487,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | G Bradford Ashworth |
+| Scenic Designer | Bradford Ashworth |
 | scenic designer | Bradford Ashworth |
 
 ## Producing and Management
@@ -524,3 +542,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/whatever-goes-up-12029): opening-night credits, orchestra and understudies.

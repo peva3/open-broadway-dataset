@@ -181,6 +181,14 @@ people:
       role: "Costume Design"
       name: "Natalie Barth Walker"
       person_id: "83782"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Charles Elson"
+      person_id: "16252"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Natalie Barth Walker"
+      person_id: "83782"
   producers:
     - role: "producer"
       name: "C P Jaeger"
@@ -330,7 +338,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Natalie Barth Walker |
+| Costume Designer | Natalie Barth Walker |
 | Scenic Design | Charles Elson |
+| Scenic Designer | Charles Elson |
 | costume designer | Natalie Barth Walker |
 | scenic designer | Charles Elson |
 
@@ -398,4 +408,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-cup-of-trembling-1995): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

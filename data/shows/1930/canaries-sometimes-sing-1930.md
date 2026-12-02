@@ -85,8 +85,15 @@ people:
       role: "Staging"
       name: "Athole Stewart"
       person_id: "7540"
+    - department: "direction"
+      role: "Director"
+      name: "Athole Stewart"
+      person_id: "7540"
   producers:
     - role: "producer"
+      name: "Charles B Dillingham"
+      person_id: "15925"
+    - role: "Producer"
       name: "Charles B Dillingham"
       person_id: "15925"
   crew: []
@@ -211,6 +218,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Athole Stewart |
 | Staging | Athole Stewart |
 | director (staging) | Athole Stewart |
 
@@ -222,6 +230,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Charles B Dillingham |
 | producer | Charles B Dillingham |
 
 ## Stage Crew
@@ -270,3 +279,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Canaries Sometimes Sing (play)](https://en.wikipedia.org/wiki/Canaries_Sometimes_Sing_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/canaries-sometimes-sing-11237): opening-night credits, orchestra and understudies.

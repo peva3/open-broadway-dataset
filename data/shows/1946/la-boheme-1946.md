@@ -100,6 +100,69 @@ people:
       start: null
       end: null
       note: null
+    - character: "Colline (a philosopher)"
+      performer: "Sidor Belarsky"
+      person_id: "100200"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Benoit (the landlord)"
+      performer: "Hamilton Benz"
+      person_id: "43006"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rodolfo (a poet)"
+      performer: "Mario Berini"
+      person_id: "73916"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musetta (Marcello's sometime lover)"
+      performer: "Natalie Bodanya"
+      person_id: "83787"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marcello (a painter)"
+      performer: "John DeSurra"
+      person_id: "57252"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mimi (a seamstress)"
+      performer: "Irma Gonzalez"
+      person_id: "48667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colline (a philosopher)"
+      performer: "Ralph Leonard"
+      person_id: "91108"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Schaunard (a musician)"
+      performer: "Eduardo Rael"
+      person_id: "27625"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Schaunard (a musician)"
+      performer: "Emile Renan"
+      person_id: "30617"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,6 +171,14 @@ people:
       role: "composer"
       name: "Giacomo Puccini"
       person_id: "40407"
+    - department: "music"
+      role: "Composer"
+      name: "Giacomo Puccini"
+      person_id: "40407"
+    - department: "music"
+      role: "Musical Director"
+      name: "Laszlo Halasz"
+      person_id: "64841"
     - department: "writing"
       role: "source material (based on material)"
       name: "Henri Murger"
@@ -120,6 +191,22 @@ people:
       role: "Libretto"
       name: "Luigi Illica"
       person_id: "70113"
+    - department: "writing"
+      role: "Libretto by"
+      name: "Giuseppe Giacosa"
+      person_id: "40694"
+    - department: "writing"
+      role: "Libretto by"
+      name: "Luigi Illica"
+      person_id: "70113"
+    - department: "direction"
+      role: "Director"
+      name: "José Ruben"
+      person_id: "60423"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "HA Condell"
+      person_id: "42755"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -228,6 +315,12 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Benoit (the landlord) | Hamilton Benz |
+| Colline (a philosopher) | Sidor Belarsky |
+| Colline (a philosopher) | Ralph Leonard |
+| Marcello (a painter) | John DeSurra |
+| Mimi (a seamstress) | Irma Gonzalez |
+| Musetta (Marcello's sometime lover) | Natalie Bodanya |
 | Performer | Stephan Ballarini |
 | Performer | Sydney Rayner |
 | Performer | Biruta Ramoska |
@@ -238,6 +331,9 @@ No pre-Broadway engagement recorded.
 | Performer | Mario Valle |
 | Performer | Mina Cravi |
 | Performer | Bernice Fontayne |
+| Rodolfo (a poet) | Mario Berini |
+| Schaunard (a musician) | Eduardo Rael |
+| Schaunard (a musician) | Emile Renan |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -257,15 +353,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Giacomo Puccini |
+| Musical Director | Laszlo Halasz |
 | composer | Giacomo Puccini |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | José Ruben |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Scenic Designer | HA Condell |
 
 ## Producing and Management
 
@@ -326,3 +428,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [La bohème](https://en.wikipedia.org/wiki/La_boh%C3%A8me) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/la-boheme-center-theatre-vault-0000013215): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/la-boheme-12708): opening-night credits, orchestra and understudies.

@@ -457,6 +457,18 @@ people:
       role: "Choral Director"
       name: "Irving Landau"
       person_id: "48774"
+    - department: "music"
+      role: "Composer"
+      name: "Jacques Offenbach"
+      person_id: "51033"
+    - department: "music"
+      role: "Lyricist"
+      name: "Felix Brentano"
+      person_id: "33602"
+    - department: "music"
+      role: "Lyricist"
+      name: "Louis Verneuil"
+      person_id: "69299"
     - department: "writing"
       role: "bookwriter"
       name: "Frank Torloff"
@@ -477,6 +489,10 @@ people:
       role: "Choreographer"
       name: "Léonide Massine"
       person_id: "70543"
+    - department: "direction"
+      role: "Director"
+      name: "Ralph Herbert"
+      person_id: "91080"
     - department: "design"
       role: "costume designer"
       name: "Ladislas Czettel"
@@ -491,6 +507,14 @@ people:
       person_id: "93107"
     - department: "design"
       role: "Costume Design"
+      name: "Ladislas Czettel"
+      person_id: "64494"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Richard Rychtarik"
+      person_id: "93107"
+    - department: "design"
+      role: "Costume Designer"
       name: "Ladislas Czettel"
       person_id: "64494"
   producers:
@@ -663,6 +687,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choral Director | Irving Landau |
+| Composer | Jacques Offenbach |
+| Lyricist | Felix Brentano, Louis Verneuil |
 | Musical Director | Antal Dorati |
 | choral director | Irving Landau |
 | composer | Jacques Offenbach |
@@ -674,6 +700,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Léonide Massine |
+| Director | Ralph Herbert |
 | Staging | Ralph Herbert |
 | choreographer | Léonide Massine |
 | director (staging) | Ralph Herbert |
@@ -683,7 +710,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ladislas Czettel |
+| Costume Designer | Ladislas Czettel |
 | Scenic Design | Richard Rychtarik |
+| Scenic Designer | Richard Rychtarik |
 | costume designer | Ladislas Czettel |
 | scenic designer | Richard Rychtarik |
 
@@ -743,3 +772,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/la-vie-parisienne-472132): opening-night credits, orchestra and understudies.

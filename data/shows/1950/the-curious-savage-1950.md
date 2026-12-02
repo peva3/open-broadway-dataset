@@ -204,6 +204,10 @@ people:
       role: "Staging"
       name: "Peter Glenville"
       person_id: "89174"
+    - department: "direction"
+      role: "Director"
+      name: "Peter Glenville"
+      person_id: "89174"
     - department: "design"
       role: "costume designer"
       name: "Anna Hill Johnstone"
@@ -220,6 +224,14 @@ people:
       role: "Costume Design"
       name: "Anna Hill Johnstone"
       person_id: "5570"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Anna Hill Johnstone"
+      person_id: "5570"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "George Jenkins"
+      person_id: "38939"
   producers:
     - role: "producer"
       name: "Howard Young"
@@ -264,6 +276,9 @@ people:
     - role: "Press Representative"
       name: "Helen Hoerle"
       person_id: "45288"
+    - role: "General Manager"
+      name: "Emmett Callahan"
+      person_id: "30956"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -400,6 +415,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Peter Glenville |
 | Staging | Peter Glenville |
 | director (staging) | Peter Glenville |
 
@@ -408,7 +424,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Anna Hill Johnstone |
+| Costume Designer | Anna Hill Johnstone |
 | Lighting Design | George Jenkins |
+| Lighting Designer | George Jenkins |
 | costume designer | Anna Hill Johnstone |
 | lighting designer | George Jenkins |
 
@@ -425,7 +443,7 @@ No music credits recorded.
 | --- | --- |
 | Assistant Stage Manager | Taylor Graves |
 | Company Manager | Peter Davis |
-| General Manager | Emmett R Callahan |
+| General Manager | Emmett Callahan, Emmett R Callahan |
 | Press Representative | Helen Hoerle |
 | Stage Manager | Richard Horner |
 | assistant stage manager | Taylor Graves |
@@ -482,3 +500,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Curious Savage](https://en.wikipedia.org/wiki/The_Curious_Savage) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-curious-savage-1875): opening-night credits, orchestra and understudies.

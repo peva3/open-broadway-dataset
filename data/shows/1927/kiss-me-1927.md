@@ -239,6 +239,22 @@ people:
       role: "Musical Director"
       name: "Alfred Newman"
       person_id: "3020"
+    - department: "music"
+      role: "Composer"
+      name: "Winthrop Cortelyou"
+      person_id: "112052"
+    - department: "music"
+      role: "Lyricist"
+      name: "Derick Wulff"
+      person_id: "23142"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Derick Wulff"
+      person_id: "23142"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Max Simon"
+      person_id: "77414"
     - department: "direction"
       role: "director (staging)"
       name: "Edward Elsner"
@@ -259,6 +275,10 @@ people:
       role: "Director"
       name: "Edward Elsner"
       person_id: "27846"
+    - department: "direction"
+      role: "Choreographer"
+      name: "M Senia Gluck"
+      person_id: "70813"
     - department: "design"
       role: "scenic designer"
       name: "August Vimnera Studios"
@@ -275,6 +295,14 @@ people:
       role: "Costume Design"
       name: "Robert Stevenson"
       person_id: "94848"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Robert Stevenson"
+      person_id: "94848"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "August Vimnera Studios"
+      person_id: "7677"
   producers:
     - role: "producer"
       name: "J J Levinson"
@@ -414,6 +442,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Winthrop Cortelyou |
+| Lyricist | Derick Wulff |
 | Musical Director | Alfred Newman |
 | composer | Winthrop Cortelyou |
 | lyricist | Derick Wulff |
@@ -423,7 +453,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Choreographer | Gluck Sandor |
+| Choreographer | Gluck Sandor, M Senia Gluck |
 | Director | Edward Elsner |
 | Staging | Edward Elsner |
 | choreographer | M Senia Gluck |
@@ -434,7 +464,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Robert Stevenson |
+| Costume Designer | Robert Stevenson |
 | Scenic Design | August Vimnera Studios |
+| Scenic Designer | August Vimnera Studios |
 | costume designer | Robert Stevenson |
 | scenic designer | August Vimnera Studios |
 
@@ -495,3 +527,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/kiss-me-10341): opening-night credits, orchestra and understudies.

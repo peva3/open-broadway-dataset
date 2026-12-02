@@ -185,12 +185,20 @@ people:
       role: "Writer"
       name: "Herbert Ashton"
       person_id: "46518"
+    - department: "writing"
+      role: "Writer"
+      name: "Herbert Ashton Jr."
+      person_id: "46519"
     - department: "direction"
       role: "director (staging)"
       name: "Arthur Hurley"
       person_id: "7081"
     - department: "direction"
       role: "Staging"
+      name: "Arthur Hurley"
+      person_id: "7081"
+    - department: "direction"
+      role: "Director"
       name: "Arthur Hurley"
       person_id: "7081"
   producers:
@@ -330,6 +338,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arthur Hurley |
 | Staging | Arthur Hurley |
 | director (staging) | Arthur Hurley |
 
@@ -389,3 +398,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/brothers-10810): opening-night credits, orchestra and understudies.

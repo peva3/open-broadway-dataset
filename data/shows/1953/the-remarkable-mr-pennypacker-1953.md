@@ -188,6 +188,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "Jack Kelly's Ensemble"
+      person_id: "pbp-jackkellysensemble"
     - department: "writing"
       role: "playwright"
       name: "Liam O'Brien"
@@ -214,6 +218,14 @@ people:
       person_id: "9169"
     - department: "design"
       role: "Costume Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Designer"
       name: "Ben Edwards"
       person_id: "9169"
   producers:
@@ -407,7 +419,9 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | Jack Kelly's Ensemble |
 
 ## Direction and Choreography
 
@@ -421,7 +435,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ben Edwards |
+| Costume Designer | Ben Edwards |
 | Scenic Design | Ben Edwards |
+| Scenic Designer | Ben Edwards |
 | scenic designer | Ben Edwards |
 
 ## Producing and Management
@@ -497,3 +513,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Remarkable Mr. Pennypacker](https://en.wikipedia.org/wiki/The_Remarkable_Mr._Pennypacker) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-remarkable-mr-pennypacker-2429): opening-night credits, orchestra and understudies.

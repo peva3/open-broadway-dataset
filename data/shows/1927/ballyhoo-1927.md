@@ -135,6 +135,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Uncle Jeff"
+      performer: "WH Post"
+      person_id: "108699"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -267,6 +274,7 @@ No pre-Broadway engagement recorded.
 | The Hardy Brothers | James Green |
 | The Judge of the Races | Morgan Wallace |
 | Uncle Jeff | W H Post |
+| Uncle Jeff | WH Post |
 | Uncle Jeff | William H Post |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -352,3 +360,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/ballyhoo-10197): opening-night credits, orchestra and understudies.

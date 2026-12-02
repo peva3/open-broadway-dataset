@@ -162,6 +162,10 @@ people:
       role: "Staging"
       name: "John C Wilson"
       person_id: "57054"
+    - department: "direction"
+      role: "Director"
+      name: "John C Wilson"
+      person_id: "57054"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -174,11 +178,34 @@ people:
       role: "Scenic Design"
       name: "Joseph B Platt"
       person_id: "59400"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Joseph B Platt"
+      person_id: "59400"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Adrian"
+      person_id: "pbp-adrian"
   producers:
     - role: "Producer"
       name: "John C Wilson"
       person_id: "57054"
-  crew: []
+  crew:
+    - role: "General Manager"
+      name: "C W Hobbs"
+      person_id: "13858"
+    - role: "Company Manager"
+      name: "James Troup"
+      person_id: "52232"
+    - role: "Stage Manager"
+      name: "Lucian Self"
+      person_id: "69775"
+    - role: "Press Representative"
+      name: "Willard Keefe"
+      person_id: "110103"
+    - role: "Press Representative"
+      name: "David Tebet"
+      person_id: "22337"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -222,7 +249,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -303,6 +329,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John C Wilson |
 | Staging | John C Wilson |
 | director (staging) | John C Wilson |
 
@@ -310,7 +337,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | Adrian |
 | Scenic Design | Joseph B Platt |
+| Scenic Designer | Joseph B Platt |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Joseph B Platt |
 
@@ -322,7 +351,12 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | James Troup |
+| General Manager | C W Hobbs |
+| Press Representative | David Tebet, Willard Keefe |
+| Stage Manager | Lucian Self |
 
 ## Orchestra
 
@@ -355,7 +389,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -367,3 +400,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/in-bed-we-cry-1596): opening-night credits, orchestra and understudies.

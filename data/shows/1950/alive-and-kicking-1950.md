@@ -597,6 +597,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "\"Alive and Kicking\" Singer"
+      performer: "Earl William"
+      person_id: "26455"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -649,6 +656,54 @@ people:
       role: "Vocal Arrangements"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "music"
+      role: "Composer"
+      name: "Hal Borne"
+      person_id: "pbp-halborne"
+    - department: "music"
+      role: "Composer"
+      name: "Irma Jurist"
+      person_id: "48671"
+    - department: "music"
+      role: "Composer"
+      name: "Sammy Fain"
+      person_id: "98276"
+    - department: "music"
+      role: "Composer"
+      name: "Hoagy Carmichael"
+      person_id: "pbp-hoagycarmichael"
+    - department: "music"
+      role: "Composer"
+      name: "Harold J Rome"
+      person_id: "43326"
+    - department: "music"
+      role: "Dance music by"
+      name: "Billy Kyle"
+      person_id: "pbp-billykyle"
+    - department: "music"
+      role: "Lyricist"
+      name: "Paul Francis Webster"
+      person_id: "87612"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ray Golden"
+      person_id: "91521"
+    - department: "music"
+      role: "Lyricist"
+      name: "Harold J Rome"
+      person_id: "43326"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Lehman Engel"
+      person_id: "65787"
+    - department: "music"
+      role: "Vocal arrangements for \"Alive and Kicking\" by"
+      name: "George Bassman"
+      person_id: "38349"
+    - department: "music"
+      role: "Orchestrator"
+      name: "George Bassman"
+      person_id: "38349"
     - department: "writing"
       role: "bookwriter"
       name: "Michael Stuart"
@@ -679,6 +734,34 @@ people:
       person_id: "pbp-willglickman"
     - department: "writing"
       role: "Sketches"
+      name: "Michael Stuart"
+      person_id: "79216"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Ray Golden"
+      person_id: "91521"
+    - department: "writing"
+      role: "Sketches by"
+      name: "I.A.L. Diamond"
+      person_id: "pbp-ialdiamond"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Henry Morgan"
+      person_id: "pbp-henrymorgan"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Jerome Chodorov"
+      person_id: "54786"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Joseph Stein"
+      person_id: "60043"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Will Glickman"
+      person_id: "pbp-willglickman"
+    - department: "writing"
+      role: "Sketches by"
       name: "Michael Stuart"
       person_id: "79216"
     - department: "direction"
@@ -715,6 +798,10 @@ people:
       person_id: "91409"
     - department: "design"
       role: "Lighting Design"
+      name: "Mason Arvold"
+      person_id: "76426"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Mason Arvold"
       person_id: "76426"
   producers:
@@ -837,6 +924,7 @@ No pre-Broadway engagement recorded.
 | "Alive and Kicking" Dancer; "Love It Hurts So Good" Dancer; "One Two Three" Dancer; "Propinquity" Dancer | Kenneth Davis |
 | "Alive and Kicking" Dancer; "Love It Hurts So Good" Dancer; "One Two Three" Dancer; "Propinquity" Dancer | Ruth Davis |
 | "Alive and Kicking" Singer | Bryn Corey |
+| "Alive and Kicking" Singer | Earl William |
 | "Alive and Kicking" Singer | Graham Lee |
 | "Alive and Kicking" Singer | Laurel Shelby |
 | "Alive and Kicking" Singer | Madelaine Chambers |
@@ -923,12 +1011,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Hal Borne, Harold J Rome, Hoagy Carmichael, Irma Jurist, Sammy Fain |
 | Conductor | Irving Actman |
 | Dance Music | Billy Kyle |
+| Dance music by | Billy Kyle |
+| Lyricist | Harold J Rome, Paul Francis Webster, Ray Golden |
 | Musical Director | Lehman Engel |
 | Orchestrations | George Bassman |
+| Orchestrator | George Bassman |
 | Vocal Arrangements | Lehman Engel |
 | Vocal Arrangements For "Alive and Kicking" | George Bassman |
+| Vocal arrangements by | Lehman Engel |
+| Vocal arrangements for "Alive and Kicking" by | George Bassman |
 | composer | Harold J Rome |
 | composer (additional music) | Leo Schumer |
 | conductor | Irving Actman |
@@ -951,6 +1045,7 @@ No guest appearances recorded.
 | --- | --- |
 | Costume Design | Raoul Pène+Du+Bois |
 | Lighting Design | Mason Arvold |
+| Lighting Designer | Mason Arvold |
 | Scenic Design | Raoul Pène+Du+Bois |
 | lighting designer | Mason Arvold |
 | scenic designer | Raoul Pène+Du+Bois |
@@ -1016,3 +1111,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Alive and Kicking (musical)](https://en.wikipedia.org/wiki/Alive_and_Kicking_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/alive-and-kicking-1852): opening-night credits, orchestra and understudies.

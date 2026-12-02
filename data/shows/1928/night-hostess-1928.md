@@ -372,6 +372,10 @@ people:
       role: "Staging"
       name: "Winchell B Smith"
       person_id: "111917"
+    - department: "direction"
+      role: "Director"
+      name: "Winchell B Smith"
+      person_id: "111917"
   producers:
     - role: "producer"
       name: "John Golden"
@@ -543,6 +547,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Winchell B Smith |
 | Staging | Winchell B Smith |
 | director (staging) | Winchell B Smith |
 
@@ -603,3 +608,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Night Hostess](https://en.wikipedia.org/wiki/Night_Hostess) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/night-hostess-10714): opening-night credits, orchestra and understudies.

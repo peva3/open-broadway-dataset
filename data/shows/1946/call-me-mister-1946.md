@@ -743,6 +743,26 @@ people:
       role: "Choral Arrangements"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "music"
+      role: "Composer"
+      name: "Harold Rome"
+      person_id: "43412"
+    - department: "music"
+      role: "Lyricist"
+      name: "Harold Rome"
+      person_id: "43412"
+    - department: "music"
+      role: "Assistant Music Arranger"
+      name: "Charles Huffine"
+      person_id: "pbp-charleshuffine"
+    - department: "music"
+      role: "Assistant Music Arranger"
+      name: "Julian Work"
+      person_id: "61117"
+    - department: "music"
+      role: "Choral arrangements by"
+      name: "Lehman Engel"
+      person_id: "65787"
     - department: "writing"
       role: "sketches"
       name: "Arnold Auerbach"
@@ -753,6 +773,14 @@ people:
       person_id: "pbp-arnoldmauerbach"
     - department: "writing"
       role: "Additional Sketches"
+      name: "Arnold B Horwitt"
+      person_id: "6696"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Arnold Auerbach"
+      person_id: "6695"
+    - department: "writing"
+      role: "Additional Sketches by"
       name: "Arnold B Horwitt"
       person_id: "6696"
     - department: "direction"
@@ -793,6 +821,14 @@ people:
       person_id: "66863"
     - department: "design"
       role: "Costume Design"
+      name: "Grace Houston"
+      person_id: "41564"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lester Polakov"
+      person_id: "66863"
+    - department: "design"
+      role: "Costume Designer"
       name: "Grace Houston"
       person_id: "41564"
   producers:
@@ -839,6 +875,12 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner"
       person_id: "65400"
+    - role: "General Manager"
+      name: "Phil Adler"
+      person_id: "89545"
+    - role: "Production Stage Manager"
+      name: "BD Kranz"
+      person_id: "7987"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1089,7 +1131,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Music Arranger | Charles Huffine, Julian Work |
 | Choral Arrangements | Lehman Engel |
+| Choral arrangements by | Lehman Engel |
+| Composer | Harold Rome |
+| Lyricist | Harold Rome |
 | Musical Director | Lehman Engel |
 | composer/lyricist | Harold Rome |
 | musical director | Lehman Engel |
@@ -1110,7 +1156,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Grace Houston |
+| Costume Designer | Grace Houston |
 | Scenic Design | Lester Polakov |
+| Scenic Designer | Lester Polakov |
 | costume designer | Grace Houston |
 | scenic designer | Lester Polakov |
 
@@ -1127,9 +1175,9 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Lawrence Weiner |
 | Assistant Stage Manager | David Kanter, Steve Allison |
-| General Manager | Philip Adler |
+| General Manager | Phil Adler, Philip Adler |
 | Press Representative | Dorothy Ross |
-| Production Stage Manager | Ben Kranz |
+| Production Stage Manager | BD Kranz, Ben Kranz |
 | advertising | Lawrence Weiner |
 | assistant stage manager | David Kanter |
 | general manager | Phil Adler |
@@ -1192,4 +1240,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Call Me Mister](https://en.wikipedia.org/wiki/Call_Me_Mister) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/call-me-mister-1786): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

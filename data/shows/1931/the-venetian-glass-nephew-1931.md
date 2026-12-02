@@ -151,6 +151,14 @@ people:
       role: "Conductor"
       name: "Leon Barzin"
       person_id: "66174"
+    - department: "music"
+      role: "Lyricist"
+      name: "Eugene Bonner"
+      person_id: "32317"
+    - department: "music"
+      role: "Composer"
+      name: "Eugene Bonner"
+      person_id: "32317"
     - department: "writing"
       role: "bookwriter"
       name: "Ruth Hale"
@@ -159,12 +167,20 @@ people:
       role: "Source Material"
       name: "Elinor Wylie"
       person_id: "pbp-elinorwylie"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Ruth Hale"
+      person_id: "97198"
     - department: "direction"
       role: "director (staging)"
       name: "Walter Greenough"
       person_id: "109084"
     - department: "direction"
       role: "Staging"
+      name: "Walter Greenough"
+      person_id: "109084"
+    - department: "direction"
+      role: "Director"
       name: "Walter Greenough"
       person_id: "109084"
     - department: "design"
@@ -181,6 +197,14 @@ people:
       person_id: "26880"
     - department: "design"
       role: "Costume Design"
+      name: "Brooks"
+      person_id: "82660"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Edgar Bohlman"
+      person_id: "26880"
+    - department: "design"
+      role: "Costume Designer"
       name: "Brooks"
       person_id: "82660"
   producers:
@@ -307,7 +331,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Eugene Bonner |
 | Conductor | Leon Barzin |
+| Lyricist | Eugene Bonner |
 | composer | Eugene Bonner |
 | conductor | Leon Barzin |
 
@@ -315,6 +341,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Walter Greenough |
 | Staging | Walter Greenough |
 | director (staging) | Walter Greenough |
 
@@ -323,7 +350,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Brooks |
+| Costume Designer | Brooks |
 | Scenic Design | Edgar Bohlman |
+| Scenic Designer | Edgar Bohlman |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Edgar Bohlman |
 
@@ -383,3 +412,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-venetian-glass-nephew-11327): opening-night credits, orchestra and understudies.

@@ -652,6 +652,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Bardell, Jr."
+      performer: "Michael Easton"
+      person_id: "78622"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -683,8 +689,28 @@ people:
       role: "Vocal Arrangements"
       name: "Ian Fraser"
       person_id: "47915"
+    - department: "music"
+      role: "Composer"
+      name: "Cyril Ornadel"
+      person_id: "20271"
+    - department: "music"
+      role: "Lyricist"
+      name: "Leslie Bricusse"
+      person_id: "66657"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Eric Rogers"
+      person_id: "31238"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Ian Fraser"
+      person_id: "47915"
     - department: "writing"
       role: "bookwriter"
+      name: "Wolf Mankowitz"
+      person_id: "112073"
+    - department: "writing"
+      role: "Book Writer"
       name: "Wolf Mankowitz"
       person_id: "112073"
     - department: "direction"
@@ -731,6 +757,22 @@ people:
       role: "Lighting Design"
       name: "Jules Fisher"
       person_id: "60857"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Sean Kenny"
+      person_id: "99145"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Roger Furse"
+      person_id: "95381"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Peter Rice"
+      person_id: "89399"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
   producers:
     - role: "producer (in association with)"
       name: "Bernard Delfont"
@@ -754,6 +796,15 @@ people:
     - role: "Stage Manager"
       name: "Peter Stern"
       person_id: "89438"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press Representative"
+      name: "Lila Glaser King"
+      person_id: "pbp-lilaglaserking"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -975,6 +1026,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | 1st Officer | Clyde Laurents | Understudy/Swing |
 | Augustus Snodgrass; Dodson | Keith Perry | Understudy/Swing |
+| Bardell, Jr. | Michael Easton | Understudy/Swing |
 | Dr. Slammer | Stanley Simmonds | Understudy/Swing |
 | Emily | Ann C Davies | Understudy/Swing |
 | Fogg | Gerrit de Beer | Understudy/Swing |
@@ -1002,9 +1054,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Cyril Ornadel |
+| Lyricist | Leslie Bricusse |
 | Music Orchestrations | Eric Rogers |
 | Musical Director | Ian Fraser |
+| Orchestrator | Eric Rogers |
 | Vocal Arrangements | Ian Fraser |
+| Vocal arrangements by | Ian Fraser |
 | composer | Cyril Ornadel |
 | lyricist | Leslie Bricusse |
 | musical director | Ian Fraser |
@@ -1024,8 +1080,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Peter Rice, Roger K Furse |
+| Costume Designer | Peter Rice, Roger Furse |
 | Lighting Design | Jules Fisher |
+| Lighting Designer | Jules Fisher |
 | Scenic Design | Sean Kenny |
+| Scenic Designer | Sean Kenny |
 | costume designer | Peter Rice |
 | lighting designer | Jules Fisher |
 | scenic designer | Sean Kenny |
@@ -1042,6 +1101,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Harvey B Sabinson |
+| Press Representative | Lee Solters, Lila Glaser King |
 | Production Stage Manager | William Dodds |
 | Stage Manager | Peter Stern |
 | production stage manager | William Dodds |
@@ -1101,4 +1162,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Pickwick (musical)](https://en.wikipedia.org/wiki/Pickwick_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/pickwick-3248): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

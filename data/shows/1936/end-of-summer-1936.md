@@ -120,12 +120,20 @@ people:
       role: "Staging"
       name: "Philip Moeller"
       person_id: "89798"
+    - department: "direction"
+      role: "Director"
+      name: "Philip Moeller"
+      person_id: "89798"
     - department: "design"
       role: "scenic designer"
       name: "Lee Simonson"
       person_id: "65733"
     - department: "design"
       role: "Scenic Design"
+      name: "Lee Simonson"
+      person_id: "65733"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Lee Simonson"
       person_id: "65733"
   producers:
@@ -135,6 +143,9 @@ people:
     - role: "Producer"
       name: "The Theatre Guild"
       person_id: "pbp-thetheatreguild"
+    - role: "Producer"
+      name: "Theatre Guild, Inc."
+      person_id: "ibdbp-theatreguildinc"
   crew: []
   orchestra: []
   replacements: []
@@ -270,6 +281,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Philip Moeller |
 | Staging | Philip Moeller |
 | director (staging) | Philip Moeller |
 
@@ -278,13 +290,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Lee Simonson |
+| Scenic Designer | Lee Simonson |
 | scenic designer | Lee Simonson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | The Theatre Guild |
+| Producer | The Theatre Guild, Theatre Guild, Inc. |
 | producer | Inc. Theatre Guild |
 
 ## Stage Crew
@@ -333,3 +346,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [End of Summer](https://en.wikipedia.org/wiki/End_of_Summer) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/end-of-summer-12092): opening-night credits, orchestra and understudies.

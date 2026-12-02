@@ -142,6 +142,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ethiopian Sorceress"
+      performer: "Shoshana Duer"
+      person_id: "ibdbp-shoshanaduer"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tamar The King's Daughter"
+      performer: "Hanna Rovina"
+      person_id: "ibdbp-hannarovina"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -154,6 +168,10 @@ people:
       role: "Musical Director"
       name: "Fordhaus Ben Zissi"
       person_id: "34422"
+    - department: "music"
+      role: "Composer"
+      name: "Shlomo Rosovsky"
+      person_id: "pbp-shlomorosovsky"
     - department: "writing"
       role: "Writer"
       name: "Pedro Calderón de la Barca"
@@ -172,6 +190,10 @@ people:
       person_id: "70809"
     - department: "design"
       role: "Scenic Design"
+      name: "M Schmidt"
+      person_id: "70809"
+    - department: "design"
+      role: "Scenic Designer"
       name: "M Schmidt"
       person_id: "70809"
   producers:
@@ -308,6 +330,7 @@ No pre-Broadway engagement recorded.
 | Elder | Jehudah Rubinstein |
 | Eliphelet | Abraham Baratz |
 | Ethiopian Sorceress | Shoshanna Duer |
+| Ethiopian Sorceress | Shoshana Duer |
 | Hushai | Shlomo Bruk |
 | Joab | Joshua Bertonov |
 | King David | Aharon Meskin |
@@ -315,6 +338,7 @@ No pre-Broadway engagement recorded.
 | Simei | Zvi Ben Haim |
 | Solomon | Raphael Klatzkin |
 | Tamar | Hannah Rovina |
+| Tamar The King's Daughter | Hanna Rovina |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -334,6 +358,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Shlomo Rosovsky |
 | Musical Director | Fordhaus Ben Zissi |
 | musical director | Fordhaus Ben Zissi |
 
@@ -349,6 +374,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | M Schmidt |
+| Scenic Designer | M Schmidt |
 | scenic designer | M Schmidt |
 
 ## Producing and Management
@@ -421,3 +447,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/davids-crown-2003): opening-night credits, orchestra and understudies.

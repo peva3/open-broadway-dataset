@@ -236,6 +236,10 @@ people:
       role: "scenic designer"
       name: "Mordecai Gorelik"
       person_id: "81777"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Mordecai Gorelik"
+      person_id: "81777"
   producers:
     - role: "producer"
       name: "Theatre"
@@ -243,6 +247,9 @@ people:
     - role: "Producer"
       name: "The Group Theatre Company"
       person_id: "pbp-thegrouptheatrecompany"
+    - role: "Producer"
+      name: "The Group Theatre"
+      person_id: "ibdbp-thegrouptheatre"
   crew:
     - role: "stage manager"
       name: "Alan Wolfson"
@@ -441,13 +448,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | Mordecai Gorelik |
 | scenic designer | Mordecai Gorelik |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | The Group Theatre Company |
+| Producer | The Group Theatre, The Group Theatre Company |
 | producer | Theatre |
 
 ## Stage Crew
@@ -508,3 +516,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Golden Boy (play)](https://en.wikipedia.org/wiki/Golden_Boy_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/golden-boy-belasco-theatre-vault-0000010889): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/golden-boy-12308): opening-night credits, orchestra and understudies.

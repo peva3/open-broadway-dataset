@@ -431,6 +431,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Joe The Muzzler"
+      performer: "Bob Bernard"
+      person_id: "11934"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -462,8 +468,36 @@ people:
       role: "Vocal Arrangements"
       name: "Pembroke Davenport"
       person_id: "88741"
+    - department: "music"
+      role: "Composer"
+      name: "Jack Lawrence"
+      person_id: "50406"
+    - department: "music"
+      role: "Composer"
+      name: "Stan Freeman"
+      person_id: "100787"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jack Lawrence"
+      person_id: "50406"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stan Freeman"
+      person_id: "100787"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Pembroke Davenport"
+      person_id: "88741"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Philip J Lang"
+      person_id: "89751"
     - department: "writing"
       role: "bookwriter"
+      name: "Jerome Chodorov"
+      person_id: "54786"
+    - department: "writing"
+      role: "Book Writer"
       name: "Jerome Chodorov"
       person_id: "54786"
     - department: "direction"
@@ -518,6 +552,26 @@ people:
       role: "Hair Design"
       name: "Ronald Demann"
       person_id: "95743"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Ronald Demann"
+      person_id: "95743"
+    - department: "design"
+      role: "Assistant to the Designer"
+      name: "Robert Darling"
+      person_id: "93959"
   producers:
     - role: "producer"
       name: "Joseph Kipness"
@@ -586,6 +640,18 @@ people:
     - role: "Press Representative"
       name: "Martin Shwartz"
       person_id: "75364"
+    - role: "Martin Beck Theatre General Manager"
+      name: "Louis A Lotito"
+      person_id: "68977"
+    - role: "Company Manager"
+      name: "SM Handelsman"
+      person_id: "97709"
+    - role: "Production Stage Manager"
+      name: "Mortimer Halpern"
+      person_id: "81912"
+    - role: "Assistant Stage Manager"
+      name: "Bob Bernard"
+      person_id: "11934"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -799,6 +865,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | George Osaka; Officer Millhauser | John Wheeler | Understudy/Swing |
 | Gimlet | Herbert Surface | Understudy/Swing |
 | Jeannie | Lispet Nelson | Understudy/Swing |
+| Joe The Muzzler | Bob Bernard | Understudy/Swing |
 | Ma Maloney | Miriamne Burton | Understudy/Swing |
 
 ## Cast Replacements
@@ -820,9 +887,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Jack Lawrence, Stan Freeman |
+| Lyricist | Jack Lawrence, Stan Freeman |
 | Music Orchestrations | Philip J Lang |
 | Musical Director | Pembroke Davenport |
+| Orchestrator | Philip J Lang |
 | Vocal Arrangements | Pembroke Davenport |
+| Vocal arrangements by | Pembroke Davenport |
 | assistant musical director | Rene Wiegert |
 | lyricist | Jack Lawrence |
 | musical director | Pembroke Davenport |
@@ -843,10 +914,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Designer | Robert Darling |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Hair Design | Ronald Demann |
+| Hair Designer | Ronald Demann |
 | Lighting Design | Will Steven Armstrong |
+| Lighting Designer | Will Steven Armstrong |
 | Scenic Design | Will Steven Armstrong |
+| Scenic Designer | Will Steven Armstrong |
 | assistant to the designer | Robert Darling |
 | hair designer | Ronald De Mann |
 | lighting designer | Will Steven Armstrong |
@@ -864,11 +940,12 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Lawrence Weiner And Associates |
 | Assistant Press Representative | Paul Solomon |
-| Assistant Stage Manager | Bob D Bernard, Marty Allen |
-| Company Manager | Sam Handelsman |
+| Assistant Stage Manager | Bob Bernard, Bob D Bernard, Marty Allen |
+| Company Manager | SM Handelsman, Sam Handelsman |
 | General Manager | Philip Adler |
+| Martin Beck Theatre General Manager | Louis A Lotito |
 | Press Representative | Frank Goodman, Martin Shwartz, Robert Ganshaw |
-| Production Stage Manager | Jerry Adler, Mortimer V Halpern |
+| Production Stage Manager | Jerry Adler, Mortimer Halpern, Mortimer V Halpern |
 | Stage Manager | Nathan Caldwell Jr. |
 | advertising | Lawrence Weiner And Associates |
 | assistant press representative | Paul Solomon |
@@ -938,5 +1015,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [I Had a Ball](https://en.wikipedia.org/wiki/I_Had_a_Ball) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/i-had-a-ball-2845): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

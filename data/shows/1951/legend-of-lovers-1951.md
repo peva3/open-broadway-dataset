@@ -193,6 +193,14 @@ people:
       role: "Costume Design"
       name: "Mildred Trebor"
       person_id: "79910"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Eldon Elder"
+      person_id: "28962"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Mildred Trebor"
+      person_id: "79910"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -372,7 +380,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Mildred Trebor |
+| Costume Designer | Mildred Trebor |
 | Scenic Design | Eldon Elder |
+| Scenic Designer | Eldon Elder |
 | costume designer | Mildred Trebor |
 | scenic designer | Eldon Elder |
 
@@ -441,3 +451,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/legend-of-lovers-2164): opening-night credits, orchestra and understudies.

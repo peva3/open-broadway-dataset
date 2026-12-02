@@ -126,6 +126,10 @@ people:
       role: "Incidental Music"
       name: "Sol Kaplan"
       person_id: "100470"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Sol Kaplan"
+      person_id: "100470"
     - department: "writing"
       role: "playwright"
       name: "Lorenzo Semple Jr."
@@ -144,6 +148,10 @@ people:
       person_id: "1926"
     - department: "direction"
       role: "Staging"
+      name: "Alan Schneider"
+      person_id: "1926"
+    - department: "direction"
+      role: "Director"
       name: "Alan Schneider"
       person_id: "1926"
     - department: "design"
@@ -166,6 +174,18 @@ people:
       role: "Costume Design"
       name: "Frank Spencer"
       person_id: "35974"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Frank Spencer"
+      person_id: "35974"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
   producers:
     - role: "producer"
       name: "Robert Ellis Miller"
@@ -299,12 +319,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Sol Kaplan |
+| Incidental music by | Sol Kaplan |
 | composer (incidental music) | Sol Kaplan |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Alan Schneider |
 | Staging | Alan Schneider |
 | director (staging) | Alan Schneider |
 
@@ -313,8 +335,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Frank Spencer |
+| Costume Designer | Frank Spencer |
 | Lighting Design | Ben Edwards |
+| Lighting Designer | Ben Edwards |
 | Scenic Design | Ben Edwards |
+| Scenic Designer | Ben Edwards |
 | costume designer | Frank Spencer |
 | scenic designer | Ben Edwards |
 
@@ -374,3 +399,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/tonight-in-samarkand-2501): opening-night credits, orchestra and understudies.

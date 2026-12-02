@@ -127,6 +127,10 @@ people:
       role: "Director"
       name: "Dan Jarratt"
       person_id: "20671"
+    - department: "direction"
+      role: "Director"
+      name: "Dan Jarrett"
+      person_id: "20672"
   producers:
     - role: "producer"
       name: "John Golden"
@@ -261,7 +265,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Director | Dan Jarratt |
+| Director | Dan Jarratt, Dan Jarrett |
 | director | Dan Jarratt |
 
 ## Design
@@ -320,3 +324,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [London Calling (play)](https://en.wikipedia.org/wiki/London_Calling_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/london-calling-11236): opening-night credits, orchestra and understudies.

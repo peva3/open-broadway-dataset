@@ -154,6 +154,10 @@ people:
       role: "Incidental Music"
       name: "Alan Hovhaness"
       person_id: "1842"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Alan Hovhaness"
+      person_id: "1842"
     - department: "writing"
       role: "playwright"
       name: "Clifford Odets"
@@ -168,6 +172,10 @@ people:
       person_id: "19101"
     - department: "direction"
       role: "Staging"
+      name: "Clifford Odets"
+      person_id: "19101"
+    - department: "direction"
+      role: "Director"
       name: "Clifford Odets"
       person_id: "19101"
     - department: "design"
@@ -188,6 +196,18 @@ people:
       person_id: "pbp-ballou"
     - department: "design"
       role: "Lighting Design"
+      name: "Feder"
+      person_id: "pbp-feder"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Mordecai Gorelik"
+      person_id: "81777"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ballou"
+      person_id: "pbp-ballou"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Feder"
       person_id: "pbp-feder"
   producers:
@@ -336,12 +356,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Alan Hovhaness |
+| Incidental music by | Alan Hovhaness |
 | composer (incidental music) | Alan Hovhaness |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Clifford Odets |
 | Staging | Clifford Odets |
 | director (staging) | Clifford Odets |
 
@@ -350,8 +372,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ballou |
+| Costume Designer | Ballou |
 | Lighting Design | Feder |
+| Lighting Designer | Feder |
 | Scenic Design | Mordecai Gorelik |
+| Scenic Designer | Mordecai Gorelik |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Mordecai Gorelik |
 
@@ -410,3 +435,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Flowering Peach](https://en.wikipedia.org/wiki/The_Flowering_Peach) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-flowering-peach-2491): opening-night credits, orchestra and understudies.

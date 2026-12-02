@@ -124,6 +124,10 @@ people:
       role: "Scenic Design"
       name: "Feder"
       person_id: "pbp-feder"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Feder"
+      person_id: "pbp-feder"
   producers:
     - role: "Producer"
       name: "Shepard Traube"
@@ -271,6 +275,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Feder |
+| Scenic Designer | Feder |
 
 ## Producing and Management
 
@@ -337,4 +342,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-gioconda-smile-1813): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

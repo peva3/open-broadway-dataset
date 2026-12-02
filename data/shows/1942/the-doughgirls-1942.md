@@ -304,12 +304,20 @@ people:
       role: "Writer"
       name: "Joseph A Fields"
       person_id: "59363"
+    - department: "writing"
+      role: "Writer"
+      name: "Joseph Fields"
+      person_id: "59590"
     - department: "direction"
       role: "director (staging)"
       name: "George S Kaufman"
       person_id: "39348"
     - department: "direction"
       role: "Staging"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "direction"
+      role: "Director"
       name: "George S Kaufman"
       person_id: "39348"
     - department: "design"
@@ -328,6 +336,14 @@ people:
       role: "Lighting Design"
       name: "Albert Alloy"
       person_id: "1997"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Al Alloy"
+      person_id: "1532"
   producers:
     - role: "producer"
       name: "Max Gordon"
@@ -556,6 +572,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George S Kaufman |
 | Staging | George S Kaufman |
 | director (staging) | George S Kaufman |
 
@@ -564,7 +581,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Albert Alloy |
+| Lighting Designer | Al Alloy |
 | Scenic Design | Frederick Fox |
+| Scenic Designer | Frederick Fox |
 | lighting designer | Al Alloy |
 | scenic designer | Frederick Fox |
 
@@ -637,3 +656,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Doughgirls (play)](https://en.wikipedia.org/wiki/The_Doughgirls_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-doughgirls-1262): opening-night credits, orchestra and understudies.

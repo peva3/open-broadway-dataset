@@ -207,6 +207,18 @@ people:
       role: "Costume Design"
       name: "Albert Wolsky"
       person_id: "2293"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Albert Wolsky"
+      person_id: "2293"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Morrison"
+      person_id: "87854"
   producers:
     - role: "producer (in association with)"
       name: "Moe Septee"
@@ -251,6 +263,9 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
+    - role: "Production Stage Manager"
+      name: "Nikos Kafkalis"
+      person_id: "84878"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -401,8 +416,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Albert Wolsky |
+| Costume Designer | Albert Wolsky |
 | Lighting Design | Paul Morrison |
+| Lighting Designer | Paul Morrison |
 | Scenic Design | Paul Morrison |
+| Scenic Designer | Paul Morrison |
 | costume designer | Albert Wolsky |
 | lighting designer | Paul Morrison |
 
@@ -423,7 +441,7 @@ No music credits recorded.
 | Assistant Stage Manager | Ethel Drew, Jay Lanin |
 | General Manager | J Charles Gilbert, Philip J Smith |
 | Press Representative | Michael Sean O'Shea |
-| Production Stage Manager | Mikos Kafkalis |
+| Production Stage Manager | Mikos Kafkalis, Nikos Kafkalis |
 | press representative | Michael Sean O'Shea |
 | production stage manager | Mikos Kafkalis |
 
@@ -473,4 +491,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-jockey-club-stakes-3169): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

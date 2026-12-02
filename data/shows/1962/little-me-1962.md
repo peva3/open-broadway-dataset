@@ -519,6 +519,22 @@ people:
       role: "Vocal Arrangements"
       name: "H Clay Warnick"
       person_id: "42547"
+    - department: "music"
+      role: "Composer"
+      name: "Cy Coleman"
+      person_id: "20159"
+    - department: "music"
+      role: "Lyricist"
+      name: "Carolyn Leigh"
+      person_id: "15036"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Ralph Burns"
+      person_id: "91023"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Clay Warnick"
+      person_id: "18917"
     - department: "writing"
       role: "bookwriter"
       name: "Neil Simon"
@@ -527,6 +543,10 @@ people:
       role: "source material (based on novel)"
       name: "Patrick Dennis"
       person_id: "87168"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Neil Simon"
+      person_id: "84165"
     - department: "direction"
       role: "director"
       name: "Bob Fosse"
@@ -571,6 +591,22 @@ people:
       role: "Hair Design"
       name: "D Rusty Bonaccorso"
       person_id: "20367"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Robert Fletcher"
+      person_id: "94108"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Hair Designer"
+      name: "D Rusty Bonaccorso"
+      person_id: "20367"
   producers:
     - role: "producer"
       name: "Ernest Martin"
@@ -578,6 +614,9 @@ people:
     - role: "Producer"
       name: "Feuer &amp; Martin"
       person_id: "pbp-feuerampmartin"
+    - role: "Producer"
+      name: "Feuer  Martin"
+      person_id: "33736"
   crew:
     - role: "company manager"
       name: "Arthur Glicksman"
@@ -612,6 +651,9 @@ people:
     - role: "Press Representative"
       name: "Seymour Krawitz"
       person_id: "99379"
+    - role: "Company Manager"
+      name: "Arthur Glicksman"
+      person_id: "7018"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -967,9 +1009,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Joseph Cali |
+| Composer | Cy Coleman |
+| Lyricist | Carolyn Leigh |
 | Music Orchestrations | Ralph Burns |
 | Musical Director | Charles Sanford |
+| Orchestrator | Ralph Burns |
 | Vocal Arrangements | H Clay Warnick |
+| Vocal arrangements by | Clay Warnick |
 | assistant conductor | Joseph Cali |
 | composer | Cy Coleman |
 | dance music arranger | Fred Werner |
@@ -991,9 +1037,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Robert Fletcher |
+| Costume Designer | Robert Fletcher |
 | Hair Design | D Rusty Bonaccorso |
+| Hair Designer | D Rusty Bonaccorso |
 | Lighting Design | Robert Randolph |
+| Lighting Designer | Robert Randolph |
 | Scenic Design | Robert Randolph |
+| Scenic Designer | Robert Randolph |
 | costume designer | Robert Fletcher |
 | hair designer | D Rusty Bonaccorso |
 | scenic designer | Robert Randolph |
@@ -1002,7 +1052,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Feuer &amp; Martin |
+| Producer | Feuer  Martin, Feuer &amp; Martin |
 | producer | Ernest Martin |
 
 ## Stage Crew
@@ -1010,7 +1060,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Robert Merriman |
-| Company Manager | Marshall Young |
+| Company Manager | Arthur Glicksman, Marshall Young |
 | Press Representative | Merle Debuskey, Seymour Krawitz |
 | Production Stage Manager | Phil Friedman |
 | Stage Manager | William Dodds |
@@ -1093,5 +1143,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Little Me (musical)](https://en.wikipedia.org/wiki/Little_Me_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/little-me-2933): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

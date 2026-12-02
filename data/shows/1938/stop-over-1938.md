@@ -187,12 +187,20 @@ people:
       role: "Staging"
       name: "Worthington Miner"
       person_id: "112130"
+    - department: "direction"
+      role: "Director"
+      name: "Worthington Miner"
+      person_id: "112130"
     - department: "design"
       role: "scenic designer"
       name: "Norris Houghton"
       person_id: "85540"
     - department: "design"
       role: "Scenic Design"
+      name: "Norris Houghton"
+      person_id: "85540"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Norris Houghton"
       person_id: "85540"
   producers:
@@ -202,7 +210,19 @@ people:
     - role: "Producer"
       name: "Chase Productions, Inc"
       person_id: "pbp-chaseproductionsinc"
-  crew: []
+  crew:
+    - role: "General Manager"
+      name: "Joseph Goldin"
+      person_id: "59620"
+    - role: "Stage Manager"
+      name: "Charles Scott"
+      person_id: "16963"
+    - role: "Press Representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
+    - role: "Press Representative"
+      name: "Ted Goldsmith"
+      person_id: "103209"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -246,7 +266,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -330,6 +349,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Worthington Miner |
 | Staging | Worthington Miner |
 | director (staging) | C Worthington Miner |
 
@@ -338,6 +358,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Norris Houghton |
+| Scenic Designer | Norris Houghton |
 | scenic designer | Norris Houghton |
 
 ## Producing and Management
@@ -349,7 +370,11 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| General Manager | Joseph Goldin |
+| Press Representative | Ben Kornzweig, Ted Goldsmith |
+| Stage Manager | Charles Scott |
 
 ## Orchestra
 
@@ -380,7 +405,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -392,3 +416,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/stop-over-10710): opening-night credits, orchestra and understudies.

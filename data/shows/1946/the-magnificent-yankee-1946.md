@@ -142,6 +142,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Fanny Dixwell Holmes Alternate"
+      performer: "Sylvia Fields"
+      person_id: "ibdbp-sylviafields"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -168,6 +175,14 @@ people:
       person_id: "pbp-woodmanthompson"
     - department: "design"
       role: "Costume Design"
+      name: "Woodman Thompson"
+      person_id: "pbp-woodmanthompson"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Woodman Thompson"
+      person_id: "pbp-woodmanthompson"
+    - department: "design"
+      role: "Costume Designer"
       name: "Woodman Thompson"
       person_id: "pbp-woodmanthompson"
   producers:
@@ -298,6 +313,7 @@ No pre-Broadway engagement recorded.
 | Copeland | Christopher Marvin |
 | Dixon | Mason Curry |
 | Fanny Dixwell Holmes | Dorothy Gish |
+| Fanny Dixwell Holmes Alternate | Sylvia Fields |
 | Halloran | Bruce Bradford |
 | Hamilton | Robert Healy |
 | Henry Adams | Fleming Ward |
@@ -341,7 +357,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Woodman Thompson |
+| Costume Designer | Woodman Thompson |
 | Scenic Design | Woodman Thompson |
+| Scenic Designer | Woodman Thompson |
 | scenic designer | Thompson |
 
 ## Producing and Management
@@ -405,3 +423,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Magnificent Yankee](https://en.wikipedia.org/wiki/The_Magnificent_Yankee) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-magnificent-yankee-1766): opening-night credits, orchestra and understudies.

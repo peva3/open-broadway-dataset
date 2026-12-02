@@ -100,6 +100,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "A German Assistant Hotel Manager"
+      performer: "Fred DeCordova"
+      person_id: "36376"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -122,6 +129,10 @@ people:
       person_id: "19059"
     - department: "direction"
       role: "Staging"
+      name: "Clifford Brooke"
+      person_id: "19059"
+    - department: "direction"
+      role: "Director"
       name: "Clifford Brooke"
       person_id: "19059"
     - department: "design"
@@ -229,6 +240,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A German Assistant Hotel Manager | Fred De Cordova |
+| A German Assistant Hotel Manager | Fred DeCordova |
 | A German Assistant Hotel Manager | Frederick De Cordova |
 | A German Waiter | Walter Crane |
 | Amy Minton | Spring Byington |
@@ -261,6 +273,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Clifford Brooke |
 | Staging | Clifford Brooke |
 | director (staging) | Clifford Brooke |
 
@@ -326,3 +339,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/piper-paid-11190): opening-night credits, orchestra and understudies.

@@ -317,6 +317,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "David Bethea"
+      person_id: "21547"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -327,6 +334,10 @@ people:
       person_id: "46647"
     - department: "music"
       role: "Incidental Music"
+      name: "Herbert Kingsley"
+      person_id: "46647"
+    - department: "music"
+      role: "Incidental music by"
       name: "Herbert Kingsley"
       person_id: "46647"
     - department: "writing"
@@ -357,6 +368,14 @@ people:
       role: "Choreographer"
       name: "Felicia Sorel"
       person_id: "33588"
+    - department: "direction"
+      role: "Director"
+      name: "Alfred Lunt"
+      person_id: "3008"
+    - department: "direction"
+      role: "Director"
+      name: "John C Wilson"
+      person_id: "57054"
     - department: "design"
       role: "scenic designer"
       name: "Lemuel Ayers"
@@ -371,6 +390,14 @@ people:
       person_id: "65915"
     - department: "design"
       role: "Costume Design"
+      name: "Miles White"
+      person_id: "79944"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - department: "design"
+      role: "Costume Designer"
       name: "Miles White"
       person_id: "79944"
   producers:
@@ -511,6 +538,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Charles Swain |
 | Ensemble | Clare Keith |
 | Ensemble | David Bethe |
+| Ensemble | David Bethea |
 | Ensemble | Eloise C Uggams |
 | Ensemble | Eloise Uggams |
 | Ensemble | Fredye Marshall |
@@ -565,6 +593,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Herbert Kingsley |
+| Incidental music by | Herbert Kingsley |
 | composer (incidental music) | Herbert Kingsley |
 
 ## Direction and Choreography
@@ -572,6 +601,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Felicia Sorel |
+| Director | Alfred Lunt, John C Wilson |
 | Staging | Alfred Lunt, John C Wilson |
 | choreographer | Felicia Sorel |
 | director (staging) | John C Wilson |
@@ -581,7 +611,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Miles White |
+| Costume Designer | Miles White |
 | Scenic Design | Lemuel Ayers |
+| Scenic Designer | Lemuel Ayers |
 | costume designer | Miles White |
 | scenic designer | Lemuel Ayers |
 
@@ -650,3 +682,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-pirate-1245): opening-night credits, orchestra and understudies.

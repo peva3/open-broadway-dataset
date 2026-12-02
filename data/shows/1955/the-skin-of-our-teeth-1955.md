@@ -326,6 +326,18 @@ people:
       role: "Lighting Design"
       name: "Feder"
       person_id: "pbp-feder"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lester Polakov"
+      person_id: "66863"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Helene Pons"
+      person_id: "45824"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Feder"
+      person_id: "pbp-feder"
   producers:
     - role: "producer"
       name: "Robert Whitehead"
@@ -336,6 +348,9 @@ people:
     - role: "Producer"
       name: "The American National Theatre and Academy"
       person_id: "pbp-theamericannationaltheatreandacademy"
+    - role: "Producer"
+      name: "ANTA"
+      person_id: "ibdbp-anta"
   crew:
     - role: "general press representative"
       name: "Barry Hyams"
@@ -382,6 +397,12 @@ people:
     - role: "Associate Press Representative"
       name: "Martin Schwartz"
       person_id: "75354"
+    - role: "General Manager"
+      name: "Oscar Olesen"
+      person_id: "86252"
+    - role: "Associate Press Representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -548,8 +569,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Helene Pons |
+| Costume Designer | Helene Pons |
 | Lighting Design | Feder |
+| Lighting Designer | Feder |
 | Scenic Design | Lester Polakov |
+| Scenic Designer | Lester Polakov |
 | costume designer | Helene Pons |
 | scenic designer | Lester Polakov |
 
@@ -557,7 +581,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Robert Whitehead, The American National Theatre and Academy |
+| Producer | ANTA, Robert Whitehead, The American National Theatre and Academy |
 | producer | Robert Whitehead |
 
 ## Stage Crew
@@ -565,10 +589,10 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Frank Hamilton, Howard Fischer |
-| Associate Press Representative | Martin Schwartz |
+| Associate Press Representative | Martin Schwartz, Martin Shwartz |
 | Casting | Terry Fay |
 | Company Manager | Harold Kusell |
-| General Manager | Oscar E Olesen |
+| General Manager | Oscar E Olesen, Oscar Olesen |
 | General Press Representative | Barry Hyams |
 | Stage Manager | Philip Mathias |
 | assistant stage manager | Frank Hamilton |
@@ -626,3 +650,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Skin of Our Teeth](https://en.wikipedia.org/wiki/The_Skin_of_Our_Teeth) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-skin-of-our-teeth-anta-playhouse-vault-0000013091): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-skin-of-our-teeth-2521): opening-night credits, orchestra and understudies.

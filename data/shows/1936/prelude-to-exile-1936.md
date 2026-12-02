@@ -134,6 +134,10 @@ people:
       role: "Staging"
       name: "Philip Moeller"
       person_id: "89798"
+    - department: "direction"
+      role: "Director"
+      name: "Philip Moeller"
+      person_id: "89798"
     - department: "design"
       role: "scenic designer"
       name: "Lee Simonson"
@@ -144,6 +148,14 @@ people:
       person_id: "65733"
     - department: "design"
       role: "Costume Design"
+      name: "Lee Simonson"
+      person_id: "65733"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lee Simonson"
+      person_id: "65733"
+    - department: "design"
+      role: "Costume Designer"
       name: "Lee Simonson"
       person_id: "65733"
   producers:
@@ -282,6 +294,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Philip Moeller |
 | Staging | Philip Moeller |
 | director (staging) | Philip Moeller |
 
@@ -290,7 +303,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lee Simonson |
+| Costume Designer | Lee Simonson |
 | Scenic Design | Lee Simonson |
+| Scenic Designer | Lee Simonson |
 | scenic designer | Lee Simonson |
 
 ## Producing and Management
@@ -346,3 +361,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Prelude to Exile](https://en.wikipedia.org/wiki/Prelude_to_Exile) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/prelude-to-exile-12177): opening-night credits, orchestra and understudies.

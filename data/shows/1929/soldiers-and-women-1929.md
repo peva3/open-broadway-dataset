@@ -173,6 +173,10 @@ people:
       role: "Staging"
       name: "Jo Graham"
       person_id: "55758"
+    - department: "direction"
+      role: "Director"
+      name: "Joseph H Graham"
+      person_id: "59637"
   producers:
     - role: "producer"
       name: "Lew Cantor"
@@ -313,6 +317,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joseph H Graham |
 | Staging | Jo Graham |
 | director (staging) | Joseph H Graham |
 
@@ -372,3 +377,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Soldiers and Women](https://en.wikipedia.org/wiki/Soldiers_and_Women) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/soldiers-and-women-10922): opening-night credits, orchestra and understudies.

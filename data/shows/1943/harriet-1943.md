@@ -270,6 +270,14 @@ people:
       role: "Orchestrations"
       name: "Roland Haas"
       person_id: "95500"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Alexander Haas"
+      person_id: "2634"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Roland Haas"
+      person_id: "95500"
     - department: "writing"
       role: "playwright"
       name: "Florence Ryerson"
@@ -290,6 +298,10 @@ people:
       role: "Staging"
       name: "Elia Kazan"
       person_id: "29305"
+    - department: "direction"
+      role: "Director"
+      name: "Elia Kazan"
+      person_id: "29305"
     - department: "design"
       role: "costume designer"
       name: "Aline Bernstein"
@@ -304,6 +316,14 @@ people:
       person_id: "65915"
     - department: "design"
       role: "Costume Design"
+      name: "Aline Bernstein"
+      person_id: "3554"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - department: "design"
+      role: "Costume Designer"
       name: "Aline Bernstein"
       person_id: "3554"
   producers:
@@ -492,12 +512,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Orchestrations | Alexander Haas, Roland Haas |
+| Orchestrator | Alexander Haas, Roland Haas |
 | orchestrator | Roland Haas |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Elia Kazan |
 | Staging | Elia Kazan |
 | director (staging) | Elia Kazan |
 
@@ -506,7 +528,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Aline Bernstein |
+| Costume Designer | Aline Bernstein |
 | Scenic Design | Lemuel Ayers |
+| Scenic Designer | Lemuel Ayers |
 | costume designer | Aline Bernstein |
 | scenic designer | Lemuel Ayers |
 
@@ -574,3 +598,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/harriet-1276): opening-night credits, orchestra and understudies.

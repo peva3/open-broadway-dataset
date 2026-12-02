@@ -352,6 +352,36 @@ people:
       covers: null
       start: null
       end: null
+    - character: "John Shand"
+      performer: "Robert Busch"
+      person_id: "93828"
+      covers: null
+      start: null
+      end: null
+    - character: "James Wylie"
+      performer: "J Corkey Geil"
+      person_id: "49339"
+      covers: null
+      start: null
+      end: null
+    - character: "Alick Wylie, Venables"
+      performer: "Henry Hamilton"
+      person_id: "46168"
+      covers: null
+      start: null
+      end: null
+    - character: "Madame Marstonne, Sybil Tenterdon"
+      performer: "Jenny Lou Law"
+      person_id: "54664"
+      covers: null
+      start: null
+      end: null
+    - character: "John Shand, David Wylie"
+      performer: "Paul Ukena"
+      person_id: "88055"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -367,10 +397,26 @@ people:
       role: "Music Orchestrator"
       name: "Don Walker"
       person_id: "24133"
+    - department: "music"
+      role: "Composer"
+      name: "William Roy"
+      person_id: "111422"
+    - department: "music"
+      role: "Lyricist"
+      name: "William Roy"
+      person_id: "111422"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "writing"
       role: "source material (based on play)"
       name: "James Matthew Barrie"
       person_id: "51876"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Hugh Thomas"
+      person_id: "47742"
     - department: "direction"
       role: "director"
       name: "Michael Gordon"
@@ -387,6 +433,10 @@ people:
       role: "Choreographer"
       name: "June Graham"
       person_id: "61429"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Gordon"
+      person_id: "78712"
     - department: "design"
       role: "Scenic Design"
       name: "Raoul Pène+Du+Bois"
@@ -397,6 +447,10 @@ people:
       person_id: "91409"
     - department: "design"
       role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Peggy Clark"
       person_id: "88510"
   producers:
@@ -413,6 +467,21 @@ people:
     - role: "Stage Manager"
       name: "James Hammerstein"
       person_id: "51616"
+    - role: "Company Manager"
+      name: "Joe Moss"
+      person_id: "ibdbp-joemoss"
+    - role: "Stage Manager"
+      name: "J. Myles Putnam"
+      person_id: "ibdbp-jmylesputnam"
+    - role: "Stage Manager"
+      name: "Bruce Laffey"
+      person_id: "13201"
+    - role: "Press Representative"
+      name: "Michel Mok"
+      person_id: "79358"
+    - role: "Press Representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -547,6 +616,11 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Alick Wylie, Venables | Henry Hamilton | Understudy/Swing |
+| James Wylie | J Corkey Geil | Understudy/Swing |
+| John Shand | Robert Busch | Understudy/Swing |
+| John Shand, David Wylie | Paul Ukena | Understudy/Swing |
+| Madame Marstonne, Sybil Tenterdon | Jenny Lou Law | Understudy/Swing |
 | Maggie Wylie | Anita Ellis | Understudy/Swing |
 
 ## Cast Replacements
@@ -561,8 +635,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | William Roy |
+| Lyricist | William Roy |
 | Music Orchestrator | Don Walker |
 | Musical Director | Maurice Levine |
+| Orchestrator | Don Walker |
 | composer | William Roy |
 
 ## Direction and Choreography
@@ -570,6 +647,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | June Graham |
+| Director | Michael Gordon |
 | Staging | Michael Gordon |
 | Uncredited Director | John Fearnley |
 | director | Michael Gordon |
@@ -580,6 +658,7 @@ No guest appearances recorded.
 | --- | --- |
 | Costume Design | Raoul Pène+Du+Bois |
 | Lighting Design | Peggy Clark |
+| Lighting Designer | Peggy Clark |
 | Scenic Design | Raoul Pène+Du+Bois |
 
 ## Producing and Management
@@ -592,7 +671,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Stage Manager | James Hammerstein |
+| Company Manager | Joe Moss |
+| Press Representative | Michel Mok, Sol Jacobson |
+| Stage Manager | Bruce Laffey, J. Myles Putnam, James Hammerstein |
 | stage manager | James Hammerstein |
 
 ## Orchestra
@@ -642,3 +723,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/maggie-2218): opening-night credits, orchestra and understudies.

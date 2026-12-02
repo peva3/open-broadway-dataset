@@ -141,12 +141,20 @@ people:
       role: "Staging"
       name: "Arthur Beckhard"
       person_id: "pbp-arthurbeckhard"
+    - department: "direction"
+      role: "Director"
+      name: "Arthur J Beckhard"
+      person_id: "7085"
     - department: "design"
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
     - department: "design"
       role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Watson Barratt"
       person_id: "109569"
   producers:
@@ -159,6 +167,9 @@ people:
     - role: "Producer"
       name: "David Merrick"
       person_id: "22057"
+    - role: "Producer"
+      name: "Arthur J Beckhard"
+      person_id: "7085"
   crew: []
   orchestra: []
   replacements: []
@@ -281,6 +292,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arthur J Beckhard |
 | Staging | Arthur Beckhard |
 | director (staging) | Arthur J Beckhard |
 
@@ -289,13 +301,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Watson Barratt |
+| Scenic Designer | Watson Barratt |
 | scenic designer | Watson Barratt |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Arthur Beckhard, David Merrick |
+| Producer | Arthur Beckhard, Arthur J Beckhard, David Merrick |
 | producer | David Merrick |
 
 ## Stage Crew
@@ -343,3 +356,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/bright-boy-1400): opening-night credits, orchestra and understudies.

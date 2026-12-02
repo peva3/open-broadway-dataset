@@ -78,6 +78,10 @@ people:
       role: "Staging"
       name: "Paul Crabtree"
       person_id: "87529"
+    - department: "direction"
+      role: "Director"
+      name: "Paul Crabtree"
+      person_id: "87529"
     - department: "design"
       role: "scenic designer"
       name: "Herbert Brodkin"
@@ -92,6 +96,14 @@ people:
       person_id: "46539"
     - department: "design"
       role: "Costume Design"
+      name: "Patricia Montgomery"
+      person_id: "87058"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Herbert Brodkin"
+      person_id: "46539"
+    - department: "design"
+      role: "Costume Designer"
       name: "Patricia Montgomery"
       person_id: "87058"
   producers:
@@ -214,6 +226,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Paul Crabtree |
 | Staging | Paul Crabtree |
 | director (staging) | Paul Crabtree |
 
@@ -222,7 +235,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Patricia Montgomery |
+| Costume Designer | Patricia Montgomery |
 | Scenic Design | Herbert Brodkin |
+| Scenic Designer | Herbert Brodkin |
 | costume designer | Patricia Montgomery |
 | scenic designer | Herbert Brodkin |
 
@@ -278,3 +293,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/this-time-tomorrow-1797): opening-night credits, orchestra and understudies.

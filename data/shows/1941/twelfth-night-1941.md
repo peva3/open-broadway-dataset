@@ -203,6 +203,14 @@ people:
       role: "Costume Design"
       name: "Michael Chekhov"
       person_id: "78535"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Michael Chekhov"
+      person_id: "78535"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Michael Chekhov"
+      person_id: "78535"
   producers:
     - role: "Producer"
       name: "Michael Chekhov"
@@ -356,7 +364,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Michael Chekhov |
+| Costume Designer | Michael Chekhov |
 | Scenic Design | Michael Chekhov |
+| Scenic Designer | Michael Chekhov |
 | scenic designer | Michael Chekhov |
 
 ## Producing and Management
@@ -420,3 +430,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Twelfth Night](https://en.wikipedia.org/wiki/Twelfth_Night) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/twelfth-nightbroadway-helen-hayes-theatre-1941): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/twelfth-night-1143): opening-night credits, orchestra and understudies.

@@ -372,6 +372,10 @@ people:
       role: "Staging"
       name: "Howard Lindsay"
       person_id: "47471"
+    - department: "direction"
+      role: "Director"
+      name: "Howard Lindsay"
+      person_id: "47471"
   producers:
     - role: "producer"
       name: "The Players"
@@ -541,6 +545,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Howard Lindsay |
 | Staging | Howard Lindsay |
 | director (staging) | Howard Lindsay |
 
@@ -608,3 +613,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Beaux' Stratagem](https://en.wikipedia.org/wiki/The_Beaux%27_Stratagem) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-beaux-stratagem-9807): opening-night credits, orchestra and understudies.

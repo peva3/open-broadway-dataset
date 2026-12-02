@@ -127,6 +127,10 @@ people:
       role: "Staging"
       name: "Clarence Derwent"
       person_id: "18605"
+    - department: "direction"
+      role: "Director"
+      name: "Clarence Derwent"
+      person_id: "18605"
     - department: "design"
       role: "costume designer"
       name: "Noel Taylor"
@@ -141,6 +145,14 @@ people:
       person_id: "111243"
     - department: "design"
       role: "Costume Design"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William Noel Saulter"
+      person_id: "111243"
+    - department: "design"
+      role: "Costume Designer"
       name: "Noel Taylor"
       person_id: "85110"
   producers:
@@ -273,6 +285,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Clarence Derwent |
 | Staging | Clarence Derwent |
 | director (staging) | Clarence Derwent |
 
@@ -281,7 +294,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Noel Taylor |
+| Costume Designer | Noel Taylor |
 | Scenic Design | William Noel Saulter |
+| Scenic Designer | William Noel Saulter |
 | costume designer | Noel Taylor |
 | scenic designer | William Noel Saulter |
 
@@ -339,3 +354,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-haven-1480): opening-night credits, orchestra and understudies.

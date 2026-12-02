@@ -209,6 +209,10 @@ people:
       role: "Choral music"
       name: "Michael Small"
       person_id: "pbp-michaelsmall"
+    - department: "music"
+      role: "Choral music by"
+      name: "Michael Small"
+      person_id: "pbp-michaelsmall"
     - department: "writing"
       role: "Writer"
       name: "Euripides"
@@ -261,6 +265,18 @@ people:
       role: "Lighting Design"
       name: "Marc B Weiss"
       person_id: "71979"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert D Mitchell"
+      person_id: "93952"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Marc B Weiss"
+      person_id: "71979"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -305,6 +321,9 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -441,6 +460,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choral music | Michael Small |
+| Choral music by | Michael Small |
 
 ## Direction and Choreography
 
@@ -458,8 +478,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Nancy Potts |
+| Costume Designer | Nancy Potts |
 | Lighting Design | Marc B Weiss |
+| Lighting Designer | Marc B Weiss |
 | Scenic Design | Robert D Mitchell |
+| Scenic Designer | Robert D Mitchell |
 | costume designer | Nancy Potts |
 | lighting designer | Marc B Weiss |
 | scenic designer | Robert D Mitchell |
@@ -475,7 +498,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, The Blaine Thompson Agency |
 | Company Manager | William Conn |
 | General Press Representative | Merle Debuskey |
 | Press Representative | Leo Stern |
@@ -538,3 +561,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Medea (play)](https://en.wikipedia.org/wiki/Medea_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/medea-3168): opening-night credits, orchestra and understudies.

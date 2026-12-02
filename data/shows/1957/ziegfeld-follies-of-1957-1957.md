@@ -762,6 +762,30 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Dancer, Singer, The Boy"
+      performer: "Ron Cecill"
+      person_id: "95604"
+      covers: null
+      start: null
+      end: null
+    - character: "Juvenile Delinquent, Mr. Wedgecliffe, Harriet, Singer, The Original Cast"
+      performer: "Alan Conroy"
+      person_id: "pbp-alanconroy"
+      covers: null
+      start: null
+      end: null
+    - character: "Passenger, Agent, The Original Cast"
+      performer: "Robert Feyti"
+      person_id: "94094"
+      covers: null
+      start: null
+      end: null
+    - character: "Singer"
+      performer: "Anne Lorraine"
+      person_id: "pbp-annelorraine"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -791,6 +815,138 @@ people:
       person_id: "pbp-bobnoelneter"
     - department: "music"
       role: "Vocal Arrangements"
+      name: "Earl Rogers"
+      person_id: "26430"
+    - department: "music"
+      role: "Composer"
+      name: "Jack Lawrence"
+      person_id: "50406"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Myers"
+      person_id: "92998"
+    - department: "music"
+      role: "Composer"
+      name: "Herman Hupfeld"
+      person_id: "pbp-hermanhupfeld"
+    - department: "music"
+      role: "Composer"
+      name: "Howard Dietz"
+      person_id: "47391"
+    - department: "music"
+      role: "Composer"
+      name: "Sammy Fain"
+      person_id: "98276"
+    - department: "music"
+      role: "Composer"
+      name: "David Rogers"
+      person_id: "22205"
+    - department: "music"
+      role: "Composer"
+      name: "Colin Romoff"
+      person_id: "19336"
+    - department: "music"
+      role: "Composer"
+      name: "Dean Fuller"
+      person_id: "22570"
+    - department: "music"
+      role: "Composer"
+      name: "Marshall Barer"
+      person_id: "74970"
+    - department: "music"
+      role: "Composer"
+      name: "Carolyn Leigh"
+      person_id: "15036"
+    - department: "music"
+      role: "Composer"
+      name: "Philip Springer"
+      person_id: "pbp-philipspringer"
+    - department: "music"
+      role: "Composer"
+      name: "Tony Velone"
+      person_id: "105985"
+    - department: "music"
+      role: "Composer"
+      name: "Larry Spier"
+      person_id: "pbp-larryspier"
+    - department: "music"
+      role: "Composer"
+      name: "Uhpio Minucci"
+      person_id: "pbp-uhpiominucci"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jack Lawrence"
+      person_id: "50406"
+    - department: "music"
+      role: "Lyricist"
+      name: "Richard Myers"
+      person_id: "92998"
+    - department: "music"
+      role: "Lyricist"
+      name: "Herman Hupfeld"
+      person_id: "pbp-hermanhupfeld"
+    - department: "music"
+      role: "Lyricist"
+      name: "Howard Dietz"
+      person_id: "47391"
+    - department: "music"
+      role: "Lyricist"
+      name: "Sammy Fain"
+      person_id: "98276"
+    - department: "music"
+      role: "Lyricist"
+      name: "David Rogers"
+      person_id: "22205"
+    - department: "music"
+      role: "Lyricist"
+      name: "Colin Romoff"
+      person_id: "19336"
+    - department: "music"
+      role: "Lyricist"
+      name: "Dean Fuller"
+      person_id: "22570"
+    - department: "music"
+      role: "Lyricist"
+      name: "Marshall Barer"
+      person_id: "74970"
+    - department: "music"
+      role: "Lyricist"
+      name: "Carolyn Leigh"
+      person_id: "15036"
+    - department: "music"
+      role: "Lyricist"
+      name: "Philip Springer"
+      person_id: "pbp-philipspringer"
+    - department: "music"
+      role: "Lyricist"
+      name: "Tony Velone"
+      person_id: "105985"
+    - department: "music"
+      role: "Lyricist"
+      name: "Larry Spier"
+      person_id: "pbp-larryspier"
+    - department: "music"
+      role: "Lyricist"
+      name: "Uhpio Minucci"
+      person_id: "pbp-uhpiominucci"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Russell Bennett"
+      person_id: "96925"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Bill Stegmeyer"
+      person_id: "11291"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Joe Glover"
+      person_id: "56331"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Bob Noelneter"
+      person_id: "pbp-bobnoelneter"
+    - department: "music"
+      role: "Vocal arrangements by"
       name: "Earl Rogers"
       person_id: "26430"
     - department: "writing"
@@ -825,6 +981,30 @@ people:
       role: "Sketch Editor"
       name: "Arnold M. Auerbach"
       person_id: "pbp-arnoldmauerbach"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Arnie Rosen"
+      person_id: "pbp-arnierosen"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Coleman Jacoby"
+      person_id: "pbp-colemanjacoby"
+    - department: "writing"
+      role: "Sketches by"
+      name: "David Rogers"
+      person_id: "22205"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Alan Jeffreys"
+      person_id: "pbp-alanjeffreys"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Maxwell Grant"
+      person_id: "pbp-maxwellgrant"
+    - department: "writing"
+      role: "Sketch Editor"
+      name: "Arnold Auerbach"
+      person_id: "6695"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Frank Wagner"
@@ -853,6 +1033,14 @@ people:
       role: "Asst. to the Choreographer"
       name: "Merritt Thompson"
       person_id: "78300"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Milton Stern"
+      person_id: "80149"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Merritt Thompson"
+      person_id: "78300"
     - department: "design"
       role: "scenic designer"
       name: "Raoul Pène+Du+Bois"
@@ -867,6 +1055,10 @@ people:
       person_id: "91409"
     - department: "design"
       role: "Lighting Design"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Paul Morrison"
       person_id: "87854"
   producers:
@@ -913,6 +1105,9 @@ people:
     - role: "Press Assistant"
       name: "Bob Feinberg"
       person_id: "11983"
+    - role: "Press Representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1143,16 +1338,20 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Agent; The Rajah | Ed Powell | Understudy/Swing |
+| Dancer, Singer, The Boy | Ron Cecill | Understudy/Swing |
 | Dancer; Singer; The Boy | Ronald Cecill | Understudy/Swing |
 | Dancer; Singer; The Girl | Mary Jane Doerr | Understudy/Swing |
 | First Girl; Secretary; Ziegfeld Girl | Susan Shaute | Understudy/Swing |
 | Harriet; Juvenile Delinquent; Mr. Wedgecliffe; Singer; The Original Cast | Gene Wesson | Understudy/Swing |
+| Juvenile Delinquent, Mr. Wedgecliffe, Harriet, Singer, The Original Cast | Alan Conroy | Understudy/Swing |
 | Lola La Moundsville; Singer | Frances Koll | Understudy/Swing |
 | Maitre D' | Gene Varrone | Understudy/Swing |
 | Nautch Dancer; Page Girl; Singer | Vicki Barrett | Understudy/Swing |
+| Passenger, Agent, The Original Cast | Robert Feyti | Understudy/Swing |
 | Passenger; Ziegfeldian | Bruce Laffey | Understudy/Swing |
 | Second Girl; Ziegfeldian | Nancy Hachenberg | Understudy/Swing |
 | Singer | Paula Wayne | Understudy/Swing |
+| Singer | Anne Lorraine | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1174,15 +1373,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Carolyn Leigh, Colin Romoff, David Rogers, Dean Fuller, Herman Hupfeld, Howard Dietz, Jack Lawrence, Larry Spier, Marshall Barer, Philip Springer, Richard Myers, Sammy Fain, Tony Velone, Uhpio Minucci |
+| Lyricist | Carolyn Leigh, Colin Romoff, David Rogers, Dean Fuller, Herman Hupfeld, Howard Dietz, Jack Lawrence, Larry Spier, Marshall Barer, Philip Springer, Richard Myers, Sammy Fain, Tony Velone, Uhpio Minucci |
 | Music Orchestrations | Bill Stegmeyer, Bob Noelneter, Joe Glover, Robert Russell Bennett |
 | Musical Director | Max Meth |
+| Orchestrator | Bill Stegmeyer, Bob Noelneter, Joe Glover, Russell Bennett |
 | Vocal Arrangements | Earl Rogers |
+| Vocal arrangements by | Earl Rogers |
 | vocal music arranger | Earl Rogers |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Milton Stern |
+| Assistant. to the Choreographer | Merritt Thompson |
 | Asst. to the Choreographer | Merritt Thompson |
 | Director | John Kennedy |
 | Musical Staging | Frank Wagner |
@@ -1197,6 +1402,7 @@ No guest appearances recorded.
 | --- | --- |
 | Costume Design | Raoul Pène+Du+Bois |
 | Lighting Design | Paul Morrison |
+| Lighting Designer | Paul Morrison |
 | Scenic Design | Raoul Pène+Du+Bois |
 | scenic designer | Raoul Pène+Du+Bois |
 
@@ -1213,7 +1419,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | William Hellinger |
 | Company Manager | Morry Efron |
 | Press Assistant | Bob Feinberg |
-| Press Representative | Anne Sloper, Karl N Bernstein |
+| Press Representative | Anne Sloper, Karl Bernstein, Karl N Bernstein |
 | Production Stage Manager | Milton Stern |
 | Stage Manager | Bruce Laffey |
 | assistant stage manager | William Hellinger |
@@ -1282,4 +1488,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/ziegfeld-follies-of-1957-2620): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

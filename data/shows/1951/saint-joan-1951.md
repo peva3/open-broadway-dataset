@@ -287,6 +287,10 @@ people:
       role: "Incidental Music"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Lehman Engel"
+      person_id: "65787"
     - department: "writing"
       role: "playwright"
       name: "George Bernard Shaw"
@@ -295,6 +299,10 @@ people:
       role: "Writer"
       name: "George Bernard Shaw"
       person_id: "38378"
+    - department: "writing"
+      role: "Writer"
+      name: "Bernard Shaw"
+      person_id: "ibdbp-bernardshaw"
     - department: "direction"
       role: "director"
       name: "Margaret Webster"
@@ -317,6 +325,18 @@ people:
       person_id: "29358"
     - department: "design"
       role: "Costume Design"
+      name: "Elinor Robbins"
+      person_id: "29358"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Richard Harrison Senie"
+      person_id: "92798"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Elinor Robbins"
+      person_id: "29358"
+    - department: "design"
+      role: "Costume Designer"
       name: "Elinor Robbins"
       person_id: "29358"
   producers:
@@ -575,6 +595,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Lehman Engel |
+| Incidental music by | Lehman Engel |
 | composer (incidental music) | Lehman Engel |
 
 ## Direction and Choreography
@@ -589,7 +610,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Elinor Robbins |
+| Costume Designer | Elinor Robbins |
 | Scenic Design | Elinor Robbins, Richard Harrison Senie |
+| Scenic Designer | Elinor Robbins, Richard Harrison Senie |
 | scenic designer | Richard Harrison Senie |
 
 ## Producing and Management
@@ -685,4 +708,5 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Saint Joan (play)](https://en.wikipedia.org/wiki/Saint_Joan_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/saint-joan-cort-theatre-vault-0000003557): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/saint-joan-1961): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

@@ -141,6 +141,10 @@ people:
       role: "Staging"
       name: "José Ruben"
       person_id: "60423"
+    - department: "direction"
+      role: "Director"
+      name: "José Ruben"
+      person_id: "60423"
   producers:
     - role: "producer"
       name: "H M Hayman"
@@ -148,6 +152,9 @@ people:
     - role: "Producer"
       name: "H M Hayman"
       person_id: "42659"
+    - role: "Producer"
+      name: "W. P. Farnsworth"
+      person_id: "ibdbp-wpfarnsworth"
   crew: []
   orchestra: []
   replacements: []
@@ -270,6 +277,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | José Ruben |
 | Staging | José Ruben |
 | director (staging) | José Ruben |
 
@@ -281,7 +289,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | H M Hayman |
+| Producer | H M Hayman, W. P. Farnsworth |
 | producer | H M Hayman |
 
 ## Stage Crew
@@ -329,3 +337,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/first-mortgage-10952): opening-night credits, orchestra and understudies.

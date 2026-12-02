@@ -224,6 +224,18 @@ people:
       role: "Lighting Design"
       name: "Gerald Feil"
       person_id: "39869"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Messel"
+      person_id: "85981"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Oliver Messel"
+      person_id: "85981"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Gerald Feil"
+      person_id: "39869"
   producers:
     - role: "producer"
       name: "Norman Twain"
@@ -424,8 +436,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Oliver Messel |
+| Costume Designer | Oliver Messel |
 | Lighting Design | Gerald Feil |
+| Lighting Designer | Gerald Feil |
 | Scenic Design | Oliver Messel |
+| Scenic Designer | Oliver Messel |
 | lighting designer | Gerald Feil |
 | scenic designer | Oliver Messel |
 
@@ -497,4 +512,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/traveller-without-luggage-3210): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

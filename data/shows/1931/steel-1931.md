@@ -197,6 +197,10 @@ people:
       role: "Staging"
       name: "John Wexley"
       person_id: "58822"
+    - department: "direction"
+      role: "Director"
+      name: "John Wexley"
+      person_id: "58822"
   producers:
     - role: "producer"
       name: "Inc. Richard Geist"
@@ -334,6 +338,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Wexley |
 | Staging | John Wexley |
 | director (staging) | John Wexley |
 
@@ -393,3 +398,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/steel-11445): opening-night credits, orchestra and understudies.

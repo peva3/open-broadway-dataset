@@ -113,6 +113,10 @@ people:
       role: "Staging"
       name: "John Huston"
       person_id: "57775"
+    - department: "direction"
+      role: "Director"
+      name: "John Huston"
+      person_id: "57775"
     - department: "design"
       role: "scenic designer"
       name: "Lawrence Goldwasser"
@@ -123,6 +127,14 @@ people:
       person_id: "65335"
     - department: "design"
       role: "Lighting Design"
+      name: "Feder"
+      person_id: "pbp-feder"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lawrence Goldwasser"
+      person_id: "65299"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Feder"
       person_id: "pbp-feder"
   producers:
@@ -250,6 +262,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Huston |
 | Staging | John Huston |
 | director (staging) | John Huston |
 
@@ -258,7 +271,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Feder |
+| Lighting Designer | Feder |
 | Scenic Design | Lawrence L Goldwasser |
+| Scenic Designer | Lawrence Goldwasser |
 | scenic designer | Lawrence Goldwasser |
 
 ## Producing and Management
@@ -313,3 +328,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-passenger-to-bali-13238): opening-night credits, orchestra and understudies.

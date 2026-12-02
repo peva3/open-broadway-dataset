@@ -407,12 +407,40 @@ people:
       role: "Vocal Arrangements"
       name: "Joyce Brown"
       person_id: "60489"
+    - department: "music"
+      role: "Composer"
+      name: "Galt MacDermot"
+      person_id: "37568"
+    - department: "music"
+      role: "Lyricist"
+      name: "Christopher Gore"
+      person_id: "18080"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Joyce Brown"
+      person_id: "60489"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Horace Ott"
+      person_id: "47298"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Danny Hurd"
+      person_id: "pbp-dannyhurd"
     - department: "writing"
       role: "bookwriter"
       name: "Judith Ross"
       person_id: "60731"
     - department: "writing"
       role: "Writer"
+      name: "Judith Ross"
+      person_id: "60731"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Christopher Gore"
+      person_id: "18080"
+    - department: "writing"
+      role: "Book Writer"
       name: "Judith Ross"
       person_id: "60731"
     - department: "direction"
@@ -463,6 +491,26 @@ people:
       role: "Sound Design"
       name: "Jack Shearing"
       person_id: "50650"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Bury"
+      person_id: "57003"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John Bury"
+      person_id: "57003"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Lloyd Burlingame"
+      person_id: "68218"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jack Shearing"
+      person_id: "50650"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Jay Moore"
+      person_id: "53326"
   producers:
     - role: "producer"
       name: "Barnard S Straus"
@@ -662,10 +710,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Galt MacDermot |
+| Lyricist | Christopher Gore |
 | Music Orchestrations | Danny Hurd, Horace Ott |
 | Musical Director | Thomas Pierson |
-| Orchestrator | Bhen Lanzaroni |
+| Orchestrator | Bhen Lanzaroni, Danny Hurd, Horace Ott |
 | Vocal Arrangements | Joyce Brown |
+| Vocal arrangements by | Joyce Brown |
 | composer | Galt MacDermot |
 | lyricist | Christopher Gore |
 | musical director | Thomas Pierson |
@@ -686,10 +737,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Jay Moore |
 | Costume Design | John Bury |
+| Costume Designer | John Bury |
 | Lighting Design | Lloyd Burlingame |
+| Lighting Designer | Lloyd Burlingame |
 | Scenic Design | John Bury |
+| Scenic Designer | John Bury |
 | Sound Design | Jack Shearing |
+| Sound Designer | Jack Shearing |
 | costume designer | John Bury |
 | lighting designer | Lloyd Burlingame |
 | sound designer | Jack Shearing |
@@ -762,3 +818,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Via Galactica](https://en.wikipedia.org/wiki/Via_Galactica) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/via-galactica-3155): opening-night credits, orchestra and understudies.

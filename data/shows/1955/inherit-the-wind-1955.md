@@ -478,6 +478,18 @@ people:
       role: "Lighting Design"
       name: "Feder"
       person_id: "pbp-feder"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ruth Morley"
+      person_id: "97332"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Feder"
+      person_id: "pbp-feder"
   producers:
     - role: "producer"
       name: "Herman Shumlin"
@@ -525,6 +537,9 @@ people:
     - role: "General Manager"
       name: "Thomas Kilpatrick"
       person_id: "104588"
+    - role: "General Manager"
+      name: "Barney Klawans"
+      person_id: "8467"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1034,8 +1049,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ruth Morley |
+| Costume Designer | Ruth Morley |
 | Lighting Design | Feder |
+| Lighting Designer | Feder |
 | Scenic Design | Peter Larkin |
+| Scenic Designer | Peter Larkin |
 | costume designer | Ruth Morley |
 | scenic designer | Peter Larkin |
 
@@ -1051,7 +1069,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Thomas Kilpatrick |
+| General Manager | Barney Klawans, Thomas Kilpatrick |
 | General Press Representative | Leo Freedman |
 | General Stage Manager | Lucia Victor |
 | Production Stage Manager | Burry Fredrik, Lucia Victor |
@@ -1121,5 +1139,6 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Inherit the Wind (play)](https://en.wikipedia.org/wiki/Inherit_the_Wind_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/inherit-the-wind-national-theatre-vault-0000002784): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/inherit-the-wind-2514): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

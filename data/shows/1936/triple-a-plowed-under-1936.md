@@ -70,6 +70,10 @@ people:
       role: "Incidental Music"
       name: "Lee Wainer"
       person_id: "65759"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Lee Wainer"
+      person_id: "65759"
     - department: "writing"
       role: "Sketch Writing Supervisor"
       name: "Morris Watson"
@@ -78,6 +82,18 @@ people:
       role: "Sketch Writing Supervisor"
       name: "Howard Cushman"
       person_id: "pbp-howardcushman"
+    - department: "writing"
+      role: "News sketches written by 70 news reporters under the supervision of"
+      name: "Morris Watson"
+      person_id: "81893"
+    - department: "writing"
+      role: "News sketches written by 70 news reporters under the supervision of"
+      name: "Howard Cushman"
+      person_id: "pbp-howardcushman"
+    - department: "writing"
+      role: "Dramatized by 15 dramatists including"
+      name: "Arthur Arent"
+      person_id: "6824"
     - department: "direction"
       role: "director"
       name: "Joseph Losey"
@@ -96,6 +112,10 @@ people:
       person_id: "47097"
     - department: "design"
       role: "Scenic Design"
+      name: "Hjalmer Hermanson"
+      person_id: "47097"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Hjalmer Hermanson"
       person_id: "47097"
   producers:
@@ -223,6 +243,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Lee Wainer |
+| Incidental music by | Lee Wainer |
 | composer (incidental music) | Lee Wainer |
 
 ## Direction and Choreography
@@ -237,6 +258,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Hjalmer Hermanson |
+| Scenic Designer | Hjalmer Hermanson |
 | scenic designer | Hjalmer Hermanson |
 
 ## Producing and Management
@@ -296,3 +318,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Triple-A Plowed Under](https://en.wikipedia.org/wiki/Triple-A_Plowed_Under) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/triple-a-plowed-under-12074): opening-night credits, orchestra and understudies.

@@ -212,6 +212,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sailor"
+      performer: "John Seymour"
+      person_id: "58534"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -222,6 +229,10 @@ people:
       person_id: "71208"
     - department: "music"
       role: "Incidental Music"
+      name: "Macklin Marrow"
+      person_id: "71208"
+    - department: "music"
+      role: "Incidental music by"
       name: "Macklin Marrow"
       person_id: "71208"
     - department: "writing"
@@ -244,6 +255,10 @@ people:
       role: "Staging"
       name: "Robert Edmond Jones"
       person_id: "94044"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
     - department: "design"
       role: "costume designer"
       name: "Millia Davenport"
@@ -254,6 +269,14 @@ people:
       person_id: "94044"
     - department: "design"
       role: "Costume Design"
+      name: "Millia Davenport"
+      person_id: "79970"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
+    - department: "design"
+      role: "Costume Designer"
       name: "Millia Davenport"
       person_id: "79970"
   producers:
@@ -371,6 +394,7 @@ No pre-Broadway engagement recorded.
 | Prologue | Walter Hampden |
 | Sailor | Jack Benwell |
 | Sailor | John Davenport Seymour |
+| Sailor | John Seymour |
 | Sailor | Neil Skinner |
 | Sailor | Richard Ellington |
 | Scandal | Leo G Carroll |
@@ -402,12 +426,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Macklin Marrow |
+| Incidental music by | Macklin Marrow |
 | composer (incidental music) | Macklin Marrow |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Edmond Jones |
 | Staging | Robert Edmond Jones |
 | director (staging) | Robert Edmond Jones |
 
@@ -416,7 +442,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Millia Davenport |
+| Costume Designer | Millia Davenport |
 | Scenic Design | Robert Edmond Jones |
+| Scenic Designer | Robert Edmond Jones |
 | costume designer | Millia Davenport |
 
 ## Producing and Management
@@ -473,3 +501,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Love for Love](https://en.wikipedia.org/wiki/Love_for_Love) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/love-for-love-1004): opening-night credits, orchestra and understudies.

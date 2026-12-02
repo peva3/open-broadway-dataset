@@ -303,6 +303,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Orrin Short"
+      performer: "Bob Lewis"
+      person_id: "ibdbp-boblewis"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -331,12 +338,20 @@ people:
       role: "Staging"
       name: "Lee Strasberg"
       person_id: "65741"
+    - department: "direction"
+      role: "Director"
+      name: "Lee Strasberg"
+      person_id: "65741"
     - department: "design"
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
     - department: "design"
       role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Watson Barratt"
       person_id: "109569"
   producers:
@@ -349,6 +364,9 @@ people:
     - role: "Producer"
       name: "The Group Theatre Company"
       person_id: "pbp-thegrouptheatrecompany"
+    - role: "Producer"
+      name: "The Group Theatre"
+      person_id: "ibdbp-thegrouptheatre"
   crew: []
   orchestra: []
   replacements: []
@@ -449,6 +467,7 @@ No pre-Broadway engagement recorded.
 | Mrs. Samuel Griffiths; Working Girl | Virginia Stevens |
 | Orrin Short | Robert Lewis |
 | Orrin Short | Robert Lewis |
+| Orrin Short | Bob Lewis |
 | Party Guest | Wendell K Phillips |
 | Party Guest | Wendell Phillips |
 | Party Guest | Whitney Bourne |
@@ -497,6 +516,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Lee Strasberg |
 | Staging | Lee Strasberg |
 | director (staging) | Lee Strasberg |
 
@@ -505,13 +525,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Watson Barratt |
+| Scenic Designer | Watson Barratt |
 | scenic designer | Watson Barratt |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Milton Shubert, The Group Theatre Company |
+| Producer | Milton Shubert, The Group Theatre, The Group Theatre Company |
 | producer | Theatre |
 
 ## Stage Crew
@@ -559,3 +580,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/case-of-clyde-griffiths-12106): opening-night credits, orchestra and understudies.

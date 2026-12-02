@@ -338,6 +338,14 @@ people:
       role: "Costume Design"
       name: "Jocelyn Herbert"
       person_id: "56168"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jocelyn Herbert"
+      person_id: "56168"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jocelyn Herbert"
+      person_id: "56168"
   producers:
     - role: "producer"
       name: "David Merrick"
@@ -354,6 +362,9 @@ people:
     - role: "Associate Producer"
       name: "Neil C Hartley"
       person_id: "84107"
+    - role: "Associate Producer"
+      name: "Neil Hartley"
+      person_id: "84128"
   crew:
     - role: "stage manager"
       name: "B Lester"
@@ -403,6 +414,12 @@ people:
     - role: "Advertising"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "Company Manager"
+      name: "Eugene Wolsk"
+      person_id: "32479"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -618,14 +635,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jocelyn Herbert |
+| Costume Designer | Jocelyn Herbert |
 | Scenic Design | Jocelyn Herbert |
+| Scenic Designer | Jocelyn Herbert |
 | costume designer | Jocelyn Herbert |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Neil C Hartley |
+| Associate Producer | Neil C Hartley, Neil Hartley |
 | Producer | David Merrick |
 | associate producer | Neil Hartley |
 | producer | David Merrick |
@@ -635,8 +654,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
-| Company Manager | Eugene V Wolsk |
+| Advertising | Blaine Thompson, Fred Golden, The Blaine Thompson Agency |
+| Company Manager | Eugene V Wolsk, Eugene Wolsk |
 | General Manager | Jack Schlissel |
 | General Press Representative | David Powers, Harvey B Sabinson, Lee Solters |
 | Press Representative | Mitchell Erickson |
@@ -741,5 +760,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Luther (play)](https://en.wikipedia.org/wiki/Luther_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/luther-3018): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

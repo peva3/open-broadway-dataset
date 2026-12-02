@@ -240,6 +240,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Chee Moo (Kind Mother)"
+      performer: "Mrs. Charles Coburn"
+      person_id: "ibdbp-mrscharlescoburn"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Loy Gong"
+      performer: "Norman St. Clair Hales"
+      person_id: "ibdbp-normanstclairhales"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -264,6 +278,10 @@ people:
       role: "Staging"
       name: "J. Harry Benrimo"
       person_id: "pbp-jharrybenrimo"
+    - department: "direction"
+      role: "Director"
+      name: "J. Harry Benrimo"
+      person_id: "pbp-jharrybenrimo"
   producers:
     - role: "producer"
       name: "Charles Coburn"
@@ -274,6 +292,9 @@ people:
     - role: "Producer"
       name: "Ivah Wills Coburn"
       person_id: "49089"
+    - role: "Producer"
+      name: "Mrs. Charles Coburn"
+      person_id: "ibdbp-mrscharlescoburn"
   crew: []
   orchestra: []
   replacements: []
@@ -366,6 +387,7 @@ No pre-Broadway engagement recorded.
 | Assistant Property Man | Shepperd Strudwick |
 | Chee Moo (Kind Mother) | Ivah Wills Coburn |
 | Chee Moo (Kind Mother) | Charles Coburn |
+| Chee Moo (Kind Mother) | Mrs. Charles Coburn |
 | Chorus | Charles Coburn |
 | Chorus | Charles Coburn |
 | Chow Wan (Autumn Cloud) | Marjorie Dille |
@@ -377,6 +399,7 @@ No pre-Broadway engagement recorded.
 | Lee Sin; Loy Gong | N. St. Clair Hales |
 | Ling Wong (Spirit); Tai Fah Min (Great Painted Face) | Henry Stillman |
 | Loy Gong | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Loy Gong | Norman St. Clair Hales |
 | Maid; Mow Dan Fah (Peony) | Marie J Simpson |
 | Mow Dan Fah (Peony) | Marie J Simpson |
 | Moy Fah Loy (Plum Blossom) | Mary Hutchinson |
@@ -413,6 +436,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | J. Harry Benrimo |
 | Staging | J. Harry Benrimo |
 | director (staging) | Benrimo |
 
@@ -424,7 +448,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Charles Coburn, Ivah Wills Coburn |
+| Producer | Charles Coburn, Ivah Wills Coburn, Mrs. Charles Coburn |
 | producer | Charles Coburn |
 
 ## Stage Crew
@@ -472,3 +496,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-yellow-jacket-10768): opening-night credits, orchestra and understudies.

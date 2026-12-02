@@ -128,6 +128,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Abraham McCranie"
+      performer: "Julius Bledsoe"
+      person_id: "61330"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lonnie McCranie"
+      performer: "H Ben Smith"
+      person_id: "42523"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -159,6 +173,9 @@ people:
     - role: "Producer"
       name: "Provincetown Playhouse Guild Association"
       person_id: "pbp-provincetownplayhouseguildassociation"
+    - role: "Producer"
+      name: "The Provincetown Players"
+      person_id: "103883"
   crew: []
   orchestra: []
   replacements: []
@@ -253,6 +270,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Abraham McCranie | Frank Wilson |
+| Abraham McCranie | Julius Bledsoe |
 | Bud Gaskins | Frank Wilson |
 | Colonel McCranie | L Rufus Hill |
 | Douglass McCranie | R J Huey |
@@ -261,6 +279,7 @@ No pre-Broadway engagement recorded.
 | Lanie Horton | Armithine Lattimer |
 | Lije Hunneycutt | Thomas Mosley |
 | Lonnie McCranie | George Denny |
+| Lonnie McCranie | H Ben Smith |
 | Muh Hack | Abbie Mitchell Cook |
 | Muh Mack | Abbie Mitchell |
 | Neilly McNeill | Stanley Greene |
@@ -301,7 +320,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Provincetown Playhouse Guild Association |
+| Producer | Provincetown Playhouse Guild Association, The Provincetown Players |
 | producer | Provincetown Playhouse |
 
 ## Stage Crew
@@ -350,3 +369,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [In Abraham's Bosom](https://en.wikipedia.org/wiki/In_Abraham%27s_Bosom) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/in-abrahams-bosom-10194): opening-night credits, orchestra and understudies.

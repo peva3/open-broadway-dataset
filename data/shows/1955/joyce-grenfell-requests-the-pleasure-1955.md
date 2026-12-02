@@ -82,6 +82,22 @@ people:
       role: "Additional Orchestrations"
       name: "Clare Grundman"
       person_id: "18568"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Addinsell"
+      person_id: "92459"
+    - department: "music"
+      role: "Lyricist"
+      name: "Joyce Grenfell"
+      person_id: "60514"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Clare Grundman"
+      person_id: "18568"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Joyce Grenfell"
+      person_id: "60514"
     - department: "direction"
       role: "director (staging)"
       name: "Laurier Lister"
@@ -114,12 +130,20 @@ people:
       role: "Choreographer"
       name: "Irving Davies"
       person_id: "48737"
+    - department: "direction"
+      role: "Director"
+      name: "Laurier Lister"
+      person_id: "65211"
     - department: "design"
       role: "scenic designer"
       name: "Victor Stiebel"
       person_id: "107246"
     - department: "design"
       role: "Lighting Design"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Paul Morrison"
       person_id: "87854"
   producers:
@@ -268,6 +292,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestrations | Clare Grundman |
+| Additional orchestrations by | Clare Grundman |
+| Composer | Richard Addinsell |
+| Lyricist | Joyce Grenfell |
 | Musical Director | George Bauer |
 | composer | Richard Addinsell |
 | composer (additional music) | Donald Swann |
@@ -278,6 +305,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Alfred Rodrigues, Beryl Kaye, Irving Davies, John Heawood, Paddy Stone, Wendy Toye |
+| Director | Laurier Lister |
 | Staging | Laurier Lister |
 | director (staging) | Laurier Lister |
 
@@ -286,6 +314,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Paul Morrison |
+| Lighting Designer | Paul Morrison |
 | scenic designer | Victor Stiebel |
 
 ## Producing and Management
@@ -354,3 +383,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/joyce-grenfell-requests-the-pleasure-2536): opening-night credits, orchestra and understudies.

@@ -179,7 +179,7 @@ people:
       note: null
     - character: "Captain Moulignat; Second Moving Man"
       performer: "Dale Johnson"
-      person_id: "pbp-dalejohnson"
+      person_id: "ibdbp-dalejohnson"
       billing: null
       start: null
       end: null

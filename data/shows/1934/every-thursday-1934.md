@@ -113,8 +113,16 @@ people:
       role: "Staging"
       name: "Theodore Viehman"
       person_id: "104209"
+    - department: "direction"
+      role: "Director"
+      name: "Theodore Viehman"
+      person_id: "104209"
     - department: "design"
       role: "scenic designer"
+      name: "Ackerman Studio"
+      person_id: "639"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Ackerman Studio"
       person_id: "639"
   producers:
@@ -242,6 +250,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Theodore Viehman |
 | Staging | Theodore Viehman |
 | director (staging) | Theodore Viehman |
 
@@ -249,6 +258,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | Ackerman Studio |
 | scenic designer | Ackerman Studio |
 
 ## Producing and Management
@@ -303,3 +313,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/every-thursday-11879): opening-night credits, orchestra and understudies.

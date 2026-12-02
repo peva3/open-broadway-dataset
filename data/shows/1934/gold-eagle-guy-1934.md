@@ -408,6 +408,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Gus"
+      performer: "Bob Lewis"
+      person_id: "ibdbp-boblewis"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -436,6 +443,10 @@ people:
       role: "Choreographer"
       name: "Helen Tamiris"
       person_id: "45632"
+    - department: "direction"
+      role: "Director"
+      name: "Lee Strasberg"
+      person_id: "65741"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
@@ -454,6 +465,9 @@ people:
     - role: "Producer"
       name: "The Group Theatre Company"
       person_id: "pbp-thegrouptheatrecompany"
+    - role: "Producer"
+      name: "The Group Theatre, Inc."
+      person_id: "ibdbp-thegrouptheatreinc"
   crew: []
   orchestra: []
   replacements: []
@@ -578,6 +592,7 @@ No pre-Broadway engagement recorded.
 | Girl of the "Mantic"; Mrs. Lemon | Eunice Stoddard |
 | Girl of the "Mantic"; Mrs. Muller | Joan Madison |
 | Girl of the "Mantic"; Mrs. Nass; Mrs. Sheldon | Paula Miller |
+| Gus | Bob Lewis |
 | Gus; Okajima | Robert Lewis |
 | Guy Button | J Edward Bromberg |
 | Guy, Jr. (Act 2) | John Jordan |
@@ -628,6 +643,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Helen Tamiris |
+| Director | Lee Strasberg |
 | Staging | Lee Strasberg |
 | choreographer | Helen Tamiris |
 | director (staging) | Lee Strasberg |
@@ -643,7 +659,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | The Group Theatre Company |
+| Producer | The Group Theatre Company, The Group Theatre, Inc. |
 | producer | Theatre |
 | producer (in association with) | D.a. Doran Jr. |
 
@@ -695,3 +711,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Gold Eagle Guy](https://en.wikipedia.org/wiki/Gold_Eagle_Guy) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/gold-eagle-guy-9388): opening-night credits, orchestra and understudies.

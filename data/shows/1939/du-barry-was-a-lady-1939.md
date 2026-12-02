@@ -806,10 +806,30 @@ people:
       role: "Choral Arrangements"
       name: "Hugh Martin"
       person_id: "47705"
+    - department: "music"
+      role: "Composer"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "music"
+      role: "Lyricist"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "music"
+      role: "Choral Arrangements by"
+      name: "Hugh Martin"
+      person_id: "47705"
     - department: "writing"
       role: "bookwriter"
       name: "Herbert Fields"
       person_id: "46592"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Herbert Fields"
+      person_id: "46593"
+    - department: "writing"
+      role: "Book Writer"
+      name: "BG DeSylva"
+      person_id: "7993"
     - department: "direction"
       role: "director (staging)"
       name: "Edgar McGregor"
@@ -834,6 +854,10 @@ people:
       role: "Choreographer"
       name: "Robert Alton"
       person_id: "93688"
+    - department: "direction"
+      role: "Director"
+      name: "Edgar McGregor"
+      person_id: "26932"
     - department: "design"
       role: "lighting designer"
       name: "Albert A Ostrander"
@@ -854,6 +878,10 @@ people:
       role: "Lighting Design"
       name: "Albert A Ostrander"
       person_id: "1992"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Albert A Ostrander"
+      person_id: "1992"
   producers:
     - role: "producer"
       name: "BG DeSylva"
@@ -861,6 +889,9 @@ people:
     - role: "Producer"
       name: "Buddy DeSylva"
       person_id: "13416"
+    - role: "Producer"
+      name: "BG DeSylva"
+      person_id: "7993"
   crew:
     - role: "stage manager"
       name: "Dan Brennan"
@@ -1137,6 +1168,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choral Arrangements | Hugh Martin |
+| Choral Arrangements by | Hugh Martin |
+| Composer | Cole Porter |
+| Lyricist | Cole Porter |
 | lyricist | Cole Porter |
 | music arranger (additional arrangements) | Ted Royal |
 | orchestrator | Hans Spialek |
@@ -1146,6 +1180,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Robert Alton |
+| Director | Edgar McGregor |
 | Orchestra Director | Gene Salzer |
 | Staging | Edgar MacGregor |
 | choreographer | "i" Robert Alton |
@@ -1158,6 +1193,7 @@ No guest appearances recorded.
 | --- | --- |
 | Costume Design | Raoul Pène+Du+Bois |
 | Lighting Design | Albert A Ostrander |
+| Lighting Designer | Albert A Ostrander |
 | Scenic Design | Raoul Pène+Du+Bois |
 | lighting designer | Albert A Ostrander |
 | scenic designer | Raoul Pène+Du+Bois |
@@ -1166,7 +1202,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Buddy DeSylva |
+| Producer | BG DeSylva, Buddy DeSylva |
 | producer | BG DeSylva |
 
 ## Stage Crew
@@ -1235,3 +1271,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Du Barry Was a Lady](https://en.wikipedia.org/wiki/Du_Barry_Was_a_Lady) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/du-barry-was-a-lady-1024): opening-night credits, orchestra and understudies.

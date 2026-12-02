@@ -730,6 +730,18 @@ people:
       role: "Orchestration"
       name: "Edward Powell"
       person_id: "28218"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lew Brown"
+      person_id: "66922"
+    - department: "music"
+      role: "Composer"
+      name: "Ray Henderson"
+      person_id: "91535"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Edward Powell"
+      person_id: "28218"
     - department: "writing"
       role: "bookwriter"
       name: "Jack McGowan"
@@ -750,6 +762,18 @@ people:
       role: "Sketches Director"
       name: "John McGowan"
       person_id: "pbp-johnmcgowan"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Lew Brown"
+      person_id: "66922"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Ray Henderson"
+      person_id: "91535"
+    - department: "writing"
+      role: "Sketches directed by"
+      name: "Jack McGowan"
+      person_id: "50487"
     - department: "direction"
       role: "Dance and Ensemble Staging"
       name: "Seymour Felix"
@@ -772,6 +796,18 @@ people:
       person_id: "pbp-kiviette"
     - department: "design"
       role: "Costume Design"
+      name: "Charles LeMaire"
+      person_id: "16631"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Henry Dreyfuss"
+      person_id: "46095"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Kiviette"
+      person_id: "pbp-kiviette"
+    - department: "design"
+      role: "Costume Designer"
       name: "Charles LeMaire"
       person_id: "16631"
   producers:
@@ -989,8 +1025,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Ray Henderson |
+| Lyricist | Lew Brown |
 | Musical Director | Al Goodman |
 | Orchestration | Edward Powell |
+| Orchestrator | Edward Powell |
 | musical director | Al Goodman |
 | orchestrator | Edward Powell |
 
@@ -1005,7 +1044,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Charles LeMaire, Kiviette |
+| Costume Designer | Charles LeMaire, Kiviette |
 | Scenic Design | Henry Dreyfuss |
+| Scenic Designer | Henry Dreyfuss |
 | costume designer | Charles Le Maire |
 | scenic designer | Henry Dreyfuss |
 
@@ -1066,3 +1107,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/strike-me-pink-11731): opening-night credits, orchestra and understudies.

@@ -129,6 +129,14 @@ people:
       role: "Costume Design"
       name: "Grace Houston"
       person_id: "41564"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Grace Houston"
+      person_id: "41564"
   producers:
     - role: "producer"
       name: "Robert Reud"
@@ -161,6 +169,12 @@ people:
     - role: "Press Representative"
       name: "David Tibet"
       person_id: "22347"
+    - role: "Business Manager"
+      name: "SM Handelsman"
+      person_id: "97709"
+    - role: "Stage Manager"
+      name: "John Sola"
+      person_id: "58574"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -292,7 +306,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Grace Houston |
+| Costume Designer | Grace Houston |
 | Scenic Design | Frederick Fox |
+| Scenic Designer | Frederick Fox |
 | costume designer | Grace Houston |
 | scenic designer | Frederick Fox |
 
@@ -307,9 +323,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Sam Handelsman |
+| Business Manager | SM Handelsman, Sam Handelsman |
 | Press Representative | David Tibet, Willard Keefe |
-| Stage Manager | John E Sola |
+| Stage Manager | John E Sola, John Sola |
 | business manager | SM Handelsman |
 | press representative | David Tibet |
 | stage manager | John Sola |
@@ -359,3 +375,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Two Mrs. Carrolls](https://en.wikipedia.org/wiki/The_Two_Mrs._Carrolls) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-two-mrs-carrolls-booth-theatre-vault-0000001785): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-two-mrs-carrolls-1301): opening-night credits, orchestra and understudies.

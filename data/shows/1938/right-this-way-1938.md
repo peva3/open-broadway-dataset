@@ -374,6 +374,30 @@ people:
       role: "Orchestrations"
       name: "Claude Austin"
       person_id: "pbp-claudeaustin"
+    - department: "music"
+      role: "Composer"
+      name: "Brad Greene"
+      person_id: "pbp-bradgreene"
+    - department: "music"
+      role: "Lyricist"
+      name: "Marianne Brown Waters"
+      person_id: "73273"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Maurice DePackh"
+      person_id: "77127"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Claude Austin"
+      person_id: "pbp-claudeaustin"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Marianne Brown Waters"
+      person_id: "73273"
     - department: "direction"
       role: "director (staging)"
       name: "Bertram Robinson"
@@ -390,6 +414,10 @@ people:
       role: "Choreographer"
       name: "Marjery Fielding"
       person_id: "74303"
+    - department: "direction"
+      role: "Director"
+      name: "Bertrand Robinson"
+      person_id: "10104"
     - department: "design"
       role: "costume designer"
       name: "Miles White"
@@ -404,6 +432,14 @@ people:
       person_id: "83728"
     - department: "design"
       role: "Costume Design"
+      name: "Miles White"
+      person_id: "79944"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Nat Karson"
+      person_id: "83728"
+    - department: "design"
+      role: "Costume Designer"
       name: "Miles White"
       person_id: "79944"
   producers:
@@ -568,8 +604,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Brad Greene |
+| Lyricist | Marianne Brown Waters |
 | Musical Director | Max Meth |
 | Orchestrations | Claude Austin, Hans Spialek, Maurice DePackh |
+| Orchestrator | Claude Austin, Hans Spialek, Maurice DePackh |
 | composer | Fabian Storey |
 | composer (additional music) | Sammy Fain |
 | musical director | Max Meth |
@@ -580,7 +619,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Marjery Fielding |
-| Director | Bertram Robinson |
+| Director | Bertram Robinson, Bertrand Robinson |
 | choreographer | Marjery Fielding |
 | director (staging) | Bertram Robinson |
 
@@ -589,7 +628,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Miles White |
+| Costume Designer | Miles White |
 | Scenic Design | Nat Karson |
+| Scenic Designer | Nat Karson |
 | costume designer | Miles White |
 | scenic designer | Nat Karson |
 
@@ -655,3 +696,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Right This Way](https://en.wikipedia.org/wiki/Right_This_Way) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/right-this-way-10703): opening-night credits, orchestra and understudies.

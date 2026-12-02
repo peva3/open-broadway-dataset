@@ -422,6 +422,34 @@ people:
       role: "Musical Supervisor"
       name: "Pembroke Davenport"
       person_id: "88741"
+    - department: "music"
+      role: "Composer"
+      name: "Jerome Kern"
+      person_id: "54814"
+    - department: "music"
+      role: "Lyricist"
+      name: "P G Wodehouse"
+      person_id: "86454"
+    - department: "music"
+      role: "Lyricist"
+      name: "Clifford Grey"
+      person_id: "19079"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Musical Director"
+      name: "David Mordecai"
+      person_id: "22078"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Guy Bolton"
+      person_id: "42312"
     - department: "direction"
       role: "director (staging)"
       name: "Billy Gilbert"
@@ -436,6 +464,14 @@ people:
       person_id: "11521"
     - department: "direction"
       role: "Choreography"
+      name: "Richard Barstow"
+      person_id: "92501"
+    - department: "direction"
+      role: "Director"
+      name: "Billy Gilbert"
+      person_id: "11521"
+    - department: "direction"
+      role: "Choreographer"
       name: "Richard Barstow"
       person_id: "92501"
     - department: "design"
@@ -458,6 +494,18 @@ people:
       role: "Costume Design"
       name: "Henry Mulle"
       person_id: "46295"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Henry Mulle"
+      person_id: "46295"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
   producers:
     - role: "producer"
       name: "Hunt Stromberg Jr."
@@ -632,9 +680,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestrations | Philip J Lang |
+| Additional orchestrations by | Philip J Lang |
+| Composer | Jerome Kern |
 | Conductor | David Mordecai |
+| Lyricist | Clifford Grey, P G Wodehouse |
+| Musical Director | David Mordecai |
 | Musical Supervisor | Pembroke Davenport |
 | Orchestrations | Robert Russell Bennett |
+| Orchestrator | Robert Russell Bennett |
 | composer | Jerome Kern |
 | conductor | David Mordecai |
 | lyricist | P G Wodehouse |
@@ -647,7 +700,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Richard Barstow |
 | Choreography | Richard Barstow |
+| Director | Billy Gilbert |
 | Staging | Billy Gilbert |
 | choreographer | Richard Barstow |
 | director (staging) | Billy Gilbert |
@@ -657,8 +712,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Henry Mulle |
+| Costume Designer | Henry Mulle |
 | Lighting Design | Stewart Chaney |
+| Lighting Designer | Stewart Chaney |
 | Scenic Design | Stewart Chaney |
+| Scenic Designer | Stewart Chaney |
 | costume designer | Henry Mulle |
 | scenic designer | Stewart Chaney |
 
@@ -720,3 +778,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sally (musical)](https://en.wikipedia.org/wiki/Sally_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/sally-2002): opening-night credits, orchestra and understudies.

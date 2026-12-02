@@ -134,6 +134,10 @@ people:
       role: "Writer"
       name: "George R Sims"
       person_id: "39280"
+    - department: "writing"
+      role: "Writer"
+      name: "George Robert Sims"
+      person_id: "ibdbp-georgerobertsims"
     - department: "direction"
       role: "director (staging)"
       name: "Louis M Simon"
@@ -144,6 +148,14 @@ people:
       person_id: "69179"
     - department: "direction"
       role: "Staging"
+      name: "Earle Mitchell"
+      person_id: "26481"
+    - department: "direction"
+      role: "Director"
+      name: "Louis M Simon"
+      person_id: "69179"
+    - department: "direction"
+      role: "Director"
       name: "Earle Mitchell"
       person_id: "26481"
     - department: "design"
@@ -164,6 +176,18 @@ people:
       person_id: "19001"
     - department: "design"
       role: "Costume Design"
+      name: "Emily Stoner"
+      person_id: "30791"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Nels Astner"
+      person_id: "pbp-nelsastner"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Cleon Throckmorton"
+      person_id: "19001"
+    - department: "design"
+      role: "Costume Designer"
       name: "Emily Stoner"
       person_id: "30791"
   producers:
@@ -305,6 +329,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Earle Mitchell, Louis M Simon |
 | Staging | Earle Mitchell, Louis M Simon |
 | director (staging) | Louis M Simon |
 
@@ -313,7 +338,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Emily Stoner |
+| Costume Designer | Emily Stoner |
 | Scenic Design | Cleon Throckmorton, Nels Astner |
+| Scenic Designer | Cleon Throckmorton, Nels Astner |
 | costume designer | Emily Stoner |
 | scenic designer | Cleon Throckmorton |
 
@@ -369,3 +396,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Lights o' London](https://en.wikipedia.org/wiki/The_Lights_o%27_London) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-lights-o-london-12230): opening-night credits, orchestra and understudies.

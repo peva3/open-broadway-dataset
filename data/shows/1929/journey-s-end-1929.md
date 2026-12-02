@@ -120,8 +120,16 @@ people:
       role: "Staging"
       name: "James Whale"
       person_id: "52290"
+    - department: "direction"
+      role: "Director"
+      name: "James Whale"
+      person_id: "52290"
     - department: "design"
       role: "Scenic Design"
+      name: "James Whale"
+      person_id: "52290"
+    - department: "design"
+      role: "Scenic Designer"
       name: "James Whale"
       person_id: "52290"
   producers:
@@ -269,6 +277,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | James Whale |
 | Staging | James Whale |
 | director (staging) | James Whale |
 
@@ -277,6 +286,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | James Whale |
+| Scenic Designer | James Whale |
 
 ## Producing and Management
 
@@ -349,3 +359,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Journey's End](https://en.wikipedia.org/wiki/Journey%27s_End) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/journeys-end-10871): opening-night credits, orchestra and understudies.

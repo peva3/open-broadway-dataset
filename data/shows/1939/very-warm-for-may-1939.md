@@ -457,6 +457,22 @@ people:
       role: "Orchestrator"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "music"
+      role: "Composer"
+      name: "Jerome Kern"
+      person_id: "54814"
+    - department: "music"
+      role: "Lyricist"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Russell Bennett"
+      person_id: "96925"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
     - department: "direction"
       role: "choreographer"
       name: "Albertina Rasch"
@@ -481,12 +497,24 @@ people:
       role: "Choreographer"
       name: "Harry Losee"
       person_id: "44189"
+    - department: "direction"
+      role: "Director"
+      name: "Vincente Minnelli"
+      person_id: "107491"
     - department: "design"
       role: "Scenic Design"
       name: "Vincente Minnelli"
       person_id: "107491"
     - department: "design"
       role: "Costume Design"
+      name: "Vincente Minnelli"
+      person_id: "107491"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Vincente Minnelli"
+      person_id: "107491"
+    - department: "design"
+      role: "Costume Designer"
       name: "Vincente Minnelli"
       person_id: "107491"
   producers:
@@ -530,6 +558,9 @@ people:
     - role: "Associate Press Representative"
       name: "Rowland Field"
       person_id: "96452"
+    - role: "Press Representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -700,9 +731,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Jerome Kern |
 | Conductor | Robert Emmett Dolan |
+| Lyricist | Oscar Hammerstein II |
 | Musical Director | Robert Emmett Dolan |
-| Orchestrator | Robert Russell Bennett |
+| Orchestrator | Robert Russell Bennett, Russell Bennett |
 | conductor | Robert Emmett Dolan |
 | lyricist | Oscar Hammerstein II |
 | orchestrator | Russell Bennett |
@@ -712,6 +745,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Albertina Rasch, Harry Losee |
+| Director | Vincente Minnelli |
 | Staging | Vincente Minnelli |
 | choreographer | Albertina Rasch |
 | director (book direction) | Oscar Hammerstein II |
@@ -722,7 +756,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Vincente Minnelli |
+| Costume Designer | Vincente Minnelli |
 | Scenic Design | Vincente Minnelli |
+| Scenic Designer | Vincente Minnelli |
 
 ## Producing and Management
 
@@ -738,7 +774,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | Bernard C. Hayman, William Torpey |
 | Associate Press Representative | Rowland Field |
 | General Manager | Robert Milford |
-| Press Representative | Nat N Dorfman |
+| Press Representative | Nat Dorfman, Nat N Dorfman |
 | Stage Manager | Frank Hall |
 | assistant stage manager | William Torpey |
 | associate press representative | Rowland Field |
@@ -794,3 +830,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Very Warm for May](https://en.wikipedia.org/wiki/Very_Warm_for_May) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/very-warm-for-may-12714): opening-night credits, orchestra and understudies.

@@ -177,6 +177,14 @@ people:
       role: "Staging"
       name: "Roger Clark"
       person_id: "pbp-rogerclark"
+    - department: "direction"
+      role: "Director"
+      name: "Alfred L Golden"
+      person_id: "2996"
+    - department: "direction"
+      role: "Director"
+      name: "Roger Clark"
+      person_id: "pbp-rogerclark"
     - department: "design"
       role: "scenic designer"
       name: "Charles Elson"
@@ -191,6 +199,14 @@ people:
       person_id: "16252"
     - department: "design"
       role: "Costume Design"
+      name: "Michi Weglyn"
+      person_id: "79461"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Charles Elson"
+      person_id: "16252"
+    - department: "design"
+      role: "Costume Designer"
       name: "Michi Weglyn"
       person_id: "79461"
   producers:
@@ -350,6 +366,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alfred L Golden, Roger Clark |
 | Staging | Alfred Golden, Roger Clark |
 | director (staging) | Alfred L Golden |
 
@@ -358,7 +375,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Michi Weglyn |
+| Costume Designer | Michi Weglyn |
 | Scenic Design | Charles Elson |
+| Scenic Designer | Charles Elson |
 | costume designer | Michi Weglyn |
 | scenic designer | Charles Elson |
 
@@ -417,3 +436,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Collector's Item](https://en.wikipedia.org/wiki/Collector%27s_Item) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/collectors-item-2176): opening-night credits, orchestra and understudies.

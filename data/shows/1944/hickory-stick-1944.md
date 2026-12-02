@@ -229,12 +229,20 @@ people:
       role: "Staging"
       name: "JB Daniels"
       person_id: "49857"
+    - department: "direction"
+      role: "Director"
+      name: "JB Daniels"
+      person_id: "49857"
     - department: "design"
       role: "scenic designer"
       name: "Frederick Fox"
       person_id: "36919"
     - department: "design"
       role: "Scenic Design"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Frederick Fox"
       person_id: "36919"
   producers:
@@ -391,6 +399,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | JB Daniels |
 | Staging | JB Daniels |
 | director (staging) | JB Daniels |
 
@@ -399,6 +408,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Frederick Fox |
+| Scenic Designer | Frederick Fox |
 | scenic designer | Frederick Fox |
 
 ## Producing and Management
@@ -454,3 +464,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hickory Stick](https://en.wikipedia.org/wiki/Hickory_Stick) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/hickory-stick-1425): opening-night credits, orchestra and understudies.

@@ -173,6 +173,10 @@ people:
       role: "Staging"
       name: "George S Kaufman"
       person_id: "39348"
+    - department: "direction"
+      role: "Director"
+      name: "George S Kaufman"
+      person_id: "39348"
     - department: "design"
       role: "hair designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -213,6 +217,30 @@ people:
       role: "Wig Design"
       name: "Alfred Barris"
       person_id: "2867"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Albert Alloy"
+      person_id: "1997"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Alfred Barris"
+      person_id: "2867"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Charles of the Ritz"
+      person_id: "pbp-charlesoftheritz"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Charles of the Ritz"
+      person_id: "pbp-charlesoftheritz"
   producers:
     - role: "producer"
       name: "Max Gordon"
@@ -251,6 +279,9 @@ people:
     - role: "Advertising"
       name: "Kenneth Gray"
       person_id: "63347"
+    - role: "Company Manager"
+      name: "Rube Bernstein"
+      person_id: "96694"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -385,6 +416,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George S Kaufman |
 | Staging | George S Kaufman |
 | director (staging) | George S Kaufman |
 
@@ -393,11 +425,17 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Stewart Chaney |
+| Costume Designer | Stewart Chaney |
 | Hair Design | Charles of the Ritz |
+| Hair Designer | Charles of the Ritz |
 | Lighting Design | Albert Alloy |
+| Lighting Designer | Albert Alloy |
 | Make-Up Design | Charles of the Ritz |
+| Make-up Designer | Charles of the Ritz |
 | Scenic Design | Stewart Chaney |
+| Scenic Designer | Stewart Chaney |
 | Wig Design | Alfred Barris |
+| Wig Designer | Alfred Barris |
 | costume designer | Stewart Chaney |
 | hair designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Albert Alloy |
@@ -416,6 +454,7 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Kenneth Gray |
 | Casting | Myra Hampton Streger |
+| Company Manager | Rube Bernstein |
 | General Manager | Ben A Boyar |
 | Press Representative | John Peter Toohey |
 | Stage Manager | Barbara Adams |
@@ -468,3 +507,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Late George Apley](https://en.wikipedia.org/wiki/The_Late_George_Apley) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-late-george-apley-1599): opening-night credits, orchestra and understudies.

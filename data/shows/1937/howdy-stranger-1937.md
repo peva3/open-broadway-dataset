@@ -257,12 +257,20 @@ people:
       role: "Staging"
       name: "Carl Hunt"
       person_id: "14301"
+    - department: "direction"
+      role: "Director"
+      name: "Carl Hunt"
+      person_id: "14301"
     - department: "design"
       role: "scenic designer"
       name: "Karl O Amend"
       person_id: "61923"
     - department: "design"
       role: "Scenic Design"
+      name: "Karl O Amend"
+      person_id: "61923"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Karl O Amend"
       person_id: "61923"
   producers:
@@ -278,6 +286,9 @@ people:
     - role: "Producer"
       name: "Denis Du-For"
       person_id: "pbp-denisdufor"
+    - role: "Producer"
+      name: "Theodore J Hammerstein"
+      person_id: "104151"
   crew: []
   orchestra: []
   replacements: []
@@ -416,6 +427,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Carl Hunt |
 | Staging | Carl Hunt |
 | director (staging) | Carl Hunt |
 
@@ -424,13 +436,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Karl O Amend |
+| Scenic Designer | Karl O Amend |
 | scenic designer | Karl O Amend |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Denis Du-For, Theodore Hammerstein |
+| Producer | Denis Du-For, Theodore Hammerstein, Theodore J Hammerstein |
 | producer | Theodore J Hammerstein |
 | producer (in association with) | Robert Goldstein |
 
@@ -479,3 +492,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/howdy-stranger-12186): opening-night credits, orchestra and understudies.

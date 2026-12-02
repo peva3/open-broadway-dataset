@@ -159,6 +159,10 @@ people:
       role: "Director"
       name: "Rollo Lloyd"
       person_id: "95552"
+    - department: "direction"
+      role: "Director"
+      name: "Bernard Steele"
+      person_id: "9690"
   producers:
     - role: "producer"
       name: "Inc. Bernard Steele"
@@ -166,6 +170,9 @@ people:
     - role: "Producer"
       name: "Bernard Steele"
       person_id: "9690"
+    - role: "Producer"
+      name: "Bernard Steele, Inc."
+      person_id: "ibdbp-bernardsteeleinc"
   crew: []
   orchestra: []
   replacements: []
@@ -290,7 +297,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Director | J Bernard Steele, Rollo Lloyd |
+| Director | Bernard Steele, J Bernard Steele, Rollo Lloyd |
 | director | J Bernard Steele |
 
 ## Design
@@ -301,7 +308,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Bernard Steele |
+| Producer | Bernard Steele, Bernard Steele, Inc. |
 | producer | Inc. Bernard Steele |
 
 ## Stage Crew
@@ -349,3 +356,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/adventure-10723): opening-night credits, orchestra and understudies.

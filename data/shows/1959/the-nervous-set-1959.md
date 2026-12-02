@@ -176,6 +176,14 @@ people:
       role: "Musical Director"
       name: "Tommy Wolf"
       person_id: "105777"
+    - department: "music"
+      role: "Composer"
+      name: "Tommy Wolf"
+      person_id: "105777"
+    - department: "music"
+      role: "Lyricist"
+      name: "Fran Landesman"
+      person_id: "34494"
     - department: "writing"
       role: "bookwriter"
       name: "Jay Landesman"
@@ -184,6 +192,14 @@ people:
       role: "source material (based on novel)"
       name: "Jay Landesman"
       person_id: "53304"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Jay Landesman"
+      person_id: "53304"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Theodore J Flicker"
+      person_id: "104150"
     - department: "direction"
       role: "director"
       name: "Theodore J Flicker"
@@ -208,6 +224,14 @@ people:
       role: "Costume Design"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Morrison"
+      person_id: "87854"
   producers:
     - role: "producer"
       name: "Robert Lantz"
@@ -374,6 +398,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Tommy Wolf |
+| Lyricist | Fran Landesman |
 | Musical Director | Tommy Wolf |
 | composer | Tommy Wolf |
 | lyricist | Fran Landesman |
@@ -392,7 +418,9 @@ No guest appearances recorded.
 | --- | --- |
 | Costume Design | Theoni V Aldredge |
 | Lighting Design | Paul Morrison |
+| Lighting Designer | Paul Morrison |
 | Scenic Design | Paul Morrison |
+| Scenic Designer | Paul Morrison |
 | costume designer | Theoni Vachlioti Aldredge |
 
 ## Producing and Management
@@ -466,3 +494,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Nervous Set](https://en.wikipedia.org/wiki/The_Nervous_Set) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-nervous-set-henry-millers-theatre-vault-0000013463): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-nervous-set-2742): opening-night credits, orchestra and understudies.

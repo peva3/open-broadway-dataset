@@ -191,6 +191,14 @@ people:
       role: "Staging"
       name: "Bertrand Robinson"
       person_id: "10104"
+    - department: "direction"
+      role: "Director"
+      name: "Howard Lindsay"
+      person_id: "47471"
+    - department: "direction"
+      role: "Director"
+      name: "Bertrand Robinson"
+      person_id: "10104"
     - department: "design"
       role: "scenic designer"
       name: "Cirker  Robbins"
@@ -199,6 +207,10 @@ people:
       role: "Scenic Design"
       name: "Cirker &amp; Robbins"
       person_id: "pbp-cirkeramprobbins"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Cirker  Robbins"
+      person_id: "18277"
   producers:
     - role: "producer"
       name: "Sam H Harris"
@@ -231,6 +243,9 @@ people:
     - role: "General Press Representative"
       name: "John Peter Toohey"
       person_id: "58333"
+    - role: "Stage Manager"
+      name: "Joseph Holicky"
+      person_id: "59674"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -357,6 +372,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Bertrand Robinson, Howard Lindsay |
 | Staging | Bertrand Robinson, Howard Lindsay |
 | director (staging) | Bertrand Robinson |
 
@@ -365,6 +381,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Cirker &amp; Robbins |
+| Scenic Designer | Cirker  Robbins |
 | scenic designer | Cirker  Robbins |
 
 ## Producing and Management
@@ -381,7 +398,7 @@ No music credits recorded.
 | Assistant Stage Manager | Matthew Crowley |
 | General Manager | Morris Jacobs |
 | General Press Representative | John Peter Toohey |
-| Stage Manager | Joseph M Holicky |
+| Stage Manager | Joseph Holicky, Joseph M Holicky |
 | assistant stage manager | Matthew Crowley |
 | general manager | Morris Jacobs |
 | general press representative | John Peter Toohey |
@@ -429,3 +446,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/oh-promise-me-11273): opening-night credits, orchestra and understudies.

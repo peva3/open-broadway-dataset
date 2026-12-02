@@ -433,6 +433,34 @@ people:
       role: "Dance Music Arrangements"
       name: "Genevieve Pitot"
       person_id: "38123"
+    - department: "music"
+      role: "Composer"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "music"
+      role: "Lyricist"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Dance music arranged by"
+      name: "Genevieve Pitot"
+      person_id: "38123"
+    - department: "music"
+      role: "Incidental music arranged by"
+      name: "Trude Rittman"
+      person_id: "106238"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Dwight Taylor"
+      person_id: "25988"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Reginald Lawrence"
+      person_id: "92049"
     - department: "direction"
       role: "director (staging)"
       name: "Agnes De Mille"
@@ -461,12 +489,24 @@ people:
       role: "Technical Director"
       name: "Charles Elson"
       person_id: "16252"
+    - department: "direction"
+      role: "Director"
+      name: "Agnes de+Mille"
+      person_id: "1397"
     - department: "design"
       role: "Scenic Design"
       name: "Lemuel Ayers"
       person_id: "65915"
     - department: "design"
       role: "Costume Design"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - department: "design"
+      role: "Costume Designer"
       name: "Lemuel Ayers"
       person_id: "65915"
   producers:
@@ -739,10 +779,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Cole Porter |
 | Dance Music Arrangements | Genevieve Pitot |
+| Dance music arranged by | Genevieve Pitot |
 | Incidental Music | Trude Rittman |
+| Incidental music arranged by | Trude Rittman |
+| Lyricist | Cole Porter |
 | Music Orchestrator | Robert Russell Bennett |
 | Musical Director | Pembroke Davenport |
+| Orchestrator | Robert Russell Bennett |
 | composer (incidental music) | Trude Rittman |
 | dance music arranger | Genevieve Pitot |
 | lyricist | Cole Porter |
@@ -752,6 +797,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Hanya Holm |
+| Director | Agnes de+Mille |
 | Staging | Agnes de+Mille |
 | Technical Director | Charles Elson |
 | director | Agnes de+Mille |
@@ -764,7 +810,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lemuel Ayers |
+| Costume Designer | Lemuel Ayers |
 | Scenic Design | Lemuel Ayers |
+| Scenic Designer | Lemuel Ayers |
 
 ## Producing and Management
 
@@ -857,5 +905,6 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/out-of-this-world-1898): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

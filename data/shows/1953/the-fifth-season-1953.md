@@ -214,6 +214,10 @@ people:
       role: "Scenic Design"
       name: "Samuel Leve"
       person_id: "98375"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Sam Leve"
+      person_id: "98138"
   producers:
     - role: "producer"
       name: "George Kondolf"
@@ -441,6 +445,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Samuel Leve |
+| Scenic Designer | Sam Leve |
 | scenic designer | Sam Leve |
 
 ## Producing and Management
@@ -525,4 +530,5 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-fifth-season-2212): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

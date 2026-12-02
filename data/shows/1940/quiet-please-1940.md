@@ -241,6 +241,10 @@ people:
       role: "Scenic Design"
       name: "Everett Burgess"
       person_id: "33055"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Everett Burgess"
+      person_id: "33055"
   producers:
     - role: "producer"
       name: "Jesse L Lasky"
@@ -393,6 +397,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Everett Burgess |
+| Scenic Designer | Everett Burgess |
 | scenic designer | Everett Burgess |
 
 ## Producing and Management
@@ -447,3 +452,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/quiet-please-1032): opening-night credits, orchestra and understudies.

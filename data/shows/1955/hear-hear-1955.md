@@ -288,6 +288,14 @@ people:
       role: "Costume Design"
       name: "Jeanne Partington"
       person_id: "54018"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Sam Leve"
+      person_id: "98138"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jeanne Partington"
+      person_id: "54018"
   producers:
     - role: "producer"
       name: "Fred Waring"
@@ -575,7 +583,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jeanne Partington |
+| Costume Designer | Jeanne Partington |
 | Scenic Design | Samuel Leve |
+| Scenic Designer | Sam Leve |
 | costume designer | Jeanne Partington |
 | scenic designer | Sam Leve |
 
@@ -659,3 +669,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/hear-hear-2523): opening-night credits, orchestra and understudies.

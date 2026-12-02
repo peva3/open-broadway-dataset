@@ -155,8 +155,20 @@ people:
       role: "Musical Director"
       name: "Richard Lewine"
       person_id: "92920"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ted Fetter"
+      person_id: "103202"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Lewine"
+      person_id: "92920"
     - department: "writing"
       role: "bookwriter"
+      name: "John Van+Antwerp"
+      person_id: "58720"
+    - department: "writing"
+      role: "Book Writer"
       name: "John Van+Antwerp"
       person_id: "58720"
     - department: "direction"
@@ -175,6 +187,10 @@ people:
       role: "Choreographer"
       name: "Ray Harrison"
       person_id: "91530"
+    - department: "direction"
+      role: "Director"
+      name: "Ted Fetter"
+      person_id: "103202"
     - department: "design"
       role: "lighting designer"
       name: "Kermit Love"
@@ -193,6 +209,18 @@ people:
       person_id: "63555"
     - department: "design"
       role: "Costume Design"
+      name: "Robert Moore"
+      person_id: "94564"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Kermit Love"
+      person_id: "63555"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kermit Love"
+      person_id: "63555"
+    - department: "design"
+      role: "Costume Designer"
       name: "Robert Moore"
       person_id: "94564"
   producers:
@@ -325,6 +353,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Richard Lewine |
+| Lyricist | Ted Fetter |
 | Musical Director | Richard Lewine |
 | composer | Richard Lewine |
 | lyricist | Ted Fetter |
@@ -335,6 +365,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Ray Harrison |
+| Director | Ted Fetter |
 | Staging | Ted Fetter |
 | choreographer | Ray Harrison |
 | director (staging) | Ted Fetter |
@@ -344,8 +375,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Robert Moore |
+| Costume Designer | Robert Moore |
 | Lighting Design | Kermit Love |
+| Lighting Designer | Kermit Love |
 | Scenic Design | Kermit Love |
+| Scenic Designer | Kermit Love |
 | costume designer | Robert Moore |
 | lighting designer | Kermit Love |
 
@@ -408,3 +442,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/naughty-naught-00-473794): opening-night credits, orchestra and understudies.

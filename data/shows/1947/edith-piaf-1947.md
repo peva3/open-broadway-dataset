@@ -149,6 +149,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "\"Scientific Nonsense\" Performer"
+      performer: "Tim Dormonde"
+      person_id: "ibdbp-timdormonde"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -176,7 +183,16 @@ people:
     - role: "Producer"
       name: "Clifford C Fischer"
       person_id: "19062"
-  crew: []
+  crew:
+    - role: "General Manager"
+      name: "Edward Lewis"
+      person_id: "pbp-edwardlewis"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Reuben Rabinovitch"
+      person_id: "92292"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -220,7 +236,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -262,6 +277,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| "Scientific Nonsense" Performer | Tim Dormonde |
 | Performer | Vanni Fleury |
 | Performer | Winter Sisters |
 | Performer | Dorrit Merril |
@@ -321,7 +337,10 @@ No design credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| General Manager | Edward Lewis |
+| Press Representative | Reuben Rabinovitch, Richard Maney |
 
 ## Orchestra
 
@@ -352,7 +371,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -364,3 +382,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/edith-piaf-1793): opening-night credits, orchestra and understudies.

@@ -604,6 +604,102 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Radio Operator Bob McCaffrey, Yeoman Herbert Quale"
+      performer: "Arthur Hammond"
+      person_id: "7049"
+      covers: null
+      start: null
+      end: null
+    - character: "Ensign Nellie Forbush"
+      performer: "Cloris Leachman"
+      person_id: "19193"
+      covers: null
+      start: null
+      end: null
+    - character: "Lt. Buzz Adams"
+      performer: "William McGraw"
+      person_id: "111150"
+      covers: null
+      start: null
+      end: null
+    - character: "Professor"
+      performer: "Gene Smith"
+      person_id: "38038"
+      covers: null
+      start: null
+      end: null
+    - character: "Luther Billis"
+      performer: "Dort Clark"
+      person_id: "25519"
+      covers: null
+      start: null
+      end: null
+    - character: "Ngana"
+      performer: "Rosalie Davella"
+      person_id: "pbp-rosaliedavella"
+      covers: null
+      start: null
+      end: null
+    - character: "Lt. Joseph Cable, U.S.M.C."
+      performer: "William Diehl"
+      person_id: "110498"
+      covers: null
+      start: null
+      end: null
+    - character: "Ensign Nellie Forbush"
+      performer: "Betty Early"
+      person_id: "pbp-bettyearly"
+      covers: null
+      start: null
+      end: null
+    - character: "Jerome"
+      performer: "George Finn"
+      person_id: "pbp-georgefinn"
+      covers: null
+      start: null
+      end: null
+    - character: "Stewpot"
+      performer: "Steve Holland"
+      person_id: "pbp-steveholland"
+      covers: null
+      start: null
+      end: null
+    - character: "Ensign Nellie Forbush"
+      performer: "Mimi Kelly"
+      person_id: "80179"
+      covers: null
+      start: null
+      end: null
+    - character: "Liat"
+      performer: "Dorothy Maruki"
+      person_id: "pbp-dorothymaruki"
+      covers: null
+      start: null
+      end: null
+    - character: "Lt. Joseph Cable, U.S.M.C."
+      performer: "Bill Thunhurst"
+      person_id: "pbp-billthunhurst"
+      covers: null
+      start: null
+      end: null
+    - character: "Emile de Becque"
+      performer: "Webb Tilton"
+      person_id: "109635"
+      covers: null
+      start: null
+      end: null
+    - character: "Luther Billis"
+      performer: "Jack Weston"
+      person_id: "50744"
+      covers: null
+      start: null
+      end: null
+    - character: "Ensign Nellie Forbush"
+      performer: "Billie Worth"
+      person_id: "11441"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -635,12 +731,32 @@ people:
       role: "Orchestrations"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "music"
+      role: "Lyricist"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
     - department: "writing"
       role: "source material (based on book \"tales of the south pacific\")"
       name: "James A Michener"
       person_id: "51135"
     - department: "writing"
       role: "bookwriter"
+      name: "Joshua Logan"
+      person_id: "60363"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "writing"
+      role: "Book Writer"
       name: "Joshua Logan"
       person_id: "60363"
     - department: "direction"
@@ -673,6 +789,18 @@ people:
       person_id: "55771"
     - department: "design"
       role: "Costume Design"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
       name: "Motley"
       person_id: "pbp-motley"
   producers:
@@ -758,6 +886,15 @@ people:
     - role: "Press Representative"
       name: "John L Toohey"
       person_id: "57932"
+    - role: "General Stage Manager"
+      name: "Charles Atkins"
+      person_id: "15913"
+    - role: "Casting"
+      name: "John Fearnley"
+      person_id: "57436"
+    - role: "Advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -2018,11 +2155,27 @@ Roles are alphabetical; the source does not preserve billing order.
 | Bloody Mary | Musa Williams | Understudy/Swing |
 | Captain George Brackett, U.S.N. | Thomas Gleason | Understudy/Swing |
 | Cmdr. William Harbison, U.S.N. | Henry Michel | Understudy/Swing |
+| Emile de Becque | Webb Tilton | Understudy/Swing |
 | Emile de Becque | Dickinson Eastham | Understudy/Swing |
+| Ensign Nellie Forbush | Billie Worth | Understudy/Swing |
+| Ensign Nellie Forbush | Cloris Leachman | Understudy/Swing |
+| Ensign Nellie Forbush | Mimi Kelly | Understudy/Swing |
 | Ensign Nellie Forbush | Sandra Deel | Understudy/Swing |
+| Ensign Nellie Forbush | Betty Early | Understudy/Swing |
 | Henry | Richard Loo | Understudy/Swing |
+| Jerome | George Finn | Understudy/Swing |
+| Liat | Dorothy Maruki | Understudy/Swing |
+| Lt. Buzz Adams | William McGraw | Understudy/Swing |
+| Lt. Joseph Cable, U.S.M.C. | William Diehl | Understudy/Swing |
 | Lt. Joseph Cable, U.S.M.C. | Alan Gilbert | Understudy/Swing |
+| Lt. Joseph Cable, U.S.M.C. | Bill Thunhurst | Understudy/Swing |
+| Luther Billis | Dort Clark | Understudy/Swing |
 | Luther Billis | Henry Slate | Understudy/Swing |
+| Luther Billis | Jack Weston | Understudy/Swing |
+| Ngana | Rosalie Davella | Understudy/Swing |
+| Professor | Gene Smith | Understudy/Swing |
+| Radio Operator Bob McCaffrey, Yeoman Herbert Quale | Arthur Hammond | Understudy/Swing |
+| Stewpot | Steve Holland | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -2086,8 +2239,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Richard Rodgers |
+| Lyricist | Oscar Hammerstein II |
 | Musical Director | I Frank Nowicki, Salvatore Dell'Isola |
 | Orchestrations | Robert Russell Bennett |
+| Orchestrator | Robert Russell Bennett |
 | composer | Richard Rodgers |
 | lyricist | Oscar Hammerstein II |
 | musical director | I Frank Nowicki |
@@ -2107,8 +2263,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Motley |
+| Costume Designer | Motley |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
@@ -2122,12 +2281,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
 | Advertising Representative | Lawrence Weiner |
 | Assistant Stage Manager | Beau Tilden, Eddie Rissien, James Hammerstein |
+| Casting | John Fearnley |
 | Company Manager | Maurice Winters, Rube Bernstein |
 | General Manager | Morris Jacobs |
 | General Press Representative | Michel Mok |
-| General Stage Manager | Charles Atkin, Jean Barrere |
+| General Stage Manager | Charles Atkin, Charles Atkins, Jean Barrere |
 | Press Representative | Helen Hoerle, John L Toohey, Peggy Phillips |
 | Stage Manager | Jean Barrere, Nick Mayo, Philip Mathias |
 | advertising | Lawrence Weiner |
@@ -2230,6 +2391,7 @@ Cable's mission is to land on a Japanese-held island and report on Japanese ship
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [South Pacific (musical)](https://en.wikipedia.org/wiki/South_Pacific_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/south-pacific-majestic-theatre-vault-0000007854): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/south-pacific-1831): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

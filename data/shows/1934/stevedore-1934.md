@@ -352,6 +352,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Detective"
+      performer: "Jack Williams"
+      person_id: "90513"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -380,6 +387,14 @@ people:
       role: "Staging"
       name: "Irving Gordon"
       person_id: "48750"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Blankfort"
+      person_id: "78473"
+    - department: "direction"
+      role: "Director"
+      name: "Irving Gordon"
+      person_id: "48750"
     - department: "design"
       role: "scenic designer"
       name: "Sointu Syrjala"
@@ -388,10 +403,17 @@ people:
       role: "Scenic Designer"
       name: "S Syrjala"
       person_id: "97679"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Sointu Syrjala"
+      person_id: "100451"
   producers:
     - role: "producer"
       name: "Inc. Theatre Union"
       person_id: "103994"
+    - role: "Producer"
+      name: "Theatre Union, Inc."
+      person_id: "ibdbp-theatreunioninc"
   crew: []
   orchestra: []
   replacements: []
@@ -492,6 +514,7 @@ No pre-Broadway engagement recorded.
 | Cop; Detective; Marty Fox | Donald Black |
 | Detective | Jack Williams |
 | Detective | Martin Wolfson |
+| Detective | Jack Williams |
 | Ensemble | William Myers |
 | Ensemble | CM Bootsie Davis |
 | Ensemble | Cal Bellaver |
@@ -547,6 +570,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Irving Gordon, Michael Blankfort |
 | Staging | Irving Gordon, Michael Blankfort |
 | director (staging) | Irving Gordon |
 
@@ -554,13 +578,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Scenic Designer | S Syrjala |
+| Scenic Designer | S Syrjala, Sointu Syrjala |
 | scenic designer | Sointu Syrjala |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Theatre Union, Inc. |
 | producer | Inc. Theatre Union |
 
 ## Stage Crew
@@ -608,3 +633,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/stevedore-11863): opening-night credits, orchestra and understudies.

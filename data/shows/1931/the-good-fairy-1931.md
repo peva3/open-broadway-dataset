@@ -120,12 +120,20 @@ people:
       role: "Staging"
       name: "Gilbert Miller"
       person_id: "40491"
+    - department: "direction"
+      role: "Director"
+      name: "Gilbert Miller"
+      person_id: "40491"
     - department: "design"
       role: "scenic designer"
       name: "Joseph Urban"
       person_id: "60074"
     - department: "design"
       role: "Scenic Design"
+      name: "Joseph Urban"
+      person_id: "60074"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Joseph Urban"
       person_id: "60074"
   producers:
@@ -258,6 +266,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gilbert Miller |
 | Staging | Gilbert Miller |
 | director (staging) | Gilbert Miller |
 
@@ -266,6 +275,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Joseph Urban |
+| Scenic Designer | Joseph Urban |
 | scenic designer | Joseph Urban |
 
 ## Producing and Management
@@ -328,3 +338,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Good Fairy (play)](https://en.wikipedia.org/wiki/The_Good_Fairy_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-good-fairy-11450): opening-night credits, orchestra and understudies.

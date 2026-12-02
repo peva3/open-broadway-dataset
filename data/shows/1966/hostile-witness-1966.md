@@ -259,6 +259,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Mr. Justice Osborne"
+      performer: "Stafford Dickens"
+      person_id: "100770"
+      covers: null
+      start: null
+      end: null
+    - character: "Charles Milburn, Superintendent Eley"
+      performer: "Alex Reed"
+      person_id: "2535"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -294,6 +306,14 @@ people:
       role: "Lighting Design"
       name: "Ralph Alswang"
       person_id: "90994"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
   producers:
     - role: "associate producer"
       name: "Anthony Parella"
@@ -313,6 +333,9 @@ people:
     - role: "Associate Producer"
       name: "Anthony Parella"
       person_id: "6230"
+    - role: "Producer"
+      name: "Andre Goulston"
+      person_id: "4534"
   crew:
     - role: "stage manager"
       name: "Arthur Marlowe"
@@ -362,6 +385,9 @@ people:
     - role: "Press Representative"
       name: "Bob Ullman"
       person_id: "12171"
+    - role: "Production Stage Manager"
+      name: "Paul A Foley"
+      person_id: "87405"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -481,12 +507,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Charles Milburn, Superintendent Eley | Alex Reed | Understudy/Swing |
 | Charles Milburn; Superintendent Eley | Alexander Reed | Understudy/Swing |
 | Clerk of the Court; Court Usher | Arthur Marlowe | Understudy/Swing |
 | Dr. Wimborne; Policeman; Prison Officer | Jim Oyster | Understudy/Swing |
 | Hamish Gillespie | Walter Thomson | Understudy/Swing |
 | Lady Gregory | Katherine Hynes | Understudy/Swing |
 | Major Hugh Maitland | Peter Pagan | Understudy/Swing |
+| Mr. Justice Osborne | Stafford Dickens | Understudy/Swing |
 | Mr. Justice Osborne | C Stafford Dickens | Understudy/Swing |
 | Mr. Naylor; Sir Peter Crossman | Tom McDermott | Understudy/Swing |
 | Percy | John Clark | Understudy/Swing |
@@ -516,7 +544,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Ralph Alswang |
+| Lighting Designer | Ralph Alswang |
 | Scenic Design | Ralph Alswang |
+| Scenic Designer | Ralph Alswang |
 | assistant to the designer | Robert Rowe Paddock |
 | lighting designer | Ralph Alswang |
 
@@ -525,7 +555,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Anthony Parella |
-| Producer | André Gouldston, Jay Julien |
+| Producer | Andre Goulston, André Gouldston, Jay Julien |
 | associate producer | Anthony Parella |
 | producer | Jay Julien |
 | producer (by arrangement with) | Peter Saunders |
@@ -539,7 +569,7 @@ No music credits recorded.
 | General Manager | Norman Maibaum |
 | General Press Representative | Harvey B Sabinson, Lee Solters |
 | Press Representative | Bob Ullman, Leo Stern |
-| Production Stage Manager | Paul Foley |
+| Production Stage Manager | Paul A Foley, Paul Foley |
 | Stage Manager | Arthur Marlowe |
 | assistant stage manager | Jim Oyster |
 | company manager | Paul Groll |
@@ -589,3 +619,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hostile Witness](https://en.wikipedia.org/wiki/Hostile_Witness) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/hostile-witness-2316): opening-night credits, orchestra and understudies.

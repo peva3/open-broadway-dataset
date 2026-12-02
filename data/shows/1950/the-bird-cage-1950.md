@@ -133,6 +133,10 @@ people:
       role: "Incidental Music"
       name: "Alec Wilder"
       person_id: "2402"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Alec Wilder"
+      person_id: "2402"
     - department: "writing"
       role: "playwright"
       name: "Arthur Laurents"
@@ -147,6 +151,10 @@ people:
       person_id: "43235"
     - department: "direction"
       role: "Staging"
+      name: "Harold Clurman"
+      person_id: "43235"
+    - department: "direction"
+      role: "Director"
       name: "Harold Clurman"
       person_id: "43235"
     - department: "design"
@@ -169,6 +177,18 @@ people:
       role: "Costume Design"
       name: "Ben Edwards"
       person_id: "9169"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Boris Aronson"
+      person_id: "12475"
   producers:
     - role: "producer"
       name: "Lars Nordenson"
@@ -186,6 +206,9 @@ people:
     - role: "Press Representative"
       name: "Merle Debuskey"
       person_id: "78261"
+    - role: "Stage Manager"
+      name: "James Gelb"
+      person_id: "51555"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -311,12 +334,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Alec Wilder |
+| Incidental music by | Alec Wilder |
 | composer (incidental music) | Alec Wilder |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Harold Clurman |
 | Staging | Harold Clurman |
 | director (staging) | Harold Clurman |
 
@@ -325,8 +350,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ben Edwards |
+| Costume Designer | Ben Edwards |
 | Lighting Design | Boris Aronson |
+| Lighting Designer | Boris Aronson |
 | Scenic Design | Boris Aronson |
+| Scenic Designer | Boris Aronson |
 | costume designer | Ben Edwards |
 | lighting designer | Boris Aronson |
 
@@ -342,6 +370,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Press Representative | Merle Debuskey |
+| Stage Manager | James Gelb |
 | stage manager | James Gelb |
 
 ## Orchestra
@@ -391,3 +420,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Birdcage](https://en.wikipedia.org/wiki/The_Birdcage) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-bird-cage-coronet-theatre-vault-0000004774): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-bird-cage-2133): opening-night credits, orchestra and understudies.

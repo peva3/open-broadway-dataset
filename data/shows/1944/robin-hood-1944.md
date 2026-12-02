@@ -400,6 +400,14 @@ people:
       role: "lyricist"
       name: "Reginald De Koven"
       person_id: "92032"
+    - department: "music"
+      role: "Composer"
+      name: "Reginald De Koven"
+      person_id: "92032"
+    - department: "music"
+      role: "Lyricist"
+      name: "Reginald De Koven"
+      person_id: "92032"
     - department: "writing"
       role: "Writer"
       name: "Harry B Smith"
@@ -410,6 +418,10 @@ people:
       person_id: "90787"
     - department: "direction"
       role: "Staging"
+      name: "RH Burnside"
+      person_id: "90787"
+    - department: "direction"
+      role: "Director"
       name: "RH Burnside"
       person_id: "90787"
     - department: "design"
@@ -428,6 +440,14 @@ people:
       role: "Costume Design"
       name: "Veronica"
       person_id: "pbp-veronica"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "United Studios"
+      person_id: "pbp-unitedstudios"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Veronica"
+      person_id: "pbp-veronica"
   producers:
     - role: "producer"
       name: "The Shuberts"
@@ -438,7 +458,22 @@ people:
     - role: "Producer"
       name: "The Shuberts"
       person_id: "103909"
-  crew: []
+  crew:
+    - role: "Company Manager"
+      name: "George Oshrin"
+      person_id: "39211"
+    - role: "Stage Manager"
+      name: "J. Edgar Joseph"
+      person_id: "ibdbp-jedgarjoseph"
+    - role: "Press Representative"
+      name: "CP Greneker"
+      person_id: "13932"
+    - role: "Press Representative"
+      name: "Stanley Seiden"
+      person_id: "100949"
+    - role: "Press Representative"
+      name: "Walter Alford"
+      person_id: "108912"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -482,7 +517,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -594,6 +628,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Reginald De Koven |
+| Lyricist | Reginald De Koven |
 | bookwriter/lyricist | Harry B Smith |
 | lyricist | Reginald De Koven |
 
@@ -601,6 +637,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | RH Burnside |
 | Staging | RH Burnside |
 | director (staging) | RH Burnside |
 
@@ -609,7 +646,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Veronica |
+| Costume Designer | Veronica |
 | Scenic Design | United Studios |
+| Scenic Designer | United Studios |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Studios |
 
@@ -622,7 +661,11 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | George Oshrin |
+| Press Representative | CP Greneker, Stanley Seiden, Walter Alford |
+| Stage Manager | J. Edgar Joseph |
 
 ## Orchestra
 
@@ -656,7 +699,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -668,3 +710,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/robin-hood-1595): opening-night credits, orchestra and understudies.

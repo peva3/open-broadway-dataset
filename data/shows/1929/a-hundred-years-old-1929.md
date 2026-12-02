@@ -138,6 +138,10 @@ people:
       role: "Staging"
       name: "James Whale"
       person_id: "52290"
+    - department: "direction"
+      role: "Director"
+      name: "James Whale"
+      person_id: "52290"
   producers:
     - role: "producer"
       name: "Gilbert Miller"
@@ -266,6 +270,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | James Whale |
 | Staging | James Whale |
 | director (staging) | James Whale |
 
@@ -327,3 +332,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-hundred-years-old-10940): opening-night credits, orchestra and understudies.

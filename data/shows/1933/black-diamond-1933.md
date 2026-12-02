@@ -127,12 +127,20 @@ people:
       role: "Staging"
       name: "Ralph MacBane"
       person_id: "91116"
+    - department: "direction"
+      role: "Director"
+      name: "Ralph MacBane"
+      person_id: "91116"
     - department: "design"
       role: "scenic designer"
       name: "Wendell K Phillips"
       person_id: "109671"
     - department: "design"
       role: "Scenic Design"
+      name: "Wendell K Phillips"
+      person_id: "109671"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Wendell K Phillips"
       person_id: "109671"
   producers:
@@ -262,6 +270,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Ralph MacBane |
 | Staging | Ralph MacBane |
 | director (staging) | Ralph MacBane |
 
@@ -270,6 +279,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Wendell K Phillips |
+| Scenic Designer | Wendell K Phillips |
 | scenic designer | Wendell K Phillips |
 
 ## Producing and Management
@@ -324,3 +334,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/black-diamond-11724): opening-night credits, orchestra and understudies.

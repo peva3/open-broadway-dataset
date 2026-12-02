@@ -157,6 +157,14 @@ people:
       role: "Costume Design"
       name: "Johnnie Johnstone"
       person_id: "58897"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Johnnie Johnstone"
+      person_id: "58897"
   producers:
     - role: "producer"
       name: "Lodewick Vroom"
@@ -164,7 +172,19 @@ people:
     - role: "Producer"
       name: "Lodewick Vroom"
       person_id: "68275"
-  crew: []
+  crew:
+    - role: "Company Manager"
+      name: "Allan Atwater"
+      person_id: "ibdbp-allanatwater"
+    - role: "Stage Manager"
+      name: "Matthew Smith"
+      person_id: "76777"
+    - role: "Stage Manager"
+      name: "Mary Dickson"
+      person_id: "75702"
+    - role: "Press Representative"
+      name: "John Peter Toohey"
+      person_id: "58333"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -208,7 +228,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -294,7 +313,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Johnnie Johnstone |
+| Costume Designer | Johnnie Johnstone |
 | Scenic Design | Paul Morrison |
+| Scenic Designer | Paul Morrison |
 | costume designer | Johnnie Johnstone |
 | scenic designer | Paul Morrison |
 
@@ -307,7 +328,11 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | Allan Atwater |
+| Press Representative | John Peter Toohey |
+| Stage Manager | Mary Dickson, Matthew Smith |
 
 ## Orchestra
 
@@ -338,7 +363,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -350,3 +374,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/that-old-devil-1309): opening-night credits, orchestra and understudies.

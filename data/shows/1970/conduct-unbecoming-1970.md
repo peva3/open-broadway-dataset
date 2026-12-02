@@ -268,6 +268,48 @@ people:
       covers: null
       start: null
       end: null
+    - character: "2nd Lt. Edward Millington"
+      performer: "Noel Craig"
+      person_id: "85088"
+      covers: null
+      start: null
+      end: null
+    - character: "2nd Lt. John Truly"
+      performer: "Thomas Cover"
+      person_id: "104410"
+      covers: null
+      start: null
+      end: null
+    - character: "Lal"
+      performer: "Jean Hogan"
+      person_id: "53595"
+      covers: null
+      start: null
+      end: null
+    - character: "Lt. Frank Hart"
+      performer: "Carl Jessop"
+      person_id: "14309"
+      covers: null
+      start: null
+      end: null
+    - character: "2nd Lt. Edward Winters"
+      performer: "James Leggi"
+      person_id: "51800"
+      covers: null
+      start: null
+      end: null
+    - character: "Lt. Richard Fothergill"
+      performer: "Robert Murch"
+      person_id: "94577"
+      covers: null
+      start: null
+      end: null
+    - character: "2nd Lt. Frank Hutton, 2nd Lt. Simon Boulton"
+      performer: "James Tripp"
+      person_id: "52230"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -295,6 +337,10 @@ people:
       role: "Technical Director"
       name: "Ian Albery"
       person_id: "47891"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Ian B Albery"
+      person_id: "47893"
     - department: "design"
       role: "production designer"
       name: "Finlay James"
@@ -535,8 +581,15 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | 2nd Lt. Arthur Drake | Nicholas Hammond | Understudy/Swing |
+| 2nd Lt. Edward Millington | Noel Craig | Understudy/Swing |
 | 2nd Lt. Edward Millington | Rex Thompson | Understudy/Swing |
+| 2nd Lt. Edward Winters | James Leggi | Understudy/Swing |
+| 2nd Lt. Frank Hutton, 2nd Lt. Simon Boulton | James Tripp | Understudy/Swing |
+| 2nd Lt. John Truly | Thomas Cover | Understudy/Swing |
 | Capt. Rupert Harper | Richard Clarke | Understudy/Swing |
+| Lal | Jean Hogan | Understudy/Swing |
+| Lt. Frank Hart | Carl Jessop | Understudy/Swing |
+| Lt. Richard Fothergill | Robert Murch | Understudy/Swing |
 | Lt.-Col. Dr. Maurice Pratt | Howard Fischer | Understudy/Swing |
 | Major Alastair Wimbourne, V. C.; Pradah Singh | Edwin Owens | Understudy/Swing |
 | Major Lionel Roach | Ronald Drake | Understudy/Swing |
@@ -568,7 +621,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Director | Val May |
-| Technical Director | Ian Albery |
+| Technical Director | Ian Albery, Ian B Albery |
 | director | Val May |
 | technical director | Ian B Albery |
 
@@ -661,4 +714,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Conduct Unbecoming (play)](https://en.wikipedia.org/wiki/Conduct_Unbecoming_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/conduct-unbecoming-3088/): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

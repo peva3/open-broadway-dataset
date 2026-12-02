@@ -112,6 +112,10 @@ people:
       role: "Incidental Music"
       name: "Hall Johnson"
       person_id: "42977"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Hall Johnson"
+      person_id: "42977"
     - department: "writing"
       role: "playwright"
       name: "William Du Bois"
@@ -128,6 +132,10 @@ people:
       role: "Staging"
       name: "John D Williams"
       person_id: "57219"
+    - department: "direction"
+      role: "Director"
+      name: "John D Williams"
+      person_id: "57219"
     - department: "design"
       role: "costume designer"
       name: "Emmett Joyce"
@@ -142,6 +150,14 @@ people:
       person_id: "46095"
     - department: "design"
       role: "Costume Design"
+      name: "Emmett Joyce"
+      person_id: "30960"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Henry Dreyfuss"
+      person_id: "46095"
+    - department: "design"
+      role: "Costume Designer"
       name: "Emmett Joyce"
       person_id: "30960"
   producers:
@@ -293,12 +309,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Hall Johnson |
+| Incidental music by | Hall Johnson |
 | composer (incidental music) | Hall Johnson |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | John D Williams |
 | Staging | John D Williams |
 | director (staging) | John D Williams |
 
@@ -307,7 +325,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Emmett Joyce |
+| Costume Designer | Emmett Joyce |
 | Scenic Design | Henry Dreyfuss |
+| Scenic Designer | Henry Dreyfuss |
 | costume designer | Emmett Joyce |
 | scenic designer | Henry Dreyfuss |
 
@@ -371,3 +391,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/pagan-lady-11238): opening-night credits, orchestra and understudies.

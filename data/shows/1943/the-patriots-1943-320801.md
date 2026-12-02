@@ -199,12 +199,20 @@ people:
       role: "composer"
       name: "Stanley Bate"
       person_id: "100841"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Sidney Kingsley"
+      person_id: "100116"
     - department: "direction"
       role: "director (staging)"
       name: "Shepard Traube"
       person_id: "99749"
     - department: "direction"
       role: "Staging"
+      name: "Shepard Traube"
+      person_id: "99749"
+    - department: "direction"
+      role: "Director"
       name: "Shepard Traube"
       person_id: "99749"
     - department: "design"
@@ -235,6 +243,22 @@ people:
       role: "Lighting Design"
       name: "Moe Hack"
       person_id: "81456"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Moe Hack"
+      person_id: "81456"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Rose Bogdanoff"
+      person_id: "96060"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Toni Ward"
+      person_id: "105819"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William Kellam"
+      person_id: "110979"
   producers:
     - role: "producer"
       name: "Rowland Stebbins"
@@ -386,6 +410,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Shepard Traube |
 | Staging | Shepard Traube |
 | director (staging) | Shepard Traube |
 
@@ -394,8 +419,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Rose Bogdanoff, Toni Ward |
+| Costume Designer | Rose Bogdanoff, Toni Ward |
 | Lighting Design | Moe Hack |
+| Lighting Designer | Moe Hack |
 | Scenic Design | William Kellam |
+| Scenic Designer | William Kellam |
 | costume designer | Toni Ward |
 | lighting designer | Moe Hack |
 | scenic designer | William Kellam |
@@ -454,3 +482,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Patriots (play)](https://en.wikipedia.org/wiki/The_Patriots_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-patriots-470556): opening-night credits, orchestra and understudies.

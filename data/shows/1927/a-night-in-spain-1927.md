@@ -607,8 +607,24 @@ people:
       role: "Musical Director"
       name: "Max Hoffman Sr."
       person_id: "77350"
+    - department: "music"
+      role: "Composer"
+      name: "Jean Schwartz"
+      person_id: "53743"
+    - department: "music"
+      role: "Lyricist"
+      name: "Alfred Bryan"
+      person_id: "2885"
+    - department: "music"
+      role: "Musical Director"
+      name: "Max Hoffmann"
+      person_id: "77351"
     - department: "writing"
       role: "bookwriter"
+      name: "Harold Atteridge"
+      person_id: "43205"
+    - department: "writing"
+      role: "Book Writer"
       name: "Harold Atteridge"
       person_id: "43205"
     - department: "direction"
@@ -647,6 +663,14 @@ people:
       role: "Costume Design"
       name: "Ernest Schrapps"
       person_id: "31577"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ernest Schrapps"
+      person_id: "31577"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Watson Barratt"
+      person_id: "109569"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -657,6 +681,9 @@ people:
     - role: "Producer"
       name: "JJ Shubert"
       person_id: "49938"
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
   crew: []
   orchestra: []
   replacements: []
@@ -849,7 +876,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Musical Director | Max Hoffman Sr. |
+| Composer | Jean Schwartz |
+| Lyricist | Alfred Bryan |
+| Musical Director | Max Hoffman Sr., Max Hoffmann |
 | composer | Jean Schwartz |
 | composer (additional music) | Sid Silvers |
 | lyricist | Alfred Bryan |
@@ -869,7 +898,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ernest Schrapps |
+| Costume Designer | Ernest Schrapps |
 | Scenic Design | Watson Barratt |
+| Scenic Designer | Watson Barratt |
 | costume designer | Ernest Schrapps |
 | scenic designer | Watson Barratt |
 
@@ -877,7 +908,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | JJ Shubert, Lee Shubert |
+| Producer | JJ Shubert, Lee Shubert, Messrs. Shubert (Lee and J. J.) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -934,3 +965,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Night in Spain](https://en.wikipedia.org/wiki/A_Night_in_Spain) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-night-in-spain-10316): opening-night credits, orchestra and understudies.

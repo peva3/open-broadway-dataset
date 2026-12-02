@@ -352,6 +352,34 @@ people:
       role: "Vocal Arrangements"
       name: "Louis Katzman"
       person_id: "69146"
+    - department: "music"
+      role: "Composer"
+      name: "Joseph E Howard"
+      person_id: "59559"
+    - department: "music"
+      role: "Lyricist"
+      name: "William B Friedlander"
+      person_id: "110202"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Louis Katzman"
+      person_id: "69146"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Louis Katzman"
+      person_id: "69146"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Will M. Haugh"
+      person_id: "pbp-willmhaugh"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Frank Adams"
+      person_id: "35163"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Joseph E Howard"
+      person_id: "59559"
     - department: "direction"
       role: "choreographer"
       name: "Carl Randall"
@@ -382,6 +410,14 @@ people:
       person_id: "61923"
     - department: "design"
       role: "Costume Design"
+      name: "Paul Du+Pont"
+      person_id: "87569"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Karl O Amend"
+      person_id: "61923"
+    - department: "design"
+      role: "Costume Designer"
       name: "Paul Du+Pont"
       person_id: "87569"
   producers:
@@ -550,9 +586,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Joseph E Howard |
+| Lyricist | William B Friedlander |
 | Music Orchestration | Louis Katzman |
 | Musical Director | Louis Katzman |
+| Orchestrator | Louis Katzman |
 | Vocal Arrangements | Louis Katzman |
+| Vocal arrangements by | Louis Katzman |
 | composer | Joseph E Howard |
 | lyricist | William B Friedlander |
 | musical director | Louis Katzman |
@@ -571,7 +611,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Paul Du+Pont |
+| Costume Designer | Paul Du+Pont |
 | Scenic Design | Karl O Amend |
+| Scenic Designer | Karl O Amend |
 | costume designer | Paul Du+Pont |
 | scenic designer | Karl O Amend |
 
@@ -633,3 +675,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Time, the Place and the Girl](https://en.wikipedia.org/wiki/The_Time%2C_the_Place_and_the_Girl) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-time-the-place-and-the-girl-1231): opening-night credits, orchestra and understudies.

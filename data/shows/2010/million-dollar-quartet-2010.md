@@ -202,6 +202,54 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Sam Phillips"
+      performer: "James Moye"
+      person_id: "51948"
+      covers: null
+      start: null
+      end: null
+    - character: "Jerry Lee Lewis"
+      performer: "James Scheider"
+      person_id: "52134"
+      covers: null
+      start: null
+      end: null
+    - character: "Jerry Lee Lewis"
+      performer: "David Abeles"
+      person_id: "21472"
+      covers: null
+      start: null
+      end: null
+    - character: "Elvis Presley"
+      performer: "Steve Benoit"
+      person_id: "pbp-stevebenoit"
+      covers: null
+      start: null
+      end: null
+    - character: "Dyanne"
+      performer: "Nicolette Hart"
+      person_id: "84802"
+      covers: null
+      start: null
+      end: null
+    - character: "Carl Perkins"
+      performer: "Dan Mills"
+      person_id: "pbp-danmills"
+      covers: null
+      start: null
+      end: null
+    - character: "Jerry Lee Lewis, Jerry Lee Lewis"
+      performer: "Randy Redd"
+      person_id: "91389"
+      covers: null
+      start: null
+      end: null
+    - character: "Elvis Presley, Johnny Cash"
+      performer: "Billy Woodward"
+      person_id: "pbp-billywoodward"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -221,8 +269,24 @@ people:
       role: "Associate Music Supervisor"
       name: "August Eriksmoen"
       person_id: "7666"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Chuck Mead"
+      person_id: "18222"
+    - department: "music"
+      role: "Associate Musical Supervisor"
+      name: "August Eriksmoen"
+      person_id: "7666"
     - department: "writing"
       role: "bookwriter"
+      name: "Floyd Mutrux"
+      person_id: "34392"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Colin Escott"
+      person_id: "pbp-colinescott"
+    - department: "writing"
+      role: "Book Writer"
       name: "Floyd Mutrux"
       person_id: "34392"
     - department: "direction"
@@ -251,6 +315,10 @@ people:
       person_id: "22229"
     - department: "direction"
       role: "Marketing Director"
+      name: "Carol Chiavetta"
+      person_id: "14690"
+    - department: "direction"
+      role: "Director of Marketing"
       name: "Carol Chiavetta"
       person_id: "14690"
     - department: "design"
@@ -329,6 +397,50 @@ people:
       role: "Assistant Lighting Designer"
       name: "Sean Beach"
       person_id: "99115"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Kai Harada"
+      person_id: "61692"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Shoko Kambara"
+      person_id: "99984"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Moria Clinton"
+      person_id: "81821"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Ryan O'Gara"
+      person_id: "97551"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Amanda Zieve"
+      person_id: "4210"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Sean Beach"
+      person_id: "99115"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Jana Hoglund"
+      person_id: "52443"
   producers:
     - role: "producer (original)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -427,6 +539,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Erik Hayden"
       person_id: "31341"
+    - role: "General Manager"
+      name: "Alan Wasser"
+      person_id: "1953"
+    - role: "General Manager"
+      name: "Allan Williams"
+      person_id: "3730"
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "bass"
       performer: "Lee Rocker"
@@ -1013,10 +1140,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Carl Perkins | Dan Mills | Understudy/Swing |
 | Carl Perkins; Elvis Presley | Erik Hayden | Understudy/Swing |
 | Carl Perkins; Jerry Lee Lewis | Jared Mason | Understudy/Swing |
 | Dyanne | Victoria Matlock | Understudy/Swing |
+| Dyanne | Nicolette Hart | Understudy/Swing |
+| Elvis Presley | Steve Benoit | Understudy/Swing |
+| Elvis Presley, Johnny Cash | Billy Woodward | Understudy/Swing |
+| Jerry Lee Lewis | David Abeles | Understudy/Swing |
+| Jerry Lee Lewis | James Scheider | Understudy/Swing |
+| Jerry Lee Lewis, Jerry Lee Lewis | Randy Redd | Understudy/Swing |
 | Johnny Cash | Christopher Ryan Grant | Understudy/Swing |
+| Sam Phillips | James Moye | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1041,6 +1176,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Music Supervisor | August Eriksmoen |
+| Associate Musical Supervisor | August Eriksmoen |
+| Musical Supervisor | Chuck Mead |
 | music arranger (additional arrangements) | Levi Kreis |
 | musical supervisor | Chuck Mead |
 | songwriter (additional) | Curly Williams |
@@ -1051,6 +1188,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Director | David Ruttura |
 | Director | Eric Schaeffer |
+| Director of Marketing | Carol Chiavetta |
 | Marketing Director | Carol Chiavetta |
 | assistant director | David Ruttura |
 | director | Eric Schaeffer |
@@ -1061,15 +1199,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Amanda Zieve, Sean Beach |
 | Assistant Lighting Designer | Amanda Zieve, Sean Beach |
+| Assistant Sound Design | Jana Hoglund |
+| Associate Costume Design | Moria Clinton |
 | Associate Costume Designer | Moria Clinton |
+| Associate Lighting Design | Ryan O'Gara |
 | Associate Lighting Designer | Ryan O'Gara |
+| Associate Scenic Design | Shoko Kambara |
 | Associate Set Designer | Shoko Kambara |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Hair and Wig Design | Tom Watson |
+| Hair and Wig Designer | Tom Watson |
 | Lighting Design | Howell Binkley |
+| Lighting Designer | Howell Binkley |
 | Scenic Design | Derek McLane |
+| Scenic Designer | Derek McLane |
 | Sound Design | Kai Harada |
+| Sound Designer | Kai Harada |
 | assistant lighting designer | Amanda Zieve |
 | associate costume designer | Moria Clinton |
 | associate lighting designer | Ryan O'Gara |
@@ -1096,13 +1244,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Stage Manager | Carolyn Kelson, Erik Hayden |
 | Casting | Telsey + Company |
 | Company Manager | Jolie Gabler |
+| General Manager | Alan Wasser, Allan Williams |
 | General Press Representative | Aperture Public Relations |
 | Marketing | Allied Live |
-| Press Representative | Aaron Meier, Adrian Bryan Brown, Amy Kass |
+| Press Representative | Aaron Meier, Adrian Bryan Brown, Amy Kass, Boneau  Bryan Brown |
+| Production Manager | Juniper Street Productions |
 | Production Stage Manager | Robert Witherow |
 | advertising | Inc. Spotco |
 | assistant stage manager | Carolyn Kelson |
@@ -1197,6 +1347,7 @@ At the end of the show, the traditional announcement is made that "Elvis has lef
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Million Dollar Quartet (musical)](https://en.wikipedia.org/wiki/Million_Dollar_Quartet_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/million-dollar-quartet-nederlander-theatre-vault-0000002704): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/million-dollar-quartet-485499): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

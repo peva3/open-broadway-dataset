@@ -157,6 +157,14 @@ people:
       role: "lyricist"
       name: "Howard Dietz"
       person_id: "47391"
+    - department: "music"
+      role: "Composer"
+      name: "Arthur Schwartz"
+      person_id: "7290"
+    - department: "music"
+      role: "Lyricist"
+      name: "Howard Dietz"
+      person_id: "47391"
     - department: "direction"
       role: "orchestra director"
       name: "Jacques Rabiroff"
@@ -187,6 +195,14 @@ people:
       person_id: "55771"
     - department: "design"
       role: "Costume Design"
+      name: "Ruth Brenner"
+      person_id: "97070"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
       name: "Ruth Brenner"
       person_id: "97070"
   producers:
@@ -332,6 +348,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Arthur Schwartz |
+| Lyricist | Howard Dietz |
 | lyricist | Howard Dietz |
 
 ## Direction and Choreography
@@ -348,7 +366,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ruth Brenner |
+| Costume Designer | Ruth Brenner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | Ruth Brenner |
 | scenic designer | Jo Mielziner |
 
@@ -409,3 +429,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Little Show](https://en.wikipedia.org/wiki/The_Little_Show) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-little-show-10895): opening-night credits, orchestra and understudies.

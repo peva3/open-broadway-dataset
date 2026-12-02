@@ -127,12 +127,24 @@ people:
       role: "Staging"
       name: "Agnes Morgan"
       person_id: "1355"
+    - department: "direction"
+      role: "Director"
+      name: "Frank Carrington"
+      person_id: "pbp-frankcarrington"
+    - department: "direction"
+      role: "Director"
+      name: "Agnes Morgan"
+      person_id: "1355"
     - department: "design"
       role: "scenic designer"
       name: "Emil Holak"
       person_id: "30590"
     - department: "design"
       role: "Scenic Design"
+      name: "Emil Holak"
+      person_id: "30590"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Emil Holak"
       person_id: "30590"
   producers:
@@ -148,6 +160,9 @@ people:
     - role: "Producer"
       name: "Messrs Shubert"
       person_id: "78339"
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
   crew: []
   orchestra: []
   replacements: []
@@ -276,6 +291,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Agnes Morgan, Frank Carrington |
 | Staging | Agnes Morgan, Frank Carrington |
 
 ## Design
@@ -283,13 +299,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Emil Holak |
+| Scenic Designer | Emil Holak |
 | scenic designer | Emil Holak |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Agnes Morgan, Frank Carrington, Messrs Shubert |
+| Producer | Agnes Morgan, Frank Carrington, Messrs Shubert, Messrs. Shubert (Lee and J. J.) |
 | producer (in association with) | Agnes Morgan |
 
 ## Stage Crew
@@ -338,3 +355,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [I Killed the Count](https://en.wikipedia.org/wiki/I_Killed_the_Count) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/i-killed-the-count-1212): opening-night credits, orchestra and understudies.

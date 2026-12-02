@@ -113,12 +113,20 @@ people:
       role: "Staging"
       name: "Arthur Beckhard"
       person_id: "pbp-arthurbeckhard"
+    - department: "direction"
+      role: "Director"
+      name: "Arthur J Beckhard"
+      person_id: "7085"
     - department: "design"
       role: "scenic designer"
       name: "Tom Adrian Cracraft"
       person_id: "105272"
     - department: "design"
       role: "Scenic Design"
+      name: "Tom Adrian Cracraft"
+      person_id: "105272"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Tom Adrian Cracraft"
       person_id: "105272"
   producers:
@@ -246,6 +254,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arthur J Beckhard |
 | Staging | Arthur Beckhard |
 | director (staging) | Arthur J Beckhard |
 
@@ -254,6 +263,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Tom Adrian Cracraft |
+| Scenic Designer | Tom Adrian Cracraft |
 | scenic designer | Tom Adrian Cracraft |
 
 ## Producing and Management
@@ -308,3 +318,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/broomsticks-amen-11559): opening-night credits, orchestra and understudies.

@@ -189,6 +189,10 @@ people:
       role: "composer"
       name: "\"Fats\" Thomas Waller"
       person_id: "104318"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Andy Razaf"
+      person_id: "4896"
     - department: "direction"
       role: "director"
       name: "Leonard Harper"
@@ -400,3 +404,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hot Chocolates](https://en.wikipedia.org/wiki/Hot_Chocolates) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/hot-chocolates-10906): opening-night credits, orchestra and understudies.

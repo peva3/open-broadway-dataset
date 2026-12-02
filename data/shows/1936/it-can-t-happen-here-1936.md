@@ -210,6 +210,10 @@ people:
       role: "Incidental Music"
       name: "Hans Bruno Meyer"
       person_id: "43092"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Hans Bruno Meyer"
+      person_id: "43092"
     - department: "writing"
       role: "playwright"
       name: "John C Moffitt"
@@ -234,6 +238,10 @@ people:
       role: "Staging"
       name: "Vincent Sherman"
       person_id: "107470"
+    - department: "direction"
+      role: "Director"
+      name: "Vincent Sherman"
+      person_id: "107470"
     - department: "design"
       role: "costume designer"
       name: "Charles Hawkins"
@@ -248,6 +256,14 @@ people:
       person_id: "105272"
     - department: "design"
       role: "Costume Design"
+      name: "Charles Hawkins"
+      person_id: "16458"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tom Adrian Cracraft"
+      person_id: "105272"
+    - department: "design"
+      role: "Costume Designer"
       name: "Charles Hawkins"
       person_id: "16458"
   producers:
@@ -396,12 +412,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Hans Bruno Meyer |
+| Incidental music by | Hans Bruno Meyer |
 | composer (incidental music) | Hans Bruno Meyer |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Vincent Sherman |
 | Staging | Vincent Sherman |
 | director (staging) | Vincent Sherman |
 
@@ -410,7 +428,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Charles Hawkins |
+| Costume Designer | Charles Hawkins |
 | Scenic Design | Tom Adrian Cracraft |
+| Scenic Designer | Tom Adrian Cracraft |
 | costume designer | Charles Hawkins |
 | scenic designer | Tom Adrian Cracraft |
 
@@ -474,3 +494,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [It Can't Happen Here](https://en.wikipedia.org/wiki/It_Can%27t_Happen_Here) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/it-cant-happen-here-12232): opening-night credits, orchestra and understudies.

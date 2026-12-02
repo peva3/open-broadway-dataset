@@ -128,6 +128,10 @@ people:
       role: "Staging"
       name: "Frederick Stanhope"
       person_id: "37057"
+    - department: "direction"
+      role: "Director"
+      name: "Frederick Stanhope"
+      person_id: "37057"
     - department: "design"
       role: "scenic designer"
       name: "Gates  Morange"
@@ -136,6 +140,10 @@ people:
       role: "Scenic Designer"
       name: "Gates &amp; Morange"
       person_id: "pbp-gatesampmorange"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Gates  Morange"
+      person_id: "37806"
   producers:
     - role: "producer"
       name: "George C Tyler"
@@ -273,7 +281,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Director | George C Tyler |
+| Director | Frederick Stanhope, George C Tyler |
 | Staging | Frederick Stanhope |
 | director (staging) | Frederick Stanhope |
 
@@ -281,7 +289,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Scenic Designer | Gates &amp; Morange |
+| Scenic Designer | Gates  Morange, Gates &amp; Morange |
 | scenic designer | Gates  Morange |
 
 ## Producing and Management
@@ -342,3 +350,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/behold-this-dreamer-10475): opening-night credits, orchestra and understudies.

@@ -106,12 +106,20 @@ people:
       role: "Staging"
       name: "William A Brady"
       person_id: "110147"
+    - department: "direction"
+      role: "Director"
+      name: "William A Brady"
+      person_id: "110147"
     - department: "design"
       role: "scenic designer"
       name: "Robert Barnhart"
       person_id: "93741"
     - department: "design"
       role: "Scenic Design"
+      name: "Robert Barnhart"
+      person_id: "93741"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Robert Barnhart"
       person_id: "93741"
   producers:
@@ -246,6 +254,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | William A Brady |
 | Staging | William A Brady |
 | director (staging) | William A Brady |
 
@@ -254,6 +263,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Robert Barnhart |
+| Scenic Designer | Robert Barnhart |
 | scenic designer | Robert Barnhart |
 
 ## Producing and Management
@@ -311,3 +321,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [While Parents Sleep (play)](https://en.wikipedia.org/wiki/While_Parents_Sleep_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/while-parents-sleep-11884): opening-night credits, orchestra and understudies.

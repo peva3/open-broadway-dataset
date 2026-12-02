@@ -137,6 +137,10 @@ people:
       role: "Writer"
       name: "Joseph A Fields"
       person_id: "59363"
+    - department: "writing"
+      role: "Writer"
+      name: "Joseph Fields"
+      person_id: "59590"
     - department: "direction"
       role: "director"
       name: "Moss Hart"
@@ -163,6 +167,18 @@ people:
       person_id: "36919"
     - department: "design"
       role: "Costume Design"
+      name: "Robert Mackintosh"
+      person_id: "pbp-robertmackintosh"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Costume Designer"
       name: "Robert Mackintosh"
       person_id: "pbp-robertmackintosh"
   producers:
@@ -203,6 +219,15 @@ people:
     - role: "Press Representative"
       name: "Irvin Dorfman"
       person_id: "48704"
+    - role: "Production Stage Manager"
+      name: "Donald Hershey"
+      person_id: "24269"
+    - role: "Stage Manager"
+      name: "Terry Little"
+      person_id: "103568"
+    - role: "Press Representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -338,8 +363,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Robert Mackintosh |
+| Costume Designer | Robert Mackintosh |
 | Lighting Design | Frederick Fox |
+| Lighting Designer | Frederick Fox |
 | Scenic Design | Frederick Fox |
+| Scenic Designer | Frederick Fox |
 | costume designer | "ii" Robert Mackintosh |
 | lighting designer | Frederick Fox |
 
@@ -355,9 +383,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | General Manager | Al Goldin |
-| Press Representative | Irvin Dorfman, Nat N Dorfman |
-| Production Stage Manager | Don Hershey |
-| Stage Manager | Terence J. Little |
+| Press Representative | Irvin Dorfman, Nat Dorfman, Nat N Dorfman |
+| Production Stage Manager | Don Hershey, Donald Hershey |
+| Stage Manager | Terence J. Little, Terry Little |
 | general manager | Al Goldin |
 | press representative | Nat Dorfman |
 | production stage manager | Donald Hershey |
@@ -409,3 +437,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Anniversary Waltz (play)](https://en.wikipedia.org/wiki/Anniversary_Waltz_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/anniversary-waltz-2447): opening-night credits, orchestra and understudies.

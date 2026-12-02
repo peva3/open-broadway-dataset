@@ -116,6 +116,10 @@ people:
       role: "Incidental Music"
       name: "Michel Legrand"
       person_id: "79352"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Michel Legrand"
+      person_id: "79352"
     - department: "writing"
       role: "playwright"
       name: "Arnold Sundgaard"
@@ -160,6 +164,22 @@ people:
       role: "Hair Design"
       name: "Ben Murphree"
       person_id: "pbp-benmurphree"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Eldon Elder"
+      person_id: "28962"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Saul Bolasni"
+      person_id: "pbp-saulbolasni"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Eldon Elder"
+      person_id: "28962"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Ben Murphree"
+      person_id: "pbp-benmurphree"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -173,6 +193,9 @@ people:
     - role: "Producer"
       name: "Nick Vanoff"
       person_id: "84723"
+    - role: "Producer"
+      name: "Nicholas Vanoff"
+      person_id: "84622"
   crew:
     - role: "stage manager"
       name: "William Chambers"
@@ -201,6 +224,9 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
+    - role: "General Press Representative"
+      name: "Artie Solomon"
+      person_id: "7427"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -314,6 +340,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Michel Legrand |
+| Incidental music by | Michel Legrand |
 | composer | Michel Legrand |
 
 ## Direction and Choreography
@@ -329,9 +356,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Saul Bolasni |
+| Costume Designer | Saul Bolasni |
 | Hair Design | Ben Murphree |
+| Hair Designer | Ben Murphree |
 | Lighting Design | Eldon Elder |
+| Lighting Designer | Eldon Elder |
 | Scenic Design | Eldon Elder |
+| Scenic Designer | Eldon Elder |
 | costume designer | Bolasni |
 | lighting designer | Eldon Elder |
 
@@ -339,7 +370,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Arthur Cantor, Nick Vanoff |
+| Producer | Arthur Cantor, Nicholas Vanoff, Nick Vanoff |
 | producer | Nicholas Vanoff |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -350,7 +381,7 @@ No guest appearances recorded.
 | Advertising | Hy Jacobs, Lawrence Weiner And Associates |
 | Company Manager | Martin Cohen |
 | General Manager | Richard Osorio |
-| General Press Representative | Arthur Solomon, Irene Pinn |
+| General Press Representative | Arthur Solomon, Artie Solomon, Irene Pinn |
 | Production Manager | Stephen Gardner |
 | Stage Manager | William Chambers |
 | stage manager | William Chambers |
@@ -395,3 +426,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/of-love-remembered-3066): opening-night credits, orchestra and understudies.

@@ -205,6 +205,14 @@ people:
       role: "Staging"
       name: "Glenna Tinnin"
       person_id: "41010"
+    - department: "direction"
+      role: "Director"
+      name: "Katherine Brown"
+      person_id: "pbp-katherinebrown"
+    - department: "direction"
+      role: "Director"
+      name: "Glenna Tinnin"
+      person_id: "41010"
   producers:
     - role: "producer"
       name: "Theatre"
@@ -342,6 +350,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Glenna Tinnin, Katherine Brown |
 | Staging | Glenna Tinnin, Katherine Brown |
 | director (staging) | Glenna Tinnin |
 
@@ -401,3 +410,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/tom-sawyer-11464): opening-night credits, orchestra and understudies.

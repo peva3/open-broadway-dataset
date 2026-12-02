@@ -555,6 +555,48 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Model"
+      performer: "Lynn Bernay"
+      person_id: "70408"
+      covers: null
+      start: null
+      end: null
+    - character: "La Mome Pistache"
+      performer: "Rita Dimitri"
+      person_id: "ibdbp-ritadimitri"
+      covers: null
+      start: null
+      end: null
+    - character: "Model"
+      performer: "Marcella Dodge"
+      person_id: "72109"
+      covers: null
+      start: null
+      end: null
+    - character: "Claudine"
+      performer: "Nelle Fisher"
+      person_id: "84245"
+      covers: null
+      start: null
+      end: null
+    - character: "La Mome Pistache"
+      performer: "Guylaine Guy"
+      person_id: "ibdbp-guylaineguy"
+      covers: null
+      start: null
+      end: null
+    - character: "Claudine"
+      performer: "Shelah Hackett"
+      person_id: "99668"
+      covers: null
+      start: null
+      end: null
+    - character: "Claudine"
+      performer: "Deedee Wood"
+      person_id: "22781"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -594,8 +636,28 @@ people:
       role: "Dance Music Arrangements"
       name: "Genevieve Pitot"
       person_id: "38123"
+    - department: "music"
+      role: "Composer"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "music"
+      role: "Lyricist"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Additional Orchestrations by"
+      name: "Robert Noeltner"
+      person_id: "94599"
     - department: "writing"
       role: "bookwriter"
+      name: "Abe Burrows"
+      person_id: "554"
+    - department: "writing"
+      role: "Book Writer"
       name: "Abe Burrows"
       person_id: "554"
     - department: "direction"
@@ -638,6 +700,22 @@ people:
       role: "Assistant Designer to Mr. Mielziner"
       name: "John Harvey"
       person_id: "57667"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Ronald Demann"
+      person_id: "95743"
   producers:
     - role: "producer"
       name: "Feuer  Martin"
@@ -645,6 +723,9 @@ people:
     - role: "Producer"
       name: "Feuer &amp; Martin"
       person_id: "pbp-feuerampmartin"
+    - role: "Producer"
+      name: "Feuer  Martin"
+      person_id: "33736"
   crew:
     - role: "assistant stage manager"
       name: "David Collyer"
@@ -688,6 +769,9 @@ people:
     - role: "Press Representative"
       name: "Harvey B Sabinson"
       person_id: "44551"
+    - role: "General Press Representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -984,12 +1068,19 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Boris Adzinidzinadze | Phil Leeds | Understudy/Swing |
+| Claudine | Deedee Wood | Understudy/Swing |
 | Claudine | Ina Hahn | Understudy/Swing |
+| Claudine | Nelle Fisher | Understudy/Swing |
+| Claudine | Shelah Hackett | Understudy/Swing |
 | Etienne | Michael Cavallaro | Understudy/Swing |
 | Hercule | Clarence Hoffman | Understudy/Swing |
 | Judge Aristide Forestier; Hilaire Jussac | Ferdinand Hilt | Understudy/Swing |
 | Judge Paul Barriere | David Collyer | Understudy/Swing |
 | La Mome Pistache | Sheila Arnold | Understudy/Swing |
+| La Mome Pistache | Guylaine Guy | Understudy/Swing |
+| La Mome Pistache | Rita Dimitri | Understudy/Swing |
+| Model | Lynn Bernay | Understudy/Swing |
+| Model | Marcella Dodge | Understudy/Swing |
 | Theophile | Jon Silo | Understudy/Swing |
 
 ## Cast Replacements
@@ -1026,9 +1117,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestrations | Robert Noeltner |
+| Additional Orchestrations by | Robert Noeltner |
+| Composer | Cole Porter |
 | Dance Music Arrangements | Genevieve Pitot |
+| Lyricist | Cole Porter |
 | Musical Director | Milton Rosenstock |
 | Orchestrations | Philip J Lang |
+| Orchestrator | Philip J Lang |
 | composer | Cole Porter |
 | dance music arranger | Genevieve Pitot |
 | musical director | Milton Rosenstock |
@@ -1048,9 +1143,13 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Designer to Mr. Mielziner | John Harvey |
 | Costume Design | Motley |
+| Costume Designer | Motley |
 | Hair and Wig Design | Ronald Demann |
+| Hair and Wig Designer | Ronald Demann |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | hair and wig designer | Ronald De Mann |
 | scenic designer | Jo Mielziner |
@@ -1059,7 +1158,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Feuer &amp; Martin |
+| Producer | Feuer  Martin, Feuer &amp; Martin |
 | producer | Feuer  Martin |
 
 ## Stage Crew
@@ -1069,7 +1168,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | David Collyer |
 | Casting | Ira Bernstein |
 | Company Manager | Joseph Harris |
-| General Press Representative | Karl N Bernstein |
+| General Press Representative | Karl Bernstein, Karl N Bernstein |
 | Press Representative | Harvey B Sabinson |
 | Production Stage Manager | Henri Caubisens |
 | Stage Manager | Herman Magidson |
@@ -1139,5 +1238,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Can-Can (musical)](https://en.wikipedia.org/wiki/Can-Can_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/can-can-2234): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

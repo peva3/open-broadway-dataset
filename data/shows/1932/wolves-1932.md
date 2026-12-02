@@ -225,6 +225,10 @@ people:
       role: "Staging"
       name: "Maurice Schwartz"
       person_id: "77224"
+    - department: "direction"
+      role: "Director"
+      name: "Maurice Schwartz"
+      person_id: "77224"
   producers:
     - role: "Producer"
       name: "Maurice Schwartz"
@@ -364,6 +368,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Maurice Schwartz |
 | Staging | Maurice Schwartz |
 | director (staging) | Maurice Schwartz |
 
@@ -425,3 +430,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/wolves-11480): opening-night credits, orchestra and understudies.

@@ -120,12 +120,20 @@ people:
       role: "Staging"
       name: "B F Kamsler"
       person_id: "7910"
+    - department: "direction"
+      role: "Director"
+      name: "B Franklin Kamsler"
+      person_id: "7916"
     - department: "design"
       role: "scenic designer"
       name: "Barney Turner"
       person_id: "8476"
     - department: "design"
       role: "Scenic Design"
+      name: "Barney Turner"
+      person_id: "8476"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Barney Turner"
       person_id: "8476"
   producers:
@@ -138,6 +146,9 @@ people:
     - role: "Producer"
       name: "Ben Lundy"
       person_id: "9248"
+    - role: "Producer"
+      name: "B Franklin Kamsler"
+      person_id: "7916"
   crew: []
   orchestra: []
   replacements: []
@@ -264,6 +275,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | B Franklin Kamsler |
 | Staging | B F Kamsler |
 | director (staging) | B Franklin Kamsler |
 
@@ -272,13 +284,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Barney Turner |
+| Scenic Designer | Barney Turner |
 | scenic designer | Barney Turner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | B F Kamsler, Ben Lundy |
+| Producer | B F Kamsler, B Franklin Kamsler, Ben Lundy |
 | producer | Ben Lundy |
 
 ## Stage Crew
@@ -327,3 +340,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Cat and the Canary (play)](https://en.wikipedia.org/wiki/The_Cat_and_the_Canary_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-cat-and-the-canary-12229): opening-night credits, orchestra and understudies.

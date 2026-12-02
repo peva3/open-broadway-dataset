@@ -130,12 +130,20 @@ people:
       role: "Writer"
       name: "Martin Mooney"
       person_id: "75324"
+    - department: "writing"
+      role: "Writer"
+      name: "Thompson Burtis"
+      person_id: "ibdbp-thompsonburtis"
     - department: "direction"
       role: "director (staging)"
       name: "John Hayden"
       person_id: "57677"
     - department: "direction"
       role: "Staging"
+      name: "John Hayden"
+      person_id: "57677"
+    - department: "direction"
+      role: "Director"
       name: "John Hayden"
       person_id: "57677"
   producers:
@@ -266,6 +274,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Hayden |
 | Staging | John Hayden |
 | director (staging) | John Hayden |
 
@@ -325,3 +334,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/sisters-of-the-chorus-11240): opening-night credits, orchestra and understudies.

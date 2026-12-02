@@ -135,6 +135,10 @@ people:
       role: "Scenic Design"
       name: "Mary Purvis"
       person_id: "76193"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Mary Purvis"
+      person_id: "76193"
   producers:
     - role: "producer"
       name: "Joseph Kipness"
@@ -285,6 +289,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Mary Purvis |
+| Scenic Designer | Mary Purvis |
 | scenic designer | Mary Purvis |
 
 ## Producing and Management
@@ -341,3 +346,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Women of Twilight](https://en.wikipedia.org/wiki/Women_of_Twilight) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/women-of-twilight-2182): opening-night credits, orchestra and understudies.

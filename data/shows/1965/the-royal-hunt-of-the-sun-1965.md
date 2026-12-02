@@ -389,6 +389,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Felipillo"
+      performer: "Robert Berdeen"
+      person_id: "93764"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -416,6 +422,14 @@ people:
       role: "Incidental Music"
       name: "Marc Wilkinson"
       person_id: "72069"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Marc Wilkinson"
+      person_id: "72069"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Norman Grossman"
+      person_id: "85414"
     - department: "writing"
       role: "bookwriter"
       name: "Peter Shaffer"
@@ -440,6 +454,10 @@ people:
       role: "Choreographer"
       name: "Claude Chagrin"
       person_id: "81357"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Mme. Claude Chagrin"
+      person_id: "ibdbp-mmeclaudechagrin"
     - department: "design"
       role: "lighting designer"
       name: "Martin Aronstein"
@@ -462,6 +480,22 @@ people:
       person_id: "75210"
     - department: "design"
       role: "Make-up for Christopher Plummer"
+      name: "John Haag Jiras"
+      person_id: "pbp-johnhaagjiras"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Michael Annals"
+      person_id: "78419"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Michael Annals"
+      person_id: "78419"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Make-up for Christopher Plummer by"
       name: "John Haag Jiras"
       person_id: "pbp-johnhaagjiras"
   producers:
@@ -492,6 +526,12 @@ people:
     - role: "Producer's Representative Theatre Guild-Oestreicher"
       name: "Walter Fried"
       person_id: "109066"
+    - role: "Producer"
+      name: "The Theatre Guild (Philip Langner, Joel Schenker, Armina Marshall, Warren Caro)"
+      person_id: "ibdbp-thetheatreguildphiliplangnerjoelschenkerarminamarshallwarren"
+    - role: "Producer"
+      name: "Gerard Oestreicher"
+      person_id: "40044"
   crew:
     - role: "casting"
       name: "Alan Shayne Associates"
@@ -544,6 +584,9 @@ people:
     - role: "Advertising"
       name: "Brownstone Associates"
       person_id: "13110"
+    - role: "Press Representative"
+      name: "Larry Belling"
+      person_id: "ibdbp-larrybelling"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -716,6 +759,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Chieftain | Roy Lozano | Understudy/Swing |
 | Diego de Trujillo | BJ DeSimone | Understudy/Swing |
 | Domingo; Fray Marcos de Nizza; Fray Vincente de Valverde | John Church | Understudy/Swing |
+| Felipillo | Robert Berdeen | Understudy/Swing |
 | Felipillo | Robert Aberdeen | Understudy/Swing |
 | Headman | Marc Maskin | Understudy/Swing |
 | Manco | Barry Burns | Understudy/Swing |
@@ -737,8 +781,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Norman Grossman |
 | Associate Conductor | Norman Grossman |
 | Incidental Music | Marc Wilkinson |
+| Incidental music by | Marc Wilkinson |
 | Musical Director | Herbert Harris |
 | associate conductor | Norman Grossman |
 | composer (incidental music) | Marc Wilkinson |
@@ -748,7 +794,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Choreographer | Claude Chagrin |
+| Choreographer | Claude Chagrin, Mme. Claude Chagrin |
 | Director | John Dexter |
 | choreographer | Claude Chagrin |
 | director | John Dexter |
@@ -758,9 +804,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Michael Annals |
+| Costume Designer | Michael Annals |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | Make-up for Christopher Plummer | John Haag Jiras |
+| Make-up for Christopher Plummer by | John Haag Jiras |
 | Scenic Design | Michael Annals |
+| Scenic Designer | Michael Annals |
 | lighting designer | Martin Aronstein |
 | scenic designer | Michael Annals |
 
@@ -769,7 +819,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Don Herbert |
-| Producer | Gerald Oestreicher, The Theatre Guild, Theodore Mann |
+| Producer | Gerald Oestreicher, Gerard Oestreicher, The Theatre Guild, The Theatre Guild (Philip Langner, Joel Schenker, Armina Marshall, Warren Caro), Theodore Mann |
 | Producer's Representative Theatre Guild-Oestreicher | Walter Fried |
 | associate producer | Don Herbert |
 | producer | Gerard Oestreicher |
@@ -785,7 +835,7 @@ No guest appearances recorded.
 | Casting | Alan Shayne Associates |
 | General Manager | Paul Libin |
 | General Press Representative | Merle Debuskey |
-| Press Representative | Lawrence Belling, Violet Welles |
+| Press Representative | Larry Belling, Lawrence Belling, Violet Welles |
 | Production Stage Manager | Randall Brooks |
 | Stage Manager | Maxine S Taylor |
 | advertising | Brownstone Associates |
@@ -854,4 +904,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Royal Hunt of the Sun](https://en.wikipedia.org/wiki/The_Royal_Hunt_of_the_Sun) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-royal-hunt-of-the-sun-3258): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

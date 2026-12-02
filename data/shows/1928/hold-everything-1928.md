@@ -543,10 +543,30 @@ people:
       role: "Musical Director"
       name: "Oscar Radin"
       person_id: "86260"
+    - department: "music"
+      role: "Composer"
+      name: "Ray Henderson"
+      person_id: "91535"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lew Brown"
+      person_id: "66922"
+    - department: "music"
+      role: "Lyricist"
+      name: "BG DeSylva"
+      person_id: "7993"
     - department: "writing"
       role: "bookwriter"
       name: "RP Weston"
       person_id: "90802"
+    - department: "writing"
+      role: "Book Writer"
+      name: "John McGowan"
+      person_id: "pbp-johnmcgowan"
+    - department: "writing"
+      role: "Book Writer"
+      name: "BG DeSylva"
+      person_id: "7993"
     - department: "direction"
       role: "director"
       name: "Sam Rose"
@@ -583,6 +603,14 @@ people:
       role: "Costume Design"
       name: "Kiviette"
       person_id: "pbp-kiviette"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Kiviette"
+      person_id: "pbp-kiviette"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Henry Dreyfuss"
+      person_id: "46095"
   producers:
     - role: "producer"
       name: "Vinton Freedley"
@@ -616,6 +644,9 @@ people:
       name: "Harry Bryant"
       person_id: "43798"
     - role: "Press"
+      name: "Karl N Bernstein"
+      person_id: "61920"
+    - role: "Press Representative"
       name: "Karl N Bernstein"
       person_id: "61920"
   orchestra: []
@@ -806,6 +837,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Ray Henderson |
+| Lyricist | BG DeSylva, Lew Brown |
 | Musical Director | Oscar Radin |
 | lyricist | B G DeSylva |
 | musical director | Oscar Radin |
@@ -823,7 +856,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Kiviette |
+| Costume Designer | Kiviette |
 | Scenic Design | Henry Dreyfuss |
+| Scenic Designer | Henry Dreyfuss |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Henry Dreyfuss |
 
@@ -841,6 +876,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | Jack Raymond |
 | General Manager | Harry Bryant |
 | Press | Karl N Bernstein |
+| Press Representative | Karl N Bernstein |
 | Stage Manager | Harry Howell |
 | assistant stage manager | Jack Raymond |
 | general manager | Harry Bryant |
@@ -892,3 +928,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hold Everything](https://en.wikipedia.org/wiki/Hold_Everything) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/hold-everything-10743): opening-night credits, orchestra and understudies.

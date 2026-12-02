@@ -625,6 +625,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Second Child"
+      performer: "Joan Lally"
+      person_id: "ibdbp-joanlally"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard Connolly"
+      performer: "George Lane"
+      person_id: "ibdbp-georgelane"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -649,10 +663,30 @@ people:
       role: "Music Orchestrator"
       name: "Don Walker"
       person_id: "24133"
+    - department: "music"
+      role: "Composer"
+      name: "Sigmund Romberg"
+      person_id: "100216"
+    - department: "music"
+      role: "Lyricist"
+      name: "Dorothy Fields"
+      person_id: "25071"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "writing"
       role: "bookwriter"
       name: "Herbert Fields"
       person_id: "46593"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Herbert Fields"
+      person_id: "46593"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Dorothy Fields"
+      person_id: "25071"
     - department: "direction"
       role: "director (staging)"
       name: "John Kennedy"
@@ -685,6 +719,22 @@ people:
       role: "Costume Design"
       name: "Ernest Schrapps"
       person_id: "31577"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Grace Houston"
+      person_id: "41564"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ernest Schrapps"
+      person_id: "31577"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howard Bay"
+      person_id: "47356"
   producers:
     - role: "Producer"
       name: "Michael Todd"
@@ -700,6 +750,18 @@ people:
       name: "Mort Nathanson"
       person_id: "81904"
     - role: "Press Representative"
+      name: "Mary March"
+      person_id: "76056"
+    - role: "General Stage Manager"
+      name: "Sammy Lambert"
+      person_id: "98280"
+    - role: "Stage Manager"
+      name: "Tony Jochim"
+      person_id: "ibdbp-tonyjochim"
+    - role: "General Press Representative"
+      name: "Morton Nathanson"
+      person_id: "ibdbp-mortonnathanson"
+    - role: "General Press Representative"
       name: "Mary March"
       person_id: "76056"
   orchestra: []
@@ -855,8 +917,10 @@ No pre-Broadway engagement recorded.
 | Peter Sweeney | Harry Meehan |
 | Porter; Singing Boy | Harry Matlock |
 | Richard Connolly | George C Lane |
+| Richard Connolly | George Lane |
 | Rosie Moore | Maureen Cannon |
 | Second Child | Joanne Lally |
+| Second Child | Joan Lally |
 | Singing Boy | Stanley Turner |
 | Singing Boy | William Sydenstricker |
 | Singing Boy | Charles Wood |
@@ -901,8 +965,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Sigmund Romberg |
+| Lyricist | Dorothy Fields |
 | Music Orchestrator | Don Walker |
 | Musical Director | Max Meth |
+| Orchestrator | Don Walker |
 | lyricist | Dorothy Fields |
 | musical director | Max Meth |
 | orchestrator | Don Walker |
@@ -920,8 +987,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ernest Schrapps, Grace Houston |
+| Costume Designer | Ernest Schrapps, Grace Houston |
 | Lighting Design | Howard Bay |
+| Lighting Designer | Howard Bay |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 | scenic designer | Howard Bay |
 
 ## Producing and Management
@@ -935,8 +1005,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | General Manager | James Colligan |
+| General Press Representative | Mary March, Morton Nathanson |
+| General Stage Manager | Sammy Lambert |
 | Press Representative | Mary March, Mort Nathanson |
-| Stage Manager | Sammy Lambert |
+| Stage Manager | Sammy Lambert, Tony Jochim |
 
 ## Orchestra
 
@@ -983,3 +1055,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Up in Central Park](https://en.wikipedia.org/wiki/Up_in_Central_Park) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/up-in-central-park-1669): opening-night credits, orchestra and understudies.

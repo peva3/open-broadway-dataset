@@ -184,12 +184,32 @@ people:
       role: "Vocal Arrangements"
       name: "Thom Janusz"
       person_id: "104308"
+    - department: "music"
+      role: "Composer"
+      name: "Bob Goodman"
+      person_id: "12005"
+    - department: "music"
+      role: "Lyricist"
+      name: "Bob Goodman"
+      person_id: "12005"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Thom Janusz"
+      person_id: "104308"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Luther Henderson"
+      person_id: "70250"
     - department: "writing"
       role: "bookwriter"
       name: "Phil Phillips"
       person_id: "89610"
     - department: "writing"
       role: "Writer"
+      name: "Phil Phillips"
+      person_id: "89610"
+    - department: "writing"
+      role: "Book Writer"
       name: "Phil Phillips"
       person_id: "89610"
     - department: "direction"
@@ -230,6 +250,18 @@ people:
       person_id: "36014"
     - department: "design"
       role: "Lighting Design"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Stephen Hendrickson"
+      person_id: "101293"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Frank Thompson"
+      person_id: "36014"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Neil Peter Jampolis"
       person_id: "84161"
   producers:
@@ -273,6 +305,9 @@ people:
     - role: "Press Representative"
       name: "Milly Schoenbaum"
       person_id: "80027"
+    - role: "Press Representative"
+      name: "Jeanne Gibson Merrick"
+      person_id: "53975"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -400,9 +435,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Bob Goodman |
+| Lyricist | Bob Goodman |
 | Music Orchestrations | Luther Henderson |
 | Musical Director | Thom Janusz |
+| Orchestrator | Luther Henderson |
 | Vocal Arrangements | Thom Janusz |
+| Vocal arrangements by | Thom Janusz |
 | lyricist | Bob Goodman |
 | orchestrator | Luther Henderson |
 | vocal music arranger | Thom Janusz |
@@ -421,8 +460,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Frank Thompson |
+| Costume Designer | Frank Thompson |
 | Lighting Design | Neil Peter Jampolis |
+| Lighting Designer | Neil Peter Jampolis |
 | Scenic Design | Stephen Hendrickson |
+| Scenic Designer | Stephen Hendrickson |
 | costume designer | Frank Thompson |
 | lighting designer | Neil Peter Jampolis |
 | scenic designer | Stephen Hendrickson |
@@ -442,7 +484,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Press | Jeanne Gibson Merrick |
-| Press Representative | Max Eisen, Milly Schoenbaum |
+| Press Representative | Jeanne Gibson Merrick, Max Eisen, Milly Schoenbaum |
 | Production Stage Manager | Robert Keegan |
 | Stage Manager | Louis Pulvino |
 | press representative | Milly Schoenbaum |
@@ -497,3 +539,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Wild and Wonderful](https://en.wikipedia.org/wiki/Wild_and_Wonderful) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/wild-and-wonderful-3628): opening-night credits, orchestra and understudies.

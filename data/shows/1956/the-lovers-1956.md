@@ -362,6 +362,22 @@ people:
       role: "Light Projections Supervisor"
       name: "Leland Watson"
       person_id: "65897"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Charles Elson"
+      person_id: "16252"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John Boyt"
+      person_id: "56949"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Charles Elson"
+      person_id: "16252"
+    - department: "design"
+      role: "Light projections supervised by"
+      name: "Leland Watson"
+      person_id: "65897"
   producers:
     - role: "producer"
       name: "Gayle Stine"
@@ -564,9 +580,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John Boyt |
+| Costume Designer | John Boyt |
 | Light Projections Supervisor | Leland Watson |
+| Light projections supervised by | Leland Watson |
 | Lighting Design | Charles Elson |
+| Lighting Designer | Charles Elson |
 | Scenic Design | Charles Elson |
+| Scenic Designer | Charles Elson |
 | costume designer | John Boyt |
 | scenic designer | Charles Elson |
 
@@ -631,3 +651,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Lovers](https://en.wikipedia.org/wiki/The_Lovers) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-lovers-2416): opening-night credits, orchestra and understudies.

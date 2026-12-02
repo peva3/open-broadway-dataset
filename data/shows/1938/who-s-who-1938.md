@@ -339,10 +339,46 @@ people:
       role: "lyricist"
       name: "James Shelton"
       person_id: "52147"
+    - department: "music"
+      role: "Composer"
+      name: "Baldwin Bergersen"
+      person_id: "8086"
+    - department: "music"
+      role: "Composer"
+      name: "James Shelton"
+      person_id: "52147"
+    - department: "music"
+      role: "Composer"
+      name: "Irvin Graham"
+      person_id: "48707"
+    - department: "music"
+      role: "Composer"
+      name: "Paul McGrane"
+      person_id: "87831"
+    - department: "music"
+      role: "Lyricist"
+      name: "June Sillman"
+      person_id: "61504"
+    - department: "music"
+      role: "Lyricist"
+      name: "Irvin Graham"
+      person_id: "48707"
+    - department: "music"
+      role: "Lyricist"
+      name: "James Shelton"
+      person_id: "52147"
     - department: "writing"
       role: "bookwriter"
       name: "Leonard Sillman"
       person_id: "66451"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Leonard Sillman"
+      person_id: "66451"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Everett Marcy"
+      person_id: "33068"
     - department: "design"
       role: "scenic designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -357,6 +393,14 @@ people:
       person_id: "pbp-mercedes"
     - department: "design"
       role: "Costume Design"
+      name: "Billy Livingston"
+      person_id: "11564"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Mercedes"
+      person_id: "pbp-mercedes"
+    - department: "design"
+      role: "Costume Designer"
       name: "Billy Livingston"
       person_id: "11564"
   producers:
@@ -515,6 +559,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Baldwin Bergersen, Irvin Graham, James Shelton, Paul McGrane |
+| Lyricist | Irvin Graham, James Shelton, June Sillman |
 | lyricist | James Shelton |
 
 ## Direction and Choreography
@@ -526,7 +572,9 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Billy Livingston |
+| Costume Designer | Billy Livingston |
 | Scenic Design | Mercedes |
+| Scenic Designer | Mercedes |
 | costume designer | Billy Livingston |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -587,3 +635,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/whos-who-10451): opening-night credits, orchestra and understudies.

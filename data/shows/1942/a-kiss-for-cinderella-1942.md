@@ -296,6 +296,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Censor"
+      performer: "Glenn Langan"
+      person_id: "ibdbp-glennlangan"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -324,6 +331,14 @@ people:
       role: "Choreography"
       name: "Catherine Littlefield"
       person_id: "15412"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Catherine Littlefield"
+      person_id: "15412"
+    - department: "direction"
+      role: "Director"
+      name: "Lee Strasberg"
+      person_id: "65741"
     - department: "design"
       role: "scenic designer"
       name: "Harry Horner"
@@ -340,6 +355,14 @@ people:
       role: "Costume Design"
       name: "Paul Du+Pont"
       person_id: "87569"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Harry Horner"
+      person_id: "99427"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Paul Du+Pont"
+      person_id: "87569"
   producers:
     - role: "producer"
       name: "Richard W Krakauer"
@@ -350,6 +373,9 @@ people:
     - role: "Producer"
       name: "Richard W Krakauer"
       person_id: "93230"
+    - role: "Producer"
+      name: "Richard W. Krakeur"
+      person_id: "ibdbp-richardwkrakeur"
   crew: []
   orchestra: []
   replacements: []
@@ -449,6 +475,7 @@ No pre-Broadway engagement recorded.
 | Beauty | Beatrice Cole |
 | Bishop | Le Roi Operti |
 | Bishop; Coster | LeRoi Operti |
+| Censor | Glenn Langan |
 | Censor; Danny | Glen Langan |
 | Ching Ching | Marilyn Chu |
 | Courtier | Elinor Breckenridge |
@@ -504,7 +531,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Catherine Littlefield |
 | Choreography | Catherine Littlefield |
+| Director | Lee Strasberg |
 | Staging | Lee Strasberg |
 | choreographer | Catherine Littlefield |
 | director (staging) | Lee Strasberg |
@@ -514,7 +543,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Paul Du+Pont |
+| Costume Designer | Paul Du+Pont |
 | Scenic Design | Harry Horner |
+| Scenic Designer | Harry Horner |
 | costume designer | Paul Du+Pont |
 | scenic designer | Harry Horner |
 
@@ -522,7 +553,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Cheryl Crawford, Richard W Krakauer |
+| Producer | Cheryl Crawford, Richard W Krakauer, Richard W. Krakeur |
 | producer | Richard W Krakauer |
 
 ## Stage Crew
@@ -575,3 +606,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Kiss for Cinderella](https://en.wikipedia.org/wiki/A_Kiss_for_Cinderella) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-kiss-for-cinderella-1180): opening-night credits, orchestra and understudies.

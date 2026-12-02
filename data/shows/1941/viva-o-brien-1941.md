@@ -436,6 +436,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Rani"
+      performer: "Tony (Oswald) Labriola"
+      person_id: "ibdbp-tonyoswaldlabriola"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -464,10 +471,26 @@ people:
       role: "Vocal Arrangements"
       name: "Leonard De Paur"
       person_id: "87"
+    - department: "music"
+      role: "Lyricist"
+      name: "Raymond Leveen"
+      person_id: "91751"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Leonard De Paur"
+      person_id: "87"
     - department: "writing"
       role: "bookwriter"
       name: "William K Wells"
       person_id: "110976"
+    - department: "writing"
+      role: "Book Writer"
+      name: "William K Wells"
+      person_id: "110976"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Eleanor Wells"
+      person_id: "29191"
     - department: "direction"
       role: "choreographer"
       name: "Chester Hale"
@@ -488,6 +511,10 @@ people:
       role: "Choreography"
       name: "Chester Hale"
       person_id: "17544"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Chester Hale"
+      person_id: "17544"
     - department: "design"
       role: "costume designer"
       name: "John Booth Jr."
@@ -498,6 +525,14 @@ people:
       person_id: "18727"
     - department: "design"
       role: "Costume Design"
+      name: "John Booth Jr."
+      person_id: "56931"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Clark Robinson"
+      person_id: "18727"
+    - department: "design"
+      role: "Costume Designer"
       name: "John Booth Jr."
       person_id: "56931"
   producers:
@@ -646,6 +681,7 @@ No pre-Broadway engagement recorded.
 | Professor Sherwood | John Cherry |
 | Ramon | Rudy Williams |
 | Rani | "Oswald" Tony Labriola |
+| Rani | Tony (Oswald) Labriola |
 | Rani | Tony Labriola |
 | Secretary of Mexican Consulate | Terry La Franconi |
 | Secretary of Mexican Consulate; Male Singer | Terry La Franconi |
@@ -677,7 +713,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | Marie Grever |
+| Lyricist | Raymond Leveen |
 | Vocal Arrangements | Leonard De Paur |
+| Vocal arrangements by | Leonard De Paur |
 | composer | Marie Grever |
 | lyricist | Raymond Leveen |
 | music arranger | Charles L Cooke |
@@ -687,6 +725,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Chester Hale |
 | Choreography | Chester Hale |
 | Director | Robert Milton |
 | Director, Comedy Scenes | William K Wells |
@@ -698,7 +737,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John Booth Jr. |
+| Costume Designer | John Booth Jr. |
 | Scenic Design | Clark Robinson |
+| Scenic Designer | Clark Robinson |
 | costume designer | John Booth Jr. |
 
 ## Producing and Management
@@ -757,3 +798,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/viva-obrien-1117): opening-night credits, orchestra and understudies.

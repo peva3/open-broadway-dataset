@@ -245,16 +245,36 @@ people:
       role: "Musical Director"
       name: "Macklin Morrow"
       person_id: "71210"
+    - department: "music"
+      role: "Lyricist"
+      name: "Eleanor Farjeon"
+      person_id: "29037"
+    - department: "music"
+      role: "Lyricist"
+      name: "Herbert Farjeon"
+      person_id: "46591"
     - department: "writing"
       role: "bookwriter"
       name: "Eleanor Farjeon"
       person_id: "29037"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Eleanor Farjeon"
+      person_id: "29037"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Herbert Farjeon"
+      person_id: "46591"
     - department: "direction"
       role: "director (staging)"
       name: "Marc Connelly"
       person_id: "71990"
     - department: "direction"
       role: "Staging"
+      name: "Marc Connelly"
+      person_id: "71990"
+    - department: "direction"
+      role: "Director"
       name: "Marc Connelly"
       person_id: "71990"
     - department: "design"
@@ -273,6 +293,10 @@ people:
       role: "Costume Design"
       name: "Raoul Pène+Du+Bois"
       person_id: "91409"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Barnhart"
+      person_id: "93741"
   producers:
     - role: "producer (in association with)"
       name: "Bela Blau"
@@ -414,6 +438,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Lyricist | Eleanor Farjeon, Herbert Farjeon |
 | Musical Director | Macklin Morrow |
 | musical director | Macklin Morrow |
 
@@ -421,6 +446,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Marc Connelly |
 | Staging | Marc Connelly |
 | director (staging) | Marc Connelly |
 
@@ -430,6 +456,7 @@ No guest appearances recorded.
 | --- | --- |
 | Costume Design | Raoul Pène+Du+Bois |
 | Scenic Design | Robert Barnhart |
+| Scenic Designer | Robert Barnhart |
 | costume designer | Raoul Pène+Du+Bois |
 | scenic designer | Robert Barnhart |
 
@@ -491,3 +518,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-two-bouquets-12350): opening-night credits, orchestra and understudies.

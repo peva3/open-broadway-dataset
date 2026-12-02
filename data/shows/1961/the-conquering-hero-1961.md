@@ -490,8 +490,32 @@ people:
       role: "Vocal Arrangements"
       name: "Sherman Frank"
       person_id: "99788"
+    - department: "music"
+      role: "Composer"
+      name: "Moose Charlap"
+      person_id: "81769"
+    - department: "music"
+      role: "Lyricist"
+      name: "Norman Gimbel"
+      person_id: "85407"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Robert Ginzler"
+      person_id: "94155"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Sid Ramin"
+      person_id: "100038"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Sherman Frank"
+      person_id: "99788"
     - department: "writing"
       role: "bookwriter"
+      name: "Larry Gelbart"
+      person_id: "64702"
+    - department: "writing"
+      role: "Book Writer"
       name: "Larry Gelbart"
       person_id: "64702"
     - department: "direction"
@@ -538,6 +562,22 @@ people:
       role: "Costume Design"
       name: "Patton Campbell"
       person_id: "87378"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William Pitkin"
+      person_id: "111320"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patton Campbell"
+      person_id: "87378"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "producer"
       name: "Robert Whitehead"
@@ -737,9 +777,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Moose Charlap |
+| Lyricist | Norman Gimbel |
 | Music Orchestrations | Robert Ginzler, Sid Ramin |
 | Musical Director | Sherman Frank |
+| Orchestrator | Robert Ginzler, Sid Ramin |
 | Vocal Arrangements | Sherman Frank |
+| Vocal arrangements by | Sherman Frank |
 | composer | "Moose" Mark Charlap |
 | dance music arranger | Fred Werner |
 | lyricist | Norman Gimbel |
@@ -761,8 +805,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Patton Campbell |
+| Costume Designer | Patton Campbell |
 | Lighting Design | Jean Rosenthal |
+| Lighting Designer | Jean Rosenthal |
 | Scenic Design | Jean Rosenthal, William Pitkin |
+| Scenic Designer | Jean Rosenthal, William Pitkin |
 | costume designer | Patton Campbell |
 | scenic designer | Jean Rosenthal |
 
@@ -834,3 +881,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Conquering Hero](https://en.wikipedia.org/wiki/The_Conquering_Hero) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-conquering-hero-anta-playhouse-vault-0000005314): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-conquering-hero-2286): opening-night credits, orchestra and understudies.

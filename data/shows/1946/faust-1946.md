@@ -86,6 +86,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "Faust learned philosopher"
+      performer: "Pvt. Eugene Conley"
+      person_id: "pbp-pvteugeneconley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Siebel youth devoted to Marguerite"
+      performer: "Ivy Dale"
+      person_id: "49173"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martha neighbor of Marguerite"
+      performer: "Lydia Edwards"
+      person_id: "70292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martha neighbor of Marguerite"
+      performer: "Philine Falco"
+      person_id: "89644"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marguerite"
+      performer: "Mary Henderson"
+      person_id: "75861"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mephistopheles the evil one"
+      performer: "Harold Kravitt"
+      person_id: "43338"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Valentin Marguerite's brother"
+      performer: "Mostyn Thomas"
+      person_id: "81988"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -94,10 +143,30 @@ people:
       role: "composer"
       name: "Charles Gounod"
       person_id: "16367"
+    - department: "music"
+      role: "Composer"
+      name: "Charles Gounod"
+      person_id: "16367"
+    - department: "music"
+      role: "Conductor"
+      name: "Emerson Buckley"
+      person_id: "pbp-emersonbuckley"
+    - department: "music"
+      role: "Conductor"
+      name: "Paolo Giaquinto"
+      person_id: "86717"
     - department: "writing"
       role: "Libretto"
       name: "Michel Carré"
       person_id: "79334"
+    - department: "direction"
+      role: "Director"
+      name: "G S Eyssell"
+      person_id: "37370"
+    - department: "direction"
+      role: "Director"
+      name: "Mario Valle"
+      person_id: "73940"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -197,6 +266,11 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Faust learned philosopher | Pvt. Eugene Conley |
+| Marguerite | Mary Henderson |
+| Martha neighbor of Marguerite | Lydia Edwards |
+| Martha neighbor of Marguerite | Philine Falco |
+| Mephistopheles the evil one | Harold Kravitt |
 | Performer | Stephan Ballarini |
 | Performer | Virginia Blair |
 | Performer | Emily Kalter |
@@ -205,6 +279,8 @@ No pre-Broadway engagement recorded.
 | Performer | John Gurney |
 | Performer | Loraine Calcagno |
 | Performer | Mario Palermo |
+| Siebel youth devoted to Marguerite | Ivy Dale |
+| Valentin Marguerite's brother | Mostyn Thomas |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -224,11 +300,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Charles Gounod |
+| Conductor | Emerson Buckley, Paolo Giaquinto |
 | composer | Charles Gounod |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | G S Eyssell, Mario Valle |
 
 ## Design
 
@@ -291,3 +371,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/faust-1422): opening-night credits, orchestra and understudies.

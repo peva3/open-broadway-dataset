@@ -194,6 +194,10 @@ people:
       role: "Staging"
       name: "Thomas Mitchell"
       person_id: "104661"
+    - department: "direction"
+      role: "Director"
+      name: "Thomas Mitchell"
+      person_id: "104661"
   producers:
     - role: "producer"
       name: "Patterson McNutt"
@@ -330,6 +334,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Thomas Mitchell |
 | Staging | Thomas Mitchell |
 | director (staging) | Thomas Mitchell |
 
@@ -389,3 +394,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/cloudy-with-showers-11402): opening-night credits, orchestra and understudies.

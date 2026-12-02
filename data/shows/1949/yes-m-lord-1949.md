@@ -106,6 +106,10 @@ people:
       role: "Staging"
       name: "Colin Chandler"
       person_id: "19302"
+    - department: "direction"
+      role: "Director"
+      name: "Colin Chandler"
+      person_id: "19302"
     - department: "design"
       role: "scenic designer"
       name: "Edward Gilbert"
@@ -116,6 +120,14 @@ people:
       person_id: "27913"
     - department: "design"
       role: "Costume Design"
+      name: "Edward Gilbert"
+      person_id: "27913"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Edward Gilbert"
+      person_id: "27913"
+    - department: "design"
+      role: "Costume Designer"
       name: "Edward Gilbert"
       person_id: "27913"
   producers:
@@ -131,6 +143,12 @@ people:
     - role: "Producer"
       name: "Linnit &amp; Dunfee Ltd."
       person_id: "pbp-linnitampdunfeeltd"
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
+    - role: "Producer"
+      name: "Linnit & Dunfee Ltd."
+      person_id: "ibdbp-linnitdunfeeltd"
   crew:
     - role: "stage manager"
       name: "Philippa Hastings"
@@ -279,6 +297,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Colin Chandler |
 | Staging | Colin Chandler |
 | director (staging) | Colin Chandler |
 
@@ -287,14 +306,16 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Edward Gilbert |
+| Costume Designer | Edward Gilbert |
 | Scenic Design | Edward Gilbert |
+| Scenic Designer | Edward Gilbert |
 | scenic designer | Edward Gilbert |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Linnit &amp; Dunfee Ltd., Messrs Shubert |
+| Producer | Linnit & Dunfee Ltd., Linnit &amp; Dunfee Ltd., Messrs Shubert, Messrs. Shubert (Lee and J. J.) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by arrangement with) | John Krimsky |
 
@@ -359,4 +380,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/yes-mlord-2119): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

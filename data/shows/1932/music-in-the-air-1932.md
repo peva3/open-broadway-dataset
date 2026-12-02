@@ -793,6 +793,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Hulde"
+      performer: "Mlle. Desha"
+      person_id: "pbp-mlledesha"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Bear"
+      performer: "Laura"
+      person_id: "pbp-laura"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -897,6 +911,26 @@ people:
       role: "Orchestration"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "music"
+      role: "Composer"
+      name: "Jerome Kern"
+      person_id: "54814"
+    - department: "music"
+      role: "Lyricist"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Russell Bennett"
+      person_id: "96925"
+    - department: "music"
+      role: "Musical Director"
+      name: "Victor Baravalle"
+      person_id: "107128"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
     - department: "direction"
       role: "director (staging)"
       name: "Jerome Kern"
@@ -909,12 +943,28 @@ people:
       role: "Staging"
       name: "Jerome Kern"
       person_id: "54814"
+    - department: "direction"
+      role: "Director"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "direction"
+      role: "Director"
+      name: "Jerome Kern"
+      person_id: "54814"
     - department: "design"
       role: "Scenic Design"
       name: "Joseph Urban"
       person_id: "60074"
     - department: "design"
       role: "Costume Design"
+      name: "John Harkrider"
+      person_id: "57660"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Joseph Urban"
+      person_id: "60074"
+    - department: "design"
+      role: "Costume Designer"
       name: "John Harkrider"
       person_id: "57660"
   producers:
@@ -1159,6 +1209,7 @@ No pre-Broadway engagement recorded.
 | Herman | Charles Belin |
 | Herr Direktor Kirschner | Alexis Obolensky |
 | Hulde | Desha |
+| Hulde | Mlle. Desha |
 | Karl Reder (The Schoolmaster) | Walter Slezak |
 | Man (Walking Club) | Clyde Kelly |
 | Man (Walking Club) | Norman Gray |
@@ -1203,6 +1254,7 @@ No pre-Broadway engagement recorded.
 | Tenor/Choral Society | Eugene King |
 | Tessie | Ann Barrie |
 | The Apothecary | George Bell |
+| The Bear | Laura |
 | The Doctor | Paul Janert |
 | The Doctor | Paul Janvert |
 | Tila | Edna Hagan |
@@ -1244,11 +1296,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Baritone/Choral Society | Norman Gray, Paul Donah |
+| Composer | Jerome Kern |
 | Conductor | Frank Tours |
 | Contralto/Choral Society | Francis Marion, June Elkins, Rose Collins, Vivian Vance |
+| Lyricist | Oscar Hammerstein II |
 | Mezzo/Choral Society | Gertrude Houk, Marion Stuart, Sally Hadley |
-| Musical Director | Victor Baravelle |
+| Musical Director | Victor Baravalle, Victor Baravelle |
 | Orchestration | Robert Russell Bennett |
+| Orchestrator | Russell Bennett |
 | Second Tenor/Choral Society | Alexander McKee, Georg Gerhardi, Paul Janvert, Robert Rhodes |
 | Soprano/Choral Society | Claire Cole, Finette Walker, Kathleen Edwards, Leone Neumann |
 | Tenor/Choral Society | Alfred Russ, Eugene King |
@@ -1260,6 +1315,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jerome Kern, Oscar Hammerstein II |
 | Staging | Jerome Kern, Oscar Hammerstein II |
 | director (staging) | Jerome Kern |
 
@@ -1268,7 +1324,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John Harkrider |
+| Costume Designer | John Harkrider |
 | Scenic Design | Joseph Urban |
+| Scenic Designer | Joseph Urban |
 
 ## Producing and Management
 
@@ -1386,3 +1444,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Music in the Air](https://en.wikipedia.org/wiki/Music_in_the_Air) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/music-in-the-air-11668): opening-night credits, orchestra and understudies.

@@ -107,6 +107,90 @@ people:
       start: null
       end: null
       note: null
+    - character: "Zuniga"
+      performer: "Arthur Anderson"
+      person_id: "6821"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frasquita"
+      performer: "Frieda Bleicher"
+      person_id: "37160"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancairo"
+      performer: "Fausto Bozza"
+      person_id: "33489"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Remendado"
+      performer: "Francesco Curci"
+      person_id: "34924"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mercedes"
+      performer: "Lydia Edwards"
+      person_id: "70292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Micaela"
+      performer: "Mary Henderson"
+      person_id: "75861"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zuniga"
+      performer: "Harold Kravitt"
+      person_id: "43338"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Don Jose"
+      performer: "Tandy McKenzie"
+      person_id: "103035"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mercedes"
+      performer: "Rosalind Nadell"
+      person_id: "95984"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Morales"
+      performer: "Francis Scott"
+      person_id: "35082"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Morales"
+      performer: "Hugh Thompson"
+      person_id: "47743"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frasquita"
+      performer: "Terry Welles"
+      person_id: "103591"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -115,6 +199,22 @@ people:
       role: "composer"
       name: "Georges Bizet"
       person_id: "39646"
+    - department: "music"
+      role: "Composer"
+      name: "Georges Bizet"
+      person_id: "39646"
+    - department: "music"
+      role: "Musical Director"
+      name: "Hans Wolmut"
+      person_id: "43134"
+    - department: "music"
+      role: "Conductor"
+      name: "Emerson Buckley"
+      person_id: "pbp-emersonbuckley"
+    - department: "music"
+      role: "Conductor"
+      name: "Paolo Giaquinto"
+      person_id: "86717"
     - department: "writing"
       role: "Libretto"
       name: "Henri Meilhac"
@@ -123,6 +223,14 @@ people:
       role: "Libretto"
       name: "Ludovic Halévy"
       person_id: "70083"
+    - department: "direction"
+      role: "Director"
+      name: "G S Eyssell"
+      person_id: "37370"
+    - department: "direction"
+      role: "Director"
+      name: "Laszlo Halasz"
+      person_id: "64841"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -222,6 +330,15 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Dancairo | Fausto Bozza |
+| Don Jose | Tandy McKenzie |
+| Frasquita | Terry Welles |
+| Frasquita | Frieda Bleicher |
+| Mercedes | Lydia Edwards |
+| Mercedes | Rosalind Nadell |
+| Micaela | Mary Henderson |
+| Morales | Francis Scott |
+| Morales | Hugh Thompson |
 | Performer | Stephan Ballarini |
 | Performer | Sydney Rayner |
 | Performer | Virginia Blair |
@@ -233,6 +350,9 @@ No pre-Broadway engagement recorded.
 | Performer | Lloyd Harris |
 | Performer | Mina Cravi |
 | Performer | Mostyn Thomas |
+| Remendado | Francesco Curci |
+| Zuniga | Harold Kravitt |
+| Zuniga | Arthur Anderson |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -252,11 +372,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Georges Bizet |
+| Conductor | Emerson Buckley, Paolo Giaquinto |
+| Musical Director | Hans Wolmut |
 | composer | Georges Bizet |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | G S Eyssell, Laszlo Halasz |
 
 ## Design
 
@@ -318,3 +443,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/carmen-1418): opening-night credits, orchestra and understudies.

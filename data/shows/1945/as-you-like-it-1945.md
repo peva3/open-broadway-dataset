@@ -66,6 +66,14 @@ people:
       role: "Lighting Design"
       name: "Stanley Jennings"
       person_id: "100900"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Charles Elson"
+      person_id: "16252"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Stanley Jennings"
+      person_id: "100900"
   producers:
     - role: "Producer"
       name: "Beverly Bush"
@@ -188,7 +196,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Stanley Jennings |
+| Lighting Designer | Stanley Jennings |
 | Scenic Design | Charles Elson |
+| Scenic Designer | Charles Elson |
 | lighting designer | Stanley Jennings |
 | scenic designer | Charles Elson |
 
@@ -246,3 +256,4 @@ Flags: `no-cast`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/as-you-like-it-president-theatre-vault-0000003880): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/as-you-like-it-1716): opening-night credits, orchestra and understudies.

@@ -129,6 +129,10 @@ people:
       role: "Assistant Managing Director"
       name: "Lewis Allen"
       person_id: "66985"
+    - department: "direction"
+      role: "Director"
+      name: "Stella Adler"
+      person_id: "101030"
     - department: "design"
       role: "costume designer"
       name: "Ben Edwards"
@@ -141,6 +145,14 @@ people:
       role: "Costume Design"
       name: "Ben Edwards"
       person_id: "9169"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -148,6 +160,9 @@ people:
     - role: "Producer"
       name: "The American National Theatre and Academy"
       person_id: "pbp-theamericannationaltheatreandacademy"
+    - role: "Producer"
+      name: "ANTA (Robert Whitehead, Managing Director)"
+      person_id: "ibdbp-antarobertwhiteheadmanagingdirector"
   crew:
     - role: "press representative"
       name: "Barry Hyams"
@@ -179,6 +194,9 @@ people:
     - role: "Associate Press Representative"
       name: "Herbert Barrett"
       person_id: "46525"
+    - role: "Stage Manager"
+      name: "James Gelb"
+      person_id: "51555"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -296,6 +314,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Managing Director | Lewis Allen |
+| Director | Stella Adler |
 | Staging | Stella Adler |
 | Technical Director | Paul Morrison |
 | director (staging) | Stella Adler |
@@ -306,14 +325,16 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ben Edwards |
+| Costume Designer | Ben Edwards |
 | Scenic Design | Ben Edwards |
+| Scenic Designer | Ben Edwards |
 | costume designer | Ben Edwards |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | The American National Theatre and Academy |
+| Producer | ANTA (Robert Whitehead, Managing Director), The American National Theatre and Academy |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -324,7 +345,7 @@ No music credits recorded.
 | Associate Press Representative | Herbert Barrett |
 | General Manager | Walter Fried |
 | Press Representative | Barry Hyams |
-| Stage Manager | James S Gelb |
+| Stage Manager | James Gelb, James S Gelb |
 | assistant stage manager | Howard Fischer |
 | associate press representative | Herbert Barrett |
 | general manager | Walter Fried |
@@ -373,3 +394,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/sunday-breakfast-2332): opening-night credits, orchestra and understudies.

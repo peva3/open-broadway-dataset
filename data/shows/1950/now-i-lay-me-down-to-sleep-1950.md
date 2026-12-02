@@ -372,6 +372,10 @@ people:
       role: "Staging"
       name: "Hume Cronyn"
       person_id: "47793"
+    - department: "direction"
+      role: "Director"
+      name: "Hume Cronyn"
+      person_id: "47793"
     - department: "design"
       role: "costume designer"
       name: "John Derro"
@@ -394,6 +398,18 @@ people:
       person_id: "57264"
     - department: "design"
       role: "Lighting Design"
+      name: "Richard Bernstein"
+      person_id: "92521"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Wolfgang Roth"
+      person_id: "112085"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John Derro"
+      person_id: "57264"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Richard Bernstein"
       person_id: "92521"
   producers:
@@ -601,6 +617,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Hume Cronyn |
 | Staging | Hume Cronyn |
 | director (staging) | Hume Cronyn |
 
@@ -609,8 +626,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John Derro |
+| Costume Designer | John Derro |
 | Lighting Design | Richard Bernstein |
+| Lighting Designer | Richard Bernstein |
 | Scenic Design | Wolfgang Roth |
+| Scenic Designer | Wolfgang Roth |
 | costume designer | John Derro |
 | lighting designer | Richard Bernstein |
 | scenic designer | Wolfgang Roth |
@@ -691,5 +711,6 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/now-i-lay-me-down-to-sleep-2135): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

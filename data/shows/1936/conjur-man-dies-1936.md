@@ -433,12 +433,24 @@ people:
       role: "Staging"
       name: "J Augustus Smith"
       person_id: "49264"
+    - department: "direction"
+      role: "Director"
+      name: "Augustus Smith"
+      person_id: "7743"
+    - department: "direction"
+      role: "Director"
+      name: "Joseph Losey"
+      person_id: "59780"
     - department: "design"
       role: "scenic designer"
       name: "Manuel Essman"
       person_id: "71914"
     - department: "design"
       role: "Scenic Design"
+      name: "Manuel Essman"
+      person_id: "71914"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Manuel Essman"
       person_id: "71914"
   producers:
@@ -613,6 +625,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Augustus Smith, Joseph Losey |
 | Staging | J Augustus Smith, Joseph Losey |
 | director (staging) | Augustus Smith |
 
@@ -621,6 +634,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Manuel Essman |
+| Scenic Designer | Manuel Essman |
 | scenic designer | Manuel Essman |
 
 ## Producing and Management
@@ -675,3 +689,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/conjur-man-dies-12073): opening-night credits, orchestra and understudies.

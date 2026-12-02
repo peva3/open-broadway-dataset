@@ -164,6 +164,14 @@ people:
       role: "Staging"
       name: "Edward Mendelsohn"
       person_id: "28137"
+    - department: "direction"
+      role: "Director"
+      name: "Dmitri Ostrov"
+      person_id: "23673"
+    - department: "direction"
+      role: "Director"
+      name: "Edward Mendelsohn"
+      person_id: "28137"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -294,6 +302,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Dmitri Ostrov, Edward Mendelsohn |
 | Staging | Dmitri Ostrov, Edward Mendelsohn |
 | director (staging) | Dmitri Ostrov |
 
@@ -353,3 +362,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/squaring-the-circle-11996): opening-night credits, orchestra and understudies.

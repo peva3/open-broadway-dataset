@@ -338,12 +338,20 @@ people:
       role: "Staging"
       name: "Andrius Lilinsky"
       person_id: "4829"
+    - department: "direction"
+      role: "Director"
+      name: "Andrius Lilinsky"
+      person_id: "4829"
     - department: "design"
       role: "scenic designer"
       name: "Eugene B Dunkel"
       person_id: "32307"
     - department: "design"
       role: "Scenic Design"
+      name: "Eugene B Dunkel"
+      person_id: "32307"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Eugene B Dunkel"
       person_id: "32307"
   producers:
@@ -505,6 +513,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Andrius Lilinsky |
 | Staging | Andrius Lilinsky |
 | director (staging) | Andrius Lilinsky |
 
@@ -513,6 +522,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Eugene B Dunkel |
+| Scenic Designer | Eugene B Dunkel |
 | scenic designer | Eugene B Dunkel |
 
 ## Producing and Management
@@ -569,3 +579,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-bridal-crown-10442): opening-night credits, orchestra and understudies.

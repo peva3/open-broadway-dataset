@@ -167,6 +167,14 @@ people:
       role: "Lighting Design Supervisor"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Scenic Design supervised by"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Lighting Design supervised by"
+      name: "Raymond Sovey"
+      person_id: "91802"
   producers:
     - role: "producer"
       name: "Henry Sherek"
@@ -350,7 +358,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design Supervisor | Raymond Sovey |
+| Lighting Design supervised by | Raymond Sovey |
 | Scenic Design Supervisor | Raymond Sovey |
+| Scenic Design supervised by | Raymond Sovey |
 
 ## Producing and Management
 
@@ -415,3 +425,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Edward, My Son (play)](https://en.wikipedia.org/wiki/Edward%2C_My_Son_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/edward-my-son-2024): opening-night credits, orchestra and understudies.

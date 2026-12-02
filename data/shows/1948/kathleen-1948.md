@@ -113,6 +113,10 @@ people:
       role: "Staging"
       name: "Coby Ruskin"
       person_id: "19244"
+    - department: "direction"
+      role: "Director"
+      name: "Coby Ruskin"
+      person_id: "19244"
     - department: "design"
       role: "scenic designer"
       name: "Charles Elson"
@@ -127,6 +131,14 @@ people:
       person_id: "16252"
     - department: "design"
       role: "Costume Design"
+      name: "Rose Bogdanoff"
+      person_id: "96060"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Charles Elson"
+      person_id: "16252"
+    - department: "design"
+      role: "Costume Designer"
       name: "Rose Bogdanoff"
       person_id: "96060"
   producers:
@@ -254,6 +266,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Coby Ruskin |
 | Staging | Coby Ruskin |
 | director (staging) | Coby Ruskin |
 
@@ -262,7 +275,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Rose Bogdanoff |
+| Costume Designer | Rose Bogdanoff |
 | Scenic Design | Charles Elson |
+| Scenic Designer | Charles Elson |
 | costume designer | Rose Bogdanoff |
 | scenic designer | Charles Elson |
 
@@ -318,3 +333,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/kathleen-1651): opening-night credits, orchestra and understudies.

@@ -196,6 +196,10 @@ people:
       role: "Incidental Music"
       name: "Joe Bushkin"
       person_id: "56258"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Joe Bushkin"
+      person_id: "56258"
     - department: "writing"
       role: "playwright"
       name: "Garson Kanin"
@@ -210,6 +214,10 @@ people:
       person_id: "37660"
     - department: "direction"
       role: "Staging"
+      name: "Garson Kanin"
+      person_id: "37660"
+    - department: "direction"
+      role: "Director"
       name: "Garson Kanin"
       person_id: "37660"
     - department: "design"
@@ -230,6 +238,18 @@ people:
       person_id: "24343"
     - department: "design"
       role: "Costume Design"
+      name: "Joseph Fretwell III"
+      person_id: "59602"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Designer"
       name: "Joseph Fretwell III"
       person_id: "59602"
   producers:
@@ -296,6 +316,10 @@ people:
     - instrument: "Violin and Bassoon"
       performer: "David Edelman"
       person_id: "21692"
+      chair: null
+    - instrument: "Drums"
+      performer: "Pat Harrington"
+      person_id: "86803"
       chair: null
   replacements: []
   guest_appearances: []
@@ -464,12 +488,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Joe Bushkin |
+| Incidental music by | Joe Bushkin |
 | composer (incidental music) | Joe Bushkin |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Garson Kanin |
 | Staging | Garson Kanin |
 | director (staging) | Garson Kanin |
 
@@ -478,8 +504,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Joseph Fretwell III |
+| Costume Designer | Joseph Fretwell III |
 | Lighting Design | Donald Oenslager |
+| Lighting Designer | Donald Oenslager |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | costume designer | Joseph Fretwell III |
 | lighting designer | Donald Oenslager |
 
@@ -504,7 +533,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Clarinet and Flute | Sherman Kane |
-| Drums | Pat Harrington Sr. |
+| Drums | Pat Harrington, Pat Harrington Sr. |
 | Piano | Hal Green, Joe Bushkin |
 | Trumpet | Lou Oles |
 | Violin and Bassoon | David Edelman |
@@ -570,4 +599,5 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Rat Race](https://en.wikipedia.org/wiki/The_Rat_Race) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-rat-race-1847): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

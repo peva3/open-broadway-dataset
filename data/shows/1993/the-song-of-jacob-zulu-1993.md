@@ -393,6 +393,10 @@ people:
       role: "composer"
       name: "Ladysmith Black Mambazo"
       person_id: "64504"
+    - department: "music"
+      role: "Lyricist"
+      name: "Tug Yourgrau"
+      person_id: "106304"
     - department: "writing"
       role: "Writer"
       name: "Tug Yourgrau"
@@ -453,6 +457,22 @@ people:
       role: "Sound Design"
       name: "Rob Milburn"
       person_id: "93612"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Kevin Rigdon"
+      person_id: "63705"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Erin Quigley"
+      person_id: "31388"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Robert Christen"
+      person_id: "93878"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Rob Milburn"
+      person_id: "93612"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -484,6 +504,9 @@ people:
     - role: "Producer"
       name: "Bette Cerf Hill"
       person_id: "pbp-bettecerfhill"
+    - role: "Producer"
+      name: "The Steppenwolf Theatre Company"
+      person_id: "ibdbp-thesteppenwolftheatrecompany"
   crew:
     - role: "stage manager"
       name: "Alden Vasquez"
@@ -524,6 +547,15 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "General Press Representative"
+      name: "David Rothenberg Associates"
+      person_id: "22221"
+    - role: "Marketing Consultant"
+      name: "Margery Singer"
+      person_id: "72795"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -866,6 +898,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Lyricist | Tug Yourgrau |
 | composer | Ladysmith Black Mambazo |
 
 ## Direction and Choreography
@@ -884,9 +917,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Erin Quigley |
+| Costume Designer | Erin Quigley |
 | Lighting Design | Robert Christen |
+| Lighting Designer | Robert Christen |
 | Scenic Design | Kevin Rigdon |
+| Scenic Designer | Kevin Rigdon |
 | Sound Design | Rob Milburn |
+| Sound Designer | Rob Milburn |
 | costume designer | Erin Quigley |
 | lighting designer | Robert Christen |
 | scenic designer | Kevin Rigdon |
@@ -896,7 +933,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Albert Poland, Bette Cerf Hill, Randall Arney, Stephen Eich, Steppenwolf Theatre Company, Susan Liederman |
+| Producer | Albert Poland, Bette Cerf Hill, Randall Arney, Stephen Eich, Steppenwolf Theatre Company, Susan Liederman, The Steppenwolf Theatre Company |
 | producer | Steppenwolf Theatre |
 | producer (in association with) | Maurice Rosenfield, Maurice Rosenheld |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -905,10 +942,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Company Manager | Mitchell Weiss |
 | General Manager | Albert Poland |
-| General Press Representative | David P Rothenberg |
+| General Press Representative | David P Rothenberg, David Rothenberg Associates |
+| Marketing Consultant | Margery Singer |
 | Production Stage Manager | Malcolm Ewen |
 | Stage Manager | Alden Vasquez, Femi Sarah Heggie |
 | advertising | Inc. Serino Coyne |
@@ -990,6 +1028,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Song of Jacob Zulu](https://en.wikipedia.org/wiki/The_Song_of_Jacob_Zulu) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-song-of-jacob-zulu-4708): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

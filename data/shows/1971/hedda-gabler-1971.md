@@ -91,6 +91,10 @@ people:
       role: "Writer"
       name: "Henrik Ibsen"
       person_id: "45979"
+    - department: "writing"
+      role: "New Adaptation by"
+      name: "Christopher Hampton"
+      person_id: "18087"
     - department: "direction"
       role: "director"
       name: "Patrick Garland"
@@ -113,6 +117,18 @@ people:
       person_id: "57003"
     - department: "design"
       role: "Lighting Design"
+      name: "John Bury"
+      person_id: "57003"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Bury"
+      person_id: "57003"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John Bury"
+      person_id: "57003"
+    - department: "design"
+      role: "Lighting Designer"
       name: "John Bury"
       person_id: "57003"
   producers:
@@ -138,6 +154,30 @@ people:
     - role: "Press Representative"
       name: "Shirley Herz"
       person_id: "99918"
+    - role: "General Manager"
+      name: "Bill Liberman"
+      person_id: "11191"
+    - role: "General Manager"
+      name: "Edmonstone F. Thompson, Jr."
+      person_id: "pbp-edmonstonefthompsonjr"
+    - role: "Stage Manager"
+      name: "F Mitchell Dana"
+      person_id: "33240"
+    - role: "Assistant Stage Manager"
+      name: "Haig Shepherd"
+      person_id: "42848"
+    - role: "Assistant Stage Manager"
+      name: "Susan Walker"
+      person_id: "ibdbp-susanwalker"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "Advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -300,8 +340,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John Bury |
+| Costume Designer | John Bury |
 | Lighting Design | John Bury |
+| Lighting Designer | John Bury |
 | Scenic Design | John Bury |
+| Scenic Designer | John Bury |
 | lighting designer | John Bury |
 
 ## Producing and Management
@@ -317,7 +360,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Blaine Thompson, Ingram Ash, Matthew Serino |
+| Assistant Stage Manager | Haig Shepherd, Susan Walker |
+| General Manager | Bill Liberman, Edmonstone F. Thompson, Jr. |
 | Press Representative | Samuel J Friedman, Shirley Herz |
+| Stage Manager | F Mitchell Dana |
 | press representative | Shirley Herz |
 
 ## Orchestra
@@ -369,4 +416,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hedda Gabler](https://en.wikipedia.org/wiki/Hedda_Gabler) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/hedda-gabler-3584): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -106,6 +106,10 @@ people:
       role: "Staging"
       name: "E J Blunkall"
       person_id: "26124"
+    - department: "direction"
+      role: "Director"
+      name: "E J Blunkall"
+      person_id: "26124"
   producers:
     - role: "producer"
       name: "Inc. Ack-Rud Enterprises"
@@ -113,6 +117,9 @@ people:
     - role: "Producer"
       name: "Ack-Rud Enterprises"
       person_id: "pbp-ackrudenterprises"
+    - role: "Producer"
+      name: "Ack-Rud Enterprises, Inc."
+      person_id: "ibdbp-ackrudenterprisesinc"
   crew: []
   orchestra: []
   replacements: []
@@ -230,6 +237,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | E J Blunkall |
 | Staging | E J Blunkall |
 | director (staging) | E J Blunkall |
 
@@ -241,7 +249,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Ack-Rud Enterprises |
+| Producer | Ack-Rud Enterprises, Ack-Rud Enterprises, Inc. |
 | producer | Inc. Ack-Rud Enterprises |
 
 ## Stage Crew
@@ -289,3 +297,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/mountain-fury-10935): opening-night credits, orchestra and understudies.

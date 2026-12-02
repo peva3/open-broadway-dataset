@@ -478,7 +478,55 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Comte de Guiche"
+      performer: "Robert Carroll"
+      person_id: "93858"
+      covers: null
+      start: null
+      end: null
+    - character: "Christian De Neuvillette"
+      performer: "Stewart Long"
+      person_id: "101757"
+      covers: null
+      start: null
+      end: null
+    - character: "Roxane's Duenna"
+      performer: "Nan McFarland"
+      person_id: "83369"
+      covers: null
+      start: null
+      end: null
+    - character: "Ragueneau"
+      performer: "Charles Summers"
+      person_id: "17024"
+      covers: null
+      start: null
+      end: null
+    - character: "Roxane"
+      performer: "Patricia Wheel"
+      person_id: "87124"
+      covers: null
+      start: null
+      end: null
+    - character: "Carbon de Castel-Jaloux"
+      performer: "Wallace Widdecombe"
+      person_id: "108855"
+      covers: null
+      start: null
+      end: null
+    - character: "Le Bret"
+      performer: "Howard Wierum"
+      person_id: "47569"
+      covers: null
+      start: null
+      end: null
+    - character: "Cyrano de Bergerac"
+      performer: "William Woodson"
+      person_id: "111726"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -488,6 +536,10 @@ people:
       person_id: "87470"
     - department: "music"
       role: "Incidental Music"
+      name: "Paul Bowles"
+      person_id: "87470"
+    - department: "music"
+      role: "Incidental music by"
       name: "Paul Bowles"
       person_id: "87470"
     - department: "writing"
@@ -502,12 +554,20 @@ people:
       role: "Adaptation"
       name: "Brian Hooker"
       person_id: "12874"
+    - department: "writing"
+      role: "Writer"
+      name: "Edmond Rostand"
+      person_id: "27264"
     - department: "direction"
       role: "director"
       name: "Melchor G Ferrer"
       person_id: "78070"
     - department: "direction"
       role: "Staging"
+      name: "Melchor G Ferrer"
+      person_id: "78070"
+    - department: "direction"
+      role: "Director"
       name: "Melchor G Ferrer"
       person_id: "78070"
     - department: "design"
@@ -520,6 +580,14 @@ people:
       person_id: "65915"
     - department: "design"
       role: "Costume Design"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - department: "design"
+      role: "Costume Designer"
       name: "Lemuel Ayers"
       person_id: "65915"
   producers:
@@ -563,6 +631,9 @@ people:
     - role: "Company Manager"
       name: "Charles Mulligan"
       person_id: "16769"
+    - role: "Stage Manager"
+      name: "Ralph Meeker"
+      person_id: "91123"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -642,11 +713,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -770,7 +839,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Carbon de Castel-Jaloux | Wallace Widdecombe | Understudy/Swing |
+| Christian De Neuvillette | Stewart Long | Understudy/Swing |
+| Comte de Guiche | Robert Carroll | Understudy/Swing |
+| Cyrano de Bergerac | William Woodson | Understudy/Swing |
+| Le Bret | Howard Wierum | Understudy/Swing |
+| Ragueneau | Charles Summers | Understudy/Swing |
+| Roxane | Patricia Wheel | Understudy/Swing |
+| Roxane's Duenna | Nan McFarland | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -793,12 +871,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Paul Bowles |
+| Incidental music by | Paul Bowles |
 | composer (incidental music) | Paul Bowles |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Melchor G Ferrer |
 | Staging | Melchor G Ferrer |
 | director | Melchor G Ferrer |
 
@@ -807,7 +887,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lemuel Ayers |
+| Costume Designer | Lemuel Ayers |
 | Scenic Design | Lemuel Ayers |
+| Scenic Designer | Lemuel Ayers |
 | costume designer | Lemuel Ayers |
 
 ## Producing and Management
@@ -825,7 +907,7 @@ No guest appearances recorded.
 | Company Manager | Charles Mulligan, Vince McKnight |
 | General Manager | Jules J Leventhal |
 | Press Representative | David Lipsky |
-| Stage Manager | Jess Kimmel |
+| Stage Manager | Jess Kimmel, Ralph Meeker |
 | assistant stage manager | Robinson Stone |
 | company manager | Vince McKnight |
 | general manager | Jules J Leventhal |
@@ -867,17 +949,17 @@ Hercule Savinien de Cyrano de Bergerac, a cadet (nobleman serving as a soldier) 
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Cyrano de Bergerac (play)](https://en.wikipedia.org/wiki/Cyrano_de_Bergerac_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/cyrano-de-bergerac-alvin-theatre-vault-0000000927): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/cyrano-de-bergerac-1462): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

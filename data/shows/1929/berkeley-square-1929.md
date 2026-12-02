@@ -167,6 +167,14 @@ people:
       role: "Costume Design"
       name: "Helene Pons"
       person_id: "45824"
+    - department: "design"
+      role: "Costume Designer"
+      name: "B. J. Simmons and Co."
+      person_id: "pbp-bjsimmonsandco"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Helene Pons Studio"
+      person_id: "45825"
   producers:
     - role: "producer"
       name: "Gilbert Miller"
@@ -329,6 +337,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | B. J. Simmons and Co., Helene Pons |
+| Costume Designer | B. J. Simmons and Co., Helene Pons Studio |
 | costume designer | Helene Pons Studio |
 
 ## Producing and Management
@@ -387,3 +396,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Berkeley Square (play)](https://en.wikipedia.org/wiki/Berkeley_Square_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/berkeley-square-9821): opening-night credits, orchestra and understudies.

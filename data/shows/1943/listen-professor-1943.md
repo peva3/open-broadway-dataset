@@ -138,6 +138,10 @@ people:
       role: "Staging"
       name: "Sanford Meisner"
       person_id: "98576"
+    - department: "direction"
+      role: "Director"
+      name: "Sanford Meisner"
+      person_id: "98576"
     - department: "design"
       role: "scenic designer"
       name: "Howard Bay"
@@ -152,6 +156,14 @@ people:
       person_id: "47356"
     - department: "design"
       role: "Costume Design"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Designer"
       name: "Lucinda Ballard"
       person_id: "69975"
   producers:
@@ -291,6 +303,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Sanford Meisner |
 | Staging | Sanford Meisner |
 | director (staging) | Sanford Meisner |
 
@@ -299,7 +312,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lucinda Ballard |
+| Costume Designer | Lucinda Ballard |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 | costume designer | Lucinda Ballard |
 | scenic designer | Howard Bay |
 
@@ -357,3 +372,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/listen-professor-1371): opening-night credits, orchestra and understudies.

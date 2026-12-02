@@ -146,6 +146,10 @@ people:
       role: "Staging"
       name: "Clifford Odets"
       person_id: "19101"
+    - department: "direction"
+      role: "Director"
+      name: "Clifford Odets"
+      person_id: "19101"
     - department: "design"
       role: "costume designer"
       name: "Anna Hill Johnstone"
@@ -164,6 +168,18 @@ people:
       person_id: "12475"
     - department: "design"
       role: "Costume Design"
+      name: "Anna Hill Johnstone"
+      person_id: "5570"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Designer"
       name: "Anna Hill Johnstone"
       person_id: "5570"
   producers:
@@ -204,6 +220,12 @@ people:
     - role: "Stage Manager"
       name: "Tony Albert"
       person_id: "105831"
+    - role: "Business Manager"
+      name: "JH Del Bondio"
+      person_id: "49908"
+    - role: "Assistant Stage Manager"
+      name: "Peter Kass"
+      person_id: "89262"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -482,6 +504,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Clifford Odets |
 | Staging | Clifford Odets |
 | director (staging) | Clifford Odets |
 
@@ -490,8 +513,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Anna Hill Johnstone |
+| Costume Designer | Anna Hill Johnstone |
 | Lighting Design | Boris Aronson |
+| Lighting Designer | Boris Aronson |
 | Scenic Design | Boris Aronson |
+| Scenic Designer | Boris Aronson |
 | costume designer | Anna Hill Johnstone |
 | lighting designer | Boris Aronson |
 
@@ -508,7 +534,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Forrest C Haring, John H. Del Bondio |
+| Assistant Stage Manager | Peter Kass |
+| Business Manager | Forrest C Haring, JH Del Bondio, John H. Del Bondio |
 | Press Representative | Tom Weatherly |
 | Stage Manager | John E Sola, Tony Albert |
 | press representative | Tom Weatherly |
@@ -581,5 +608,6 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Country Girl](https://en.wikipedia.org/wiki/The_Country_Girl) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-country-girl-1884): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

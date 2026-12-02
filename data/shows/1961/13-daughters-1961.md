@@ -658,10 +658,30 @@ people:
       role: "Vocal Arrangements"
       name: "Pembroke Davenport"
       person_id: "88741"
+    - department: "music"
+      role: "Composer"
+      name: "Eaton Magoon Jr."
+      person_id: "26501"
+    - department: "music"
+      role: "Lyricist"
+      name: "Eaton Magoon Jr."
+      person_id: "26501"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Joe Glover"
+      person_id: "56331"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
     - department: "writing"
       role: "bookwriter (addional material)"
       name: "Leon Tokatyan"
       person_id: "66281"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Eaton Magoon Jr."
+      person_id: "26501"
     - department: "direction"
       role: "director"
       name: "Billy Matthews"
@@ -682,6 +702,10 @@ people:
       role: "Choreographer"
       name: "Rod Alexander"
       person_id: "95248"
+    - department: "direction"
+      role: "Assistant to the choreographer and Hawaiian consultant"
+      name: "Nona Beamer"
+      person_id: "85143"
     - department: "design"
       role: "costume designer"
       name: "Alvin Colt"
@@ -706,6 +730,22 @@ people:
       role: "Hair Design"
       name: "Ronald Demann"
       person_id: "95743"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Ronald Demann"
+      person_id: "95743"
   producers:
     - role: "producer"
       name: "Jack H Silverman"
@@ -726,6 +766,9 @@ people:
     - role: "Press Representative"
       name: "Phillip Bloom"
       person_id: "89896"
+    - role: "Press Representative"
+      name: "Philip Bloom"
+      person_id: "ibdbp-philipbloom"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -952,8 +995,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestrations | Robert Russell Bennett |
+| Additional orchestrations by | Robert Russell Bennett |
+| Composer | Eaton Magoon Jr. |
+| Lyricist | Eaton Magoon Jr. |
 | Music Orchestrations | Joe Glover |
 | Musical Director | Pembroke Davenport |
+| Orchestrator | Joe Glover |
 | Vocal Arrangements | Pembroke Davenport |
 | composer | Eaton Magoon Jr. |
 | dance music arranger | Bob Atwood |
@@ -965,6 +1012,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the choreographer and Hawaiian consultant | Nona Beamer |
 | Choreographer | Rod Alexander |
 | Director | Billy Matthews |
 | assistant to the choreographer and hawaiian consultant | Nona Beamer |
@@ -976,9 +1024,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Alvin Colt |
+| Costume Designer | Alvin Colt |
 | Hair Design | Ronald Demann |
+| Hair Designer | Ronald Demann |
 | Lighting Design | George Jenkins |
+| Lighting Designer | George Jenkins |
 | Scenic Design | George Jenkins |
+| Scenic Designer | George Jenkins |
 | costume designer | Alvin Colt |
 | hair designer | Ronald De Mann |
 
@@ -993,7 +1045,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Phillip Bloom |
+| Press Representative | Philip Bloom, Phillip Bloom |
 | Stage Manager | Joseph Dooley |
 | press representative | Phillip Bloom |
 | stage manager | Joseph Dooley |
@@ -1052,4 +1104,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [13 Daughters](https://en.wikipedia.org/wiki/13_Daughters) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/13-daughters-2295): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

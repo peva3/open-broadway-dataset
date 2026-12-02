@@ -168,6 +168,18 @@ people:
       role: "Costume Design"
       name: "Noel Taylor"
       person_id: "85110"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Samuel Leve"
+      person_id: "98375"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Samuel Leve"
+      person_id: "98375"
   producers:
     - role: "producer"
       name: "Alan Pakula"
@@ -178,6 +190,9 @@ people:
     - role: "Producer"
       name: "Alan J Pakula"
       person_id: "1845"
+    - role: "Producer"
+      name: "Alan Pakula"
+      person_id: "1902"
   crew:
     - role: "press representative"
       name: "Ben Washer"
@@ -363,8 +378,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Noel Taylor |
+| Costume Designer | Noel Taylor |
 | Lighting Design | Samuel Leve |
+| Lighting Designer | Samuel Leve |
 | Scenic Design | Samuel Leve |
+| Scenic Designer | Samuel Leve |
 | costume designer | Noel Taylor |
 | scenic designer | Samuel Leve |
 
@@ -372,7 +390,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Alan J Pakula, Cheryl Crawford |
+| Producer | Alan J Pakula, Alan Pakula, Cheryl Crawford |
 | producer | Alan Pakula |
 
 ## Stage Crew
@@ -435,4 +453,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Comes a Day](https://en.wikipedia.org/wiki/Comes_a_Day) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/comes-a-day-2714): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

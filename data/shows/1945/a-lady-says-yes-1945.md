@@ -336,6 +336,10 @@ people:
       role: "bookwriter"
       name: "Clayton Ashley"
       person_id: "18923"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Clayton Ashley"
+      person_id: "18923"
     - department: "direction"
       role: "choreographer"
       name: "Boots McKenna"
@@ -346,6 +350,10 @@ people:
       person_id: "12468"
     - department: "direction"
       role: "Choreographer for Ballets"
+      name: "Natalie Kamarova"
+      person_id: "83823"
+    - department: "direction"
+      role: "Ballets choreographed by"
       name: "Natalie Kamarova"
       person_id: "83823"
     - department: "design"
@@ -372,6 +380,18 @@ people:
       role: "Lighting Design"
       name: "William Thomas"
       person_id: "111593"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lou Eisele"
+      person_id: "68881"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "William Thomas"
+      person_id: "111593"
   producers:
     - role: "producer (in association with)"
       name: "Clayton Ashley"
@@ -382,7 +402,19 @@ people:
     - role: "Producer"
       name: "JJ Shubert"
       person_id: "49938"
-  crew: []
+  crew:
+    - role: "Company Manager"
+      name: "George Oshrin"
+      person_id: "39211"
+    - role: "Stage Manager"
+      name: "Art Mayberry"
+      person_id: "pbp-artmayberry"
+    - role: "Press Representative"
+      name: "CP Greneker"
+      person_id: "13932"
+    - role: "Press Representative"
+      name: "Walter Alford"
+      person_id: "108912"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -430,7 +462,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -542,6 +573,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Ballets choreographed by | Natalie Kamarova |
 | Choreographer | Boots McKenna |
 | Choreographer for Ballets | Natalie Kamarova |
 | choreographer | Boots McKenna |
@@ -551,8 +583,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lou Eisele |
+| Costume Designer | Lou Eisele |
 | Lighting Design | William Thomas |
+| Lighting Designer | William Thomas |
 | Scenic Design | Watson Barratt |
+| Scenic Designer | Watson Barratt |
 | costume designer | Lou Eisele |
 | lighting designer | William Thomas Evans |
 | scenic designer | Watson Barratt |
@@ -567,7 +602,11 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | George Oshrin |
+| Press Representative | CP Greneker, Walter Alford |
+| Stage Manager | Art Mayberry |
 
 ## Orchestra
 
@@ -602,7 +641,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -614,3 +652,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-lady-says-yes-1664): opening-night credits, orchestra and understudies.

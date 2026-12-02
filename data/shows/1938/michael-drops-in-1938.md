@@ -106,12 +106,20 @@ people:
       role: "Staging"
       name: "Edward Massey"
       person_id: "28119"
+    - department: "direction"
+      role: "Director"
+      name: "Edward Massey"
+      person_id: "28119"
     - department: "design"
       role: "scenic designer"
       name: "Eleanor Farrington"
       person_id: "29038"
     - department: "design"
       role: "Scenic Design"
+      name: "Eleanor Farrington"
+      person_id: "29038"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Eleanor Farrington"
       person_id: "29038"
   producers:
@@ -238,6 +246,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Edward Massey |
 | Staging | Edward Massey |
 | director (staging) | Edward Massey |
 
@@ -246,6 +255,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Eleanor Farrington |
+| Scenic Designer | Eleanor Farrington |
 | scenic designer | Eleanor Farrington |
 
 ## Producing and Management
@@ -299,3 +309,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/michael-drops-in-11228): opening-night credits, orchestra and understudies.

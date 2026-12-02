@@ -78,12 +78,20 @@ people:
       role: "Assistant Director"
       name: "William Keighley"
       person_id: "110978"
+    - department: "direction"
+      role: "Director"
+      name: "Charles Hopkins"
+      person_id: "82668"
     - department: "design"
       role: "scenic designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - department: "design"
       role: "Scenic Design"
+      name: "Frederick W. Jones III"
+      person_id: "pbp-frederickwjonesiii"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Frederick W. Jones III"
       person_id: "pbp-frederickwjonesiii"
   producers:
@@ -218,6 +226,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | William Keighley |
+| Director | Charles Hopkins |
 | Staging | Charles Hopkins |
 
 ## Design
@@ -225,6 +234,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Frederick W. Jones III |
+| Scenic Designer | Frederick W. Jones III |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
@@ -288,3 +298,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-unknown-warrior-10757): opening-night credits, orchestra and understudies.

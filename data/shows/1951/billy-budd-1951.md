@@ -254,6 +254,10 @@ people:
       role: "Director"
       name: "Norris Houghton"
       person_id: "85540"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Ruth Bedford"
+      person_id: "97054"
     - department: "design"
       role: "wig designer"
       name: "Alfred Barris"
@@ -276,6 +280,18 @@ people:
       person_id: "97332"
     - department: "design"
       role: "Wig Design"
+      name: "Alfred Barris"
+      person_id: "2867"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ruth Morley"
+      person_id: "97332"
+    - department: "design"
+      role: "Wig Designer"
       name: "Alfred Barris"
       person_id: "2867"
   producers:
@@ -582,6 +598,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Ruth Bedford |
 | Director | Norris Houghton |
 | assistant to the director | Ruth Bedford |
 | director | Norris Houghton |
@@ -591,8 +608,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ruth Morley |
+| Costume Designer | Ruth Morley |
 | Scenic Design | Paul Morrison |
+| Scenic Designer | Paul Morrison |
 | Wig Design | Alfred Barris |
+| Wig Designer | Alfred Barris |
 | costume designer | Ruth Morley |
 | scenic designer | Paul Morrison |
 | wig designer | Alfred Barris |
@@ -686,5 +706,6 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Billy Budd (play)](https://en.wikipedia.org/wiki/Billy_Budd_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/billy-budd-1916): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

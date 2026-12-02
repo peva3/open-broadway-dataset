@@ -519,6 +519,14 @@ people:
       role: "Musical Director"
       name: "Lionel Newman"
       person_id: "67927"
+    - department: "music"
+      role: "Composer"
+      name: "Charles Rosoff"
+      person_id: "16914"
+    - department: "music"
+      role: "Lyricist"
+      name: "Dorcas Cochran"
+      person_id: "24563"
     - department: "direction"
       role: "director"
       name: "Earl Carroll"
@@ -545,6 +553,14 @@ people:
       person_id: "53624"
     - department: "design"
       role: "Costume Design"
+      name: "Jean Le Seyeux"
+      person_id: "53624"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jean Le Seyeux"
+      person_id: "53624"
+    - department: "design"
+      role: "Costume Designer"
       name: "Jean Le Seyeux"
       person_id: "53624"
   producers:
@@ -723,6 +739,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Charles Rosoff |
+| Lyricist | Dorcas Cochran |
 | Musical Director | Lionel Newman |
 | composer | Charles Rosoff |
 | lyricist | Dorcas Cochran |
@@ -742,7 +760,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jean Le Seyeux |
+| Costume Designer | Jean Le Seyeux |
 | Scenic Design | Jean Le Seyeux |
+| Scenic Designer | Jean Le Seyeux |
 | scenic designer | Jean Le Seyeux |
 
 ## Producing and Management
@@ -804,3 +824,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/earl-carrolls-vanities-1940-13167): opening-night credits, orchestra and understudies.

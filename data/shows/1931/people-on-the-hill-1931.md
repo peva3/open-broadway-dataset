@@ -134,6 +134,10 @@ people:
       role: "Staging"
       name: "Jerome Mayer"
       person_id: "54825"
+    - department: "direction"
+      role: "Director"
+      name: "Jerome Mayer"
+      person_id: "54825"
   producers:
     - role: "producer"
       name: "Inc. Midtown Producers"
@@ -262,6 +266,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jerome Mayer |
 | Staging | Jerome Mayer |
 | director (staging) | Jerome Mayer |
 
@@ -321,3 +326,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/people-on-the-hill-11172): opening-night credits, orchestra and understudies.

@@ -216,6 +216,10 @@ people:
       role: "Scenic Design"
       name: "Cirker &amp; Robbins"
       person_id: "pbp-cirkeramprobbins"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Cirker  Robbins"
+      person_id: "18277"
   producers:
     - role: "Producer"
       name: "George Abbott"
@@ -269,6 +273,9 @@ people:
     - role: "Assistant Press Representative"
       name: "Robert Foulk"
       person_id: "94117"
+    - role: "Stage Manager"
+      name: "Robert Griffith"
+      person_id: "94178"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -415,6 +422,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Cirker &amp; Robbins |
+| Scenic Designer | Cirker  Robbins |
 | scenic designer | Cirker  Robbins |
 
 ## Producing and Management
@@ -433,7 +441,7 @@ No music credits recorded.
 | Company Manager | Charles Harris |
 | General Manager | Carl Fisher |
 | Press Representative | Charles Washburn |
-| Stage Manager | Robert E Griffith |
+| Stage Manager | Robert E Griffith, Robert Griffith |
 | assistant press representative | Robert Foulk |
 | assistant stage manager | James Monks |
 | casting | Garson Kanin |
@@ -484,3 +492,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Brother Rat](https://en.wikipedia.org/wiki/Brother_Rat) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/brother-rat-9743): opening-night credits, orchestra and understudies.

@@ -432,6 +432,30 @@ people:
       role: "Vocal Arrangements"
       name: "Don Walker"
       person_id: "24133"
+    - department: "music"
+      role: "Composer"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Composer"
+      name: "Baldwin Bergersen"
+      person_id: "8086"
+    - department: "music"
+      role: "Lyricist"
+      name: "George Marion Jr."
+      person_id: "39092"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Conductor"
+      name: "Ving Merlin"
+      person_id: "107503"
+    - department: "writing"
+      role: "Book Writer"
+      name: "George Marion Jr."
+      person_id: "39092"
     - department: "direction"
       role: "choreographer"
       name: "Jack Cole"
@@ -450,6 +474,10 @@ people:
       person_id: "50659"
     - department: "direction"
       role: "Choreography"
+      name: "Jack Cole"
+      person_id: "50150"
+    - department: "direction"
+      role: "Choreographer"
       name: "Jack Cole"
       person_id: "50150"
     - department: "design"
@@ -472,6 +500,18 @@ people:
       role: "Costume Design"
       name: "Miles White"
       person_id: "79944"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Miles White"
+      person_id: "79944"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "George Jenkins"
+      person_id: "38939"
   producers:
     - role: "producer"
       name: "Alfred Bloomingdale"
@@ -638,7 +678,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Baldwin Bergersen, Don Walker |
+| Conductor | Ving Merlin |
+| Lyricist | George Marion Jr. |
 | Vocal Arrangements | Don Walker |
+| Vocal arrangements by | Don Walker |
 | bookwriter/lyricist | George Marion Jr. |
 | composer | Don Walker |
 | conductor | Ving Merlin |
@@ -648,6 +692,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Jack Cole |
 | Choreography | Jack Cole |
 | Director | Jack Small, Robert H Gordon |
 | choreographer | Jack Cole |
@@ -658,8 +703,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Miles White |
+| Costume Designer | Miles White |
 | Lighting Design | George Jenkins |
+| Lighting Designer | George Jenkins |
 | Scenic Design | George Jenkins |
+| Scenic Designer | George Jenkins |
 | costume designer | Miles White |
 | lighting designer | George Jenkins |
 
@@ -720,3 +768,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/allah-be-praised-1415): opening-night credits, orchestra and understudies.

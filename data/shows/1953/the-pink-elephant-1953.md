@@ -176,6 +176,10 @@ people:
       role: "Staging"
       name: "Harry Ellerbe"
       person_id: "43934"
+    - department: "direction"
+      role: "Director"
+      name: "Harry Ellerbe"
+      person_id: "43934"
     - department: "design"
       role: "costume designer"
       name: "Guy Kent"
@@ -196,6 +200,18 @@ people:
       role: "Costume Design"
       name: "Guy Kent"
       person_id: "42343"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Guy Kent"
+      person_id: "42343"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
   producers:
     - role: "producer"
       name: "Blair Walliser"
@@ -209,7 +225,22 @@ people:
     - role: "Producer"
       name: "Blair Walliser"
       person_id: "11702"
-  crew: []
+  crew:
+    - role: "Company Manager"
+      name: "John H Potter"
+      person_id: "57625"
+    - role: "Stage Manager"
+      name: "David Kanter"
+      person_id: "21898"
+    - role: "Stage Manager"
+      name: "Charles Pratt"
+      person_id: "16848"
+    - role: "Press Representative"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "Press Representative"
+      name: "John L Toohey"
+      person_id: "57932"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -253,7 +284,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -336,6 +366,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harry Ellerbe |
 | Staging | Harry Ellerbe |
 | director (staging) | Harry Ellerbe |
 
@@ -344,8 +375,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Guy Kent |
+| Costume Designer | Guy Kent |
 | Lighting Design | Ralph Alswang |
+| Lighting Designer | Ralph Alswang |
 | Scenic Design | Ralph Alswang |
+| Scenic Designer | Ralph Alswang |
 | costume designer | Guy Kent |
 | scenic designer | Ralph Alswang |
 
@@ -358,7 +392,11 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | John H Potter |
+| Press Representative | Arthur Cantor, John L Toohey |
+| Stage Manager | Charles Pratt, David Kanter |
 
 ## Orchestra
 
@@ -389,7 +427,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -401,3 +438,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-pink-elephant-2232): opening-night credits, orchestra and understudies.

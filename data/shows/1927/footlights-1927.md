@@ -276,8 +276,20 @@ people:
       role: "Orchestrator"
       name: "Otto Drescher"
       person_id: "86341"
+    - department: "music"
+      role: "Composer"
+      name: "Harry Denny"
+      person_id: "43905"
+    - department: "music"
+      role: "Lyricist"
+      name: "Harry Denny"
+      person_id: "43905"
     - department: "writing"
       role: "bookwriter"
+      name: "Roland Oliver"
+      person_id: "95510"
+    - department: "writing"
+      role: "Book Writer"
       name: "Roland Oliver"
       person_id: "95510"
     - department: "direction"
@@ -304,6 +316,10 @@ people:
       role: "Costume Designer"
       name: "Mahieu"
       person_id: "pbp-mahieu"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "August Vimnera Studios"
+      person_id: "7677"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -446,7 +462,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Composer | Dave Ringle, Francis Wheeler, Rene Mercier |
+| Composer | Dave Ringle, Francis Wheeler, Harry Denny, Rene Mercier |
+| Lyricist | Harry Denny |
 | Musical Director | Oscar Radin |
 | Orchestrator | Otto Drescher |
 | composer | Harry Denny |
@@ -466,6 +483,7 @@ No guest appearances recorded.
 | --- | --- |
 | Costume Designer | Mahieu |
 | Scenic Design | August Vimnera Studios |
+| Scenic Designer | August Vimnera Studios |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | August Vimnera Studios |
 
@@ -527,3 +545,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/footlights-10350): opening-night credits, orchestra and understudies.

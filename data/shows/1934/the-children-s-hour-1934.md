@@ -148,6 +148,10 @@ people:
       role: "Staging"
       name: "Herman Shumlin"
       person_id: "46845"
+    - department: "direction"
+      role: "Director"
+      name: "Herman Shumlin"
+      person_id: "46845"
     - department: "design"
       role: "scenic designer"
       name: "Aline Bernstein"
@@ -160,6 +164,14 @@ people:
       role: "Scenic Design Executed By"
       name: "S Syrjala"
       person_id: "97679"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Aline Bernstein"
+      person_id: "3554"
+    - department: "design"
+      role: "Scenic Design executed by"
+      name: "Sointu Syrjala"
+      person_id: "100451"
   producers:
     - role: "Producer"
       name: "Herman Shumlin"
@@ -189,6 +201,9 @@ people:
     - role: "Press Representative"
       name: "Richard Maney"
       person_id: "92951"
+    - role: "Stage Manager"
+      name: "Harry M Cooke"
+      person_id: "44198"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -318,6 +333,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Herman Shumlin |
 | Staging | Herman Shumlin |
 | director (staging) | Herman Shumlin |
 
@@ -327,6 +343,8 @@ No music credits recorded.
 | --- | --- |
 | Scenic Design | Aline Bernstein |
 | Scenic Design Executed By | S Syrjala |
+| Scenic Design executed by | Sointu Syrjala |
+| Scenic Designer | Aline Bernstein |
 | scenic designer | Aline Bernstein |
 
 ## Producing and Management
@@ -342,7 +360,7 @@ No music credits recorded.
 | Assistant Stage Manager | Jack Tyler |
 | Business Manager | Kermit Bloomgarden |
 | Press Representative | Richard Maney |
-| Stage Manager | Harry Cooke |
+| Stage Manager | Harry Cooke, Harry M Cooke |
 | assistant stage manager | Jack Tyler |
 | business manager | Kermit Bloomgarden |
 | press representative | Richard Maney |
@@ -393,3 +411,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Children's Hour (play)](https://en.wikipedia.org/wiki/The_Children%27s_Hour_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-childrens-hour-9381): opening-night credits, orchestra and understudies.

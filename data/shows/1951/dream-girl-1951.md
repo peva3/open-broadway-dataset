@@ -223,6 +223,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "William Brooks"
+      person_id: "110304"
     - department: "writing"
       role: "playwright"
       name: "Elmer Rice"
@@ -239,6 +243,10 @@ people:
       role: "Staging"
       name: "Morton DaCosta"
       person_id: "81930"
+    - department: "direction"
+      role: "Director"
+      name: "Morton DaCosta"
+      person_id: "81930"
     - department: "design"
       role: "scenic designer"
       name: "Eldon Elder"
@@ -253,6 +261,14 @@ people:
       person_id: "28962"
     - department: "design"
       role: "Costume Design"
+      name: "Emeline C Roche"
+      person_id: "30543"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Eldon Elder"
+      person_id: "28962"
+    - department: "design"
+      role: "Costume Designer"
       name: "Emeline C Roche"
       person_id: "30543"
   producers:
@@ -405,12 +421,15 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | William Brooks |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Morton DaCosta |
 | Staging | Morton DaCosta |
 | director (staging) | Morton Da Costa |
 
@@ -419,7 +438,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Emeline C Roche |
+| Costume Designer | Emeline C Roche |
 | Scenic Design | Eldon Elder |
+| Scenic Designer | Eldon Elder |
 | costume designer | Emeline C Roche |
 | scenic designer | Eldon Elder |
 
@@ -481,3 +502,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Dream Girl (play)](https://en.wikipedia.org/wiki/Dream_Girl_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/dream-girl-477216): opening-night credits, orchestra and understudies.

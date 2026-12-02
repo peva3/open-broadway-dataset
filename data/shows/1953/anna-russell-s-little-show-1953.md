@@ -106,6 +106,14 @@ people:
       role: "music arranger"
       name: "Arthur Harris"
       person_id: "7053"
+    - department: "music"
+      role: "Composer"
+      name: "Anna Russell"
+      person_id: "5686"
+    - department: "music"
+      role: "Lyricist"
+      name: "Anna Russell"
+      person_id: "5686"
     - department: "direction"
       role: "director (staging)"
       name: "Arthur Klein"
@@ -122,12 +130,20 @@ people:
       role: "Choreographer"
       name: "Lorenzo Fuller"
       person_id: "68563"
+    - department: "direction"
+      role: "Director"
+      name: "Arthur Klein"
+      person_id: "7114"
     - department: "design"
       role: "lighting designer"
       name: "Ralph Alswang"
       person_id: "90994"
     - department: "design"
       role: "Lighting Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Ralph Alswang"
       person_id: "90994"
   producers:
@@ -256,6 +272,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Anna Russell |
+| Lyricist | Anna Russell |
 | music arranger | Arthur Harris |
 | sketches/composer/lyricist | Anna Russell |
 
@@ -264,6 +282,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Lorenzo Fuller |
+| Director | Arthur Klein |
 | Staging | Arthur Klein |
 | choreographer | Lorenzo Fuller |
 | director (staging) | Arthur Klein |
@@ -273,6 +292,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Ralph Alswang |
+| Lighting Designer | Ralph Alswang |
 | lighting designer | Ralph Alswang |
 
 ## Producing and Management
@@ -335,3 +355,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/anna-russells-little-show-2237): opening-night credits, orchestra and understudies.

@@ -293,6 +293,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "Raymond Hubbell"
+      person_id: "91723"
+    - department: "music"
+      role: "Lyricist"
+      name: "Anne Caldwell"
+      person_id: "5786"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Clyde North"
+      person_id: "19220"
     - department: "direction"
       role: "director"
       name: "Gene Buck"
@@ -445,7 +457,10 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | Raymond Hubbell |
+| Lyricist | Anne Caldwell |
 
 ## Direction and Choreography
 
@@ -513,3 +528,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/yours-truly-10604): opening-night credits, orchestra and understudies.

@@ -183,6 +183,10 @@ people:
       role: "Staging"
       name: "Myron C Fagan"
       person_id: "83154"
+    - department: "direction"
+      role: "Director"
+      name: "Myron C Fagan"
+      person_id: "83154"
   producers:
     - role: "Producer"
       name: "Myron C Fagan"
@@ -315,6 +319,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Myron C Fagan |
 | Staging | Myron C Fagan |
 | director (staging) | Myron C Fagan |
 
@@ -373,3 +378,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-great-power-10673): opening-night credits, orchestra and understudies.

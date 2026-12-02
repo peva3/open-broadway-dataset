@@ -141,12 +141,20 @@ people:
       role: "Staging"
       name: "Myron C Fagan"
       person_id: "83154"
+    - department: "direction"
+      role: "Director"
+      name: "Myron C Fagan"
+      person_id: "83154"
     - department: "design"
       role: "scenic designer"
       name: "Louis Kennel"
       person_id: "69152"
     - department: "design"
       role: "Scenic Design"
+      name: "Louis Kennel"
+      person_id: "69152"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Louis Kennel"
       person_id: "69152"
   producers:
@@ -283,6 +291,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Myron C Fagan |
 | Staging | Myron C Fagan |
 | director (staging) | Myron C Fagan |
 
@@ -291,6 +300,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Louis Kennel |
+| Scenic Designer | Louis Kennel |
 | scenic designer | Louis Kennel |
 
 ## Producing and Management
@@ -347,3 +357,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-red-rainbow-2239): opening-night credits, orchestra and understudies.

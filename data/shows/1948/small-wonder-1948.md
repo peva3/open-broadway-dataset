@@ -216,6 +216,34 @@ people:
       role: "Vocal Arrangements"
       name: "Herbert Greene"
       person_id: "46612"
+    - department: "music"
+      role: "Composer"
+      name: "Baldwin Bergersen"
+      person_id: "8086"
+    - department: "music"
+      role: "Composer"
+      name: "Albert Selden"
+      person_id: "2236"
+    - department: "music"
+      role: "Lyricist"
+      name: "Phyllis McGinley"
+      person_id: "pbp-phyllismcginley"
+    - department: "music"
+      role: "Lyricist"
+      name: "Burt Shevelove"
+      person_id: "13562"
+    - department: "music"
+      role: "Lyricist"
+      name: "Billings Brown"
+      person_id: "pbp-billingsbrown"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Ted Royal"
+      person_id: "103270"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Herbert Greene"
+      person_id: "46612"
     - department: "writing"
       role: "bookwriter"
       name: "Max Wilk"
@@ -234,6 +262,22 @@ people:
       person_id: "38314"
     - department: "writing"
       role: "Sketches"
+      name: "Louis Laun"
+      person_id: "pbp-louislaun"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Charles Spalding"
+      person_id: "pbp-charlesspalding"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Max Wilk"
+      person_id: "77439"
+    - department: "writing"
+      role: "Book Writer"
+      name: "George Axelrod"
+      person_id: "38314"
+    - department: "writing"
+      role: "Book Writer"
       name: "Louis Laun"
       person_id: "pbp-louislaun"
     - department: "direction"
@@ -272,6 +316,18 @@ people:
       role: "Costume Design"
       name: "John Derro"
       person_id: "57264"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John Derro"
+      person_id: "57264"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
   producers:
     - role: "producer"
       name: "George Nichols III"
@@ -492,9 +548,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Albert Selden, Baldwin Bergersen |
 | Conductor | William Parson |
+| Lyricist | Billings Brown, Burt Shevelove, Phyllis McGinley |
 | Orchestrations | Ted Royal |
+| Orchestrator | Ted Royal |
 | Vocal Arrangements | Herbert Greene |
+| Vocal arrangements by | Herbert Greene |
 | composer | Albert Selden |
 | conductor | William Parson |
 | orchestrator | Ted Royal |
@@ -514,8 +574,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John Derro |
+| Costume Designer | John Derro |
 | Lighting Design | Ralph Alswang |
+| Lighting Designer | Ralph Alswang |
 | Scenic Design | Ralph Alswang |
+| Scenic Designer | Ralph Alswang |
 | costume designer | John Derro |
 | lighting designer | Ralph Alswang |
 
@@ -592,4 +655,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/small-wonder-coronet-theatre-vault-0000004780): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/small-wonder-2016): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

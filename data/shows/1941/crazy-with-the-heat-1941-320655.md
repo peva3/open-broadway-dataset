@@ -705,6 +705,22 @@ people:
       role: "Vocal Arrangements"
       name: "Pete King"
       person_id: "88976"
+    - department: "music"
+      role: "Composer"
+      name: "Irvin Graham"
+      person_id: "48707"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Jacques Dallin"
+      person_id: "51013"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Pete King"
+      person_id: "88976"
+    - department: "music"
+      role: "Lyricist"
+      name: "Irvin Graham"
+      person_id: "48707"
     - department: "writing"
       role: "bookwriter"
       name: "Sam E Werris"
@@ -725,6 +741,38 @@ people:
       role: "New Sketches"
       name: "Lew Brown"
       person_id: "66922"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Sam E Werris"
+      person_id: "98073"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Arthur Sheekman"
+      person_id: "7296"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Mack Davis"
+      person_id: "pbp-mackdavis"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Max Liebman"
+      person_id: "77361"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Don Herold"
+      person_id: "pbp-donherold"
+    - department: "writing"
+      role: "Sketches Directed by"
+      name: "Arthur Sheekman"
+      person_id: "7296"
+    - department: "writing"
+      role: "Sketches Directed by"
+      name: "Edward Clarke Lilley"
+      person_id: "27770"
+    - department: "writing"
+      role: "Sketches for Willie Howard under supervision of"
+      name: "Eugene Howard"
+      person_id: "32365"
     - department: "direction"
       role: "director (staging)"
       name: "Arthur Sheekman"
@@ -753,6 +801,10 @@ people:
       role: "Staging"
       name: "Arthur Sheekman"
       person_id: "7296"
+    - department: "direction"
+      role: "Director"
+      name: "Kurt Kasznar"
+      person_id: "64222"
     - department: "design"
       role: "lighting designer"
       name: "Albert R Johnson"
@@ -777,6 +829,22 @@ people:
       role: "Costume Design"
       name: "Maria Humans"
       person_id: "pbp-mariahumans"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lester Polakov"
+      person_id: "66863"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Maria Humans"
+      person_id: "pbp-mariahumans"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Albert R Johnson"
+      person_id: "2202"
   producers:
     - role: "producer"
       name: "Ed Sullivan"
@@ -1036,8 +1104,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Irvin Graham |
+| Lyricist | Irvin Graham |
 | Music Orchestration | Jacques Dallin |
+| Orchestrator | Jacques Dallin |
 | Vocal Arrangements | Pete King |
+| Vocal arrangements by | Pete King |
 | composer (additional music) | Rudi Revil |
 | lyricist | Irvin Graham |
 | music arranger | Jacques Dallin |
@@ -1047,7 +1119,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Catherine Littlefield |
-| Director | Lew Brown |
+| Director | Kurt Kasznar, Lew Brown |
 | Staging | Arthur Sheekman, Kurt Kasznar |
 | choreographer | Catherine Littlefield |
 | director | Lew Brown |
@@ -1058,8 +1130,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lester Polakov, Maria Humans |
+| Costume Designer | Lester Polakov, Maria Humans |
 | Lighting Design | Albert R Johnson |
+| Lighting Designer | Albert R Johnson |
 | Scenic Design | Albert R Johnson |
+| Scenic Designer | Albert R Johnson |
 | costume designer | Lester Polakov |
 | lighting designer | Albert R Johnson |
 
@@ -1127,3 +1202,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/crazy-with-the-heat-1070): opening-night credits, orchestra and understudies.

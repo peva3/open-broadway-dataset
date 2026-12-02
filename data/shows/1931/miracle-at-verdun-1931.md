@@ -562,6 +562,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "First Villager"
+      performer: "Edouard Laroche"
+      person_id: "27603"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -586,6 +593,10 @@ people:
       role: "Staging"
       name: "Herbert Biberman"
       person_id: "46530"
+    - department: "direction"
+      role: "Director"
+      name: "Herbert J Biberman"
+      person_id: "46633"
   producers:
     - role: "producer"
       name: "Guild"
@@ -695,6 +706,7 @@ No pre-Broadway engagement recorded.
 | Dr. Paetz; Reich Chancellor Overtuesch | Edward Arnold |
 | Dubois | Ali Yousuff |
 | First Villager | Edouard La Roche |
+| First Villager | Edouard Laroche |
 | Frau Overtuesch; Frau Paetz | Helene Salinger |
 | Frau Paetz | Helene Salinger |
 | Frau Von Henkel | Joan Grahn |
@@ -778,6 +790,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Herbert J Biberman |
 | Staging | Herbert Biberman |
 | director (staging) | Herbert J Biberman |
 
@@ -837,3 +850,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/miracle-at-verdun-11340): opening-night credits, orchestra and understudies.

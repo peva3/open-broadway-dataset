@@ -137,6 +137,10 @@ people:
       role: "Writer"
       name: "George Rosener"
       person_id: "39329"
+    - department: "writing"
+      role: "Writer"
+      name: "Edward Knoblauch"
+      person_id: "ibdbp-edwardknoblauch"
     - department: "direction"
       role: "Director"
       name: "Myron C Fagan"
@@ -329,3 +333,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `bestplays` — [The Best Plays yearbook](https://archive.org/details/bestplaysof192710000burn): director from the season's play list.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/speak-easy-10379): opening-night credits, orchestra and understudies.

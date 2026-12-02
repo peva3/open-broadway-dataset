@@ -129,12 +129,23 @@ people:
       role: "playwright"
       name: "Richard Brinsley Sheridan"
       person_id: "92556"
+    - department: "writing"
+      role: "Writer"
+      name: "Richard Brinsley Sheridan"
+      person_id: "92556"
     - department: "direction"
       role: "director"
       name: "Bushnell Cheney"
       person_id: "13593"
+    - department: "direction"
+      role: "Director"
+      name: "Bushnell Cheney"
+      person_id: "13593"
   producers:
     - role: "producer"
+      name: "Jitney Players"
+      person_id: "55735"
+    - role: "Producer"
       name: "Jitney Players"
       person_id: "55735"
   crew: []
@@ -268,6 +279,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Bushnell Cheney |
 | director | Bushnell Cheney |
 
 ## Design
@@ -278,6 +290,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Jitney Players |
 | producer | Jitney Players |
 
 ## Stage Crew
@@ -329,3 +342,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Trip to Scarborough](https://en.wikipedia.org/wiki/A_Trip_to_Scarborough) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-trip-to-scarborough-10870): opening-night credits, orchestra and understudies.

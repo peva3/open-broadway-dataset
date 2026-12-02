@@ -116,6 +116,10 @@ people:
       role: "composer"
       name: "Michael Balfe"
       person_id: "78438"
+    - department: "music"
+      role: "Composer"
+      name: "Michael Balfe"
+      person_id: "78438"
     - department: "writing"
       role: "libretto"
       name: "Alfred Bunn"
@@ -136,6 +140,10 @@ people:
       role: "Choreographer"
       name: "Albertina Rasch"
       person_id: "2325"
+    - department: "direction"
+      role: "Director"
+      name: "Milton Aborn"
+      person_id: "80047"
   producers:
     - role: "Producer"
       name: "Milton Aborn"
@@ -256,6 +264,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Michael Balfe |
 | composer | Michael Balfe |
 
 ## Direction and Choreography
@@ -263,6 +272,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Albertina Rasch |
+| Director | Milton Aborn |
 | Staging | Milton Aborn |
 | choreographer | Albertina Rasch |
 | director (staging) | Milton Aborn |
@@ -324,3 +334,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-bohemian-girl-7913): opening-night credits, orchestra and understudies.

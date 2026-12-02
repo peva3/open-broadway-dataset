@@ -289,12 +289,24 @@ people:
       role: "Staging"
       name: "Worthington Miner"
       person_id: "112130"
+    - department: "direction"
+      role: "Director"
+      name: "Walter Hart"
+      person_id: "109097"
+    - department: "direction"
+      role: "Director"
+      name: "Worthington Miner"
+      person_id: "112130"
     - department: "design"
       role: "scenic designer"
       name: "Lawrence L Goldwasser"
       person_id: "65335"
     - department: "design"
       role: "Scenic Design"
+      name: "Lawrence L Goldwasser"
+      person_id: "65335"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Lawrence L Goldwasser"
       person_id: "65335"
   producers:
@@ -448,6 +460,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Walter Hart, Worthington Miner |
 | Staging | Walter Hart, Worthington Miner |
 | director (staging) | Worthington Miner |
 
@@ -456,6 +469,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Lawrence L Goldwasser |
+| Scenic Designer | Lawrence L Goldwasser |
 | scenic designer | Lawrence L Goldwasser |
 
 ## Producing and Management
@@ -516,3 +530,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/washington-jitters-guild-theatre-vault-0000005359): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/washington-jitters-12346): opening-night credits, orchestra and understudies.

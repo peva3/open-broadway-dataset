@@ -386,6 +386,18 @@ people:
       role: "Musical Director"
       name: "John L McManus"
       person_id: "57928"
+    - department: "music"
+      role: "Composer"
+      name: "Jean Schwartz"
+      person_id: "53743"
+    - department: "music"
+      role: "Lyricist"
+      name: "Clifford Grey"
+      person_id: "19079"
+    - department: "music"
+      role: "Lyricist"
+      name: "William Carey Duncan"
+      person_id: "110361"
     - department: "writing"
       role: "Source Material (from the French)"
       name: "Maurice Hennequin"
@@ -394,6 +406,14 @@ people:
       role: "Source Material (from the French)"
       name: "Pierre Veber"
       person_id: "90189"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Clifford Grey"
+      person_id: "19079"
+    - department: "writing"
+      role: "Book Writer"
+      name: "William Carey Duncan"
+      person_id: "110361"
     - department: "direction"
       role: "choreographer"
       name: "Ralph Reader"
@@ -414,6 +434,10 @@ people:
       role: "Scenic Design"
       name: "Watson Barratt"
       person_id: "109569"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Watson Barrett"
+      person_id: "109570"
   producers:
     - role: "producer"
       name: "Hassard Short"
@@ -582,6 +606,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Jean Schwartz |
+| Lyricist | Clifford Grey, William Carey Duncan |
 | Musical Director | John L McManus |
 | composer | Jean Schwartz |
 | lyricist | Clifford Grey |
@@ -600,6 +626,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Watson Barratt |
+| Scenic Designer | Watson Barrett |
 | scenic designer | Watson Barrett |
 
 ## Producing and Management
@@ -659,3 +686,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sunny Days (musical)](https://en.wikipedia.org/wiki/Sunny_Days_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/sunny-days-10574): opening-night credits, orchestra and understudies.

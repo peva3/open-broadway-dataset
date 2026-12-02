@@ -341,6 +341,10 @@ people:
       role: "Staging"
       name: "Constance Collier"
       person_id: "19539"
+    - department: "direction"
+      role: "Director"
+      name: "Constance Collier"
+      person_id: "19539"
   producers:
     - role: "producer"
       name: "Lee Shubert"
@@ -506,6 +510,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Constance Collier |
 | Staging | Constance Collier |
 | director (staging) | Constance Collier |
 
@@ -566,3 +571,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Peter Ibbetson (play)](https://en.wikipedia.org/wiki/Peter_Ibbetson_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/peter-ibbetson-11350): opening-night credits, orchestra and understudies.

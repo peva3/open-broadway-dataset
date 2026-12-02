@@ -438,6 +438,138 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Arthur Kipps"
+      performer: "Grover Dale"
+      person_id: "42124"
+      covers: null
+      start: null
+      end: null
+    - character: "Arthur Kipps"
+      performer: "Kenneth Nelson"
+      person_id: "63410"
+      covers: null
+      start: null
+      end: null
+    - character: "Arthur Kipps"
+      performer: "Norman Allen"
+      person_id: "85353"
+      covers: null
+      start: null
+      end: null
+    - character: "Carshot"
+      performer: "Fred Cline"
+      person_id: "36351"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Botting, Girl Student"
+      performer: "Faith Compo"
+      person_id: "33376"
+      covers: null
+      start: null
+      end: null
+    - character: "Pearce"
+      performer: "Patrick Cummings"
+      person_id: "87165"
+      covers: null
+      start: null
+      end: null
+    - character: "Flo"
+      performer: "Kathy Doherty"
+      person_id: "pbp-kathydoherty"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Walshingham"
+      performer: "Rex Downey"
+      person_id: "pbp-rexdowney"
+      covers: null
+      start: null
+      end: null
+    - character: "Laura"
+      performer: "Marion Fels"
+      person_id: "74046"
+      covers: null
+      start: null
+      end: null
+    - character: "Victoria"
+      performer: "Margot Head"
+      person_id: "72879"
+      covers: null
+      start: null
+      end: null
+    - character: "Ann Pornick"
+      performer: "Rosanna Huffman"
+      person_id: "96020"
+      covers: null
+      start: null
+      end: null
+    - character: "Chitterlow"
+      performer: "John D Irving"
+      person_id: "57210"
+      covers: null
+      start: null
+      end: null
+    - character: "Sid Pornick"
+      performer: "Richard Lyle"
+      person_id: "92934"
+      covers: null
+      start: null
+      end: null
+    - character: "Emma"
+      performer: "Consuelo Moran"
+      person_id: "pbp-consuelomoran"
+      covers: null
+      start: null
+      end: null
+    - character: "Boy Student"
+      performer: "Eric Paynter"
+      person_id: "pbp-ericpaynter"
+      covers: null
+      start: null
+      end: null
+    - character: "Kate"
+      performer: "Susan Platt"
+      person_id: "pbp-susanplatt"
+      covers: null
+      start: null
+      end: null
+    - character: "Buggins"
+      performer: "Bob Scherkenbach"
+      person_id: "12142"
+      covers: null
+      start: null
+      end: null
+    - character: "Ann Pornick"
+      performer: "Jeanne Shea"
+      person_id: "54030"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Shalford"
+      performer: "Stanley Simmonds"
+      person_id: "100955"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Walsingham"
+      performer: "Pamela Simpson"
+      person_id: "86684"
+      covers: null
+      start: null
+      end: null
+    - character: "Pearce"
+      performer: "George Tregre"
+      person_id: "39500"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Botting"
+      performer: "Henrietta Valor"
+      person_id: "45964"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -481,6 +613,26 @@ people:
       role: "Vocal Arrangements"
       name: "Buster Davis"
       person_id: "13598"
+    - department: "music"
+      role: "Composer"
+      name: "David Heneker"
+      person_id: "21836"
+    - department: "music"
+      role: "Lyricist"
+      name: "David Heneker"
+      person_id: "21836"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Buster Davis"
+      person_id: "13598"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Jim Tyler"
+      person_id: "55579"
+    - department: "music"
+      role: "Dance arrangements and orchestrations by"
+      name: "Robert Prince"
+      person_id: "94682"
     - department: "writing"
       role: "bookwriter"
       name: "Beverley Cross"
@@ -489,6 +641,10 @@ people:
       role: "source material (based on novel)"
       name: "HG Wells"
       person_id: "42797"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Beverley Cross"
+      person_id: "10913"
     - department: "direction"
       role: "director"
       name: "Gene Saks"
@@ -509,6 +665,10 @@ people:
       role: "Choreographer"
       name: "Onna White"
       person_id: "86080"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Tom Panko"
+      person_id: "105550"
     - department: "design"
       role: "lighting designer"
       name: "Jules Fisher"
@@ -523,6 +683,10 @@ people:
       person_id: "68960"
     - department: "design"
       role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Jules Fisher"
       person_id: "60857"
   producers:
@@ -602,6 +766,12 @@ people:
     - role: "Press Representative"
       name: "Richard Spittel"
       person_id: "pbp-richardspittel"
+    - role: "Production Stage Manager"
+      name: "Terence Little"
+      person_id: "103420"
+    - role: "General Press Representative"
+      name: "Bill Doll & Company, Inc."
+      person_id: "ibdbp-billdollcompanyinc"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1088,19 +1258,41 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Ann Pornick | Jeanne Shea | Understudy/Swing |
+| Ann Pornick | Rosanna Huffman | Understudy/Swing |
 | Ann Pornick; Flo | Reby Howells | Understudy/Swing |
+| Arthur Kipps | Grover Dale | Understudy/Swing |
+| Arthur Kipps | Kenneth Nelson | Understudy/Swing |
+| Arthur Kipps | Norman Allen | Understudy/Swing |
 | Boy Student | Robert Gorman | Understudy/Swing |
+| Boy Student | Eric Paynter | Understudy/Swing |
+| Buggins | Bob Scherkenbach | Understudy/Swing |
 | Buggins | Robert Karl | Understudy/Swing |
+| Carshot | Fred Cline | Understudy/Swing |
 | Carshot; Young Walshingham | John Knapp | Understudy/Swing |
+| Chitterlow | John D Irving | Understudy/Swing |
 | Chitterlow; Mr. Shalford | William Larsen | Understudy/Swing |
+| Emma | Consuelo Moran | Understudy/Swing |
 | Emma; Kate | Diane Blair | Understudy/Swing |
+| Flo | Kathy Doherty | Understudy/Swing |
 | Girl Student | Carol Richards | Understudy/Swing |
 | Helen Walsingham | Eleonore Treiber | Understudy/Swing |
+| Kate | Susan Platt | Understudy/Swing |
+| Laura | Marion Fels | Understudy/Swing |
 | Laura; Victoria | Sally Ransone | Understudy/Swing |
+| Mr. Shalford | Stanley Simmonds | Understudy/Swing |
 | Mrs. Botting | Constance Moffit | Understudy/Swing |
+| Mrs. Botting | Henrietta Valor | Understudy/Swing |
+| Mrs. Botting, Girl Student | Faith Compo | Understudy/Swing |
 | Mrs. Walsingham | Trescott Ripley | Understudy/Swing |
+| Mrs. Walsingham | Pamela Simpson | Understudy/Swing |
 | Pearce | Sterling Clark | Understudy/Swing |
+| Pearce | George Tregre | Understudy/Swing |
+| Pearce | Patrick Cummings | Understudy/Swing |
+| Sid Pornick | Richard Lyle | Understudy/Swing |
 | Sid Pornick | Ron Schwinn | Understudy/Swing |
+| Victoria | Margot Head | Understudy/Swing |
+| Young Walshingham | Rex Downey | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1162,11 +1354,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | David Heneker |
 | Composer of Opening Ballet Music | Robert Prince |
 | Dance Arrangements and Orchestrations | Robert Prince |
+| Dance arrangements and orchestrations by | Robert Prince |
+| Lyricist | David Heneker |
 | Music Orchestrator | Jim Tyler |
 | Musical Director | Carmen Coppola, Stanley Lebowsky |
+| Orchestrator | Jim Tyler |
 | Vocal Arrangements | Buster Davis |
+| Vocal arrangements by | Buster Davis |
 | composer | David Heneker |
 | musical director | Stanley Lebowsky |
 | orchestrator | Jim Tyler |
@@ -1176,6 +1373,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Tom Panko |
 | Choreographer | Onna White |
 | Director | Gene Saks |
 | assistant choreographer | Tom Panko |
@@ -1188,6 +1386,7 @@ No guest appearances recorded.
 | --- | --- |
 | Costume Designer | Loudon Sainthill |
 | Lighting Design | Jules Fisher |
+| Lighting Designer | Jules Fisher |
 | Scenic Designer | Loudon Sainthill |
 | lighting designer | Jules Fisher |
 
@@ -1208,9 +1407,9 @@ No guest appearances recorded.
 | Casting | Terry Fay |
 | Company Manager | Ben Rosenberg |
 | General Manager | Victor Samrock |
-| General Press Representative | Bill Doll &amp; Company, Inc. |
+| General Press Representative | Bill Doll & Company, Inc., Bill Doll &amp; Company, Inc. |
 | Press Representative | Bob Ullman, Midori Tsuji, Richard Spittel, Robert Ganshaw |
-| Production Stage Manager | Terence J. Little |
+| Production Stage Manager | Terence J. Little, Terence Little |
 | Stage Manager | Ernest Austin |
 | assistant stage manager | William Larsen |
 | casting | Terry Fay |
@@ -1287,5 +1486,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Half a Sixpence](https://en.wikipedia.org/wiki/Half_a_Sixpence) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/half-a-sixpence-3236): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -140,6 +140,14 @@ people:
       role: "Source Material"
       name: "Henri Murger"
       person_id: "45915"
+    - department: "writing"
+      role: "Libretto by"
+      name: "Giuseppe Giacosa"
+      person_id: "40694"
+    - department: "writing"
+      role: "Libretto by"
+      name: "Luigi Illica"
+      person_id: "70113"
     - department: "direction"
       role: "director (staging)"
       name: "José Ruben"
@@ -148,12 +156,20 @@ people:
       role: "Staging"
       name: "José Ruben"
       person_id: "60423"
+    - department: "direction"
+      role: "Director"
+      name: "José Ruben"
+      person_id: "60423"
     - department: "design"
       role: "scenic designer"
       name: "HA Condell"
       person_id: "42755"
     - department: "design"
       role: "Scenic Design"
+      name: "HA Condell"
+      person_id: "42755"
+    - department: "design"
+      role: "Scenic Designer"
       name: "HA Condell"
       person_id: "42755"
   producers:
@@ -289,6 +305,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | José Ruben |
 | Staging | José Ruben |
 | director (staging) | José Ruben |
 
@@ -297,6 +314,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | HA Condell |
+| Scenic Designer | HA Condell |
 | scenic designer | HA Condell |
 
 ## Producing and Management
@@ -354,3 +372,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/la-boheme-center-theatre-vault-0000013218): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/la-boheme-12708): opening-night credits, orchestra and understudies.

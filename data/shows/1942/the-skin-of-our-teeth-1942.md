@@ -367,6 +367,14 @@ people:
       role: "Costume Design"
       name: "Mary Percy Schenck"
       person_id: "76173"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Mary Percy Schenck"
+      person_id: "76173"
   producers:
     - role: "producer"
       name: "Michael Myerberg"
@@ -402,6 +410,9 @@ people:
     - role: "Press Representative"
       name: "John L Toohey"
       person_id: "57932"
+    - role: "Stage Manager"
+      name: "BD Kranz"
+      person_id: "7987"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -611,7 +622,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Mary Percy Schenck |
+| Costume Designer | Mary Percy Schenck |
 | Scenic Design | Albert R Johnson |
+| Scenic Designer | Albert R Johnson |
 | costume designer | Mary Percy Schenck |
 | scenic designer | Albert R Johnson |
 
@@ -629,7 +642,7 @@ No music credits recorded.
 | Assistant Stage Manager | Stanley Prager |
 | General Manager | Ben F Stein |
 | Press Representative | John L Toohey, Richard Maney |
-| Stage Manager | Ben Kranz |
+| Stage Manager | BD Kranz, Ben Kranz |
 | assistant stage manager | Stanley Prager |
 | general manager | Ben F Stein |
 | press representative | John L Toohey |
@@ -690,4 +703,5 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Skin of Our Teeth](https://en.wikipedia.org/wiki/The_Skin_of_Our_Teeth) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-skin-of-our-teeth-plymouth-theatre-vault-0000009656): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-skin-of-our-teeth-1240): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -242,12 +242,20 @@ people:
       role: "Writer"
       name: "William Edwin Barry"
       person_id: "110562"
+    - department: "writing"
+      role: "Writer"
+      name: "William E Barry"
+      person_id: "110536"
     - department: "direction"
       role: "director (staging)"
       name: "Lawrence Marston"
       person_id: "65348"
     - department: "direction"
       role: "Staging"
+      name: "Lawrence Marston"
+      person_id: "65348"
+    - department: "direction"
+      role: "Director"
       name: "Lawrence Marston"
       person_id: "65348"
   producers:
@@ -260,6 +268,9 @@ people:
     - role: "Producer"
       name: "JJ Shubert"
       person_id: "49938"
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
   crew: []
   orchestra: []
   replacements: []
@@ -397,6 +408,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Lawrence Marston |
 | Staging | Lawrence Marston |
 | director (staging) | Lawrence Marston |
 
@@ -408,7 +420,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | JJ Shubert, Lee Shubert |
+| Producer | JJ Shubert, Lee Shubert, Messrs. Shubert (Lee and J. J.) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -456,3 +468,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/happy-landing-11514): opening-night credits, orchestra and understudies.

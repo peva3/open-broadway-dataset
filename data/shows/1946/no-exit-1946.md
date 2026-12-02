@@ -101,6 +101,14 @@ people:
       role: "Lighting Design"
       name: "Frederick Kiesler"
       person_id: "36957"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Frederick Kiesler"
+      person_id: "36957"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Frederick Kiesler"
+      person_id: "36957"
   producers:
     - role: "producer"
       name: "Oliver Smith"
@@ -258,7 +266,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Frederick Kiesler |
+| Lighting Designer | Frederick Kiesler |
 | Scenic Design | Frederick Kiesler |
+| Scenic Designer | Frederick Kiesler |
 | lighting designer | Frederick Kiesler |
 
 ## Producing and Management
@@ -321,4 +331,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [No Exit](https://en.wikipedia.org/wiki/No_Exit) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/no-exit-1486): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

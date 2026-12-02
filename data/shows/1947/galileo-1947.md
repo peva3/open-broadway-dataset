@@ -301,6 +301,14 @@ people:
       role: "composer"
       name: "Hanns Eisler"
       person_id: "43086"
+    - department: "music"
+      role: "Composer"
+      name: "Hanns Eisler"
+      person_id: "43086"
+    - department: "music"
+      role: "Lyricist"
+      name: "Albert Brush"
+      person_id: "2029"
     - department: "writing"
       role: "playwright"
       name: "Bertolt Brecht"
@@ -337,6 +345,14 @@ people:
       role: "Costume Design"
       name: "Robert Davison"
       person_id: "93965"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Davison"
+      person_id: "93965"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Robert Davison"
+      person_id: "93965"
   producers:
     - role: "producer"
       name: "T Edward Hambleton"
@@ -350,6 +366,9 @@ people:
     - role: "Producer"
       name: "T Edward Hambleton"
       person_id: "102772"
+    - role: "Producer"
+      name: "ANTA"
+      person_id: "ibdbp-anta"
   crew: []
   orchestra: []
   replacements: []
@@ -492,6 +511,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Hanns Eisler |
+| Lyricist | Albert Brush |
 | composer | Hanns Eisler |
 | lyricist | Albert Brush |
 
@@ -509,14 +530,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Robert Davison |
+| Costume Designer | Robert Davison |
 | Scenic Design | Robert Davison |
+| Scenic Designer | Robert Davison |
 | scenic designer | Robert Davison |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | T Edward Hambleton, The American National Theatre and Academy, The Experimental Theatre, Inc. |
+| Producer | ANTA, T Edward Hambleton, The American National Theatre and Academy, The Experimental Theatre, Inc. |
 | producer | T Edward Hambleton |
 
 ## Stage Crew
@@ -568,3 +591,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/galileo-1806): opening-night credits, orchestra and understudies.

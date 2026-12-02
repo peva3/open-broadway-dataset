@@ -284,6 +284,18 @@ people:
       role: "Lighting Design"
       name: "John Gleason"
       person_id: "57561"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Carrie Fishbein Robbins"
+      person_id: "15104"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Gleason"
+      person_id: "57561"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -291,6 +303,9 @@ people:
     - role: "Producer"
       name: "Lincoln Center Theater"
       person_id: "pbp-lincolncentertheater"
+    - role: "Producer"
+      name: "Repertory Theatre of Lincoln Center (under the direction of Jules Irving)"
+      person_id: "ibdbp-repertorytheatreoflincolncenterunderthedirectionofjulesirvin"
   crew:
     - role: "production stage manager"
       name: "Christopher Kelly"
@@ -310,6 +325,9 @@ people:
     - role: "Press Representative"
       name: "Sedgwick Clark"
       person_id: "pbp-sedgwickclark"
+    - role: "Production Stage Manager"
+      name: "Christopher Kelly"
+      person_id: "18101"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -462,8 +480,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Carrie F Robbins |
+| Costume Designer | Carrie Fishbein Robbins |
 | Lighting Design | John Gleason |
+| Lighting Designer | John Gleason |
 | Scenic Design | Douglas W Schmidt |
+| Scenic Designer | Douglas W Schmidt |
 | costume designer | Carrie Fishbein Robbins |
 | lighting designer | John Gleason |
 | scenic designer | Douglas W Schmidt |
@@ -472,7 +493,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Lincoln Center Theater |
+| Producer | Lincoln Center Theater, Repertory Theatre of Lincoln Center (under the direction of Jules Irving) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -480,7 +501,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Press Representative | Jan Henry James, Sedgwick Clark, Susan Bloch |
-| Production Stage Manager | Thomas A Kelly |
+| Production Stage Manager | Christopher Kelly, Thomas A Kelly |
 | Stage Manager | Barnett Epstein |
 | production stage manager | Christopher Kelly |
 
@@ -525,3 +546,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Time of Your Life](https://en.wikipedia.org/wiki/The_Time_of_Your_Life) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-time-of-your-life-3302): opening-night credits, orchestra and understudies.

@@ -155,6 +155,10 @@ people:
       role: "Director"
       name: "George Roy Hill"
       person_id: "39335"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Nora Ahern"
+      person_id: "85170"
     - department: "design"
       role: "lighting designer"
       name: "Jo Mielziner"
@@ -187,6 +191,18 @@ people:
       role: "Assistant Scenic Design"
       name: "Richard Casler"
       person_id: "92584"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer"
       name: "Cheryl Crawford"
@@ -197,6 +213,9 @@ people:
     - role: "Producer"
       name: "Cheryl Crawford"
       person_id: "17495"
+    - role: "Assistant to the Producer"
+      name: "Richard R Chandler"
+      person_id: "93067"
   crew:
     - role: "stage manager"
       name: "Arthur Marlowe"
@@ -240,6 +259,9 @@ people:
     - role: "Press Representative"
       name: "Ted Goldsmith"
       person_id: "103209"
+    - role: "Press Representative"
+      name: "Lila Glaser"
+      person_id: "67196"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -402,6 +424,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Nora Ahern |
 | Director | George Roy Hill |
 | assistant to the director | Nora Ahern |
 | director | George Roy Hill |
@@ -413,8 +436,11 @@ No music credits recorded.
 | Assistant Scenic Design | Richard Casler |
 | Associate Designer to Mr. Mielziner | John Harvey |
 | Costume Design | Patricia Zipprodt |
+| Costume Designer | Patricia Zipprodt |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | assistant scenic designer | Richard Casler |
 | costume designer | Patricia Zipprodt |
 | lighting designer | Jo Mielziner |
@@ -423,6 +449,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Richard R Chandler |
 | Producer | Cheryl Crawford |
 | assistant to the producer | Richard R Chandler |
 | producer | Cheryl Crawford |
@@ -434,7 +461,7 @@ No music credits recorded.
 | Company Manager | Arthur Waxman |
 | General Manager | Joseph Harris |
 | General Press Representative | Harvey B Sabinson |
-| Press Representative | David Powers, Lila Glaser King, Ted Goldsmith |
+| Press Representative | David Powers, Lila Glaser, Lila Glaser King, Ted Goldsmith |
 | Production Stage Manager | William Chambers |
 | Stage Manager | Arthur Marlowe |
 | company manager | Arthur Waxman |
@@ -492,4 +519,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Period of Adjustment](https://en.wikipedia.org/wiki/Period_of_Adjustment) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/period-of-adjustment-2269): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

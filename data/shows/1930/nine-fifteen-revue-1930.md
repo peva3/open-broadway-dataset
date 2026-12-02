@@ -188,6 +188,10 @@ people:
       role: "Choreographer"
       name: "Leon Leonidoff"
       person_id: "66236"
+    - department: "direction"
+      role: "Director"
+      name: "Alexander Leftwich"
+      person_id: "2653"
   producers:
     - role: "producer"
       name: "Ruth Selwyn"
@@ -324,6 +328,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Busby Berkeley, Leon Leonidoff |
+| Director | Alexander Leftwich |
 | Staging | Alexander Leftwich |
 | choreographer | Leon Leonidoff |
 | director (staging) | Alexander Leftwich |
@@ -384,3 +389,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/nine-fifteen-revue-11049): opening-night credits, orchestra and understudies.

@@ -618,6 +618,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Sara Longstreet"
+      performer: "Carole Coleman"
+      person_id: "14860"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Pontdue"
+      performer: "Nathaniel Frey"
+      person_id: "83963"
+      covers: null
+      start: null
+      end: null
+    - character: "Uncle Willie"
+      performer: "Fred Hearn"
+      person_id: "36440"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -653,8 +671,28 @@ people:
       role: "Vocal Arrangements"
       name: "Bob Martin"
       person_id: "12082"
+    - department: "music"
+      role: "Composer"
+      name: "Jule Styne"
+      person_id: "60836"
+    - department: "music"
+      role: "Lyricist"
+      name: "Sammy Cahn"
+      person_id: "98270"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Phil Lang"
+      person_id: "89592"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Bob Martin"
+      person_id: "12082"
     - department: "writing"
       role: "bookwriter"
+      name: "Stephen Longstreet"
+      person_id: "101327"
+    - department: "writing"
+      role: "Book Writer"
       name: "Stephen Longstreet"
       person_id: "101327"
     - department: "direction"
@@ -681,6 +719,14 @@ people:
       role: "Choreographer"
       name: "Jerome Robbins"
       person_id: "54836"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Gluck Sandor"
+      person_id: "41175"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Robert Griffith"
+      person_id: "94178"
     - department: "design"
       role: "costume designer"
       name: "Miles White"
@@ -695,6 +741,18 @@ people:
       person_id: "79944"
     - department: "design"
       role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Miles White"
+      person_id: "79944"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Peggy Clark"
       person_id: "88510"
   producers:
@@ -747,6 +805,9 @@ people:
     - role: "Company Manager"
       name: "Jesse Long"
       person_id: "55119"
+    - role: "General Press Representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1005,9 +1066,12 @@ Roles are alphabetical; the source does not preserve billing order.
 | Fran | Gloria Casper | Understudy/Swing |
 | Henry Longstreet | Evans Davis | Understudy/Swing |
 | Hubert Ogglethorpe | Ben Murphy | Understudy/Swing |
+| Mr. Pontdue | Nathaniel Frey | Understudy/Swing |
 | Nancy | Audrey Peters | Understudy/Swing |
 | Playmate of the Boy at the Picnic | Eleonore Treiber | Understudy/Swing |
+| Sara Longstreet | Carole Coleman | Understudy/Swing |
 | Stevie Longstreet | Donald Harris | Understudy/Swing |
+| Uncle Willie | Fred Hearn | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1033,9 +1097,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Jule Styne |
+| Lyricist | Sammy Cahn |
 | Musical Director | Milton Rosenstock |
 | Orchestrations | Philip J Lang |
+| Orchestrator | Phil Lang |
 | Vocal Arrangements | Bob Martin |
+| Vocal arrangements by | Bob Martin |
 | dance music arranger | Genevieve Pitot |
 | lyricist | Jule Styne |
 | musical director | Milton Rosenstock |
@@ -1046,6 +1114,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Robert Griffith |
+| Assistant. to the Choreographer | Gluck Sandor |
 | Choreographer | Jerome Robbins |
 | Director | George Abbott |
 | assistant to the choreographer | Gluck Sandor |
@@ -1058,8 +1128,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Miles White |
+| Costume Designer | Miles White |
 | Lighting Design | Peggy Clark |
+| Lighting Designer | Peggy Clark |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | costume designer | Miles White |
 
 ## Producing and Management
@@ -1077,6 +1150,7 @@ No guest appearances recorded.
 | Casting | Howard Hoyt |
 | Company Manager | Jesse Long |
 | General Manager | Jack Small |
+| General Press Representative | Karl Bernstein |
 | Production Manager | Archie Thomson |
 | Stage Manager | George Hunter |
 | assistant stage manager | Howard Lenters |
@@ -1145,5 +1219,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [High Button Shoes](https://en.wikipedia.org/wiki/High_Button_Shoes) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/high-button-shoes-1576): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

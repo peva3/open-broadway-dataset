@@ -228,6 +228,22 @@ people:
       role: "Musical Director"
       name: "Alexander Saron"
       person_id: "2693"
+    - department: "music"
+      role: "Composer"
+      name: "Alex North"
+      person_id: "2530"
+    - department: "music"
+      role: "Composer"
+      name: "Al Moss"
+      person_id: "pbp-almoss"
+    - department: "music"
+      role: "Lyricist"
+      name: "Alfred Hayes"
+      person_id: "2962"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Sam Locke"
+      person_id: "98148"
     - department: "direction"
       role: "Director"
       name: "Nat Lichtman"
@@ -238,6 +254,10 @@ people:
       person_id: "31855"
     - department: "design"
       role: "Scenic Design"
+      name: "Carl Kent"
+      person_id: "14318"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Carl Kent"
       person_id: "14318"
   producers:
@@ -375,6 +395,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Al Moss, Alex North |
+| Lyricist | Alfred Hayes |
 | Musical Director | Alexander Saron |
 | composer (additional music) | Richard Lewine |
 | composer/lyricist (additional) | Richard Levine |
@@ -391,6 +413,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Carl Kent |
+| Scenic Designer | Carl Kent |
 
 ## Producing and Management
 
@@ -449,3 +472,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/tis-of-thee-1026): opening-night credits, orchestra and understudies.

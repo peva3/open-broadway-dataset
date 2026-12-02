@@ -607,10 +607,50 @@ people:
       role: "Vocal Arrangements"
       name: "Charles Henderson"
       person_id: "16465"
+    - department: "music"
+      role: "Composer"
+      name: "Arthur Schwartz"
+      person_id: "7290"
+    - department: "music"
+      role: "Lyricist"
+      name: "Howard Dietz"
+      person_id: "47391"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Russell Bennett"
+      person_id: "96925"
+    - department: "music"
+      role: "Orchestrator"
+      name: "David Raksin"
+      person_id: "22177"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Phil Walsh"
+      person_id: "ibdbp-philwalsh"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Russell Wooding"
+      person_id: "97012"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Charles Henderson"
+      person_id: "16465"
     - department: "writing"
       role: "sketches"
       name: "Dion Titheradge"
       person_id: "23628"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Howard Dietz"
+      person_id: "47391"
     - department: "direction"
       role: "choreographer"
       name: "Gene Snyder"
@@ -635,8 +675,16 @@ people:
       role: "Choreographer"
       name: "Gene Snyder"
       person_id: "38039"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Harry Losee"
+      person_id: "44189"
     - department: "design"
       role: "Scenic Design"
+      name: "Vincente Minnelli"
+      person_id: "107491"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Vincente Minnelli"
       person_id: "107491"
   producers:
@@ -649,6 +697,9 @@ people:
     - role: "Producer"
       name: "JJ Shubert"
       person_id: "49938"
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
   crew: []
   orchestra: []
   replacements: []
@@ -836,10 +887,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Arthur Schwartz |
 | Conductor | Charles Drury |
 | General Musical Director | Al Goodman |
+| Lyricist | Howard Dietz |
 | Orchestration | David Raksin, Don Walker, Hans Spialek, Phillip Walsh, Robert Russell Bennett, Russell Wooding |
+| Orchestrator | David Raksin, Don Walker, Hans Spialek, Phil Walsh, Russell Bennett, Russell Wooding |
 | Vocal Arrangements | Charles Henderson |
+| Vocal arrangements by | Charles Henderson |
 | conductor | Charles Drury |
 | musical director | "i" Al Goodman |
 | orchestrator | Russell Wooding |
@@ -848,7 +903,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Choreographer | Gene Snyder |
+| Choreographer | Gene Snyder, Harry Losee |
 | Choreography | Harry Losee |
 | Dialogue Staging | Thomas Mitchell |
 | Staging | Vincente Minnelli |
@@ -860,12 +915,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Vincente Minnelli |
+| Scenic Designer | Vincente Minnelli |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | JJ Shubert, Lee Shubert |
+| Producer | JJ Shubert, Lee Shubert, Messrs. Shubert (Lee and J. J.) |
 | producer | Messrs Shubert |
 
 ## Stage Crew
@@ -918,3 +974,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [At Home Abroad](https://en.wikipedia.org/wiki/At_Home_Abroad) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/at-home-abroad-11985): opening-night credits, orchestra and understudies.

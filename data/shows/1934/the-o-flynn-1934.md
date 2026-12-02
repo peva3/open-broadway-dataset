@@ -764,6 +764,26 @@ people:
       role: "Musical Director"
       name: "Giuseppe Bamboschek"
       person_id: "40691"
+    - department: "music"
+      role: "Composer"
+      name: "Franklin Hauser"
+      person_id: "36173"
+    - department: "music"
+      role: "Lyricist"
+      name: "Brian Hooker"
+      person_id: "12874"
+    - department: "music"
+      role: "Lyricist"
+      name: "Russell Janney"
+      person_id: "96966"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Brian Hooker"
+      person_id: "12874"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Russell Janney"
+      person_id: "96966"
     - department: "direction"
       role: "choreographer"
       name: "Louis Chalif"
@@ -792,6 +812,10 @@ people:
       role: "Choreographer"
       name: "Louis Chalif"
       person_id: "69018"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Milton"
+      person_id: "94552"
     - department: "design"
       role: "scenic designer"
       name: "James Reynolds"
@@ -802,6 +826,14 @@ people:
       person_id: "52087"
     - department: "design"
       role: "Costume Design"
+      name: "James Reynolds"
+      person_id: "52087"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Reynolds"
+      person_id: "52087"
+    - department: "design"
+      role: "Costume Designer"
       name: "James Reynolds"
       person_id: "52087"
   producers:
@@ -1018,6 +1050,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Franklin Hauser |
+| Lyricist | Brian Hooker, Russell Janney |
 | Musical Director | Giuseppe Bamboschek |
 | composer | Franklin Hauser |
 | lyricist | Russell Janney |
@@ -1028,7 +1062,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Louis Chalif |
-| Director | Max Figman, Olga Treskoff |
+| Director | Max Figman, Olga Treskoff, Robert Milton |
 | Staging | Robert Milton |
 | choreographer | Louis Chalif |
 | director | Olga Treskoff |
@@ -1039,7 +1073,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | James Reynolds |
+| Costume Designer | James Reynolds |
 | Scenic Design | James Reynolds |
+| Scenic Designer | James Reynolds |
 | scenic designer | James Reynolds |
 
 ## Producing and Management
@@ -1099,3 +1135,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-oflynn-11194): opening-night credits, orchestra and understudies.

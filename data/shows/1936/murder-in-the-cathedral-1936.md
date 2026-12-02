@@ -289,10 +289,21 @@ people:
       start: null
       end: null
       note: null
+    - character: "Singing Chorus"
+      performer: "Gilbert and Sullivan Opera Company"
+      person_id: "ibdbp-gilbertandsullivanoperacompany"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "A Lehman Engel"
+      person_id: "266"
     - department: "writing"
       role: "playwright"
       name: "TS Eliot"
@@ -313,12 +324,24 @@ people:
       role: "Staging"
       name: "Edward T Goodman"
       person_id: "28327"
+    - department: "direction"
+      role: "Director"
+      name: "Edward T Goodman"
+      person_id: "28327"
+    - department: "direction"
+      role: "Director"
+      name: "Halstead Welles"
+      person_id: "42999"
     - department: "design"
       role: "scenic designer"
       name: "Tom Adrian Cracraft"
       person_id: "105272"
     - department: "design"
       role: "Scenic Design"
+      name: "Tom Adrian Cracraft"
+      person_id: "105272"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Tom Adrian Cracraft"
       person_id: "105272"
   producers:
@@ -451,6 +474,7 @@ No pre-Broadway engagement recorded.
 | Singing Chorus | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Singing Chorus | Negro Youth Theatre |
 | Singing Chorus | Peter Skrefstad |
+| Singing Chorus | Gilbert and Sullivan Opera Company |
 | Singing Chorus | The Gilbert and Sullivan Opera Company |
 | Sixth woman of Canterbury | Mabel Paige |
 | Tenth woman of Canterbury | Charlotte Gloer |
@@ -476,12 +500,15 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | A Lehman Engel |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Edward T Goodman, Halstead Welles |
 | Staging | Edward T Goodman, Halstead Welles |
 | director (staging) | Halstead Welles |
 
@@ -490,6 +517,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Tom Adrian Cracraft |
+| Scenic Designer | Tom Adrian Cracraft |
 | scenic designer | Tom Adrian Cracraft |
 
 ## Producing and Management
@@ -560,3 +588,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Murder in the Cathedral](https://en.wikipedia.org/wiki/Murder_in_the_Cathedral) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/murder-in-the-cathedral-12076): opening-night credits, orchestra and understudies.

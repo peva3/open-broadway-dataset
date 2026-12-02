@@ -145,8 +145,24 @@ people:
       role: "Music Orchestrations"
       name: "George Lessner"
       person_id: "39033"
+    - department: "music"
+      role: "Composer"
+      name: "Robert Stolz"
+      person_id: "94853"
+    - department: "music"
+      role: "Lyricist"
+      name: "Rowland Leigh"
+      person_id: "96455"
+    - department: "music"
+      role: "Orchestrator"
+      name: "George Lessner"
+      person_id: "39033"
     - department: "writing"
       role: "bookwriter"
+      name: "Rowland Leigh"
+      person_id: "96455"
+    - department: "writing"
+      role: "Book Writer"
       name: "Rowland Leigh"
       person_id: "96455"
     - department: "direction"
@@ -173,6 +189,14 @@ people:
       role: "Costume Design"
       name: "Ernest Schrapps"
       person_id: "31577"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ernest Schrapps"
+      person_id: "31577"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -180,6 +204,9 @@ people:
     - role: "Producer"
       name: "Messrs Shubert"
       person_id: "78339"
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
   crew: []
   orchestra: []
   replacements: []
@@ -298,8 +325,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Robert Stolz |
+| Lyricist | Rowland Leigh |
 | Music Orchestrations | George Lessner |
 | Musical Director | Joseph Littau |
+| Orchestrator | George Lessner |
 | composer | Robert Stolz |
 | musical director | Joseph Littau |
 | orchestrator | George Lessner |
@@ -316,7 +346,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ernest Schrapps |
+| Costume Designer | Ernest Schrapps |
 | Scenic Design | Watson Barratt |
+| Scenic Designer | Watson Barratt |
 | costume designer | Ernest Schrapps |
 | scenic designer | Watson Barratt |
 
@@ -324,7 +356,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Messrs Shubert |
+| Producer | Messrs Shubert, Messrs. Shubert (Lee and J. J.) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -377,3 +409,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/night-of-love-1055): opening-night credits, orchestra and understudies.

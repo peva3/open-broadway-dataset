@@ -296,10 +296,86 @@ people:
       role: "Music Orchestration"
       name: "David Raksin"
       person_id: "22177"
+    - department: "music"
+      role: "Composer"
+      name: "Jay Gorney"
+      person_id: "53280"
+    - department: "music"
+      role: "Lyricist"
+      name: "Henry Myers"
+      person_id: "46296"
+    - department: "music"
+      role: "Lyricist"
+      name: "Edward Eliscu"
+      person_id: "27841"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Archey Bleyer"
+      person_id: "6448"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Charles F Miller"
+      person_id: "16274"
+    - department: "music"
+      role: "Orchestrator"
+      name: "George Bassman"
+      person_id: "38349"
+    - department: "music"
+      role: "Orchestrator"
+      name: "David Raksin"
+      person_id: "22177"
     - department: "writing"
       role: "bookwriter"
       name: "Arthur Ross"
       person_id: "7268"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Ben Barzman"
+      person_id: "pbp-benbarzman"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Sol Barzman"
+      person_id: "pbp-solbarzman"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Mortimer Offner"
+      person_id: "81919"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Edward Eliscu"
+      person_id: "27841"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Danny Dare"
+      person_id: "21156"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Henry Blankfort"
+      person_id: "pbp-henryblankfort"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Bert Lawrence"
+      person_id: "9882"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Sid Kuller"
+      person_id: "100031"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Ray Golden"
+      person_id: "91521"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Milt Gross"
+      person_id: "pbp-miltgross"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Mike Quin"
+      person_id: "pbp-mikequin"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Arthur Ross"
+      person_id: "89514"
     - department: "direction"
       role: "director (staging)"
       name: "Danny Dare"
@@ -310,6 +386,10 @@ people:
       person_id: "81919"
     - department: "direction"
       role: "Staging"
+      name: "Danny Dare"
+      person_id: "21156"
+    - department: "direction"
+      role: "Director"
       name: "Danny Dare"
       person_id: "21156"
     - department: "design"
@@ -326,6 +406,22 @@ people:
       person_id: "62023"
     - department: "design"
       role: "Lighting Design"
+      name: "Roy Holmes"
+      person_id: "pbp-royholmes"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Frederick Stover"
+      person_id: "37059"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Gerda Vanderneers"
+      person_id: "pbp-gerdavanderneers"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Kate Drain Lawson"
+      person_id: "62023"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Roy Holmes"
       person_id: "pbp-royholmes"
   producers:
@@ -481,15 +577,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Jay Gorney |
 | Conductor | Archey Bleyer |
+| Lyricist | Edward Eliscu, Henry Myers |
 | Music Orchestration | Archey Bleyer, Charles F Miller, David Raksin, George Bassman |
+| Orchestrator | Archey Bleyer, Charles F Miller, David Raksin, George Bassman |
 | orchestrator | David Raksin |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
-| Director | Mortimer Offner |
+| Director | Danny Dare, Mortimer Offner |
 | Staging | Danny Dare |
 | director (staging) | Danny Dare |
 
@@ -498,8 +597,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Gerda Vanderneers, Kate Drain Lawson |
+| Costume Designer | Gerda Vanderneers, Kate Drain Lawson |
 | Lighting Design | Roy Holmes |
+| Lighting Designer | Roy Holmes |
 | Scenic Design | Frederick Stover |
+| Scenic Designer | Frederick Stover |
 
 ## Producing and Management
 
@@ -566,3 +668,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Meet the People](https://en.wikipedia.org/wiki/Meet_the_People) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/meet-the-people-1045): opening-night credits, orchestra and understudies.

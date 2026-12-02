@@ -291,3 +291,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Phantom Lover](https://en.wikipedia.org/wiki/The_Phantom_Lover) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-phantom-lover-10667): opening-night credits, orchestra and understudies.

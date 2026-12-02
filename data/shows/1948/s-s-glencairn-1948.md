@@ -30,49 +30,77 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Unnamed role"
+    - character: "Big Frank Crew of the British Tramp Steamer Glencairn"
       performer: "Stanley Carlson"
       person_id: "100851"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
+    - character: "Smitty Crew of the British Tramp Steamer Glencairn"
       performer: "Robert Carroll"
       person_id: "93858"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
+    - character: "Paul Crew of the British Tramp Steamer Glencairn"
       performer: "Leonardo Cimino"
       person_id: "66476"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
+    - character: "Yank Crew of the British Tramp Steamer Glencairn"
+      performer: "Richard Coogan"
+      person_id: "92612"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Donkey Man"
+      performer: "George Coulouris"
+      person_id: "38546"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Driscoll Crew of the British Tramp Steamer Glencairn"
       performer: "George Mathews"
       person_id: "39098"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
+    - character: "Olson Crew of the British Tramp Steamer Glencairn"
       performer: "Ralph Roberts"
       person_id: "91164"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
+    - character: "Scotty Crew of the British Tramp Steamer Glencairn"
+      performer: "Winston Ross"
+      person_id: "112046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ivan Crew of the British Tramp Steamer Glencairn"
       performer: "Harold J Stone"
       person_id: "43327"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
+    - character: "Cocky Crew of the British Tramp Steamer Glencairn"
+      performer: "Kenneth Treseder"
+      person_id: "63462"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Davis Crew of the British Tramp Steamer Glencairn"
       performer: "Ray Walston"
       person_id: "91647"
       billing: null
@@ -87,7 +115,26 @@ people:
       role: "playwright"
       name: "Eugene O'Neill"
       person_id: "32404"
-  producers: []
+    - department: "writing"
+      role: "Writer"
+      name: "Eugene O'Neill"
+      person_id: "32404"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Herbert Brodkin"
+      person_id: "46539"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Herbert Brodkin"
+      person_id: "46539"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Emeline Roche"
+      person_id: "30546"
+  producers:
+    - role: "Producer"
+      name: "New York City Theatre Company"
+      person_id: "pbp-newyorkcitytheatrecompany"
   crew: []
   orchestra: []
   replacements: []
@@ -174,13 +221,17 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Unnamed role | Stanley Carlson |
-| Unnamed role | George Mathews |
-| Unnamed role | Harold J Stone |
-| Unnamed role | Leonardo Cimino |
-| Unnamed role | Ralph Roberts |
-| Unnamed role | Ray Walston |
-| Unnamed role | Robert Carroll |
+| Big Frank Crew of the British Tramp Steamer Glencairn | Stanley Carlson |
+| Cocky Crew of the British Tramp Steamer Glencairn | Kenneth Treseder |
+| Davis Crew of the British Tramp Steamer Glencairn | Ray Walston |
+| Driscoll Crew of the British Tramp Steamer Glencairn | George Mathews |
+| Ivan Crew of the British Tramp Steamer Glencairn | Harold J Stone |
+| Olson Crew of the British Tramp Steamer Glencairn | Ralph Roberts |
+| Paul Crew of the British Tramp Steamer Glencairn | Leonardo Cimino |
+| Scotty Crew of the British Tramp Steamer Glencairn | Winston Ross |
+| Smitty Crew of the British Tramp Steamer Glencairn | Robert Carroll |
+| The Donkey Man | George Coulouris |
+| Yank Crew of the British Tramp Steamer Glencairn | Richard Coogan |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -206,11 +257,17 @@ No direction and choreography credits recorded.
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Designer | Emeline Roche |
+| Lighting Designer | Herbert Brodkin |
+| Scenic Designer | Herbert Brodkin |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | New York City Theatre Company |
 
 ## Stage Crew
 
@@ -257,3 +314,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/s-s-glencairn-474741): opening-night credits, orchestra and understudies.

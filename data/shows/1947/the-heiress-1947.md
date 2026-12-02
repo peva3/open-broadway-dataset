@@ -93,6 +93,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mrs. Montgomery Alternate"
+      performer: "Jean Platt"
+      person_id: "53706"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -131,6 +138,14 @@ people:
       person_id: "91802"
     - department: "design"
       role: "Costume Design"
+      name: "Mary Percy Schenck"
+      person_id: "76173"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Costume Designer"
       name: "Mary Percy Schenck"
       person_id: "76173"
   producers:
@@ -398,6 +413,7 @@ No pre-Broadway engagement recorded.
 | Marian Almond | Augusta Roeland |
 | Morris Townsend | Peter Cookson |
 | Mrs. Montgomery | Betty Linley |
+| Mrs. Montgomery Alternate | Jean Platt |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -429,7 +445,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Mary Percy Schenck |
+| Costume Designer | Mary Percy Schenck |
 | Scenic Design | Raymond Sovey |
+| Scenic Designer | Raymond Sovey |
 | costume designer | Mary Percy Schenck |
 | scenic designer | Raymond Sovey |
 
@@ -516,5 +534,6 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Heiress (1947 play)](https://en.wikipedia.org/wiki/The_Heiress_%281947_play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-heiress-biltmore-theatre-vault-0000001566): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-heiress-1566): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

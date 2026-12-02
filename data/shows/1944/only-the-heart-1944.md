@@ -97,6 +97,14 @@ people:
       role: "Costume Design"
       name: "Frederick Fox"
       person_id: "36919"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Frederick Fox"
+      person_id: "36919"
   producers:
     - role: "producer"
       name: "American Actors Theatre"
@@ -104,6 +112,9 @@ people:
     - role: "Producer"
       name: "The American Actors Theatre"
       person_id: "pbp-theamericanactorstheatre"
+    - role: "Producer"
+      name: "American Actors Theatre"
+      person_id: "4289"
   crew: []
   orchestra: []
   replacements: []
@@ -226,14 +237,16 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Frederick Fox |
+| Costume Designer | Frederick Fox |
 | Scenic Design | Frederick Fox |
+| Scenic Designer | Frederick Fox |
 | costume designer | Frederick Fox |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | The American Actors Theatre |
+| Producer | American Actors Theatre, The American Actors Theatre |
 | producer | American Actors Theatre |
 
 ## Stage Crew
@@ -281,3 +294,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/only-the-heart-1407): opening-night credits, orchestra and understudies.

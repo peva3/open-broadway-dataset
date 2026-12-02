@@ -230,8 +230,68 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "Dorothy Fields"
+      person_id: "25071"
+    - department: "music"
+      role: "Composer"
+      name: "Jimmy McHugh"
+      person_id: "55682"
+    - department: "music"
+      role: "Composer"
+      name: "Jacques Fray"
+      person_id: "51022"
+    - department: "music"
+      role: "Composer"
+      name: "Mario Braggiotti"
+      person_id: "pbp-mariobraggiotti"
+    - department: "music"
+      role: "Composer"
+      name: "EY Harburg"
+      person_id: "26327"
+    - department: "music"
+      role: "Lyricist"
+      name: "Dorothy Fields"
+      person_id: "25071"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jimmy McHugh"
+      person_id: "55682"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jacques Fray"
+      person_id: "51022"
+    - department: "music"
+      role: "Lyricist"
+      name: "Mario Braggiotti"
+      person_id: "pbp-mariobraggiotti"
+    - department: "music"
+      role: "Lyricist"
+      name: "EY Harburg"
+      person_id: "26327"
     - department: "writing"
       role: "bookwriter"
+      name: "E North"
+      person_id: "26186"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Lew M Fields"
+      person_id: "66959"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Kenyon Nicholson"
+      person_id: "63539"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Ellis O. Jones"
+      person_id: "pbp-ellisojones"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Sig Herzig"
+      person_id: "ibdbp-sigherzig"
+    - department: "writing"
+      role: "Book Writer"
       name: "E North"
       person_id: "26186"
     - department: "direction"
@@ -250,6 +310,10 @@ people:
       role: "Director"
       name: "John E Lonergan"
       person_id: "57352"
+    - department: "direction"
+      role: "Director"
+      name: "Theodore J Hammerstein"
+      person_id: "104151"
   producers:
     - role: "producer"
       name: "Lew M Fields"
@@ -392,13 +456,16 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | Dorothy Fields, EY Harburg, Jacques Fray, Jimmy McHugh, Mario Braggiotti |
+| Lyricist | Dorothy Fields, EY Harburg, Jacques Fray, Jimmy McHugh, Mario Braggiotti |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
-| Director | Jack Haskell, John E Lonergan, Theodore Hammerstein |
+| Director | Jack Haskell, John E Lonergan, Theodore Hammerstein, Theodore J Hammerstein |
 | director | John E Lonergan |
 
 ## Design
@@ -462,3 +529,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-vanderbilt-revue-11255): opening-night credits, orchestra and understudies.

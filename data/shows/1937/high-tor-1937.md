@@ -177,6 +177,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "DeWitt"
+      performer: "Chas D. Brown"
+      person_id: "ibdbp-chasdbrown"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -201,6 +208,10 @@ people:
       role: "Assistant Stage Director"
       name: "William Casamo"
       person_id: "110371"
+    - department: "direction"
+      role: "Director"
+      name: "Guthrie McClintic"
+      person_id: "42299"
     - department: "design"
       role: "production designer"
       name: "Jo Mielziner"
@@ -235,6 +246,9 @@ people:
     - role: "Company Manager"
       name: "William G Tisdale"
       person_id: "110655"
+    - role: "Assistant Stage Manager"
+      name: "William Casamo"
+      person_id: "110371"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -350,6 +364,7 @@ No pre-Broadway engagement recorded.
 | Budge | Jackson Halliday |
 | Captain Asher | Byron McGrath |
 | DeWitt | Charles D Brown |
+| DeWitt | Chas D. Brown |
 | Dope | Leslie Gorall |
 | Elkus | Hume Cronyn |
 | First Sailor | William Casamo |
@@ -389,6 +404,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Director | William Casamo |
+| Director | Guthrie McClintic |
 | Staging | Guthrie McClintic |
 | director (staging) | Guthrie McClintic |
 
@@ -409,6 +425,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | William Casamo |
 | Company Manager | William G Tisdale |
 | General Manager | Stanley Gilkey |
 | Stage Manager | John Gordon Gage |
@@ -465,4 +482,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [High Tor (play)](https://en.wikipedia.org/wiki/High_Tor_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/high-tor-12182): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

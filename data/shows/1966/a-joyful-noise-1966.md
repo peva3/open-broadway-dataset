@@ -477,12 +477,44 @@ people:
       role: "Music Orchestrations"
       name: "Bill Stegmeyer"
       person_id: "11291"
+    - department: "music"
+      role: "Composer"
+      name: "Oscar Brand"
+      person_id: "pbp-oscarbrand"
+    - department: "music"
+      role: "Composer"
+      name: "Paul Nassau"
+      person_id: "87868"
+    - department: "music"
+      role: "Lyricist"
+      name: "Oscar Brand"
+      person_id: "pbp-oscarbrand"
+    - department: "music"
+      role: "Lyricist"
+      name: "Paul Nassau"
+      person_id: "87868"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Bill Stegmeyer"
+      person_id: "11291"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Bill Stegmeyer"
+      person_id: "11291"
+    - department: "music"
+      role: "Musical Director"
+      name: "Rene Wiegert"
+      person_id: "92169"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Borden Deal"
       person_id: "12471"
     - department: "writing"
       role: "bookwriter"
+      name: "Edward Padula"
+      person_id: "28192"
+    - department: "writing"
+      role: "Book Writer"
       name: "Edward Padula"
       person_id: "28192"
     - department: "direction"
@@ -529,6 +561,18 @@ people:
       role: "Costume Design"
       name: "Peter Joseph"
       person_id: "89258"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter Wexler"
+      person_id: "89474"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Peter Joseph"
+      person_id: "89258"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Wexler"
+      person_id: "89474"
   producers:
     - role: "Producer"
       name: "Edward Padula"
@@ -776,7 +820,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Oscar Brand, Paul Nassau |
+| Lyricist | Oscar Brand, Paul Nassau |
 | Music Orchestrations | Bill Stegmeyer |
+| Musical Director | Rene Wiegert |
+| Orchestrator | Bill Stegmeyer |
+| Vocal arrangements by | Bill Stegmeyer |
 | lyricist | Paul Nassau |
 | musical director | Rene Weigert |
 | orchestrator | Bill Stegmeyer |
@@ -797,8 +846,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Peter Joseph |
+| Costume Designer | Peter Joseph |
 | Lighting Design | Peter Wexler |
+| Lighting Designer | Peter Wexler |
 | Scenic Design | Peter Wexler |
+| Scenic Designer | Peter Wexler |
 | costume designer | Peter Joseph |
 
 ## Producing and Management
@@ -872,4 +924,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Joyful Noise](https://en.wikipedia.org/wiki/A_Joyful_Noise) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-joyful-noise-3361): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -544,8 +544,32 @@ people:
       role: "Orchestrations"
       name: "Al Goodman"
       person_id: "1586"
+    - department: "music"
+      role: "Composer"
+      name: "Arthur Schwartz"
+      person_id: "7290"
+    - department: "music"
+      role: "Lyricist"
+      name: "Dorothy Fields"
+      person_id: "25071"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Donald J Walker"
+      person_id: "24283"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Al Goodman"
+      person_id: "1586"
     - department: "writing"
       role: "bookwriter"
+      name: "JP McEvoy"
+      person_id: "49972"
+    - department: "writing"
+      role: "Book Writer"
       name: "JP McEvoy"
       person_id: "49972"
     - department: "direction"
@@ -564,6 +588,10 @@ people:
       role: "Choreographer"
       name: "Carl Randall"
       person_id: "14360"
+    - department: "direction"
+      role: "Director"
+      name: "Joshua Logan"
+      person_id: "60363"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
@@ -584,6 +612,18 @@ people:
       role: "Costume Design"
       name: "John Hambleton"
       person_id: "57643"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John Hambleton"
+      person_id: "57643"
+    - department: "design"
+      role: "Assistant to Dwight Deere Wiman"
+      name: "Lina Abarbanell"
+      person_id: "67695"
   producers:
     - role: "producer"
       name: "Dwight Deere Wiman"
@@ -634,6 +674,9 @@ people:
     - role: "Assistant Press Representative"
       name: "Howard Newman"
       person_id: "47494"
+    - role: "Business Manager"
+      name: "JH Del Bondio"
+      person_id: "49908"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -814,8 +857,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Arthur Schwartz |
+| Lyricist | Dorothy Fields |
 | Musical Director | Al Goodman |
 | Orchestrations | Al Goodman, Don Walker, Hans Spialek |
+| Orchestrator | Al Goodman, Donald J Walker, Hans Spialek |
 | orchestrator | Donald J Walker |
 
 ## Direction and Choreography
@@ -823,6 +869,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Carl Randall |
+| Director | Joshua Logan |
 | Staging | Joshua Logan |
 | choreographer | Carl Randall |
 | director (staging) | Joshua Logan |
@@ -831,8 +878,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Dwight Deere Wiman | Lina Abarbanell |
 | Costume Design | John Hambleton |
+| Costume Designer | John Hambleton |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | assistant to dwight deere wiman | Lina Abarbanell |
 | costume designer | John Hambleton |
 | scenic designer | Jo Mielziner |
@@ -850,7 +900,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Press Representative | Howard Newman |
 | Associate Stage Manager | Ambrose Costello, Dave Weinstein, Robert Bentzen |
-| Business Manager | John H. Del Bondio |
+| Business Manager | JH Del Bondio, John H. Del Bondio |
 | General Manager | Forrest C Haring |
 | Press Representative | Elise Chisholm |
 | Stage Manager | Andy Anderson |
@@ -911,3 +961,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Stars in Your Eyes](https://en.wikipedia.org/wiki/Stars_in_Your_Eyes) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/stars-in-your-eyes-12428): opening-night credits, orchestra and understudies.

@@ -114,6 +114,18 @@ people:
       role: "Lighting Design"
       name: "Martin Aronstein"
       person_id: "75210"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Sara Brook"
+      person_id: "98610"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer"
       name: "Arthur Cantor"
@@ -137,6 +149,9 @@ people:
     - role: "Press Representative"
       name: "Ellen Levene"
       person_id: "29959"
+    - role: "Press Representative"
+      name: "Arthur Cantor Associates"
+      person_id: "6902"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -256,8 +271,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Sara Brook |
+| Costume Designer | Sara Brook |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | costume designer | Sara Brook |
 | lighting designer | Martin Aronstein |
 | scenic designer | Oliver Smith |
@@ -273,7 +291,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Arthur Cantor, Ellen Levene |
+| Press Representative | Arthur Cantor, Arthur Cantor Associates, Ellen Levene |
 | Stage Manager | Robert L Borod |
 | press representative | Ellen Levene |
 | stage manager | Robert L Borod |
@@ -318,3 +336,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-little-black-book-3535): opening-night credits, orchestra and understudies.

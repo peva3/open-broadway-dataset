@@ -275,6 +275,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "The Soothsayer"
+      performer: "Joseph V. De Santis"
+      person_id: "ibdbp-josephvdesantis"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -315,6 +322,18 @@ people:
       role: "Costume Design"
       name: "Millia Davenport"
       person_id: "79970"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Millia Davenport"
+      person_id: "79970"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -452,6 +471,7 @@ No pre-Broadway engagement recorded.
 | The Robber; Flaccus | Paul Genge |
 | The Scribe | Henry Lascoe |
 | The Soothsayer | Joe De Santis |
+| The Soothsayer | Joseph V. De Santis |
 | Zebulon | Alan Manson |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -484,8 +504,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Millia Davenport |
+| Costume Designer | Millia Davenport |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | Millia Davenport |
 | scenic designer | Jo Mielziner |
 
@@ -542,3 +565,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Journey to Jerusalem (play)](https://en.wikipedia.org/wiki/Journey_to_Jerusalem_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/journey-to-jerusalem-1018): opening-night credits, orchestra and understudies.

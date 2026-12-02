@@ -194,12 +194,20 @@ people:
       role: "Staging"
       name: "William J O'Neill"
       person_id: "110933"
+    - department: "direction"
+      role: "Director"
+      name: "William J O'Neill"
+      person_id: "110933"
     - department: "design"
       role: "scenic designer"
       name: "Tom Adrian Cracraft"
       person_id: "105272"
     - department: "design"
       role: "Scenic Design"
+      name: "Tom Adrian Cracraft"
+      person_id: "105272"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Tom Adrian Cracraft"
       person_id: "105272"
   producers:
@@ -209,6 +217,9 @@ people:
     - role: "Producer"
       name: "Players Theatre"
       person_id: "pbp-playerstheatre"
+    - role: "Producer"
+      name: "The Players Theatre"
+      person_id: "103868"
   crew: []
   orchestra: []
   replacements: []
@@ -338,6 +349,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | William J O'Neill |
 | Staging | William J O'Neill |
 | director (staging) | William J O'Neill |
 
@@ -346,13 +358,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Tom Adrian Cracraft |
+| Scenic Designer | Tom Adrian Cracraft |
 | scenic designer | Tom Adrian Cracraft |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Players Theatre |
+| Producer | Players Theatre, The Players Theatre |
 | producer | The Players Theatre |
 
 ## Stage Crew
@@ -400,3 +413,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/they-all-come-to-moscow-9701): opening-night credits, orchestra and understudies.

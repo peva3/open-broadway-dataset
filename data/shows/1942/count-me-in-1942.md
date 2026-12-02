@@ -811,10 +811,38 @@ people:
       role: "Vocal Arrangements"
       name: "H Clay Warnick"
       person_id: "42547"
+    - department: "music"
+      role: "Composer"
+      name: "Ann Ronell"
+      person_id: "5400"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ann Ronell"
+      person_id: "5400"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Russell Bennett"
+      person_id: "96925"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Buck Warnick"
+      person_id: "13361"
+    - department: "music"
+      role: "Conductor"
+      name: "John McManus"
+      person_id: "58129"
     - department: "writing"
       role: "bookwriter"
       name: "Walter Kerr"
       person_id: "109151"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Walter Kerr"
+      person_id: "109151"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Leo Brady"
+      person_id: "pbp-leobrady"
     - department: "direction"
       role: "choreographer"
       name: "Robert Alton"
@@ -835,6 +863,10 @@ people:
       role: "Choreographer"
       name: "Robert Alton"
       person_id: "93688"
+    - department: "direction"
+      role: "Choreographic music by"
+      name: "Will Irwin"
+      person_id: "109984"
     - department: "design"
       role: "scenic designer"
       name: "Howard Bay"
@@ -849,6 +881,14 @@ people:
       person_id: "47356"
     - department: "design"
       role: "Costume Design"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Designer"
       name: "Irene Sharaff"
       person_id: "48549"
   producers:
@@ -870,6 +910,12 @@ people:
     - role: "Producer"
       name: "W Horace Schmidlapp"
       person_id: "108480"
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
+    - role: "Producer"
+      name: "Olsen  Johnson"
+      person_id: "86048"
   crew:
     - role: "general press representative"
       name: "C P Greneker"
@@ -901,6 +947,12 @@ people:
     - role: "Associate Press Representative"
       name: "Howard Newman"
       person_id: "47494"
+    - role: "Assistant Stage Manager"
+      name: "Saint Subber"
+      person_id: "ibdbp-saintsubber"
+    - role: "General Press Representative"
+      name: "CP Greneker"
+      person_id: "13932"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1111,9 +1163,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Conductor | John L McManus |
+| Composer | Ann Ronell |
+| Conductor | John L McManus, John McManus |
+| Lyricist | Ann Ronell |
 | Music Orchestration | Robert Russell Bennett |
+| Orchestrator | Russell Bennett |
 | Vocal Arrangements | H Clay Warnick |
+| Vocal arrangements by | Buck Warnick |
 | conductor | John McManus |
 | lyricist | Ann Ronell |
 | orchestrator | Russell Bennett |
@@ -1125,6 +1181,7 @@ No guest appearances recorded.
 | --- | --- |
 | Choreographer | Robert Alton |
 | Choreographic Music | Will Irwin |
+| Choreographic music by | Will Irwin |
 | Staging | Robert Ross |
 | choreographer | Robert Alton |
 | director (book staging) | Robert Ross |
@@ -1134,7 +1191,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Irene Sharaff |
+| Costume Designer | Irene Sharaff |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 | costume designer | Irene Sharaff |
 | scenic designer | Howard Bay |
 
@@ -1142,17 +1201,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Chic Johnson, Messrs Shubert, Ole Olsen, Richard W Krakauer, W Horace Schmidlapp |
+| Producer | Chic Johnson, Messrs Shubert, Messrs. Shubert (Lee and J. J.), Ole Olsen, Olsen  Johnson, Richard W Krakauer, W Horace Schmidlapp |
 | producer | W Horace Schmidlapp |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Assistant Stage Manager | Arnold Saint Subber, Dave Weinstein |
+| Assistant Stage Manager | Arnold Saint Subber, Dave Weinstein, Saint Subber |
 | Associate Press Representative | Howard Newman |
 | Company Manager | Frank L Smith |
-| General Press Representative | Claude Greneker |
+| General Press Representative | CP Greneker, Claude Greneker |
 | Stage Manager | Archie Thomson |
 | assistant stage manager | Dave Weinstein |
 | associate press representative | Howard Newman |
@@ -1209,3 +1268,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/count-me-in-1226): opening-night credits, orchestra and understudies.

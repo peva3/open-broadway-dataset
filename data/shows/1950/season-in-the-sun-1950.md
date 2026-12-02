@@ -183,6 +183,10 @@ people:
       role: "Staging"
       name: "Burgess Meredith"
       person_id: "pbp-burgessmeredith"
+    - department: "direction"
+      role: "Director"
+      name: "Burgess Meredith"
+      person_id: "pbp-burgessmeredith"
     - department: "design"
       role: "scenic designer"
       name: "Boris Aronson"
@@ -203,6 +207,18 @@ people:
       role: "Costume Design"
       name: "Natalie Barth Walker"
       person_id: "83782"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Natalie Barth Walker"
+      person_id: "83782"
   producers:
     - role: "producer"
       name: "Malcolm Pearson"
@@ -213,6 +229,9 @@ people:
     - role: "Producer"
       name: "Malcolm L Pearson"
       person_id: "71769"
+    - role: "Producer"
+      name: "Malcolm Pearson"
+      person_id: "71783"
   crew:
     - role: "stage manager"
       name: "Charles Durand"
@@ -238,6 +257,9 @@ people:
     - role: "Press Representative"
       name: "Phyllis Perlman"
       person_id: "90091"
+    - role: "Assistant Stage Manager"
+      name: "Dick Ewell"
+      person_id: "ibdbp-dickewell"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -501,6 +523,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Burgess Meredith |
 | Staging | Burgess Meredith |
 | director (staging) | Meredith |
 
@@ -509,8 +532,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Natalie Barth Walker |
+| Costume Designer | Natalie Barth Walker |
 | Lighting Design | Boris Aronson |
+| Lighting Designer | Boris Aronson |
 | Scenic Design | Boris Aronson |
+| Scenic Designer | Boris Aronson |
 | costume designer | Natalie Barth Walker |
 | scenic designer | Boris Aronson |
 
@@ -518,14 +544,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Courtney Burr, Malcolm L Pearson |
+| Producer | Courtney Burr, Malcolm L Pearson, Malcolm Pearson |
 | producer | Malcolm Pearson |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Assistant Stage Manager | Jack Weston, Richard Ewell |
+| Assistant Stage Manager | Dick Ewell, Jack Weston, Richard Ewell |
 | Press Representative | Marian Byram, Phyllis Perlman |
 | Stage Manager | Charles Durand |
 | assistant stage manager | Jack Weston |
@@ -592,5 +618,6 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/season-in-the-sun-2161): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

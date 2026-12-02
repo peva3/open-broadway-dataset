@@ -38,6 +38,10 @@ people:
       role: "composer"
       name: "Manuel De Falla"
       person_id: "71908"
+    - department: "music"
+      role: "Composer"
+      name: "Manuel De Falla"
+      person_id: "71908"
     - department: "direction"
       role: "choreographer"
       name: "Léonide Massine"
@@ -186,6 +190,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Manuel De Falla |
 | composer | Manuel De Falla |
 
 ## Direction and Choreography
@@ -259,3 +264,4 @@ Flags: `no-cast`, `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Three-Cornered Hat](https://en.wikipedia.org/wiki/Three-Cornered_Hat) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/three-cornered-hat-9717): opening-night credits, orchestra and understudies.

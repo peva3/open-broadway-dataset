@@ -702,6 +702,18 @@ people:
       role: "Orchestrations"
       name: "Lionel Rand"
       person_id: "pbp-lionelrand"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Ray Sinatra"
+      person_id: "91624"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Lionel Rand"
+      person_id: "pbp-lionelrand"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Ray Sinatra"
+      person_id: "91624"
     - department: "direction"
       role: "choreographer"
       name: "Al White Jr."
@@ -718,6 +730,10 @@ people:
       role: "Choreographer"
       name: "Al White Jr."
       person_id: "1709"
+    - department: "direction"
+      role: "Director"
+      name: "Hassard Short"
+      person_id: "44615"
     - department: "design"
       role: "scenic designer"
       name: "Harry Horner"
@@ -738,6 +754,18 @@ people:
       role: "Costume Design"
       name: "Irene Sharaff"
       person_id: "48549"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Harry Horner"
+      person_id: "99427"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Hassard Short"
+      person_id: "44615"
   producers:
     - role: "producer"
       name: "Michael Todd"
@@ -778,6 +806,10 @@ people:
       person_id: "98353"
   orchestra:
     - instrument: "assistant to mr. horner"
+      performer: "Karl Kent"
+      person_id: "61901"
+      chair: null
+    - instrument: "Assistant to Mr. Horner"
       performer: "Karl Kent"
       person_id: "61901"
       chair: null
@@ -1002,7 +1034,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Orchestrations | Lionel Rand, Ray Sinatra |
+| Orchestrator | Lionel Rand, Ray Sinatra |
 | Vocal Arrangements | Ray Sinatra |
+| Vocal arrangements by | Ray Sinatra |
 | composer | Doris Tauber |
 | lyricist | Sis Willner |
 | vocal music arranger | Ray Sinatra |
@@ -1012,6 +1046,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Al White Jr. |
+| Director | Hassard Short |
 | Staging | Hassard Short |
 | choreographer | Al White Jr. |
 | director (staging) | Hassard Short |
@@ -1021,8 +1056,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Irene Sharaff |
+| Costume Designer | Irene Sharaff |
 | Lighting Design | Hassard Short |
+| Lighting Designer | Hassard Short |
 | Scenic Design | Harry Horner |
+| Scenic Designer | Harry Horner |
 | costume designer | Irene Sharaff |
 | scenic designer | Harry Horner |
 
@@ -1052,6 +1090,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Horner | Karl Kent |
 | assistant to mr. horner | Karl Kent |
 
 ## Other Credits
@@ -1105,3 +1144,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Star and Garter](https://en.wikipedia.org/wiki/Star_and_Garter) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/star-and-garter-1206): opening-night credits, orchestra and understudies.

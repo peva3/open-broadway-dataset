@@ -180,6 +180,10 @@ people:
       role: "Staging"
       name: "Richard Whorf"
       person_id: "93261"
+    - department: "direction"
+      role: "Director"
+      name: "Richard Whorf"
+      person_id: "93261"
     - department: "design"
       role: "scenic designer"
       name: "Ben Edwards"
@@ -196,6 +200,14 @@ people:
       role: "Costume Design"
       name: "Emeline C Roche"
       person_id: "30543"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Emeline Roche"
+      person_id: "30546"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -354,6 +366,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Richard Whorf |
 | Staging | Richard Whorf |
 | director (staging) | Richard Whorf |
 
@@ -362,7 +375,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Emeline C Roche |
+| Costume Designer | Emeline Roche |
 | Scenic Design | Ben Edwards |
+| Scenic Designer | Ben Edwards |
 | costume designer | Emeline Roche |
 | scenic designer | Ben Edwards |
 
@@ -435,4 +450,5 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Royal Family (play)](https://en.wikipedia.org/wiki/The_Royal_Family_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-royal-family-city-center-vault-0000013135): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-royal-family-476658): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

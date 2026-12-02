@@ -102,6 +102,10 @@ people:
       role: "Musical Director"
       name: "Chavalier Lovreiglio"
       person_id: "17450"
+    - department: "music"
+      role: "Composer"
+      name: "Clement Giglio"
+      person_id: "18963"
     - department: "writing"
       role: "Libretto"
       name: "Clement Giglio"
@@ -110,12 +114,20 @@ people:
       role: "Source Material (from the novel)"
       name: "F. Marion Crawford"
       person_id: "pbp-fmarioncrawford"
+    - department: "writing"
+      role: "Libretto by"
+      name: "Clement Giglio"
+      person_id: "18963"
     - department: "direction"
       role: "director (staging)"
       name: "Clement Giglio"
       person_id: "18963"
     - department: "direction"
       role: "Staging"
+      name: "Clement Giglio"
+      person_id: "18963"
+    - department: "direction"
+      role: "Director"
       name: "Clement Giglio"
       person_id: "18963"
   producers:
@@ -238,6 +250,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Clement Giglio |
 | Musical Director | Chavalier Lovreiglio |
 | composer | Clement Giglio |
 | musical director | Chavalier Lovreiglio |
@@ -246,6 +259,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Clement Giglio |
 | Staging | Clement Giglio |
 | director (staging) | Clement Giglio |
 
@@ -307,3 +321,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-white-sister-10324): opening-night credits, orchestra and understudies.

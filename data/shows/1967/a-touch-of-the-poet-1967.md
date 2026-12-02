@@ -126,6 +126,10 @@ people:
       role: "Incidental Music"
       name: "Dean Fuller"
       person_id: "22570"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Dean Fuller"
+      person_id: "22570"
     - department: "writing"
       role: "playwright"
       name: "Eugene O'Neill"
@@ -164,6 +168,18 @@ people:
       person_id: "4089"
     - department: "design"
       role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Tharon Musser"
       person_id: "103653"
   producers:
@@ -329,6 +345,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Dean Fuller |
+| Incidental music by | Dean Fuller |
 | composer (incidental music) | Dean Fuller |
 
 ## Direction and Choreography
@@ -343,8 +360,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Alvin Colt |
+| Costume Designer | Alvin Colt |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | Will Steven Armstrong |
+| Scenic Designer | Will Steven Armstrong |
 | costume designer | Alvin Colt |
 | lighting designer | Tharon Musser |
 | scenic designer | Will Steven Armstrong |
@@ -408,3 +428,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Touch of the Poet](https://en.wikipedia.org/wiki/A_Touch_of_the_Poet) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-touch-of-the-poet-2942): opening-night credits, orchestra and understudies.

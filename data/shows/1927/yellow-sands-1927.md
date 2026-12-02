@@ -138,6 +138,9 @@ people:
     - role: "Producer"
       name: "Barry Jackson"
       person_id: "100345"
+    - role: "Producer"
+      name: "Sir Barry Jackson"
+      person_id: "ibdbp-sirbarryjackson"
   crew: []
   orchestra: []
   replacements: []
@@ -279,7 +282,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Barry Jackson |
+| Producer | Barry Jackson, Sir Barry Jackson |
 | producer | Barry Jackson |
 
 ## Stage Crew
@@ -327,3 +330,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Yellow Sands (play)](https://en.wikipedia.org/wiki/Yellow_Sands_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/yellow-sands-10360): opening-night credits, orchestra and understudies.

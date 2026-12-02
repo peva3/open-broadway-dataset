@@ -427,12 +427,20 @@ people:
       role: "Director"
       name: "Elia Kazan"
       person_id: "29305"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Anna Sokolow"
+      person_id: "5696"
     - department: "design"
       role: "scenic designer"
       name: "Lemuel Ayers"
       person_id: "65915"
     - department: "design"
       role: "Scenic Design"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Lemuel Ayers"
       person_id: "65915"
   producers:
@@ -445,6 +453,9 @@ people:
     - role: "Producer"
       name: "Ethel Reiner"
       person_id: "32170"
+    - role: "Producer"
+      name: "Cheryl Crawford"
+      person_id: "17495"
   crew:
     - role: "press representative"
       name: "Ben Washer"
@@ -470,6 +481,12 @@ people:
     - role: "Press Representative"
       name: "Ben Washer"
       person_id: "9332"
+    - role: "Production Stage Manager"
+      name: "Seymour Milbert"
+      person_id: "99384"
+    - role: "Stage Manager"
+      name: "Guy Thomajan"
+      person_id: "42386"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -640,6 +657,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Anna Sokolow |
 | Director | Elia Kazan |
 | assistant to the director | Anna Sokolow |
 | director | Elia Kazan |
@@ -649,13 +667,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Lemuel Ayers |
+| Scenic Designer | Lemuel Ayers |
 | scenic designer | Lemuel Ayers |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Ethel Reiner |
+| Producer | Cheryl Crawford, Ethel Reiner |
 | producer | Ethel Reiner |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -665,7 +684,8 @@ No guest appearances recorded.
 | --- | --- |
 | Company Manager | Robert C Schnitzer |
 | Press Representative | Ben Washer |
-| Stage Manager | Guy Edward Thomajan, Seymour Milbert |
+| Production Stage Manager | Seymour Milbert |
+| Stage Manager | Guy Edward Thomajan, Guy Thomajan, Seymour Milbert |
 | company manager | Robert C Schnitzer |
 | press representative | Ben Washer |
 | production stage manager | Seymour Milbert |
@@ -723,3 +743,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Camino Real (play)](https://en.wikipedia.org/wiki/Camino_Real_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/camino-real-2225): opening-night credits, orchestra and understudies.

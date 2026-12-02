@@ -131,6 +131,9 @@ people:
     - role: "Producer"
       name: "René Harris"
       person_id: "pbp-reneharris"
+    - role: "Producer"
+      name: "Mrs. Henry B. Harris"
+      person_id: "ibdbp-mrshenrybharris"
   crew: []
   orchestra: []
   replacements: []
@@ -262,7 +265,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | René Harris |
+| Producer | Mrs. Henry B. Harris, René Harris |
 | producer | Henry B. Harris |
 
 ## Stage Crew
@@ -312,3 +315,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/blood-money-10351): opening-night credits, orchestra and understudies.

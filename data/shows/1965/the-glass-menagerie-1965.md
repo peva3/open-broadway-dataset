@@ -139,6 +139,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "The Daughter"
+      performer: "Nancy Pinkerton"
+      person_id: "83566"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -148,6 +154,10 @@ people:
       person_id: "87470"
     - department: "music"
       role: "Incidental Music"
+      name: "Paul Bowles"
+      person_id: "87470"
+    - department: "music"
+      role: "Incidental music by"
       name: "Paul Bowles"
       person_id: "87470"
     - department: "writing"
@@ -203,6 +213,9 @@ people:
     - role: "Producer"
       name: "Orrin Christy Jr."
       person_id: "86167"
+    - role: "Assistant to the Producers"
+      name: "Angelo Del Rossi"
+      person_id: "5021"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -255,6 +268,9 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -368,6 +384,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | The Daughter | Maureen McNally | Understudy/Swing |
+| The Daughter | Nancy Pinkerton | Understudy/Swing |
 | The Gentleman Caller | William Traylor | Understudy/Swing |
 | The Mother | Florence Stanley | Understudy/Swing |
 | The Son | James Ray | Understudy/Swing |
@@ -387,6 +404,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Paul Bowles |
+| Incidental music by | Paul Bowles |
 | composer (incidental music) | Paul Bowles |
 
 ## Direction and Choreography
@@ -410,6 +428,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producers | Angelo Del Rossi |
 | Producer | Claude Giroux, Orrin Christy Jr. |
 | assistant to the producers | Angelo Del Rossi |
 | producer | Orrin Christy Jr. |
@@ -418,7 +437,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
+| Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
 | Business Manager | Alexander Holt |
 | Company Manager | Richard Grayson |
 | General Manager | George Banyai |
@@ -486,3 +505,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Glass Menagerie](https://en.wikipedia.org/wiki/The_Glass_Menagerie) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-glass-menagerie-brooks-atkinson-theatre-vault-0000008059): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-glass-menagerie-3239): opening-night credits, orchestra and understudies.

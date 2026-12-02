@@ -252,6 +252,10 @@ people:
       role: "Incidental Music"
       name: "Milton Lusk"
       person_id: "80105"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Milton Lusk"
+      person_id: "80105"
     - department: "writing"
       role: "playwright"
       name: "Jules Eckert Goodman"
@@ -272,12 +276,20 @@ people:
       role: "Staging"
       name: "Lee Strasberg"
       person_id: "65741"
+    - department: "direction"
+      role: "Director"
+      name: "Lee Strasberg"
+      person_id: "65741"
     - department: "design"
       role: "scenic designer"
       name: "John Koenig"
       person_id: "57901"
     - department: "design"
       role: "Scenic Design"
+      name: "John Koenig"
+      person_id: "90520"
+    - department: "design"
+      role: "Scenic Designer"
       name: "John Koenig"
       person_id: "90520"
   producers:
@@ -423,12 +435,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Milton Lusk |
+| Incidental music by | Milton Lusk |
 | composer (incidental music) | Milton Lusk |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Lee Strasberg |
 | Staging | Lee Strasberg |
 | director (staging) | Lee Strasberg |
 
@@ -437,6 +451,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | John Koenig |
+| Scenic Designer | John Koenig |
 | scenic designer | John Koenig |
 
 ## Producing and Management
@@ -491,3 +506,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/many-mansions-12304): opening-night credits, orchestra and understudies.

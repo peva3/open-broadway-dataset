@@ -638,10 +638,26 @@ people:
       role: "Musical Director"
       name: "Alfred Newman"
       person_id: "3020"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ira Gershwin"
+      person_id: "48353"
+    - department: "music"
+      role: "Composer"
+      name: "George Gershwin"
+      person_id: "38779"
     - department: "writing"
       role: "bookwriter"
       name: "Fred Thompson"
       person_id: "36666"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Fred Thompson"
+      person_id: "36666"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Vincent Lawrence"
+      person_id: "107440"
     - department: "direction"
       role: "director (staging)"
       name: "Bertram Harrison"
@@ -658,6 +674,10 @@ people:
       role: "Choreographer"
       name: "Bobby Connolly"
       person_id: "12262"
+    - department: "direction"
+      role: "Director"
+      name: "Bertram Harrison"
+      person_id: "10083"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -674,6 +694,14 @@ people:
       role: "Costume Design"
       name: "Kiviette"
       person_id: "pbp-kiviette"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Kiviette"
+      person_id: "pbp-kiviette"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Joseph Urban"
+      person_id: "60074"
   producers:
     - role: "producer"
       name: "Vinton Freedley"
@@ -889,6 +917,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | George Gershwin |
+| Lyricist | Ira Gershwin |
 | Musical Director | Alfred Newman |
 | composer | George Gershwin |
 | lyricist | Ira Gershwin |
@@ -899,6 +929,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Bobby Connolly |
+| Director | Bertram Harrison |
 | Staging | Bertram Harrison |
 | choreographer | Bobby Connolly |
 | director (staging) | Bertram Harrison |
@@ -908,7 +939,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Kiviette |
+| Costume Designer | Kiviette |
 | Scenic Design | Joseph Urban |
+| Scenic Designer | Joseph Urban |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Joseph Urban |
 
@@ -970,3 +1003,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Treasure Girl](https://en.wikipedia.org/wiki/Treasure_Girl) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/treasure-girl-10769): opening-night credits, orchestra and understudies.

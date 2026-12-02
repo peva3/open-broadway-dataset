@@ -267,6 +267,10 @@ people:
       role: "Staging"
       name: "Leon M Lion"
       person_id: "66241"
+    - department: "direction"
+      role: "Director"
+      name: "Leon M Lion"
+      person_id: "66241"
   producers:
     - role: "producer"
       name: "Arch Selwyn"
@@ -425,6 +429,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Leon M Lion |
 | Staging | Leon M Lion |
 | director (staging) | Leon M Lion |
 
@@ -485,3 +490,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Many Waters (play)](https://en.wikipedia.org/wiki/Many_Waters_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/many-waters-10934): opening-night credits, orchestra and understudies.

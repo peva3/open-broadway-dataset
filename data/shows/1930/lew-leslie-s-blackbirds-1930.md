@@ -154,12 +154,28 @@ people:
       role: "composer"
       name: "Eubie Blake"
       person_id: "32298"
+    - department: "music"
+      role: "Composer"
+      name: "Eubie Blake"
+      person_id: "32298"
+    - department: "music"
+      role: "Lyricist"
+      name: "Andy Razaf"
+      person_id: "4896"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Flournoy Miller"
+      person_id: "34377"
     - department: "direction"
       role: "director (staging)"
       name: "Lew Leslie"
       person_id: "66955"
     - department: "direction"
       role: "Staging"
+      name: "Lew Leslie"
+      person_id: "66955"
+    - department: "direction"
+      role: "Director"
       name: "Lew Leslie"
       person_id: "66955"
   producers:
@@ -287,6 +303,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Eubie Blake |
+| Lyricist | Andy Razaf |
 | composer | Eubie Blake |
 | lyricist | Andy Razaf |
 
@@ -294,6 +312,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Lew Leslie |
 | Staging | Lew Leslie |
 | director (staging) | Lew Leslie |
 
@@ -356,3 +375,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/lew-leslies-blackbirds-11243): opening-night credits, orchestra and understudies.

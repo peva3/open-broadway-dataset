@@ -163,6 +163,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "First Customer"
+      performer: "Carole Ann Lewis"
+      person_id: "ibdbp-caroleannlewis"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Mare; Mrs. Springer"
       performer: "Joen Arliss"
@@ -218,6 +225,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Mrs. Beausigneur"
+      performer: "Carole Ann Lewis"
+      person_id: "ibdbp-caroleannlewis"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -241,6 +254,10 @@ people:
       role: "Director"
       name: "Herman Shumlin"
       person_id: "46845"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Jerry Douglas"
+      person_id: "54919"
     - department: "design"
       role: "lighting designer"
       name: "Donald Oenslager"
@@ -265,6 +282,22 @@ people:
       role: "Costume Design"
       name: "Winn Morton"
       person_id: "111991"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Winn Morton"
+      person_id: "111991"
+    - department: "design"
+      role: "Associate Designer"
+      name: "Klaus Holm"
+      person_id: "64071"
   producers:
     - role: "producer (in association with)"
       name: "James Riley"
@@ -275,6 +308,9 @@ people:
     - role: "Producer"
       name: "Zev Buffman"
       person_id: "pbp-zevbuffman"
+    - role: "Producer"
+      name: "Zev Bufman"
+      person_id: "112585"
   crew:
     - role: "general press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -333,6 +369,9 @@ people:
     - role: "Production Stage Manager"
       name: "Daniel Broun"
       person_id: "20871"
+    - role: "General Press Representative"
+      name: "Bill Doll & Company, Inc."
+      person_id: "ibdbp-billdollcompanyinc"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -447,6 +486,7 @@ No pre-Broadway engagement recorded.
 | Committee Member | Charles Maggiore |
 | Committee Member; Hopwood | Ian Martin |
 | First Customer | Carol Ann Lewis |
+| First Customer | Carole Ann Lewis |
 | Geneva | Penelope Windust |
 | George | Alan North |
 | Gowan McGland | Jerome Dempsey |
@@ -475,6 +515,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Gowan McGland | Charles Maggiore | Understudy/Swing |
 | Mare; Mrs. Springer | Joen Arliss | Understudy/Swing |
 | Mrs. Beausigneur | Carol Ann Lewis | Understudy/Swing |
+| Mrs. Beausigneur | Carole Ann Lewis | Understudy/Swing |
 | Mrs. Punck | Oceana Briggs | Understudy/Swing |
 | Pycraft | Joseph Boland | Understudy/Swing |
 | Spofford | Wallace Rooney | Understudy/Swing |
@@ -498,6 +539,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Jerry Douglas |
 | Director | Herman Shumlin |
 | assistant to the director | Jerry Douglas |
 | director | Herman Shumlin |
@@ -506,9 +548,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Designer | Klaus Holm |
 | Costume Design | Winn Morton |
+| Costume Designer | Winn Morton |
 | Lighting Design | Donald Oenslager |
+| Lighting Designer | Donald Oenslager |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | associate designer | Klaus Holm |
 | costume designer | Winn Morton |
 | lighting designer | Donald Oenslager |
@@ -517,7 +563,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Zev Buffman |
+| Producer | Zev Buffman, Zev Bufman |
 | producer | Zev Bufman |
 | producer (in association with) | James Riley |
 
@@ -529,7 +575,7 @@ No music credits recorded.
 | Assistant Stage Manager | Jan DeVries |
 | Company Manager | Irving Cone |
 | General Manager | Diana Shumlin |
-| General Press Representative | Bill Doll &amp; Company, Inc. |
+| General Press Representative | Bill Doll & Company, Inc., Bill Doll &amp; Company, Inc. |
 | Press Representative | Midori Lederer, Ted Goldsmith, Virginia Holden |
 | Production Stage Manager | Daniel Broun, Edward Julien |
 | Stage Manager | Lola Shumlin |
@@ -589,4 +635,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Spofford (play)](https://en.wikipedia.org/wiki/Spofford_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/spofford-3104): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

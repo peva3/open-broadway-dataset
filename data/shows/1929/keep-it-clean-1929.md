@@ -158,7 +158,7 @@ people:
       note: null
     - character: "Ensemble"
       performer: "Mlle. Amerique"
-      person_id: "pbp-mlleamerique"
+      person_id: "ibdbp-mlleamerique"
       billing: null
       start: null
       end: null
@@ -330,9 +330,9 @@ No pre-Broadway engagement recorded.
 | Ensemble | Amerique |
 | Ensemble | Pauline Gaskins |
 | Ensemble | Rosemary Ryder |
+| Ensemble | Mlle. Amerique |
 | Ensemble | Diana Anitra |
 | Ensemble | Helene Bradley |
-| Ensemble | Mlle. Amerique |
 
 Roles are alphabetical; the source does not preserve billing order.
 

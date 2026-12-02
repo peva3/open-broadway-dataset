@@ -340,6 +340,18 @@ people:
       role: "Costume Design"
       name: "Frank Spencer"
       person_id: "35974"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Frank Spencer"
+      person_id: "35974"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -396,6 +408,9 @@ people:
     - role: "Associate Press Representative"
       name: "Reginald Denenholz"
       person_id: "92034"
+    - role: "Master Carpenter"
+      name: "Lawrence Bland"
+      person_id: "65252"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -644,8 +659,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Frank Spencer |
+| Costume Designer | Frank Spencer |
 | Lighting Design | Ben Edwards |
+| Lighting Designer | Ben Edwards |
 | Scenic Design | Ben Edwards |
+| Scenic Designer | Ben Edwards |
 | costume designer | Frank Spencer |
 | scenic designer | Ben Edwards |
 
@@ -664,6 +682,7 @@ No music credits recorded.
 | Associate Press Representative | Reginald Denenholz, Walter Alford |
 | Business Manager | Victor Samrock |
 | Company Manager | Leonard Field |
+| Master Carpenter | Lawrence Bland |
 | Press Representative | William Fields |
 | Production Stage Manager | Philip Mathias |
 | Stage Manager | Tony Kraber |
@@ -737,5 +756,6 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Ponder Heart](https://en.wikipedia.org/wiki/The_Ponder_Heart) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-ponder-heart-2405): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

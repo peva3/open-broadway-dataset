@@ -222,12 +222,20 @@ people:
       role: "Staging"
       name: "Irving Gordon"
       person_id: "48750"
+    - department: "direction"
+      role: "Director"
+      name: "Irving Gordon"
+      person_id: "48750"
     - department: "design"
       role: "scenic designer"
       name: "Mordecai Gorelik"
       person_id: "81777"
     - department: "design"
       role: "Scenic Design"
+      name: "Mordecai Gorelik"
+      person_id: "81777"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Mordecai Gorelik"
       person_id: "81777"
   producers:
@@ -237,6 +245,9 @@ people:
     - role: "Producer"
       name: "The Theatre Union"
       person_id: "pbp-thetheatreunion"
+    - role: "Producer"
+      name: "Theatre Union, Inc."
+      person_id: "ibdbp-theatreunioninc"
   crew: []
   orchestra: []
   replacements: []
@@ -370,6 +381,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Irving Gordon |
 | Staging | Irving Gordon |
 | director (staging) | Irving Gordon |
 
@@ -378,13 +390,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Mordecai Gorelik |
+| Scenic Designer | Mordecai Gorelik |
 | scenic designer | Mordecai Gorelik |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | The Theatre Union |
+| Producer | The Theatre Union, Theatre Union, Inc. |
 | producer | Inc. Theatre Union |
 
 ## Stage Crew
@@ -434,3 +447,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/sailors-of-cattaro-10433): opening-night credits, orchestra and understudies.

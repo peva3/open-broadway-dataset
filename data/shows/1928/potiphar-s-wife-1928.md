@@ -183,6 +183,10 @@ people:
       role: "Staging"
       name: "Horace Sinclair"
       person_id: "47303"
+    - department: "direction"
+      role: "Director"
+      name: "Horace Sinclair"
+      person_id: "47303"
   producers:
     - role: "producer"
       name: "Inc. Whitbar Co."
@@ -319,6 +323,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Horace Sinclair |
 | Staging | Horace Sinclair |
 | director (staging) | Horace Sinclair |
 
@@ -379,3 +384,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/potiphars-wife-10804): opening-night credits, orchestra and understudies.

@@ -298,6 +298,22 @@ people:
       role: "Musical Director"
       name: "Lou Forman"
       person_id: "68885"
+    - department: "music"
+      role: "Composer"
+      name: "Lester Lee"
+      person_id: "pbp-lesterlee"
+    - department: "music"
+      role: "Composer"
+      name: "Jerry Seelen"
+      person_id: "55019"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lester Lee"
+      person_id: "pbp-lesterlee"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jerry Seelen"
+      person_id: "55019"
     - department: "direction"
       role: "director"
       name: "Jean Le Seyeux"
@@ -330,6 +346,14 @@ people:
       role: "Costume Design"
       name: "Hilarie Mahieu &amp; Co."
       person_id: "pbp-hilariemahieuampco"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Edouard Halouze"
+      person_id: "27600"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Mahieu"
+      person_id: "pbp-mahieu"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -481,6 +505,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Jerry Seelen, Lester Lee |
+| Lyricist | Jerry Seelen, Lester Lee |
 | Musical Director | Lou Forman |
 | composer | Jerry Seelen |
 | musical director | Lou Forman |
@@ -499,7 +525,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Hilarie Mahieu &amp; Co. |
+| Costume Designer | Mahieu |
 | Scenic Design | Edouard Halouze |
+| Scenic Designer | Edouard Halouze |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Edouard Halouze |
 
@@ -561,3 +589,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/new-priorities-of-1943-1217): opening-night credits, orchestra and understudies.

@@ -72,6 +72,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "Baron Dauphol a rival of Alfredo"
+      performer: "Fausto Bozza"
+      person_id: "33489"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alfredo Germont Violetta's lover"
+      performer: "Pvt. Eugene Conley"
+      person_id: "pbp-pvteugeneconley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gastone de Letorieres"
+      performer: "Francesco Curci"
+      person_id: "34924"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flora Bervoix Violetta's friend"
+      performer: "Lydia Edwards"
+      person_id: "70292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marquis d'Obigny"
+      performer: "Jules Sassani"
+      person_id: "60888"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor Grenvil"
+      performer: "Francis Scott"
+      person_id: "35082"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Annina confidante of Violetta"
+      performer: "Flora Shennan"
+      person_id: "33897"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -80,6 +129,18 @@ people:
       role: "composer"
       name: "Giuseppe Verdi"
       person_id: "40699"
+    - department: "music"
+      role: "Composer"
+      name: "Giuseppe Verdi"
+      person_id: "40699"
+    - department: "music"
+      role: "Conductor"
+      name: "Emerson Buckley"
+      person_id: "pbp-emersonbuckley"
+    - department: "music"
+      role: "Conductor"
+      name: "Paolo Giaquinto"
+      person_id: "86717"
     - department: "writing"
       role: "librettist"
       name: "Francesco Maria Piave"
@@ -88,6 +149,18 @@ people:
       role: "Libretto"
       name: "Francesco Maria Piave"
       person_id: "34925"
+    - department: "writing"
+      role: "Libretto by"
+      name: "Francesco Maria Piave"
+      person_id: "34925"
+    - department: "direction"
+      role: "Director"
+      name: "G S Eyssell"
+      person_id: "37370"
+    - department: "direction"
+      role: "Director"
+      name: "Mario Valle"
+      person_id: "73940"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -195,6 +268,13 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Alfredo Germont Violetta's lover | Pvt. Eugene Conley |
+| Annina confidante of Violetta | Flora Shennan |
+| Baron Dauphol a rival of Alfredo | Fausto Bozza |
+| Doctor Grenvil | Francis Scott |
+| Flora Bervoix Violetta's friend | Lydia Edwards |
+| Gastone de Letorieres | Francesco Curci |
+| Marquis d'Obigny | Jules Sassani |
 | Performer | Stella Andreva |
 | Performer | Virginia Blair |
 | Performer | Adrien La Chance |
@@ -220,11 +300,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Giuseppe Verdi |
+| Conductor | Emerson Buckley, Paolo Giaquinto |
 | composer | Giuseppe Verdi |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | G S Eyssell, Mario Valle |
 
 ## Design
 
@@ -288,3 +372,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [La traviata](https://en.wikipedia.org/wiki/La_traviata) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/la-traviata-1419): opening-night credits, orchestra and understudies.

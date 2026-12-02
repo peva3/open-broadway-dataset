@@ -338,6 +338,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Nana"
+      performer: "Norman Shelly"
+      person_id: "85494"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Wendy Moira Angela Darling"
       performer: "Stephanie Augustine"
@@ -454,6 +461,18 @@ people:
       role: "Costume Design"
       name: "Motley"
       person_id: "pbp-motley"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Motley"
+      person_id: "pbp-motley"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -470,6 +489,9 @@ people:
     - role: "Producer"
       name: "The Shubert Organization"
       person_id: "103908"
+    - role: "Producer"
+      name: "R L Stevens"
+      person_id: "90706"
   crew:
     - role: "general manager"
       name: "Al Goldin"
@@ -507,6 +529,9 @@ people:
     - role: "Press Representative"
       name: "Arthur Cantor"
       person_id: "6901"
+    - role: "Production Stage Manager"
+      name: "Mortimer Halpern"
+      person_id: "81912"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -749,6 +774,7 @@ No pre-Broadway engagement recorded.
 | Mrs. Darling | Peg Hillias |
 | Mullins | Harry Allen |
 | Nana | Norman Shelley |
+| Nana | Norman Shelly |
 | Nana; The Crocodile | Norman Shelley |
 | Nibs | Buzzy Martin |
 | Noodles | John Dennis |
@@ -820,8 +846,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Motley |
+| Costume Designer | Motley |
 | Lighting Design | Ralph Alswang |
+| Lighting Designer | Ralph Alswang |
 | Scenic Design | Ralph Alswang |
+| Scenic Designer | Ralph Alswang |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Ralph Alswang |
 
@@ -829,7 +858,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Peter Lawrence, Roger L Stevens, The Shubert Organization |
+| Producer | Peter Lawrence, R L Stevens, Roger L Stevens, The Shubert Organization |
 | producer | R L Stevens |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -840,7 +869,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | Kenneth Utt |
 | General Manager | Al Goldin |
 | Press Representative | Arthur Cantor, Walter Alford, William Fields |
-| Production Stage Manager | Mortimer V Halpern |
+| Production Stage Manager | Mortimer Halpern, Mortimer V Halpern |
 | Stage Manager | Phil Stein |
 | assistant stage manager | Kenneth Utt |
 | general manager | Al Goldin |
@@ -914,5 +943,6 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Peter Pan (1950 musical)](https://en.wikipedia.org/wiki/Peter_Pan_%281950_musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/peter-pan-2143): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

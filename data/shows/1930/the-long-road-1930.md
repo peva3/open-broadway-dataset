@@ -245,6 +245,10 @@ people:
       role: "Writer"
       name: "Hugh Stanislaus Stange"
       person_id: "47739"
+    - department: "writing"
+      role: "Writer"
+      name: "Hugh Stange"
+      person_id: "47738"
     - department: "direction"
       role: "director (staging)"
       name: "Hugh Stanislaus Stange"
@@ -253,6 +257,10 @@ people:
       role: "Staging"
       name: "Hugh Stanislaus Stange"
       person_id: "47739"
+    - department: "direction"
+      role: "Director"
+      name: "Hugh Stange"
+      person_id: "47738"
   producers:
     - role: "producer"
       name: "Herman Gantvoort"
@@ -398,6 +406,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Hugh Stange |
 | Staging | Hugh Stanislaus Stange |
 | director (staging) | Hugh Stanislaus Stange |
 
@@ -457,3 +466,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-long-road-11146): opening-night credits, orchestra and understudies.

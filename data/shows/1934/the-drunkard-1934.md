@@ -150,6 +150,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Boy"
+      performer: "Master Bracken"
+      person_id: "ibdbp-masterbracken"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -174,6 +181,10 @@ people:
       role: "Staging"
       name: "Harry Bannister"
       person_id: "43743"
+    - department: "direction"
+      role: "Director"
+      name: "Harry Bannister"
+      person_id: "43743"
     - department: "design"
       role: "scenic designer"
       name: "Franklyn Geramia Ambrose"
@@ -182,10 +193,17 @@ people:
       role: "Scenic Design"
       name: "Franklyn Geramia Ambrose"
       person_id: "36220"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Franklyn Geramia Ambrose"
+      person_id: "36220"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Fifty-fifth Street Group, Inc."
+      person_id: "pbp-fiftyfifthstreetgroupinc"
   crew: []
   orchestra: []
   replacements: []
@@ -286,6 +304,7 @@ No pre-Broadway engagement recorded.
 | Bar Fly | Sandy Strouse |
 | Boy | Eddie Bracken |
 | Boy | Bracken |
+| Boy | Master Bracken |
 | Edward Middleton | Hal Conklin |
 | Farmer Gates | Herbert Shelley |
 | Farmer Stevens | James Coyle |
@@ -320,6 +339,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harry Bannister |
 | Staging | Harry Bannister |
 | director (staging) | Harry Bannister |
 
@@ -328,12 +348,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Franklyn Geramia Ambrose |
+| Scenic Designer | Franklyn Geramia Ambrose |
 | scenic designer | Franklyn Geramia Ambrose |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Fifty-fifth Street Group, Inc. |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -385,3 +407,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Drunkard](https://en.wikipedia.org/wiki/The_Drunkard) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-drunkard-11846): opening-night credits, orchestra and understudies.

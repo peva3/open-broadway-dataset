@@ -150,6 +150,14 @@ people:
       role: "Lighting Design"
       name: "George Jenkins"
       person_id: "38939"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "George Jenkins"
+      person_id: "38939"
   producers:
     - role: "producer"
       name: "Edward Choate"
@@ -157,7 +165,19 @@ people:
     - role: "Producer"
       name: "Edward Choate"
       person_id: "27764"
-  crew: []
+  crew:
+    - role: "General Manager"
+      name: "Al Rosen"
+      person_id: "1666"
+    - role: "Company Manager"
+      name: "Lawrence Farrell"
+      person_id: "65290"
+    - role: "Stage Manager"
+      name: "Al West"
+      person_id: "pbp-alwest"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -201,7 +221,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -286,7 +305,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | George Jenkins |
+| Lighting Designer | George Jenkins |
 | Scenic Design | George Jenkins |
+| Scenic Designer | George Jenkins |
 | scenic designer | George Jenkins |
 
 ## Producing and Management
@@ -298,7 +319,12 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | Lawrence Farrell |
+| General Manager | Al Rosen |
+| Press Representative | Richard Maney |
+| Stage Manager | Al West |
 
 ## Orchestra
 
@@ -329,7 +355,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -341,3 +366,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/common-ground-1696): opening-night credits, orchestra and understudies.

@@ -279,6 +279,10 @@ people:
       role: "Director"
       name: "David Pressman"
       person_id: "22155"
+    - department: "direction"
+      role: "Managing Director for the Coronet Theatre"
+      name: "Louis A Lotito"
+      person_id: "68977"
     - department: "design"
       role: "costume designer"
       name: "Ann Roth"
@@ -301,6 +305,18 @@ people:
       person_id: "5403"
     - department: "design"
       role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Jean Rosenthal"
       person_id: "53730"
   producers:
@@ -347,6 +363,9 @@ people:
     - role: "Associate Press Representative"
       name: "Gertrude Kirschner"
       person_id: "40275"
+    - role: "Production Stage Manager"
+      name: "Mortimer Halpern"
+      person_id: "81912"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -557,6 +576,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Director | David Pressman |
+| Managing Director for the Coronet Theatre | Louis A Lotito |
 | director | David Pressman |
 
 ## Design
@@ -564,8 +584,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Lighting Design | Jean Rosenthal |
+| Lighting Designer | Jean Rosenthal |
 | Scenic Design | Ben Edwards |
+| Scenic Designer | Ben Edwards |
 | costume designer | Ann Roth |
 | lighting designer | Jean Rosenthal |
 | scenic designer | Ben Edwards |
@@ -584,7 +607,7 @@ No guest appearances recorded.
 | Associate Press Representative | Gertrude Kirschner |
 | General Manager | Irving Cooper |
 | Press Representative | Arthur Cantor, Howard Newman |
-| Production Stage Manager | Mortimer V Halpern |
+| Production Stage Manager | Mortimer Halpern, Mortimer V Halpern |
 | Stage Manager | Julian Barry |
 | associate press representative | Gertrude Kirschner |
 | general manager | Irving Cooper |
@@ -647,4 +670,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Disenchanted](https://en.wikipedia.org/wiki/The_Disenchanted) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-disenchanted-2721): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

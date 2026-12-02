@@ -249,6 +249,10 @@ people:
       role: "Musical Supervisor"
       name: "William Kraft"
       person_id: "111013"
+    - department: "music"
+      role: "Composer"
+      name: "Virgil Thomson"
+      person_id: "107771"
     - department: "writing"
       role: "playwright"
       name: "Jean Giraudoux"
@@ -562,6 +566,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Virgil Thomson |
 | Musical Supervisor | William Kraft |
 | composer | Virgil Thomson |
 | musical supervisor | William Kraft |
@@ -668,5 +673,6 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Ondine (play)](https://en.wikipedia.org/wiki/Ondine_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/ondine-2441): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

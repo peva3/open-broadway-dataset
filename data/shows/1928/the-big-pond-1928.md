@@ -117,6 +117,10 @@ people:
       role: "Staging"
       name: "Edwin H Knopf"
       person_id: "28494"
+    - department: "direction"
+      role: "Director"
+      name: "Edwin H Knopf"
+      person_id: "28494"
   producers:
     - role: "Producer"
       name: "Edwin H Knopf"
@@ -250,6 +254,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Edwin H Knopf |
 | Staging | Edwin H Knopf |
 | director (staging) | Edwin H Knopf |
 
@@ -310,3 +315,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Big Pond](https://en.wikipedia.org/wiki/The_Big_Pond) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-big-pond-10659): opening-night credits, orchestra and understudies.

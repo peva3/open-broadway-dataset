@@ -99,6 +99,10 @@ people:
       role: "Staging"
       name: "Laurence Eyre"
       person_id: "65115"
+    - department: "direction"
+      role: "Director"
+      name: "Laurence Eyre"
+      person_id: "65115"
   producers:
     - role: "producer"
       name: "Richard Herndon"
@@ -106,6 +110,9 @@ people:
     - role: "Producer"
       name: "Richard G Herndon"
       person_id: "92740"
+    - role: "Producer"
+      name: "Richard Herndon"
+      person_id: "92815"
   crew: []
   orchestra: []
   replacements: []
@@ -223,6 +230,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Laurence Eyre |
 | Staging | Laurence Eyre |
 | director (staging) | Laurence Eyre |
 
@@ -234,7 +242,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Richard G Herndon |
+| Producer | Richard G Herndon, Richard Herndon |
 | producer | Richard Herndon |
 
 ## Stage Crew
@@ -283,3 +291,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/mayfair-11079): opening-night credits, orchestra and understudies.

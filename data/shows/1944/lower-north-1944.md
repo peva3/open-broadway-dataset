@@ -253,12 +253,20 @@ people:
       role: "Staging"
       name: "David Burton"
       person_id: "21577"
+    - department: "direction"
+      role: "Director"
+      name: "David Burton"
+      person_id: "21577"
     - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
     - department: "design"
       role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Raymond Sovey"
       person_id: "91802"
   producers:
@@ -268,7 +276,16 @@ people:
     - role: "Producer"
       name: "Max J Jelin"
       person_id: "77355"
-  crew: []
+  crew:
+    - role: "General Manager"
+      name: "S Jay Kaufman"
+      person_id: "97624"
+    - role: "Stage Manager"
+      name: "Florence Aquino"
+      person_id: "33908"
+    - role: "Press Representative"
+      name: "J D Proctor"
+      person_id: "49351"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -312,7 +329,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -406,6 +422,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | David Burton |
 | Staging | David Burton |
 | director (staging) | David Burton |
 
@@ -414,6 +431,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Raymond Sovey |
+| Scenic Designer | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
@@ -425,7 +443,11 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| General Manager | S Jay Kaufman |
+| Press Representative | J D Proctor |
+| Stage Manager | Florence Aquino |
 
 ## Orchestra
 
@@ -456,7 +478,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -468,3 +489,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/lower-north-1321): opening-night credits, orchestra and understudies.

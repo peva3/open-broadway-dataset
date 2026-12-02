@@ -223,6 +223,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Bellhop, Borden Eisler"
+      performer: "Ronn Cummins"
+      person_id: "95840"
+      covers: null
+      start: null
+      end: null
+    - character: "Karen Nash, Muriel Tate, Norma Hubley"
+      performer: "Renee Orin"
+      person_id: "92215"
+      covers: null
+      start: null
+      end: null
+    - character: "Roy Hubley, Jesse Kiplinger, Sam Nash"
+      performer: "Larry Weber"
+      person_id: "64821"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -278,6 +296,26 @@ people:
       role: "Miss Stapleton's Make-Up design"
       name: "Joe Cranzano"
       person_id: "56281"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Ernest Adler"
+      person_id: "31438"
+    - department: "design"
+      role: "Miss Stapleton's Make-Up design by"
+      name: "Joe Cranzano"
+      person_id: "56281"
   producers:
     - role: "producer (original producer)"
       name: "Inc. Nancy Enterprises"
@@ -291,6 +329,9 @@ people:
     - role: "Original Producer"
       name: "Nancy Enterprises, Inc."
       person_id: "pbp-nancyenterprisesinc"
+    - role: "Producer"
+      name: "Saint Subber"
+      person_id: "ibdbp-saintsubber"
   crew:
     - role: "general manager"
       name: "C Edwin Knill"
@@ -533,9 +574,12 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Bellhop (Visitor From Mamaroneck); Borden Eisler (Visitor From Forest Hills); Waiter (Visitor From Hollywood); Waiter (Visitor From Mamaroneck) | Wisner Washam | Understudy/Swing |
+| Bellhop, Borden Eisler | Ronn Cummins | Understudy/Swing |
 | Jean McCormack (Visitor From Mamaroneck); Mimsey Hubley (Visitor From Forest Hills) | Judith Barcroft | Understudy/Swing |
 | Jesse Kiplinger (Visitor From Hollywood); Roy Hubley (Visitor From Forest Hills); Sam Nash (Visitor From Mamaroneck) | Alfred Sandor | Understudy/Swing |
 | Karen Nash (Visitor From Mamaroneck); Muriel Tate (Visitor From Hollywood); Norma Hubley (Visitor From Forest Hills) | Elizabeth Wilson | Understudy/Swing |
+| Karen Nash, Muriel Tate, Norma Hubley | Renee Orin | Understudy/Swing |
+| Roy Hubley, Jesse Kiplinger, Sam Nash | Larry Weber | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -566,10 +610,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Patricia Zipprodt |
+| Costume Designer | Patricia Zipprodt |
 | Hair Design | Ernest Adler |
+| Hair Designer | Ernest Adler |
 | Lighting Design | Jean Rosenthal |
+| Lighting Designer | Jean Rosenthal |
 | Miss Stapleton's Make-Up design | Joe Cranzano |
+| Miss Stapleton's Make-Up design by | Joe Cranzano |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | costume designer | Patricia Zipprodt |
 | hair designer | Ernest Adler |
 | lighting designer | Jean Rosenthal |
@@ -580,7 +629,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Original Producer | Nancy Enterprises, Inc. |
-| Producer | Arnold Saint Subber |
+| Producer | Arnold Saint Subber, Saint Subber |
 | producer | Subber |
 | producer (original producer) | Inc. Nancy Enterprises |
 
@@ -656,4 +705,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Plaza Suite](https://en.wikipedia.org/wiki/Plaza_Suite) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/plaza-suite-plymouth-theatre-vault-0000009595): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/plaza-suite-3124): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -134,12 +134,20 @@ people:
       role: "Staging"
       name: "George S Kaufman"
       person_id: "39348"
+    - department: "direction"
+      role: "Director"
+      name: "George S Kaufman"
+      person_id: "39348"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
       person_id: "24343"
     - department: "design"
       role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Donald Oenslager"
       person_id: "24343"
   producers:
@@ -177,6 +185,9 @@ people:
     - role: "Press Representative"
       name: "John Peter Toohey"
       person_id: "58333"
+    - role: "Assistant Stage Manager"
+      name: "Bernard Zanville"
+      person_id: "9712"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -320,6 +331,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George S Kaufman |
 | Staging | George S Kaufman |
 | director (staging) | George S Kaufman |
 
@@ -328,6 +340,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management
@@ -341,7 +354,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Stage Manager | Dane Clark, Ed Andrews |
+| Assistant Stage Manager | Bernard Zanville, Dane Clark, Ed Andrews |
 | Company Manager | Irving Schneider |
 | Press Representative | John Peter Toohey |
 | Stage Manager | Frank Coletti |
@@ -399,4 +412,5 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Of Mice and Men (play)](https://en.wikipedia.org/wiki/Of_Mice_and_Men_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/of-mice-and-men-music-box-theatre-vault-0000002676): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/of-mice-and-men-12320): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

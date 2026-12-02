@@ -145,13 +145,25 @@ people:
       role: "Mr. Jones' wig"
       name: "Alfred Barris"
       person_id: "2867"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Boyt"
+      person_id: "56949"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Robert Fletcher"
+      person_id: "94108"
+    - department: "design"
+      role: "Mr. Jones' wig by"
+      name: "Alfred Barris"
+      person_id: "2867"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "Producer"
       name: "New York City Drama Company"
-      person_id: "pbp-newyorkcitydramacompany"
+      person_id: "ibdbp-newyorkcitydramacompany"
     - role: "Original Producer"
       name: "City Center"
       person_id: "pbp-citycenter"
@@ -189,6 +201,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Robert Fletcher"
       person_id: "94108"
+    - role: "Press Representative"
+      name: "Philip Bloom"
+      person_id: "ibdbp-philipbloom"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -348,8 +363,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Robert Fletcher |
+| Costume Designer | Robert Fletcher |
 | Mr. Jones' wig | Alfred Barris |
+| Mr. Jones' wig by | Alfred Barris |
 | Scenic Design | John Boyt |
+| Scenic Designer | John Boyt |
 | costume designer | Robert Fletcher |
 | scenic designer | John Boyt |
 
@@ -368,7 +386,7 @@ No music credits recorded.
 | Assistant Stage Manager | Robert Fletcher |
 | Company Manager | Gilman Haskell |
 | General Manager | Max Allentuck |
-| Press Representative | Phillip Bloom |
+| Press Representative | Philip Bloom, Phillip Bloom |
 | Production Stage Manager | Burry Fredrik |
 | Stage Manager | MacGregor Gibb |
 | company manager | Gilman Haskell |
@@ -435,4 +453,5 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Misalliance (play)](https://en.wikipedia.org/wiki/Misalliance_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/misalliancebroadway-ethel-barrymore-theatre-1953): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/misalliance-2219): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

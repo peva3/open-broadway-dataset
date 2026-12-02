@@ -148,6 +148,10 @@ people:
       role: "Staging"
       name: "Gregory Deane"
       person_id: "41958"
+    - department: "direction"
+      role: "Director"
+      name: "Gregory Deane"
+      person_id: "41958"
     - department: "design"
       role: "scenic designer"
       name: "Alfred Bauer"
@@ -162,6 +166,14 @@ people:
       person_id: "2869"
     - department: "design"
       role: "Costume Design"
+      name: "Greta Baum"
+      person_id: "42031"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Alfred Bauer"
+      person_id: "2869"
+    - department: "design"
+      role: "Costume Designer"
       name: "Greta Baum"
       person_id: "42031"
   producers:
@@ -294,6 +306,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gregory Deane |
 | Staging | Gregory Deane |
 | director (staging) | Gregory Deane |
 
@@ -302,7 +315,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Greta Baum |
+| Costume Designer | Greta Baum |
 | Scenic Design | Alfred Bauer |
+| Scenic Designer | Alfred Bauer |
 | costume designer | Greta Baum |
 | scenic designer | Alfred Bauer |
 
@@ -358,3 +373,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/few-are-chosen-11984): opening-night credits, orchestra and understudies.

@@ -138,6 +138,10 @@ people:
       role: "Scenic Design"
       name: "Karl O Amend"
       person_id: "61923"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Karl Amend"
+      person_id: "61876"
   producers:
     - role: "producer"
       name: "Inc. O.e. Wee"
@@ -274,6 +278,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Karl O Amend |
+| Scenic Designer | Karl Amend |
 | scenic designer | Karl Amend |
 
 ## Producing and Management
@@ -330,3 +335,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-devil-of-pei-ling-12096): opening-night credits, orchestra and understudies.

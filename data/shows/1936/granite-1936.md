@@ -92,12 +92,20 @@ people:
       role: "Staging"
       name: "Charles Hammerslough"
       person_id: "16436"
+    - department: "direction"
+      role: "Director"
+      name: "Charles Hammerslough"
+      person_id: "16436"
     - department: "design"
       role: "scenic designer"
       name: "Clark Robinson"
       person_id: "18727"
     - department: "design"
       role: "Scenic Design"
+      name: "Clark Robinson"
+      person_id: "18727"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Clark Robinson"
       person_id: "18727"
   producers:
@@ -219,6 +227,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Charles Hammerslough |
 | Staging | Charles Hammerslough |
 | director (staging) | Charles Hammerslough |
 
@@ -227,6 +236,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Clark Robinson |
+| Scenic Designer | Clark Robinson |
 | scenic designer | Clark Robinson |
 
 ## Producing and Management
@@ -280,3 +290,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/granite-12057): opening-night credits, orchestra and understudies.

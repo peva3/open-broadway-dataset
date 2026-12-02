@@ -134,6 +134,10 @@ people:
       role: "Staging"
       name: "Rachel Crothers"
       person_id: "90835"
+    - department: "direction"
+      role: "Director"
+      name: "Rachel Crothers"
+      person_id: "90835"
   producers:
     - role: "producer"
       name: "John Golden"
@@ -269,6 +273,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Rachel Crothers |
 | Staging | Rachel Crothers |
 | director (staging) | Rachel Crothers |
 
@@ -328,3 +333,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [As Husbands Go](https://en.wikipedia.org/wiki/As_Husbands_Go) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/as-husbands-go-11334): opening-night credits, orchestra and understudies.

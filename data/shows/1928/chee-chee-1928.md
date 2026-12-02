@@ -277,6 +277,18 @@ people:
       role: "Orchestration"
       name: "Roy Webb"
       person_id: "96648"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lorenz Hart"
+      person_id: "68556"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Roy Webb"
+      person_id: "96648"
     - department: "writing"
       role: "bookwriter"
       name: "Herbert Fields"
@@ -285,6 +297,10 @@ people:
       role: "Source Material (\"The Son of the Grand Eunuch\")"
       name: "Charles Pettit"
       person_id: "pbp-charlespettit"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Herbert Fields"
+      person_id: "46593"
     - department: "direction"
       role: "director"
       name: "Alexander Leftwich"
@@ -321,6 +337,14 @@ people:
       role: "Miss Ford's Costume Design"
       name: "James Reynolds"
       person_id: "52087"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John F. Hawkins, Jr."
+      person_id: "pbp-johnfhawkinsjr"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John Booth Jr."
+      person_id: "56931"
   producers:
     - role: "producer"
       name: "Lew M Fields"
@@ -474,8 +498,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Richard Rodgers |
+| Lyricist | Lorenz Hart |
 | Musical Director | Roy Webb |
 | Orchestration | Roy Webb |
+| Orchestrator | Roy Webb |
 | musical director | Roy Webb |
 
 ## Direction and Choreography
@@ -492,8 +519,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John Booth Jr. |
+| Costume Designer | John Booth Jr. |
 | Miss Ford's Costume Design | James Reynolds |
 | Scenic Design | John F. Hawkins, Jr. |
+| Scenic Designer | John F. Hawkins, Jr. |
 | costume designer | John Booth Jr. |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -553,3 +582,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Chee-Chee (musical)](https://en.wikipedia.org/wiki/Chee-Chee_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/chee-chee-10724): opening-night credits, orchestra and understudies.

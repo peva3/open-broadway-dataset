@@ -155,12 +155,20 @@ people:
       role: "Staging"
       name: "Anton Bundsmann"
       person_id: "6314"
+    - department: "direction"
+      role: "Director"
+      name: "Anton Bundsmann"
+      person_id: "6314"
     - department: "design"
       role: "scenic designer"
       name: "Aline Bernstein"
       person_id: "3554"
     - department: "design"
       role: "Scenic Design"
+      name: "Aline Bernstein"
+      person_id: "3554"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Aline Bernstein"
       person_id: "3554"
   producers:
@@ -303,6 +311,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Anton Bundsmann |
 | Staging | Anton Bundsmann |
 | director (staging) | Anton Bundsmann |
 
@@ -311,6 +320,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Aline Bernstein |
+| Scenic Designer | Aline Bernstein |
 | scenic designer | Aline Bernstein |
 
 ## Producing and Management
@@ -368,3 +378,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Thunder on the Left](https://en.wikipedia.org/wiki/Thunder_on_the_Left) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/thunder-on-the-left-11784): opening-night credits, orchestra and understudies.

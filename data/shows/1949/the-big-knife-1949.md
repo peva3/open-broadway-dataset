@@ -140,6 +140,10 @@ people:
       role: "Playwright"
       name: "Clifford Odets"
       person_id: "19101"
+    - department: "writing"
+      role: "Writer"
+      name: "Clifford Odets"
+      person_id: "19101"
     - department: "direction"
       role: "director"
       name: "Lee Strasberg"
@@ -162,6 +166,14 @@ people:
       person_id: "47356"
     - department: "design"
       role: "Costume Design"
+      name: "Lucille Little"
+      person_id: "69912"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Designer"
       name: "Lucille Little"
       person_id: "69912"
   producers:
@@ -196,6 +208,12 @@ people:
     - role: "Press Representative"
       name: "Tom Weatherly"
       person_id: "105669"
+    - role: "Business Manager"
+      name: "JH Del Bondio"
+      person_id: "49908"
+    - role: "Stage Manager"
+      name: "Amby Costello"
+      person_id: "4240"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -398,7 +416,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lucille Little |
+| Costume Designer | Lucille Little |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 | costume designer | Lucille Little |
 | scenic designer | Howard Bay |
 
@@ -414,9 +434,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | James Noble |
-| Business Manager | Forrest C Haring, John H. Del Bondio |
+| Business Manager | Forrest C Haring, JH Del Bondio, John H. Del Bondio |
 | Press Representative | Tom Weatherly |
-| Stage Manager | Ambrose Costello |
+| Stage Manager | Ambrose Costello, Amby Costello |
 | assistant stage manager | James Noble |
 | press representative | Tom Weatherly |
 | stage manager | Amby Costello |
@@ -478,4 +498,5 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Big Knife (play)](https://en.wikipedia.org/wiki/The_Big_Knife_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-big-knife-national-theatre-vault-0000002805): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-big-knife-1822): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

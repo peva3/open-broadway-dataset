@@ -212,6 +212,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Broadway debut Ted Adair Dancer"
+      performer: "Carol Lawrence"
+      person_id: "14759"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -252,6 +259,10 @@ people:
       role: "Special Choreography for \"Lighting of the Sabbath Candles\""
       name: "Belle Didjah"
       person_id: "9073"
+    - department: "direction"
+      role: "Special Choreography for \"Lighting of the Sabbath Candles\" by"
+      name: "Belle Didjah"
+      person_id: "9073"
     - department: "design"
       role: "scenic designer"
       name: "Charles Elson"
@@ -270,6 +281,18 @@ people:
       person_id: "16252"
     - department: "design"
       role: "Costume Design"
+      name: "Natalie Barth Walker"
+      person_id: "83782"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Charles Elson"
+      person_id: "16252"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Charles Elson"
+      person_id: "16252"
+    - department: "design"
+      role: "Costume Designer"
       name: "Natalie Barth Walker"
       person_id: "83782"
   producers:
@@ -376,6 +399,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Broadway debut Ted Adair Dancer | Carol Lawrence |
 | Performer | Ted Adair |
 | Performer | Claire Barry |
 | Performer | Alan Shackner |
@@ -433,6 +457,7 @@ No guest appearances recorded.
 | Choreographer | Ted Adair |
 | Director | Mickey Katz |
 | Special Choreography for "Lighting of the Sabbath Candles" | Belle Didjah |
+| Special Choreography for "Lighting of the Sabbath Candles" by | Belle Didjah |
 | choreographer | Ted Adair |
 | director | Mickey Katz |
 
@@ -441,8 +466,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Natalie Barth Walker |
+| Costume Designer | Natalie Barth Walker |
 | Lighting Design | Charles Elson |
+| Lighting Designer | Charles Elson |
 | Scenic Design | Charles Elson |
+| Scenic Designer | Charles Elson |
 | costume designer | Natalie Barth Walker |
 | scenic designer | Charles Elson |
 
@@ -512,4 +540,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/borscht-capades-1956): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

@@ -547,6 +547,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "John Kumalo"
+      performer: "William Dillard"
+      person_id: "110499"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. M'kize"
+      performer: "Alma Lillie"
+      person_id: "ibdbp-almalillie"
+      covers: null
+      start: null
+      end: null
+    - character: "The Judge, Burton"
+      performer: "George Rees"
+      person_id: "ibdbp-georgerees"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -578,10 +596,30 @@ people:
       role: "Orchestrations"
       name: "Kurt Weill"
       person_id: "64241"
+    - department: "music"
+      role: "Lyricist"
+      name: "Maxwell Anderson"
+      person_id: "77521"
+    - department: "music"
+      role: "Composer"
+      name: "Kurt Weill"
+      person_id: "64241"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Kurt Weill"
+      person_id: "64241"
+    - department: "music"
+      role: "Choral Group trained by"
+      name: "Maurice Levine"
+      person_id: "77183"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Alan Paton"
       person_id: "1904"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Maxwell Anderson"
+      person_id: "77521"
     - department: "direction"
       role: "choreographer"
       name: "La Verne French"
@@ -612,6 +650,14 @@ people:
       person_id: "38939"
     - department: "design"
       role: "Costume Design"
+      name: "Anna Hill Johnstone"
+      person_id: "5570"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Costume Designer"
       name: "Anna Hill Johnstone"
       person_id: "5570"
   producers:
@@ -661,6 +707,9 @@ people:
     - role: "Assistant Press Representative"
       name: "Arthur Cantor"
       person_id: "6901"
+    - role: "Assistant to Mr. Mamoulian on casting"
+      name: "Edward Brinkmann"
+      person_id: "27724"
   orchestra:
     - instrument: "viola"
       performer: "Alexander Solomon"
@@ -749,6 +798,10 @@ people:
     - instrument: "Viola"
       performer: "Ted Isreal"
       person_id: "pbp-tedisreal"
+      chair: null
+    - instrument: "Bass"
+      performer: "William Feinbloom"
+      person_id: "ibdbp-williamfeinbloom"
       chair: null
   replacements: []
   guest_appearances: []
@@ -1011,13 +1064,16 @@ Roles are alphabetical; the source does not preserve billing order.
 | James Jarvis | Guy Spaull | Understudy/Swing |
 | Johannes Pafuri | Roy Allen | Understudy/Swing |
 | John Kumalo | William C Smith | Understudy/Swing |
+| John Kumalo | William Dillard | Understudy/Swing |
 | John Kumalo; Stephen Kumalo | William Marshall | Understudy/Swing |
 | Linda | Sibol Cain | Understudy/Swing |
 | Matthew Kumalo | Van Prince | Understudy/Swing |
 | Mrs. M'kize | Lucretia West | Understudy/Swing |
+| Mrs. M'kize | Alma Lillie | Understudy/Swing |
 | Nita | Yvonne Coleman | Understudy/Swing |
 | Stephen Kumalo | Joseph James | Understudy/Swing |
 | The Judge | John W Stanley | Understudy/Swing |
+| The Judge, Burton | George Rees | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1032,8 +1088,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choral Group Trainer | Maurice Levine |
+| Choral Group trained by | Maurice Levine |
+| Composer | Kurt Weill |
 | Conductor | Maurice Levine |
+| Lyricist | Maxwell Anderson |
 | Orchestrations | Kurt Weill |
+| Orchestrator | Kurt Weill |
 | composer | Kurt Weill |
 | lyricist | Maxwell Anderson |
 | musical director | Maurice Levine |
@@ -1053,7 +1113,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Anna Hill Johnstone |
+| Costume Designer | Anna Hill Johnstone |
 | Scenic Design | George Jenkins |
+| Scenic Designer | George Jenkins |
 | costume designer | Anna Hill Johnstone |
 | scenic designer | George Jenkins |
 
@@ -1070,6 +1132,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Press Representative | Arthur Cantor, Walter Alford |
 | Assistant Stage Manager | Roy Allen |
+| Assistant to Mr. Mamoulian on casting | Edward Brinkmann |
 | Business Manager | Victor Samrock |
 | General Stage Manager | Andy Anderson |
 | Press Representative | William Fields |
@@ -1085,7 +1148,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Bass | William Finebloom |
+| Bass | William Feinbloom, William Finebloom |
 | Bassoon, Clarinet, Alto Saxaphone | Maurice Kogan |
 | Cello | Leopold Teraspulsky, Shepard Coleman |
 | Flute, Clarinet, 1st Saxaphone | Don Hammond |
@@ -1173,5 +1236,6 @@ On the still-dark morning of the execution, Stephen waits alone for the clock to
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Lost in the Stars (1949 musical)](https://en.wikipedia.org/wiki/Lost_in_the_Stars_%281949_musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/lost-in-the-stars-music-box-theatre-vault-0000002650): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/lost-in-the-stars-2128): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

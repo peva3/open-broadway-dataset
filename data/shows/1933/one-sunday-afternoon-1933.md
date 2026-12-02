@@ -190,12 +190,20 @@ people:
       role: "Staging"
       name: "Leo Bulgakov"
       person_id: "66044"
+    - department: "direction"
+      role: "Director"
+      name: "Leo Bulgakov"
+      person_id: "66044"
     - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
     - department: "design"
       role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Raymond Sovey"
       person_id: "91802"
   producers:
@@ -208,6 +216,9 @@ people:
     - role: "Producer"
       name: "Leslie J Spiller"
       person_id: "66705"
+    - role: "Producer"
+      name: "Leslie Spiller"
+      person_id: "66768"
   crew: []
   orchestra: []
   replacements: []
@@ -348,6 +359,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Leo Bulgakov |
 | Staging | Leo Bulgakov |
 | director (staging) | Leo Bulgakov |
 
@@ -356,13 +368,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Raymond Sovey |
+| Scenic Designer | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Leo Peters, Leslie J Spiller |
+| Producer | Leo Peters, Leslie J Spiller, Leslie Spiller |
 | producer | Leslie Spiller |
 
 ## Stage Crew
@@ -411,3 +424,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [One Sunday Afternoon](https://en.wikipedia.org/wiki/One_Sunday_Afternoon) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/one-sunday-afternoon-11720): opening-night credits, orchestra and understudies.

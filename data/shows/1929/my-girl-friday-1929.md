@@ -141,6 +141,10 @@ people:
       role: "Staging"
       name: "William A Grew"
       person_id: "110152"
+    - department: "direction"
+      role: "Director"
+      name: "William A Grew"
+      person_id: "110152"
   producers:
     - role: "producer"
       name: "Inc. Schnebbe-Bacon"
@@ -270,6 +274,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | William A Grew |
 | Staging | William A Grew |
 | director (staging) | William A Grew |
 
@@ -329,3 +334,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/my-girl-friday-10850): opening-night credits, orchestra and understudies.

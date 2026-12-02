@@ -38,6 +38,10 @@ people:
       role: "composer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - department: "music"
+      role: "Composer"
+      name: "Godard"
+      person_id: "pbp-godard"
     - department: "writing"
       role: "playwright"
       name: "Henry Brant"
@@ -64,6 +68,14 @@ people:
       person_id: "99304"
     - department: "design"
       role: "Costume Design"
+      name: "Sergei Soudeikine"
+      person_id: "99304"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Sergei Soudeikine"
+      person_id: "99304"
+    - department: "design"
+      role: "Costume Designer"
       name: "Sergei Soudeikine"
       person_id: "99304"
   producers:
@@ -177,6 +189,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Godard |
 | composer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Direction and Choreography
@@ -191,7 +204,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Sergei Soudeikine |
+| Costume Designer | Sergei Soudeikine |
 | Scenic Design | Sergei Soudeikine |
+| Scenic Designer | Sergei Soudeikine |
 | scenic designer | Sergei Soudeikine |
 
 ## Producing and Management
@@ -249,3 +264,4 @@ Flags: `no-cast`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/reminiscence-11963): opening-night credits, orchestra and understudies.

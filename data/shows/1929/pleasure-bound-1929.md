@@ -653,6 +653,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Lucille Osborn"
+      person_id: "ibdbp-lucilleosborn"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -689,8 +696,36 @@ people:
       role: "Orchestration"
       name: "Emil Gerstenberger"
       person_id: "30584"
+    - department: "music"
+      role: "Composer"
+      name: "Muriel Pollock"
+      person_id: "82978"
+    - department: "music"
+      role: "Lyricist"
+      name: "Max Leif"
+      person_id: "pbp-maxleif"
+    - department: "music"
+      role: "Lyricist"
+      name: "Nathaniel Lief"
+      person_id: "83970"
+    - department: "music"
+      role: "Lyricist"
+      name: "Harold Atteridge"
+      person_id: "43205"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Emil Gerstenberger"
+      person_id: "30584"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Archey Bleyer"
+      person_id: "6448"
     - department: "writing"
       role: "bookwriter"
+      name: "Harold Atteridge"
+      person_id: "43205"
+    - department: "writing"
+      role: "Book Writer"
       name: "Harold Atteridge"
       person_id: "43205"
     - department: "direction"
@@ -713,6 +748,10 @@ people:
       role: "Choreographer"
       name: "John Boyle"
       person_id: "56947"
+    - department: "direction"
+      role: "Director"
+      name: "Lew Morton"
+      person_id: "66964"
     - department: "design"
       role: "costume designer"
       name: "Ernest Schrapps"
@@ -729,6 +768,14 @@ people:
       role: "Costume Design"
       name: "Ernest Schrapps"
       person_id: "31577"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ernest Schrapps"
+      person_id: "31577"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -739,6 +786,9 @@ people:
     - role: "Producer"
       name: "JJ Shubert"
       person_id: "49938"
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
   crew: []
   orchestra: []
   replacements: []
@@ -882,6 +932,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Rosa Kay |
 | Ensemble | Ruth Parker |
 | Ensemble | Sherry Frayne |
+| Ensemble | Lucille Osborn |
 | First Girl; Ensemble | Betty Dair |
 | First Revenue Officer | James Thompson |
 | First Revenue Officer | James Thompson |
@@ -933,8 +984,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Muriel Pollock |
+| Lyricist | Harold Atteridge, Max Leif, Nathaniel Lief |
 | Musical Director | Harold Stern |
 | Orchestration | Archey Bleyer, Emil Gerstenberger |
+| Orchestrator | Archey Bleyer, Emil Gerstenberger |
 | composer | Muriel Pollock |
 | composer (additional music) | Maurice Rubens |
 | lyricist | Nathaniel Lief |
@@ -946,6 +1000,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Busby Berkeley, John Boyle |
+| Director | Lew Morton |
 | Staging | Lew Morton |
 | choreographer | John Boyle |
 | director (staging) | Lew Morton |
@@ -955,7 +1010,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ernest Schrapps |
+| Costume Designer | Ernest Schrapps |
 | Scenic Design | Watson Barratt |
+| Scenic Designer | Watson Barratt |
 | costume designer | Ernest Schrapps |
 | scenic designer | Watson Barratt |
 
@@ -963,7 +1020,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | JJ Shubert, Lee Shubert |
+| Producer | JJ Shubert, Lee Shubert, Messrs. Shubert (Lee and J. J.) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -1017,3 +1074,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/pleasure-bound-10851): opening-night credits, orchestra and understudies.

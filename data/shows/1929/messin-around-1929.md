@@ -185,6 +185,14 @@ people:
       role: "lyricist"
       name: "Perry Bradford"
       person_id: "88928"
+    - department: "music"
+      role: "Composer"
+      name: "Jimmy Johnson"
+      person_id: "55667"
+    - department: "music"
+      role: "Lyricist"
+      name: "Perry Bradford"
+      person_id: "88928"
     - department: "direction"
       role: "director"
       name: "Eddie Rector"
@@ -204,6 +212,9 @@ people:
     - role: "Producer"
       name: "Louis Isquith"
       person_id: "pbp-louisisquith"
+    - role: "Producer"
+      name: "Louis I Isquith"
+      person_id: "69129"
   crew: []
   orchestra: []
   replacements: []
@@ -330,6 +341,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Jimmy Johnson |
+| Lyricist | Perry Bradford |
 | lyricist | Perry Bradford |
 
 ## Direction and Choreography
@@ -347,7 +360,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Louis Isquith |
+| Producer | Louis I Isquith, Louis Isquith |
 | producer | Louis I Isquith |
 
 ## Stage Crew
@@ -398,3 +411,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/messin-around-10892): opening-night credits, orchestra and understudies.

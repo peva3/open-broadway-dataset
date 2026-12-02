@@ -178,12 +178,23 @@ people:
       role: "bookwriter"
       name: "Michael Gold"
       person_id: "78706"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Michael Gold"
+      person_id: "78706"
     - department: "direction"
       role: "director (staging)"
       name: "Edward Massey"
       person_id: "28119"
+    - department: "direction"
+      role: "Director"
+      name: "Edward Massey"
+      person_id: "28119"
   producers:
     - role: "producer"
+      name: "New Playwrights Theatre"
+      person_id: "84485"
+    - role: "Producer"
       name: "New Playwrights Theatre"
       person_id: "84485"
   crew: []
@@ -316,6 +327,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Edward Massey |
 | director (staging) | Edward Massey |
 
 ## Design
@@ -326,6 +338,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | New Playwrights Theatre |
 | producer | New Playwrights Theatre |
 
 ## Stage Crew
@@ -374,3 +387,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/hoboken-blues-10583): opening-night credits, orchestra and understudies.

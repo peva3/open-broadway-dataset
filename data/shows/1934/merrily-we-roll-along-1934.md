@@ -712,6 +712,10 @@ people:
       role: "Staging"
       name: "George S Kaufman"
       person_id: "39348"
+    - department: "direction"
+      role: "Director"
+      name: "George S Kaufman"
+      person_id: "39348"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
@@ -726,6 +730,14 @@ people:
       person_id: "55771"
     - department: "design"
       role: "Costume Design"
+      name: "John Hambleton"
+      person_id: "57643"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
       name: "John Hambleton"
       person_id: "57643"
   producers:
@@ -946,6 +958,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George S Kaufman |
 | Staging | George S Kaufman |
 | director (staging) | George S Kaufman |
 
@@ -954,7 +967,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John Hambleton |
+| Costume Designer | John Hambleton |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | John Hambleton |
 | scenic designer | Jo Mielziner |
 
@@ -1010,3 +1025,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Merrily We Roll Along (play)](https://en.wikipedia.org/wiki/Merrily_We_Roll_Along_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/merrily-we-roll-along-11921): opening-night credits, orchestra and understudies.

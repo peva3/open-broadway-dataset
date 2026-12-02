@@ -114,6 +114,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Waiter"
+      performer: "Charles Scott"
+      person_id: "16963"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -125,7 +132,7 @@ people:
     - department: "writing"
       role: "Writer"
       name: "Harold Goldman"
-      person_id: "pbp-haroldgoldman"
+      person_id: "ibdbp-haroldgoldman"
     - department: "writing"
       role: "Writer"
       name: "Mildred Harris"
@@ -146,10 +153,20 @@ people:
       role: "Scenic Design"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "Producer"
       name: "Mackenna, Mayer and Mielziner"
       person_id: "pbp-mackennamayerandmielziner"
+    - role: "Producer"
+      name: "Mayer"
+      person_id: "82394"
+    - role: "Producer"
+      name: "Jo Mielziner"
+      person_id: "55771"
   crew:
     - role: "press representative"
       name: "Bernard Simon"
@@ -265,6 +282,7 @@ No pre-Broadway engagement recorded.
 | Tony | Edward Marr |
 | Vincent Cummings | Richard Sterling |
 | Waiter | Charles Scot |
+| Waiter | Charles Scott |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -296,13 +314,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Mackenna, Mayer and Mielziner |
+| Producer | Jo Mielziner, Mackenna, Mayer and Mielziner, Mayer |
 
 ## Stage Crew
 
@@ -355,3 +374,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/co-respondent-unknown-12089): opening-night credits, orchestra and understudies.

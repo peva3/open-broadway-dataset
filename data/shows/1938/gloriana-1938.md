@@ -311,6 +311,10 @@ people:
       role: "composer"
       name: "Thomas Jefferson Scott"
       person_id: "104573"
+    - department: "music"
+      role: "Composer"
+      name: "Thomas Jefferson Scott"
+      person_id: "104573"
     - department: "writing"
       role: "playwright"
       name: "Ferdinand Bruckner"
@@ -327,12 +331,20 @@ people:
       role: "Staging"
       name: "Tom Powers"
       person_id: "105570"
+    - department: "direction"
+      role: "Director"
+      name: "Tom Powers"
+      person_id: "105570"
     - department: "design"
       role: "scenic designer"
       name: "Harry Horner"
       person_id: "44060"
     - department: "design"
       role: "Scenic Design"
+      name: "Harry Horner"
+      person_id: "99427"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Harry Horner"
       person_id: "99427"
   producers:
@@ -344,6 +356,9 @@ people:
       person_id: "pbp-theatrehouseinc"
   crew:
     - role: "production manager"
+      name: "Garret H Leverton"
+      person_id: "37626"
+    - role: "Production Manager"
       name: "Garret H Leverton"
       person_id: "37626"
   orchestra: []
@@ -498,12 +513,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Thomas Jefferson Scott |
 | composer | Thomas Jefferson Scott |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Tom Powers |
 | Staging | Tom Powers |
 | director (staging) | Tom Powers |
 
@@ -512,6 +529,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Harry Horner |
+| Scenic Designer | Harry Horner |
 | scenic designer | Harry Horner |
 
 ## Producing and Management
@@ -525,6 +543,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Garret H Leverton |
 | production manager | Garret H Leverton |
 
 ## Orchestra
@@ -571,3 +590,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Gloriana (play)](https://en.wikipedia.org/wiki/Gloriana_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/gloriana-11216): opening-night credits, orchestra and understudies.

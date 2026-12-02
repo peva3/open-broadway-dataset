@@ -137,12 +137,24 @@ people:
       role: "Playwright"
       name: "Michael Kanin"
       person_id: "78832"
+    - department: "writing"
+      role: "Writer"
+      name: "Fay Kanin"
+      person_id: "33515"
+    - department: "writing"
+      role: "Writer"
+      name: "Michael Kanin"
+      person_id: "78832"
     - department: "direction"
       role: "director (staging)"
       name: "Michael Gordon"
       person_id: "78712"
     - department: "direction"
       role: "Staging"
+      name: "Michael Gordon"
+      person_id: "78712"
+    - department: "direction"
+      role: "Director"
       name: "Michael Gordon"
       person_id: "78712"
     - department: "design"
@@ -161,6 +173,14 @@ people:
       role: "Costume Design"
       name: "Frank Thompson"
       person_id: "36014"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Charles Elson"
+      person_id: "16252"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Frank Thompson"
+      person_id: "36014"
   producers:
     - role: "producer"
       name: "Albert W Selden"
@@ -171,6 +191,9 @@ people:
     - role: "Producer"
       name: "Morton Gottlieb"
       person_id: "81933"
+    - role: "Producer"
+      name: "Albert W Selden"
+      person_id: "2276"
   crew:
     - role: "stage manager"
       name: "James Awe"
@@ -298,6 +321,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Michael Gordon |
 | Staging | Michael Gordon |
 | director (staging) | Michael Gordon |
 
@@ -306,7 +330,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Frank Thompson |
+| Costume Designer | Frank Thompson |
 | Scenic Design | Charles Elson |
+| Scenic Designer | Charles Elson |
 | costume designer | Frank Thompson |
 | scenic designer | Charles Elson |
 
@@ -314,7 +340,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Albert Selden, Morton Gottlieb |
+| Producer | Albert Selden, Albert W Selden, Morton Gottlieb |
 | producer | Albert W Selden |
 
 ## Stage Crew
@@ -366,3 +392,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/his-and-hers-2431): opening-night credits, orchestra and understudies.

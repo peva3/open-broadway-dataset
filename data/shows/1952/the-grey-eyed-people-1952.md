@@ -169,6 +169,10 @@ people:
       role: "Staging"
       name: "Morton DaCosta"
       person_id: "81930"
+    - department: "direction"
+      role: "Director"
+      name: "Morton DaCosta"
+      person_id: "81930"
     - department: "design"
       role: "scenic designer"
       name: "Eldon Elder"
@@ -189,6 +193,18 @@ people:
       role: "Costume Design"
       name: "Noel Taylor"
       person_id: "85110"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Eldon Elder"
+      person_id: "28962"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Eldon Elder"
+      person_id: "28962"
   producers:
     - role: "producer"
       name: "Albert W Selden"
@@ -196,7 +212,22 @@ people:
     - role: "Producer"
       name: "Albert Selden"
       person_id: "2236"
-  crew: []
+    - role: "Producer"
+      name: "Albert W Selden"
+      person_id: "2276"
+  crew:
+    - role: "General Manager"
+      name: "SM Handelsman"
+      person_id: "97709"
+    - role: "Stage Manager"
+      name: "Peter Zeisler"
+      person_id: "89495"
+    - role: "Stage Manager"
+      name: "Rosemary Prinz"
+      person_id: "96299"
+    - role: "Press Representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -240,7 +271,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -322,6 +352,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Morton DaCosta |
 | Staging | Morton DaCosta |
 | director (staging) | Morton Da Costa |
 
@@ -330,8 +361,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Noel Taylor |
+| Costume Designer | Noel Taylor |
 | Lighting Design | Eldon Elder |
+| Lighting Designer | Eldon Elder |
 | Scenic Design | Eldon Elder |
+| Scenic Designer | Eldon Elder |
 | costume designer | Noel Taylor |
 | scenic designer | Eldon Elder |
 
@@ -339,12 +373,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Albert Selden |
+| Producer | Albert Selden, Albert W Selden |
 | producer | Albert W Selden |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| General Manager | SM Handelsman |
+| Press Representative | Ben Kornzweig |
+| Stage Manager | Peter Zeisler, Rosemary Prinz |
 
 ## Orchestra
 
@@ -375,7 +413,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -387,3 +424,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-grey-eyed-people-2204): opening-night credits, orchestra and understudies.

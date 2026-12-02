@@ -38,6 +38,10 @@ people:
       role: "composer"
       name: "Nicolas Nabokoff"
       person_id: "84762"
+    - department: "music"
+      role: "Composer"
+      name: "Nicolas Nabokoff"
+      person_id: "84762"
     - department: "writing"
       role: "playwright"
       name: "Archibald MacLeish"
@@ -77,6 +81,9 @@ people:
     - role: "Producer"
       name: "S Hurok"
       person_id: "97617"
+    - role: "Producer"
+      name: "The Ballet Russe"
+      person_id: "pbp-theballetrusse"
   crew: []
   orchestra: []
   replacements: []
@@ -181,6 +188,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Nicolas Nabokoff |
 | composer | Nicolas Nabokoff |
 
 ## Direction and Choreography
@@ -203,7 +211,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | S Hurok |
+| Producer | S Hurok, The Ballet Russe |
 | producer | Russe |
 
 ## Stage Crew
@@ -254,3 +262,4 @@ Flags: `no-cast`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/union-pacific-9719): opening-night credits, orchestra and understudies.

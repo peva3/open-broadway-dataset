@@ -280,6 +280,18 @@ people:
       role: "Costume Design"
       name: "Lucinda Ballard"
       person_id: "69975"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "Producer"
       name: "Joshua Logan"
@@ -321,6 +333,9 @@ people:
     - role: "Press Representative"
       name: "Abner D Klipstein"
       person_id: "598"
+    - role: "General Manager for the Martin Beck Theatre"
+      name: "Louis A Lotito"
+      person_id: "68977"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -513,8 +528,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lucinda Ballard |
+| Costume Designer | Lucinda Ballard |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | Lucinda Ballard |
 | scenic designer | Jo Mielziner |
 
@@ -530,6 +548,7 @@ No music credits recorded.
 | --- | --- |
 | Company Manager | Harry Kline |
 | General Manager | Herman Bernstein |
+| General Manager for the Martin Beck Theatre | Louis A Lotito |
 | Press Representative | Abner D Klipstein, Leo Freedman |
 | Production Stage Manager | Alan Anderson |
 | Stage Manager | Robert Linden |
@@ -598,4 +617,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-wisteria-trees-2139): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

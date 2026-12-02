@@ -565,8 +565,28 @@ people:
       role: "Vocal Arrangements"
       name: "Kurt Weill"
       person_id: "64241"
+    - department: "music"
+      role: "Composer"
+      name: "Kurt Weill"
+      person_id: "64241"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ira Gershwin"
+      person_id: "48353"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Kurt Weill"
+      person_id: "64241"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Kurt Weill"
+      person_id: "64241"
     - department: "writing"
       role: "bookwriter"
+      name: "Moss Hart"
+      person_id: "81986"
+    - department: "writing"
+      role: "Book Writer"
       name: "Moss Hart"
       person_id: "81986"
     - department: "direction"
@@ -585,6 +605,14 @@ people:
       role: "Choreographer"
       name: "Albertina Rasch"
       person_id: "2325"
+    - department: "direction"
+      role: "Director"
+      name: "Moss Hart"
+      person_id: "81986"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Agnes Roy"
+      person_id: "1375"
     - department: "design"
       role: "costume designer"
       name: "Irene Sharaff"
@@ -605,6 +633,18 @@ people:
       role: "Gown Designer"
       name: "Hattie Carnegie"
       person_id: "44626"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Hassard Short"
+      person_id: "44615"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Harry Horner"
+      person_id: "99427"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Irene Sharaff"
+      person_id: "48549"
   producers:
     - role: "Producer"
       name: "Sam H Harris"
@@ -671,6 +711,14 @@ people:
     - instrument: "assistant to mr. horner"
       performer: "Lester Polakov"
       person_id: "66863"
+      chair: null
+    - instrument: "Assistant to Mr. Horner"
+      performer: "Lester Polakov"
+      person_id: "66863"
+      chair: null
+    - instrument: "Assistant to Mr. Horner"
+      performer: "Dick Bernstein"
+      person_id: "ibdbp-dickbernstein"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -869,9 +917,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Kurt Weill |
+| Lyricist | Ira Gershwin |
 | Musical Director | Maurice Abravanel |
 | Orchestrations | Kurt Weill |
+| Orchestrator | Kurt Weill |
 | Vocal Arrangements | Kurt Weill |
+| Vocal arrangements by | Kurt Weill |
 | composer | Kurt Weill |
 | orchestrator | Kurt Weill |
 
@@ -879,7 +931,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant. to the Choreographer | Agnes Roy |
 | Choreographer | Albertina Rasch |
+| Director | Moss Hart |
 | Musical Staging | Hassard Short |
 | Staging | Moss Hart |
 | assistant to the choreographer | Agnes Roy |
@@ -889,9 +943,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Irene Sharaff |
+| Costume Designer | Irene Sharaff |
 | Gown Designer | Hattie Carnegie |
 | Lighting Design | Hassard Short |
+| Lighting Designer | Hassard Short |
 | Scenic Design | Harry Horner |
+| Scenic Designer | Harry Horner |
 | costume designer | Irene Sharaff |
 
 ## Producing and Management
@@ -925,6 +982,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Horner | Dick Bernstein, Lester Polakov |
 | assistant to mr. horner | Lester Polakov |
 
 ## Other Credits
@@ -969,3 +1027,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Lady in the Dark](https://en.wikipedia.org/wiki/Lady_in_the_Dark) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/lady-in-the-dark-1275): opening-night credits, orchestra and understudies.

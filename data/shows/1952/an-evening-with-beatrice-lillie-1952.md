@@ -120,6 +120,10 @@ people:
       role: "Director"
       name: "Edward D Dowling"
       person_id: "27799"
+    - department: "direction"
+      role: "Director"
+      name: "Edward Duryea Dowling"
+      person_id: "27831"
     - department: "design"
       role: "scenic designer"
       name: "Rolf Gerard"
@@ -128,10 +132,17 @@ people:
       role: "Scenic Design"
       name: "Rolf Gerard"
       person_id: "95537"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Rolf Gerard"
+      person_id: "95537"
   producers:
     - role: "Producer"
       name: "Edward D Dowling"
       person_id: "27799"
+    - role: "Producer"
+      name: "Edward Duryea Dowling"
+      person_id: "27831"
   crew:
     - role: "assistant stage manager"
       name: "John Philip"
@@ -161,6 +172,12 @@ people:
       name: "Nat N Dorfman"
       person_id: "83740"
     - role: "Press"
+      name: "Irvin Dorfman"
+      person_id: "48704"
+    - role: "Press Representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
+    - role: "Press Representative"
       name: "Irvin Dorfman"
       person_id: "48704"
   orchestra: []
@@ -283,7 +300,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Director | Edward D Dowling |
+| Director | Edward D Dowling, Edward Duryea Dowling |
 | director | Edward Duryea Dowling |
 
 ## Design
@@ -291,13 +308,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Rolf Gerard |
+| Scenic Designer | Rolf Gerard |
 | scenic designer | Rolf Gerard |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Edward D Dowling |
+| Producer | Edward D Dowling, Edward Duryea Dowling |
 
 ## Stage Crew
 
@@ -306,7 +324,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | Ellen Blume, John Philip |
 | Company Manager | Louis Epstein |
 | Press | Irvin Dorfman |
-| Press Representative | Nat N Dorfman |
+| Press Representative | Irvin Dorfman, Nat Dorfman, Nat N Dorfman |
 | Production Stage Manager | Milton Stern |
 | assistant stage manager | John Philip |
 | company manager | Louis Epstein |
@@ -360,3 +378,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/an-evening-with-beatrice-lillie-2337): opening-night credits, orchestra and understudies.

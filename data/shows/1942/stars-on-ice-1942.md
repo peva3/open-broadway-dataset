@@ -680,6 +680,18 @@ people:
       role: "Lighting Design"
       name: "Eugene Braun"
       person_id: "32321"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Bruno Maine"
+      person_id: "13280"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Eugene Braun"
+      person_id: "32321"
   producers:
     - role: "producer"
       name: "Arthur M Wirtz"
@@ -900,8 +912,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lucinda Ballard |
+| Costume Designer | Lucinda Ballard |
 | Lighting Design | Eugene Braun |
+| Lighting Designer | Eugene Braun |
 | Scenic Design | Bruno Maine |
+| Scenic Designer | Bruno Maine |
 | costume designer | Lucinda Ballard |
 | lighting designer | Eugene Braun |
 | scenic designer | Bruno Maine |
@@ -958,3 +973,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/stars-on-ice-1207): opening-night credits, orchestra and understudies.

@@ -142,6 +142,10 @@ people:
       role: "Scenic Design"
       name: "Phil Raiguel"
       person_id: "89612"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Phil Raiguel"
+      person_id: "89612"
   producers:
     - role: "Producer"
       name: "Jack Kirkland"
@@ -275,6 +279,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Phil Raiguel |
+| Scenic Designer | Phil Raiguel |
 | scenic designer | Phil Raiguel |
 
 ## Producing and Management
@@ -330,3 +335,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/mr-adam-1837): opening-night credits, orchestra and understudies.

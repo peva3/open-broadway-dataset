@@ -52,7 +52,16 @@ people:
     - role: "Producer"
       name: "S Hurok"
       person_id: "97617"
-  crew: []
+  crew:
+    - role: "Company Manager"
+      name: "Irving Deakin"
+      person_id: "ibdbp-irvingdeakin"
+    - role: "Stage Manager"
+      name: "Carmen Capalbo"
+      person_id: "14604"
+    - role: "Press Representative"
+      name: "Martin Feinstein"
+      person_id: "75249"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -96,7 +105,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -175,7 +183,11 @@ No design credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | Irving Deakin |
+| Press Representative | Martin Feinstein |
+| Stage Manager | Carmen Capalbo |
 
 ## Orchestra
 
@@ -208,7 +220,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -220,3 +231,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/emlyn-williams-as-charles-dickens-13383): opening-night credits, orchestra and understudies.

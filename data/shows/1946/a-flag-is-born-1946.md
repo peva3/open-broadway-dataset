@@ -175,6 +175,10 @@ people:
       role: "Incidental Music"
       name: "Kurt Weill"
       person_id: "64241"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Kurt Weill"
+      person_id: "64241"
     - department: "writing"
       role: "playwright"
       name: "Ben Hecht"
@@ -213,6 +217,14 @@ people:
       person_id: "93965"
     - department: "design"
       role: "Costume Design"
+      name: "John Boyt"
+      person_id: "56949"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Davison"
+      person_id: "93965"
+    - department: "design"
+      role: "Costume Designer"
       name: "John Boyt"
       person_id: "56949"
   producers:
@@ -365,6 +377,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Kurt Weill |
+| Incidental music by | Kurt Weill |
 | composer (incidental music) | Kurt Weill |
 
 ## Direction and Choreography
@@ -381,7 +394,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John Boyt |
+| Costume Designer | John Boyt |
 | Scenic Design | Robert Davison |
+| Scenic Designer | Robert Davison |
 | costume designer | John Boyt |
 | scenic designer | Robert Davison |
 
@@ -443,3 +458,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Flag Is Born](https://en.wikipedia.org/wiki/A_Flag_Is_Born) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/a-flag-is-born-alvin-theatre-vault-0000000928): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-flag-is-born-1452): opening-night credits, orchestra and understudies.

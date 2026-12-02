@@ -135,6 +135,10 @@ people:
       role: "Staging"
       name: "Roy Hargrave"
       person_id: "96546"
+    - department: "direction"
+      role: "Director"
+      name: "Roy Hargrave"
+      person_id: "96546"
     - department: "design"
       role: "costume designer"
       name: "Elizabeth Hawes"
@@ -149,6 +153,14 @@ people:
       person_id: "55771"
     - department: "design"
       role: "Costume Design"
+      name: "Elizabeth Hawes"
+      person_id: "29596"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
       name: "Elizabeth Hawes"
       person_id: "29596"
   producers:
@@ -281,6 +293,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Roy Hargrave |
 | Staging | Roy Hargrave |
 | director (staging) | Roy Hargrave |
 
@@ -289,7 +302,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Elizabeth Hawes |
+| Costume Designer | Elizabeth Hawes |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | Elizabeth Hawes |
 | scenic designer | Jo Mielziner |
 
@@ -345,3 +360,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-room-in-red-and-white-12060): opening-night credits, orchestra and understudies.

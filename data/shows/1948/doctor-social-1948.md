@@ -120,6 +120,10 @@ people:
       role: "Staging"
       name: "Don Appell"
       person_id: "23902"
+    - department: "direction"
+      role: "Director"
+      name: "Don Appell"
+      person_id: "23902"
     - department: "design"
       role: "scenic designer"
       name: "Stewart Chaney"
@@ -130,6 +134,14 @@ people:
       person_id: "101745"
     - department: "design"
       role: "Lighting Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Stewart Chaney"
       person_id: "101745"
   producers:
@@ -258,6 +270,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Don Appell |
 | Staging | Don Appell |
 | director (staging) | Don Appell |
 
@@ -266,7 +279,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Stewart Chaney |
+| Lighting Designer | Stewart Chaney |
 | Scenic Design | Stewart Chaney |
+| Scenic Designer | Stewart Chaney |
 | scenic designer | Stewart Chaney |
 
 ## Producing and Management
@@ -321,3 +336,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/doctor-social-1655): opening-night credits, orchestra and understudies.

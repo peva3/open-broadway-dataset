@@ -252,6 +252,18 @@ people:
       role: "Costume Design"
       name: "Ann Roth"
       person_id: "5403"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
   producers:
     - role: "producer"
       name: "Roger L Stevens"
@@ -262,6 +274,9 @@ people:
     - role: "Producer"
       name: "Joel Schenker"
       person_id: "56611"
+    - role: "Producer"
+      name: "Joel W Schenker"
+      person_id: "56628"
   crew:
     - role: "production stage manager"
       name: "Henri Caubisens"
@@ -302,6 +317,9 @@ people:
     - role: "Press Representative"
       name: "Irvin Dorfman"
       person_id: "48704"
+    - role: "Press Representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -473,8 +491,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Lighting Design | Donald Oenslager |
+| Lighting Designer | Donald Oenslager |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | costume designer | Ann Roth |
 | lighting designer | Donald Oenslager |
 
@@ -482,7 +503,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Joel Schenker, Roger L Stevens |
+| Producer | Joel Schenker, Joel W Schenker, Roger L Stevens |
 | producer | Roger L Stevens |
 
 ## Stage Crew
@@ -492,7 +513,7 @@ No music credits recorded.
 | Casting | Terry Fay |
 | Company Manager | John Larson |
 | General Manager | Victor Samrock |
-| Press Representative | Irvin Dorfman, Nat N Dorfman |
+| Press Representative | Irvin Dorfman, Nat Dorfman, Nat N Dorfman |
 | Production Stage Manager | Henri Caubisens |
 | Stage Manager | Jack Woods |
 | casting | Terry Fay |
@@ -550,4 +571,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Case of Libel](https://en.wikipedia.org/wiki/A_Case_of_Libel) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-case-of-libel-3028): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

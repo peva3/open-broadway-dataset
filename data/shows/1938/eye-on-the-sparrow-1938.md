@@ -158,12 +158,20 @@ people:
       role: "Staging"
       name: "Antoinette Perry"
       person_id: "pbp-antoinetteperry"
+    - department: "direction"
+      role: "Director"
+      name: "Antoinette Perry"
+      person_id: "pbp-antoinetteperry"
     - department: "design"
       role: "scenic designer"
       name: "Emeline C Roche"
       person_id: "30543"
     - department: "design"
       role: "Scenic Design"
+      name: "Emeline C Roche"
+      person_id: "30543"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Emeline C Roche"
       person_id: "30543"
   producers:
@@ -298,6 +306,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Antoinette Perry |
 | Staging | Antoinette Perry |
 
 ## Design
@@ -305,6 +314,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Emeline C Roche |
+| Scenic Designer | Emeline C Roche |
 | scenic designer | Emeline C Roche |
 
 ## Producing and Management
@@ -359,3 +369,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/eye-on-the-sparrow-12347): opening-night credits, orchestra and understudies.

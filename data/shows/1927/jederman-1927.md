@@ -234,6 +234,10 @@ people:
       role: "composer"
       name: "Einar Nilson"
       person_id: "28825"
+    - department: "music"
+      role: "Composer"
+      name: "Einar Nilson"
+      person_id: "28825"
     - department: "writing"
       role: "playwright"
       name: "Hugo Von Hofmannstahl"
@@ -385,6 +389,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Einar Nilson |
 | composer | Einar Nilson |
 
 ## Direction and Choreography
@@ -449,3 +454,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/jederman-10514): opening-night credits, orchestra and understudies.

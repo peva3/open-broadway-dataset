@@ -374,6 +374,10 @@ people:
       role: "Choral Movement"
       name: "Martha Graham"
       person_id: "75091"
+    - department: "music"
+      role: "Choral movement by"
+      name: "Martha Graham"
+      person_id: "75091"
     - department: "writing"
       role: "playwright"
       name: "Archibald MacLeish"
@@ -390,12 +394,20 @@ people:
       role: "Staging"
       name: "James Light"
       person_id: "51810"
+    - department: "direction"
+      role: "Director"
+      name: "James Light"
+      person_id: "51810"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
     - department: "design"
       role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Jo Mielziner"
       person_id: "55771"
   producers:
@@ -405,6 +417,9 @@ people:
     - role: "Producer"
       name: "The Phoenix Theatre"
       person_id: "103864"
+    - role: "Producer"
+      name: "Phoenix Theatre, Inc."
+      person_id: "ibdbp-phoenixtheatreinc"
   crew: []
   orchestra: []
   replacements: []
@@ -567,11 +582,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choral Movement | Martha Graham |
+| Choral movement by | Martha Graham |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | James Light |
 | Staging | James Light |
 | director (staging) | James Light |
 
@@ -580,13 +597,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | The Phoenix Theatre |
+| Producer | Phoenix Theatre, Inc., The Phoenix Theatre |
 | producer | Inc. Phoenix Theatre |
 
 ## Stage Crew
@@ -635,3 +653,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Panic (play)](https://en.wikipedia.org/wiki/Panic_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/panic-9724): opening-night credits, orchestra and understudies.

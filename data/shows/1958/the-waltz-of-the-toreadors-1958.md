@@ -160,6 +160,10 @@ people:
       role: "Scenic Design"
       name: "Ben Edwards"
       person_id: "9169"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
   producers:
     - role: "producer"
       name: "Robert Whitehead"
@@ -207,6 +211,12 @@ people:
     - role: "General Press Representative"
       name: "Barry Hyams"
       person_id: "8543"
+    - role: "General Manager"
+      name: "Oscar Olesen"
+      person_id: "86252"
+    - role: "Production Stage Manager"
+      name: "Paul A Foley"
+      person_id: "87405"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -345,6 +355,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Ben Edwards |
+| Scenic Designer | Ben Edwards |
 | scenic designer | Ben Edwards |
 
 ## Producing and Management
@@ -360,9 +371,9 @@ No guest appearances recorded.
 | --- | --- |
 | Casting | Terry Fay |
 | Company Manager | Harold Kusell |
-| General Manager | Oscar E Olesen |
+| General Manager | Oscar E Olesen, Oscar Olesen |
 | General Press Representative | Barry Hyams |
-| Production Stage Manager | Paul Foley |
+| Production Stage Manager | Paul A Foley, Paul Foley |
 | Stage Manager | Norman Kean |
 | casting | Terry Fay |
 | company manager | Harold Kusell |
@@ -415,3 +426,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Waltz of the Toreadors](https://en.wikipedia.org/wiki/The_Waltz_of_the_Toreadors) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-waltz-of-the-toreadors-coronet-theatre-vault-0000004751): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-waltz-of-the-toreadors-2680): opening-night credits, orchestra and understudies.

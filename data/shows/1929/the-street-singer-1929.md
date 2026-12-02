@@ -502,10 +502,30 @@ people:
       role: "Lyricist"
       name: "Graham John"
       person_id: "41778"
+    - department: "music"
+      role: "Composer"
+      name: "John Gilbert"
+      person_id: "57554"
+    - department: "music"
+      role: "Composer"
+      name: "Nicholas Kempner"
+      person_id: "84584"
+    - department: "music"
+      role: "Composer"
+      name: "Sam Timberg"
+      person_id: "98217"
     - department: "writing"
       role: "bookwriter"
       name: "Cyrus Wood"
       person_id: "20291"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Cyrus Wood"
+      person_id: "20291"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Edgar Smith"
+      person_id: "26953"
     - department: "direction"
       role: "Director"
       name: "Busby Berkeley"
@@ -528,6 +548,18 @@ people:
       person_id: "86174"
     - department: "design"
       role: "Costume Design"
+      name: "George Barbier"
+      person_id: "38341"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Orry Kelly"
+      person_id: "86174"
+    - department: "design"
+      role: "Costume Designer"
       name: "George Barbier"
       person_id: "38341"
   producers:
@@ -715,6 +747,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | John Gilbert, Nicholas Kempner, Sam Timberg |
 | Lyricist | Graham John |
 | Musical Director | Pierre Dereeder |
 | composer | Sam Timberg |
@@ -732,7 +765,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | George Barbier, Orry Kelly |
+| Costume Designer | George Barbier, Orry Kelly |
 | Scenic Design | Watson Barratt |
+| Scenic Designer | Watson Barratt |
 | costume designer | Orry Kelly |
 | scenic designer | Watson Barratt |
 
@@ -794,3 +829,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Street Singer (musical)](https://en.wikipedia.org/wiki/The_Street_Singer_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-street-singer-9431): opening-night credits, orchestra and understudies.

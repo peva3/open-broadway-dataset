@@ -110,6 +110,10 @@ people:
       role: "Staging"
       name: "Edward Clarke Lilley"
       person_id: "27770"
+    - department: "direction"
+      role: "Director"
+      name: "Edward C Lilley"
+      person_id: "27744"
   producers:
     - role: "producer"
       name: "Abe H Halle"
@@ -237,6 +241,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Edward C Lilley |
 | Staging | Edward Clarke Lilley |
 | director (staging) | Edward C Lilley |
 
@@ -296,3 +301,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/our-wife-11730): opening-night credits, orchestra and understudies.

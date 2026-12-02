@@ -148,6 +148,10 @@ people:
       role: "Staging"
       name: "Halstead Welles"
       person_id: "42999"
+    - department: "direction"
+      role: "Director"
+      name: "Halstead Welles"
+      person_id: "42999"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
@@ -162,6 +166,14 @@ people:
       person_id: "24343"
     - department: "design"
       role: "Costume Design"
+      name: "Jean Sutherland"
+      person_id: "53768"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Designer"
       name: "Jean Sutherland"
       person_id: "53768"
   producers:
@@ -297,6 +309,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Halstead Welles |
 | Staging | Halstead Welles |
 | director (staging) | Halstead Welles |
 
@@ -305,7 +318,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jean Sutherland |
+| Costume Designer | Jean Sutherland |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | costume designer | Jean Sutherland |
 | scenic designer | Donald Oenslager |
 
@@ -361,3 +376,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/robin-landing-12316): opening-night credits, orchestra and understudies.

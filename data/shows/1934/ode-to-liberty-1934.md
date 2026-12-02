@@ -113,6 +113,10 @@ people:
       role: "Staging"
       name: "Sidney Howard"
       person_id: "100109"
+    - department: "direction"
+      role: "Director"
+      name: "Sidney Howard"
+      person_id: "100109"
     - department: "design"
       role: "scenic designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -246,6 +250,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Sidney Howard |
 | Staging | Sidney Howard |
 | director (staging) | Sidney Howard |
 
@@ -310,3 +315,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/ode-to-liberty-10437): opening-night credits, orchestra and understudies.

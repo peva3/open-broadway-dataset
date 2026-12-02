@@ -235,6 +235,18 @@ people:
       role: "Musical Director"
       name: "Ray Kavanaugh"
       person_id: "91551"
+    - department: "music"
+      role: "Composer"
+      name: "Ted Murray"
+      person_id: "103254"
+    - department: "music"
+      role: "Composer"
+      name: "Benny Davis"
+      person_id: "9495"
+    - department: "music"
+      role: "Lyricist"
+      name: "Benny Davis"
+      person_id: "9495"
     - department: "direction"
       role: "choreographer"
       name: "Marjery Fielding"
@@ -267,6 +279,14 @@ people:
       role: "Costume Design"
       name: "Bentley Wallace"
       person_id: "9514"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Kaj Velden"
+      person_id: "61706"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bentley Wallace"
+      person_id: "9514"
   producers:
     - role: "producer"
       name: "Lou Walters"
@@ -274,7 +294,16 @@ people:
     - role: "Producer"
       name: "Lou Walters"
       person_id: "68947"
-  crew: []
+  crew:
+    - role: "General Manager"
+      name: "Ralph Kravette"
+      person_id: "91102"
+    - role: "Stage Manager"
+      name: "Jerry Phillips"
+      person_id: "ibdbp-jerryphillips"
+    - role: "Press Representative"
+      name: "Dorothy Ross"
+      person_id: "25361"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -318,7 +347,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -406,6 +434,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Benny Davis, Ted Murray |
+| Lyricist | Benny Davis |
 | Musical Director | Ray Kavanaugh |
 | composer | Ted Murray |
 | musical director | Ray Kavanaugh |
@@ -424,7 +454,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Bentley Wallace |
+| Costume Designer | Bentley Wallace |
 | Scenic Design | Kaj Velden |
+| Scenic Designer | Kaj Velden |
 | costume designer | Bentley Wallace |
 | scenic designer | Kaj Velden |
 
@@ -437,7 +469,11 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| General Manager | Ralph Kravette |
+| Press Representative | Dorothy Ross |
+| Stage Manager | Jerry Phillips |
 
 ## Orchestra
 
@@ -471,7 +507,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -483,3 +518,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/take-a-bow-1313): opening-night credits, orchestra and understudies.

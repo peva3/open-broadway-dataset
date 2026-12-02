@@ -509,6 +509,10 @@ people:
       role: "Staging"
       name: "Worthington Miner"
       person_id: "112130"
+    - department: "direction"
+      role: "Director"
+      name: "C Worthington Miner"
+      person_id: "13876"
     - department: "design"
       role: "costume designer"
       name: "Eva Rapoport"
@@ -523,6 +527,14 @@ people:
       person_id: "77339"
     - department: "design"
       role: "Costume Design"
+      name: "Eva Rapoport"
+      person_id: "32664"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Max Gorelik"
+      person_id: "77339"
+    - department: "design"
+      role: "Costume Designer"
       name: "Eva Rapoport"
       person_id: "32664"
   producers:
@@ -773,6 +785,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | C Worthington Miner |
 | Staging | Worthington Miner |
 | director (staging) | C Worthington Miner |
 
@@ -781,7 +794,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Eva Rapoport |
+| Costume Designer | Eva Rapoport |
 | Scenic Design | Max Gorelik |
+| Scenic Designer | Max Gorelik |
 | costume designer | Eva Rapoport |
 | scenic designer | Max Gorelik |
 
@@ -850,3 +865,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Let Freedom Ring (play)](https://en.wikipedia.org/wiki/Let_Freedom_Ring_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/let-freedom-ring-12020): opening-night credits, orchestra and understudies.

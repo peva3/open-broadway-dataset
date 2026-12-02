@@ -141,6 +141,10 @@ people:
       role: "Staging"
       name: "Reginald Bach"
       person_id: "92018"
+    - department: "direction"
+      role: "Director"
+      name: "Reginald Bach"
+      person_id: "92018"
   producers:
     - role: "producer (in association with)"
       name: "Gilbert Miller"
@@ -285,6 +289,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Reginald Bach |
 | Staging | Reginald Bach |
 | director (staging) | Reginald Bach |
 
@@ -347,3 +352,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Our Betters (play)](https://en.wikipedia.org/wiki/Our_Betters_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/our-betters-10584): opening-night credits, orchestra and understudies.

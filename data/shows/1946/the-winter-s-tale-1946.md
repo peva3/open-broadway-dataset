@@ -290,6 +290,14 @@ people:
       role: "composer"
       name: "Anthony Bernard"
       person_id: "6127"
+    - department: "music"
+      role: "Composer"
+      name: "Anthony Bernard"
+      person_id: "6127"
+    - department: "music"
+      role: "Composer"
+      name: "Leo Russotto"
+      person_id: "pbp-leorussotto"
     - department: "writing"
       role: "playwright"
       name: "William Shakespeare"
@@ -328,6 +336,14 @@ people:
       person_id: "101745"
     - department: "design"
       role: "Costume Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Costume Designer"
       name: "Stewart Chaney"
       person_id: "101745"
   producers:
@@ -486,6 +502,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Anthony Bernard, Leo Russotto |
 | composer | Anthony Bernard |
 
 ## Direction and Choreography
@@ -502,7 +519,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Stewart Chaney |
+| Costume Designer | Stewart Chaney |
 | Scenic Design | Stewart Chaney |
+| Scenic Designer | Stewart Chaney |
 | scenic designer | Stewart Chaney |
 
 ## Producing and Management
@@ -565,3 +584,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Winter's Tale](https://en.wikipedia.org/wiki/The_Winter%27s_Tale) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-winters-tale-1763): opening-night credits, orchestra and understudies.

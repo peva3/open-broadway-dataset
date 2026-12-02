@@ -618,6 +618,26 @@ people:
       role: "Choral Director"
       name: "Robert Zeller"
       person_id: "95029"
+    - department: "music"
+      role: "Composer"
+      name: "Heitor Villa Lobos"
+      person_id: "44955"
+    - department: "music"
+      role: "Lyricist"
+      name: "Robert Wright"
+      person_id: "95018"
+    - department: "music"
+      role: "Lyricist"
+      name: "George Forrest"
+      person_id: "38737"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Frederick Hazlitt Brennan"
+      person_id: "36940"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Homer Curran"
+      person_id: "47177"
     - department: "direction"
       role: "assistant choreographer"
       name: "Gwen Verdon"
@@ -642,6 +662,10 @@ people:
       role: "Assistant Choreographer"
       name: "George Martin"
       person_id: "39096"
+    - department: "direction"
+      role: "Director"
+      name: "Jules Dassin"
+      person_id: "60849"
     - department: "design"
       role: "Scenic Design"
       name: "Howard Bay"
@@ -654,6 +678,18 @@ people:
       role: "Costume Design"
       name: "Irene Sharaff"
       person_id: "48549"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howard Bay"
+      person_id: "47356"
   producers:
     - role: "Producer"
       name: "Edwin Lester"
@@ -902,6 +938,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choral Director | Robert Zeller |
+| Composer | Heitor Villa Lobos |
+| Lyricist | George Forrest, Robert Wright |
 | Musical Director | Arthur Kay |
 | choral director | Robert Zeller |
 | lyricist | Robert Wright |
@@ -914,6 +952,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Choreographer | George Martin, Gwen Verdon |
 | Choreographer | Jack Cole |
+| Director | Jules Dassin |
 | Staging | Jules Dassin |
 | assistant choreographer | Gwen Verdon |
 | director (staging) | Jules Dassin |
@@ -923,8 +962,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Irene Sharaff |
+| Costume Designer | Irene Sharaff |
 | Lighting Design | Howard Bay |
+| Lighting Designer | Howard Bay |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 
 ## Producing and Management
 
@@ -1000,4 +1042,5 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Magdalena: a Musical Adventure](https://en.wikipedia.org/wiki/Magdalena%3A_a_Musical_Adventure) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/magdalena-ziegfeld-theatre-vault-0000011699): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/magdalena-2018): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

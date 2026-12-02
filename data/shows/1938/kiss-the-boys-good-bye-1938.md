@@ -136,6 +136,10 @@ people:
       role: "Writer"
       name: "Clare Boothe Luce"
       person_id: "18555"
+    - department: "writing"
+      role: "Writer"
+      name: "Clare Boothe"
+      person_id: "ibdbp-clareboothe"
     - department: "direction"
       role: "Director"
       name: "Antoinette Perry"
@@ -146,6 +150,10 @@ people:
       person_id: "58457"
     - department: "design"
       role: "Scenic Design"
+      name: "John Root"
+      person_id: "58457"
+    - department: "design"
+      role: "Scenic Designer"
       name: "John Root"
       person_id: "58457"
   producers:
@@ -174,6 +182,9 @@ people:
     - role: "Press Representative"
       name: "Ned Armstrong"
       person_id: "84029"
+    - role: "Stage Manager"
+      name: "Paul A Foley"
+      person_id: "87405"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -302,6 +313,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | John Root |
+| Scenic Designer | John Root |
 | scenic designer | John Root |
 
 ## Producing and Management
@@ -317,7 +329,7 @@ No music credits recorded.
 | --- | --- |
 | Assistant Stage Manager | Wyman Holmes |
 | Press Representative | Ned Armstrong |
-| Stage Manager | Paul Foley |
+| Stage Manager | Paul A Foley, Paul Foley |
 | assistant stage manager | Wyman Holmes |
 | press representative | Ned Armstrong |
 | stage manager | Paul A Foley |
@@ -365,3 +377,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/kiss-the-boys-good-bye-12381): opening-night credits, orchestra and understudies.

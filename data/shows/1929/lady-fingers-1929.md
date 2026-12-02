@@ -390,6 +390,22 @@ people:
       role: "Music Orchestrations"
       name: "Roy Webb"
       person_id: "96648"
+    - department: "music"
+      role: "Composer"
+      name: "Joseph Meyer"
+      person_id: "99436"
+    - department: "music"
+      role: "Lyricist"
+      name: "Edward Eliscu"
+      person_id: "27841"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Roy Webb"
+      person_id: "96648"
     - department: "writing"
       role: "bookwriter"
       name: "Eddie Buzzell"
@@ -398,6 +414,10 @@ people:
       role: "Source Material (from the comedy \"Easy Come, Easy Go\")"
       name: "Owen Davis"
       person_id: "86400"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Eddie Buzzell"
+      person_id: "26700"
     - department: "direction"
       role: "director (staging)"
       name: "Edgar J MacGregor"
@@ -414,6 +434,10 @@ people:
       role: "Musical Staging"
       name: "Sammy Lee"
       person_id: "98282"
+    - department: "direction"
+      role: "Director"
+      name: "Edgar J MacGregor"
+      person_id: "26915"
     - department: "design"
       role: "scenic designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -428,6 +452,14 @@ people:
       person_id: "pbp-wardandharveystudios"
     - department: "design"
       role: "Costume Design"
+      name: "Kiviette"
+      person_id: "pbp-kiviette"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ward and Harvey Studios"
+      person_id: "pbp-wardandharveystudios"
+    - department: "design"
+      role: "Costume Designer"
       name: "Kiviette"
       person_id: "pbp-kiviette"
   producers:
@@ -590,8 +622,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Joseph Meyer |
+| Lyricist | Edward Eliscu |
 | Music Orchestrations | Hans Spialek, Roy Webb |
 | Musical Director | Roy Webb |
+| Orchestrator | Hans Spialek, Roy Webb |
 | lyricist | Edward Eliscu |
 | musical director | Roy Webb |
 
@@ -599,6 +634,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Edgar J MacGregor |
 | Musical Staging | Sammy Lee |
 | Staging | Edgar MacGregor |
 | choreographer (musical staging) | Sammy Lee |
@@ -609,7 +645,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Kiviette |
+| Costume Designer | Kiviette |
 | Scenic Design | Ward and Harvey Studios |
+| Scenic Designer | Ward and Harvey Studios |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -673,3 +711,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/lady-fingers-10843): opening-night credits, orchestra and understudies.

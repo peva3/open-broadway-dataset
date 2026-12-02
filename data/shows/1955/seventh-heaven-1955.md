@@ -492,6 +492,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Streetwalker"
+      performer: "Lee Becker"
+      person_id: "ibdbp-leebecker"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Mme. Suze"
       performer: "Winifred Ainslee"
@@ -559,6 +566,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Fifi"
+      performer: "Lee Becker"
+      person_id: "ibdbp-leebecker"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -574,10 +587,26 @@ people:
       role: "Choral director"
       name: "Crane Calder"
       person_id: "20015"
+    - department: "music"
+      role: "Composer"
+      name: "Victor Young"
+      person_id: "107268"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stella Unger"
+      person_id: "101099"
     - department: "writing"
       role: "source material (based on play)"
       name: "Austin Strong"
       person_id: "7801"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Victor Wolfson"
+      person_id: "107265"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Stella Unger"
+      person_id: "101099"
     - department: "direction"
       role: "assistant to the director"
       name: "Edward Padula"
@@ -610,6 +639,10 @@ people:
       role: "Managing Director"
       name: "Louis A Lotito"
       person_id: "68977"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Lee Becker"
+      person_id: "ibdbp-leebecker"
     - department: "design"
       role: "make-up designer"
       name: "Eddie Senz"
@@ -630,6 +663,14 @@ people:
       role: "Make-Up Design"
       name: "Eddie Senz"
       person_id: "26816"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Feder"
+      person_id: "pbp-feder"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Eddie Senz"
+      person_id: "26816"
   producers:
     - role: "assistant to the producers"
       name: "John Foreman"
@@ -640,6 +681,9 @@ people:
     - role: "Producer"
       name: "William Bacher"
       person_id: "pbp-williambacher"
+    - role: "Assistant to the Producers"
+      name: "John Foreman"
+      person_id: "57469"
   crew:
     - role: "casting"
       name: "David Graham"
@@ -821,6 +865,7 @@ No pre-Broadway engagement recorded.
 | Singer | Ray Saint Jacques |
 | Streetwalker | Helena Seroy |
 | Streetwalker | Lee Theodore |
+| Streetwalker | Lee Becker |
 | Vulmir | Ferdi Hoffman |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -836,6 +881,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Diane | Gerrianne Raphael | Understudy/Swing |
 | Father Chevillon; Gobin | Walter Brandin | Understudy/Swing |
 | Fifi | Lee Theodore | Understudy/Swing |
+| Fifi | Lee Becker | Understudy/Swing |
 | Fleegle (The Rat) | Joe Flynn | Understudy/Swing |
 | Inspector | Philip Cook | Understudy/Swing |
 | Mme. Suze | Winifred Ainslee | Understudy/Swing |
@@ -854,6 +900,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choral director | Crane Calder |
+| Composer | Victor Young |
+| Lyricist | Stella Unger |
 | Musical Director | Max Meth |
 | Orchestrator | David Terry |
 
@@ -862,6 +910,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to the Director | Edward Padula |
+| Assistant. to the Choreographer | Lee Becker |
 | Choreographer | Peter Gennaro |
 | Director | John C Wilson |
 | Managing Director | Louis A Lotito |
@@ -876,7 +925,9 @@ No guest appearances recorded.
 | --- | --- |
 | Costume Design | Marcel Vertés |
 | Lighting Design | Feder |
+| Lighting Designer | Feder |
 | Make-Up Design | Eddie Senz |
+| Make-up Designer | Eddie Senz |
 | Scenic Design | Marcel Vertés |
 | make-up designer | Eddie Senz |
 
@@ -884,6 +935,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producers | John Foreman |
 | Producer | Gant Gaither, William Bacher |
 | assistant to the producers | John Foreman |
 
@@ -952,3 +1004,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/seventh-heaven-2519): opening-night credits, orchestra and understudies.

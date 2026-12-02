@@ -248,8 +248,28 @@ people:
       role: "composer"
       name: "Serge Walter"
       person_id: "99295"
+    - department: "music"
+      role: "Composer"
+      name: "Max Ewing"
+      person_id: "77323"
+    - department: "music"
+      role: "Composer"
+      name: "Lily Hyland"
+      person_id: "67649"
+    - department: "music"
+      role: "Composer"
+      name: "Serge Walter"
+      person_id: "99295"
+    - department: "music"
+      role: "Lyricist"
+      name: "Agnes Morgan"
+      person_id: "1355"
     - department: "writing"
       role: "bookwriter"
+      name: "Agnes Morgan"
+      person_id: "1355"
+    - department: "writing"
+      role: "Book Writer"
       name: "Agnes Morgan"
       person_id: "1355"
     - department: "direction"
@@ -258,6 +278,10 @@ people:
       person_id: "1355"
     - department: "direction"
       role: "Staging"
+      name: "Agnes Morgan"
+      person_id: "1355"
+    - department: "direction"
+      role: "Director"
       name: "Agnes Morgan"
       person_id: "1355"
   producers:
@@ -402,12 +426,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Lily Hyland, Max Ewing, Serge Walter |
+| Lyricist | Agnes Morgan |
 | composer | Serge Walter |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Agnes Morgan |
 | Staging | Agnes Morgan |
 | director (staging) | Agnes Morgan |
 
@@ -471,3 +498,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/grand-street-follies-1928-9805): opening-night credits, orchestra and understudies.

@@ -723,6 +723,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Tango Dancer"
+      performer: "Mlle. Amerique"
+      person_id: "ibdbp-mlleamerique"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -751,6 +758,22 @@ people:
       role: "Music Orchestrations"
       name: "Emil Gerstenberger"
       person_id: "30584"
+    - department: "music"
+      role: "Composer"
+      name: "Sigmund Romberg"
+      person_id: "100216"
+    - department: "music"
+      role: "Lyricist"
+      name: "Dorothy Donnelly"
+      person_id: "25031"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Emil Gerstenberger"
+      person_id: "30584"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Dorothy Donnelly"
+      person_id: "25031"
     - department: "direction"
       role: "choreographer"
       name: "Albertina Rasch"
@@ -771,6 +794,10 @@ people:
       role: "Choreographer"
       name: "Albertina Rasch"
       person_id: "2325"
+    - department: "direction"
+      role: "Director"
+      name: "Sam Forrest"
+      person_id: "98082"
     - department: "design"
       role: "costume designer"
       name: "Charles LeMaire"
@@ -783,6 +810,10 @@ people:
       role: "Scenic Designer"
       name: "P Dodd Ackerman"
       person_id: "86450"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Charles LeMaire"
+      person_id: "16631"
   producers:
     - role: "producer"
       name: "Alfred E Aarons"
@@ -973,6 +1004,7 @@ No pre-Broadway engagement recorded.
 | Street Singer | Frank Pandolphi |
 | Tango Dancer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Tango Dancer | Amerique |
+| Tango Dancer | Mlle. Amerique |
 | Tango Dancer | Neville |
 | The Ambassador | Luis Alberni |
 
@@ -994,8 +1026,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Sigmund Romberg |
+| Lyricist | Dorothy Donnelly |
 | Music Orchestrations | Emil Gerstenberger |
 | Musical Director | Charles Prince |
+| Orchestrator | Emil Gerstenberger |
 | bookwriter/lyricist | "i" Dorothy Donnelly |
 | lyricist | Dorothy Donnelly |
 | musical director | Charles Prince |
@@ -1006,6 +1041,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Albertina Rasch, Dave Bennett |
+| Director | Sam Forrest |
 | Staging | Sam Forrest |
 | choreographer | Albertina Rasch |
 | director (staging) | Sam Forrest |
@@ -1014,6 +1050,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | Charles LeMaire |
 | Scenic Designer | P Dodd Ackerman |
 | costume designer | Charles LeMaire |
 | scenic designer | P Dodd Ackerman |
@@ -1075,3 +1112,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/my-princess-10465): opening-night credits, orchestra and understudies.

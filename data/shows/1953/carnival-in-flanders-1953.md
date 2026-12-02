@@ -484,6 +484,34 @@ people:
       role: "Music Orchestrations"
       name: "Don Walker"
       person_id: "24133"
+    - department: "music"
+      role: "Composer"
+      name: "James Van+Heusen"
+      person_id: "52243"
+    - department: "music"
+      role: "Lyricist"
+      name: "Johnny Burke"
+      person_id: "58913"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Elie Siegmaster"
+      person_id: "29319"
+    - department: "music"
+      role: "Dance Music for \"Plundering of the Town\" by"
+      name: "Roger Adams"
+      person_id: "95337"
+    - department: "music"
+      role: "Dance Music for \"Carnival Ballet\" by"
+      name: "John Morris"
+      person_id: "58197"
+    - department: "music"
+      role: "Dance Music for \"Spanish Dance\" by"
+      name: "Elie Siegmaster"
+      person_id: "29319"
     - department: "writing"
       role: "source material (based on film)"
       name: "Jacques Feyder"
@@ -504,6 +532,10 @@ people:
       role: "Source Material"
       name: "Bernard Zimmer"
       person_id: "pbp-bernardzimmer"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Preston Sturges"
+      person_id: "90392"
     - department: "direction"
       role: "choreographer"
       name: "Helen Tamiris"
@@ -526,6 +558,14 @@ people:
       person_id: "85993"
     - department: "design"
       role: "Costume Design"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
       name: "Lucinda Ballard"
       person_id: "69975"
   producers:
@@ -584,6 +624,12 @@ people:
     - role: "Press Representative"
       name: "Robert Ganshaw"
       person_id: "94139"
+    - role: "Press Representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
+    - role: "Press Representative"
+      name: "Harvey Sabinson"
+      person_id: "ibdbp-harveysabinson"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -772,12 +818,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | James Van+Heusen |
 | Dance Music for "Carnival Ballet" | John Morris |
+| Dance Music for "Carnival Ballet" by | John Morris |
 | Dance Music for "Plundering of the Town" | Roger Adams |
+| Dance Music for "Plundering of the Town" by | Roger Adams |
 | Dance Music for "Spanish Dance" | Elie Siegmaster |
+| Dance Music for "Spanish Dance" by | Elie Siegmaster |
+| Lyricist | Johnny Burke |
 | Music Orchestrations | Don Walker |
 | Musical Director | Harold Hastings |
+| Orchestrator | Don Walker |
 | Vocal Arrangements | Elie Siegmaster |
+| Vocal arrangements by | Elie Siegmaster |
 | composer | James Van+Heusen |
 | dance music | Elie Siegmaster |
 | lyricist | Johnny Burke |
@@ -797,7 +850,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lucinda Ballard |
+| Costume Designer | Lucinda Ballard |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | costume designer | Lucinda Ballard |
 
 ## Producing and Management
@@ -814,7 +869,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Stage Manager | Al Checco |
 | General Manager | Samuel H Schwartz |
-| Press Representative | Harvey B Sabinson, Karl N Bernstein, Robert Ganshaw |
+| Press Representative | Harvey B Sabinson, Harvey Sabinson, Karl Bernstein, Karl N Bernstein, Robert Ganshaw |
 | Production Stage Manager | Fred Hebert |
 | Stage Manager | Dennis Murray |
 | assistant stage manager | Al Checco |
@@ -880,4 +935,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Carnival in Flanders (musical)](https://en.wikipedia.org/wiki/Carnival_in_Flanders_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/carnival-in-flanders-2238): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

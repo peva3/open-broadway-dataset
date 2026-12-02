@@ -40,10 +40,30 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "music"
+      role: "Conductor"
+      name: "Max Meth"
+      person_id: "77372"
+    - department: "direction"
+      role: "Director"
+      name: "Charles Walters"
+      person_id: "17119"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Bines"
+      person_id: "21548"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David Bines"
+      person_id: "21548"
   producers: []
   crew: []
-  orchestra: []
+  orchestra:
+    - instrument: "Piano"
+      performer: "Hugh Martin"
+      person_id: "47705"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -85,7 +105,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -146,15 +165,22 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Conductor | Max Meth |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Charles Walters |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Lighting Designer | David Bines |
+| Scenic Designer | David Bines |
 
 ## Producing and Management
 
@@ -166,7 +192,9 @@ No stage crew credits recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Piano | Hugh Martin |
 
 ## Other Credits
 
@@ -192,7 +220,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -205,3 +232,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/judy-garland-at-the-palace-two-a-day-1964): opening-night credits, orchestra and understudies.

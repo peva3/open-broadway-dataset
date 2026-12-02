@@ -1127,7 +1127,7 @@ people:
     - department: "design"
       role: "Costume Design"
       name: "Pauline Lawrence"
-      person_id: "pbp-paulinelawrence"
+      person_id: "ibdbp-paulinelawrence"
     - department: "design"
       role: "Costume Design"
       name: "Irene Sharaff"

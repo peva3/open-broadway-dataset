@@ -458,6 +458,90 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Jack Leigh"
+      person_id: "50413"
+      covers: null
+      start: null
+      end: null
+    - character: "J. Pierrepont Finch"
+      performer: "Len Gochman"
+      person_id: "65925"
+      covers: null
+      start: null
+      end: null
+    - character: "J. Pierrepont Finch"
+      performer: "Richard Barclay"
+      person_id: "pbp-richardbarclay"
+      covers: null
+      start: null
+      end: null
+    - character: "J. Pierrepont Finch"
+      performer: "Hal England"
+      person_id: "42882"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Jones"
+      performer: "Alice Evans"
+      person_id: "3250"
+      covers: null
+      start: null
+      end: null
+    - character: "J.B. Biggley"
+      performer: "Walter Klavun"
+      person_id: "109157"
+      covers: null
+      start: null
+      end: null
+    - character: "Smitty"
+      performer: "Fayn Le Veille"
+      person_id: "ibdbp-faynleveille"
+      covers: null
+      start: null
+      end: null
+    - character: "Smitty"
+      performer: "Carole Lindsey"
+      person_id: "ibdbp-carolelindsey"
+      covers: null
+      start: null
+      end: null
+    - character: "J.B. Biggley"
+      performer: "Bruce MacKay"
+      person_id: "13213"
+      covers: null
+      start: null
+      end: null
+    - character: "Rosemary Pillkington"
+      performer: "Anne Nathan"
+      person_id: "pbp-annenathan"
+      covers: null
+      start: null
+      end: null
+    - character: "Bud Frump"
+      performer: "Darrell Notara"
+      person_id: "21317"
+      covers: null
+      start: null
+      end: null
+    - character: "Hedy La Rue"
+      performer: "Dean Taliaferro"
+      person_id: "22598"
+      covers: null
+      start: null
+      end: null
+    - character: "J. Pierrepont Finch"
+      performer: "Ronnie Welsh"
+      person_id: "95878"
+      covers: null
+      start: null
+      end: null
+    - character: "Rosemary Pillkington"
+      performer: "Nanette Workman"
+      person_id: "pbp-nanetteworkman"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -493,6 +577,18 @@ people:
       role: "Music Orchestrations"
       name: "Robert Ginzler"
       person_id: "94155"
+    - department: "music"
+      role: "Composer"
+      name: "Frank Loesser"
+      person_id: "35685"
+    - department: "music"
+      role: "Lyricist"
+      name: "Frank Loesser"
+      person_id: "35685"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Robert Ginzler"
+      person_id: "94155"
     - department: "writing"
       role: "bookwriter"
       name: "Jack Weinstock"
@@ -501,6 +597,18 @@ people:
       role: "source material (based on book)"
       name: "Shepherd Mead"
       person_id: "99751"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Abe Burrows"
+      person_id: "554"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Jack Weinstock"
+      person_id: "50737"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Willie Gilbert"
+      person_id: "pbp-williegilbert"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Bob Fosse"
@@ -529,6 +637,14 @@ people:
       role: "Choreographer"
       name: "Hugh Lambert"
       person_id: "47694"
+    - department: "direction"
+      role: "46th Street Theatre Managing Director"
+      name: "Lester Osterman"
+      person_id: "66856"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Evelyn Greene"
+      person_id: "32893"
     - department: "design"
       role: "costume designer"
       name: "Robert Fletcher"
@@ -557,6 +673,22 @@ people:
       role: "Hair Design"
       name: "Ronald Demann"
       person_id: "95743"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Robert Fletcher"
+      person_id: "94108"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Ronnie De Mann"
+      person_id: "95855"
   producers:
     - role: "producer"
       name: "Ernest Martin"
@@ -567,6 +699,9 @@ people:
     - role: "Producer"
       name: "Feuer &amp; Martin"
       person_id: "pbp-feuerampmartin"
+    - role: "Producer"
+      name: "Feuer  Martin"
+      person_id: "33736"
   crew:
     - role: "assistant stage manager"
       name: "Darrell Notara"
@@ -628,6 +763,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Darrell Notara"
       person_id: "21317"
+    - role: "46th Street Theatre General Manager"
+      name: "Richard Horner"
+      person_id: "92828"
+    - role: "House Manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "Based on \"How To Succeed in Business Without Really Trying\" by"
+      name: "Shepherd Mead"
+      person_id: "99751"
+    - role: "Stage Manager"
+      name: "Lawrence N Kasha"
+      person_id: "65359"
+    - role: "Press Associate"
+      name: "Madi Ross"
+      person_id: "71474"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1136,12 +1286,26 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Bert Bratt | David Collyer | Understudy/Swing |
+| Bud Frump | Darrell Notara | Understudy/Swing |
 | Bud Frump; J. Pierrepont Finch | Robert Kaliban | Understudy/Swing |
+| Hedy La Rue | Dean Taliaferro | Understudy/Swing |
 | Hedy La Rue | Fairfax Mason | Understudy/Swing |
+| J. Pierrepont Finch | Hal England | Understudy/Swing |
+| J. Pierrepont Finch | Len Gochman | Understudy/Swing |
+| J. Pierrepont Finch | Ronnie Welsh | Understudy/Swing |
+| J. Pierrepont Finch | Richard Barclay | Understudy/Swing |
+| J.B. Biggley | Walter Klavun | Understudy/Swing |
+| J.B. Biggley | Bruce MacKay | Understudy/Swing |
+| Miss Jones | Alice Evans | Understudy/Swing |
 | Miss Jones | Mara Landi | Understudy/Swing |
 | Rosemary Pilkington | Charlotte Frazier | Understudy/Swing |
+| Rosemary Pillkington | Anne Nathan | Understudy/Swing |
+| Rosemary Pillkington | Nanette Workman | Understudy/Swing |
 | Smitty | Silver Saundors | Understudy/Swing |
+| Smitty | Carole Lindsey | Understudy/Swing |
+| Smitty | Fayn Le Veille | Understudy/Swing |
 | Twimble | Lanier Davis | Understudy/Swing |
+| Understudy/Swing | Jack Leigh | Understudy/Swing |
 | Wally Womper | Casper Roos | Understudy/Swing |
 
 ## Cast Replacements
@@ -1189,8 +1353,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Fred Manzella |
+| Composer | Frank Loesser |
+| Lyricist | Frank Loesser |
 | Music Orchestrations | Robert Ginzler |
 | Musical Director | Abba Bogin, Elliot Lawrence |
+| Orchestrator | Robert Ginzler |
 | associate conductor | Fred Manzella |
 | composer | Frank Loesser |
 | musical director | Elliot Lawrence |
@@ -1200,7 +1367,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| 46th Street Theatre Managing Director | Lester Osterman |
 | 46th street theatre managing director | Lester Osterman |
+| Assistant to the Director | Evelyn Greene |
 | Choreographer | Hugh Lambert |
 | Director | Abe Burrows |
 | Musical Staging | Bob Fosse |
@@ -1213,9 +1382,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Robert Fletcher |
+| Costume Designer | Robert Fletcher |
 | Hair Design | Ronald Demann |
+| Hair Designer | Ronnie De Mann |
 | Lighting Design | Robert Randolph |
+| Lighting Designer | Robert Randolph |
 | Scenic Design | Robert Randolph |
+| Scenic Designer | Robert Randolph |
 | costume designer | Robert Fletcher |
 | hair designer | Ronnie De Mann |
 | lighting designer | Robert Randolph |
@@ -1224,7 +1397,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Feuer &amp; Martin |
+| Producer | Feuer  Martin, Feuer &amp; Martin |
 | producer | Ernest Martin |
 | producer (in association with) | Inc. Frank Productions |
 
@@ -1232,14 +1405,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| 46th Street Theatre General Manager | Richard Horner |
 | 46th street theatre general manager | Richard Horner |
 | Assistant Stage Manager | Darrell Notara, Lanier Davis, Stuart Fleming |
+| Based on "How To Succeed in Business Without Really Trying" by | Shepherd Mead |
 | Based on the book <i>How To Succeed in Business Without Really Trying</i> | Shepherd Mead |
 | General Manager | Marshall Young |
 | General Press Representative | Merle Debuskey, Seymour Krawitz |
+| House Manager | Leonard Soloway |
+| Press Associate | Madi Ross |
 | Production Stage Manager | Herman Madigson, Phil Friedman |
 | Second Assistant Stage Manager | Jack Leigh |
-| Stage Manager | Jeffrey Longe, Lawrence Kasha |
+| Stage Manager | Jeffrey Longe, Lawrence Kasha, Lawrence N Kasha |
 | assistant stage manager | Darrell Notara |
 | general manager | Marshall Young |
 | general press representative | Seymour Krawitz |
@@ -1328,5 +1505,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [How to Succeed in Business Without Really Trying (musical)](https://en.wikipedia.org/wiki/How_to_Succeed_in_Business_Without_Really_Trying_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/how-to-succeed-in-business-without-really-trying-46th-street-theatre-vault-0000003108): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/how-to-succeed-in-business-without-really-trying-2885): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

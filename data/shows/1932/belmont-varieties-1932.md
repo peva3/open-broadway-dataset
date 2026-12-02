@@ -329,10 +329,74 @@ people:
       role: "composer"
       name: "Serge Walter"
       person_id: "99295"
+    - department: "music"
+      role: "Composer"
+      name: "Serge Walter"
+      person_id: "99295"
+    - department: "music"
+      role: "Composer"
+      name: "Alvin Kaufman"
+      person_id: "4099"
+    - department: "music"
+      role: "Composer"
+      name: "Charles Kenny"
+      person_id: "16562"
+    - department: "music"
+      role: "Composer"
+      name: "Henry Lloyd"
+      person_id: "46246"
+    - department: "music"
+      role: "Composer"
+      name: "Mildred Kaufman"
+      person_id: "pbp-mildredkaufman"
+    - department: "music"
+      role: "Composer"
+      name: "Robert Burke"
+      person_id: "93822"
+    - department: "music"
+      role: "Lyricist"
+      name: "Serge Walter"
+      person_id: "99295"
+    - department: "music"
+      role: "Lyricist"
+      name: "Alvin Kaufman"
+      person_id: "4099"
+    - department: "music"
+      role: "Lyricist"
+      name: "Charles Kenny"
+      person_id: "16562"
+    - department: "music"
+      role: "Lyricist"
+      name: "Henry Lloyd"
+      person_id: "46246"
+    - department: "music"
+      role: "Lyricist"
+      name: "Mildred Kaufman"
+      person_id: "pbp-mildredkaufman"
+    - department: "music"
+      role: "Lyricist"
+      name: "Robert Burke"
+      person_id: "93822"
+    - department: "music"
+      role: "Lyricist"
+      name: "Sam Bernard II"
+      person_id: "98036"
     - department: "writing"
       role: "bookwriter"
       name: "Nolan Leary"
       person_id: "85137"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Helen Leary"
+      person_id: "pbp-helenleary"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Nolan Leary"
+      person_id: "85137"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Sam Bernard II"
+      person_id: "98036"
     - department: "direction"
       role: "director"
       name: "Max Scheck"
@@ -352,6 +416,9 @@ people:
     - role: "Producer"
       name: "Richard G Herndon"
       person_id: "92740"
+    - role: "Producer"
+      name: "Richard Herndon"
+      person_id: "92815"
   crew: []
   orchestra: []
   replacements: []
@@ -498,6 +565,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Alvin Kaufman, Charles Kenny, Henry Lloyd, Mildred Kaufman, Robert Burke, Serge Walter |
+| Lyricist | Alvin Kaufman, Charles Kenny, Henry Lloyd, Mildred Kaufman, Robert Burke, Sam Bernard II, Serge Walter |
 | composer | Serge Walter |
 | music arranger | Bernabe Roxas Solis |
 
@@ -516,7 +585,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Richard G Herndon |
+| Producer | Richard G Herndon, Richard Herndon |
 | producer | Richard Herndon |
 
 ## Stage Crew
@@ -571,3 +640,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/belmont-varieties-11631): opening-night credits, orchestra and understudies.

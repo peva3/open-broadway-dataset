@@ -225,6 +225,12 @@ people:
     - role: "Press"
       name: "Howard S Benedict"
       person_id: "47526"
+    - role: "General Stage Manager"
+      name: "Dan O'Neil"
+      person_id: "20718"
+    - role: "Press Representative"
+      name: "Howard S Benedict"
+      person_id: "47526"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -381,7 +387,9 @@ No music credits recorded.
 | --- | --- |
 | Business Manager | Howard Schnebbe |
 | Company Manager | Lawrence Farrell |
+| General Stage Manager | Dan O'Neil |
 | Press | Howard S Benedict |
+| Press Representative | Howard S Benedict |
 | Production Stage Manager | Dan O'Neil |
 | Stage Manager | Allen Crane, Ward Bishop |
 | business manager | Howard Schnebbe |
@@ -434,3 +442,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Point Valaine](https://en.wikipedia.org/wiki/Point_Valaine) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/point-valaine-7929): opening-night credits, orchestra and understudies.

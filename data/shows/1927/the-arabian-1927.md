@@ -162,6 +162,10 @@ people:
       role: "Staging"
       name: "Rollo Lloyd"
       person_id: "95552"
+    - department: "direction"
+      role: "Director"
+      name: "Rollo Lloyd"
+      person_id: "95552"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -169,6 +173,9 @@ people:
     - role: "Producer"
       name: "Barbour, Conrad &amp; Bryant"
       person_id: "pbp-barbourconradampbryant"
+    - role: "Producer"
+      name: "Barbour, Conrad & Bryant"
+      person_id: "ibdbp-barbourconradbryant"
   crew: []
   orchestra: []
   replacements: []
@@ -294,6 +301,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Rollo Lloyd |
 | Staging | Rollo Lloyd |
 | director (staging) | Rollo Lloyd |
 
@@ -305,7 +313,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Barbour, Conrad &amp; Bryant |
+| Producer | Barbour, Conrad & Bryant, Barbour, Conrad &amp; Bryant |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -353,3 +361,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-arabian-10476): opening-night credits, orchestra and understudies.

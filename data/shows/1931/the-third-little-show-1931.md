@@ -402,12 +402,20 @@ people:
       role: "bookwriter"
       name: "Dwight Deere Wiman"
       person_id: "25974"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
     - department: "direction"
       role: "director (staging)"
       name: "Alexander Leftwich"
       person_id: "2653"
     - department: "direction"
       role: "Staging"
+      name: "Alexander Leftwich"
+      person_id: "2653"
+    - department: "direction"
+      role: "Director"
       name: "Alexander Leftwich"
       person_id: "2653"
   producers:
@@ -584,6 +592,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alexander Leftwich |
 | Staging | Alexander Leftwich |
 | director (staging) | Alexander Leftwich |
 
@@ -647,3 +656,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-third-little-show-11377): opening-night credits, orchestra and understudies.

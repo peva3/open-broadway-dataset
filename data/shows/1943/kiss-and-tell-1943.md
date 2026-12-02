@@ -219,6 +219,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Corliss Archer"
+      performer: "Joan Caulfield"
+      person_id: "55856"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -239,12 +246,20 @@ people:
       role: "Staging"
       name: "George Abbott"
       person_id: "38274"
+    - department: "direction"
+      role: "Director"
+      name: "George Abbott"
+      person_id: "38274"
     - department: "design"
       role: "scenic designer"
       name: "John Root"
       person_id: "58457"
     - department: "design"
       role: "Scenic Design"
+      name: "John Root"
+      person_id: "58457"
+    - department: "design"
+      role: "Scenic Designer"
       name: "John Root"
       person_id: "58457"
   producers:
@@ -370,6 +385,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Bill Franklin | Calvin Thomas |
 | Corliss Archer | Betty Caulfield |
+| Corliss Archer | Joan Caulfield |
 | Corliss Archer; Corliss Archer | Betty Caulfield |
 | Dexter Franklin | Robert White |
 | Dorothy Pringle | Lulu Mae Hubbard |
@@ -418,6 +434,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Abbott |
 | Staging | George Abbott |
 | director (staging) | George Abbott |
 
@@ -426,6 +443,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | John Root |
+| Scenic Designer | John Root |
 | scenic designer | John Root |
 
 ## Producing and Management
@@ -491,3 +509,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Kiss and Tell (play)](https://en.wikipedia.org/wiki/Kiss_and_Tell_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/kiss-and-tell-1278): opening-night credits, orchestra and understudies.

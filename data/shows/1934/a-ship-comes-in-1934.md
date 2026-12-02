@@ -155,6 +155,10 @@ people:
       role: "Staging"
       name: "Augustin Duncan"
       person_id: "7713"
+    - department: "direction"
+      role: "Director"
+      name: "Augustin Duncan"
+      person_id: "7713"
     - department: "design"
       role: "scenic designer"
       name: "Herbert Ward"
@@ -177,6 +181,9 @@ people:
     - role: "Producer"
       name: "Richard G Herndon"
       person_id: "92740"
+    - role: "Producer"
+      name: "Richard Herndon"
+      person_id: "92815"
   crew: []
   orchestra: []
   replacements: []
@@ -301,6 +308,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Augustin Duncan |
 | Staging | Augustin Duncan |
 | director (staging) | Augustin Duncan |
 
@@ -315,7 +323,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Richard G Herndon |
+| Producer | Richard G Herndon, Richard Herndon |
 | producer | Richard Herndon |
 | producer (in association with) | John C Mayer |
 
@@ -366,3 +374,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-ship-comes-in-11915): opening-night credits, orchestra and understudies.

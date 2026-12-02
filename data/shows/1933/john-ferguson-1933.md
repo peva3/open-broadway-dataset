@@ -127,6 +127,10 @@ people:
       role: "Staging"
       name: "Augustin Duncan"
       person_id: "7713"
+    - department: "direction"
+      role: "Director"
+      name: "Augustin Duncan"
+      person_id: "7713"
   producers:
     - role: "producer"
       name: "O E Wee"
@@ -257,6 +261,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Augustin Duncan |
 | Staging | Augustin Duncan |
 | director (staging) | Augustin Duncan |
 
@@ -316,3 +321,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/john-ferguson-7911): opening-night credits, orchestra and understudies.

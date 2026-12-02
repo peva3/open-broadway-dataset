@@ -92,6 +92,10 @@ people:
       role: "Musical Director"
       name: "Victor Trucco"
       person_id: "107255"
+    - department: "music"
+      role: "Composer"
+      name: "Pietro Mascagni"
+      person_id: "90205"
     - department: "writing"
       role: "librettist"
       name: "Giovanni Targioni Tozzetti"
@@ -102,6 +106,14 @@ people:
       person_id: "40669"
     - department: "writing"
       role: "Writer"
+      name: "Guido Menasci"
+      person_id: "pbp-guidomenasci"
+    - department: "writing"
+      role: "Libretto by"
+      name: "Giovanni Targioni Tozzetti"
+      person_id: "40669"
+    - department: "writing"
+      role: "Libretto by"
       name: "Guido Menasci"
       person_id: "pbp-guidomenasci"
     - department: "direction"
@@ -255,6 +267,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Pietro Mascagni |
 | Musical Director | Anton Coppola, Victor Trucco |
 | composer | Pietro Mascagni |
 | musical director | Victor Trucco |
@@ -340,3 +353,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Cavalleria rusticana](https://en.wikipedia.org/wiki/Cavalleria_rusticana) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/cavalleria-rusticana-13394): opening-night credits, orchestra and understudies.

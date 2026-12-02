@@ -121,6 +121,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Reich"
+      performer: "J. Anthony La Penna"
+      person_id: "ibdbp-janthonylapenna"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Loutec"
+      performer: "Guy Thomajan"
+      person_id: "42386"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -145,6 +159,10 @@ people:
       role: "Staging"
       name: "Jed Harris"
       person_id: "54127"
+    - department: "direction"
+      role: "Director"
+      name: "Jed Harris"
+      person_id: "54127"
     - department: "design"
       role: "costume designer"
       name: "Emeline C Roche"
@@ -159,6 +177,14 @@ people:
       person_id: "101745"
     - department: "design"
       role: "Costume Design"
+      name: "Emeline C Roche"
+      person_id: "30543"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Costume Designer"
       name: "Emeline C Roche"
       person_id: "30543"
   producers:
@@ -360,10 +386,12 @@ No pre-Broadway engagement recorded.
 | Karsky | Royal Beal |
 | Kirtz | Martin Kingsley |
 | Loutec | Dick Martin |
+| Loutec | Guy Thomajan |
 | Marochek | Jesse White |
 | Marochek | "ii" Jesse White |
 | Munster | Horace McMahon |
 | Reich | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Reich | J. Anthony La Penna |
 | The Prince | Francis Compton |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -388,6 +416,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jed Harris |
 | Staging | Jed Harris |
 | director (staging) | Jed Harris |
 
@@ -396,7 +425,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Emeline C Roche |
+| Costume Designer | Emeline C Roche |
 | Scenic Design | Stewart Chaney |
+| Scenic Designer | Stewart Chaney |
 | costume designer | Emeline C Roche |
 | scenic designer | Stewart Chaney |
 
@@ -480,4 +511,5 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Red Gloves](https://en.wikipedia.org/wiki/Red_Gloves) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/red-gloves-2043): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

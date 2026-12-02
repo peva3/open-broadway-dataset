@@ -299,12 +299,20 @@ people:
       role: "Staging"
       name: "George Abbott"
       person_id: "38274"
+    - department: "direction"
+      role: "Director"
+      name: "George Abbott"
+      person_id: "38274"
     - department: "design"
       role: "scenic designer"
       name: "Hermann Rosse"
       person_id: "46866"
     - department: "design"
       role: "Scenic Design"
+      name: "Hermann Rosse"
+      person_id: "46866"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Hermann Rosse"
       person_id: "46866"
   producers:
@@ -467,6 +475,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Abbott |
 | Staging | George Abbott |
 | director (staging) | George Abbott |
 
@@ -475,6 +484,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Hermann Rosse |
+| Scenic Designer | Hermann Rosse |
 | scenic designer | Hermann Rosse |
 
 ## Producing and Management
@@ -529,3 +539,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Great Magoo](https://en.wikipedia.org/wiki/The_Great_Magoo) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-great-magoo-11690): opening-night credits, orchestra and understudies.

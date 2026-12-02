@@ -270,10 +270,34 @@ people:
       role: "Musical Director"
       name: "Sam Wooding"
       person_id: "98235"
+    - department: "music"
+      role: "Composer"
+      name: "Donald Heywood"
+      person_id: "24272"
+    - department: "music"
+      role: "Composer"
+      name: "Tom Peluso"
+      person_id: "105558"
+    - department: "music"
+      role: "Lyricist"
+      name: "Donald Heywood"
+      person_id: "24272"
+    - department: "music"
+      role: "Lyricist"
+      name: "Tom Peluso"
+      person_id: "105558"
     - department: "writing"
       role: "bookwriter"
       name: "Lee Posner"
       person_id: "65706"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Lee Posner"
+      person_id: "65706"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Eddie Green"
+      person_id: "26745"
     - department: "direction"
       role: "choreographer"
       name: "Sidney Sprague"
@@ -290,6 +314,18 @@ people:
       role: "Choreography"
       name: "Sidney Sprague"
       person_id: "100178"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Sidney Sprague"
+      person_id: "100178"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Lew Crawford"
+      person_id: "pbp-lewcrawford"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Daniel Garry"
+      person_id: "ibdbp-danielgarry"
     - department: "design"
       role: "scenic designer"
       name: "Buell Scenic Studio"
@@ -308,6 +344,18 @@ people:
       person_id: "13452"
     - department: "design"
       role: "Costume Design"
+      name: "Gladys Douglas"
+      person_id: "40761"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Myer Kanin"
+      person_id: "pbp-myerkanin"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Buell Scenic Studio"
+      person_id: "13452"
+    - department: "design"
+      role: "Costume Designer"
       name: "Gladys Douglas"
       person_id: "40761"
   producers:
@@ -457,6 +505,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Donald Heywood, Tom Peluso |
+| Lyricist | Donald Heywood, Tom Peluso |
 | Musical Director | Sam Wooding |
 | composer | Tom Peluso |
 | musical director | Sam Wooding |
@@ -465,6 +515,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Daniel Garry |
+| Choreographer | Lew Crawford, Sidney Sprague |
 | Choreography | Lew Crawford, Sidney Sprague |
 | Director | Ben Bernard |
 | choreographer | Sidney Sprague |
@@ -474,7 +526,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Gladys Douglas |
+| Costume Designer | Gladys Douglas |
 | Scenic Design | Buell Scenic Studio, Myer Kanin |
+| Scenic Designer | Buell Scenic Studio, Myer Kanin |
 | costume designer | Gladys Douglas |
 | scenic designer | Buell Scenic Studio |
 
@@ -535,3 +589,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/blackberries-of-1932-11524): opening-night credits, orchestra and understudies.

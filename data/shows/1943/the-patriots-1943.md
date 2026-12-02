@@ -220,10 +220,18 @@ people:
       role: "composer"
       name: "Stanley Bate"
       person_id: "100841"
+    - department: "music"
+      role: "Composer"
+      name: "Stanley Bate"
+      person_id: "100841"
     - department: "writing"
       role: "Writer"
       name: "Sidney Kingsley"
       person_id: "100116"
+    - department: "writing"
+      role: "Writer"
+      name: "Sidney S Kingsley"
+      person_id: "100159"
     - department: "direction"
       role: "director"
       name: "Shepard Traube"
@@ -258,6 +266,22 @@ people:
       person_id: "105819"
     - department: "design"
       role: "Lighting Design"
+      name: "Moe Hack"
+      person_id: "81456"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Rose Bogdanoff"
+      person_id: "96060"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Toni Ward"
+      person_id: "105819"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Moe Hack"
       person_id: "81456"
   producers:
@@ -425,6 +449,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Stanley Bate |
 | composer | Stanley Bate |
 
 ## Direction and Choreography
@@ -439,8 +464,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Rose Bogdanoff, Toni Ward |
+| Costume Designer | Rose Bogdanoff, Toni Ward |
 | Lighting Design | Moe Hack |
+| Lighting Designer | Moe Hack |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 | costume designer | Toni Ward |
 | lighting designer | Moe Hack |
 | scenic designer | Howard Bay |
@@ -504,4 +532,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Patriots (play)](https://en.wikipedia.org/wiki/The_Patriots_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-patriots-1266): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

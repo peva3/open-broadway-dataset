@@ -122,6 +122,10 @@ people:
       role: "composer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - department: "music"
+      role: "Composer"
+      name: "Maurice Nitke Quartette"
+      person_id: "pbp-mauricenitkequartette"
     - department: "writing"
       role: "playwright"
       name: "Lili Hatvany"
@@ -142,12 +146,20 @@ people:
       role: "Staging"
       name: "Ethel Barrymore"
       person_id: "31938"
+    - department: "direction"
+      role: "Director"
+      name: "E M Blyth"
+      person_id: "26163"
     - department: "design"
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
     - department: "design"
       role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Watson Barratt"
       person_id: "109569"
   producers:
@@ -291,12 +303,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Maurice Nitke Quartette |
 | composer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | E M Blyth |
 | Staging | Ethel Barrymore |
 | director (staging) | E M Blyth |
 
@@ -305,6 +319,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Watson Barratt |
+| Scenic Designer | Watson Barratt |
 | scenic designer | Watson Barratt |
 
 ## Producing and Management
@@ -367,3 +382,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-love-duel-10887): opening-night credits, orchestra and understudies.

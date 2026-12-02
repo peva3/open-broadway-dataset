@@ -112,6 +112,18 @@ people:
       role: "Costume Design"
       name: "Jocelyn"
       person_id: "pbp-jocelyn"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jocelyn"
+      person_id: "pbp-jocelyn"
   producers:
     - role: "producer"
       name: "Alexander H Cohen"
@@ -265,8 +277,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jocelyn |
+| Costume Designer | Jocelyn |
 | Lighting Design | Ralph Alswang |
+| Lighting Designer | Ralph Alswang |
 | Scenic Design | Ralph Alswang |
+| Scenic Designer | Ralph Alswang |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Ralph Alswang |
 
@@ -332,3 +347,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-magic-and-the-loss-2449): opening-night credits, orchestra and understudies.

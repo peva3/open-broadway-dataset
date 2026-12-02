@@ -86,6 +86,10 @@ people:
       role: "Scenic Design"
       name: "Frederick Fox"
       person_id: "36919"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Frederick Fox"
+      person_id: "36919"
   producers:
     - role: "producer"
       name: "Max Gordon"
@@ -226,6 +230,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Frederick Fox |
+| Scenic Designer | Frederick Fox |
 | scenic designer | Frederick Fox |
 
 ## Producing and Management
@@ -283,3 +288,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Those Endearing Young Charms](https://en.wikipedia.org/wiki/Those_Endearing_Young_Charms) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/those-endearing-young-charms-booth-theatre-vault-0000001786): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/those-endearing-young-charms-1295): opening-night credits, orchestra and understudies.

@@ -151,6 +151,10 @@ people:
       role: "Writer"
       name: "Dodson Mitchell"
       person_id: "23704"
+    - department: "writing"
+      role: "Writer"
+      name: "Dodson L Mitchell"
+      person_id: "23703"
     - department: "direction"
       role: "Director"
       name: "Clyde North"
@@ -348,3 +352,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `bestplays` — [The Best Plays yearbook](https://archive.org/details/bestplaysof1931300mant): director from the season's play list.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/in-times-square-11449): opening-night credits, orchestra and understudies.

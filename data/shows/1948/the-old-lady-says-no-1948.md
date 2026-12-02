@@ -155,6 +155,10 @@ people:
       role: "Staging"
       name: "Hilton Edwards"
       person_id: "47075"
+    - department: "direction"
+      role: "Director"
+      name: "Hilton Edwards"
+      person_id: "47075"
     - department: "design"
       role: "costume designer"
       name: "Michéal MacLiammóir"
@@ -175,6 +179,10 @@ people:
       role: "Scenic Design"
       name: "Molly MacEwen"
       person_id: "81543"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Hilton Edwards"
+      person_id: "47075"
   producers:
     - role: "producer"
       name: "Dublin Gate Theatre"
@@ -191,6 +199,12 @@ people:
     - role: "Producer"
       name: "The Dublin Gate Theatre"
       person_id: "pbp-thedublingatetheatre"
+    - role: "Producer"
+      name: "Aldrich & Myers"
+      person_id: "ibdbp-aldrichmyers"
+    - role: "Producer"
+      name: "Dublin Gate Theatre"
+      person_id: "25873"
   crew: []
   orchestra: []
   replacements: []
@@ -315,6 +329,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Hilton Edwards |
 | Staging | Hilton Edwards |
 | director (staging) | Hilton Edwards |
 
@@ -324,6 +339,7 @@ No music credits recorded.
 | --- | --- |
 | Costume Design | Michéal MacLiammóir |
 | Lighting Design | Hilton Edwards |
+| Lighting Designer | Hilton Edwards |
 | Scenic Design | Michéal MacLiammóir, Molly MacEwen |
 | costume designer | Michéal MacLiammóir |
 
@@ -331,7 +347,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Brian Doherty, Richard Aldrich, Richard Meyers, The Dublin Gate Theatre |
+| Producer | Aldrich & Myers, Brian Doherty, Dublin Gate Theatre, Richard Aldrich, Richard Meyers, The Dublin Gate Theatre |
 | producer | Dublin Gate Theatre |
 
 ## Stage Crew
@@ -379,3 +395,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-old-lady-says-no-1659): opening-night credits, orchestra and understudies.

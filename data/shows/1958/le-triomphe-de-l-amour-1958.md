@@ -102,6 +102,10 @@ people:
       role: "Incidental Music"
       name: "Maurice Jarre"
       person_id: "77171"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Maurice Jarre"
+      person_id: "77171"
     - department: "writing"
       role: "playwright"
       name: "Martha Morton"
@@ -110,6 +114,10 @@ people:
       role: "Writer"
       name: "Carlet de Chamberlain de Marivaux"
       person_id: "pbp-carletdechamberlaindemarivaux"
+    - department: "writing"
+      role: "Writer"
+      name: "Marivaux"
+      person_id: "ibdbp-marivaux"
     - department: "direction"
       role: "director (staging)"
       name: "Jean Vilar"
@@ -134,6 +142,10 @@ people:
       role: "Director of Lighting of Theatre National Populaire"
       name: "Pierre Saveron"
       person_id: "pbp-pierresaveron"
+    - department: "direction"
+      role: "Director"
+      name: "Jean Vilar"
+      person_id: "53789"
     - department: "design"
       role: "scenic designer"
       name: "Leon Gischia"
@@ -144,6 +156,14 @@ people:
       person_id: "66211"
     - department: "design"
       role: "Costume Design"
+      name: "Leon Gischia"
+      person_id: "66211"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Leon Gischia"
+      person_id: "66211"
+    - department: "design"
+      role: "Costume Designer"
       name: "Leon Gischia"
       person_id: "66211"
   producers:
@@ -310,6 +330,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Maurice Jarre |
+| Incidental music by | Maurice Jarre |
 | Musical Director of Theatre National Populaire | Maurice Jarre |
 | composer (incidental music) | Maurice Jarre |
 
@@ -317,6 +338,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jean Vilar |
 | Director of Lighting of Theatre National Populaire | Pierre Saveron |
 | Director of Scenic Construction of Theatre National Populaire | Andre Bataille, Jacques Le Marquet |
 | Director of Theatre National Populaire | Jean Vilar |
@@ -328,7 +350,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Leon Gischia |
+| Costume Designer | Leon Gischia |
 | Scenic Design | Leon Gischia |
+| Scenic Designer | Leon Gischia |
 | scenic designer | Leon Gischia |
 
 ## Producing and Management
@@ -399,4 +423,5 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/le-triomphe-de-lamour-2701): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

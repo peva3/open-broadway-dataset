@@ -191,7 +191,25 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Stella Kowalski"
+      performer: "Virgnia Baker"
+      person_id: "ibdbp-virgniabaker"
+      covers: null
+      start: null
+      end: null
+    - character: "Stanley Kowalski"
+      performer: "Jack Palance"
+      person_id: "pbp-jackpalance"
+      covers: null
+      start: null
+      end: null
+    - character: "Stella Kowalski"
+      performer: "Carmelita Pope"
+      person_id: "pbp-carmelitapope"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -201,6 +219,10 @@ people:
       person_id: "103405"
     - department: "writing"
       role: "Playwright"
+      name: "Tennessee Williams"
+      person_id: "103405"
+    - department: "writing"
+      role: "Writer"
       name: "Tennessee Williams"
       person_id: "103405"
     - department: "direction"
@@ -239,6 +261,18 @@ people:
       role: "Assistant Designer to Mrs. Ballard"
       name: "Ellen Freeman"
       person_id: "29928"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer"
       name: "Irene M Selznick"
@@ -252,6 +286,9 @@ people:
     - role: "Assistant to the Producer"
       name: "Irving Schneider"
       person_id: "48802"
+    - role: "Producer"
+      name: "Irene M Selznick"
+      person_id: "48497"
   crew:
     - role: "press representative"
       name: "Ben Kornzweig"
@@ -310,6 +347,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Barnett Biro"
       person_id: "8453"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -411,11 +451,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -500,7 +538,11 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Stanley Kowalski | Jack Palance | Understudy/Swing |
+| Stella Kowalski | Virgnia Baker | Understudy/Swing |
+| Stella Kowalski | Carmelita Pope | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -533,8 +575,11 @@ No music credits recorded.
 | Assistant Designer to Mr. Mielziner | Arthur H Ross, John Harvey |
 | Assistant Designer to Mrs. Ballard | Ellen Freeman |
 | Costume Design | Lucinda Ballard |
+| Costume Designer | Lucinda Ballard |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | Lucinda Ballard |
 | scenic designer | Jo Mielziner |
 
@@ -543,7 +588,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to the Producer | Irving Schneider |
-| Producer | Irene Mayer Selznick |
+| Producer | Irene M Selznick, Irene Mayer Selznick |
 | assistant to the producer | Irving Schneider |
 | producer | Irene M Selznick |
 
@@ -551,7 +596,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, Fred Golden, The Blaine Thompson Agency |
 | Assistant Stage Manager | Barnett Biro, Wright King |
 | Company Manager | Max Siegel |
 | Press Representative | Ben Kornzweig |
@@ -614,17 +659,17 @@ Later, Stanley repeats gossip to Stella from a seedy salesman with contacts in L
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Streetcar Named Desire](https://en.wikipedia.org/wiki/A_Streetcar_Named_Desire) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-streetcar-named-desire-1804): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

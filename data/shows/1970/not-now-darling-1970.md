@@ -197,6 +197,9 @@ people:
     - role: "Associate Producer"
       name: "Edward Ginsberg"
       person_id: "pbp-edwardginsberg"
+    - role: "Producer"
+      name: "George M. Steinbrenner III"
+      person_id: "39070"
   crew:
     - role: "stage manager"
       name: "Pamela Gruen"
@@ -360,7 +363,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Edward Ginsberg, Sheldon B Guren |
-| Producer | James M Nederlander |
+| Producer | George M. Steinbrenner III, James M Nederlander |
 | associate producer | Sheldon B Guren |
 | producer | James M Nederlander |
 | producer (by arrangement with) | Michael Codron |
@@ -419,3 +422,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Not Now, Darling](https://en.wikipedia.org/wiki/Not_Now%2C_Darling) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/not-now-darling-3093): opening-night credits, orchestra and understudies.

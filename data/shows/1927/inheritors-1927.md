@@ -173,6 +173,14 @@ people:
       role: "Director"
       name: "Eva LeGallienne"
       person_id: "32624"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "GE Calthrop"
+      person_id: "37405"
+    - department: "design"
+      role: "Costume Designer"
+      name: "GE Calthrop"
+      person_id: "37405"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -323,7 +331,10 @@ No music credits recorded.
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Designer | GE Calthrop |
+| Scenic Designer | GE Calthrop |
 
 ## Producing and Management
 
@@ -378,3 +389,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Inheritors (play)](https://en.wikipedia.org/wiki/Inheritors_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/inheritors-10251): opening-night credits, orchestra and understudies.

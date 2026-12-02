@@ -390,6 +390,22 @@ people:
       role: "Composer"
       name: "Hoagy Carmichael"
       person_id: "pbp-hoagycarmichael"
+    - department: "music"
+      role: "Lyricist"
+      name: "Johnny Mercer"
+      person_id: "58958"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Guy Bolton"
+      person_id: "42312"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Parke Levy"
+      person_id: "pbp-parkelevy"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Alan Lipscott"
+      person_id: "1866"
     - department: "direction"
       role: "choreographer"
       name: "Herbert Harper"
@@ -424,6 +440,14 @@ people:
       person_id: "109569"
     - department: "design"
       role: "Costume Design"
+      name: "Tom Lee"
+      person_id: "105480"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Designer"
       name: "Tom Lee"
       person_id: "105480"
   producers:
@@ -591,6 +615,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | Hoagy Carmichael |
+| Lyricist | Johnny Mercer |
 | Musical Director | Joseph Littau |
 | musical director | Joseph Littau |
 
@@ -608,7 +633,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Tom Lee |
+| Costume Designer | Tom Lee |
 | Scenic Design | Watson Barratt |
+| Scenic Designer | Watson Barratt |
 | costume designer | "ii" Tom Lee |
 | scenic designer | Watson Barratt |
 
@@ -688,3 +715,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/walk-with-music-1005): opening-night credits, orchestra and understudies.

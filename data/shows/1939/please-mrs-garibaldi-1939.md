@@ -120,6 +120,10 @@ people:
       role: "Staging"
       name: "Hall Shelton"
       person_id: "42980"
+    - department: "direction"
+      role: "Director"
+      name: "Hall Shelton"
+      person_id: "42980"
   producers:
     - role: "Producer"
       name: "Hall Shelton"
@@ -243,6 +247,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Hall Shelton |
 | Staging | Hall Shelton |
 | director (staging) | Hall Shelton |
 
@@ -301,3 +306,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/please-mrs-garibaldi-12438): opening-night credits, orchestra and understudies.

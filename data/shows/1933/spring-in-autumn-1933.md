@@ -159,12 +159,20 @@ people:
       role: "Staging"
       name: "Bretaigne Windust"
       person_id: "12773"
+    - department: "direction"
+      role: "Director"
+      name: "Bretaigne Windust"
+      person_id: "12773"
     - department: "design"
       role: "scenic designer"
       name: "Jarin Scenic Studio"
       person_id: "53076"
     - department: "design"
       role: "Scenic Design"
+      name: "Jarin Scenic Studio"
+      person_id: "53076"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Jarin Scenic Studio"
       person_id: "53076"
   producers:
@@ -174,6 +182,9 @@ people:
     - role: "Producer"
       name: "Arthur Beckhard"
       person_id: "pbp-arthurbeckhard"
+    - role: "Producer"
+      name: "Arthur J Beckhard"
+      person_id: "7085"
   crew: []
   orchestra: []
   replacements: []
@@ -298,6 +309,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Bretaigne Windust |
 | Staging | Bretaigne Windust |
 | director (staging) | Bretaigne Windust |
 
@@ -306,13 +318,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Jarin Scenic Studio |
+| Scenic Designer | Jarin Scenic Studio |
 | scenic designer | Jarin Scenic Studio |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Arthur Beckhard |
+| Producer | Arthur Beckhard, Arthur J Beckhard |
 | producer | Arthur J Beckhard |
 
 ## Stage Crew
@@ -362,3 +375,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/spring-in-autumn-11776): opening-night credits, orchestra and understudies.

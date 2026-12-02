@@ -891,6 +891,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Will"
+      performer: "Will"
+      person_id: "ibdbp-will"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -911,6 +918,22 @@ people:
       role: "Music Orchestrations"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "music"
+      role: "Composer"
+      name: "Jerome Kern"
+      person_id: "54814"
+    - department: "music"
+      role: "Lyricist"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
     - department: "direction"
       role: "choreographer"
       name: "Danny Dare"
@@ -939,6 +962,14 @@ people:
       role: "Costume Design"
       name: "Charles LeMaire"
       person_id: "16631"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Charles LeMaire"
+      person_id: "16631"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Gates  Morange"
+      person_id: "37806"
   producers:
     - role: "producer"
       name: "Arthur Hammerstein"
@@ -1175,6 +1206,7 @@ No pre-Broadway engagement recorded.
 | The Jester | George Djimos |
 | The Sultan | Thomas Chadwick |
 | Tom Martin | Max Hoffmann Jr. |
+| Will | Will |
 | Willie Day | Peter Bender |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -1198,8 +1230,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Jerome Kern |
+| Lyricist | Oscar Hammerstein II |
 | Music Orchestrations | Robert Russell Bennett |
 | Musical Director | Gustave Salzer |
+| Orchestrator | Robert Russell Bennett |
 | bookwriter/lyricist | Oscar Hammerstein II |
 | orchestrator | Robert Russell Bennett |
 
@@ -1219,6 +1254,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Charles LeMaire |
+| Costume Designer | Charles LeMaire |
+| Scenic Designer | Gates  Morange |
 
 ## Producing and Management
 
@@ -1282,3 +1319,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sweet Adeline (musical)](https://en.wikipedia.org/wiki/Sweet_Adeline_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/sweet-adeline-9418): opening-night credits, orchestra and understudies.

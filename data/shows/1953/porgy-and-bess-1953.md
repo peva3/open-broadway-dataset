@@ -422,6 +422,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Porgy's Goat"
+      performer: "Jebob"
+      person_id: "ibdbp-jebob"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Swing"
       performer: "Hugh Dilworth"
@@ -560,12 +567,28 @@ people:
       role: "Choral Director"
       name: "Eva Jessye"
       person_id: "32612"
+    - department: "music"
+      role: "Composer"
+      name: "George Gershwin"
+      person_id: "38779"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ira Gershwin"
+      person_id: "48353"
+    - department: "music"
+      role: "Lyricist"
+      name: "DuBose Heyward"
+      person_id: "25854"
     - department: "writing"
       role: "librettist"
       name: "DuBose Heyward"
       person_id: "25854"
     - department: "writing"
       role: "Libretto"
+      name: "DuBose Heyward"
+      person_id: "25854"
+    - department: "writing"
+      role: "Libretto by"
       name: "DuBose Heyward"
       person_id: "25854"
     - department: "direction"
@@ -590,6 +613,14 @@ people:
       person_id: "112085"
     - department: "design"
       role: "Costume Design"
+      name: "Jed Mace"
+      person_id: "54129"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Wolfgang Roth"
+      person_id: "112085"
+    - department: "design"
+      role: "Costume Designer"
       name: "Jed Mace"
       person_id: "54129"
   producers:
@@ -651,6 +682,18 @@ people:
     - role: "West Coast Press Representative"
       name: "Bill Watters"
       person_id: "pbp-billwatters"
+    - role: "General Manager"
+      name: "Ben Boyar"
+      person_id: "9147"
+    - role: "Assistant to General Manager"
+      name: "Robert Dustin"
+      person_id: "94016"
+    - role: "Associate Press Representative"
+      name: "Robert Ullman"
+      person_id: "94916"
+    - role: "Master Carpenter"
+      name: "Lawrence Bland"
+      person_id: "65252"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -794,6 +837,7 @@ No pre-Broadway engagement recorded.
 | Porgy | Irving Barnes |
 | Porgy | LeVern Hutcherson |
 | Porgy | Leslie Scott |
+| Porgy's Goat | Jebob |
 | Robbins | Howard Roberts |
 | Ruby | Elizabeth Foster |
 | Serena | Helen Thigpen |
@@ -838,6 +882,8 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Musical Director | Samuel Matlovsky |
 | Choral Director | Eva Jessye |
+| Composer | George Gershwin |
+| Lyricist | DuBose Heyward, Ira Gershwin |
 | Musical Director | Alexander Smallens |
 | assistant musical director | Samuel Matlovsky |
 | choral director | Eva Jessye |
@@ -857,7 +903,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jed Mace |
+| Costume Designer | Jed Mace |
 | Scenic Design | Wolfgang Roth |
+| Scenic Designer | Wolfgang Roth |
 | costume designer | Jed Mace |
 | scenic designer | Wolfgang Roth |
 
@@ -873,9 +921,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Jerry Laws, Walter Riemer, Willis Daily |
-| Associate Press Representative | Bob Ullman |
-| General Manager | Ben A Boyar |
-| Master Carpenter | Larry Bland |
+| Assistant to General Manager | Robert Dustin |
+| Associate Press Representative | Bob Ullman, Robert Ullman |
+| General Manager | Ben A Boyar, Ben Boyar |
+| Master Carpenter | Larry Bland, Lawrence Bland |
 | National Press Representative | Bill Doll |
 | Stage Manager | George Quick |
 | West Coast Press Representative | Bill Watters |
@@ -933,3 +982,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Porgy and Bess](https://en.wikipedia.org/wiki/Porgy_and_Bess) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/porgy-and-bess-2223): opening-night credits, orchestra and understudies.

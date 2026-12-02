@@ -186,6 +186,18 @@ people:
       role: "Lighting Design"
       name: "Lee Watson"
       person_id: "65761"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Lee Watson"
+      person_id: "65761"
   producers:
     - role: "producer"
       name: "Jay Julien"
@@ -233,6 +245,9 @@ people:
     - role: "Press Representative"
       name: "Robert E Feinberg"
       person_id: "94021"
+    - role: "Press Representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -364,8 +379,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Patricia Zipprodt |
+| Costume Designer | Patricia Zipprodt |
 | Lighting Design | Lee Watson |
+| Lighting Designer | Lee Watson |
 | Scenic Design | David Hays |
+| Scenic Designer | David Hays |
 | costume designer | Patricia Zipprodt |
 | lighting designer | Lee Watson |
 | scenic designer | David Hays |
@@ -383,7 +401,7 @@ No music credits recorded.
 | --- | --- |
 | Company Manager | Paul Groll |
 | General Manager | Norman Maibaum |
-| Press Representative | Ben Kornzweig, Karl N Bernstein, Robert E Feinberg |
+| Press Representative | Ben Kornzweig, Karl Bernstein, Karl N Bernstein, Robert E Feinberg |
 | Production Stage Manager | Edward Julien |
 | Stage Manager | Peter Collins, Robert Hacha |
 | company manager | Paul Groll |
@@ -432,3 +450,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-night-circus-2720): opening-night credits, orchestra and understudies.

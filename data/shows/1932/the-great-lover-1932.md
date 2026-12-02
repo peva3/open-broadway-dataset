@@ -205,6 +205,10 @@ people:
       role: "Staging"
       name: "Gustav Bowhan"
       person_id: "42248"
+    - department: "direction"
+      role: "Director"
+      name: "Gustav Bowhan"
+      person_id: "42248"
   producers:
     - role: "producer"
       name: "O E Wee"
@@ -362,6 +366,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gustav Bowhan |
 | Staging | Gustav Bowhan |
 | director (staging) | Gustav Bowhan |
 
@@ -422,3 +427,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Great Lover](https://en.wikipedia.org/wiki/The_Great_Lover) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-great-lover-11643): opening-night credits, orchestra and understudies.

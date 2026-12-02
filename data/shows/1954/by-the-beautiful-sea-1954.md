@@ -483,6 +483,36 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Principal Dancer"
+      performer: "Lillian Donau"
+      person_id: "67346"
+      covers: null
+      start: null
+      end: null
+    - character: "Dennis Emery"
+      performer: "Warde Donovan"
+      person_id: "109449"
+      covers: null
+      start: null
+      end: null
+    - character: "Mickey Powers"
+      performer: "Larry Howard"
+      person_id: "64724"
+      covers: null
+      start: null
+      end: null
+    - character: "Carl Gibson"
+      performer: "Frederick Downs"
+      person_id: "ibdbp-frederickdowns"
+      covers: null
+      start: null
+      end: null
+    - character: "Mickey Powers"
+      performer: "Eddie Heim"
+      person_id: "26749"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -522,10 +552,34 @@ people:
       role: "Vocal Arrangement"
       name: "Jay Blackton"
       person_id: "53245"
+    - department: "music"
+      role: "Composer"
+      name: "Arthur Schwartz"
+      person_id: "7290"
+    - department: "music"
+      role: "Lyricist"
+      name: "Dorothy Fields"
+      person_id: "25071"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Jay Blackton"
+      person_id: "53245"
     - department: "writing"
       role: "bookwriter"
       name: "Herbert Fields"
       person_id: "46593"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Herbert Fields"
+      person_id: "46593"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Dorothy Fields"
+      person_id: "25071"
     - department: "direction"
       role: "director"
       name: "Charles Walters"
@@ -540,6 +594,10 @@ people:
       person_id: "74989"
     - department: "direction"
       role: "Choreography"
+      name: "Helen Tamiris"
+      person_id: "45632"
+    - department: "direction"
+      role: "Choreographer"
       name: "Helen Tamiris"
       person_id: "45632"
     - department: "design"
@@ -558,6 +616,18 @@ people:
       role: "Costume Design"
       name: "Irene Sharaff"
       person_id: "48549"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer"
       name: "Robert Fryer"
@@ -844,13 +914,18 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Baby Betsy Busch | Cindy Robbins | Understudy/Swing |
 | Carl Gibson | Paul Reed | Understudy/Swing |
+| Carl Gibson | Frederick Downs | Understudy/Swing |
+| Dennis Emery | Warde Donovan | Understudy/Swing |
 | Dennis Emery | Ray Dooley | Understudy/Swing |
 | Flora Busch | Libi Staiger | Understudy/Swing |
 | Half-Note | Vincent McLeod | Understudy/Swing |
 | Lottie Gibson | Jean Sincere | Understudy/Swing |
+| Mickey Powers | Eddie Heim | Understudy/Swing |
+| Mickey Powers | Larry Howard | Understudy/Swing |
 | Mr. Curtis | Thomas Gleason | Understudy/Swing |
 | Mrs. Koch | Lola Fisher | Understudy/Swing |
 | Principal Dancer | Lillian D'Honau | Understudy/Swing |
+| Principal Dancer | Lillian Donau | Understudy/Swing |
 | Ruby Monk | Miriam Burton | Understudy/Swing |
 
 ## Cast Replacements
@@ -886,9 +961,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Aaron Benar |
+| Composer | Arthur Schwartz |
+| Lyricist | Dorothy Fields |
 | Music Orchestrations | Robert Russell Bennett |
 | Musical Director | Jay Blackton, Morton Kahn |
+| Orchestrator | Robert Russell Bennett |
 | Vocal Arrangement | Jay Blackton |
+| Vocal arrangements by | Jay Blackton |
 | assistant conductor | Aaron Benar |
 | lyricist | Dorothy Fields |
 | musical director | Jay Blackton |
@@ -898,6 +977,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Helen Tamiris |
 | Choreography | Helen Tamiris |
 | Director | Marshall Jamison |
 | choreographer | Helen Tamiris |
@@ -908,8 +988,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Irene Sharaff |
+| Costume Designer | Irene Sharaff |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
@@ -994,3 +1077,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [By the Beautiful Sea (musical)](https://en.wikipedia.org/wiki/By_the_Beautiful_Sea_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/by-the-beautiful-sea-2448): opening-night credits, orchestra and understudies.

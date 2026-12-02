@@ -265,6 +265,30 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Nika Magadoff"
+      performer: "Donald Blackey"
+      person_id: "24177"
+      covers: null
+      start: null
+      end: null
+    - character: "John Sorel"
+      performer: "Russell George"
+      person_id: "96944"
+      covers: null
+      start: null
+      end: null
+    - character: "The Secretary, Vera Boronell"
+      performer: "Faye Elizabeth Smith"
+      person_id: "33549"
+      covers: null
+      start: null
+      end: null
+    - character: "The Mother"
+      performer: "Lydia Summers"
+      person_id: "70321"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -284,6 +308,18 @@ people:
       role: "Musical Director"
       name: "Evan Whallon Jr."
       person_id: "32734"
+    - department: "music"
+      role: "Composer"
+      name: "Gian Carlo Menotti"
+      person_id: "40410"
+    - department: "music"
+      role: "Lyricist"
+      name: "Gian Carlo Menotti"
+      person_id: "40410"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Gian Carlo Menotti"
+      person_id: "40410"
     - department: "direction"
       role: "director (staging)"
       name: "Gian Carlo Menotti"
@@ -300,6 +336,14 @@ people:
       role: "Dreams Choreography"
       name: "John Butler"
       person_id: "57004"
+    - department: "direction"
+      role: "Director"
+      name: "Gian Carlo Menotti"
+      person_id: "40410"
+    - department: "direction"
+      role: "Dreams Choreography by"
+      name: "John Butler"
+      person_id: "57004"
     - department: "design"
       role: "Scenic Design"
       name: "Horace Armistead"
@@ -310,6 +354,18 @@ people:
       person_id: "41564"
     - department: "design"
       role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Horace Armistead"
+      person_id: "47264"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Grace Houston"
+      person_id: "41564"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Jean Rosenthal"
       person_id: "53730"
   producers:
@@ -658,8 +714,12 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Anna Gomez; The Foreign Woman | Jeanne Grant | Understudy/Swing |
 | Assan; Chief Police Agent; Mr. Kofner | Chester Watson | Understudy/Swing |
+| John Sorel | Russell George | Understudy/Swing |
+| Nika Magadoff | Donald Blackey | Understudy/Swing |
 | Nika Magadoff | Roger Schmidt | Understudy/Swing |
+| The Mother | Lydia Summers | Understudy/Swing |
 | The Secretary | Rosemary Kuhlmann | Understudy/Swing |
+| The Secretary, Vera Boronell | Faye Elizabeth Smith | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -673,6 +733,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Gian Carlo Menotti |
+| Lyricist | Gian Carlo Menotti |
 | Musical Director | Evan Whallon Jr., Lehman Engel |
 | lyricist | Gian Carlo Menotti |
 | musical director | Evan Whallon Jr. |
@@ -681,7 +743,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gian Carlo Menotti |
 | Dreams Choreography | John Butler |
+| Dreams Choreography by | John Butler |
 | Staging | Gian Carlo Menotti |
 | choreographer (additional choreography) | John Butler |
 | director (staging) | Gian Carlo Menotti |
@@ -691,8 +755,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Grace Houston |
+| Costume Designer | Grace Houston |
 | Lighting Design | Jean Rosenthal |
+| Lighting Designer | Jean Rosenthal |
 | Scenic Design | Horace Armistead |
+| Scenic Designer | Horace Armistead |
 
 ## Producing and Management
 
@@ -788,6 +855,7 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-consul-2137): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

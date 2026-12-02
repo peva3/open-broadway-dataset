@@ -138,6 +138,10 @@ people:
       role: "Staging"
       name: "Jonathan Seymour"
       person_id: "59195"
+    - department: "direction"
+      role: "Director"
+      name: "Jonathan Seymour"
+      person_id: "59195"
     - department: "design"
       role: "costume designer"
       name: "Alice Gibson"
@@ -158,6 +162,18 @@ people:
       role: "Costume Design"
       name: "Alice Gibson"
       person_id: "3279"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Alice Gibson"
+      person_id: "3279"
   producers:
     - role: "producer"
       name: "James Withers Elliott"
@@ -165,7 +181,28 @@ people:
     - role: "Producer"
       name: "B F Kamsler"
       person_id: "7910"
-  crew: []
+    - role: "Producer"
+      name: "James Withers Elliott"
+      person_id: "52307"
+  crew:
+    - role: "Company Manager"
+      name: "Harold C. Jacoby"
+      person_id: "ibdbp-haroldcjacoby"
+    - role: "Stage Manager"
+      name: "George Greenberg"
+      person_id: "38809"
+    - role: "Stage Manager"
+      name: "Charles Sladen"
+      person_id: "ibdbp-charlessladen"
+    - role: "Stage Manager"
+      name: "Ed Moroney"
+      person_id: "26603"
+    - role: "Press Representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
+    - role: "Press Representative"
+      name: "Irvin Dorfman"
+      person_id: "48704"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -212,7 +249,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -301,6 +337,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jonathan Seymour |
 | Staging | Jonathan Seymour |
 | director (staging) | Jonathan Seymour |
 
@@ -309,8 +346,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Alice Gibson |
+| Costume Designer | Alice Gibson |
 | Lighting Design | Ralph Alswang |
+| Lighting Designer | Ralph Alswang |
 | Scenic Design | Ralph Alswang |
+| Scenic Designer | Ralph Alswang |
 | costume designer | Alice Gibson |
 | scenic designer | Ralph Alswang |
 
@@ -318,12 +358,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | B F Kamsler |
+| Producer | B F Kamsler, James Withers Elliott |
 | producer | James Withers Elliott |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | Harold C. Jacoby |
+| Press Representative | Irvin Dorfman, Nat Dorfman |
+| Stage Manager | Charles Sladen, Ed Moroney, George Greenberg |
 
 ## Orchestra
 
@@ -369,7 +413,6 @@ The third act begins on the upper floor of the house, where a masked man is seen
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -380,4 +423,5 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Bat (play)](https://en.wikipedia.org/wiki/The_Bat_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-bat-2209): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

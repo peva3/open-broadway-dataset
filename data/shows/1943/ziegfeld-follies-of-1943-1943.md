@@ -1015,6 +1015,18 @@ people:
       role: "Orchestration"
       name: "Don Walker"
       person_id: "24133"
+    - department: "music"
+      role: "Composer"
+      name: "Ray Henderson"
+      person_id: "91535"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jack Yellen"
+      person_id: "50770"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "writing"
       role: "sketches"
       name: "Harry Young"
@@ -1071,6 +1083,58 @@ people:
       role: "Sketches"
       name: "Harold J Rome"
       person_id: "43326"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Lester Lee"
+      person_id: "pbp-lesterlee"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Jerry Seelen"
+      person_id: "55019"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Bud Pearson"
+      person_id: "13383"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Les White"
+      person_id: "66616"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Joseph Erens"
+      person_id: "59575"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Charles Sherman"
+      person_id: "16977"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Harry Young"
+      person_id: "44530"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Lester Lawrence"
+      person_id: "pbp-lesterlawrence"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Baldwin Bergersen"
+      person_id: "8086"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Ray Golden"
+      person_id: "91521"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Sid Kuller"
+      person_id: "100031"
+    - department: "writing"
+      role: "Sketches by"
+      name: "William K Wells"
+      person_id: "110976"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Harold J Rome"
+      person_id: "43326"
     - department: "direction"
       role: "director (dialogue)"
       name: "Arthur Pierson"
@@ -1111,12 +1175,24 @@ people:
       role: "General Publicity Director"
       name: "Claude Greneker"
       person_id: "pbp-claudegreneker"
+    - department: "direction"
+      role: "General Publicity Director"
+      name: "CP Greneker"
+      person_id: "13932"
     - department: "design"
       role: "Scenic Design"
       name: "Watson Barratt"
       person_id: "109569"
     - department: "design"
       role: "Costume Design"
+      name: "Miles White"
+      person_id: "79944"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Designer"
       name: "Miles White"
       person_id: "79944"
   producers:
@@ -1129,6 +1205,9 @@ people:
     - role: "Producer"
       name: "Messrs Shubert"
       person_id: "78339"
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
   crew:
     - role: "production manager"
       name: "Archie Thomson"
@@ -1157,6 +1236,12 @@ people:
     - role: "Company Manager"
       name: "Philip Adler"
       person_id: "89649"
+    - role: "Company Manager"
+      name: "Phil Adler"
+      person_id: "89545"
+    - role: "Stage Manager"
+      name: "Fred DeCordova"
+      person_id: "36376"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1525,7 +1610,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Ray Henderson |
+| Lyricist | Jack Yellen |
 | Orchestration | Don Walker |
+| Orchestrator | Don Walker |
 | composer (additional music) | Dan White |
 
 ## Direction and Choreography
@@ -1533,7 +1621,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Robert Alton |
-| General Publicity Director | Claude Greneker |
+| General Publicity Director | CP Greneker, Claude Greneker |
 | Orchestra Director | John L McManus |
 | Staging | John Murray Anderson |
 | Technical Director | Carlton Winkler |
@@ -1548,13 +1636,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Miles White |
+| Costume Designer | Miles White |
 | Scenic Design | Watson Barratt |
+| Scenic Designer | Watson Barratt |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Messrs Shubert |
+| Producer | Messrs Shubert, Messrs. Shubert (Lee and J. J.) |
 | producer | Messrs Shubert |
 | producer (in association with) | Lou Walters |
 
@@ -1563,9 +1653,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Press Representative | Howard Newman |
-| Company Manager | Philip Adler |
+| Company Manager | Phil Adler, Philip Adler |
 | Production Manager | Archie Thomson |
-| Stage Manager | Danny Brennan, Frederick De Cordova |
+| Stage Manager | Danny Brennan, Fred DeCordova, Frederick De Cordova |
 | associate press representative | Howard Newman |
 | company manager | Phil Adler |
 | production manager | Archie Thomson |
@@ -1629,3 +1719,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/ziegfeld-follies-of-1943-1286): opening-night credits, orchestra and understudies.

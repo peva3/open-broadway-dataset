@@ -394,6 +394,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Townsperson"
+      performer: "Sabu"
+      person_id: "ibdbp-sabu"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Madame Tango"
       performer: "Miriam Burton"
@@ -490,6 +497,30 @@ people:
       role: "Vocal Arrangements"
       name: "Peter Matz"
       person_id: "89326"
+    - department: "music"
+      role: "Composer"
+      name: "Harold Arlen"
+      person_id: "43203"
+    - department: "music"
+      role: "Lyricist"
+      name: "Truman Capote"
+      person_id: "106272"
+    - department: "music"
+      role: "Lyricist"
+      name: "Harold Arlen"
+      person_id: "43203"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Ted Royal"
+      person_id: "103270"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Peter Matz"
+      person_id: "89326"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Truman Capote"
+      person_id: "106272"
     - department: "direction"
       role: "choreographer (additional choreography)"
       name: "Geoffrey Holder"
@@ -518,6 +549,14 @@ people:
       role: "Banda Dance Choreography"
       name: "Geoffrey Holder"
       person_id: "38199"
+    - department: "direction"
+      role: "Banda dance choreographed by"
+      name: "Geoffrey Holder"
+      person_id: "38199"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Walter Nicks"
+      person_id: "109229"
     - department: "design"
       role: "lighting designer"
       name: "Jean Rosenthal"
@@ -538,10 +577,25 @@ people:
       role: "Lighting Design"
       name: "Jean Rosenthal"
       person_id: "53730"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Messel"
+      person_id: "85981"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Oliver Messel"
+      person_id: "85981"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "Producer"
       name: "Arnold Saint Subber"
       person_id: "6740"
+    - role: "Producer"
+      name: "Saint Subber"
+      person_id: "ibdbp-saintsubber"
   crew:
     - role: "press representative"
       name: "Betty Lee Hunt"
@@ -749,6 +803,7 @@ No pre-Broadway engagement recorded.
 | Townsperson | Mary Louise |
 | Townsperson | Philip Hepburn |
 | Townsperson | Phillip Hepburn |
+| Townsperson | Sabu |
 | Tulip | Dolores Harper |
 | Unnamed role | Jacques Aubuchon |
 | Unnamed role | John Randolph |
@@ -785,9 +840,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Harold Arlen |
+| Lyricist | Harold Arlen, Truman Capote |
 | Musical Director | Jerry Arlen |
 | Orchestrations | Ted Royal |
+| Orchestrator | Ted Royal |
 | Vocal Arrangements | Peter Matz |
+| Vocal arrangements by | Peter Matz |
 | dance music arranger | Peter Matz |
 | lyricist | Truman Capote |
 | lyricist (additional) | Michael Brown |
@@ -798,7 +857,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant. to the Choreographer | Walter Nicks |
 | Banda Dance Choreography | Geoffrey Holder |
+| Banda dance choreographed by | Geoffrey Holder |
 | Choreographer | Herbert Ross |
 | Director | Peter Brook |
 | assistant to the choreographer | Walter Nicks |
@@ -811,8 +872,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Oliver Messel |
+| Costume Designer | Oliver Messel |
 | Lighting Design | Jean Rosenthal |
+| Lighting Designer | Jean Rosenthal |
 | Scenic Design | Oliver Messel |
+| Scenic Designer | Oliver Messel |
 | lighting designer | Jean Rosenthal |
 | scenic designer | Oliver Messel |
 
@@ -820,7 +884,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Arnold Saint Subber |
+| Producer | Arnold Saint Subber, Saint Subber |
 
 ## Stage Crew
 
@@ -897,4 +961,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [House of Flowers (musical)](https://en.wikipedia.org/wiki/House_of_Flowers_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/house-of-flowers-2493): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

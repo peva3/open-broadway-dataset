@@ -198,6 +198,76 @@ people:
       start: null
       end: null
       note: null
+    - character: "Duchess"
+      performer: "Isabel S Hill"
+      person_id: "48940"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duchess"
+      performer: "Harriet Ingersoll"
+      person_id: "43556"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Montini"
+      performer: "Jan Lindermann"
+      person_id: "52409"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peppina"
+      performer: "Anne Lubow"
+      person_id: "5859"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Giotti"
+      performer: "Joseph Milton"
+      person_id: "59857"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Innkeeper's Servant"
+      performer: "LeRoi Operti"
+      person_id: "65446"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gherardi"
+      performer: "Charles Quigley"
+      person_id: "16866"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pope Innocent XII"
+      performer: "William Sauter"
+      person_id: "111455"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Messenger"
+      performer: "William Thornton"
+      person_id: "111598"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard at Castelnuovo"
+      performer: "Eric Wetherly"
+      person_id: "31285"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -220,6 +290,10 @@ people:
       person_id: "109095"
     - department: "direction"
       role: "Staging"
+      name: "Walter Hampden"
+      person_id: "109095"
+    - department: "direction"
+      role: "Director"
       name: "Walter Hampden"
       person_id: "109095"
   producers:
@@ -316,20 +390,30 @@ No pre-Broadway engagement recorded.
 | Archbishop of Arezzo | Edwin Cushman |
 | Canon Conti | Cecil Yapp |
 | Caponsacchi | Walter Hampden |
+| Duchess | Harriet Ingersoll |
+| Duchess | Isabel S Hill |
+| Gherardi | Charles Quigley |
 | Gherardi | Dallas Anderson |
+| Giotti | Joseph Milton |
 | Giotti; Guard at Castelnuovo | Robert C Schnitzer |
 | Governor of Arezzo | C Norman Hammond |
+| Guard at Castelnuovo | Eric Wetherly |
 | Guard at Castelnuovo | Robert C Schnitzer |
 | Guido Franceschini | Ernest Rowan |
 | Innkeeper at Castelnuovo | S Thomas Gomez |
+| Innkeeper's Servant | LeRoi Operti |
 | Innkeeper's Servant; Salvatore | Edward Ross |
 | Margherita | Mabel Moore |
 | Marinetta | Evelyn Goodrich |
 | Melchior | Stephen Irving |
+| Messenger | William Thornton |
+| Montini | Jan Lindermann |
 | Montini | John Francis Roche |
+| Peppina | Anne Lubow |
 | Peppina | Ada Cavagna |
 | Pietro Comparini | Franklin Salisbury |
 | Pompilia | Ingeborg Torrup |
+| Pope Innocent XII | William Sauter |
 | Pope Innocent XII | Moffat Johnston |
 | Salvatore | Edward Ross |
 | Scalchi | Gordon Hart |
@@ -359,6 +443,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Walter Hampden |
 | Staging | Walter Hampden |
 | director (staging) | Walter Hampden |
 
@@ -419,3 +504,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/caponsacchi-10782): opening-night credits, orchestra and understudies.

@@ -172,12 +172,20 @@ people:
       role: "Writer"
       name: "George Rosener"
       person_id: "39329"
+    - department: "writing"
+      role: "Writer"
+      name: "Edward Knoblauch"
+      person_id: "ibdbp-edwardknoblauch"
     - department: "direction"
       role: "director (staging)"
       name: "George Rosener"
       person_id: "39329"
     - department: "direction"
       role: "Staging"
+      name: "George Rosener"
+      person_id: "39329"
+    - department: "direction"
+      role: "Director"
       name: "George Rosener"
       person_id: "39329"
     - department: "design"
@@ -322,6 +330,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Rosener |
 | Staging | George Rosener |
 | director (staging) | George Rosener |
 
@@ -384,3 +393,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/if-a-body-11565): opening-night credits, orchestra and understudies.

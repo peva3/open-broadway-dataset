@@ -229,10 +229,26 @@ people:
       role: "Composer"
       name: "Emmerich Kalman"
       person_id: "30940"
+    - department: "music"
+      role: "Lyricist"
+      name: "Julius Brammer"
+      person_id: "pbp-juliusbrammer"
+    - department: "music"
+      role: "Lyricist"
+      name: "Alfred Grunwald"
+      person_id: "2951"
     - department: "writing"
       role: "Lyrics Adaptation"
       name: "Harry B Smith"
       person_id: "43738"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Julius Brammer"
+      person_id: "pbp-juliusbrammer"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Alfred Grunwald"
+      person_id: "2951"
     - department: "direction"
       role: "director (staging)"
       name: "J C Huffman"
@@ -251,6 +267,9 @@ people:
     - role: "Producer"
       name: "Lee Shubert"
       person_id: "65730"
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
   crew: []
   orchestra: []
   replacements: []
@@ -383,6 +402,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | Emmerich Kalman |
+| Lyricist | Alfred Grunwald, Julius Brammer |
 | composer | Emmerich Kalman |
 | lyricist | Harry B Smith |
 
@@ -401,7 +421,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | JJ Shubert, Lee Shubert |
+| Producer | JJ Shubert, Lee Shubert, Messrs. Shubert (Lee and J. J.) |
 | producer | Messrs Shubert |
 
 ## Stage Crew
@@ -454,3 +474,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/countess-maritza-10624): opening-night credits, orchestra and understudies.

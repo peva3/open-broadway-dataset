@@ -245,6 +245,18 @@ people:
       role: "Costume Design"
       name: "Helene Pons"
       person_id: "45824"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Helene Pons"
+      person_id: "45824"
   producers:
     - role: "producer"
       name: "Robert Whitehead"
@@ -298,6 +310,15 @@ people:
     - role: "Associate Press Representative"
       name: "Martin Schwartz"
       person_id: "75354"
+    - role: "Company Manager"
+      name: "Thomas Bodkin"
+      person_id: "104362"
+    - role: "Stage Manager"
+      name: "James Gelb"
+      person_id: "51555"
+    - role: "Associate Press Representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -496,8 +517,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Helene Pons |
+| Costume Designer | Helene Pons |
 | Lighting Design | Ben Edwards |
+| Lighting Designer | Ben Edwards |
 | Scenic Design | Ben Edwards |
+| Scenic Designer | Ben Edwards |
 | costume designer | Helene Pons |
 | scenic designer | Ben Edwards |
 
@@ -513,12 +537,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Howard H Fischer |
-| Associate Press Representative | Martin Schwartz |
+| Associate Press Representative | Martin Schwartz, Martin Shwartz |
 | Casting | Terry Fay |
-| Company Manager | Thomas V Bodkin |
+| Company Manager | Thomas Bodkin, Thomas V Bodkin |
 | General Manager | Oscar E Olesen |
 | Press Representative | Barry Hyams |
-| Stage Manager | James S Gelb |
+| Stage Manager | James Gelb, James S Gelb |
 | assistant stage manager | Howard H Fischer |
 | associate press representative | Martin Shwartz |
 | casting | Terry Fay |
@@ -589,5 +613,6 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Time of the Cuckoo](https://en.wikipedia.org/wiki/The_Time_of_the_Cuckoo) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-time-of-the-cuckoo-2342): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -409,8 +409,48 @@ people:
       role: "Additional Vocal Arrangements"
       name: "Rene deKnight"
       person_id: "92171"
+    - department: "music"
+      role: "Composer"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Composer"
+      name: "Clay Warnick"
+      person_id: "18917"
+    - department: "music"
+      role: "Lyricist"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Lyricist"
+      name: "Clay Warnick"
+      person_id: "18917"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Clay Warnick"
+      person_id: "18917"
+    - department: "music"
+      role: "Orchestrations to dances by"
+      name: "Ted Royal"
+      person_id: "103270"
+    - department: "music"
+      role: "Additional Vocal Arrangements by"
+      name: "Rene deKnight"
+      person_id: "92171"
     - department: "writing"
       role: "bookwriter"
+      name: "Sally Benson"
+      person_id: "97890"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Albert Wineman Barker"
+      person_id: "2290"
+    - department: "writing"
+      role: "Book Writer"
       name: "Sally Benson"
       person_id: "97890"
     - department: "direction"
@@ -433,6 +473,14 @@ people:
       role: "Staging Assistant"
       name: "Eva Jessye"
       person_id: "32612"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Ross"
+      person_id: "94755"
+    - department: "direction"
+      role: "Staging assisted by"
+      name: "Eva Jessye"
+      person_id: "32612"
     - department: "design"
       role: "scenic designer"
       name: "George Jenkins"
@@ -453,6 +501,18 @@ people:
       role: "Costume Design"
       name: "Lucinda Ballard"
       person_id: "69975"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lucinda Ballard"
+      person_id: "69975"
   producers:
     - role: "producer"
       name: "John J Wildberg"
@@ -460,7 +520,19 @@ people:
     - role: "Producer"
       name: "John J Wildberg"
       person_id: "57825"
-  crew: []
+  crew:
+    - role: "General Manager"
+      name: "Nick Holde"
+      person_id: "84668"
+    - role: "Company Manager"
+      name: "Clarence Jacobson"
+      person_id: "18624"
+    - role: "Stage Manager"
+      name: "Paul Porter"
+      person_id: "87919"
+    - role: "Press Representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -503,7 +575,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -622,9 +693,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Vocal Arrangements | Rene deKnight |
+| Additional Vocal Arrangements by | Rene deKnight |
+| Composer | Clay Warnick, Don Walker |
 | Conductor | Charles Sanford |
+| Lyricist | Clay Warnick, Don Walker |
 | Music Orchestrator | Don Walker |
+| Orchestrations to dances by | Ted Royal |
+| Orchestrator | Don Walker |
 | Vocal Arrangements | H Clay Warnick |
+| Vocal arrangements by | Clay Warnick |
 | conductor | Charles Sanford |
 | lyricist | Don Walker |
 | orchestrator | Don Walker |
@@ -635,8 +712,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Al White Jr. |
+| Director | Robert Ross |
 | Staging | Robert Ross |
 | Staging Assistant | Eva Jessye |
+| Staging assisted by | Eva Jessye |
 | choreographer | Al White Jr. |
 | director (staging) | Robert Ross |
 
@@ -645,8 +724,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lucinda Ballard |
+| Costume Designer | Lucinda Ballard |
 | Lighting Design | George Jenkins |
+| Lighting Designer | George Jenkins |
 | Scenic Design | George Jenkins |
+| Scenic Designer | George Jenkins |
 | costume designer | Lucinda Ballard |
 | scenic designer | George Jenkins |
 
@@ -659,7 +741,12 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | Clarence Jacobson |
+| General Manager | Nick Holde |
+| Press Representative | Karl N Bernstein |
+| Stage Manager | Paul Porter |
 
 ## Orchestra
 
@@ -696,7 +783,6 @@ An all-African-American touring company is traveling to Memphis on a showboat, t
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
@@ -708,3 +794,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Memphis Bound](https://en.wikipedia.org/wiki/Memphis_Bound) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/memphis-bound-1703): opening-night credits, orchestra and understudies.

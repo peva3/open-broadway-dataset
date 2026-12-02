@@ -316,6 +316,14 @@ people:
       role: "Musical Director"
       name: "Bernard Smith"
       person_id: "9688"
+    - department: "music"
+      role: "Composer"
+      name: "Maurice Rubens"
+      person_id: "77218"
+    - department: "music"
+      role: "Lyricist"
+      name: "Clifford Grey"
+      person_id: "19079"
     - department: "writing"
       role: "bookwriter"
       name: "Gladys Unger"
@@ -328,6 +336,14 @@ people:
       role: "Source Material (from the French farce)"
       name: "Jacques Thery"
       person_id: "pbp-jacquesthery"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Gertrude Purcell"
+      person_id: "40340"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Gladys Unger"
+      person_id: "40882"
     - department: "direction"
       role: "director"
       name: "Duane Nelson"
@@ -354,6 +370,9 @@ people:
     - role: "Producer"
       name: "Lee Shubert"
       person_id: "65730"
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
   crew: []
   orchestra: []
   replacements: []
@@ -497,6 +516,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Maurice Rubens |
+| Lyricist | Clifford Grey |
 | Musical Director | Bernard Smith |
 | composer | Maurice Rubens |
 | lyricist | Clifford Grey |
@@ -519,7 +540,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | JJ Shubert, Lee Shubert |
+| Producer | JJ Shubert, Lee Shubert, Messrs. Shubert (Lee and J. J.) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -571,3 +592,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-madcap-10568): opening-night credits, orchestra and understudies.

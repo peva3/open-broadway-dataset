@@ -212,6 +212,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Minister"
+      performer: "Royal Dana Tracy"
+      person_id: "ibdbp-royaldanatracy"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -240,6 +247,10 @@ people:
       role: "Scenic Design"
       name: "Norman Bel Geddes"
       person_id: "85359"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Norman Bel Geddes"
+      person_id: "85359"
   producers:
     - role: "Producer"
       name: "Max Reinhardt"
@@ -250,6 +261,9 @@ people:
     - role: "Producer"
       name: "Richard Meyers"
       person_id: "92984"
+    - role: "Producer"
+      name: "Richard Myers"
+      person_id: "92998"
   crew: []
   orchestra: []
   replacements: []
@@ -355,6 +369,7 @@ No pre-Broadway engagement recorded.
 | Matthew Graves | Karl Malden |
 | Matthew Graves | Karl Malden |
 | Minister | Roy Dana Tracy |
+| Minister | Royal Dana Tracy |
 | Miss Gillespie | Martha Greenhouse |
 | Mr. Leverhook | William Beach |
 | Rebecca Tadlock | Geraldine Fitzgerald |
@@ -393,13 +408,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Norman Bel Geddes |
+| Scenic Designer | Norman Bel Geddes |
 | scenic designer | Norman Bel Geddes |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Max Reinhardt, Norman Bel Geddes, Richard Meyers |
+| Producer | Max Reinhardt, Norman Bel Geddes, Richard Meyers, Richard Myers |
 
 ## Stage Crew
 
@@ -446,3 +462,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/sons-and-soldiers-1290): opening-night credits, orchestra and understudies.

@@ -366,6 +366,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Another Girl"
+      performer: "Muriel Muth"
+      person_id: "82973"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -394,6 +401,22 @@ people:
       role: "Orchestration"
       name: "Don Walker"
       person_id: "24133"
+    - department: "music"
+      role: "Composer"
+      name: "Sigmund Romberg"
+      person_id: "100216"
+    - department: "music"
+      role: "Lyricist"
+      name: "Otto Harbach"
+      person_id: "86350"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Donald J Walker"
+      person_id: "24283"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Otto Harbach"
+      person_id: "86350"
     - department: "direction"
       role: "director (dialogue director)"
       name: "José Ruben"
@@ -404,6 +427,10 @@ people:
       person_id: "71209"
     - department: "direction"
       role: "Staging"
+      name: "Macklin Megley"
+      person_id: "71209"
+    - department: "direction"
+      role: "Director"
       name: "Macklin Megley"
       person_id: "71209"
     - department: "design"
@@ -420,6 +447,14 @@ people:
       person_id: "99304"
     - department: "design"
       role: "Costume Design"
+      name: "Ten Eyck"
+      person_id: "103397"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Sergei Soudeikine"
+      person_id: "99304"
+    - department: "design"
+      role: "Costume Designer"
       name: "Ten Eyck"
       person_id: "103397"
   producers:
@@ -533,6 +568,7 @@ No pre-Broadway engagement recorded.
 | A Waiter; Gentleman of the Ensemble | Herman Williams |
 | Alexis Constantine | Charles Bryant |
 | Another Girl | Muriel Murth |
+| Another Girl | Muriel Muth |
 | Another Girl; Lady of the Ensemble | Muriel Murth |
 | Butler; Gentleman of the Ensemble | Tomes Chapman |
 | Capt. Fedovitch | Gladstone Waldrip |
@@ -592,8 +628,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Sigmund Romberg |
+| Lyricist | Otto Harbach |
 | Musical Director | Robert Emmett Dolan |
 | Orchestration | Don Walker |
+| Orchestrator | Donald J Walker |
 | composer | Sigmund Romberg |
 | lyricist | Otto Harbach |
 | musical director | Robert Emmett Dolan |
@@ -603,6 +642,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Macklin Megley |
 | Staging | Macklin Megley |
 | director (dialogue director) | José Ruben |
 | director (staging) | Macklin Megley |
@@ -612,7 +652,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ten Eyck |
+| Costume Designer | Ten Eyck |
 | Scenic Design | Sergei Soudeikine |
+| Scenic Designer | Sergei Soudeikine |
 | costume designer | Ten Eyck |
 | scenic designer | Sergei Soudeikine |
 
@@ -675,3 +717,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Forbidden Melody](https://en.wikipedia.org/wiki/Forbidden_Melody) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/forbidden-melody-12158): opening-night credits, orchestra and understudies.

@@ -890,6 +890,18 @@ people:
       role: "Orchestrations"
       name: "Alexander Saron"
       person_id: "2693"
+    - department: "music"
+      role: "Composer"
+      name: "A Lehman Engel"
+      person_id: "266"
+    - department: "music"
+      role: "Lyricist"
+      name: "Agnes Morgan"
+      person_id: "1355"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Alexander Saron"
+      person_id: "2693"
     - department: "writing"
       role: "playwright"
       name: "Theresa Helburn"
@@ -906,6 +918,10 @@ people:
       role: "Staging"
       name: "Agnes Morgan"
       person_id: "1355"
+    - department: "direction"
+      role: "Director"
+      name: "Agnes Morgan"
+      person_id: "1355"
     - department: "design"
       role: "costume designer"
       name: "Alexander Jones"
@@ -920,6 +936,14 @@ people:
       person_id: "105272"
     - department: "design"
       role: "Costume Design"
+      name: "Alexander Jones"
+      person_id: "2645"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tom Adrian Cracraft"
+      person_id: "105272"
+    - department: "design"
+      role: "Costume Designer"
       name: "Alexander Jones"
       person_id: "2645"
   producers:
@@ -1154,8 +1178,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | A Lehman Engel |
+| Lyricist | Agnes Morgan |
 | Musical Director | Alexander Saron |
 | Orchestrations | Alexander Saron |
+| Orchestrator | Alexander Saron |
 | lyricist | Agnes Morgan |
 | orchestrator | Alexander Saron |
 
@@ -1163,6 +1190,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Agnes Morgan |
 | Staging | Agnes Morgan |
 | director (staging) | Agnes Morgan |
 
@@ -1171,7 +1199,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Alexander Jones |
+| Costume Designer | Alexander Jones |
 | Scenic Design | Tom Adrian Cracraft |
+| Scenic Designer | Tom Adrian Cracraft |
 | costume designer | Alexander Jones |
 | scenic designer | Tom Adrian Cracraft |
 
@@ -1233,3 +1263,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-hero-is-born-12353): opening-night credits, orchestra and understudies.

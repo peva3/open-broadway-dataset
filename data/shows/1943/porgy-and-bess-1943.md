@@ -423,6 +423,10 @@ people:
       role: "Associated Choreographer"
       name: "John J Wildberg"
       person_id: "57825"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Ross"
+      person_id: "94755"
     - department: "design"
       role: "scenic designer"
       name: "Herbert Andrews"
@@ -437,6 +441,14 @@ people:
       person_id: "46516"
     - department: "design"
       role: "Costume Design"
+      name: "Paul Du+Pont"
+      person_id: "87569"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Herbert Andrews"
+      person_id: "46516"
+    - department: "design"
+      role: "Costume Designer"
       name: "Paul Du+Pont"
       person_id: "87569"
   producers:
@@ -625,6 +637,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associated Choreographer | John J Wildberg |
+| Director | Robert Ross |
 | Staging | Robert Ross |
 | director (staging) | Robert Ross |
 
@@ -633,7 +646,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Paul Du+Pont |
+| Costume Designer | Paul Du+Pont |
 | Scenic Design | Herbert Andrews |
+| Scenic Designer | Herbert Andrews |
 | costume designer | Paul Du+Pont |
 | scenic designer | Herbert Andrews |
 
@@ -693,3 +708,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Porgy and Bess](https://en.wikipedia.org/wiki/Porgy_and_Bess) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/porgy-and-bess-1332): opening-night credits, orchestra and understudies.

@@ -179,6 +179,10 @@ people:
       role: "Incidental Music"
       name: "Francis Poulenc"
       person_id: "35064"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Francis Poulenc"
+      person_id: "35064"
     - department: "writing"
       role: "playwright"
       name: "Jean Giraudoux"
@@ -207,6 +211,10 @@ people:
       role: "Choreographer"
       name: "Jean Erdman"
       person_id: "53538"
+    - department: "direction"
+      role: "Director"
+      name: "George S Kaufman"
+      person_id: "39348"
     - department: "design"
       role: "production designer"
       name: "Robert Edmond Jones"
@@ -386,6 +394,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Francis Poulenc |
+| Incidental music by | Francis Poulenc |
 | composer (incidental music) | Francis Poulenc |
 | musical supervisor | Albert Hague |
 
@@ -394,6 +403,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Jean Erdman |
+| Director | George S Kaufman |
 | Staging | George S Kaufman |
 | choreographer | Jean Erdman |
 | director (staging) | George S Kaufman |
@@ -477,4 +487,5 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Enchanted (play)](https://en.wikipedia.org/wiki/The_Enchanted_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-enchanted-1853): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

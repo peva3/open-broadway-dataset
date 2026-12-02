@@ -109,6 +109,10 @@ people:
       role: "Staging"
       name: "John Burrell"
       person_id: "57000"
+    - department: "direction"
+      role: "Director"
+      name: "John Burrell"
+      person_id: "57000"
     - department: "design"
       role: "lighting designer"
       name: "John Sullivan"
@@ -129,6 +133,18 @@ people:
       role: "Lighting Design"
       name: "John Sullivan"
       person_id: "58623"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tanya Moiseiwitsch"
+      person_id: "103065"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Tanya Moiseiwitsch"
+      person_id: "103065"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Sullivan"
+      person_id: "58623"
   producers:
     - role: "producer"
       name: "Old Vic"
@@ -139,6 +155,9 @@ people:
     - role: "Producer"
       name: "The Old Vic Theatre"
       person_id: "pbp-theoldvictheatre"
+    - role: "Producer"
+      name: "The Old Vic Company"
+      person_id: "ibdbp-theoldviccompany"
   crew: []
   orchestra: []
   replacements: []
@@ -265,6 +284,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Burrell |
 | Staging | John Burrell |
 | director (staging) | John Burrell |
 
@@ -273,8 +293,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Tanya Moiseiwitsch |
+| Costume Designer | Tanya Moiseiwitsch |
 | Lighting Design | John Sullivan |
+| Lighting Designer | John Sullivan |
 | Scenic Design | Tanya Moiseiwitsch |
+| Scenic Designer | Tanya Moiseiwitsch |
 | lighting designer | John Sullivan |
 | scenic designer | Tanya Moiseiwitsch |
 
@@ -282,7 +305,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | The Old Vic Theatre, Theatre Incorporated |
+| Producer | The Old Vic Company, The Old Vic Theatre, Theatre Incorporated |
 | producer | Old Vic |
 
 ## Stage Crew
@@ -342,3 +365,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Uncle Vanya](https://en.wikipedia.org/wiki/Uncle_Vanya) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/uncle-vanya-new-century-theatre-vault-0000006210): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/uncle-vanya-1438): opening-night credits, orchestra and understudies.

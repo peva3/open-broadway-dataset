@@ -292,12 +292,20 @@ people:
       role: "Staging"
       name: "Cecil Humphreys"
       person_id: "15591"
+    - department: "direction"
+      role: "Director"
+      name: "Cecil Humphreys"
+      person_id: "15591"
     - department: "design"
       role: "scenic designer"
       name: "Edward Eddy"
       person_id: "27838"
     - department: "design"
       role: "Scenic Design"
+      name: "Edward Eddy"
+      person_id: "27838"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Edward Eddy"
       person_id: "27838"
   producers:
@@ -307,6 +315,9 @@ people:
     - role: "Producer"
       name: "Harry Bannister"
       person_id: "43743"
+    - role: "Producer"
+      name: "Harry C Bannister"
+      person_id: "43812"
   crew: []
   orchestra: []
   replacements: []
@@ -450,6 +461,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Cecil Humphreys |
 | Staging | Cecil Humphreys |
 | director (staging) | Cecil Humphreys |
 
@@ -458,13 +470,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Edward Eddy |
+| Scenic Designer | Edward Eddy |
 | scenic designer | Edward Eddy |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Harry Bannister |
+| Producer | Harry Bannister, Harry C Bannister |
 | producer | Harry C Bannister |
 
 ## Stage Crew
@@ -512,3 +525,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/late-one-evening-11176): opening-night credits, orchestra and understudies.

@@ -451,6 +451,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Kit Sargent"
+      performer: "Judith Hastings"
+      person_id: "60700"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -494,10 +500,34 @@ people:
       role: "Vocal Arrangements"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "music"
+      role: "Composer"
+      name: "Ervin M. Drake"
+      person_id: "ibdbp-ervinmdrake"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ervin M. Drake"
+      person_id: "ibdbp-ervinmdrake"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Lehman Engel"
+      person_id: "65787"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Budd Schulberg"
       person_id: "13399"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Budd Schulberg"
+      person_id: "13399"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Stuart Schulberg"
+      person_id: "pbp-stuartschulberg"
     - department: "direction"
       role: "assistant to the director"
       name: "Evelyn Greene"
@@ -510,6 +540,10 @@ people:
       role: "Musical Staging"
       name: "Matt Mattox"
       person_id: "76606"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Evelyn Greene"
+      person_id: "32893"
     - department: "design"
       role: "Scenic Design"
       name: "Herbert Senn"
@@ -530,6 +564,26 @@ people:
       role: "Costume Design"
       name: "Noel Taylor"
       person_id: "85110"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Herbert Senn"
+      person_id: "46718"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Helen Pond"
+      person_id: "45525"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Herbert Senn"
+      person_id: "46718"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Helen Pond"
+      person_id: "45525"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. Beresford Productions"
@@ -583,6 +637,12 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Company Manager"
+      name: "Leonard Mulhern"
+      person_id: "66424"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -807,6 +867,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Al Manheim | Mace Barrett | Understudy/Swing |
 | H.L Harrington; Sidney Fineman | Ralph Stantley | Understudy/Swing |
 | Julian Blumberg | Richard Via | Understudy/Swing |
+| Kit Sargent | Judith Hastings | Understudy/Swing |
 | Kit Sargent | Judy Hastings | Understudy/Swing |
 | Laurette Harrington | Natalie Costa | Understudy/Swing |
 | Lucky Dugan | Warren Galjour | Understudy/Swing |
@@ -844,10 +905,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Alfonso Cavaliere |
+| Composer | Ervin M. Drake |
 | Conductor | Joe Guercio |
+| Lyricist | Ervin M. Drake |
 | Music Orchestrations | Don Walker |
 | Musical Director | Lehman Engel |
+| Orchestrator | Don Walker |
 | Vocal Arrangements | Lehman Engel |
+| Vocal arrangements by | Lehman Engel |
 | assistant conductor | Alfonso Cavaliere |
 | composer | Ervin Drake |
 | dance music arranger | Arnold Goland |
@@ -858,6 +923,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Evelyn Greene |
 | Director | Abe Burrows |
 | Musical Staging | Matt Mattox |
 | assistant to the director | Evelyn Greene |
@@ -867,8 +933,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Noel Taylor |
+| Costume Designer | Noel Taylor |
 | Lighting Design | Helen Pond, Herbert Senn |
+| Lighting Designer | Helen Pond, Herbert Senn |
 | Scenic Design | Helen Pond, Herbert Senn |
+| Scenic Designer | Helen Pond, Herbert Senn |
 
 ## Producing and Management
 
@@ -882,9 +951,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, The Blaine Thompson Agency |
 | Assistant Stage Manager | Richard Via |
-| Company Manager | Leonard A Mulhern |
+| Company Manager | Leonard A Mulhern, Leonard Mulhern |
 | Press Representative | Gertrude Kirschner, Violet Welles |
 | Production Manager | George Thorn |
 | Stage Manager | Robert Maxwell |
@@ -961,4 +1030,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [What Makes Sammy Run? (musical)](https://en.wikipedia.org/wiki/What_Makes_Sammy_Run%3F_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/what-makes-sammy-run-2823): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
