@@ -265,6 +265,32 @@ productions are not blocked by OCR, they are blocked by what Variety chose to
 print that week and by the collection ending in 1961. A column-aware parser
 would find nothing, so none was written.
 
+### 2026-12-02 — Variety's scans are too rare and too noisy to re-OCR
+
+The last untested avenue for the 282 cast gaps was re-reading Variety's printed
+cast blocks from the page XML instead of the flat OCR text. Both halves of the
+avenue were measured before writing any of it into the corpus.
+
+Coverage is the first wall: the cache holds **630 issues between 1927-01-12 and
+1961-02-15**, roughly 18 a year, one every three weeks. Of the 180 cast-gap
+productions opening by 1961, 161 have an issue within ±16 days, but a line-level
+detector (title heading, venue, dotted rows) finds a block for only 5 shows.
+
+Quality is the second. DjVu XML stores word boxes bottom-up — `y0` is the
+baseline, numerically larger than the cap-height `y1` — and a normal
+`y1 > y0` filter silently discards every word, which is how the first run
+reported zero words on a page with 161,000 `<WORD>` tags. With that fixed, the
+1946-10-16 *Sweet Bye and Bye* block yields 26 names, but only **16 resolve to a
+known person (0.62)**: the scans turn `Billy Parsons` into `Billy Parson`,
+`Kay Porron` into itself, and drop surnames entirely in neighbouring rows. Role
+strings are worse — the dot leaders OCR as letter noise (`gig PETE`,
+`ca. BR, cecscee Ses 20000`), and post-war pages interleave four columns line by
+line, so a row like `Actor-Manager ..........+.: Jack Carter` is a lucky one.
+
+The measured ceiling is therefore about eight usable rows across four shows,
+well under the 0.9 precision bar the corpus requires. The strict text parser
+stays as shipped; the XML path is documented and not ingested.
+
 ### 2026-12-02 — The third filter was the role vocabulary
 
 Fixing the producer and creative filters exposed the same bug one level down.

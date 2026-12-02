@@ -219,6 +219,28 @@ carries one open licence.
 - **Limits:** post-1940 reviews set role and actor in two OCR columns, so most
   rows are unrecoverable; ~20% of search hits are dark items that 404. Creative
   credits and weekly grosses are not extracted (see the rejected table).
+- **Re-OCR pilot (measured, not ingested).** The text corpus cached under
+  `data/cache/variety/texts/` holds **630 issues spanning 1927-01-12 to
+  1961-02-15** — about 18 a year, one every three weeks. That is the binding
+  constraint, not the parser. Of the **180** productions with an empty cast
+  list opening by 1961 (1920s 6, 1930s 100, 1940s 50, 1950s 23, 1960s 1), 161
+  have an issue within ±16 days, but a line-level block detector (title heading
+  + venue + dotted rows) finds a cast block for only **5 shows / 6 issue
+  blocks**. Of those six, two carry complete role–name pairs (*Sweet Bye and
+  Bye* 7 rows, *The Carefree Heart* 1 row); the rest are truncated mid-row
+  (`Leander ....sscccccccsserss:`) or have a neighbouring column fused into the
+  row (*Two Weeks with Pay*, *The Amazing Adele*), so role and actor cannot be
+  separated. Column-aware
+  extraction from the DjVu XML was then built and measured: the XML stores
+  word boxes bottom-up (`y0` is the baseline, so `y0 > y1`), and once that is
+  normalised the 1946-10-16 *Sweet Bye and Bye* block yields 26 names, of which
+  **16 resolve exactly to a known person (0.62)** — below the 0.9 bar — because
+  OCR mangles surnames and the role column is often leader noise (`gig PETE`,
+  `Besi possibilities might be`). The 1955-12-28 *Amazing Adele* page is worse:
+  the OCR interleaves four columns line by line and no role/actor pairing
+  survives. A 120-show control with known casts scored 4 hits (3.3 %), so the
+  detector is not the problem — the issues are too few and the scans too noisy.
+  **Decision: no ingestion from the re-OCR path.**
 
 ### Variety (Internet Archive) — weekly Broadway grosses
 
@@ -539,7 +561,7 @@ carries one open licence.
 | Google Books API | Returns HTTP 429 `Quota exceeded for quota metric 'Queries' ... per day` without an API key. No key is configured and none will be created; search snippets would not reconstruct cast lists anyway. |
 | HathiTrust full-text search | `babel.hathitrust.org/cgi/ls` returns 403 to full-text queries. Only pre-1929 volumes are full-view, again the decade with almost no gaps. |
 | BroadwayWorld show pages as a plot source | Show pages resolve to ticket/info shells (e.g. `/shows/The-Coast-of-Utopia-329656.html`) with no synopsis block; only the cast page carries data, and that is already ingested. |
-| Variety reviews on the Internet Archive | Partly ingested. The `pub_variety` collection holds 3,114 issues (1905–1961) and 15/15 sampled issues were downloadable. Year-scoped full-text search works (`filter_map` accepts exactly one `year`; two values return HTTP 400). Loose extraction measured 0.61–0.70 precision, so only the **strict** mode is ingested: it needs a verbatim/one-edit title line, the printed house or a printed date within 60 days, and role/actor rows split by literal dot leaders, with every name token capitalised and at least two tokens. Strict mode measured **5/5 correct names on 14 sampled productions**, and on the 187 cast-gap productions opening 1927–1961 it found candidate issues for 70% of shows but usable rows for only **4 shows / 5 names**, which are now credited with a `variety` source line pointing at the scanned issue. The first attempt cached **loose** results (196 rows on 24 shows) and was discarded; only the strict rebuild is shipped. Creative credits are not attempted (4/9 correct, OCR truncations). |
+| Variety reviews on the Internet Archive | Partly ingested. The `pub_variety` collection holds 3,114 issues (1905–1961) and 15/15 sampled issues were downloadable. Year-scoped full-text search works (`filter_map` accepts exactly one `year`; two values return HTTP 400). Loose extraction measured 0.61–0.70 precision, so only the **strict** mode is ingested: it needs a verbatim/one-edit title line, the printed house or a printed date within 60 days, and role/actor rows split by literal dot leaders, with every name token capitalised and at least two tokens. Strict mode measured **5/5 correct names on 14 sampled productions**, and on the 187 cast-gap productions opening 1927–1961 it found candidate issues for 70% of shows but usable rows for only **4 shows / 5 names**, which are now credited with a `variety` source line pointing at the scanned issue. A later column-aware re-OCR pilot over the 180 remaining cast gaps measured the ceiling exactly: 630 cached issues (1927–1961, ~18 a year), cast blocks for only 5 shows, and 0.62 name resolution on the one block clean enough to extract — so the avenue is closed rather than pending. The first attempt cached **loose** results (196 rows on 24 shows) and was discarded; only the strict rebuild is shipped. Creative credits are not attempted (4/9 correct, OCR truncations). |
 | Variety weekly Broadway grosses after 1961 | The Internet Archive's `pub_variety` run ends in 1961, so 1962–1984 has no free weekly listing. An earlier note in this file claimed Variety printed no per-show grosses at all; that was wrong — see the weekly Broadway grosses section above. |
 | Wikipedia search API for unmatched titles | `list=search` with `intitle:` on 12 randomly sampled unmatched productions produced no plausible article at all; top hits were albums, novels and a Manhattan neighbourhood. The 3,798 misses are shows Wikipedia does not cover, not titles the matcher failed to try. |
 | OBD seed role re-audit | All 3,004 seed role names were re-classified against the 7,178 seed ids. The seed contributes 3,306 crew shows, 447 orchestra shows and 3 understudy shows — all below the corpus totals at that time (3,889 / 813 / 2,422; now 4,038 / 863 / 2,484 after archived IBDB pages were added), so no hidden credits remain unimported. |
