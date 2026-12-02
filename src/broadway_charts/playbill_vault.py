@@ -38,6 +38,7 @@ CAST = "Opening Night Cast"
 REPLACEMENTS = "Replacements"
 PRODUCTION = "Opening Night Production Credits"
 MUSIC = "Opening Night Music Credits"
+UNDERSTUDY_SUFFIX = re.compile(r"\s*\(understudy\)\s*$", re.I)
 
 
 @dataclass(frozen=True)
@@ -221,7 +222,11 @@ def to_credits(page: Page) -> Credits:
         if "understud" not in r.role.lower()
     )
     understudies = tuple(
-        CreditLine(name=r.name, playbill_id=r.person_id or "", roles=_roles(r))
+        CreditLine(
+            name=r.name,
+            playbill_id=r.person_id or "",
+            roles=(UNDERSTUDY_SUFFIX.sub("", r.role).strip() or "Understudy",),
+        )
         for r in page.rows
         if "understud" in r.role.lower()
     )
