@@ -551,6 +551,16 @@ gaps. Details, access terms and a pilot plan are in
 | Brooklyn Newsstand / Brooklyn Daily Eagle | 44 titles, 2.4 million pages; *Eagle* 1841–1963 and *Brooklyn Life* 1890–1931. | Free; Newspapers.com portal; no bulk API. | Reviews and “Amusements” ads, 1927–1950. |
 | Variety re-OCR | 3,114 issues, 1905–1961, already partly cached; the strict regex pass found only 4 shows / 5 names on 187 cast-gap productions. | Existing cache; needs a layout-aware or vision parser. | A method retry, not a new source. |
 
+The offline and reference-book leads are catalogued in
+[research/archival-and-reference-leads.md](../research/archival-and-reference-leads.md).
+The strongest are the American *Theatre World* annuals (1944–45 onward;
+complete Broadway and Off-Broadway casts), the already-cached *Best Plays*
+yearbooks (74 files, but only directors extracted so far), *The New York Times
+Theater Reviews 1920–1970*, *Cue* magazine (1932–1980 listings), and the
+Actors' Equity and Local 802 records for contracts, understudies and orchestra
+rosters. The producer papers at WCFTR and the Shubert Archive are the best
+offline route to contracts and production files for individual shows.
+
 Chronicling America is not on this list: its New York dailies stop at 1922,
 so it cannot cover 1927+. None of these leads is reflected in the coverage
 tables below; the counts stay unchanged until a pilot is run.
