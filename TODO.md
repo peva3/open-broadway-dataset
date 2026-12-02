@@ -70,7 +70,7 @@ compiled dataset does not have.
 - [x] Retry unmatched productions with accent folding, case fixes, colon stems and alias titles
 - [x] Playbill production synopsis as a plot fallback (schema v4 `synopsis` field, 1,693 pages)
 - [x] Variety opening-review cast as a last-resort cast source for 1927–1961 gaps (strict mode, 4 shows / 5 rows, per-file issue provenance)
-- [x] Best Plays yearbook directors for 1926–30 seasons (5 productions; cast rejected at 0.864 measured precision)
+- [x] Best Plays yearbooks mined for directors, cast and producers (14 seasons; +3 producer rows, cast/director candidates already covered)
 - [x] Playbill Vault via the Wayback Machine ingested (328 archived pages; date+cast-overlap matching; 5 understudy rows on *Streamers*)
 - [x] Internet Archive Playbill programmes enumerated (999 items, 616 readable, 70 parsed) and *A Connecticut Yankee* (1943) crew ingested from `Playbill194300000`
 - [x] Google Books snippets, Broadway.com, StageAgent and TheaterMania show pages probed; all rejected with measured hit rates (57 year-verified blurbs, marketing copy)
@@ -107,8 +107,9 @@ compiled dataset does not have.
 - [x] Separate Playbill's main cast list from "Other Cast Replacements"
 - [ ] Replacement cast dates: Playbill notes carry dates, but they are not normalised yet
 - [ ] Orchestra rosters from Playbill music credits and pit reports
-- [ ] Evaluate pre-1950 newspaper review leads (NTTCR 1940–1957, NYPL/Eagle 1927–1939) as a targeted pilot; see `research/newspaper-microfilm-leads.md`
-- [ ] Mine the cached *Best Plays* yearbooks for cast/producer/theatre, then request *Theatre World* annuals via ILL; see `research/archival-and-reference-leads.md`
+- [x] Evaluate pre-1950 newspaper review leads: NTTCR 1940–1957 downloaded (460 issues) and matched; post-Playbill cast gain ~0, one producer candidate; NYPL/Eagle remain access-blocked. See `research/newspaper-microfilm-leads.md`
+- [x] Mine the cached *Best Plays* yearbooks for cast/producer/theatre (+3 producers; cast/director candidates already covered)
+- [ ] Request American *Theatre World* annuals via ILL for 1945–1980 cast/producer/theatre data; see `research/archival-and-reference-leads.md`
 - [x] Crew and department credits beyond the Playbill production team (*A Connecticut Yankee* 1943, from its printed programme)
 - [x] Flag every production where depth is still missing
 
