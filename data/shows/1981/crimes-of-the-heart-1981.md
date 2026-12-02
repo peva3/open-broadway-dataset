@@ -381,7 +381,7 @@ awards:
     result: "nominated"
     recipient: "Mary Beth Hurt"
     recipient_type: "person"
-    person_id: "75596"
+    person_id: "76384"
     productions:
       - "Crimes of the Heart"
     production_ids:
@@ -489,10 +489,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---

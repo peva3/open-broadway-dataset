@@ -266,7 +266,7 @@ carries one open licence.
   0.864 precision on Playbill-covered shows and would have added **zero** cast
   credits to the gap productions, so cast is not ingested.
 
-### Playbill Vault via the Wayback Machine — measured, no gap gain
+### Playbill Vault via the Wayback Machine — 328 pages, one understudy gain
 
 - **What:** the retired Playbill Vault mirrored the same credit model as the live
   site (opening-night cast, replacements, understudies, music and production
@@ -286,9 +286,10 @@ carries one open licence.
   Seagull* to its 2008 revival; the date and cast-overlap checks removed every
   such mismatch.
 - **Result:** 331 candidate pages reached by CDX (all shows with an uncredited
-  cast, understudy or crew bucket); **319 fetched and parsed** after a retry
-  pass, all matching exactly one corpus production. Fillable rows: **cast 0,
-  understudies 0, crew 0** across all 319 pages. The productions with archived Vault pages are the same ones Playbill
+  cast, understudy or crew bucket); **328 fetched and parsed**, all matching
+  exactly one corpus production. Fillable rows: **cast 0, crew 0**, and one
+  understudy block — *Streamers* (1976) gained five covers from its archived
+  page, all resolving to existing people. Every other page adds nothing. The productions with archived Vault pages are the same ones Playbill
   already covers, and the older pages that do exist (1933 *Double Door*, 1934
   *Small Miracle*) print a couple of production credits, not a crew block. The
   surviving pages add nothing the corpus does not already have.
@@ -340,7 +341,7 @@ Measured on all 7,360 rendered productions after the Playbill award build.
 | creative | 7,012 | 348 | 12 of the 348 were filled with a director from the Best Plays yearbooks; most remaining gaps are 1920s–40s productions whose programs printed no writing or design credits, plus concert and dance bills with no book or designers. |
 | producers | 7,096 | 264 | 126 of the gaps are pre-1950; the seed and Playbill both lack a producer line for them. |
 | crew | 3,888 | 3,472 | 2,985 of the 3,452 shows with an explicit empty list opened 1920–1949. Stage management, press and company management were not printed before the 1950s, so no public source holds them. |
-| understudies | 2,421 | 4,939 | 3,392 of 4,900 explicit gaps opened 1920–1949. Understudies were rarely credited before the 1950s, and Playbill's list is empty for shows that had no formal covers. |
+| understudies | 2,422 | 4,938 | 3,392 of 4,900 explicit gaps opened 1920–1949. Understudies were rarely credited before the 1950s, and Playbill's list is empty for shows that had no formal covers. One production (*Streamers*, 1976) gained five covers from an archived Vault page. |
 | orchestra | 813 | 6,547 | 3,377 of 6,472 explicit gaps opened 1920–1949. Pit players are named only when a production published a full roster; Playbill does this for 813 shows, and IBDB (blocked) is the only other compiled source. |
 | people | 7,296 | 64 | Productions with no credited person at all: announced-but-unopened, dance and one-off events. |
 | Wikipedia article | 3,561 | 3,799 | The search API finds no article for sampled misses; most are 1920s–40s flops with no encyclopedia coverage. |

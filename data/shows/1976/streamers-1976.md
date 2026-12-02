@@ -107,7 +107,37 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Clark, M.P."
+      performer: "Miklos Horvath"
+      person_id: "79674"
+      covers: null
+      start: null
+      end: null
+    - character: "Richie"
+      performer: "Michael Kell"
+      person_id: "78840"
+      covers: null
+      start: null
+      end: null
+    - character: "Martin"
+      performer: "Mark Metcalf"
+      person_id: "74730"
+      covers: null
+      start: null
+      end: null
+    - character: "Roger"
+      performer: "Les Roberts"
+      person_id: "66608"
+      covers: null
+      start: null
+      end: null
+    - character: "Sgt. Rooney"
+      performer: "Arlen Snyder"
+      person_id: "6560"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -229,11 +259,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -303,7 +331,13 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Clark, M.P. | Miklos Horvath | Understudy/Swing |
+| Martin | Mark Metcalf | Understudy/Swing |
+| Richie | Michael Kell | Understudy/Swing |
+| Roger | Les Roberts | Understudy/Swing |
+| Sgt. Rooney | Arlen Snyder | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -393,17 +427,17 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Streamers (play)](https://en.wikipedia.org/wiki/Streamers_%28play%29) (CC BY-SA).
+- `playbill-vault` — [Playbill Vault cast page, archived](https://web.archive.org/web/20150518231828id_/http://www.playbillvault.com/Show/Detail/Cast/12981/Streamers-at-Mitzi-E-Newhouse-Theatre): cast, understudies and production credits.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
