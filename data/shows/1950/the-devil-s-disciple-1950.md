@@ -398,19 +398,64 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
+  source: "variety-weekly"
+  first_week: "1950-03-04"
+  last_week: "1950-05-20"
+  weeks: 9
+  total_gross: 329600
   total_attendance: null
   total_performances: null
   average_ticket: null
   average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
-  coverage_end: null
-  weekly: []
+  best_week: "1950-03-25"
+  best_week_gross: 110000
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1950-03-04"
+      gross: 20800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-03-11"
+      gross: 20200
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-03-25"
+      gross: 110000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-04-01"
+      gross: 48200
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-04-22"
+      gross: 36300
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-04-29"
+      gross: 42000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-05-06"
+      gross: 18500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-05-13"
+      gross: 17300
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-05-20"
+      gross: 16300
+      attendance: null
+      capacity_pct: null
+      performances: null
 wikipedia:
   title: "The Devil's Disciple (play)"
   url: "https://en.wikipedia.org/wiki/The_Devil%27s_Disciple_%28play%29"
@@ -431,12 +476,10 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
-  - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -453,6 +496,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "variety-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Devil's Disciple
@@ -598,7 +644,20 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 9 |
+| First report | 1950-03-04 |
+| Last report | 1950-05-20 |
+| Total gross | $329,600 |
+| Paid attendance | unknown |
+| Reported performances | unknown |
+| Average ticket | unknown |
+| Average capacity | unknown |
+| Best week | 1950-03-25 · $110,000 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
@@ -617,14 +676,14 @@ The setting is in the Fall of 1777, during the Saratoga Campaign.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-understudies`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Devil's Disciple (play)](https://en.wikipedia.org/wiki/The_Devil%27s_Disciple_%28play%29) (CC BY-SA).
+- `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

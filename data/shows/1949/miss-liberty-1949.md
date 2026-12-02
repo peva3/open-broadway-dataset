@@ -894,19 +894,179 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
+  source: "variety-weekly"
+  first_week: "1949-07-16"
+  last_week: "1950-03-25"
+  weeks: 32
+  total_gross: 1104100
   total_attendance: null
   total_performances: null
   average_ticket: null
   average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
-  coverage_end: null
-  weekly: []
+  best_week: "1949-08-27"
+  best_week_gross: 50600
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1949-07-16"
+      gross: 17700
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-07-23"
+      gross: 44000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-07-30"
+      gross: 43000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-08-06"
+      gross: 30500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-08-13"
+      gross: 40000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-08-20"
+      gross: 44000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-08-27"
+      gross: 50600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-09-03"
+      gross: 42000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-09-17"
+      gross: 44900
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-10-01"
+      gross: 43200
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-10-08"
+      gross: 43500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-10-22"
+      gross: 44800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-10-29"
+      gross: 44000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-11-05"
+      gross: 38800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-11-19"
+      gross: 42100
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-11-26"
+      gross: 33000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-12-03"
+      gross: 31700
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-12-10"
+      gross: 33000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-12-17"
+      gross: 24500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-12-24"
+      gross: 27000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-12-31"
+      gross: 37000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-01-07"
+      gross: 24300
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-01-14"
+      gross: 30000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-01-21"
+      gross: 33700
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-01-28"
+      gross: 34000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-02-04"
+      gross: 28000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-02-11"
+      gross: 27000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-02-18"
+      gross: 25300
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-02-25"
+      gross: 27500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-03-04"
+      gross: 44500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-03-18"
+      gross: 22000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-03-25"
+      gross: 8500
+      attendance: null
+      capacity_pct: null
+      performances: null
 wikipedia:
   title: "Miss Liberty"
   url: "https://en.wikipedia.org/wiki/Miss_Liberty"
@@ -940,11 +1100,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -960,6 +1118,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "variety-weekly"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -1201,7 +1362,20 @@ No guest appearances recorded.
 
 ## Box Office
 
-No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 32 |
+| First report | 1949-07-16 |
+| Last report | 1950-03-25 |
+| Total gross | $1,104,100 |
+| Paid attendance | unknown |
+| Reported performances | unknown |
+| Average ticket | unknown |
+| Average capacity | unknown |
+| Best week | 1949-08-27 · $50,600 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
@@ -1224,14 +1398,12 @@ In 1885, New York Herald publisher James Gordon Bennett assigns novice reporter 
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Miss Liberty](https://en.wikipedia.org/wiki/Miss_Liberty) (CC BY-SA).
+- `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

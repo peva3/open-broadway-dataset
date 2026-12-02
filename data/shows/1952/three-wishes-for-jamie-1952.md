@@ -548,19 +548,59 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
+  source: "variety-weekly"
+  first_week: "1952-04-05"
+  last_week: "1952-05-24"
+  weeks: 8
+  total_gross: 294850
   total_attendance: null
   total_performances: null
   average_ticket: null
   average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
-  coverage_end: null
-  weekly: []
+  best_week: "1952-04-05"
+  best_week_gross: 45600
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1952-04-05"
+      gross: 45600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-04-12"
+      gross: 41100
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-04-19"
+      gross: 33300
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-04-26"
+      gross: 42500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-05-03"
+      gross: 39000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-05-10"
+      gross: 29400
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-05-17"
+      gross: 30000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-05-24"
+      gross: 33950
+      attendance: null
+      capacity_pct: null
+      performances: null
 wikipedia:
   title: "Three Wishes for Jamie"
   url: "https://en.wikipedia.org/wiki/Three_Wishes_for_Jamie"
@@ -581,12 +621,10 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
-  - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -604,6 +642,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "variety-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Three Wishes for Jamie
@@ -771,7 +812,20 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 8 |
+| First report | 1952-04-05 |
+| Last report | 1952-05-24 |
+| Total gross | $294,850 |
+| Paid attendance | unknown |
+| Reported performances | unknown |
+| Average ticket | unknown |
+| Average capacity | unknown |
+| Best week | 1952-04-05 · $45,600 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
@@ -790,15 +844,15 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-understudies`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Three Wishes for Jamie](https://en.wikipedia.org/wiki/Three_Wishes_for_Jamie) (CC BY-SA).
+- `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

@@ -382,19 +382,399 @@ people:
       character: "Stefanowski"
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
+  source: "variety-weekly"
+  first_week: "1948-02-28"
+  last_week: "1950-07-15"
+  weeks: 76
+  total_gross: 2101775
   total_attendance: null
   total_performances: null
   average_ticket: null
   average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
-  coverage_end: null
-  weekly: []
+  best_week: "1948-12-04"
+  best_week_gross: 35700
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1948-02-28"
+      gross: 33500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-03-13"
+      gross: 33500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-04-03"
+      gross: 34500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-04-17"
+      gross: 34500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-04-24"
+      gross: 34000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-05-01"
+      gross: 34500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-05-08"
+      gross: 34500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-06-19"
+      gross: 13000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-06-26"
+      gross: 34500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-07-03"
+      gross: 34500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-07-10"
+      gross: 7000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-07-17"
+      gross: 7500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-07-24"
+      gross: 34560
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-07-31"
+      gross: 6000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-08-28"
+      gross: 35000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-09-04"
+      gross: 35000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-10-02"
+      gross: 35000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-10-09"
+      gross: 26339
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-10-16"
+      gross: 35000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-10-23"
+      gross: 18000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-10-30"
+      gross: 35000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-11-06"
+      gross: 35000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-11-27"
+      gross: 35000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-12-04"
+      gross: 35700
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-12-18"
+      gross: 34000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-12-25"
+      gross: 34600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-01-08"
+      gross: 34000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-01-29"
+      gross: 34800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-02-05"
+      gross: 34900
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-02-12"
+      gross: 11300
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-02-19"
+      gross: 14000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-02-26"
+      gross: 12200
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-03-05"
+      gross: 5100
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-03-26"
+      gross: 35000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-04-09"
+      gross: 34600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-04-16"
+      gross: 34000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-04-23"
+      gross: 34800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-04-30"
+      gross: 34000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-05-07"
+      gross: 5000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-05-28"
+      gross: 4000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-06-11"
+      gross: 34200
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-07-02"
+      gross: 32000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-07-09"
+      gross: 29000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-07-23"
+      gross: 31500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-07-30"
+      gross: 30000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-08-13"
+      gross: 30500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-08-20"
+      gross: 17000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-09-03"
+      gross: 34000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-09-10"
+      gross: 19000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-09-17"
+      gross: 35000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-10-01"
+      gross: 33000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-10-15"
+      gross: 34600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-10-22"
+      gross: 34500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-10-29"
+      gross: 33800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-11-05"
+      gross: 19500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-11-19"
+      gross: 33500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-12-10"
+      gross: 30000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-12-24"
+      gross: 30000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-01-07"
+      gross: 29300
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-01-28"
+      gross: 33200
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-02-11"
+      gross: 32000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-02-18"
+      gross: 30500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-02-25"
+      gross: 6000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-03-04"
+      gross: 13200
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-03-11"
+      gross: 28000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-03-18"
+      gross: 29500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-03-25"
+      gross: 20000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-04-01"
+      gross: 15100
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-04-22"
+      gross: 29300
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-04-29"
+      gross: 31900
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-05-06"
+      gross: 28600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-05-13"
+      gross: 25300
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-05-27"
+      gross: 25000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-06-03"
+      gross: 25700
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-06-10"
+      gross: 26400
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-07-15"
+      gross: 34276
+      attendance: null
+      capacity_pct: null
+      performances: null
 wikipedia:
   title: "Mister Roberts (play)"
   url: "https://en.wikipedia.org/wiki/Mister_Roberts_%28play%29"
@@ -505,12 +885,10 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
-  - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -527,10 +905,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "variety-weekly"
+    fields:
+      - "box_office"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -689,7 +1070,20 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 76 |
+| First report | 1948-02-28 |
+| Last report | 1950-07-15 |
+| Total gross | $2,101,775 |
+| Paid attendance | unknown |
+| Reported performances | unknown |
+| Average ticket | unknown |
+| Average capacity | unknown |
+| Best week | 1948-12-04 · $35,700 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
@@ -719,16 +1113,16 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-understudies`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Mister Roberts (play)](https://en.wikipedia.org/wiki/Mister_Roberts_%28play%29) (CC BY-SA).
+- `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

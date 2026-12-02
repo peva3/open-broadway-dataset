@@ -1188,19 +1188,154 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
+  source: "variety-weekly"
+  first_week: "1948-07-03"
+  last_week: "1949-04-23"
+  weeks: 27
+  total_gross: 991200
   total_attendance: null
   total_performances: null
   average_ticket: null
   average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
-  coverage_end: null
-  weekly: []
+  best_week: "1948-07-10"
+  best_week_gross: 64000
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1948-07-03"
+      gross: 46000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-07-10"
+      gross: 64000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-08-14"
+      gross: 52000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-08-28"
+      gross: 56000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-09-04"
+      gross: 54000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-10-02"
+      gross: 42000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-10-16"
+      gross: 9000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-10-23"
+      gross: 47000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-11-06"
+      gross: 38000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-11-13"
+      gross: 48000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-11-20"
+      gross: 36000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-11-27"
+      gross: 48000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-12-04"
+      gross: 37000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-12-18"
+      gross: 29000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-12-25"
+      gross: 27500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-01-08"
+      gross: 12000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-01-15"
+      gross: 35500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-01-29"
+      gross: 33500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-02-05"
+      gross: 34000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-02-19"
+      gross: 35000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-02-26"
+      gross: 44000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-03-12"
+      gross: 30000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-03-19"
+      gross: 15000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-03-26"
+      gross: 31000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-04-09"
+      gross: 28000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-04-16"
+      gross: 1000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-04-23"
+      gross: 58700
+      attendance: null
+      capacity_pct: null
+      performances: null
 wikipedia:
   title: "Howdy Mr. Ice"
   url: "https://en.wikipedia.org/wiki/Howdy_Mr._Ice"
@@ -1221,13 +1356,11 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
-  - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -1245,6 +1378,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "variety-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Howdy, Mr. Ice
@@ -1504,7 +1640,20 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 27 |
+| First report | 1948-07-03 |
+| Last report | 1949-04-23 |
+| Total gross | $991,200 |
+| Paid attendance | unknown |
+| Reported performances | unknown |
+| Average ticket | unknown |
+| Average capacity | unknown |
+| Best week | 1948-07-10 · $64,000 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
@@ -1524,15 +1673,15 @@ No plot summary recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-understudies`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Howdy Mr. Ice](https://en.wikipedia.org/wiki/Howdy_Mr._Ice) (CC BY-SA).
+- `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

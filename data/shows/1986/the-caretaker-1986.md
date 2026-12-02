@@ -155,7 +155,7 @@ box_office:
   weeks: 1
   total_gross: 37767
   total_attendance: 2563
-  total_performances: 0
+  total_performances: null
   average_ticket: 14.74
   average_capacity_pct: 48.1
   best_week: "1986-01-19"
@@ -333,7 +333,7 @@ No orchestra credits recorded.
 | Last report | 1986-01-19 |
 | Total gross | $37,767 |
 | Paid attendance | 2,563 |
-| Reported performances | 0 |
+| Reported performances | unknown |
 | Average ticket | $14.74 |
 | Average capacity | 48.1% |
 | Best week | 1986-01-19 · $37,767 |

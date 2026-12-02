@@ -725,19 +725,99 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
+  source: "variety-weekly"
+  first_week: "1949-11-12"
+  last_week: "1950-06-17"
+  weeks: 16
+  total_gross: 320400
   total_attendance: null
   total_performances: null
   average_ticket: null
   average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
-  coverage_end: null
-  weekly: []
+  best_week: "1950-04-29"
+  best_week_gross: 26600
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1949-11-12"
+      gross: 6000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-11-19"
+      gross: 26000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-12-03"
+      gross: 13000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-12-10"
+      gross: 9500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-12-17"
+      gross: 26000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-02-18"
+      gross: 26500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-02-25"
+      gross: 24400
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-03-11"
+      gross: 23800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-03-18"
+      gross: 24000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-04-22"
+      gross: 24500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-04-29"
+      gross: 26600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-05-13"
+      gross: 19000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-05-27"
+      gross: 16000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-06-03"
+      gross: 17700
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-06-10"
+      gross: 20100
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-06-17"
+      gross: 17300
+      attendance: null
+      capacity_pct: null
+      performances: null
 wikipedia:
   title: "Lost in the Stars (1949 musical)"
   url: "https://en.wikipedia.org/wiki/Lost_in_the_Stars_%281949_musical%29"
@@ -771,11 +851,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -791,6 +869,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "variety-weekly"
+    fields:
+      - "box_office"
   - id: "playbill"
     fields:
       - "awards"
@@ -1018,7 +1099,20 @@ No guest appearances recorded.
 
 ## Box Office
 
-No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 16 |
+| First report | 1949-11-12 |
+| Last report | 1950-06-17 |
+| Total gross | $320,400 |
+| Paid attendance | unknown |
+| Reported performances | unknown |
+| Average ticket | unknown |
+| Average capacity | unknown |
+| Best week | 1950-04-29 · $26,600 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
@@ -1044,15 +1138,13 @@ On the still-dark morning of the execution, Stephen waits alone for the clock to
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Lost in the Stars (1949 musical)](https://en.wikipedia.org/wiki/Lost_in_the_Stars_%281949_musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/lost-in-the-stars-music-box-theatre-vault-0000002650): production synopsis.
+- `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

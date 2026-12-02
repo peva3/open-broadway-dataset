@@ -220,6 +220,43 @@ carries one open licence.
   rows are unrecoverable; ~20% of search hits are dark items that 404. Creative
   credits and weekly grosses are not extracted (see the rejected table).
 
+### Variety (Internet Archive) — weekly Broadway grosses
+
+- **What:** the weekly "Estimates for Last Week" listing, which gives every
+  Broadway production's title, house, week number, seat count, capacity gross
+  and the week's take as running prose: `"South Pacific," Majestic (56th wk)
+  (M-$6; 1,659; $50,186). Every week the same, over $50,600.`
+- **Where:** `pub_variety` issues 1948–1961 on the Internet Archive
+  (`sim_variety_<date>_<volume>_<number>`), OCR text at
+  `/download/<id>/<id>_djvu.txt`, fetched by
+  `scripts/fetch_variety_grosses.py` and cached one gzip JSON file per issue
+  under `data/cache/variety_grosses/`.
+- **Use here:** the only free source for box office before Playbill's 1985
+  table. **730 issues enumerated, 703 stored (27 dark), 641 with parsed rows,
+  5,152 gross rows.**
+- **Identity:** the same heading also introduces road-city lists, and OCR
+  breaks every phrase across lines, so no block detection is used. A row counts
+  only when its title, its printed week number (which implies an opening date)
+  and its printed house all agree with one production: the implied opening must
+  be within 21 days of the corpus opening date and the house must match after
+  folding case, accents, `St.`/`Street` and a leading `Theatre`. The same
+  production's week number must therefore advance by one each issue.
+- **Precision:** on the 79 issues cached during development, 475 rows matched,
+  covering 129 productions; of the 80 productions with more than one row, 79
+  imply the same opening date across every issue (one *Guys and Dolls* title
+  collision disagrees) and 99.9% of successive rows are within three weeks of
+  each other. Road rows are correctly rejected (Chicago *Kiss Me, Kate* at the
+  Shubert, *Oklahoma!* at the Erlanger, *Angel Street* at the Belasco in Los
+  Angeles).
+- **Yield:** box-office coverage rose from **1,425 to 1,672 productions**; the
+  Variety series contributes **2,431 weekly rows** (median 5 weeks per show,
+  maximum 128 for *South Pacific*, whose 1949-04-09 to 1953-01-24 run totals
+  $5,355,715). Productions that opened 1944–1953 gain the most, because they
+  were running while the listing was printed.
+- **Limits:** attendance, capacity percentage and performance counts are not
+  printed in the listing, so those fields stay null for Variety weeks. The
+  collection ends in 1961, leaving 1962–1984 without a free weekly source.
+
 ### Best Plays yearbooks (Internet Archive) — directors
 
 - **What:** Burns Mantle's annual *The Best Plays of …*, whose "Plays Produced
@@ -371,7 +408,7 @@ carries one open licence.
 | HathiTrust full-text search | `babel.hathitrust.org/cgi/ls` returns 403 to full-text queries. Only pre-1929 volumes are full-view, again the decade with almost no gaps. |
 | BroadwayWorld show pages as a plot source | Show pages resolve to ticket/info shells (e.g. `/shows/The-Coast-of-Utopia-329656.html`) with no synopsis block; only the cast page carries data, and that is already ingested. |
 | Variety reviews on the Internet Archive | Partly ingested. The `pub_variety` collection holds 3,114 issues (1905–1961) and 15/15 sampled issues were downloadable. Year-scoped full-text search works (`filter_map` accepts exactly one `year`; two values return HTTP 400). Loose extraction measured 0.61–0.70 precision, so only the **strict** mode is ingested: it needs a verbatim/one-edit title line, the printed house or a printed date within 60 days, and role/actor rows split by literal dot leaders, with every name token capitalised and at least two tokens. Strict mode measured **5/5 correct names on 14 sampled productions**, and on the 187 cast-gap productions opening 1927–1961 it found candidate issues for 70% of shows but usable rows for only **4 shows / 5 names**, which are now credited with a `variety` source line pointing at the scanned issue. The first attempt cached **loose** results (196 rows on 24 shows) and was discarded; only the strict rebuild is shipped. Creative credits are not attempted (4/9 correct, OCR truncations). |
-| Variety weekly Broadway grosses (pre-1985 box office) | Sampled 1954-11-17 and 1961-01-18 issues: zero occurrences of `Broadway Grosses` / `Legit Grosses`; the only gross figures are prose sentences ("drew a $12,000 gross on its second and final week"). There is no per-show weekly table to parse before Playbill's 1985 series, so the 5,935 pre-1985 box-office gaps cannot be closed from this source. |
+| Variety weekly Broadway grosses after 1961 | The Internet Archive's `pub_variety` run ends in 1961, so 1962–1984 has no free weekly listing. An earlier note in this file claimed Variety printed no per-show grosses at all; that was wrong — see the weekly Broadway grosses section above. |
 | Wikipedia search API for unmatched titles | `list=search` with `intitle:` on 12 randomly sampled unmatched productions produced no plausible article at all; top hits were albums, novels and a Manhattan neighbourhood. The 3,798 misses are shows Wikipedia does not cover, not titles the matcher failed to try. |
 | OBD seed role re-audit | All 3,004 seed role names were re-classified against the 7,178 seed ids. The seed contributes 3,306 crew shows, 447 orchestra shows and 3 understudy shows — all below the corpus totals (3,889 / 813, 2,422), so no hidden credits remain unimported. |
 | NYPL Digital Collections and Repo API | `digitalcollections.nypl.org/api/v2/...` returns an Incapsula bot-challenge page and `api.repo.nypl.org/api/v2/items/search` returns **401** without an application token. Credential-blocked; no content was read. |
@@ -394,7 +431,7 @@ Measured on all 7,360 rendered productions after the Playbill award build.
 | people | 7,296 | 64 | Productions with no credited person at all: announced-but-unopened, dance and one-off events. |
 | Wikipedia article | 3,561 | 3,799 | The search API finds no article for sampled misses; most are 1920s–40s flops with no encyclopedia coverage. |
 | plot | 2,966 | 4,394 | Wikipedia plot (2,314) plus the Playbill synopsis fallback (652 net). Both sources are exhausted: the remaining shows are 1920s–40s flops with no article and Playbill pages that print no synopsis. |
-| weekly box office | 1,425 | 5,935 | Playbill weekly grosses begin in 1985. 1,636 productions opened in 1985 or later; pre-1985 grosses exist only in paywalled trade press and print. |
+| weekly box office | 1,672 | 5,688 | 247 productions gained a series from Variety's printed 1948–1961 reports (2,431 weeks). Playbill's table begins in 1985 and covers 1,636 later productions; 1962–1984 and most pre-1948 runs exist only in paywalled trade press and print. |
 
 `scripts`-free reproduction: the audit that produced this table walks every
 markdown file, treats an empty list or null as missing, and buckets by opening

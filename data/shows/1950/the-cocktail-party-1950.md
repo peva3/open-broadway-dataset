@@ -211,19 +211,174 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
+  source: "variety-weekly"
+  first_week: "1950-01-28"
+  last_week: "1951-01-13"
+  weeks: 31
+  total_gross: 553876
   total_attendance: null
   total_performances: null
   average_ticket: null
   average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
-  coverage_end: null
-  weekly: []
+  best_week: "1951-01-13"
+  best_week_gross: 34276
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1950-01-28"
+      gross: 20800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-02-04"
+      gross: 12800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-02-11"
+      gross: 21500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-02-25"
+      gross: 21600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-03-11"
+      gross: 21600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-03-18"
+      gross: 21600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-04-15"
+      gross: 29300
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-04-29"
+      gross: 21600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-05-06"
+      gross: 21600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-05-13"
+      gross: 21600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-05-20"
+      gross: 13900
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-05-27"
+      gross: 21100
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-06-10"
+      gross: 20300
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-06-17"
+      gross: 20600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-07-22"
+      gross: 12000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-07-29"
+      gross: 11000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-08-05"
+      gross: 10700
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-09-02"
+      gross: 12000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-09-09"
+      gross: 13400
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-09-23"
+      gross: 21900
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-10-07"
+      gross: 14800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-10-21"
+      gross: 17600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-11-04"
+      gross: 14800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-11-11"
+      gross: 11800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-11-18"
+      gross: 20000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-12-02"
+      gross: 21500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-12-16"
+      gross: 21400
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-12-23"
+      gross: 6800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-12-30"
+      gross: 6500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-01-06"
+      gross: 13500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-01-13"
+      gross: 34276
+      attendance: null
+      capacity_pct: null
+      performances: null
 wikipedia:
   title: "The Cocktail Party"
   url: "https://en.wikipedia.org/wiki/The_Cocktail_Party"
@@ -304,12 +459,10 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
-  - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -325,10 +478,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "variety-weekly"
+    fields:
+      - "box_office"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -455,7 +611,20 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 31 |
+| First report | 1950-01-28 |
+| Last report | 1951-01-13 |
+| Total gross | $553,876 |
+| Paid attendance | unknown |
+| Reported performances | unknown |
+| Average ticket | unknown |
+| Average capacity | unknown |
+| Best week | 1951-01-13 · $34,276 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
@@ -485,15 +654,15 @@ Two years later, Edward and Lavinia, now better adjusted, host another cocktail 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-understudies`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Cocktail Party](https://en.wikipedia.org/wiki/The_Cocktail_Party) (CC BY-SA).
+- `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

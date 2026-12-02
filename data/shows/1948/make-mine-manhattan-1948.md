@@ -644,19 +644,169 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
+  source: "variety-weekly"
+  first_week: "1948-01-24"
+  last_week: "1949-01-01"
+  weeks: 30
+  total_gross: 794300
   total_attendance: null
   total_performances: null
   average_ticket: null
   average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
-  coverage_end: null
-  weekly: []
+  best_week: "1948-01-24"
+  best_week_gross: 36500
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1948-01-24"
+      gross: 36500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-02-14"
+      gross: 36500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-02-21"
+      gross: 32000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-02-28"
+      gross: 8500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-03-13"
+      gross: 36000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-03-20"
+      gross: 36000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-04-03"
+      gross: 35000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-04-10"
+      gross: 36000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-05-01"
+      gross: 35500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-05-22"
+      gross: 35500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-06-12"
+      gross: 35000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-06-19"
+      gross: 10000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-06-26"
+      gross: 9000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-07-10"
+      gross: 24000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-07-24"
+      gross: 22000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-07-31"
+      gross: 21700
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-08-28"
+      gross: 23000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-09-04"
+      gross: 23500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-10-09"
+      gross: 27000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-10-16"
+      gross: 27000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-10-23"
+      gross: 29400
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-10-30"
+      gross: 26000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-11-06"
+      gross: 23800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-11-13"
+      gross: 35000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-11-20"
+      gross: 35000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-11-27"
+      gross: 24700
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-12-04"
+      gross: 19700
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-12-18"
+      gross: 13200
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-12-25"
+      gross: 11800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-01-01"
+      gross: 26000
+      attendance: null
+      capacity_pct: null
+      performances: null
 wikipedia:
   title: "Make Mine Manhattan"
   url: "https://en.wikipedia.org/wiki/Make_Mine_Manhattan"
@@ -675,12 +825,10 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -698,6 +846,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "variety-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Make Mine Manhattan
@@ -894,7 +1045,20 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 30 |
+| First report | 1948-01-24 |
+| Last report | 1949-01-01 |
+| Total gross | $794,300 |
+| Paid attendance | unknown |
+| Reported performances | unknown |
+| Average ticket | unknown |
+| Average capacity | unknown |
+| Best week | 1948-01-24 · $36,500 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
@@ -912,15 +1076,13 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-box-office`
-
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Make Mine Manhattan](https://en.wikipedia.org/wiki/Make_Mine_Manhattan) (CC BY-SA).
+- `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

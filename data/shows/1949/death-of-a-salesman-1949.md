@@ -265,19 +265,224 @@ people:
       character: "Letta"
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
+  source: "variety-weekly"
+  first_week: "1949-02-19"
+  last_week: "1950-11-11"
+  weeks: 41
+  total_gross: 819900
   total_attendance: null
   total_performances: null
   average_ticket: null
   average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
-  coverage_end: null
-  weekly: []
+  best_week: "1950-09-30"
+  best_week_gross: 47700
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1949-02-19"
+      gross: 24500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-03-12"
+      gross: 21700
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-03-26"
+      gross: 14300
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-04-09"
+      gross: 24300
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-04-16"
+      gross: 22600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-06-11"
+      gross: 24400
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-06-18"
+      gross: 24400
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-07-02"
+      gross: 24400
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-07-16"
+      gross: 24400
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-08-06"
+      gross: 28000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-08-13"
+      gross: 24100
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-08-27"
+      gross: 24100
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-09-17"
+      gross: 24100
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-09-24"
+      gross: 24100
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-10-01"
+      gross: 24100
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-10-15"
+      gross: 24100
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-10-22"
+      gross: 24100
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-11-05"
+      gross: 24100
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-02-11"
+      gross: 23800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-02-18"
+      gross: 19100
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-03-04"
+      gross: 18500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-03-11"
+      gross: 18500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-03-18"
+      gross: 18800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-03-25"
+      gross: 18200
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-04-01"
+      gross: 16700
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-04-15"
+      gross: 19500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-04-22"
+      gross: 18000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-04-29"
+      gross: 17200
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-05-06"
+      gross: 15500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-05-27"
+      gross: 14100
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-06-10"
+      gross: 13800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-07-01"
+      gross: 11000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-07-22"
+      gross: 9800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-07-29"
+      gross: 10800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-08-12"
+      gross: 12200
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-09-02"
+      gross: 12400
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-09-09"
+      gross: 13300
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-09-23"
+      gross: 13100
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-09-30"
+      gross: 47700
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-10-21"
+      gross: 15500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-11-11"
+      gross: 16600
+      attendance: null
+      capacity_pct: null
+      performances: null
 wikipedia:
   title: "Death of a Salesman"
   url: "https://en.wikipedia.org/wiki/Death_of_a_Salesman"
@@ -441,11 +646,9 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
-  - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -461,10 +664,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "variety-weekly"
+    fields:
+      - "box_office"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -610,7 +816,20 @@ No guest appearances recorded.
 
 ## Box Office
 
-No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 41 |
+| First report | 1949-02-19 |
+| Last report | 1950-11-11 |
+| Total gross | $819,900 |
+| Paid attendance | unknown |
+| Reported performances | unknown |
+| Average ticket | unknown |
+| Average capacity | unknown |
+| Best week | 1950-09-30 · $47,700 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
@@ -642,16 +861,16 @@ The play takes place in 1949. The setting is the Loman home in Brooklyn, located
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-understudies`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Death of a Salesman](https://en.wikipedia.org/wiki/Death_of_a_Salesman) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/death-of-a-salesman-morosco-theatre-vault-0000002446): production synopsis.
+- `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

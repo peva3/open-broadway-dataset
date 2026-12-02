@@ -359,19 +359,54 @@ people:
       character: "Royal Servant; Servant"
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
+  source: "variety-weekly"
+  first_week: "1949-05-07"
+  last_week: "1949-06-25"
+  weeks: 7
+  total_gross: 164800
   total_attendance: null
   total_performances: null
   average_ticket: null
   average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
-  coverage_end: null
-  weekly: []
+  best_week: "1949-06-18"
+  best_week_gross: 41000
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1949-05-07"
+      gross: 21600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-05-14"
+      gross: 21000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-05-28"
+      gross: 21200
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-06-04"
+      gross: 20000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-06-11"
+      gross: 20000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-06-18"
+      gross: 41000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-06-25"
+      gross: 20000
+      attendance: null
+      capacity_pct: null
+      performances: null
 wikipedia:
   title: "Anne of the Thousand Days"
   url: "https://en.wikipedia.org/wiki/Anne_of_the_Thousand_Days"
@@ -430,12 +465,10 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
-  - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -451,6 +484,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "variety-weekly"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -607,7 +643,20 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 7 |
+| First report | 1949-05-07 |
+| Last report | 1949-06-25 |
+| Total gross | $164,800 |
+| Paid attendance | unknown |
+| Reported performances | unknown |
+| Average ticket | unknown |
+| Average capacity | unknown |
+| Best week | 1949-06-18 · $41,000 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
@@ -643,14 +692,14 @@ In the present, Henry decides to execute Anne. A few days later, she is taken to
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-understudies`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Anne of the Thousand Days](https://en.wikipedia.org/wiki/Anne_of_the_Thousand_Days) (CC BY-SA).
+- `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -663,19 +663,69 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
+  source: "variety-weekly"
+  first_week: "1948-10-02"
+  last_week: "1948-12-04"
+  weeks: 10
+  total_gross: 301300
   total_attendance: null
   total_performances: null
   average_ticket: null
   average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
-  coverage_end: null
-  weekly: []
+  best_week: "1948-10-23"
+  best_week_gross: 39000
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1948-10-02"
+      gross: 36000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-10-09"
+      gross: 33000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-10-16"
+      gross: 35000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-10-23"
+      gross: 39000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-10-30"
+      gross: 34000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-11-06"
+      gross: 35000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-11-13"
+      gross: 35000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-11-20"
+      gross: 17000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-11-27"
+      gross: 12300
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-12-04"
+      gross: 25000
+      attendance: null
+      capacity_pct: null
+      performances: null
 wikipedia:
   title: "Magdalena: a Musical Adventure"
   url: "https://en.wikipedia.org/wiki/Magdalena%3A_a_Musical_Adventure"
@@ -696,13 +746,11 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
-  - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -719,6 +767,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "variety-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Magdalena
@@ -903,7 +954,20 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 10 |
+| First report | 1948-10-02 |
+| Last report | 1948-12-04 |
+| Total gross | $301,300 |
+| Paid attendance | unknown |
+| Reported performances | unknown |
+| Average ticket | unknown |
+| Average capacity | unknown |
+| Best week | 1948-10-23 · $39,000 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
@@ -925,15 +989,15 @@ A bus driver falls for a spirited, wealthy woman in South America, in this opere
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-understudies`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Magdalena: a Musical Adventure](https://en.wikipedia.org/wiki/Magdalena%3A_a_Musical_Adventure) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/magdalena-ziegfeld-theatre-vault-0000011699): production synopsis.
+- `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

@@ -725,19 +725,139 @@ people:
       character: "Lee Zen"
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
+  source: "variety-weekly"
+  first_week: "1951-11-17"
+  last_week: "1952-07-19"
+  weeks: 24
+  total_gross: 840300
   total_attendance: null
   total_performances: null
   average_ticket: null
   average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
-  coverage_end: null
-  weekly: []
+  best_week: "1951-11-17"
+  best_week_gross: 45800
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1951-11-17"
+      gross: 45800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-11-24"
+      gross: 45800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-12-08"
+      gross: 44800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-12-15"
+      gross: 37500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-12-22"
+      gross: 44000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-12-29"
+      gross: 42800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-01-05"
+      gross: 43800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-01-12"
+      gross: 42000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-02-02"
+      gross: 45200
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-02-23"
+      gross: 36500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-03-01"
+      gross: 37000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-03-15"
+      gross: 39900
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-04-05"
+      gross: 37000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-04-12"
+      gross: 28500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-04-19"
+      gross: 30300
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-05-03"
+      gross: 36200
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-05-10"
+      gross: 29000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-05-24"
+      gross: 30300
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-05-31"
+      gross: 29300
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-06-07"
+      gross: 25000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-06-21"
+      gross: 27800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-06-28"
+      gross: 26200
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-07-05"
+      gross: 23100
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-07-19"
+      gross: 12500
+      attendance: null
+      capacity_pct: null
+      performances: null
 wikipedia:
   title: "Paint Your Wagon (musical)"
   url: "https://en.wikipedia.org/wiki/Paint_Your_Wagon_%28musical%29"
@@ -771,12 +891,10 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -792,6 +910,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "variety-weekly"
+    fields:
+      - "box_office"
   - id: "playbill"
     fields:
       - "awards"
@@ -1010,7 +1131,20 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 24 |
+| First report | 1951-11-17 |
+| Last report | 1952-07-19 |
+| Total gross | $840,300 |
+| Paid attendance | unknown |
+| Reported performances | unknown |
+| Average ticket | unknown |
+| Average capacity | unknown |
+| Best week | 1951-11-17 · $45,800 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
@@ -1040,14 +1174,12 @@ Word comes of another strike 40 miles south of Rumson and the rest of the town p
 
 - No preview start recorded; the preview count is also unknown.
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Paint Your Wagon (musical)](https://en.wikipedia.org/wiki/Paint_Your_Wagon_%28musical%29) (CC BY-SA).
+- `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

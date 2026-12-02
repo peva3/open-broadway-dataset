@@ -197,19 +197,99 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
+  source: "variety-weekly"
+  first_week: "1948-10-30"
+  last_week: "1949-06-04"
+  weeks: 16
+  total_gross: 284900
   total_attendance: null
   total_performances: null
   average_ticket: null
   average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
-  coverage_end: null
-  weekly: []
+  best_week: "1949-01-01"
+  best_week_gross: 38000
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1948-10-30"
+      gross: 13500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-11-13"
+      gross: 24500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-11-20"
+      gross: 18000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-11-27"
+      gross: 24000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-12-18"
+      gross: 23900
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-01-01"
+      gross: 38000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-02-12"
+      gross: 18500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-02-19"
+      gross: 20100
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-02-26"
+      gross: 18000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-03-26"
+      gross: 16500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-04-09"
+      gross: 12500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-04-16"
+      gross: 13000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-04-30"
+      gross: 14000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-05-14"
+      gross: 11200
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-05-28"
+      gross: 10000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-06-04"
+      gross: 9200
+      attendance: null
+      capacity_pct: null
+      performances: null
 wikipedia:
   title: null
   url: null
@@ -230,13 +310,11 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
-  - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -249,6 +327,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "variety-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Life With Mother
@@ -376,7 +457,20 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 16 |
+| First report | 1948-10-30 |
+| Last report | 1949-06-04 |
+| Total gross | $284,900 |
+| Paid attendance | unknown |
+| Reported performances | unknown |
+| Average ticket | unknown |
+| Average capacity | unknown |
+| Best week | 1949-01-01 · $38,000 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
@@ -395,14 +489,14 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

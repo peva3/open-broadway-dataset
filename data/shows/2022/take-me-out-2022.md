@@ -582,7 +582,7 @@ awards:
     result: "nominated"
     recipient: "Jesse Williams"
     recipient_type: "person"
-    person_id: "55139"
+    person_id: "55140"
     productions:
       - "Take Me Out"
     production_ids:
@@ -723,10 +723,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---

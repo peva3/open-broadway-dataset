@@ -455,19 +455,54 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
+  source: "variety-weekly"
+  first_week: "1951-10-13"
+  last_week: "1951-11-24"
+  weeks: 7
+  total_gross: 209900
   total_attendance: null
   total_performances: null
   average_ticket: null
   average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
-  coverage_end: null
-  weekly: []
+  best_week: "1951-10-13"
+  best_week_gross: 42500
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1951-10-13"
+      gross: 42500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-10-20"
+      gross: 42500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-10-27"
+      gross: 39700
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-11-03"
+      gross: 22200
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-11-10"
+      gross: 29800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-11-17"
+      gross: 30300
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-11-24"
+      gross: 2900
+      attendance: null
+      capacity_pct: null
+      performances: null
 wikipedia:
   title: "Music in the Air"
   url: "https://en.wikipedia.org/wiki/Music_in_the_Air"
@@ -486,12 +521,10 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -508,6 +541,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "variety-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Music in the Air
@@ -700,7 +736,20 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 7 |
+| First report | 1951-10-13 |
+| Last report | 1951-11-24 |
+| Total gross | $209,900 |
+| Paid attendance | unknown |
+| Reported performances | unknown |
+| Average ticket | unknown |
+| Average capacity | unknown |
+| Best week | 1951-10-13 · $42,500 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
@@ -721,14 +770,12 @@ Frieda meanwhile has returned to take up the leading role and is an overwhelming
 
 - No preview start recorded; the preview count is also unknown.
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Music in the Air](https://en.wikipedia.org/wiki/Music_in_the_Air) (CC BY-SA).
+- `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

@@ -612,7 +612,7 @@ awards:
     result: "won"
     recipient: "John La Touche"
     recipient_type: "person"
-    person_id: "57953"
+    person_id: "57937"
     productions:
       - "The Golden Apple"
     production_ids:
@@ -884,7 +884,7 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
 
 ## Awards
 

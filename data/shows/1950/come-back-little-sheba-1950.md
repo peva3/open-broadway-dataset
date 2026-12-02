@@ -208,19 +208,79 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
+  source: "variety-weekly"
+  first_week: "1950-02-25"
+  last_week: "1950-07-29"
+  weeks: 12
+  total_gross: 162000
   total_attendance: null
   total_performances: null
   average_ticket: null
   average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
-  coverage_end: null
-  weekly: []
+  best_week: "1950-02-25"
+  best_week_gross: 22800
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1950-02-25"
+      gross: 22800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-03-04"
+      gross: 12800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-03-11"
+      gross: 12700
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-03-18"
+      gross: 16000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-04-22"
+      gross: 14800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-04-29"
+      gross: 12000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-05-06"
+      gross: 13800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-05-13"
+      gross: 13600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-05-27"
+      gross: 12700
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-06-17"
+      gross: 13700
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-07-22"
+      gross: 7400
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-07-29"
+      gross: 9700
+      attendance: null
+      capacity_pct: null
+      performances: null
 wikipedia:
   title: "Come Back, Little Sheba (play)"
   url: "https://en.wikipedia.org/wiki/Come_Back%2C_Little_Sheba_%28play%29"
@@ -284,12 +344,10 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -305,10 +363,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "variety-weekly"
+    fields:
+      - "box_office"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -433,7 +494,20 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 12 |
+| First report | 1950-02-25 |
+| Last report | 1950-07-29 |
+| Total gross | $162,000 |
+| Paid attendance | unknown |
+| Reported performances | unknown |
+| Average ticket | unknown |
+| Average capacity | unknown |
+| Best week | 1950-02-25 · $22,800 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
@@ -463,16 +537,14 @@ The title refers to Lola's missing dog, who disappeared before the play's openin
 
 - No preview start recorded; the preview count is also unknown.
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Come Back, Little Sheba (play)](https://en.wikipedia.org/wiki/Come_Back%2C_Little_Sheba_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/come-back-little-sheba-booth-theatre-vault-0000001757): production synopsis.
+- `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

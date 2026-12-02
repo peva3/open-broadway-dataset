@@ -398,19 +398,69 @@ people:
       character: "The Deaf Mute"
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
+  source: "variety-weekly"
+  first_week: "1949-01-29"
+  last_week: "1949-06-25"
+  weeks: 10
+  total_gross: 212000
   total_attendance: null
   total_performances: null
   average_ticket: null
   average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
-  coverage_end: null
-  weekly: []
+  best_week: "1949-05-07"
+  best_week_gross: 32700
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1949-01-29"
+      gross: 23300
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-02-12"
+      gross: 22600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-02-19"
+      gross: 21700
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-02-26"
+      gross: 22300
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-04-16"
+      gross: 19300
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-05-07"
+      gross: 32700
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-05-28"
+      gross: 19000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-06-04"
+      gross: 16400
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-06-11"
+      gross: 18500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-06-25"
+      gross: 16200
+      attendance: null
+      capacity_pct: null
+      performances: null
 wikipedia:
   title: "The Madwoman of Chaillot"
   url: "https://en.wikipedia.org/wiki/The_Madwoman_of_Chaillot"
@@ -476,12 +526,10 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
-  - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -497,10 +545,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "variety-weekly"
+    fields:
+      - "box_office"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -658,7 +709,20 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 10 |
+| First report | 1949-01-29 |
+| Last report | 1949-06-25 |
+| Total gross | $212,000 |
+| Paid attendance | unknown |
+| Reported performances | unknown |
+| Average ticket | unknown |
+| Average capacity | unknown |
+| Best week | 1949-05-07 · $32,700 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
@@ -686,15 +750,15 @@ Aurelia resolves to fight back and rescue humanity from the scheming and corrupt
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-understudies`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Madwoman of Chaillot](https://en.wikipedia.org/wiki/The_Madwoman_of_Chaillot) (CC BY-SA).
+- `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

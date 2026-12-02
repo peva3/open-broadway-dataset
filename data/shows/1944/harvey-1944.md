@@ -320,19 +320,209 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
+  source: "variety-weekly"
+  first_week: "1948-01-03"
+  last_week: "1949-01-15"
+  weeks: 38
+  total_gross: 598000
   total_attendance: null
   total_performances: null
   average_ticket: null
   average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
-  coverage_end: null
-  weekly: []
+  best_week: "1948-03-06"
+  best_week_gross: 61000
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1948-01-03"
+      gross: 42000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-01-10"
+      gross: 14500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-02-07"
+      gross: 14000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-02-21"
+      gross: 24000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-02-28"
+      gross: 16000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-03-06"
+      gross: 61000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-03-13"
+      gross: 15000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-03-20"
+      gross: 14000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-03-27"
+      gross: 35000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-04-03"
+      gross: 19000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-05-01"
+      gross: 10000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-05-08"
+      gross: 10000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-06-05"
+      gross: 11000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-06-12"
+      gross: 11500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-06-26"
+      gross: 12000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-07-03"
+      gross: 8000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-07-10"
+      gross: 8500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-07-17"
+      gross: 8000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-07-24"
+      gross: 8500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-08-07"
+      gross: 9800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-08-14"
+      gross: 11500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-08-21"
+      gross: 12000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-08-28"
+      gross: 11000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-09-04"
+      gross: 13000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-09-25"
+      gross: 14000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-10-09"
+      gross: 14000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-10-23"
+      gross: 14000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-10-30"
+      gross: 12500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-11-06"
+      gross: 12000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-11-13"
+      gross: 12500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-11-20"
+      gross: 9500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-11-27"
+      gross: 9000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-12-04"
+      gross: 9500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-12-18"
+      gross: 28700
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-12-25"
+      gross: 6000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-01-01"
+      gross: 40000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-01-08"
+      gross: 5500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-01-15"
+      gross: 11500
+      attendance: null
+      capacity_pct: null
+      performances: null
 wikipedia:
   title: "Harvey (play)"
   url: "https://en.wikipedia.org/wiki/Harvey_%28play%29"
@@ -368,12 +558,10 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
-  - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -389,6 +577,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "variety-weekly"
+    fields:
+      - "box_office"
   - id: "playbill"
     fields:
       - "awards"
@@ -531,7 +722,20 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 38 |
+| First report | 1948-01-03 |
+| Last report | 1949-01-15 |
+| Total gross | $598,000 |
+| Paid attendance | unknown |
+| Reported performances | unknown |
+| Average ticket | unknown |
+| Average capacity | unknown |
+| Best week | 1948-03-06 · $61,000 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
@@ -557,14 +761,14 @@ When Elwood shows up at the sanitarium looking for his lost friend Harvey, it se
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-understudies`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Harvey (play)](https://en.wikipedia.org/wiki/Harvey_%28play%29) (CC BY-SA).
+- `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -58,12 +58,14 @@ class BoxOffice:
         return sum(week.gross or 0 for week in self.weeks)
 
     @property
-    def total_attendance(self) -> int:
-        return sum(week.attendance or 0 for week in self.weeks)
+    def total_attendance(self) -> int | None:
+        reported = [week.attendance for week in self.weeks if week.attendance]
+        return sum(reported) if reported else None
 
     @property
-    def total_performances(self) -> int:
-        return sum(week.performances or 0 for week in self.weeks)
+    def total_performances(self) -> int | None:
+        reported = [week.performances for week in self.weeks if week.performances]
+        return sum(reported) if reported else None
 
     @property
     def average_ticket(self) -> float | None:

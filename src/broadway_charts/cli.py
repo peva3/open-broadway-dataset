@@ -7,6 +7,7 @@ import json
 import re
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
+from dataclasses import replace
 from datetime import date
 from pathlib import Path
 
@@ -38,6 +39,7 @@ from .playbill_scan import parse as parse_scan
 from .roles import department
 from .variety import cached as cached_variety
 from .variety import fill as fill_variety
+from .variety_grosses import dataset_from_cache as variety_dataset
 from .variety import fetch_many as fetch_variety
 from .playbill_shows import apply as apply_playbill
 from .playbill_shows import cached_credits, choose as choose_playbill
@@ -76,6 +78,10 @@ def main(argv: list[str] | None = None) -> int:
     gen.add_argument(
         "--playbill", type=Path, default=Path("data/cache/playbill"),
         help="Playbill weekly gross cache written by the boxoffice command",
+    )
+    gen.add_argument(
+        "--variety-grosses", type=Path, default=Path("data/cache/variety_grosses"),
+        help="Variety weekly gross cache written by scripts/fetch_variety_grosses.py",
     )
     gen.add_argument(
         "--tony", type=Path, default=Path("data/cache/tony"),
@@ -280,7 +286,15 @@ def _generate(dataset: Dataset, args: argparse.Namespace) -> int:
         datasets.append(load_playbill(args.playbill))
     if args.grosses.is_file():
         datasets.append(load_corgis(args.grosses))
-    grosses = merge(datasets[0], datasets[1]) if len(datasets) == 2 else (datasets[0] if datasets else None)
+    primary_grosses = (
+        merge(datasets[0], datasets[1]) if len(datasets) == 2 else (datasets[0] if datasets else None)
+    )
+    variety_box = variety_dataset(args.variety_grosses, dataset.shows.values())
+    grosses = (
+        merge(primary_grosses, variety_box)
+        if primary_grosses and variety_box
+        else (primary_grosses or variety_box)
+    )
 
     if _discover(dataset, args):
         if args.show_id:
@@ -432,6 +446,14 @@ def _generate(dataset: Dataset, args: argparse.Namespace) -> int:
         if wiki and not wiki.pageid:
             wiki = None
         box_office = match(show, grosses) if grosses and not show.never_opened else None
+        if box_office and primary_grosses and variety_box:
+            # Name only the sources that actually reported this production, not
+            # every source the merged dataset was built from.
+            labels = [
+                dataset.source for dataset in (primary_grosses, variety_box) if match(show, dataset)
+            ]
+            if labels:
+                box_office = replace(box_office, source="+".join(labels))
         awards = awards_by_show.get(show.id, [])
         synopsis = cached_synopsis(args.synopsis, synopsis_ids.get(show.id, show.id))
         matched_wiki += bool(wiki)

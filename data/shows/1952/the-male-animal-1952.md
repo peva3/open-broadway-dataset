@@ -203,19 +203,174 @@ people:
       character: "Myrtle Keller"
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
+  source: "variety-weekly"
+  first_week: "1952-05-03"
+  last_week: "1953-01-31"
+  weeks: 31
+  total_gross: 576106
   total_attendance: null
   total_performances: null
   average_ticket: null
   average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
-  coverage_end: null
-  weekly: []
+  best_week: "1952-12-20"
+  best_week_gross: 39000
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1952-05-03"
+      gross: 24000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-05-10"
+      gross: 27000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-05-17"
+      gross: 2300
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-05-24"
+      gross: 8500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-05-31"
+      gross: 21586
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-06-07"
+      gross: 19200
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-06-21"
+      gross: 19600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-06-28"
+      gross: 17900
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-07-05"
+      gross: 16500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-07-12"
+      gross: 13400
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-07-26"
+      gross: 10320
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-08-09"
+      gross: 12700
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-08-16"
+      gross: 14200
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-08-23"
+      gross: 16000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-08-30"
+      gross: 17400
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-09-06"
+      gross: 16500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-09-27"
+      gross: 17000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-10-04"
+      gross: 19300
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-10-11"
+      gross: 20800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-10-25"
+      gross: 21000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-11-01"
+      gross: 38000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-11-08"
+      gross: 14400
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-11-15"
+      gross: 38700
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-11-22"
+      gross: 18000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-11-29"
+      gross: 16000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-12-06"
+      gross: 17300
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-12-20"
+      gross: 39000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-12-27"
+      gross: 9000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1953-01-17"
+      gross: 21900
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1953-01-24"
+      gross: 20000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1953-01-31"
+      gross: 8600
+      attendance: null
+      capacity_pct: null
+      performances: null
 wikipedia:
   title: "The Male Animal"
   url: "https://en.wikipedia.org/wiki/The_Male_Animal"
@@ -234,12 +389,10 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -256,6 +409,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "variety-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Male Animal
@@ -377,7 +533,20 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 31 |
+| First report | 1952-05-03 |
+| Last report | 1953-01-31 |
+| Total gross | $576,106 |
+| Paid attendance | unknown |
+| Reported performances | unknown |
+| Average ticket | unknown |
+| Average capacity | unknown |
+| Best week | 1952-12-20 · $39,000 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
@@ -396,14 +565,12 @@ The school's conservative trustees, led by Ed Keller, threaten to fire Tommy if 
 
 - No preview start recorded; the preview count is also unknown.
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Male Animal](https://en.wikipedia.org/wiki/The_Male_Animal) (CC BY-SA).
+- `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

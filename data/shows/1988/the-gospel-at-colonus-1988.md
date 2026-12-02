@@ -329,7 +329,7 @@ box_office:
   weeks: 2
   total_gross: 178736
   total_attendance: 12517
-  total_performances: 0
+  total_performances: null
   average_ticket: 14.28
   average_capacity_pct: 72.4
   best_week: "1988-03-20"
@@ -561,7 +561,7 @@ No orchestra credits recorded.
 | Last report | 1988-03-20 |
 | Total gross | $178,736 |
 | Paid attendance | 12,517 |
-| Reported performances | 0 |
+| Reported performances | unknown |
 | Average ticket | $14.28 |
 | Average capacity | 72.4% |
 | Best week | 1988-03-20 · $111,320 |

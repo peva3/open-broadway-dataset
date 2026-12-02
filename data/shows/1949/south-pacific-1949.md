@@ -908,19 +908,659 @@ people:
       character: "Stewpot"
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
+  source: "variety-weekly"
+  first_week: "1949-04-09"
+  last_week: "1953-01-24"
+  weeks: 128
+  total_gross: 5355715
   total_attendance: null
   total_performances: null
   average_ticket: null
   average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
-  coverage_end: null
-  weekly: []
+  best_week: "1951-01-06"
+  best_week_gross: 54200
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1949-04-09"
+      gross: 28000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-04-16"
+      gross: 50600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-04-30"
+      gross: 50600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-05-07"
+      gross: 50600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-05-14"
+      gross: 19000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-05-28"
+      gross: 50600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-06-11"
+      gross: 50600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-06-18"
+      gross: 16800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-06-25"
+      gross: 50600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-07-02"
+      gross: 50600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-07-09"
+      gross: 50600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-07-16"
+      gross: 50600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-07-23"
+      gross: 50600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-07-30"
+      gross: 50600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-08-06"
+      gross: 35800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-08-13"
+      gross: 50600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-09-10"
+      gross: 50600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-09-17"
+      gross: 50600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-10-08"
+      gross: 50600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-10-15"
+      gross: 18000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-11-05"
+      gross: 50600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-12-03"
+      gross: 50600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-12-10"
+      gross: 50600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-12-17"
+      gross: 50600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-12-24"
+      gross: 19500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-12-31"
+      gross: 35000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-01-07"
+      gross: 50600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-01-21"
+      gross: 28300
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-01-28"
+      gross: 50600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-02-18"
+      gross: 50600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-03-18"
+      gross: 50600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-03-25"
+      gross: 42000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-05-06"
+      gross: 50600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-05-13"
+      gross: 50600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-05-20"
+      gross: 21900
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-05-27"
+      gross: 50600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-06-03"
+      gross: 50186
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-06-10"
+      gross: 50600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-06-17"
+      gross: 50600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-06-24"
+      gross: 19600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-07-15"
+      gross: 50186
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-07-22"
+      gross: 50760
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-07-29"
+      gross: 50800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-08-05"
+      gross: 50800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-08-12"
+      gross: 50700
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-08-26"
+      gross: 14900
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-09-09"
+      gross: 50800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-09-16"
+      gross: 50800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-09-23"
+      gross: 50186
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-09-30"
+      gross: 13400
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-10-07"
+      gross: 50800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-10-28"
+      gross: 50800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-12-02"
+      gross: 50800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-12-23"
+      gross: 50186
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-12-30"
+      gross: 19000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-01-06"
+      gross: 54200
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-01-13"
+      gross: 50800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-01-27"
+      gross: 50800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-02-17"
+      gross: 50800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-03-03"
+      gross: 50800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-03-10"
+      gross: 23500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-04-07"
+      gross: 50800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-04-14"
+      gross: 6800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-04-21"
+      gross: 50800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-04-28"
+      gross: 30000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-05-05"
+      gross: 50800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-05-12"
+      gross: 21547
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-05-19"
+      gross: 50800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-05-26"
+      gross: 50800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-06-02"
+      gross: 50800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-06-16"
+      gross: 50186
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-06-30"
+      gross: 8333
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-08-11"
+      gross: 49700
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-08-25"
+      gross: 50800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-09-01"
+      gross: 50800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-09-08"
+      gross: 50800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-09-15"
+      gross: 50700
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-09-22"
+      gross: 50600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-10-06"
+      gross: 16300
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-10-13"
+      gross: 50700
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-10-20"
+      gross: 50700
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-10-27"
+      gross: 50700
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-11-03"
+      gross: 50500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-11-10"
+      gross: 15100
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-11-17"
+      gross: 50600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-12-08"
+      gross: 46000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-12-22"
+      gross: 40800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-12-29"
+      gross: 35500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-01-12"
+      gross: 45000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-01-19"
+      gross: 41000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-01-26"
+      gross: 46300
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-02-09"
+      gross: 48700
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-02-23"
+      gross: 43200
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-03-01"
+      gross: 48100
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-03-15"
+      gross: 38800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-03-22"
+      gross: 42100
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-03-29"
+      gross: 14200
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-04-05"
+      gross: 44400
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-04-12"
+      gross: 40000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-04-19"
+      gross: 41300
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-04-26"
+      gross: 50000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-05-03"
+      gross: 44600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-05-10"
+      gross: 40300
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-05-17"
+      gross: 40000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-05-31"
+      gross: 41100
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-06-21"
+      gross: 44600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-06-28"
+      gross: 32600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-07-05"
+      gross: 30300
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-07-26"
+      gross: 33500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-08-09"
+      gross: 32700
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-08-16"
+      gross: 37900
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-08-23"
+      gross: 40700
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-08-30"
+      gross: 46100
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-09-06"
+      gross: 19000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-09-13"
+      gross: 42100
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-09-20"
+      gross: 18700
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-09-27"
+      gross: 45800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-10-11"
+      gross: 45300
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-10-18"
+      gross: 49400
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-10-25"
+      gross: 49400
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-11-08"
+      gross: 40100
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-11-15"
+      gross: 49800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-11-22"
+      gross: 46000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-11-29"
+      gross: 22845
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-12-20"
+      gross: 31500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-12-27"
+      gross: 22000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1953-01-10"
+      gross: 23500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1953-01-24"
+      gross: 24100
+      attendance: null
+      capacity_pct: null
+      performances: null
 wikipedia:
   title: "South Pacific (musical)"
   url: "https://en.wikipedia.org/wiki/South_Pacific_%28musical%29"
@@ -1172,12 +1812,10 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1193,10 +1831,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "variety-weekly"
+    fields:
+      - "box_office"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1466,7 +2107,20 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 128 |
+| First report | 1949-04-09 |
+| Last report | 1953-01-24 |
+| Total gross | $5,355,715 |
+| Paid attendance | unknown |
+| Reported performances | unknown |
+| Average ticket | unknown |
+| Average capacity | unknown |
+| Best week | 1951-01-06 · $54,200 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
@@ -1510,16 +2164,14 @@ Cable's mission is to land on a Japanese-held island and report on Japanese ship
 
 - No preview start recorded; the preview count is also unknown.
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [South Pacific (musical)](https://en.wikipedia.org/wiki/South_Pacific_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/south-pacific-majestic-theatre-vault-0000007854): production synopsis.
+- `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

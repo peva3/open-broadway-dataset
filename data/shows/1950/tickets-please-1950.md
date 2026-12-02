@@ -369,19 +369,114 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
+  source: "variety-weekly"
+  first_week: "1950-05-06"
+  last_week: "1950-10-21"
+  weeks: 19
+  total_gross: 375700
   total_attendance: null
   total_performances: null
   average_ticket: null
   average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
-  coverage_end: null
-  weekly: []
+  best_week: "1950-10-07"
+  best_week_gross: 51600
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1950-05-06"
+      gross: 20100
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-05-13"
+      gross: 20100
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-05-20"
+      gross: 33200
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-05-27"
+      gross: 21000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-06-03"
+      gross: 20000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-06-10"
+      gross: 21000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-06-17"
+      gross: 21000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-06-24"
+      gross: 19400
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-07-01"
+      gross: 15000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-07-15"
+      gross: 10000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-07-22"
+      gross: 10300
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-08-05"
+      gross: 14400
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-08-12"
+      gross: 14000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-08-19"
+      gross: 30300
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-09-02"
+      gross: 10600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-09-09"
+      gross: 10600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-09-30"
+      gross: 22500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-10-07"
+      gross: 51600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-10-21"
+      gross: 10600
+      attendance: null
+      capacity_pct: null
+      performances: null
 wikipedia:
   title: "Tickets, Please!"
   url: "https://en.wikipedia.org/wiki/Tickets%2C_Please%21"
@@ -415,12 +510,10 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -437,6 +530,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "variety-weekly"
+    fields:
+      - "box_office"
   - id: "playbill"
     fields:
       - "awards"
@@ -596,7 +692,20 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 19 |
+| First report | 1950-05-06 |
+| Last report | 1950-10-21 |
+| Total gross | $375,700 |
+| Paid attendance | unknown |
+| Reported performances | unknown |
+| Average ticket | unknown |
+| Average capacity | unknown |
+| Best week | 1950-10-07 · $51,600 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
@@ -620,15 +729,13 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Tickets, Please!](https://en.wikipedia.org/wiki/Tickets%2C_Please%21) (CC BY-SA).
+- `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

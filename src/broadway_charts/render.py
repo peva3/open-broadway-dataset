@@ -609,8 +609,9 @@ def _box_office_section(box_office: BoxOffice | None) -> list[str]:
     lines = ["## Box Office", ""]
     if not box_office:
         lines.append(
-            "No weekly grosses recorded. The weekly table begins in 1990, so earlier "
-            "productions need trade-paper or newspaper sourcing."
+            "No weekly grosses recorded. Playbill's table begins in 1985 and Variety's "
+            "printed reports only cover 1948-1961, so productions outside those windows "
+            "need newspaper sourcing."
         )
         lines.append("")
         return lines
@@ -619,8 +620,14 @@ def _box_office_section(box_office: BoxOffice | None) -> list[str]:
         ("First report", _iso(box_office.first_week)),
         ("Last report", _iso(box_office.last_week)),
         ("Total gross", f"${box_office.total_gross:,}"),
-        ("Paid attendance", f"{box_office.total_attendance:,}"),
-        ("Reported performances", f"{box_office.total_performances:,}"),
+        (
+            "Paid attendance",
+            f"{box_office.total_attendance:,}" if box_office.total_attendance else "unknown",
+        ),
+        (
+            "Reported performances",
+            f"{box_office.total_performances:,}" if box_office.total_performances else "unknown",
+        ),
         (
             "Average ticket",
             f"${box_office.average_ticket:,.2f}" if box_office.average_ticket else "unknown",
@@ -765,7 +772,12 @@ def _sources_section(
             "cast from the opening review (Internet Archive scan)."
         )
     if box_office:
-        if box_office.source not in ("playbill-weekly",):
+        if "variety-weekly" in box_office.source:
+            lines.append(
+                "- `variety-weekly` — Variety's weekly Broadway gross reports "
+                "(Internet Archive scans, 1948-1961), merged with Playbill's later table."
+            )
+        elif box_office.source not in ("playbill-weekly",):
             lines.append(
                 f"- `{box_office.source}` — weekly Broadway box-office reports."
             )

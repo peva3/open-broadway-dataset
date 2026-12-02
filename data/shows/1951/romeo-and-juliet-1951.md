@@ -415,19 +415,44 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
+  source: "variety-weekly"
+  first_week: "1951-03-17"
+  last_week: "1951-04-21"
+  weeks: 5
+  total_gross: 807870
   total_attendance: null
   total_performances: null
   average_ticket: null
   average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
-  coverage_end: null
-  weekly: []
+  best_week: "1951-03-17"
+  best_week_gross: 569400
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1951-03-17"
+      gross: 569400
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-03-31"
+      gross: 24100
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-04-07"
+      gross: 22170
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-04-14"
+      gross: 22200
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-04-21"
+      gross: 170000
+      attendance: null
+      capacity_pct: null
+      performances: null
 wikipedia:
   title: "Romeo and Juliet"
   url: "https://en.wikipedia.org/wiki/Romeo_and_Juliet"
@@ -463,12 +488,10 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
-  - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -484,6 +507,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "variety-weekly"
+    fields:
+      - "box_office"
   - id: "playbill"
     fields:
       - "awards"
@@ -643,7 +669,20 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 5 |
+| First report | 1951-03-17 |
+| Last report | 1951-04-21 |
+| Total gross | $807,870 |
+| Paid attendance | unknown |
+| Reported performances | unknown |
+| Average ticket | unknown |
+| Average capacity | unknown |
+| Best week | 1951-03-17 · $569,400 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
@@ -674,15 +713,15 @@ Friar John, however, is unable to deliver the message about Juliet to Romeo beca
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-understudies`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Romeo and Juliet](https://en.wikipedia.org/wiki/Romeo_and_Juliet) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/romeo-and-juliet-broadhurst-theatre-vault-0000002087): production synopsis.
+- `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

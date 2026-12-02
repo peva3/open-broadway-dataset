@@ -233,7 +233,7 @@ box_office:
   weeks: 3
   total_gross: 1229312
   total_attendance: 20557
-  total_performances: 0
+  total_performances: null
   average_ticket: 59.8
   average_capacity_pct: 79.8
   best_week: "2026-11-22"
@@ -421,7 +421,7 @@ No orchestra credits recorded.
 | Last report | 2026-11-22 |
 | Total gross | $1,229,312 |
 | Paid attendance | 20,557 |
-| Reported performances | 0 |
+| Reported performances | unknown |
 | Average ticket | $59.80 |
 | Average capacity | 79.8% |
 | Best week | 2026-11-22 · $457,580 |

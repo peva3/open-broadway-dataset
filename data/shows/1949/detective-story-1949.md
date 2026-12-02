@@ -344,19 +344,219 @@ people:
       character: "Performer"
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
+  source: "variety-weekly"
+  first_week: "1949-04-09"
+  last_week: "1950-06-24"
+  weeks: 40
+  total_gross: 763100
   total_attendance: null
   total_performances: null
   average_ticket: null
   average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
-  coverage_end: null
-  weekly: []
+  best_week: "1950-01-07"
+  best_week_gross: 46900
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1949-04-09"
+      gross: 23000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-05-07"
+      gross: 22700
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-05-28"
+      gross: 22900
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-06-11"
+      gross: 22700
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-06-18"
+      gross: 22600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-06-25"
+      gross: 21800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-07-02"
+      gross: 22000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-07-09"
+      gross: 20000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-07-16"
+      gross: 22000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-08-06"
+      gross: 18000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-08-27"
+      gross: 11600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-09-03"
+      gross: 21000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-09-17"
+      gross: 27000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-09-24"
+      gross: 21500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-10-01"
+      gross: 21000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-10-15"
+      gross: 23000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-10-29"
+      gross: 22200
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-11-05"
+      gross: 20500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-11-19"
+      gross: 23300
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-11-26"
+      gross: 22100
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-12-03"
+      gross: 20800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-12-10"
+      gross: 5700
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-12-24"
+      gross: 18700
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-01-07"
+      gross: 46900
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-01-28"
+      gross: 6500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-02-11"
+      gross: 19400
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-02-25"
+      gross: 19000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-03-04"
+      gross: 15000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-03-11"
+      gross: 16500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-03-25"
+      gross: 16300
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-04-01"
+      gross: 14700
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-04-15"
+      gross: 26800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-04-22"
+      gross: 16300
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-04-29"
+      gross: 15000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-05-06"
+      gross: 13800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-05-13"
+      gross: 13100
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-05-27"
+      gross: 12000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-06-10"
+      gross: 12000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-06-17"
+      gross: 12500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-06-24"
+      gross: 11200
+      attendance: null
+      capacity_pct: null
+      performances: null
 wikipedia:
   title: "Detective Story (play)"
   url: "https://en.wikipedia.org/wiki/Detective_Story_%28play%29"
@@ -392,12 +592,10 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
-  - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -413,6 +611,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "variety-weekly"
+    fields:
+      - "box_office"
   - id: "playbill"
     fields:
       - "awards"
@@ -561,7 +762,20 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 40 |
+| First report | 1949-04-09 |
+| Last report | 1950-06-24 |
+| Total gross | $763,100 |
+| Paid attendance | unknown |
+| Reported performances | unknown |
+| Average ticket | unknown |
+| Average capacity | unknown |
+| Best week | 1950-01-07 · $46,900 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
@@ -588,15 +802,15 @@ A dedicated detective pursues several cases related to underworld criminals in S
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-understudies`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Detective Story (play)](https://en.wikipedia.org/wiki/Detective_Story_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/detective-story-hudson-theatre-vault-0000005849): production synopsis.
+- `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

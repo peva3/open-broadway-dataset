@@ -443,19 +443,44 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
-  coverage_end: null
-  weekly: []
+  source: "playbill-weekly+corgis-broadway-weekly+variety-weekly"
+  first_week: "1995-11-19"
+  last_week: "1995-12-17"
+  weeks: 5
+  total_gross: 267650
+  total_attendance: 9949
+  total_performances: 33
+  average_ticket: 26.9
+  average_capacity_pct: 26.9
+  best_week: "1995-12-10"
+  best_week_gross: 68391
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1995-11-19"
+      gross: 27661
+      attendance: 1120
+      capacity_pct: 15.15
+      performances: 1
+    - week: "1995-11-26"
+      gross: 54449
+      attendance: 1980
+      capacity_pct: 26.79
+      performances: 8
+    - week: "1995-12-03"
+      gross: 52884
+      attendance: 1999
+      capacity_pct: 27.04
+      performances: 8
+    - week: "1995-12-10"
+      gross: 68391
+      attendance: 2634
+      capacity_pct: 35.63
+      performances: 8
+    - week: "1995-12-17"
+      gross: 64265
+      attendance: 2216
+      capacity_pct: 29.98
+      performances: 8
 wikipedia:
   title: "The School for Scandal"
   url: "https://en.wikipedia.org/wiki/The_School_for_Scandal"
@@ -491,14 +516,12 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
-  - "no-box-office"
 gaps:
   - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -514,6 +537,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly+variety-weekly"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -663,7 +689,20 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 5 |
+| First report | 1995-11-19 |
+| Last report | 1995-12-17 |
+| Total gross | $267,650 |
+| Paid attendance | 9,949 |
+| Reported performances | 33 |
+| Average ticket | $26.90 |
+| Average capacity | 26.9% |
+| Best week | 1995-12-10 · $68,391 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
@@ -699,15 +738,15 @@ Scene II: Sir Oliver (as Mr. Premium) arrives with Moses at Charles' house. Whil
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-understudies`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The School for Scandal](https://en.wikipedia.org/wiki/The_School_for_Scandal) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-school-for-scandal-lyceum-theatre-vault-0000013633): production synopsis.
+- `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

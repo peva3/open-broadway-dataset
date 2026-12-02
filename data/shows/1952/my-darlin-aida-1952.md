@@ -896,19 +896,49 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
+  source: "variety-weekly"
+  first_week: "1952-11-01"
+  last_week: "1952-12-27"
+  weeks: 6
+  total_gross: 183100
   total_attendance: null
   total_performances: null
   average_ticket: null
   average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
-  coverage_end: null
-  weekly: []
+  best_week: "1952-11-01"
+  best_week_gross: 45700
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1952-11-01"
+      gross: 45700
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-11-08"
+      gross: 27200
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-11-22"
+      gross: 13200
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-11-29"
+      gross: 42000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-12-20"
+      gross: 29000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-12-27"
+      gross: 26000
+      attendance: null
+      capacity_pct: null
+      performances: null
 wikipedia:
   title: "My Darlin' Aida"
   url: "https://en.wikipedia.org/wiki/My_Darlin%27_Aida"
@@ -929,12 +959,10 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
-  - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -952,6 +980,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "variety-weekly"
+    fields:
+      - "box_office"
 ---
 
 # My Darlin' Aida
@@ -1190,7 +1221,20 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 6 |
+| First report | 1952-11-01 |
+| Last report | 1952-12-27 |
+| Total gross | $183,100 |
+| Paid attendance | unknown |
+| Reported performances | unknown |
+| Average ticket | unknown |
+| Average capacity | unknown |
+| Best week | 1952-11-01 · $45,700 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
@@ -1209,15 +1253,15 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-understudies`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [My Darlin' Aida](https://en.wikipedia.org/wiki/My_Darlin%27_Aida) (CC BY-SA).
+- `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

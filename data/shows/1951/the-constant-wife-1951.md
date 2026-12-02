@@ -131,19 +131,94 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
+  source: "variety-weekly"
+  first_week: "1951-12-08"
+  last_week: "1952-04-05"
+  weeks: 15
+  total_gross: 279500
   total_attendance: null
   total_performances: null
   average_ticket: null
   average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
-  coverage_end: null
-  weekly: []
+  best_week: "1952-04-05"
+  best_week_gross: 30800
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1951-12-08"
+      gross: 5100
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-12-15"
+      gross: 6000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-12-22"
+      gross: 27700
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-01-05"
+      gross: 26800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-01-19"
+      gross: 19000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-01-26"
+      gross: 16000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-02-02"
+      gross: 28200
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-02-09"
+      gross: 24900
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-02-23"
+      gross: 20200
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-03-01"
+      gross: 11000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-03-08"
+      gross: 10000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-03-15"
+      gross: 12000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-03-22"
+      gross: 27000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-03-29"
+      gross: 14800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-04-05"
+      gross: 30800
+      attendance: null
+      capacity_pct: null
+      performances: null
 wikipedia:
   title: "The Constant Wife"
   url: "https://en.wikipedia.org/wiki/The_Constant_Wife"
@@ -164,12 +239,10 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
-  - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -186,6 +259,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "variety-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Constant Wife
@@ -289,7 +365,20 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 15 |
+| First report | 1951-12-08 |
+| Last report | 1952-04-05 |
+| Total gross | $279,500 |
+| Paid attendance | unknown |
+| Reported performances | unknown |
+| Average ticket | unknown |
+| Average capacity | unknown |
+| Best week | 1952-04-05 · $30,800 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
@@ -308,14 +397,14 @@ Called one of Maugham's "most clever and captivating creations", Constance is th
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-understudies`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Constant Wife](https://en.wikipedia.org/wiki/The_Constant_Wife) (CC BY-SA).
+- `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

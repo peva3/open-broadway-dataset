@@ -209,7 +209,7 @@ box_office:
   weeks: 1
   total_gross: 175721
   total_attendance: 6947
-  total_performances: 0
+  total_performances: null
   average_ticket: 25.29
   average_capacity_pct: 77.5
   best_week: "1989-11-19"
@@ -405,7 +405,7 @@ No orchestra credits recorded.
 | Last report | 1989-11-19 |
 | Total gross | $175,721 |
 | Paid attendance | 6,947 |
-| Reported performances | 0 |
+| Reported performances | unknown |
 | Average ticket | $25.29 |
 | Average capacity | 77.5% |
 | Best week | 1989-11-19 · $175,721 |

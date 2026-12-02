@@ -1253,19 +1253,169 @@ people:
       character: "Yellow Foot"
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
+  source: "variety-weekly"
+  first_week: "1948-01-03"
+  last_week: "1949-02-12"
+  weeks: 30
+  total_gross: 7010100
   total_attendance: null
   total_performances: null
   average_ticket: null
   average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
-  coverage_end: null
-  weekly: []
+  best_week: "1949-02-12"
+  best_week_gross: 6000000
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1948-01-03"
+      gross: 47000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-01-10"
+      gross: 41000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-01-31"
+      gross: 42000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-02-07"
+      gross: 41000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-02-14"
+      gross: 41000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-02-21"
+      gross: 17000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-02-28"
+      gross: 45000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-03-13"
+      gross: 38000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-04-03"
+      gross: 27500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-04-10"
+      gross: 35500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-04-17"
+      gross: 37000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-05-01"
+      gross: 26000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-06-12"
+      gross: 41000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-06-19"
+      gross: 41000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-07-10"
+      gross: 26000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-07-17"
+      gross: 24000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-07-31"
+      gross: 22000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-08-07"
+      gross: 22000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-08-21"
+      gross: 36000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-09-25"
+      gross: 40000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-10-09"
+      gross: 40000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-11-06"
+      gross: 36000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-11-13"
+      gross: 39000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-11-20"
+      gross: 53800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-11-27"
+      gross: 31000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-12-04"
+      gross: 54800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-12-18"
+      gross: 16500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-12-25"
+      gross: 20300
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-01-22"
+      gross: 28700
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-02-12"
+      gross: 6000000
+      attendance: null
+      capacity_pct: null
+      performances: null
 wikipedia:
   title: "Annie Get Your Gun (musical)"
   url: "https://en.wikipedia.org/wiki/Annie_Get_Your_Gun_%28musical%29"
@@ -1284,11 +1434,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -1305,6 +1453,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "variety-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Annie Get Your Gun
@@ -1631,7 +1782,20 @@ No guest appearances recorded.
 
 ## Box Office
 
-No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 30 |
+| First report | 1948-01-03 |
+| Last report | 1949-02-12 |
+| Total gross | $7,010,100 |
+| Paid attendance | unknown |
+| Reported performances | unknown |
+| Average ticket | unknown |
+| Average capacity | unknown |
+| Best week | 1949-02-12 · $6,000,000 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
@@ -1655,15 +1819,13 @@ On the ferry to the Governors Island match site, Dolly attempts to ruin Annie's 
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Annie Get Your Gun (musical)](https://en.wikipedia.org/wiki/Annie_Get_Your_Gun_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/annie-get-your-gun-imperial-theatre-vault-0000006066): production synopsis.
+- `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

@@ -319,7 +319,7 @@ box_office:
   weeks: 1
   total_gross: 26610
   total_attendance: 2083
-  total_performances: 0
+  total_performances: null
   average_ticket: 12.77
   average_capacity_pct: 47.4
   best_week: "1992-04-12"
@@ -397,10 +397,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -569,7 +569,7 @@ No orchestra credits recorded.
 | Last report | 1992-04-12 |
 | Total gross | $26,610 |
 | Paid attendance | 2,083 |
-| Reported performances | 0 |
+| Reported performances | unknown |
 | Average ticket | $12.77 |
 | Average capacity | 47.4% |
 | Best week | 1992-04-12 · $26,610 |

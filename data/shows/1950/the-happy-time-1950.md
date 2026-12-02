@@ -186,19 +186,244 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
+  source: "variety-weekly"
+  first_week: "1950-01-21"
+  last_week: "1951-06-02"
+  weeks: 45
+  total_gross: 1070765
   total_attendance: null
   total_performances: null
   average_ticket: null
   average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
-  coverage_end: null
-  weekly: []
+  best_week: "1951-02-03"
+  best_week_gross: 65000
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1950-01-21"
+      gross: 28090
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-02-11"
+      gross: 29200
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-02-18"
+      gross: 29000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-02-25"
+      gross: 29000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-03-04"
+      gross: 27600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-03-18"
+      gross: 28000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-03-25"
+      gross: 24200
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-04-01"
+      gross: 27800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-04-15"
+      gross: 29000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-04-22"
+      gross: 21500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-04-29"
+      gross: 28400
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-05-06"
+      gross: 27300
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-05-13"
+      gross: 27500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-06-03"
+      gross: 25500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-06-10"
+      gross: 25900
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-06-17"
+      gross: 26500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-06-24"
+      gross: 26300
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-07-01"
+      gross: 23675
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-07-15"
+      gross: 17300
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-07-22"
+      gross: 16700
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-07-29"
+      gross: 16100
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-08-05"
+      gross: 31700
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-08-26"
+      gross: 20000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-10-07"
+      gross: 26400
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-11-18"
+      gross: 18000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-12-23"
+      gross: 20000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-12-30"
+      gross: 18500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-01-06"
+      gross: 28000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-01-13"
+      gross: 17100
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-01-27"
+      gross: 23900
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-02-03"
+      gross: 65000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-02-10"
+      gross: 8000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-02-17"
+      gross: 20500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-03-03"
+      gross: 23100
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-03-10"
+      gross: 4700
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-03-17"
+      gross: 19400
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-03-24"
+      gross: 17800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-03-31"
+      gross: 25000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-04-07"
+      gross: 25000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-04-14"
+      gross: 20100
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-04-28"
+      gross: 17000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-05-12"
+      gross: 16400
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-05-19"
+      gross: 15500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-05-26"
+      gross: 41000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-06-02"
+      gross: 14100
+      attendance: null
+      capacity_pct: null
+      performances: null
 wikipedia:
   title: "The Happy Time"
   url: "https://en.wikipedia.org/wiki/The_Happy_Time"
@@ -219,12 +444,10 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
-  - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -241,6 +464,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "variety-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Happy Time
@@ -368,7 +594,20 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 45 |
+| First report | 1950-01-21 |
+| Last report | 1951-06-02 |
+| Total gross | $1,070,765 |
+| Paid attendance | unknown |
+| Reported performances | unknown |
+| Average ticket | unknown |
+| Average capacity | unknown |
+| Best week | 1951-02-03 · $65,000 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
@@ -392,14 +631,14 @@ The adults explain Peggy's behavior to Bibi. To Peggy's delight, Bibi forgives h
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-understudies`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Happy Time](https://en.wikipedia.org/wiki/The_Happy_Time) (CC BY-SA).
+- `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

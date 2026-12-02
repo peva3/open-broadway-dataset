@@ -505,19 +505,104 @@ people:
       character: "Noodles"
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
+  source: "variety-weekly"
+  first_week: "1950-05-06"
+  last_week: "1950-09-16"
+  weeks: 17
+  total_gross: 508390
   total_attendance: null
   total_performances: null
   average_ticket: null
   average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
-  coverage_end: null
-  weekly: []
+  best_week: "1950-09-16"
+  best_week_gross: 50800
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1950-05-06"
+      gross: 31900
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-05-13"
+      gross: 33000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-05-20"
+      gross: 32500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-05-27"
+      gross: 31200
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-06-10"
+      gross: 33900
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-06-17"
+      gross: 34200
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-06-24"
+      gross: 34100
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-07-15"
+      gross: 27900
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-07-22"
+      gross: 27500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-07-29"
+      gross: 24590
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-08-05"
+      gross: 24900
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-08-12"
+      gross: 25900
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-08-19"
+      gross: 12900
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-08-26"
+      gross: 25900
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-09-02"
+      gross: 29000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-09-09"
+      gross: 28200
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-09-16"
+      gross: 50800
+      attendance: null
+      capacity_pct: null
+      performances: null
 wikipedia:
   title: "Peter Pan (1950 musical)"
   url: "https://en.wikipedia.org/wiki/Peter_Pan_%281950_musical%29"
@@ -551,12 +636,10 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -573,6 +656,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "variety-weekly"
+    fields:
+      - "box_office"
   - id: "playbill"
     fields:
       - "awards"
@@ -759,7 +845,20 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 17 |
+| First report | 1950-05-06 |
+| Last report | 1950-09-16 |
+| Total gross | $508,390 |
+| Paid attendance | unknown |
+| Reported performances | unknown |
+| Average ticket | unknown |
+| Average capacity | unknown |
+| Best week | 1950-09-16 · $50,800 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
@@ -783,15 +882,13 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Peter Pan (1950 musical)](https://en.wikipedia.org/wiki/Peter_Pan_%281950_musical%29) (CC BY-SA).
+- `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

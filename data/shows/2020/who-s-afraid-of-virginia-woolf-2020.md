@@ -202,7 +202,7 @@ box_office:
   weeks: 1
   total_gross: 344817
   total_attendance: 4314
-  total_performances: 0
+  total_performances: null
   average_ticket: 79.93
   average_capacity_pct: 93.9
   best_week: "2020-03-08"
@@ -386,7 +386,7 @@ No orchestra credits recorded.
 | Last report | 2020-03-08 |
 | Total gross | $344,817 |
 | Paid attendance | 4,314 |
-| Reported performances | 0 |
+| Reported performances | unknown |
 | Average ticket | $79.93 |
 | Average capacity | 93.9% |
 | Best week | 2020-03-08 · $344,817 |

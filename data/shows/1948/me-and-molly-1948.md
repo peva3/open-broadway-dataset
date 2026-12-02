@@ -256,19 +256,74 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
+  source: "variety-weekly"
+  first_week: "1948-03-13"
+  last_week: "1948-07-10"
+  weeks: 11
+  total_gross: 170000
   total_attendance: null
   total_performances: null
   average_ticket: null
   average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
-  coverage_end: null
-  weekly: []
+  best_week: "1948-06-05"
+  best_week_gross: 34500
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1948-03-13"
+      gross: 13000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-03-20"
+      gross: 15500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-03-27"
+      gross: 15500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-04-03"
+      gross: 17000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-04-10"
+      gross: 16000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-04-17"
+      gross: 16000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-04-24"
+      gross: 16000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-05-01"
+      gross: 11000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-06-05"
+      gross: 34500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-06-12"
+      gross: 9000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-07-10"
+      gross: 6500
+      attendance: null
+      capacity_pct: null
+      performances: null
 wikipedia:
   title: "Me and Molly"
   url: "https://en.wikipedia.org/wiki/Me_and_Molly"
@@ -289,12 +344,10 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
-  - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -311,6 +364,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "variety-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Me and Molly
@@ -444,7 +500,20 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 11 |
+| First report | 1948-03-13 |
+| Last report | 1948-07-10 |
+| Total gross | $170,000 |
+| Paid attendance | unknown |
+| Reported performances | unknown |
+| Average ticket | unknown |
+| Average capacity | unknown |
+| Best week | 1948-06-05 · $34,500 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
@@ -463,14 +532,14 @@ The year is 1919, and the Goldbergs have recently moved from "downtown" (a tenem
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-understudies`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Me and Molly](https://en.wikipedia.org/wiki/Me_and_Molly) (CC BY-SA).
+- `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

@@ -156,19 +156,109 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
+  source: "variety-weekly"
+  first_week: "1951-12-29"
+  last_week: "1952-07-12"
+  weeks: 18
+  total_gross: 370100
   total_attendance: null
   total_performances: null
   average_ticket: null
   average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
-  coverage_end: null
-  weekly: []
+  best_week: "1952-05-31"
+  best_week_gross: 51700
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1951-12-29"
+      gross: 18200
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-01-05"
+      gross: 23800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-01-12"
+      gross: 22700
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-01-19"
+      gross: 24100
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-02-23"
+      gross: 22900
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-03-08"
+      gross: 19400
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-03-22"
+      gross: 19100
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-04-05"
+      gross: 18200
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-05-03"
+      gross: 23900
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-05-17"
+      gross: 20900
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-05-24"
+      gross: 21400
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-05-31"
+      gross: 51700
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-06-07"
+      gross: 20600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-06-14"
+      gross: 15100
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-06-21"
+      gross: 15100
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-06-28"
+      gross: 14400
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-07-05"
+      gross: 10800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-07-12"
+      gross: 7800
+      attendance: null
+      capacity_pct: null
+      performances: null
 wikipedia:
   title: "I Am a Camera"
   url: "https://en.wikipedia.org/wiki/I_Am_a_Camera"
@@ -249,12 +339,10 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
-  - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -271,10 +359,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "variety-weekly"
+    fields:
+      - "box_office"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -398,7 +489,20 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 18 |
+| First report | 1951-12-29 |
+| Last report | 1952-07-12 |
+| Total gross | $370,100 |
+| Paid attendance | unknown |
+| Reported performances | unknown |
+| Average ticket | unknown |
+| Average capacity | unknown |
+| Best week | 1952-05-31 · $51,700 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
@@ -426,16 +530,16 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-understudies`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [I Am a Camera](https://en.wikipedia.org/wiki/I_Am_a_Camera) (CC BY-SA).
+- `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

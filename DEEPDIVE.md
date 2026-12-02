@@ -39,7 +39,9 @@ data/cache/ (gitignored) ◀──  Wikipedia, Playbill, Tony, drama caches ─�
    acceptance threshold is left unmatched rather than attached to the wrong show.
 4. `grosses.load_playbill()` groups the cached weekly reports by normalised
    title; `grosses.load_corgis()` does the same for the pinned 1990–2016
-   fallback. `grosses.merge()` unions them, preferring Playbill per week.
+   fallback. `variety_grosses.dataset_from_cache()` adds Variety's printed
+   1948–1961 listing, associated by title, week number and house.
+   `grosses.merge()` unions them, preferring Playbill per week.
    `grosses.match()` then selects the weeks inside the production's run window,
    which separates an original from a revival of the same title.
 5. `discover.candidates()` scans the same weekly reports for titles whose runs
@@ -190,6 +192,33 @@ Playbill and Drama Nerds: cast is added only to productions with no cast at
 all, and production-team lines only when the person/role pair is missing. Its
 old-show coverage is thin — 88 of 624 gap pages had data — so it is a supplement,
 never a primary source, and it never overwrites a Playbill credit.
+
+### 2026-12-02 — Variety's printed grosses are trusted by week count, not by layout
+
+Box office was the largest chart-relevant gap: Playbill's weekly table starts in
+1985 and CORGIS in 1990, leaving 5,935 productions with no series. Variety did
+print a weekly per-show listing from the late 1940s to 1961 — an earlier note
+here claimed it did not, based on two sampled issues where only prose totals
+appeared. The listing is prose, not a table (`"South Pacific," Majestic (56th
+wk) (M-$6; 1,659; $50,186)`), and the same heading introduces road-city lists
+that share titles and sometimes theatre names with Broadway.
+
+Block detection by heading fails because the key legend only appears from about
+1948 and varies by year, so the parser reads every row in the issue and decides
+identity afterwards: the printed week number must imply an opening within 21
+days of the production's own opening date *and* the printed house must match
+after folding abbreviations. Requiring both is what rejects the Chicago
+*Kiss Me, Kate* at the Schubert and the Los Angeles *Angel Street* at the
+Belasco. The rule also self-validates: across 80 multi-week productions, 79 keep
+the same implied opening, and successive rows land within three weeks.
+
+The alignment is what makes the numbers trustworthy. When a block is correctly
+sliced, all 25 New York entries of the 1950-05-10 issue parse; when it is not,
+grosses attach to the wrong week, which is why the earlier loose attempt was
+discarded rather than tuned. Merged datasets also needed a source label fix: the
+merged source was being printed on every production, including ones Variety
+never reported, so the label is now computed per production from the sources
+that actually matched it.
 
 ### 2026-12-02 — Variety cast is strict-only, keyed by rendered id
 

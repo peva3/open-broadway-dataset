@@ -150,19 +150,59 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
+  source: "variety-weekly"
+  first_week: "1951-01-13"
+  last_week: "1951-04-21"
+  weeks: 8
+  total_gross: 171834
   total_attendance: null
   total_performances: null
   average_ticket: null
   average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
-  coverage_end: null
-  weekly: []
+  best_week: "1951-02-03"
+  best_week_gross: 50800
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1951-01-13"
+      gross: 12000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-01-27"
+      gross: 15700
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-02-03"
+      gross: 50800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-02-17"
+      gross: 29534
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-03-03"
+      gross: 14400
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-03-24"
+      gross: 10100
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-03-31"
+      gross: 9300
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-04-21"
+      gross: 30000
+      attendance: null
+      capacity_pct: null
+      performances: null
 wikipedia:
   title: null
   url: null
@@ -182,12 +222,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -200,6 +238,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "variety-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Second Threshold
@@ -312,7 +353,20 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 8 |
+| First report | 1951-01-13 |
+| Last report | 1951-04-21 |
+| Total gross | $171,834 |
+| Paid attendance | unknown |
+| Reported performances | unknown |
+| Average ticket | unknown |
+| Average capacity | unknown |
+| Best week | 1951-02-03 · $50,800 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
@@ -330,14 +384,14 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-box-office`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

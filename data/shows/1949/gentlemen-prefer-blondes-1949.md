@@ -967,19 +967,259 @@ people:
       character: "Singing Ensemble"
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
+  source: "variety-weekly"
+  first_week: "1949-12-17"
+  last_week: "1951-09-15"
+  weeks: 48
+  total_gross: 1779556
   total_attendance: null
   total_performances: null
   average_ticket: null
   average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
-  coverage_end: null
-  weekly: []
+  best_week: "1950-12-02"
+  best_week_gross: 48244
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1949-12-17"
+      gross: 21000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-01-14"
+      gross: 46600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-01-21"
+      gross: 47000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-01-28"
+      gross: 21800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-02-11"
+      gross: 47000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-02-18"
+      gross: 47000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-02-25"
+      gross: 47900
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-03-11"
+      gross: 33000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-03-18"
+      gross: 48200
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-03-25"
+      gross: 5000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-05-06"
+      gross: 48200
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-05-13"
+      gross: 48200
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-05-27"
+      gross: 48200
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-06-03"
+      gross: 47500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-06-17"
+      gross: 48200
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-07-22"
+      gross: 45900
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-08-12"
+      gross: 45200
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-08-19"
+      gross: 46100
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-09-09"
+      gross: 47400
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-09-23"
+      gross: 23500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-10-07"
+      gross: 3000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-10-21"
+      gross: 48200
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-11-04"
+      gross: 48200
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-11-11"
+      gross: 26200
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-12-02"
+      gross: 48244
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-12-09"
+      gross: 44000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-12-23"
+      gross: 40600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-12-30"
+      gross: 33700
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-01-13"
+      gross: 46000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-02-03"
+      gross: 46400
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-03-17"
+      gross: 46912
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-03-24"
+      gross: 37700
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-03-31"
+      gross: 43300
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-04-07"
+      gross: 48000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-04-14"
+      gross: 43500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-04-21"
+      gross: 39700
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-04-28"
+      gross: 42000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-05-05"
+      gross: 38300
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-05-12"
+      gross: 17100
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-05-19"
+      gross: 31800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-05-26"
+      gross: 34500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-06-02"
+      gross: 3900
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-07-07"
+      gross: 13700
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-07-14"
+      gross: 23400
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-07-21"
+      gross: 19700
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-07-28"
+      gross: 20600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-09-08"
+      gross: 33600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1951-09-15"
+      gross: 44400
+      attendance: null
+      capacity_pct: null
+      performances: null
 wikipedia:
   title: "Gentlemen Prefer Blondes (musical)"
   url: "https://en.wikipedia.org/wiki/Gentlemen_Prefer_Blondes_%28musical%29"
@@ -998,12 +1238,10 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -1020,6 +1258,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "variety-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Gentlemen Prefer Blondes
@@ -1276,7 +1517,20 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 48 |
+| First report | 1949-12-17 |
+| Last report | 1951-09-15 |
+| Total gross | $1,779,556 |
+| Paid attendance | unknown |
+| Reported performances | unknown |
+| Average ticket | unknown |
+| Average capacity | unknown |
+| Best week | 1950-12-02 · $48,244 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
@@ -1302,14 +1556,12 @@ The Americans miss the United States ("Homesick Blues") and go home. Lorelei del
 
 - No preview start recorded; the preview count is also unknown.
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Gentlemen Prefer Blondes (musical)](https://en.wikipedia.org/wiki/Gentlemen_Prefer_Blondes_%28musical%29) (CC BY-SA).
+- `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

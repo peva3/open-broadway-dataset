@@ -429,19 +429,149 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
-  coverage_end: null
-  weekly: []
+  source: "playbill-weekly+corgis-broadway-weekly+variety-weekly"
+  first_week: "2014-08-31"
+  last_week: "2015-02-22"
+  weeks: 26
+  total_gross: 13227324
+  total_attendance: 160368
+  total_performances: 169
+  average_ticket: 82.48
+  average_capacity_pct: 71.9
+  best_week: "2014-10-19"
+  best_week_gross: 680921
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2014-08-31"
+      gross: 519102
+      attendance: 7929
+      capacity_pct: 92.37
+      performances: 0
+    - week: "2014-09-07"
+      gross: 490887
+      attendance: 6871
+      capacity_pct: 80.04
+      performances: 0
+    - week: "2014-09-14"
+      gross: 542918
+      attendance: 7481
+      capacity_pct: 87.15
+      performances: 0
+    - week: "2014-09-21"
+      gross: 532217
+      attendance: 6831
+      capacity_pct: 79.58
+      performances: 0
+    - week: "2014-09-28"
+      gross: 381328
+      attendance: 7384
+      capacity_pct: 86.02
+      performances: 1
+    - week: "2014-10-05"
+      gross: 571079
+      attendance: 7048
+      capacity_pct: 82.11
+      performances: 8
+    - week: "2014-10-12"
+      gross: 671178
+      attendance: 7529
+      capacity_pct: 87.71
+      performances: 8
+    - week: "2014-10-19"
+      gross: 680921
+      attendance: 7506
+      capacity_pct: 87.44
+      performances: 8
+    - week: "2014-10-26"
+      gross: 653711
+      attendance: 7107
+      capacity_pct: 82.79
+      performances: 8
+    - week: "2014-11-02"
+      gross: 512339
+      attendance: 5656
+      capacity_pct: 65.89
+      performances: 8
+    - week: "2014-11-09"
+      gross: 562949
+      attendance: 6082
+      capacity_pct: 70.85
+      performances: 8
+    - week: "2014-11-16"
+      gross: 544105
+      attendance: 5708
+      capacity_pct: 66.5
+      performances: 8
+    - week: "2014-11-23"
+      gross: 467067
+      attendance: 5057
+      capacity_pct: 58.91
+      performances: 8
+    - week: "2014-11-30"
+      gross: 548572
+      attendance: 5479
+      capacity_pct: 63.83
+      performances: 8
+    - week: "2014-12-07"
+      gross: 519282
+      attendance: 5451
+      capacity_pct: 63.5
+      performances: 8
+    - week: "2014-12-14"
+      gross: 498935
+      attendance: 5317
+      capacity_pct: 61.94
+      performances: 8
+    - week: "2014-12-21"
+      gross: 486341
+      attendance: 5386
+      capacity_pct: 62.74
+      performances: 8
+    - week: "2014-12-28"
+      gross: 650249
+      attendance: 6873
+      capacity_pct: 80.07
+      performances: 8
+    - week: "2015-01-04"
+      gross: 610186
+      attendance: 6681
+      capacity_pct: 77.83
+      performances: 8
+    - week: "2015-01-11"
+      gross: 392715
+      attendance: 5262
+      capacity_pct: 61.3
+      performances: 8
+    - week: "2015-01-18"
+      gross: 445041
+      attendance: 5883
+      capacity_pct: 68.53
+      performances: 8
+    - week: "2015-01-25"
+      gross: 441995
+      attendance: 5613
+      capacity_pct: 65.39
+      performances: 8
+    - week: "2015-02-01"
+      gross: 354139
+      attendance: 4986
+      capacity_pct: 58.08
+      performances: 8
+    - week: "2015-02-08"
+      gross: 334244
+      attendance: 4507
+      capacity_pct: 52.5
+      performances: 8
+    - week: "2015-02-15"
+      gross: 412057
+      attendance: 5167
+      capacity_pct: 60.19
+      performances: 8
+    - week: "2015-02-22"
+      gross: 403767
+      attendance: 5574
+      capacity_pct: 64.93
+      performances: 8
 wikipedia:
   title: "You Can't Take It with You (play)"
   url: "https://en.wikipedia.org/wiki/You_Can%27t_Take_It_with_You_%28play%29"
@@ -462,14 +592,12 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
-  - "no-box-office"
 gaps:
   - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -486,6 +614,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly+variety-weekly"
+    fields:
+      - "box_office"
 ---
 
 # You Can't Take It With You
@@ -632,7 +763,20 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 26 |
+| First report | 2014-08-31 |
+| Last report | 2015-02-22 |
+| Total gross | $13,227,324 |
+| Paid attendance | 160,368 |
+| Reported performances | 169 |
+| Average ticket | $82.48 |
+| Average capacity | 71.9% |
+| Best week | 2014-10-19 · $680,921 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
@@ -663,14 +807,14 @@ To break the tension, Penny suggests they play a free association game and instr
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-understudies`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [You Can't Take It with You (play)](https://en.wikipedia.org/wiki/You_Can%27t_Take_It_with_You_%28play%29) (CC BY-SA).
+- `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

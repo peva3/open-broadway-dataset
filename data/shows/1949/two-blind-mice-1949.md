@@ -206,19 +206,84 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
+  source: "variety-weekly"
+  first_week: "1949-03-12"
+  last_week: "1949-07-16"
+  weeks: 13
+  total_gross: 231900
   total_attendance: null
   total_performances: null
   average_ticket: null
   average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
-  coverage_end: null
-  weekly: []
+  best_week: "1949-06-11"
+  best_week_gross: 37800
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1949-03-12"
+      gross: 16700
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-03-19"
+      gross: 16300
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-03-26"
+      gross: 19100
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-04-02"
+      gross: 7000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-04-09"
+      gross: 16100
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-04-23"
+      gross: 9000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-04-30"
+      gross: 26600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-05-07"
+      gross: 10000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-05-28"
+      gross: 37600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-06-04"
+      gross: 9000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-06-11"
+      gross: 37800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-06-18"
+      gross: 19700
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-07-16"
+      gross: 7000
+      attendance: null
+      capacity_pct: null
+      performances: null
 wikipedia:
   title: "Two Blind Mice"
   url: "https://en.wikipedia.org/wiki/Two_Blind_Mice"
@@ -239,13 +304,11 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
-  - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -262,6 +325,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "variety-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Two Blind Mice
@@ -372,7 +438,20 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 13 |
+| First report | 1949-03-12 |
+| Last report | 1949-07-16 |
+| Total gross | $231,900 |
+| Paid attendance | unknown |
+| Reported performances | unknown |
+| Average ticket | unknown |
+| Average capacity | unknown |
+| Best week | 1949-06-11 · $37,800 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
@@ -393,14 +472,14 @@ Thurston discovers the office and sets out to aid the workers. Through an elabor
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-understudies`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Two Blind Mice](https://en.wikipedia.org/wiki/Two_Blind_Mice) (CC BY-SA).
+- `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

@@ -577,7 +577,7 @@ box_office:
   weeks: 2
   total_gross: 1410226
   total_attendance: 14346
-  total_performances: 0
+  total_performances: null
   average_ticket: 98.3
   average_capacity_pct: 95.7
   best_week: "2026-11-15"
@@ -819,7 +819,7 @@ No guest appearances recorded.
 | Last report | 2026-11-22 |
 | Total gross | $1,410,226 |
 | Paid attendance | 14,346 |
-| Reported performances | 0 |
+| Reported performances | unknown |
 | Average ticket | $98.30 |
 | Average capacity | 95.7% |
 | Best week | 2026-11-15 · $710,252 |

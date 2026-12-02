@@ -142,19 +142,129 @@ people:
       character: "Waiter"
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
+  source: "variety-weekly"
+  first_week: "1949-12-10"
+  last_week: "1950-06-10"
+  weeks: 22
+  total_gross: 298300
   total_attendance: null
   total_performances: null
   average_ticket: null
   average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
-  coverage_end: null
-  weekly: []
+  best_week: "1949-12-31"
+  best_week_gross: 24500
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1949-12-10"
+      gross: 15900
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-12-17"
+      gross: 13900
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-12-24"
+      gross: 12500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1949-12-31"
+      gross: 24500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-01-07"
+      gross: 23500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-01-14"
+      gross: 18500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-01-21"
+      gross: 16500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-01-28"
+      gross: 16400
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-02-04"
+      gross: 7000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-02-25"
+      gross: 13700
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-03-04"
+      gross: 21600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-03-18"
+      gross: 6000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-03-25"
+      gross: 11300
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-04-15"
+      gross: 14600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-04-22"
+      gross: 21600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-04-29"
+      gross: 10400
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-05-06"
+      gross: 9000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-05-13"
+      gross: 8000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-05-20"
+      gross: 8000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-05-27"
+      gross: 8400
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-06-03"
+      gross: 8500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-06-10"
+      gross: 8500
+      attendance: null
+      capacity_pct: null
+      performances: null
 wikipedia:
   title: null
   url: null
@@ -175,13 +285,11 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
-  - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -194,6 +302,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "variety-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Clutterbuck
@@ -305,7 +416,20 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 22 |
+| First report | 1949-12-10 |
+| Last report | 1950-06-10 |
+| Total gross | $298,300 |
+| Paid attendance | unknown |
+| Reported performances | unknown |
+| Average ticket | unknown |
+| Average capacity | unknown |
+| Best week | 1949-12-31 · $24,500 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
@@ -324,14 +448,14 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

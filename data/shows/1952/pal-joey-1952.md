@@ -735,19 +735,249 @@ people:
       character: "Vera Simpson"
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
+  source: "variety-weekly"
+  first_week: "1952-01-05"
+  last_week: "1953-01-31"
+  weeks: 46
+  total_gross: 1801794
   total_attendance: null
   total_performances: null
   average_ticket: null
   average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
-  coverage_end: null
-  weekly: []
+  best_week: "1953-01-10"
+  best_week_gross: 235000
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1952-01-05"
+      gross: 3900
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-01-12"
+      gross: 3900
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-01-19"
+      gross: 39000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-01-26"
+      gross: 39400
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-02-02"
+      gross: 22300
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-02-09"
+      gross: 19300
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-02-23"
+      gross: 39700
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-03-01"
+      gross: 37000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-03-08"
+      gross: 39800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-03-29"
+      gross: 39997
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-04-05"
+      gross: 40000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-04-12"
+      gross: 40000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-04-19"
+      gross: 40000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-04-26"
+      gross: 27000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-05-03"
+      gross: 40000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-05-10"
+      gross: 40000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-05-17"
+      gross: 40100
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-05-24"
+      gross: 27500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-05-31"
+      gross: 40600
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-06-07"
+      gross: 40000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-06-14"
+      gross: 18300
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-06-21"
+      gross: 40000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-06-28"
+      gross: 40000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-07-05"
+      gross: 40000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-07-12"
+      gross: 41500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-07-19"
+      gross: 38000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-07-26"
+      gross: 32185
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-08-09"
+      gross: 33300
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-08-23"
+      gross: 38700
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-08-30"
+      gross: 39400
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-09-13"
+      gross: 19195
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-09-20"
+      gross: 39000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-09-27"
+      gross: 39700
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-10-04"
+      gross: 51717
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-10-11"
+      gross: 37500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-10-18"
+      gross: 40000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-11-08"
+      gross: 36000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-11-22"
+      gross: 39000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-11-29"
+      gross: 37700
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-12-06"
+      gross: 80000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-12-20"
+      gross: 23800
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-12-27"
+      gross: 25200
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1953-01-10"
+      gross: 235000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1953-01-17"
+      gross: 9200
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1953-01-24"
+      gross: 35900
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1953-01-31"
+      gross: 32000
+      attendance: null
+      capacity_pct: null
+      performances: null
 wikipedia:
   title: "Pal Joey (musical)"
   url: "https://en.wikipedia.org/wiki/Pal_Joey_%28musical%29"
@@ -856,12 +1086,10 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -877,10 +1105,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "variety-weekly"
+    fields:
+      - "box_office"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1115,7 +1346,20 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 46 |
+| First report | 1952-01-05 |
+| Last report | 1953-01-31 |
+| Total gross | $1,801,794 |
+| Paid attendance | unknown |
+| Reported performances | unknown |
+| Average ticket | unknown |
+| Average capacity | unknown |
+| Best week | 1953-01-10 · $235,000 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
@@ -1150,16 +1394,14 @@ The chorus girls and singers from the old club have relocated to "Chez Joey", wh
 
 - No preview start recorded; the preview count is also unknown.
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Pal Joey (musical)](https://en.wikipedia.org/wiki/Pal_Joey_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/pal-joey-broadhurst-theatre-vault-0000002084): production synopsis.
+- `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

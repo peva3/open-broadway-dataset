@@ -11,8 +11,10 @@ chart-first, not a generic web app.
 box-office reports since 2021, and 25 later runs folded back into seed records
 that the 2020 cut-off had marked never-opened. 3,561 have a matched Wikipedia
 article (2,314 with a plot section), a further 652 carry a Playbill
-synopsis, 1,425 have weekly box office, 2,191 have structured award records (Tony and other New York award bodies), and 7,068 carry cast credits (2,421 with
-understudies or swings).
+synopsis, 1,672 have a weekly box-office series (1948–1961 supplied by
+Variety's printed reports), 2,191 have structured award records (Tony and other
+New York award bodies), and 7,068 carry cast credits (2,421 with understudies or
+swings).
 The front end comes after the dataset is populated.
 
 ## Quick start
