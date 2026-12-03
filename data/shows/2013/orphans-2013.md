@@ -185,19 +185,19 @@ people:
       name: "Peter Fitzgerald"
       person_id: "89144"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "China Lee"
       person_id: "17620"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Kacie Hultgren"
       person_id: "61681"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Stephen T Sorenson"
       person_id: "101412"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Kate Foretek"
       person_id: "pbp-kateforetek"
   producers:
@@ -544,12 +544,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Stephen T Sorenson |
-| Assistant Scenic Design | Kacie Hultgren |
+| Assistant Lighting Design by | Stephen T Sorenson |
+| Assistant Scenic Design by | Kacie Hultgren |
 | Assistant Scenic Designer | Kacie Hultgren |
-| Assistant Sound Design | Kate Foretek |
+| Assistant Sound Design by | Kate Foretek |
 | Assistant Sound Designer | Kate Foretek |
-| Associate Costume Design | China Lee |
+| Associate Costume Design by | China Lee |
 | Associate Costume Designer | China Lee |
 | Associate Lighting Designer | Michael Gottlieb, Stephen T Sorenson |
 | Costume Design | Jess Goldstein |

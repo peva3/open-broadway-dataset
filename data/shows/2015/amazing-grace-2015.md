@@ -445,6 +445,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Mr. Whitley, Prince Frederick"
+      performer: "Jonathan Brody"
+      person_id: "59103"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -524,6 +530,22 @@ people:
       role: "Book Writer"
       name: "Arthur Giron"
       person_id: "7017"
+    - department: "writing"
+      role: "Additional material by"
+      name: "Karen Burgman"
+      person_id: "pbp-karenburgman"
+    - department: "writing"
+      role: "Additional material by"
+      name: "Dr. Joseph Ohrt"
+      person_id: "ibdbp-drjosephohrt"
+    - department: "writing"
+      role: "Additional material by"
+      name: "Alana K. Smith"
+      person_id: "pbp-alanaksmith"
+    - department: "writing"
+      role: "Additional material by"
+      name: "Dr. Sarah Gulish"
+      person_id: "ibdbp-drsarahgulish"
     - department: "direction"
       role: "choreographer"
       name: "Christopher Gattelli"
@@ -568,6 +590,14 @@ people:
       role: "Casting Director"
       name: "Pat McCorkle"
       person_id: "86830"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Shanna VanDerwerker"
+      person_id: "99482"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Oneika Phillips"
+      person_id: "86078"
     - department: "design"
       role: "scenic design"
       name: "Edward Pierce"
@@ -701,51 +731,51 @@ people:
       name: "Robert Charles Vallance"
       person_id: "95034"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Nick Francone"
       person_id: "84663"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Nicky Tobolski"
       person_id: "84741"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Michael P Jones"
       person_id: "79038"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Josh Millican"
       person_id: "pbp-joshmillican"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Stephen Davan"
       person_id: "101239"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Jen Price"
       person_id: "54396"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Kenann Quander"
       person_id: "pbp-kenannquander"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Joshua Quinn"
       person_id: "pbp-joshuaquinn"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Michael A. Megliola"
       person_id: "pbp-michaelamegliola"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Daniel Lundberg"
       person_id: "pbp-daniellundberg"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Jason Strangfeld"
       person_id: "53194"
     - department: "design"
-      role: "Assistant Hair Design"
+      role: "Assistant Hair Design by"
       name: "Matthew Armentrout"
       person_id: "ibdbp-matthewarmentrout"
     - department: "design"
@@ -853,9 +883,21 @@ people:
     - role: "Marketing & Social Media"
       name: "The Pekoe Group"
       person_id: "103860"
+    - role: "Moving Light Programmer"
+      name: "Marc Polimeni"
+      person_id: "72042"
     - role: "Assistant Stage Manager"
       name: "Donald William Myers"
       person_id: "ibdbp-donaldwilliammyers"
+    - role: "Musical Coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
+    - role: "Associate Musical Coordinator"
+      name: "Michael Aarons"
+      person_id: "78404"
+    - role: "Music Preparation"
+      name: "Chris Deschene"
+      person_id: "ibdbp-chrisdeschene"
     - role: "Casting"
       name: "McCorkle Casting Ltd"
       person_id: "77908"
@@ -865,6 +907,9 @@ people:
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "Assistant Dance Captain"
+      name: "Bret Shuford"
+      person_id: "12772"
   orchestra:
     - instrument: "keyboard programmer"
       performer: "Randy Cohen"
@@ -934,6 +979,14 @@ people:
       performer: "Grant Braddock"
       person_id: "pbp-grantbraddock"
       chair: null
+    - instrument: "Keyboard Programmers"
+      performer: "Randy Cohen"
+      person_id: "91355"
+      chair: null
+    - instrument: "Keyboard Programmers"
+      performer: "Taylor Williams"
+      person_id: "103146"
+      chair: null
     - instrument: "Keyboards"
       performer: "Julie McBride"
       person_id: "61218"
@@ -949,14 +1002,6 @@ people:
     - instrument: "Bass"
       performer: "Bill Sloat"
       person_id: "11278"
-      chair: null
-    - instrument: "Keyboard Programmers"
-      performer: "Randy Cohen"
-      person_id: "91355"
-      chair: null
-    - instrument: "Keyboard Programmers"
-      performer: "Taylor Williams"
-      person_id: "103146"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1203,6 +1248,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Mr. Quigley | Mike Evariste | Understudy/Swing |
 | Mr. Quigley | Sean Ewing | Understudy/Swing |
 | Mr. Tyler | Uyoata Udi | Understudy/Swing |
+| Mr. Whitley, Prince Frederick | Jonathan Brody | Understudy/Swing |
 | Mrs. Catlett | Leslie Becker | Understudy/Swing |
 | Nanna | Rheaume Crenshaw | Understudy/Swing |
 | Pakuteh (Thomas) | Charles E Wallace | Understudy/Swing |
@@ -1246,8 +1292,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Oneika Phillips |
 | Assistant Choreographer | Oneika Phillips |
 | Assistant Fight Director | Brad Willcuts |
+| Associate Choreographed by | Shanna VanDerwerker |
 | Associate Choreographer | Shanna VanDerwerker |
 | Associate Director | Kim Weild |
 | Casting Director | Pat McCorkle |
@@ -1262,23 +1310,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Joshua Quinn, Kenann Quander |
+| Assistant Costume Design by | Joshua Quinn, Kenann Quander |
 | Assistant Costume Designer | Joshua Quinn, Kenann Quander |
-| Assistant Hair Design | Matthew Armentrout |
+| Assistant Hair Design by | Matthew Armentrout |
 | Assistant Hair Designer | Matthew B. Armentrout |
-| Assistant Lighting Design | Michael A. Megliola |
+| Assistant Lighting Design by | Michael A. Megliola |
 | Assistant Lighting Designer | Michael A. Megliola |
-| Assistant Scenic Design | Jen Price, Stephen Davan |
+| Assistant Scenic Design by | Jen Price, Stephen Davan |
 | Assistant Scenic Designer | Jennifer Price Fick, Stephen Davan |
-| Assistant Sound Design | Daniel Lundberg, Jason Strangfeld |
+| Assistant Sound Design by | Daniel Lundberg, Jason Strangfeld |
 | Assistant Sound Designer | Daniel Lundberg, Jason Strangfeld |
-| Associate Costume Design | Nicky Tobolski |
+| Associate Costume Design by | Nicky Tobolski |
 | Associate Costume Designer | Nicole Tobolski |
-| Associate Lighting Design | Michael P Jones |
+| Associate Lighting Design by | Michael P Jones |
 | Associate Lighting Designer | Michael Jones |
-| Associate Scenic Design | Nick Francone |
+| Associate Scenic Design by | Nick Francone |
 | Associate Scenic Designer | Nick Francone |
-| Associate Sound Design | Josh Millican |
+| Associate Sound Design by | Josh Millican |
 | Associate Sound Designer | Josh Millican |
 | Costume Design | Toni Leslie James |
 | Costume Designer | Toni Leslie James |
@@ -1312,8 +1360,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
-| Assistant Dance Captain | Bret Hanna-Shuford |
+| Assistant Dance Captain | Bret Hanna-Shuford, Bret Shuford |
 | Assistant Stage Manager | Don Myers, Donald William Myers, Michael Rico Cohen |
+| Associate Musical Coordinator | Michael Aarons |
 | Casting | McCorkle Casting Ltd |
 | Company Manager | Chris Aniello, Robert E. Schneider |
 | Dance Captain | Oneika Phillips |
@@ -1322,7 +1371,9 @@ No guest appearances recorded.
 | General Manager | Marshall B Purdy |
 | General Press Representative | Aperture Public Relations |
 | Marketing & Social Media | The Pekoe Group |
-| Music Preparation | Christopher Deschene, Colleen Dietz, Ed Cionek, Leland Bond, Peter Foley, Roy Williams, Steven M Alper, Tony Finno |
+| Moving Light Programmer | Marc Polimeni |
+| Music Preparation | Chris Deschene, Christopher Deschene, Colleen Dietz, Ed Cionek, Leland Bond, Peter Foley, Roy Williams, Steven M Alper, Tony Finno |
+| Musical Coordinator | Michael Keller |
 | Press Representative | Aaron Meier, Amy Kass, Boneau  Bryan Brown, Chris Boneau |
 | Production Stage Manager | Paul J Smith |
 | Stage Manager | Beverly Jenkins |

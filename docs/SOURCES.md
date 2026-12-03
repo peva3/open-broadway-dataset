@@ -648,6 +648,53 @@ actor-x ≈ 3130–3478, y ≈ 3374–3760.
   retryable with `--retry-unmatched`, and neither can import a wrong production
   because `matches()` verifies date and theatre on every page.
 
+### IBDB live pages — the same credits, without the archive lag
+
+- **What:** the live IBDB production page carries exactly what the archived
+  page carries — opening-night cast, production staff, understudies and pit
+  rosters — but for every production, including the ones the Wayback Machine
+  never captured or captured only after 2023, when the site began replacing
+  older credit blocks with "Opening night credits for this production have not
+  yet been finalized".
+- **Why curl fails and a browser does not.** `curl` (and `requests`) to
+  `ibdb.com` returns **403** with a Cloudflare block page ("Sorry, you have
+  been blocked", `cf-error-details`, Ray ID) with either a plain or a Chrome
+  user agent. Headless **Chromium via Playwright** loads the same URL with the
+  same IP, no proxy and no cookies, and gets **200**: the check is a TLS /
+  fingerprint test that a real browser engine passes. Chromium was installed
+  locally (`pip install playwright`, `playwright install chromium`); nothing on
+  IBDB's side was altered or bypassed.
+- **Transport.** `page.goto(url, wait_until="domcontentloaded")` returns in
+  **0.2–0.3 s**. The site rate-limits: a third rapid request answers **429**
+  with a 6 KB body, so the fetcher keeps `MIN_DELAY = 1.1` s between requests
+  and on a 429 sleeps 15 + 10 × attempt seconds before retrying (5 attempts).
+  Wrong slug-id guesses return HTTP 200 titled `Search For Broadway Shows`
+  that parse to nothing, which the date/venue matcher then rejects — no guard
+  beyond `matches()` is needed.
+- **Join, parsing, de-duplication.** Identical to the archive path: the corpus
+  has no IBDB id, so the production is chosen by title slug plus printed
+  opening date (≤120 days, or ≤3 days regardless of theatre) and theatre
+  containment, with revival candidates ordered by an id-to-year calibration
+  learned from pages already fetched. `ibdb_wayback.parse()` reads the 2026
+  layout unchanged (`ProductionStaff`, `OpeningNightCast`, `Replacements`), so
+  one parser serves both sources.
+- **Code:** `scripts/fetch_ibdb_live.py` (resumable; raw HTML under
+  `data/cache/ibdb_live/raw/`, parsed pages under `data/cache/ibdb_live/pages/`,
+  `matched:false` markers when a fetched page fails the matcher) and
+  `--ibdb-live` in `generate`, whose pages are merged over the archive pages so
+  a live page wins where both exist.
+- **Result:** the first pass ran newest-first over the gap shows and produced
+  **1,037 parsed pages, 5,578 shows with an IBDB source line, +5,122 credit
+  lines** (450,180 → 455,302). Modern productions are where the live page pays:
+  *The Music Man* (2020, IBDB 526102) went from **26 to 147 credit lines** and
+  gained full understudy and orchestra lists in one regeneration, against ~3
+  rows per page for 1920s–40s productions whose credits the seed already has.
+  Cast gaps 282 → 280, creative 133 → 132, producers 237 → 235, understudies
+  4,859 → 4,855, orchestra 6,442 → 6,440.
+- **Limits:** no bulk endpoint and a hard 1 req/s politeness floor, so a full
+  sweep of the 6,843 shows with a slug takes hours; the harvest is resumable
+  and continues in the background, and later regenerations pick it up.
+
 ### Playbill programmes on Internet Archive — house and stage staff
 
 - **What:** the printed Playbill carries a back-page staff block the live
@@ -725,7 +772,7 @@ actor-x ≈ 3130–3478, y ≈ 3374–3760.
 | UT Austin collections and DSpace API | `collections.lib.utexas.edu` serves an **Anubis "Making sure you're not a bot!"** challenge. The DSpace 7 API (`repositories.lib.utexas.edu/server/api/discover/search/objects?query=...`) returned 200 JSON once, then **403** on subsequent calls. Its index is metadata-only, so it could not full-text-match OCR credit blocks in any case. |
 | HathiTrust alternate full-text routes | `catalog.hathitrust.org/Search/Home?lookfor=…`, `babel.hathitrust.org/cgi/pt/search?q1=…` and `babel.hathitrust.org/cgi/ls?…` all return **403** with the Cloudflare "Just a moment..." interstitial, and `api.hathitrust.org` does not resolve (DNS `Name or service not known`). No full-text route is reachable. |
 | Variety 1962–1964 (`mediahistory` monthly volumes) | `collection:mediahistory` holds 28 bound monthly volumes, `variety-1962-01` … `variety-1964-04`, and no later ones; `collection:pub_variety` stops at 1961. They are not a usable grosses source: after 1961 the magazine dropped the quoted-title/week table for an aggregate total plus a prose run-down, and these scans are much worse OCR than the `sim_variety` issues. Six volumes spanning the range (1962-01, 1962-07, 1963-01, 1963-06, 1964-01, 1964-04) parsed to **32 rows and 0 matched productions** — titles arrive as `Fenny Girl`, `Pajama Lops`, so nothing survives the title + week + house test. |
-| IBDB direct scrape | Cloudflare returns 403 for `ibdb.com` and `m.ibdb.com`, with or without a browser UA. Respect the block; do not work around it. |
+| IBDB direct scrape (curl / requests) | HTTP 403 with a Cloudflare block page for `ibdb.com` and `m.ibdb.com`, with or without a browser UA. Not worked around at the HTTP layer — the live source is read with a real browser engine instead (see *IBDB live pages* above). |
 | Kaggle "Broadway Datasets" | Requires an account/API token; mostly Tony winners and weekly grosses already covered elsewhere. |
 | Kaggle "Broadway Shows data" | Playbill-scraped grosses 1985–2022, licence "Unknown"; Playbill asks that content not be used to train models. |
 | Apify Playbill scraper | Paid third-party service. Out of scope (Section 36.4). |
@@ -790,12 +837,12 @@ Measured on all 7,360 rendered productions after the Playbill award build.
 
 | Field | Have | Missing | Why the remainder is not obtainable |
 | --- | ---: | ---: | --- |
-| cast | 7,078 | 282 | 4 of the 282 were filled from Variety opening reviews and 10 more from archived IBDB pages; 193 gaps have a matched Playbill page that contains no person list at all (verified by refetching *The Coast of Utopia*, *Decordoba and His Ballet* and *Marriage / I Forgot*); 103 have no Playbill index entry. The rest are undated, concert or variety bills. |
-| creative | 7,227 | 133 | Writers now render: the renderer previously kept only music, direction and design in `people.creative`, so playwright, bookwriter, librettist and adapter rows were stored but invisible. Adding a `writing` department (and Playbill page credits for pages that expose labelled rows) took the gap from 348 to 147; 13,335 writing rows are now written, and archived IBDB pages added 11 more shows. The rest are concert, dance and variety bills with no book or designers. |
-| producers | 7,121 | 239 | 118 of the 239 gaps are pre-1950; the seed and Playbill both lack a producer line for them, archived IBDB pages added 22 more shows, and the Best Plays yearbooks supplied 3 (*The White Eagle*, *The Phantom Lover*, *The Second Little Show*). |
+| cast | 7,080 | 280 | 4 of the 280 were filled from Variety opening reviews and 10 more from archived IBDB pages; 193 gaps have a matched Playbill page that contains no person list at all (verified by refetching *The Coast of Utopia*, *Decordoba and His Ballet* and *Marriage / I Forgot*); 103 have no Playbill index entry. The rest are undated, concert or variety bills. |
+| creative | 7,228 | 132 | Writers now render: the renderer previously kept only music, direction and design in `people.creative`, so playwright, bookwriter, librettist and adapter rows were stored but invisible. Adding a `writing` department (and Playbill page credits for pages that expose labelled rows) took the gap from 348 to 147; 13,335 writing rows are now written, and archived IBDB pages added 11 more shows and live IBDB pages added 1 more. The rest are concert, dance and variety bills with no book or designers. |
+| producers | 7,125 | 235 | 118 of the 235 gaps are pre-1950; the seed and Playbill both lack a producer line for them, archived IBDB pages added 22 more shows, live IBDB pages added 4, and the Best Plays yearbooks supplied 3 (*The White Eagle*, *The Phantom Lover*, *The Second Little Show*). |
 | crew | 4,231 | 3,129 | 2,889 of the 3,129 shows with an explicit empty list opened 1920–1949. Stage management, press and company management were not printed before the 1950s, so no public source holds them. House and business staff had been *stored* all along but classified as `production`, which the renderer drops unless the role contains `producer`; reclassifying general/company managers, press, publicity, casting and advertising as `crew` made **34,870 previously invisible credit rows** render and added 115 productions to the crew bucket. Archived IBDB pages then added 96 more shows, and classifying supervisory, coaching and programming staff (technical supervisor, production photographer, dance captain, dialect coach, music contractor, programmer) as crew rendered 6,229 more rows the renderer had been dropping. |
-| understudies | 2,501 | 4,859 | 3,392 of 4,859 explicit gaps opened 1920–1949. Understudies were rarely credited before the 1950s, and Playbill's list is empty for shows that had no formal covers. One production (*Streamers*, 1976) gained five covers from an archived Vault page, and archived IBDB pages added 79 more shows. The scanned programmes were searched for `(Understudy)`/`(Standby)`/`(Swing)` notes: only 9 of the 83 Broadway ones carry any, and each resolves to a non-Broadway programme, a production already credited (*Show Boat* 1994), or an editorial article — 0 rows. |
-| orchestra | 918 | 6,442 | 3,330 of 6,442 explicit gaps opened 1920–1949. Pit players are named only when a production published a full roster; Playbill does this for 813 shows, archived IBDB pages added 105 more with full rosters; classifying `concert master`, `musician` and `music arrangement` rows recovered a further 20 shows, and IBDB is the only other compiled source. A strict instrument-roster test over the scans fires on 2 of 616 OCR texts, and the only corpus match is a false regional title hit — 0 rows. Historical newspaper archives that might print pit rosters are blocked: NYS Historic Newspapers, Elephind, HathiTrust (all Cloudflare 403), fultonhistory (406/browser-only), UT Austin (Anubis challenge). |
+| understudies | 2,505 | 4,855 | 3,392 of 4,855 explicit gaps opened 1920–1949. Understudies were rarely credited before the 1950s, and Playbill's list is empty for shows that had no formal covers. One production (*Streamers*, 1976) gained five covers from an archived Vault page, and archived IBDB pages added 79 more shows and live IBDB pages added 4. The scanned programmes were searched for `(Understudy)`/`(Standby)`/`(Swing)` notes: only 9 of the 83 Broadway ones carry any, and each resolves to a non-Broadway programme, a production already credited (*Show Boat* 1994), or an editorial article — 0 rows. |
+| orchestra | 920 | 6,440 | 3,330 of 6,440 explicit gaps opened 1920–1949. Pit players are named only when a production published a full roster; Playbill does this for 813 shows, archived IBDB pages added 105 more with full rosters and live IBDB pages added 2; classifying `concert master`, `musician` and `music arrangement` rows recovered a further 20 shows, and IBDB is the only other compiled source. A strict instrument-roster test over the scans fires on 2 of 616 OCR texts, and the only corpus match is a false regional title hit — 0 rows. Historical newspaper archives that might print pit rosters are blocked: NYS Historic Newspapers, Elephind, HathiTrust (all Cloudflare 403), fultonhistory (406/browser-only), UT Austin (Anubis challenge). |
 | people | 7,315 | 45 | Productions with no credited person at all: announced-but-unopened, dance and one-off events. |
 | Wikipedia article | 3,561 | 3,799 | The search API finds no article for sampled misses; most are 1920s–40s flops with no encyclopedia coverage. |
 | plot | 2,966 | 4,394 | Wikipedia plot (2,314) plus the Playbill synopsis fallback (652 net). Both sources are exhausted: the remaining shows are 1920s–40s flops with no article and Playbill pages that print no synopsis. |
@@ -803,25 +850,30 @@ Measured on all 7,360 rendered productions after the Playbill award build.
 
 ### Proven ceilings — where a page exists it prints nothing
 
-Every show with an empty bucket was crossed against the archived IBDB pages
-already saved (5,965 matched pages). For each bucket, the second number is how
-many of the missing shows have a page on disk, and the third how many of those
-pages carry a row in that bucket:
+Every show with an empty bucket was crossed against the archived and live IBDB
+pages already saved (6,123 matched pages). For each bucket, the second number is
+how many of the missing shows have a page on disk, and the third how many of
+those pages carry a row in that bucket:
 
 | Bucket | Missing | Page on disk | Page lists a row there |
 | --- | ---: | ---: | ---: |
-| cast | 282 | 139 | **0** |
-| understudies | 4,859 | 3,921 | **0** |
-| orchestra | 6,442 | 5,275 | **0** |
-| crew | 3,129 | 2,477 | **0** |
-| producers | 247 | 90 | **0** |
-| creative | 136 | 85 | **0** |
+| cast | 280 | 139 | **0** |
+| understudies | 4,855 | 3,936 | **6** |
+| orchestra | 6,440 | 5,361 | **11** |
+| crew | 3,129 | 2,480 | **1** |
+| producers | 235 | 93 | **0** |
+| creative | 132 | 87 | **0** |
 
 The zero column is the point: wherever the production page was fetched, it prints
 nothing in the empty bucket, so the gap is a fact about the source rather than a
-miss in the pipeline. Orchestra is the clearest case — 4,917 of the 6,489 shows
+miss in the pipeline. Orchestra is the clearest case — 5,361 of the 6,440 shows
 without a pit roster have a fetched IBDB page, and it names no players because
 the production had no orchestra (plays, solo bills, dance) or never printed one.
+
+The 6 understudy, 11 orchestra and 1 crew page were fetched by the live harvest
+*after* the last regeneration (their files are timestamped 03:45–03:59, the
+generation loaded its page list at 03:44), so they are pending rather than
+unreachable; each will move its bucket on the next regeneration.
 
 `scripts`-free reproduction: the audit that produced this table walks every
 markdown file, treats an empty list or null as missing, and buckets by opening

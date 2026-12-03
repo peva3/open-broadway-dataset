@@ -133,8 +133,8 @@ before the next starts. Status legend: ⬜ not started, 🔄 in progress, ✅ do
 
 | Milestone | Phase | Deliverable | Gate |
 | --- | --- | --- | --- |
-| M1 Schema and importer | 8 | ✅ Two full imports into the same DB returned identical counts: 7,360 productions, 100,603 people, 450,180 credits, 15,843 award lines, 55,430 weeks, 223 venues, 1,690 synopses | Re-import twice yields identical counts; venue, credit and award rows match the corpus |
-| M2 Entity resolution | 8 | ✅ 670 duplicate person ids merged into their canonical row; `person_aliases` keeps every retired id and `/api/people/<alias>` resolves it. Re-import is idempotent: people 100,603, credits 450,180 | Duplicate-name detector reports 0 remaining groups; alias lookups return the canonical person |
+| M1 Schema and importer | 8 | ✅ Two full imports into the same DB returned identical counts: 7,360 productions, 100,665 people, 455,302 credits, 15,843 award lines, 55,430 weeks, 223 venues, 1,690 synopses | Re-import twice yields identical counts; venue, credit and award rows match the corpus |
+| M2 Entity resolution | 8 | ✅ 669 duplicate person ids merged into their canonical row; `person_aliases` keeps every retired id and `/api/people/<alias>` resolves it. Re-import is idempotent: people 100,665, credits 455,302 | Duplicate-name detector reports 0 remaining groups; alias lookups return the canonical person |
 | M3 Read API and search | 8 | ✅ Folded `search_key` + `LIKE` search ranked by prefix match, Pydantic response models, generated `web/lib/api-types.ts`, and `export-web` JSON dump (7,360 productions, 91,066 people, 223 venues) | Contract tests pass; pagination, filters and 404 behaviour covered; `test_client_types` fails if the client is stale |
 | M4 Frontend shell | 9 | ✅ Next.js App Router, design tokens, layout, typed API client, error state | Type-check and production build pass |
 | M5 Show page | 9 | 🔄 Identity, credits, awards, stats and gaps render; charts and run timeline pending | Renders against the real API; keyboard and screen-reader smoke test |

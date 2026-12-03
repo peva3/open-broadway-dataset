@@ -333,23 +333,23 @@ people:
       name: "Janet Kalas"
       person_id: "52885"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Orit Carroll"
       person_id: "ibdbp-oritcarroll"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Tobin Ost"
       person_id: "105186"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Michael McDonald"
       person_id: "78961"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Yael Lubetzky"
       person_id: "112207"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Michael Creason"
       person_id: "78555"
   producers:
@@ -462,12 +462,18 @@ people:
     - role: "Production Manager"
       name: "Gene O'Donovan"
       person_id: "38003"
+    - role: "Assistant to Stuart Thompson"
+      name: "Caroline Prugh"
+      person_id: "14952"
     - role: "Casting"
       name: "Heidi Griffiths, C.S.A."
       person_id: "ibdbp-heidigriffithscsa"
     - role: "General Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "Marketing"
+      name: "Keith Hurd"
+      person_id: "62987"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
@@ -1193,14 +1199,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Michael McDonald |
+| Assistant Costume Design by | Michael McDonald |
 | Assistant Costume Designer | Michael McDonald |
 | Assistant Set Designer | Tobin Ost |
-| Assistant Sound Design | Michael Creason |
+| Assistant Sound Design by | Michael Creason |
 | Assistant Sound Designer | Michael Creason |
-| Associate Lighting Design | Yael Lubetzky |
+| Associate Lighting Design by | Yael Lubetzky |
 | Associate Lighting Designer | Yael Lubetzky |
-| Associate Scenic Design | Orit Carroll, Tobin Ost |
+| Associate Scenic Design by | Orit Carroll, Tobin Ost |
 | Associate Set Designer | Orit Jacoby Carroll |
 | Costume Design | Jess Goldstein |
 | Costume Designer | Jess Goldstein |
@@ -1235,11 +1241,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Assistant to Stuart Thompson | Caroline Prugh |
 | Casting | Heidi Griffiths, Heidi Griffiths, C.S.A., Jordan Thaler |
 | Company Manager | Shawn M Fertitta |
 | General Manager | James Triner, Stuart Thompson Productions |
 | General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
-| Marketing | TMG - The Marketing Group |
+| Marketing | Keith Hurd, TMG - The Marketing Group |
 | Press Associate | Amy Jacobs, Juliana Hannett |
 | Press Representative | Amy Jacobs, Chris Boneau, Juliana Hannett |
 | Production Manager | Gene O'Donovan |

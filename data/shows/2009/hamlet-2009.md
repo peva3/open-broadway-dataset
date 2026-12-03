@@ -294,6 +294,10 @@ people:
       role: "playwright"
       name: "William Shakespeare"
       person_id: "111483"
+    - department: "writing"
+      role: "Writer"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "director"
       name: "Michael Grandage"
@@ -316,6 +320,10 @@ people:
       person_id: "98239"
     - department: "direction"
       role: "Marketing Director"
+      name: "Eric Schnall"
+      person_id: "31247"
+    - department: "direction"
+      role: "Director of Marketing"
       name: "Eric Schnall"
       person_id: "31247"
     - department: "design"
@@ -378,6 +386,42 @@ people:
       role: "Associate Sound Designer"
       name: "Christopher Cronin"
       person_id: "18047"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Christopher Oram"
+      person_id: "18129"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Christopher Oram"
+      person_id: "18129"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Neil Austin"
+      person_id: "84098"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Adam Cork"
+      person_id: "766"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Richard Mawby"
+      person_id: "92967"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Andrew D Edwards"
+      person_id: "4682"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Barry Doss"
+      person_id: "8525"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Pamela Kupper"
+      person_id: "86657"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Chris Cronin"
+      person_id: "17689"
   producers:
     - role: "producer"
       name: "Barbara Whitman"
@@ -421,6 +465,15 @@ people:
     - role: "Donmar Executive Producer"
       name: "James Bierman"
       person_id: "51221"
+    - role: "Producer"
+      name: "Arielle Tepper Madover"
+      person_id: "6542"
+    - role: "Producer"
+      name: "The Donmar Warehouse (Michael Grandage, Artistic Director)"
+      person_id: "ibdbp-thedonmarwarehousemichaelgrandageartisticdirector"
+    - role: "Producer"
+      name: "Neal Street Productions / Carl Moellenberg"
+      person_id: "ibdbp-nealstreetproductionscarlmoellenberg"
   crew:
     - role: "general manager"
       name: "Ltd. 101 Productions"
@@ -494,6 +547,18 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Press Associate"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Associate"
+      name: "Christine Olver"
+      person_id: "17961"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -760,6 +825,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Director | Sam Yates |
 | Director | Michael Grandage |
+| Director of Marketing | Eric Schnall |
 | Donmar Artistic Director | Michael Grandage |
 | Marketing Director | Eric Schnall |
 | associate director | Sam Yates |
@@ -769,13 +835,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design by | Barry Doss |
 | Associate Costume Designer | Barry Doss |
+| Associate Lighting Design by | Pamela Kupper |
 | Associate Lighting Designer | Pamela Kupper |
+| Associate Scenic Design by | Andrew D Edwards |
 | Associate Scenic Designer | Andrew D Edwards |
+| Associate Sound Design by | Chris Cronin |
 | Associate Sound Designer | Christopher Cronin |
 | Costume Design | Christopher Oram |
+| Costume Designer | Christopher Oram |
+| Hair and Wig Designer | Richard Mawby |
 | Lighting Design | Neil Austin |
+| Lighting Designer | Neil Austin |
+| Scenic Designer | Christopher Oram |
 | Sound Design | Adam Cork |
+| Sound Designer | Adam Cork |
 | Wig and Hair Design | Richard Mawbey |
 | associate costume designer | Barry Doss |
 | associate lighting designer | Pamela Kupper |
@@ -791,7 +866,7 @@ No guest appearances recorded.
 | --- | --- |
 | Donmar Executive Producer | James Bierman |
 | Original Producer | The Donmar Warehouse |
-| Producer | Arielle Tepper, Carl Moellenberg, Caro Newling, Matthew Byam Shaw, Neal Street Productions, Philip Morgaman/Frankie J. Grande, Ruth Hendel/Barbara Whitman, Scott M. Delman, Stephanie P McClelland, The Donmar Warehouse |
+| Producer | Arielle Tepper, Arielle Tepper Madover, Carl Moellenberg, Caro Newling, Matthew Byam Shaw, Neal Street Productions, Neal Street Productions / Carl Moellenberg, Philip Morgaman/Frankie J. Grande, Ruth Hendel/Barbara Whitman, Scott M. Delman, Stephanie P McClelland, The Donmar Warehouse, The Donmar Warehouse (Michael Grandage, Artistic Director) |
 | donmar executive producer | James Bierman |
 | producer | Barbara Whitman |
 
@@ -799,11 +874,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Casting | Anne McNulty |
 | Company Manager | Beverly Edwards |
 | General Manager | 101 Productions, Ltd. |
-| General Press Representative | Aperture Public Relations |
+| General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
+| Press Associate | Christine Olver, Jim Byk |
 | Press Representative | Adrian Bryan Brown, Christine Olver, Jim Byk |
 | Production Stage Manager | Frank Lombardi |
 | Stage Manager | Diane DiVita |
@@ -892,5 +968,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hamlet](https://en.wikipedia.org/wiki/Hamlet) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/hamlet-broadhurst-theatre-vault-0000001987): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/hamlet-484340): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

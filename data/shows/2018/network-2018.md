@@ -394,31 +394,31 @@ people:
       name: "Eric Sleichim"
       person_id: "31255"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Paul Atkinson"
       person_id: "87436"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Rachel Townsend"
       person_id: "pbp-racheltownsend"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Gina Scherr"
       person_id: "40603"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Alex Twiselton"
       person_id: "pbp-alextwiselton"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Chris Cronin"
       person_id: "17689"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Heather Neil"
       person_id: "pbp-heatherneil"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Josh Samuels"
       person_id: "60325"
   producers:
@@ -548,9 +548,6 @@ people:
     - role: "Producer NT America"
       name: "Franki De La Vega"
       person_id: "36123"
-    - role: "Associate Producer"
-      name: "Eric Schnall"
-      person_id: "31247"
   crew:
     - role: "general manager"
       name: "Bespoke Theatricals"
@@ -600,15 +597,21 @@ people:
     - role: "Press Representative"
       name: "Lauren Duffy"
       person_id: "pbp-laurenduffy"
+    - role: "Moving Lights Programmer"
+      name: "Karin Anderson"
+      person_id: "ibdbp-karinanderson"
+    - role: "Moving Lights Programmer"
+      name: "Chelsea Zalikowski"
+      person_id: "ibdbp-chelseazalikowski"
     - role: "General Manager"
       name: "Bespoke Theatricals"
       person_id: "10137"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
-    - role: "Press Representative"
-      name: "Polk  Co"
-      person_id: "90270"
+    - role: "Voice Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1104,18 +1107,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Heather Neil |
+| Assistant Costume Design by | Heather Neil |
 | Assistant Costume Designer | Heather Neil |
-| Assistant Sound Design | Josh Samuels |
+| Assistant Sound Design by | Josh Samuels |
 | Assistant Sound Designer | Josh Samuels |
 | Assistant Video Designer | Christine Franzen |
-| Associate Costume Design | Rachel Townsend |
+| Associate Costume Design by | Rachel Townsend |
 | Associate Costume Designer | Rachel Townsend |
-| Associate Lighting Design | Gina Scherr |
+| Associate Lighting Design by | Gina Scherr |
 | Associate Lighting Designer | Gina Scherr |
-| Associate Scenic Design | Paul Atkinson |
+| Associate Scenic Design by | Paul Atkinson |
 | Associate Scenic Designer | Paul Atkinson |
-| Associate Sound Design | Alex Twiselton, Chris Cronin |
+| Associate Sound Design by | Alex Twiselton, Chris Cronin |
 | Associate Sound Designer | Alex Twiselton, Christopher Cronin |
 | Associate Video Designer | Christopher Ash |
 | Costume Design | An D'Huys |
@@ -1134,7 +1137,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Eric Schnall |
 | Executive Producer | Tim Levy |
 | Producer | Alexander "Sandy" Marshall, Annapurna Theatre, Blanshay-Yonover, Catherine Schreiber, Catwenjam Productions, Cynthia Stroum, David Binder, David Luff, David Mirvish, Delman Whitney, Diana DiMenna, Eric Falkenstein/Suzanne Grant, Falkenstein-Grant, GHF Productions, Glass Half Full Productions, Hagemann Rosenthal Associates, Harris Rubin Productions, Hornos • Moellenberg, Jayne Baron Sherman, John Gore Organization, Ken Schur, Koenigsberg-Fan, Kors Le Pere Theatricals LLC, Lee Menzies, Moellenberg-Hornos, National Theatre, Patrick Catullo, Patrick Myles, R.H.M.-Jonathan Reinis, Ros Povey, Sharon Karmazin, Stephanie P McClelland, The John Gore Organization, The National Theatre, The Shubert Organization, TulchinBartner Productions, Zeilinger Productions |
 | Producer NT America | Franki De La Vega |
@@ -1154,10 +1156,12 @@ No guest appearances recorded.
 | Dialect & Voice Coach | Kate Wilson |
 | General Manager | Bespoke Theatricals |
 | General Press Representative | Polk &amp; Co. |
-| Press Representative | Colgan McNeil, Kelly Stotmeister, Lauren Duffy, Levi Jacobson, Matt Polk, Polk  Co |
+| Moving Lights Programmer | Chelsea Zalikowski, Karin Anderson |
+| Press Representative | Colgan McNeil, Kelly Stotmeister, Lauren Duffy, Levi Jacobson, Matt Polk |
 | Production Manager | Aurora Productions |
 | Production Photographer | Jan Versweyveld |
 | Production Stage Manager | Timothy R Semon |
+| Voice Coach | Kate Wilson |
 | general manager | Bespoke Theatricals |
 
 ## Orchestra

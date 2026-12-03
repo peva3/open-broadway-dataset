@@ -379,7 +379,7 @@ people:
       name: "Leo Robin"
       person_id: "66134"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Douglas Besterman"
       person_id: "25634"
     - department: "music"
@@ -507,6 +507,9 @@ people:
     - role: "Executive Producer"
       name: "Manny Kladitis"
       person_id: "71881"
+    - role: "Goodspeed Opera House Associate Producer"
+      name: "Sue Frost"
+      person_id: "101922"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -571,6 +574,9 @@ people:
     - role: "General Manager"
       name: "Niko Associates, Inc. (Manny Kladitis, Founder and President)"
       person_id: "ibdbp-nikoassociatesincmannykladitisfounderandpresident"
+    - role: "Goodspeed Opera House Production Coordinator"
+      name: "Todd Little"
+      person_id: "pbp-toddlittle"
     - role: "National Press Representative"
       name: "Springer Associates, Inc."
       person_id: "ibdbp-springerassociatesinc"
@@ -748,9 +754,9 @@ No guest appearances recorded.
 | Dance music by | Gordon Harrell |
 | Lyricist | Leo Robin |
 | Music Orchestrations | Doug Besterman |
-| Music orchestrated by | Douglas Besterman |
 | Musical Director | Andrew Wilder |
 | Musical Supervisor | Michael O'Flaherty |
+| Orchestrator | Douglas Besterman |
 | Vocal Arrangements | Michael O'Flaherty |
 | Vocal arrangements by | Michael O'Flaherty |
 | composer | Jule Styne |
@@ -796,6 +802,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Sue Frost |
 | Executive Producer | Manny Kladitis, Michael P Price |
+| Goodspeed Opera House Associate Producer | Sue Frost |
 | Producer | National Actors Theatre |
 | executive producer | Manny Kladitis |
 | producer | Actors Theatre |
@@ -808,6 +815,7 @@ No guest appearances recorded.
 | Casting | Warren Pincus |
 | Company Manager | Erich Hamner |
 | General Manager | Niko Associates, Inc. (Manny Kladitis, Founder and President), Niko Companies, Ltd. |
+| Goodspeed Opera House Production Coordinator | Todd Little |
 | National Press Representative | Springer Associates, Inc. |
 | Press Representative | Springer Associates PR |
 | Production Coordinator | Jennifer Gelick, Todd Little |

@@ -213,23 +213,23 @@ people:
       name: "Ryan Rumery"
       person_id: "97556"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Scott Tedmon-Jones"
       person_id: "pbp-scotttedmonjones"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Kirk Fitzgerald"
       person_id: "pbp-kirkfitzgerald"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "M. Florian Staab"
       person_id: "pbp-mflorianstaab"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Christine Meyers"
       person_id: "pbp-christinemeyers"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Jenny O'Donnell"
       person_id: "pbp-jennyodonnell"
   producers:
@@ -315,12 +315,18 @@ people:
     - role: "MTC Associate General Manager"
       name: "Lindsey Sag"
       person_id: "67871"
+    - role: "Associate Production Manager"
+      name: "Bethany Weinstein"
+      person_id: "10364"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
+    - role: "Vocal Coach"
+      name: "Deb Hecht"
+      person_id: "ibdbp-debhecht"
     - role: "Marketing Manager, Sales and Promotions"
       name: "Tony Lance"
       person_id: "105916"
@@ -545,13 +551,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Christine Meyers, Jenny O'Donnell |
+| Assistant Costume Design by | Christine Meyers, Jenny O'Donnell |
 | Assistant Costume Designer | Christine Meyers, Jenny O'Donnell |
-| Associate Lighting Design | Kirk Fitzgerald |
+| Associate Lighting Design by | Kirk Fitzgerald |
 | Associate Lighting Designer | Kirk Fitzgerald |
-| Associate Scenic Design | Scott Tedmon-Jones |
+| Associate Scenic Design by | Scott Tedmon-Jones |
 | Associate Scenic Designer | Scott Tedmon-Jones |
-| Associate Sound Design | M. Florian Staab |
+| Associate Sound Design by | M. Florian Staab |
 | Associate Sound Designer | M. Florian Staab |
 | Costume Design | Anita Yavich |
 | Costume Designer | Anita Yavich |
@@ -585,7 +591,7 @@ No music credits recorded.
 | Additional Casting | Nancy Piccione |
 | Advertising | SPOTCo, Inc. |
 | Assistant Production Manager | Steven Dalton |
-| Associate Production Manager | Bethany Weinstein Stewert |
+| Associate Production Manager | Bethany Weinstein, Bethany Weinstein Stewert |
 | Company Manager | Erin Moeller |
 | General Manager | Florie Seery |
 | General Press Representative | Aperture Public Relations |
@@ -597,7 +603,7 @@ No music credits recorded.
 | Production Manager | Joshua Helman |
 | Production Stage Manager | Kyle Gates |
 | Stage Manager | Colleen M Sherry |
-| Vocal Coach | Deborah Hecht |
+| Vocal Coach | Deb Hecht, Deborah Hecht |
 | casting | Calleri Casting |
 | production stage manager | Kyle Gates |
 | stage manager | Colleen M Sherry |

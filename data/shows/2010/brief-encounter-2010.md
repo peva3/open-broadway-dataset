@@ -139,6 +139,10 @@ people:
       role: "Playwright"
       name: "Noel Coward"
       person_id: "85087"
+    - department: "writing"
+      role: "Writer"
+      name: "Noel Coward"
+      person_id: "85087"
     - department: "direction"
       role: "roundabout director of marketing & sales promotion"
       name: "David B Steffen"
@@ -272,11 +276,11 @@ people:
       name: "Jon Driscoll"
       person_id: "59025"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Michael Clark"
       person_id: "78539"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Daniel Walker"
       person_id: "pbp-danielwalker"
   producers:
@@ -365,6 +369,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Technical Supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
     - role: "Company Manager Assistant"
       name: "David Solomon"
       person_id: "22299"
@@ -713,9 +720,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Designer | Michael Clark |
-| Associate Lighting Design | Daniel Walker |
+| Associate Lighting Design by | Daniel Walker |
 | Associate Lighting Designer | Daniel L. Walker |
-| Associate Scenic Design | Michael Clark |
+| Associate Scenic Design by | Michael Clark |
 | Costume Design | Neil Murray |
 | Costume Designer | Neil Murray |
 | Lighting Design | Malcolm Rippeth |
@@ -755,6 +762,7 @@ No guest appearances recorded.
 | Roundabout General Manager | Sydney Beers |
 | Roundabout Technical Supervisor | Steve Beers |
 | Stage Manager | Jon Krause |
+| Technical Supervisor | Steve Beers |
 | U.K. Casting | Sam Jones |
 | U.S. Casting | Jim Carnahan, Jim Carnahan C.S.A., Stephen Kopel |
 | casting (u.k.) | Sam Jones |

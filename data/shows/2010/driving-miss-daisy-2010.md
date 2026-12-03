@@ -234,23 +234,23 @@ people:
       name: "Wendall K Harrington"
       person_id: "109666"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Kacie Hultgren"
       person_id: "61681"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Moria Clinton"
       person_id: "81821"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Yoshinori Tanokura"
       person_id: "112317"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Keri Thibodeau"
       person_id: "63548"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Alex Neumann"
       person_id: "2527"
     - department: "design"
@@ -319,14 +319,17 @@ people:
       name: "Albert Nocciolino"
       person_id: "ibdbp-albertnocciolino"
     - role: "Producer"
-      name: "Ruth Hendel/Shawn Emamjomeh"
+      name: "Ruth Hendel / Shawn Emamjomeh"
       person_id: "ibdbp-ruthhendelshawnemamjomeh"
     - role: "Producer"
-      name: "Larry Hirschhorn/Spring Sirkin"
+      name: "Larry Hirschhorn / Spring Sirkin"
       person_id: "ibdbp-larryhirschhornspringsirkin"
     - role: "Producer"
-      name: "Carl Moellenberg/Wendy Federman"
+      name: "Carl Moellenberg / Wendy Federman"
       person_id: "ibdbp-carlmoellenbergwendyfederman"
+    - role: "Producer"
+      name: "Jane Bergère / Daryl Roth"
+      person_id: "ibdbp-janebergeredarylroth"
   crew:
     - role: "marketing"
       name: "Above+The+Title+Entertainment"
@@ -415,9 +418,6 @@ people:
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
-    - role: "Press Representative"
-      name: "O+M Co"
-      person_id: "85596"
     - role: "Casting"
       name: "Dave Clemmons, C.S.A."
       person_id: "ibdbp-daveclemmonscsa"
@@ -707,16 +707,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Keri Thibodeau |
+| Assistant Lighting Design by | Keri Thibodeau |
 | Assistant Lighting Designer | Keri Thibodeau |
 | Assistant Projection Designer | Tim Brown |
-| Assistant Scenic Design | Yoshinori Tanokura |
+| Assistant Scenic Design by | Yoshinori Tanokura |
 | Assistant Scenic Designer | Yoshinori Tanokura |
-| Assistant Sound Design | Alex Neumann |
+| Assistant Sound Design by | Alex Neumann |
 | Assistant Sound Designer | Alex Neumann |
-| Associate Costume Design | Moria Clinton |
+| Associate Costume Design by | Moria Clinton |
 | Associate Costume Designer | Moria Clinton |
-| Associate Scenic Design | Kacie Hultgren |
+| Associate Scenic Design by | Kacie Hultgren |
 | Associate Scenic Designer | Kacie Hultgren |
 | Costume Design | Jane Greenwood |
 | Costume Designer | Jane Greenwood |
@@ -743,7 +743,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Adam Zotovich, Al Nocciolino, Albert Nocciolino, Beth Kloiber, Carl Moellenberg, Carl Moellenberg/Wendy Federman, Daryl Roth, Elizabeth I McCann, Elizabeth Ireland McCann, Jane Bergère, Jed Bernstein, Jon B Platt, Larry Hirschhorn, Larry Hirschhorn/Spring Sirkin, Roger Berlind, Ruth Hendel, Ruth Hendel/Shawn Emamjomeh, Shawn Emamjomeh, Spring Sirkin, StylesFour Productions, Wendy Federman |
+| Producer | Adam Zotovich, Al Nocciolino, Albert Nocciolino, Beth Kloiber, Carl Moellenberg, Carl Moellenberg / Wendy Federman, Daryl Roth, Elizabeth I McCann, Elizabeth Ireland McCann, Jane Bergère, Jane Bergère / Daryl Roth, Jed Bernstein, Jon B Platt, Larry Hirschhorn, Larry Hirschhorn / Spring Sirkin, Roger Berlind, Ruth Hendel, Ruth Hendel / Shawn Emamjomeh, Shawn Emamjomeh, Spring Sirkin, StylesFour Productions, Wendy Federman |
 | producer | Adam Zotovich |
 | producer (in association with) | Michael Filerman |
 
@@ -759,7 +759,7 @@ No guest appearances recorded.
 | General Press Representative | DKC/O&amp;M |
 | Marketing | Above+The+Title+Entertainment |
 | Marketing Services | Above+The+Title+Entertainment |
-| Press Representative | Elizabeth Wagner, Molly Barnett, O+M Co, Rick Miramontez |
+| Press Representative | Elizabeth Wagner, Molly Barnett, Rick Miramontez |
 | Production Stage Manager | Karen Armstrong |
 | Stage Manager | Matthew Farrell |
 | Technical Supervisor | Larry Morley |

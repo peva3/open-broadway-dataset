@@ -632,6 +632,258 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Young Lola"
+      performer: "Cole Bullock"
+      person_id: "19269"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Charlie"
+      performer: "Jonah Halperin"
+      person_id: "59082"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Meryn Beckett"
+      person_id: "pbp-merynbeckett"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Damien Brett"
+      person_id: "pbp-damienbrett"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Joshua Buscher"
+      person_id: "60343"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Stephen Carrasco"
+      person_id: "101219"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Lauren Nicole Chapman"
+      person_id: "65085"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Justin Colombo"
+      person_id: "pbp-justincolombo"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Alfred DalPino"
+      person_id: "pbp-alfreddalpino"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Holly Davis"
+      person_id: "47142"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Stephane Duret"
+      person_id: "pbp-stephaneduret"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Christy Faber"
+      person_id: "pbp-christyfaber"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Gaelen Gilliland"
+      person_id: "37490"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jeff Kuhr"
+      person_id: "pbp-jeffkuhr"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Maggie McDowell"
+      person_id: "71642"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Julia McLellan"
+      person_id: "pbp-juliamclellan"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Michael Milkanin"
+      person_id: "pbp-michaelmilkanin"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Abby Mueller"
+      person_id: "540"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Lola"
+      performer: "Douglas Baldeo"
+      person_id: "pbp-douglasbaldeo"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Charlie"
+      performer: "Josh Caggiano"
+      person_id: "ibdbp-joshcaggiano"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Charlie, Young Charlie, Young Charlie, Young Charlie"
+      performer: "Cameron Colley"
+      person_id: "pbp-cameroncolley"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Charlie"
+      performer: "Colin Critchley"
+      person_id: "19307"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Lola"
+      performer: "D'Andre Lee"
+      person_id: "pbp-dandrelee"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Charlie"
+      performer: "Graham Montgomery"
+      person_id: "pbp-grahammontgomery"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Charlie"
+      performer: "Nicky Torchia"
+      person_id: "pbp-nickytorchia"
+      covers: null
+      start: null
+      end: null
+    - character: "Lola, Simon Sr."
+      performer: "James Delisco Beeks"
+      person_id: "pbp-jamesdeliscobeeks"
+      covers: null
+      start: null
+      end: null
+    - character: "Lola"
+      performer: "Nick Rashad Burroughs"
+      person_id: "84702"
+      covers: null
+      start: null
+      end: null
+    - character: "Lola"
+      performer: "Joseph Anthony Byrd"
+      person_id: "pbp-josephanthonybyrd"
+      covers: null
+      start: null
+      end: null
+    - character: "Harry, Richard Bailey, Harry, Richard Bailey"
+      performer: "Pierce Cassedy"
+      person_id: "90139"
+      covers: null
+      start: null
+      end: null
+    - character: "Nicola"
+      performer: "Anna Eilinsfeld"
+      person_id: "5538"
+      covers: null
+      start: null
+      end: null
+    - character: "Lauren"
+      performer: "Mia Gentile"
+      person_id: "pbp-miagentile"
+      covers: null
+      start: null
+      end: null
+    - character: "Nicola"
+      performer: "Blair Goldberg"
+      person_id: "11696"
+      covers: null
+      start: null
+      end: null
+    - character: "Lola"
+      performer: "Blaine Alden Krauss"
+      person_id: "11685"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlie Price"
+      performer: "Ross Lekites"
+      person_id: "96402"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlie Price"
+      performer: "Corey Mach"
+      person_id: "19751"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlie Price, Harry"
+      performer: "Ciarán McCarthy"
+      person_id: "pbp-ciaranmccarthy"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlie Price, Charlie Price, Charlie Price"
+      performer: "Jake Odmark"
+      person_id: "51099"
+      covers: null
+      start: null
+      end: null
+    - character: "Lola"
+      performer: "Kyle Taylor Parker"
+      person_id: "64280"
+      covers: null
+      start: null
+      end: null
+    - character: "Trish, Pat"
+      performer: "Patricia Phillips"
+      person_id: "87085"
+      covers: null
+      start: null
+      end: null
+    - character: "Lola, Simon Sr."
+      performer: "Eric LaJuan Summers"
+      person_id: "31186"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Price, Don, George"
+      performer: "Stephen Tewksbury"
+      person_id: "pbp-stephentewksbury"
+      covers: null
+      start: null
+      end: null
+    - character: "Nicola"
+      performer: "Cortney Wolfson"
+      person_id: "pbp-cortneywolfson"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -687,6 +939,26 @@ people:
       role: "Arrangements & Orchestrations"
       name: "Stephen Oremus"
       person_id: "101358"
+    - department: "music"
+      role: "Composer"
+      name: "Cyndi Lauper"
+      person_id: "20173"
+    - department: "music"
+      role: "Lyricist"
+      name: "Cyndi Lauper"
+      person_id: "20173"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Stephen Oremus"
+      person_id: "101358"
+    - department: "music"
+      role: "Musical Director"
+      name: "Brian Usifer"
+      person_id: "12968"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Stephen Oremus"
+      person_id: "101358"
     - department: "writing"
       role: "bookwriter"
       name: "Harvey Fierstein"
@@ -695,6 +967,10 @@ people:
       role: "source material (based on miramax screenplay)"
       name: "Tim Firth"
       person_id: "104944"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Harvey Fierstein"
+      person_id: "44564"
     - department: "direction"
       role: "associate director"
       name: "DB Bonds"
@@ -721,6 +997,10 @@ people:
       person_id: "20386"
     - department: "direction"
       role: "Associate Choreographer"
+      name: "Rusty Mowery"
+      person_id: "97018"
+    - department: "direction"
+      role: "Associate Choreographed by"
       name: "Rusty Mowery"
       person_id: "97018"
     - department: "design"
@@ -834,7 +1114,7 @@ people:
     - department: "design"
       role: "Assistant Scenic Designer"
       name: "Gaetane Bertol"
-      person_id: "pbp-gaetanebertol"
+      person_id: "ibdbp-gaetanebertol"
     - department: "design"
       role: "Assistant Costume Designer"
       name: "Rachel Attridge"
@@ -849,6 +1129,82 @@ people:
       person_id: "54722"
     - department: "design"
       role: "Assistant Lighting Designer"
+      name: "Keri Thibodeau"
+      person_id: "63548"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Rockwell"
+      person_id: "22204"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Gregg Barnes"
+      person_id: "41930"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Designer"
+      name: "John Shivers"
+      person_id: "58553"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Josh Marquette"
+      person_id: "60315"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Randy Houston Mercer"
+      person_id: "91372"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Dick Jaris"
+      person_id: "23481"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Thomas Charles LeGalley"
+      person_id: "pbp-thomascharleslegalley"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Anthony Pearson"
+      person_id: "6235"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "David Patridge"
+      person_id: "22123"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "TJ Greenway"
+      person_id: "pbp-tjgreenway"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Jerome Martin"
+      person_id: "54823"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Michael Carnahan"
+      person_id: "78522"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Gaetane Bertol"
+      person_id: "ibdbp-gaetanebertol"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Rachel Attridge"
+      person_id: "90824"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Dana Burkart"
+      person_id: "20778"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Jeremy Cunningham"
+      person_id: "54722"
+    - department: "design"
+      role: "Assistant Lighting Design by"
       name: "Keri Thibodeau"
       person_id: "63548"
   producers:
@@ -1162,6 +1518,36 @@ people:
     - role: "Marketing"
       name: "Type A Marketing"
       person_id: "106356"
+    - role: "Moving Light Programmer"
+      name: "Aland Henderson"
+      person_id: "1974"
+    - role: "Technical Supervisor"
+      name: "Christopher C Smith"
+      person_id: "18031"
+    - role: "Production Stage Manager"
+      name: "Lois L Griffing"
+      person_id: "68347"
+    - role: "Musical Coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
+    - role: "Music Preparation"
+      name: "Emily Grishman Music Preparation / Emily Grishman, Katharine Edmonds"
+      person_id: "ibdbp-emilygrishmanmusicpreparationemilygrishmankatharineedmonds"
+    - role: "Associate Synthesizer Programmer"
+      name: "Tim Crook"
+      person_id: "pbp-timcrook"
+    - role: "Casting"
+      name: "Justin Huff, C.S.A."
+      person_id: "ibdbp-justinhuffcsa"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Marketing"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Interactive Marketing"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "cello"
       performer: "Allison Seidner"
@@ -1318,6 +1704,10 @@ people:
     - instrument: "Violin"
       performer: "Jonathan Weber"
       person_id: "59218"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Hiroko Taguchi"
+      person_id: "47090"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -3760,21 +4150,63 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Charlie Price | Corey Mach | Understudy/Swing |
 | Charlie Price | Andy Kelso | Understudy/Swing |
+| Charlie Price | Ross Lekites | Understudy/Swing |
+| Charlie Price, Charlie Price, Charlie Price | Jake Odmark | Understudy/Swing |
+| Charlie Price, Harry | Ciarán McCarthy | Understudy/Swing |
 | Charlie Price; Harry | John Jeffrey Martin | Understudy/Swing |
 | Don; George; Mr. Price | Eric Anderson | Understudy/Swing |
 | Don; George; Mr. Price | Eric Leviton | Understudy/Swing |
+| Harry, Richard Bailey, Harry, Richard Bailey | Pierce Cassedy | Understudy/Swing |
 | Harry; Richard Bailey | Kyle Post | Understudy/Swing |
+| Lauren | Mia Gentile | Understudy/Swing |
 | Lauren; Pat | Ellyn Marie Marsh | Understudy/Swing |
+| Lola | Blaine Alden Krauss | Understudy/Swing |
+| Lola | Kyle Taylor Parker | Understudy/Swing |
+| Lola | Nick Rashad Burroughs | Understudy/Swing |
+| Lola | Joseph Anthony Byrd | Understudy/Swing |
+| Lola, Simon Sr. | Eric LaJuan Summers | Understudy/Swing |
+| Lola, Simon Sr. | James Delisco Beeks | Understudy/Swing |
 | Lola; Simon Sr. | Kevin Smith Kirkwood | Understudy/Swing |
+| Mr. Price, Don, George | Stephen Tewksbury | Understudy/Swing |
+| Nicola | Blair Goldberg | Understudy/Swing |
 | Nicola | Caroline Bowman | Understudy/Swing |
+| Nicola | Anna Eilinsfeld | Understudy/Swing |
+| Nicola | Cortney Wolfson | Understudy/Swing |
 | Richard Bailey | Charlie Sutton | Understudy/Swing |
 | Swing; Angels | Nathan Peck | Understudy/Swing |
 | Swing; Lauren; Nicola; Milan Stage Manager | Sandra DeNise | Understudy/Swing |
 | Swing; Lola; Simon Sr.; Angels; Richard Bailey | Timothy Ware | Understudy/Swing |
 | Swing; Richard Bailey; Angels | Robert Pendilla | Understudy/Swing |
 | Swing; Trish; Pat; Milan Stage Manager | Lucia Spina | Understudy/Swing |
+| Trish, Pat | Patricia Phillips | Understudy/Swing |
 | Trish; Pat | Adinah Alexander | Understudy/Swing |
+| Understudy/Swing | Stephen Carrasco | Understudy/Swing |
+| Understudy/Swing | Gaelen Gilliland | Understudy/Swing |
+| Understudy/Swing | Holly Davis | Understudy/Swing |
+| Understudy/Swing | Abby Mueller | Understudy/Swing |
+| Understudy/Swing | Joshua Buscher | Understudy/Swing |
+| Understudy/Swing | Lauren Nicole Chapman | Understudy/Swing |
+| Understudy/Swing | Maggie McDowell | Understudy/Swing |
+| Understudy/Swing | Alfred DalPino | Understudy/Swing |
+| Understudy/Swing | Christy Faber | Understudy/Swing |
+| Understudy/Swing | Damien Brett | Understudy/Swing |
+| Understudy/Swing | Jeff Kuhr | Understudy/Swing |
+| Understudy/Swing | Julia McLellan | Understudy/Swing |
+| Understudy/Swing | Justin Colombo | Understudy/Swing |
+| Understudy/Swing | Meryn Beckett | Understudy/Swing |
+| Understudy/Swing | Michael Milkanin | Understudy/Swing |
+| Understudy/Swing | Stephane Duret | Understudy/Swing |
+| Young Charlie | Colin Critchley | Understudy/Swing |
+| Young Charlie | Jonah Halperin | Understudy/Swing |
+| Young Charlie | Josh Caggiano | Understudy/Swing |
+| Young Charlie | Graham Montgomery | Understudy/Swing |
+| Young Charlie | Nicky Torchia | Understudy/Swing |
+| Young Charlie, Young Charlie, Young Charlie, Young Charlie | Cameron Colley | Understudy/Swing |
+| Young Lola | Cole Bullock | Understudy/Swing |
+| Young Lola | D'Andre Lee | Understudy/Swing |
+| Young Lola | Douglas Baldeo | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -3856,8 +4288,13 @@ No guest appearances recorded.
 | --- | --- |
 | Arrangements & Orchestrations | Stephen Oremus |
 | Associate Conductor | Jason Loffredo, Ryan Fielding Garrett, Will Van+Dyke |
+| Composer | Cyndi Lauper |
 | Conductor | Brian Usifer, Jason Loffredo, Will Van+Dyke |
+| Lyricist | Cyndi Lauper |
 | Music Director | Brian Usifer |
+| Musical Director | Brian Usifer |
+| Musical Supervisor | Stephen Oremus |
+| Orchestrator | Stephen Oremus |
 | composer | Cyndi Lauper |
 | conductor | Brian Usifer |
 | music arranger | Stephen Oremus |
@@ -3868,6 +4305,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Rusty Mowery |
 | Associate Choreographer | Rusty Mowery |
 | Associate Director | DB Bonds |
 | Choreographer | Jerry Mitchell |
@@ -3880,19 +4318,32 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design by | Dana Burkart, Rachel Attridge |
 | Assistant Costume Designer | Dana Burkart, Rachel Attridge |
+| Assistant Lighting Design by | Jeremy Cunningham, Keri Thibodeau |
 | Assistant Lighting Designer | Jeremy Cunningham, Keri Thibodeau |
+| Assistant Scenic Design by | Gaetane Bertol, Jerome Martin, Michael Carnahan, TJ Greenway |
 | Assistant Scenic Designer | Gaetane Bertol, Jerome Martin, Michael Carnahan, TJ Greenway |
+| Associate Costume Design by | Matthew Pachtman, Thomas Charles LeGalley |
 | Associate Costume Designer | Matthew Pachtman, Thomas Charles LeGalley |
+| Associate Lighting Design by | Anthony Pearson |
 | Associate Lighting Designer | Anthony Pearson |
+| Associate Scenic Design by | Dick Jaris |
 | Associate Scenic Designer | Richard Jaris |
+| Associate Sound Design by | David Patridge |
 | Associate Sound Designer | David Patridge |
 | Costume Design | Gregg Barnes |
+| Costume Designer | Gregg Barnes |
 | Hair Design | Josh Marquette |
+| Hair Designer | Josh Marquette |
 | Lighting Design | Kenneth Posner |
+| Lighting Designer | Kenneth Posner |
 | Make-up Design | Randy Houston Mercer |
+| Make-up Designer | Randy Houston Mercer |
 | Scenic Design | David Rockwell |
+| Scenic Designer | David Rockwell |
 | Sound Design | John Shivers |
+| Sound Designer | John Shivers |
 | assistant costume designer | Dana Burkart |
 | assistant lighting designer | Keri Thibodeau |
 | assistant scenic designer | Jerome Martin |
@@ -3920,25 +4371,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Dance Captain | Joshua Buscher, Michael Milkanin, Paul Canaan, Robert Pendilla |
 | Assistant Stage Manager | Cody Renard Richard, Dawn Fenton, Derek Michael DiGregorio, Johnny Milani, Kenneth J McGee, Luke Anderson, Rachel Wolff |
 | Associate Company Manager | Ashley Berman, Brent McCreary, Susan Cody |
-| Casting | Justin Huff, Telsey + Company |
+| Associate Synthesizer Programmer | Tim Crook |
+| Casting | Justin Huff, Justin Huff, C.S.A., Telsey + Company |
 | Company Manager | Ashley Berman, Jason Haft, Marc Borsak, Susan Cody |
 | Dance Captain | Michael Milkanin, Nathan Peck |
 | Dialect Coach | Amy Jo Jackson |
 | Electronic Drum Programmer | Sammy Merendino |
 | General Manager | Aaron Lustbader, Foresight Theatrical |
 | General Press Representative | DKC/O&amp;M |
-| Marketing | Type A Marketing |
+| Interactive Marketing | SPOTCo, Inc. |
+| Marketing | SPOTCo, Inc., Type A Marketing |
+| Moving Light Programmer | Aland Henderson |
+| Music Preparation | Emily Grishman Music Preparation / Emily Grishman, Katharine Edmonds |
+| Musical Coordinator | Michael Keller |
 | Press Representative | Alana Karpoff, Chelsea Nachman, Molly Barnett, Perry Jones, Rick Miramontez, Ryan Ratelle, Sammy Wolfin |
 | Production Photographer | Matthew Murphy |
-| Production Stage Manager | Glynn David Turner, Kristen Harris, Lois Griffing, Rolt Smith |
+| Production Stage Manager | Glynn David Turner, Kristen Harris, Lois Griffing, Lois L Griffing, Rolt Smith |
 | Properties Coordinator | Kathy FabianPropstar |
 | Stage Manager | Dawn Fenton, Derek Michael DiGregorio, Glynn David Turner, Johnny Milani, Mary McLeod, Rachel Wolff, Thomas Recktenwald |
 | Synthesizer Programmer | Randy Cohen |
-| Technical Supervisor | Smitty/Theatersmith, Inc. |
+| Technical Supervisor | Christopher C Smith, Smitty/Theatersmith, Inc. |
 | Website & Interactive Marketing | SpotCo |
 | assistant dance captain | Paul Canaan |
 | assistant stage manager | Johnny Milani |
@@ -3966,6 +4422,7 @@ No guest appearances recorded.
 | --- | --- |
 | Bass | Michael Visceglia, Paul Adamy |
 | Cello | Allison Seidner, Kate Spingarn |
+| Concert Master | Hiroko Taguchi |
 | Concertmaster | Antoine Silverman, Hiroko Taguchi |
 | Drums | Mason Ingram, Sammy Merendino |
 | Guitar | Al Orlo, John Putnam, Michael Aarons, Robert Morris |
@@ -4084,6 +4541,7 @@ Nicola and her boss Richard Bailey arrive from London and present Charlie with a
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Kinky Boots (musical)](https://en.wikipedia.org/wiki/Kinky_Boots_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/kinky-boots-al-hirschfeld-theatre-vault-0000013982): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/kinky-boots-493287): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

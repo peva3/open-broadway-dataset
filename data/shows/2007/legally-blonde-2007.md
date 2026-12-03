@@ -705,6 +705,14 @@ people:
       role: "Fight Director"
       name: "Thomas Schall"
       person_id: "104739"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Denis Jones"
+      person_id: "22941"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Nick Kenkel"
+      person_id: "84677"
     - department: "design"
       role: "sound designer"
       name: "ACME Sound Partners"
@@ -788,7 +796,7 @@ people:
     - department: "design"
       role: "Assistant Designer"
       name: "Gaetane Bertol"
-      person_id: "pbp-gaetanebertol"
+      person_id: "ibdbp-gaetanebertol"
     - department: "design"
       role: "Assistant Designer"
       name: "Brian Drucker"
@@ -838,55 +846,51 @@ people:
       name: "ACME Sound Partners"
       person_id: "444"
     - department: "design"
-      role: "Sound Designer"
-      name: "Nevin Steinberg"
-      person_id: "84483"
-    - department: "design"
       role: "Hair Designer"
       name: "David Brian Brown"
       person_id: "21564"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Richard Jaris"
       person_id: "92854"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Todd Ivins"
       person_id: "ibdbp-toddivins"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Gaetane Bertol"
-      person_id: "pbp-gaetanebertol"
+      person_id: "ibdbp-gaetanebertol"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Brian Drucker"
       person_id: "pbp-briandrucker"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Rob Bissinger"
       person_id: "93588"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Larry Brown"
       person_id: "64655"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Corrine Merrill"
       person_id: "19844"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Sky Switser"
       person_id: "100399"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Matthew Pachtman"
       person_id: "76749"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Jonathan Spencer"
       person_id: "59203"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Jeffrey Yoshi Lee"
       person_id: "54371"
     - department: "design"
@@ -1162,6 +1166,9 @@ people:
     - role: "General Press Representative"
       name: "Matt Shea"
       person_id: "76628"
+    - role: "Automated Lighting Programmer"
+      name: "Timothy F Rogers"
+      person_id: "105052"
     - role: "Press Representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
@@ -1319,7 +1326,7 @@ people:
       performer: "Greg Joseph"
       person_id: "41888"
       chair: null
-    - instrument: "Acoustic & electric bass"
+    - instrument: "electric bass"
       performer: "Mark Vanderpoel"
       person_id: "74830"
       chair: null
@@ -2434,7 +2441,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Nick Kenkel |
 | Assistant Choreographer | Nick Kenkel |
+| Associate Choreographed by | Denis Jones |
 | Associate Choreographer | Denis Jones |
 | Associate Director | Marc Bruni |
 | Choreographer | Jerry Mitchell |
@@ -2450,18 +2459,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Matthew Pachtman |
+| Assistant Costume Design by | Matthew Pachtman |
 | Assistant Costume Designer | Matthew Pachtman |
 | Assistant Designer | Brian Drucker, Corrine Merrill, Gaetane Bertol, Larry Brown, Robert Bissinger, Todd Ivins |
-| Assistant Lighting Design | Jonathan Spencer |
+| Assistant Lighting Design by | Jonathan Spencer |
 | Assistant Lighting Designer | Jonathan Spencer |
-| Assistant Scenic Design | Brian Drucker, Corrine Merrill, Gaetane Bertol, Larry Brown, Rob Bissinger, Todd Ivins |
-| Assistant Sound Design | Jeffrey Yoshi Lee |
+| Assistant Scenic Design by | Brian Drucker, Corrine Merrill, Gaetane Bertol, Larry Brown, Rob Bissinger, Todd Ivins |
+| Assistant Sound Design by | Jeffrey Yoshi Lee |
 | Assistant Sound Designer | Jeffrey Yoshi Lee |
-| Associate Costume Design | Sky Switser |
+| Associate Costume Design by | Sky Switser |
 | Associate Costume Designer | Sky Switser |
 | Associate Designer | Richard Jaris |
-| Associate Scenic Design | Richard Jaris |
+| Associate Scenic Design by | Richard Jaris |
 | Costume Design | Gregg Barnes |
 | Costume Designer | Gregg Barnes |
 | Hair Designer | David Brian Brown |
@@ -2472,7 +2481,7 @@ No guest appearances recorded.
 | Scenic Design | David Rockwell |
 | Scenic Designer | David Rockwell |
 | Sound Design | ACME Sound Partners |
-| Sound Designer | ACME Sound Partners, Nevin Steinberg |
+| Sound Designer | ACME Sound Partners |
 | Wig/Hair Design | David Brian Brown |
 | assistant costume designer | Matthew Pachtman |
 | assistant scenic designer | Corrine Merrill |
@@ -2504,6 +2513,7 @@ No guest appearances recorded.
 | Assistant Company Manager | Katherine McNamee |
 | Assistant Stage Manager | Charlene Speyerer, Kelly Stillwell, Scott Rowen, Seth Sklar Heyn |
 | Associate Company Manager | Nathan Gehan |
+| Automated Lighting Programmer | Timothy F Rogers |
 | Casting | Bernard Telsey, Telsey + Company |
 | Company Manager | Kimberly Kelley, Nathan Gehan |
 | Dance Captain | Michelle Kittrell, Rusty Mowery, Tiffany Engen |
@@ -2546,7 +2556,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Acoustic & electric bass | Mark Vanderpoel |
 | Bass | Mark Vanderpoel |
 | Cello | Peter Sachon |
 | Concertmaster | Antoine Silverman |
@@ -2573,6 +2582,7 @@ No guest appearances recorded.
 | bass | Mark Vanderpoel |
 | cello | Peter Sachon |
 | drums, percussion, synthesizer | Greg Joseph |
+| electric bass | Mark Vanderpoel |
 | electric/acoustic guitars, mandolin | John Putnam |
 | french horn | Roger Wendt |
 | lead trumpet | Dave Trigg |

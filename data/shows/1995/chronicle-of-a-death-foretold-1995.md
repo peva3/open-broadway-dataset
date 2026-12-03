@@ -345,6 +345,10 @@ people:
       role: "Additional Material"
       name: "Michael John LaChiusa"
       person_id: "78818"
+    - department: "writing"
+      role: "Additional material by"
+      name: "Michael John LaChiusa"
+      person_id: "78818"
     - department: "direction"
       role: "lct casting director"
       name: "Daniel Swee"
@@ -393,6 +397,10 @@ people:
       role: "LCT Director of Musical Theater"
       name: "Ira Weitzman"
       person_id: "48377"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Willie Rosario"
+      person_id: "111775"
     - department: "design"
       role: "scenic designer"
       name: "Christopher Barecca"
@@ -466,19 +474,27 @@ people:
       name: "Tony Meola"
       person_id: "105935"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Zhanna Gurvich"
       person_id: "112587"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Kis Knekt"
       person_id: "pbp-kisknekt"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Trui Malten"
       person_id: "pbp-truimalten"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Costume Design by"
+      name: "Veronica Worts"
+      person_id: "107047"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "David Lander"
+      person_id: "21954"
+    - department: "design"
+      role: "Assistant Sound Design by"
       name: "Jason Kruegar"
       person_id: "53146"
   producers:
@@ -558,6 +574,12 @@ people:
     - role: "Advertising"
       name: "Russek Advertising"
       person_id: "96911"
+    - role: "Synthesizer Programmer"
+      name: "Alex B. Wurman"
+      person_id: "ibdbp-alexbwurman"
+    - role: "Vocal/Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
   orchestra:
     - instrument: "Piano/ Synthesizer"
       performer: "Steve Sandberg"
@@ -598,10 +620,6 @@ people:
     - instrument: "Bass"
       performer: "Gary Haase"
       person_id: "37709"
-      chair: null
-    - instrument: "Piano by"
-      performer: "Steinway & Sons"
-      person_id: "ibdbp-steinwaysons"
       chair: null
   replacements: []
   guest_appearances: []
@@ -976,6 +994,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Willie Rosario |
 | Associate Choreographer | Willie Rosario |
 | Choreographer | Graciela Daniele |
 | Director | Graciela Daniele |
@@ -994,10 +1013,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Veronica Worts |
+| Assistant Costume Design by | Veronica Worts |
 | Assistant Lighting Design | David Lander |
-| Assistant Scenic Design | Kis Knekt, Trui Malten |
-| Assistant Sound Design | Jason Kruegar, Jason P Krueger |
-| Associate Scenic Design | Zhanna Gurvich |
+| Assistant Lighting Design by | David Lander |
+| Assistant Scenic Design by | Kis Knekt, Trui Malten |
+| Assistant Sound Design | Jason P Krueger |
+| Assistant Sound Design by | Jason Kruegar |
+| Associate Scenic Design by | Zhanna Gurvich |
 | Costume Design | Toni Leslie James |
 | Costume Designer | Toni Leslie James |
 | Hair Design | Linda Rice |
@@ -1036,6 +1058,8 @@ No guest appearances recorded.
 | Musical Coordinator | Seymour Red Press |
 | Production Stage Manager | Leslie Loeb |
 | Stage Manager | Robert Castro, Valerie Lau Kee |
+| Synthesizer Programmer | Alex B. Wurman |
+| Vocal/Dialect Coach | Deborah Hecht |
 | advertising | Russek Advertising |
 | company manager | Florie Seery |
 | lct general manager | Steven C Callahan |
@@ -1056,7 +1080,6 @@ No guest appearances recorded.
 | Electric/ Acoustic Bass | Gary Haase |
 | Guitar | Dominic Kanza |
 | Percussion | Cyro Baptista, Roger Squitero |
-| Piano by | Steinway & Sons |
 | Piano/ Synthesizer | Steve Sandberg |
 | Piano/Synthesizer | Steve Sandberg |
 | Trombone | Dan Reagan |

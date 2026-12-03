@@ -427,6 +427,10 @@ people:
       role: "Casting Director (UK)"
       name: "David Grindrod"
       person_id: "21798"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Sunny Walters"
+      person_id: "pbp-sunnywalters"
     - department: "design"
       role: "sound designer"
       name: "Bobby Aitken"
@@ -540,35 +544,43 @@ people:
       name: "Jon Driscoll"
       person_id: "59025"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Rosalind Coombes"
       person_id: "95974"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Paul Weimer"
       person_id: "88082"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Daryl A Stone"
       person_id: "21358"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Tim Lutkin"
       person_id: "104965"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Joel Shier"
       person_id: "56614"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Simon King"
       person_id: "pbp-simonking"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Garth Helm"
       person_id: "37664"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Projection Designer"
+      name: "Gemma Carrington"
+      person_id: "pbp-gemmacarrington"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Michael Clark"
+      person_id: "78539"
+    - department: "design"
+      role: "Assistant Costume Design by"
       name: "Rachel Attridge"
       person_id: "90824"
   producers:
@@ -600,7 +612,7 @@ people:
       name: "Colin Ingram"
       person_id: "pbp-coliningram"
     - role: "Producer"
-      name: "Hello Entertainment/David Garfinkle"
+      name: "Hello Entertainment / David Garfinkle"
       person_id: "ibdbp-helloentertainmentdavidgarfinkle"
     - role: "Producer"
       name: "Adam Silberman"
@@ -657,12 +669,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Kate Croasdale"
       person_id: "pbp-katecroasdale"
+    - role: "Moving Light Programmer"
+      name: "David Arch"
+      person_id: "21499"
     - role: "General Manager"
       name: "Bespoke Theatricals"
       person_id: "10137"
+    - role: "Associate Company Manager"
+      name: "Roseanna M Sharrow"
+      person_id: "96254"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
+    - role: "Musical Coordinator"
+      name: "Howard Joines"
+      person_id: "47447"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
@@ -751,6 +772,10 @@ people:
     - instrument: "Guitars"
       performer: "JJ McGeehan"
       person_id: "49935"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Elizabeth Lim Dutton"
+      person_id: "29655"
       chair: null
     - instrument: "Violins"
       performer: "Cenovia Cummins"
@@ -1187,6 +1212,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Sunny Walters |
 | Associate Choreographer | Sunny Walters |
 | Associate Director | Thomas Caruso |
 | Casting Director (UK) | David Grindrod |
@@ -1201,15 +1227,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Rachel Attridge |
+| Assistant Costume Design by | Rachel Attridge |
 | Assistant Costume Designer | Rachel Attridge |
-| Associate Costume Design | Daryl A Stone |
+| Associate Costume Design by | Daryl A Stone |
 | Associate Costume Designer | Daryl A Stone |
-| Associate Lighting Design | Joel Shier, Tim Lutkin |
+| Associate Lighting Design by | Joel Shier, Tim Lutkin |
 | Associate Lighting Designer | Joel Shier, Tim Lutkin |
-| Associate Scenic Design | Paul Weimer, Rosalind Coombes |
+| Associate Scenic Design by | Paul Weimer, Rosalind Coombes |
 | Associate Scenic Designer | Paul Weimer, Rosalind Coombes |
-| Associate Sound Design | Garth Helm, Simon King |
+| Associate Sound Design by | Garth Helm, Simon King |
 | Associate Sound Designer | Garth Helm, Simon King |
 | Associate Video & Projection Designer | Gemma Carrington, Michael Clark |
 | Costume Designer | Rob Howell |
@@ -1220,7 +1246,7 @@ No guest appearances recorded.
 | Lighting Design | Hugh Vanstone |
 | Lighting Designer | Hugh Vanstone |
 | Make-up Designer | Campbell Young Associates |
-| Projection Designer | Jon Driscoll |
+| Projection Designer | Gemma Carrington, Jon Driscoll, Michael Clark |
 | Scenic Designer | Rob Howell |
 | Sound Design | Bobby Aitken |
 | Sound Designer | Bobby Aitken |
@@ -1237,7 +1263,7 @@ No guest appearances recorded.
 | --- | --- |
 | Executive Producer | Adam Silberman |
 | Lead Producer | Colin Ingram, Hello Entertainment |
-| Producer | Adam Silberman, Colin Ingram, Donovan Mannato, Hello Entertainment/David Garfinkle, MJE Productions, Patricia Lambrecht |
+| Producer | Adam Silberman, Colin Ingram, Donovan Mannato, Hello Entertainment / David Garfinkle, MJE Productions, Patricia Lambrecht |
 | producer | Adam Silberman |
 | producer (in association with) | Tony Marion |
 
@@ -1249,7 +1275,7 @@ No guest appearances recorded.
 | Advertising & Marketing | SpotCo |
 | Assistant Dance Captain | Afra Hines |
 | Assistant Stage Manager | Kate Croasdale, Matthew Lacey |
-| Associate Company Manager | Roseanna Sharrow |
+| Associate Company Manager | Roseanna M Sharrow, Roseanna Sharrow |
 | Associate General Manager | Steve Dow |
 | Company Manager | Shaun Moorman |
 | Dance Captain | James Brown III |
@@ -1257,6 +1283,8 @@ No guest appearances recorded.
 | General Manager | Bespoke Theatricals |
 | General Press Representative | The Hartman Group |
 | Marketing | SPOTCo, Inc. |
+| Moving Light Programmer | David Arch |
+| Musical Coordinator | Howard Joines |
 | Press Representative | Emily McGill, Juliana Hannett, Michael Hartman |
 | Production Manager | Aurora Productions |
 | Production Photographer | Joan Marcus |
@@ -1272,6 +1300,7 @@ No guest appearances recorded.
 | --- | --- |
 | Bass | Randy Landau |
 | Cello | Jeanne LeBlanc |
+| Concert Master | Elizabeth Lim Dutton |
 | Concertmaster | Elizabeth Lim Dutton |
 | Drums | Howard Joines |
 | Guitar | Eric B Davis, JJ McGeehan |

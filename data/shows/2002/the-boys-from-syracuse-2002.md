@@ -367,7 +367,7 @@ people:
       name: "David Loud"
       person_id: "22008"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Don Sebesky"
       person_id: "24103"
     - department: "writing"
@@ -923,9 +923,9 @@ No guest appearances recorded.
 | Composer | Richard Rodgers |
 | Conductor | David Loud |
 | Lyricist | Lorenz Hart |
-| Music orchestrated by | Don Sebesky |
 | Musical Director | David Loud |
 | Orchestrations | Don Sebesky |
+| Orchestrator | Don Sebesky |
 | Vocal Arrangements | David Loud |
 | Vocal arrangements by | David Loud |
 | associate conductor | Ethyl Will |

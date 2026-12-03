@@ -109,6 +109,10 @@ people:
       role: "Playwright"
       name: "Arthur Miller"
       person_id: "7189"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Miller"
+      person_id: "7189"
     - department: "direction"
       role: "producer (executive director, roundabout theatre company)"
       name: "Julia C Levy"
@@ -153,6 +157,22 @@ people:
       role: "Executive Director, Roundabout Theatre Company"
       name: "Julia C Levy"
       person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "Elizabeth Kandel"
+      person_id: "pbp-elizabethkandel"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Christopher Nave, CFRE"
+      person_id: "ibdbp-christophernavecfre"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
+    - department: "direction"
+      role: "Roundabout Adams Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
     - department: "design"
       role: "lighting designer"
       name: "David Weiner"
@@ -217,6 +237,54 @@ people:
       role: "Associate Sound Designer"
       name: "Sam Kusnetz"
       person_id: "pbp-samkusnetz"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Sarah J Holden"
+      person_id: "98740"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David Weiner"
+      person_id: "22412"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Rob Milburn"
+      person_id: "93612"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Michael Bodeen"
+      person_id: "pbp-michaelbodeen"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Jill Astmann Karol"
+      person_id: "pbp-jillastmannkarol"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Erica Hemminger"
+      person_id: "31299"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "David Crowley"
+      person_id: "pbp-davidcrowley"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Aaron Porter"
+      person_id: "pbp-aaronporter"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Sam Kusnetz"
+      person_id: "pbp-samkusnetz"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Grace Laubacher"
+      person_id: "pbp-gracelaubacher"
   producers:
     - role: "producer"
       name: "Roundabout Theatre Company"
@@ -288,6 +356,21 @@ people:
     - role: "General Manager, Roundabout Theatre Company"
       name: "Sydney Beers"
       person_id: "102516"
+    - role: "\"The Price\" General Manager"
+      name: "Denise Cooper"
+      person_id: "22954"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Interactive Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -553,6 +636,10 @@ No music credits recorded.
 | Director of Marketing, Roundabout Theatre Company | Elizabeth Kandel |
 | Executive Director, Roundabout Theatre Company | Julia C Levy |
 | Founding Director, Roundabout Theatre Company | Gene Feist |
+| Roundabout Adams Associate Artistic Director | Scott Ellis |
+| Roundabout Director of Development | Christopher Nave, CFRE |
+| Roundabout Director of Marketing | Elizabeth Kandel |
+| Roundabout Founding Director | Gene Feist |
 | director | Terry Kinney |
 | producer (artistic director/ceo, roundabout theatre company) | Todd Haimes |
 | producer (executive director, roundabout theatre company) | Julia C Levy |
@@ -561,16 +648,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design by | Grace Laubacher |
 | Assistant Set Designer | Grace Laubacher |
+| Associate Costume Design by | David Crowley |
 | Associate Costume Designer | David Crowley |
+| Associate Lighting Design by | Aaron Porter |
 | Associate Lighting Designer | Aaron Porter |
+| Associate Scenic Design by | Erica Hemminger |
 | Associate Set Designer | Erica Hemminger |
+| Associate Sound Design by | Sam Kusnetz |
 | Associate Sound Designer | Sam Kusnetz |
 | Costume Design | Sarah J Holden |
+| Costume Designer | Sarah J Holden |
 | Hair Design | Tom Watson |
+| Hair Designer | Tom Watson |
 | Lighting Design | David Weiner |
+| Lighting Designer | David Weiner |
+| Make-up Designer | Jill Astmann Karol |
 | Makeup Designer | Jill Astmann Karol |
+| Scenic Designer | Derek McLane |
 | Sound Design | Michael Bodeen, Rob Milburn |
+| Sound Designer | Michael Bodeen, Rob Milburn |
 | costume designer | Sarah J Holden |
 | hair designer | Tom Watson |
 | lighting designer | David Weiner |
@@ -590,13 +688,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| "The Price" General Manager | Denise Cooper |
+| Advertising | SPOTCo, Inc. |
 | Assistant Stage Manager | Katherine Shea |
-| Casting | Jim Carnahan |
+| Casting | Jim Carnahan, Jim Carnahan C.S.A. |
 | Company Manager | Lee Poulin |
 | Dialect Coach | Stephen Gabis |
 | General Manager, Roundabout Theatre Company | Sydney Beers |
 | General Press Representative | Polk &amp; Co. |
+| Interactive Marketing | Situation Interactive |
 | Press Representative | Alexandra Cutler, Jeffrey Fauver, Jessica Johnson, Matt Polk |
+| Production Manager | Aurora Productions |
 | Production Stage Manager | Bess Marie Glorioso |
 | Props Supervisor | Kate Lundell |
 | The Price General Manager | Denise Cooper |
@@ -676,5 +778,6 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/the-price-american-airlines-theatre-2016-2017): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-price-507986): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

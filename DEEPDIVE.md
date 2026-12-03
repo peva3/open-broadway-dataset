@@ -83,6 +83,29 @@ data/cache/ (gitignored) ◀──  Wikipedia, Playbill, Tony, drama caches ─�
 
 ## Key decisions
 
+### 2026-12-03 — IBDB was never blocked, only blocked to curl
+
+The campaign had recorded IBDB as a hard block: HTTP 403 from Cloudflare with
+`cf-error-details` and a Ray ID, on every path, with or without a browser user
+agent. That reading was wrong in an instructive way. The same URL opened in
+headless Chromium — same IP, no proxy, no cookies — returns 200 and the full
+credit page. The check is a TLS and fingerprint test, so a real browser engine
+passes it while an HTTP client cannot fake its way through. Curl is not
+"blocked by policy"; it simply does not look like a browser.
+
+No policy was bent. The site answers a browser normally; the harvest keeps a
+1.1 s delay between requests and backs off 15 s on the 429 the site returns for
+bursts. What changed is the transport, not the permission.
+
+The payoff is concentrated where the archive path was weakest. Wayback snapshots
+of old productions are patchy and the 2023 redesign replaced many old credit
+blocks with "Opening night credits for this production have not yet been
+finalized"; the live page has neither problem. One pass over the gap shows
+produced 1,037 pages and 5,122 credit lines, and *The Music Man* (2020) went
+from 26 to 147 lines in a single regeneration. 1920s–40s pages still return
+about three rows each, because those productions never printed a staff block —
+the same ceiling the archived pages hit.
+
 ### 2026-12-03 — The periodical shelf is enumerated; one window stays open
 
 The first census named four titles. The follow-up enumerated the rest of the

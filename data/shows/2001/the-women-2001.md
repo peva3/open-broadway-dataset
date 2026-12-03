@@ -550,19 +550,19 @@ people:
       name: "Gary Arave"
       person_id: "37670"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Michael Azzura"
       person_id: "78431"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Mattie Ullrich"
       person_id: "76826"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Jason Lyons"
       person_id: "53155"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Tony Smolenski IV"
       person_id: "105969"
   producers:
@@ -636,6 +636,9 @@ people:
     - role: "Roundabout General Manager"
       name: "Sydney Davolos"
       person_id: "102532"
+    - role: "Technical Supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -951,13 +954,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Mattie Ullrich |
+| Assistant Costume Design by | Mattie Ullrich |
 | Assistant Costume Designer | Mattie Ullrich |
-| Assistant Lighting Design | Jason Lyons |
+| Assistant Lighting Design by | Jason Lyons |
 | Assistant Lighting Designer | Jason Lyons |
-| Assistant Scenic Design | Michael Azzura |
+| Assistant Scenic Design by | Michael Azzura |
 | Assistant Scenic Designer | Michael Azzura |
-| Assistant Sound Design | Tony Smolenski IV |
+| Assistant Sound Design by | Tony Smolenski IV |
 | Assistant Sound Designer | Tony Smolenski IV |
 | Costume Design | Isaac Mizrahi |
 | Costume Designer | Isaac Mizrahi |
@@ -1002,6 +1005,7 @@ No guest appearances recorded.
 | Roundabout General Manager | Sydney Beers, Sydney Davolos |
 | Roundabout Technical Supervisor | Steve Beers |
 | Stage Manager | Valerie A Peterson |
+| Technical Supervisor | Steve Beers |
 | company manager | Jean Haring |
 | dialect coach | Stephen Gabis |
 | press representative | Boneau  Bryan Brown |

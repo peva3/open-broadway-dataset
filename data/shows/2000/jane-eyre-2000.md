@@ -390,7 +390,7 @@ people:
       name: "Steven Tyler"
       person_id: "101724"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Larry Hochman"
       person_id: "64720"
     - department: "writing"
@@ -533,6 +533,18 @@ people:
       role: "Projection Designer"
       name: "Peggy Eisenhauer"
       person_id: "88542"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Keith Gonzales"
+      person_id: "62978"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Devon Painter"
+      person_id: "23208"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Bobby Harrell"
+      person_id: "12287"
   producers:
     - role: "producer (in association with)"
       name: "Carolyn Kim McCarthy"
@@ -609,7 +621,7 @@ people:
       person_id: "pbp-musicartstechnologies"
     - role: "Music Preparation Supervisor"
       name: "Holly Carroll"
-      person_id: "pbp-hollycarroll"
+      person_id: "ibdbp-hollycarroll"
     - role: "Dance Captain"
       name: "Jayne Paterson"
       person_id: "53393"
@@ -658,6 +670,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Synthesizer Programmer"
+      name: "Music Arts Technologies, Inc."
+      person_id: "ibdbp-musicartstechnologiesinc"
     - role: "Casting"
       name: "Tara Rubin"
       person_id: "103088"
@@ -767,6 +782,10 @@ people:
     - instrument: "Violin"
       performer: "Mineko Yajima"
       person_id: "80233"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Regis Iandiorio"
+      person_id: "92076"
       chair: null
     - instrument: "Violin"
       performer: "Rebekah J. Johnson"
@@ -1230,9 +1249,9 @@ No guest appearances recorded.
 | Composer | Paul Gordon |
 | Conductor | Steven Tyler |
 | Lyricist | Paul Gordon |
-| Music orchestrated by | Larry Hochman |
 | Musical Director | Steven Tyler |
 | Orchestrations | Larry Hochman |
+| Orchestrator | Larry Hochman |
 | Vocal Arrangements | Steven Tyler |
 | Vocal and incidental music arrangements | Steven Tyler |
 | assistant conductor | Antony Geralis |
@@ -1253,8 +1272,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Devon Painter |
+| Assistant Costume Design by | Devon Painter |
 | Assistant Lighting Design | Bobby Harrell |
+| Assistant Lighting Design by | Bobby Harrell |
 | Associate Scenic Design | Keith Gonzales |
+| Associate Scenic Design by | Keith Gonzales |
 | Costume Design | Andreane Neofitou |
 | Costume Designer | Andreane Neofitou |
 | Lighting Design | Jules Fisher, Peggy Eisenhauer |
@@ -1301,7 +1323,7 @@ No guest appearances recorded.
 | Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski, The Publicity Office |
 | Production Stage Manager | Lori M Doyle |
 | Stage Manager | Debra A Acquavella |
-| Synthesizer Programmer | Music Arts Technologies |
+| Synthesizer Programmer | Music Arts Technologies, Music Arts Technologies, Inc. |
 | assistant company manager | Jacob Hauser |
 | assistant stage manager | David Sugarman |
 | casting | Tara Rubin |
@@ -1321,6 +1343,7 @@ No guest appearances recorded.
 | Bass | Mark Vanderpoel |
 | Cello | Leo Grinhauz |
 | Clarinet, Bass Clarinet | John J Moses |
+| Concert Master | Regis Iandiorio |
 | Concertmaster | Regis Iandiorio |
 | Flute, Alto Flute, Piccolo, Soprano Recorder | Helen Campo |
 | French Horn | Jerry W Peel |

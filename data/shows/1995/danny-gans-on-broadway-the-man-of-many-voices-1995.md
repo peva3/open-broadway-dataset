@@ -139,9 +139,6 @@ people:
     - role: "Press Representative"
       name: "The Pete Sanders Group"
       person_id: "pbp-thepetesandersgroup"
-    - role: "Advertising"
-      name: "LeDonne, Wilner, & Weiner, Inc."
-      person_id: "ibdbp-ledonnewilnerweinerinc"
     - role: "Press Associate"
       name: "Glenna Freedman"
       person_id: "41009"
@@ -312,7 +309,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
 | Company Manager | Steven M Levy |
 | General Manager | Leo K Cohen |
 | General Press Representative | The Pete Sanders Group |

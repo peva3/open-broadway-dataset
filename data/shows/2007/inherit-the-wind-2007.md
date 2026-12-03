@@ -551,13 +551,25 @@ people:
       name: "David Van+Tieghem"
       person_id: "22374"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Jenny B Sawyers"
       person_id: "54639"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Michael O'Connor"
+      person_id: "79019"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Jill Bc Du Boff"
+      person_id: "55367"
   producers:
     - role: "producer"
       name: "Daryl Roth"
@@ -608,13 +620,13 @@ people:
       name: "Boyett Ostar Productions"
       person_id: "12551"
     - role: "Producer"
-      name: "Jon Avnet/Ralph Guild"
+      name: "Jon Avnet / Ralph Guild"
       person_id: "ibdbp-jonavnetralphguild"
     - role: "Producer"
-      name: "Debra Black/Daryl Roth"
+      name: "Debra Black / Daryl Roth"
       person_id: "ibdbp-debrablackdarylroth"
     - role: "Producer"
-      name: "Bill Rollnick/Nancy Ellison Rollnick"
+      name: "Bill Rollnick / Nancy Ellison Rollnick"
       person_id: "ibdbp-billrollnicknancyellisonrollnick"
     - role: "Producer"
       name: "Stephanie McClelland"
@@ -692,6 +704,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Lighting Programmer"
+      name: "Marc Polimeni"
+      person_id: "72042"
     - role: "Production Manager"
       name: "Colleen Houlehen"
       person_id: "ibdbp-colleenhoulehen"
@@ -1123,13 +1138,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Costume Design | Matthew Pachtman |
+| Associate Costume Design by | Matthew Pachtman |
 | Associate Lighting Design | Michael O'Connor |
-| Associate Scenic Design | Jenny B Sawyers, Jenny Sawyers |
+| Associate Lighting Design by | Michael O'Connor |
+| Associate Scenic Design | Jenny Sawyers |
+| Associate Scenic Design by | Jenny B Sawyers |
 | Associate Sound Design | Jill Bc Du Boff |
+| Associate Sound Design by | Jill Bc Du Boff |
 | Costume Design | Santo Loquasto |
 | Costume Designer | Santo Loquasto |
 | Hair Design | Paul Huntley |
-| Hair and Wig Design by | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Brian MacDevitt |
 | Lighting Designer | Brian MacDevitt |
 | Scenic Designer | Santo Loquasto |
@@ -1149,7 +1168,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Judith Resnick |
-| Producer | Bill Rollnick, Bill Rollnick/Nancy Ellison Rollnick, Bob Boyett, Boyett Ostar Productions, Daryl Roth, Debra Black, Debra Black/Daryl Roth, Jon Avnet, Jon Avnet/Ralph Guild, Lawrence Horowitz, Nancy Ellison Rollnick, Ostar Productions, Ralph Guild, Roy Furman, Stephanie McClelland, Stephanie P McClelland, The Shubert Organization |
+| Producer | Bill Rollnick, Bill Rollnick / Nancy Ellison Rollnick, Bob Boyett, Boyett Ostar Productions, Daryl Roth, Debra Black, Debra Black / Daryl Roth, Jon Avnet, Jon Avnet / Ralph Guild, Lawrence Horowitz, Nancy Ellison Rollnick, Ostar Productions, Ralph Guild, Roy Furman, Stephanie McClelland, Stephanie P McClelland, The Shubert Organization |
 | associate producer | Judith Resnick |
 | producer | Daryl Roth |
 
@@ -1162,6 +1181,7 @@ No guest appearances recorded.
 | Company Manager | Gregg Arst |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Aperture Public Relations |
+| Lighting Programmer | Marc Polimeni |
 | Marketing | HHC Marketing |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Danielle Crinnion, Jackie Green |
 | Production Manager | Colleen Houlehen, Jackie Prats, Tech Production Services, Inc. |

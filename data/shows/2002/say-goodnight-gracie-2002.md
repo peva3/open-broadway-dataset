@@ -159,6 +159,10 @@ people:
       role: "Wig Designer"
       name: "Bob Kelly"
       person_id: "12050"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Eric Renschler"
+      person_id: "31232"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -275,9 +279,6 @@ people:
     - role: "Additional casting by"
       name: "Rush and Super Casting, Ltd"
       person_id: "pbp-rushandsupercastingltd"
-    - role: "Press Representative"
-      name: "Peter Cromarty & Company"
-      person_id: "ibdbp-petercromartycompany"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -709,6 +710,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design by | Eric Renschler |
 | Assistant Scenic Designer | Eric Renschler |
 | Lighting Design | Howard Werner |
 | Lighting Designer | Howard Werner |
@@ -743,7 +745,6 @@ No guest appearances recorded.
 | General Manager | RichardsCliman Inc |
 | General Press Representative | Peter Cromarty |
 | Marketing | Leanne Schanzer Promotions |
-| Press Representative | Peter Cromarty & Company |
 | Production Stage Manager | Tina M Newhauser |
 | Promotions | Leanne Schanzer Promotions |
 | Technical Supervisor | Larry Morley |

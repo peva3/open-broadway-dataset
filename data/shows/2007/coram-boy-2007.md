@@ -443,10 +443,6 @@ people:
       role: "Principal Conductor"
       name: "Constantine Kitsopoulos"
       person_id: "19631"
-    - department: "music"
-      role: "Associate Conductor"
-      name: "Chip Prince"
-      person_id: "17638"
     - department: "writing"
       role: "playwright (adaptation)"
       name: "Helen Edmundson"
@@ -461,6 +457,10 @@ people:
       person_id: "105523"
     - department: "writing"
       role: "UK Dramaturg"
+      name: "Tom Morris"
+      person_id: "105523"
+    - department: "writing"
+      role: "Coram Boy U.K. Dramaturg"
       name: "Tom Morris"
       person_id: "105523"
     - department: "direction"
@@ -636,27 +636,23 @@ people:
       name: "ACME Sound Partners"
       person_id: "444"
     - department: "design"
-      role: "Sound Design Recreated By"
-      name: "Nevin Steinberg"
-      person_id: "84483"
-    - department: "design"
-      role: "U.S. Hair & Wig Design"
+      role: "Wig Designer"
       name: "David H Lawrence"
       person_id: "21808"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Paul Weimer"
       person_id: "88082"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Ted LeFevre"
       person_id: "pbp-tedlefevre"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Scott Traugott"
       person_id: "99074"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Pamela Kupper"
       person_id: "86657"
     - department: "design"
@@ -664,7 +660,7 @@ people:
       name: "Nick Simmons"
       person_id: "pbp-nicksimmons"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Nick Borisjuk"
       person_id: "84646"
   producers:
@@ -747,11 +743,14 @@ people:
       name: "Stephanie McClelland"
       person_id: "ibdbp-stephaniemcclelland"
     - role: "Producer"
-      name: "Debra Black/Daryl Roth"
+      name: "Debra Black / Daryl Roth"
       person_id: "ibdbp-debrablackdarylroth"
     - role: "Producer"
-      name: "Eric Falkenstein/Ralph Guild"
+      name: "Eric Falkenstein / Ralph Guild"
       person_id: "ibdbp-ericfalkensteinralphguild"
+    - role: "Producer"
+      name: "Élan McAllister / Allan S. Gordon"
+      person_id: "ibdbp-elanmcallisterallansgordon"
   crew:
     - role: "general manager"
       name: "Ltd. 101 Productions"
@@ -855,6 +854,9 @@ people:
     - role: "Production Photographer"
       name: "Joan Marcus"
       person_id: "55972"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -1341,7 +1343,7 @@ No guest appearances recorded.
 | --- | --- |
 | Additional Vocal Arrangements | Derek Barnes |
 | Additional Vocal Arrangements by | Derek Barnes |
-| Associate Conductor | Chip Prince, Warren "Chip" Prince |
+| Associate Conductor | Warren "Chip" Prince |
 | Composer | Adrian Sutton |
 | Conductor | Constantine Kitsopoulos |
 | Musical Director | Constantine Kitsopoulos |
@@ -1369,12 +1371,12 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Costume Design | Brian Russman, Cory Ching, Robert J Martin |
 | Assistant Lighting Designer | Pamela Kupper |
-| Associate Costume Design | Scott Traugott |
+| Associate Costume Design by | Scott Traugott |
 | Associate Costume Designer | Scott Traugott |
-| Associate Lighting Design | Pamela Kupper |
-| Associate Scenic Design | Paul Weimer, Ted LeFevre |
+| Associate Lighting Design by | Pamela Kupper |
+| Associate Scenic Design by | Paul Weimer, Ted LeFevre |
 | Associate Scenic Designer | Paul Weimer, Ted LeFevre |
-| Associate Sound Design | Nick Borisjuk |
+| Associate Sound Design by | Nick Borisjuk |
 | Associate Sound Designer | Nick Borisjuk |
 | Costume Design | Melly Still, Ti Green |
 | Costume Designer | Melly Still, Ti Green |
@@ -1386,11 +1388,11 @@ No guest appearances recorded.
 | Scenic Design | Melly Still, Ti Green |
 | Scenic Designer | Melly Still, Ti Green |
 | Sound Design Re-creation | ACME Sound Partners |
-| Sound Design Recreated By | ACME Sound Partners, Nevin Steinberg |
+| Sound Design Recreated By | ACME Sound Partners |
 | U.K. Associate Lighting Designer | Nick Simmons |
-| U.S. Hair & Wig Design | David H Lawrence |
 | UK Associate Lighting Design | Nick Simmons |
 | Wig Design | David H Lawrence |
+| Wig Designer | David H Lawrence |
 | associate costume designer | Scott Traugott |
 | associate lighting designer | Pamela Kupper |
 | associate scenic designer | Paul Weimer |
@@ -1408,7 +1410,7 @@ No guest appearances recorded.
 | --- | --- |
 | Co-Producer | Bill Rollnick, CPI Entertainment, Harriet Newman Leve, JAM Theatricals, Jamie deRoy, Laurence Braun, Nancy Ellison Rollnick, Ron Nicynski |
 | Original Producer | National Theatre |
-| Producer | Allan S. Gordon, Bob Boyett, Boyett Ostar Productions, Daryl Roth, Debra Black, Debra Black/Daryl Roth, Elan McAllister, Eric Falkenstein, Eric Falkenstein/Ralph Guild, Lawrence Horowitz, Ostar Productions, Ralph Guild, Roy Furman, Stephanie McClelland, Stephanie P McClelland, The Shubert Organization |
+| Producer | Allan S. Gordon, Bob Boyett, Boyett Ostar Productions, Daryl Roth, Debra Black, Debra Black / Daryl Roth, Elan McAllister, Eric Falkenstein, Eric Falkenstein / Ralph Guild, Lawrence Horowitz, Ostar Productions, Ralph Guild, Roy Furman, Stephanie McClelland, Stephanie P McClelland, The Shubert Organization, Élan McAllister / Allan S. Gordon |
 | producer | Daryl Roth |
 | producer (in association with) | JAM Theatricals |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1427,6 +1429,7 @@ No guest appearances recorded.
 | General Press Representative | Adrian Bryan Brown, Aperture Public Relations, Ian Bjorklund, Joe Perrotta |
 | Marketing | HHC Marketing |
 | Music Preparation | Anixter Rice Music Services |
+| Musical Coordinator | John Miller |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Ian Bjorklund, Joe Perrotta |
 | Production Manager | David Benken |
 | Production Photographer | Joan Marcus |

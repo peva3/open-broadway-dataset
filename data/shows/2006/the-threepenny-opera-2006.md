@@ -185,7 +185,67 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Understudy/Swing"
+      performer: "Nehal Joshi"
+      person_id: "84087"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Valisia Lekae Little"
+      person_id: "ibdbp-valisialekaelittle"
+      covers: null
+      start: null
+      end: null
+    - character: "Filch"
+      performer: "Adam Alexi Malle"
+      person_id: "751"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Peachum"
+      performer: "Terry Burrell"
+      person_id: "103520"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Peachum"
+      performer: "David Cale"
+      person_id: "21591"
+      covers: null
+      start: null
+      end: null
+    - character: "Macheath"
+      performer: "Romain Frugé"
+      person_id: "95568"
+      covers: null
+      start: null
+      end: null
+    - character: "Tiger Brown"
+      performer: "John Herrera"
+      person_id: "57712"
+      covers: null
+      start: null
+      end: null
+    - character: "Jenny"
+      performer: "Maureen Moore"
+      person_id: "77080"
+      covers: null
+      start: null
+      end: null
+    - character: "Polly Peachum"
+      performer: "Brooke Sunny Moriber"
+      person_id: "13076"
+      covers: null
+      start: null
+      end: null
+    - character: "Lucy Brown"
+      performer: "Lucas Steele"
+      person_id: "69746"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -197,6 +257,30 @@ people:
       role: "associate conductor"
       name: "Paul Raiman"
       person_id: "87927"
+    - department: "music"
+      role: "Composer"
+      name: "Kurt Weill"
+      person_id: "64241"
+    - department: "music"
+      role: "Lyricist"
+      name: "Bertolt Brecht"
+      person_id: "10069"
+    - department: "music"
+      role: "Original orchestrations by"
+      name: "Kurt Weill"
+      person_id: "64241"
+    - department: "music"
+      role: "Musical Director"
+      name: "Kevin Stites"
+      person_id: "63724"
+    - department: "music"
+      role: "Associate Musical Director"
+      name: "Paul Raiman"
+      person_id: "87927"
+    - department: "music"
+      role: "Conductor"
+      name: "Kevin Stites"
+      person_id: "63724"
     - department: "writing"
       role: "source material (based on translation)"
       name: "Elisabeth Hauptmann"
@@ -205,6 +289,10 @@ people:
       role: "source material (based on operetta)"
       name: "John Gay"
       person_id: "57539"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Bertolt Brecht"
+      person_id: "10069"
     - department: "direction"
       role: "choreographer"
       name: "Aszure Barton"
@@ -233,6 +321,30 @@ people:
       role: "assistant choreographer"
       name: "William Briscoe"
       person_id: "110298"
+    - department: "direction"
+      role: "Director"
+      name: "Scott Elliott"
+      person_id: "98959"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Aszure Barton"
+      person_id: "7526"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "William Briscoe"
+      person_id: "110298"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development / Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
     - department: "design"
       role: "make-up designer"
       name: "Chantel Miller"
@@ -281,10 +393,57 @@ people:
       role: "associate sound designer"
       name: "Tony Smolenski IV"
       person_id: "105969"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Isaac Mizrahi"
+      person_id: "48860"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jason Lyons"
+      person_id: "53155"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Ken Travis"
+      person_id: "63239"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Shoko Kambara"
+      person_id: "99984"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Courtney Logan"
+      person_id: "19908"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Jennifer Schriever"
+      person_id: "54603"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Tony Smolenski IV"
+      person_id: "105969"
+    - department: "design"
+      role: "Second Assistant Costume Designer"
+      name: "David Withrow"
+      person_id: "22429"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Chantel Miller"
+      person_id: "15814"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -322,6 +481,36 @@ people:
     - role: "moving light programmer"
       name: "Victor Seastone"
       person_id: "107234"
+    - role: "Moving Light Programmer"
+      name: "Victor Seastone"
+      person_id: "107234"
+    - role: "Roundabout General Manager"
+      name: "Sydney Beers"
+      person_id: "102516"
+    - role: "Company Manager"
+      name: "Nichole Larson"
+      person_id: "84633"
+    - role: "Assistant Company Manager"
+      name: "Allyn Bard Rathus"
+      person_id: "3895"
+    - role: "Production Stage Manager"
+      name: "Peter Hanson"
+      person_id: "89208"
+    - role: "Roundabout Technical Supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
+    - role: "Stage Manager"
+      name: "Jon Krause"
+      person_id: "59039"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "The Eliran Murphy Group, Ltd."
+      person_id: "ibdbp-theeliranmurphygroupltd"
   orchestra:
     - instrument: "percussion/drums"
       performer: "Charles Descarfino"
@@ -350,6 +539,46 @@ people:
     - instrument: "trumpets"
       performer: "Timothy Schadt"
       person_id: "105097"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Eddie Salkin"
+      person_id: "26813"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Roger Rosenberg"
+      person_id: "95458"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Timothy Schadt"
+      person_id: "105097"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Matthew Peterson"
+      person_id: "76753"
+      chair: null
+    - instrument: "Tenor Trombone"
+      performer: "Johannes Pfannkuch"
+      person_id: "56707"
+      chair: null
+    - instrument: "Cello and Accordion"
+      performer: "Charles duChateau"
+      person_id: "17185"
+      chair: null
+    - instrument: "Guitar, Hawaiian Guitar, Banjo, and Mandolin"
+      performer: "Greg Utzig"
+      person_id: "41919"
+      chair: null
+    - instrument: "Harmonium, Celeste, and Piano"
+      performer: "Paul Raiman"
+      person_id: "87927"
+      chair: null
+    - instrument: "Percussion/Drums"
+      performer: "Charles Descarfino"
+      person_id: "16169"
+      chair: null
+    - instrument: "String Bass"
+      performer: "Richard Sarpola"
+      person_id: "93119"
       chair: null
   replacements: []
   guest_appearances: []
@@ -485,11 +714,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -573,7 +800,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Filch | Adam Alexi Malle | Understudy/Swing |
+| Jenny | Maureen Moore | Understudy/Swing |
+| Lucy Brown | Lucas Steele | Understudy/Swing |
+| Macheath | Romain Frugé | Understudy/Swing |
+| Mr. Peachum | David Cale | Understudy/Swing |
+| Mrs. Peachum | Terry Burrell | Understudy/Swing |
+| Polly Peachum | Brooke Sunny Moriber | Understudy/Swing |
+| Tiger Brown | John Herrera | Understudy/Swing |
+| Understudy/Swing | Nehal Joshi | Understudy/Swing |
+| Understudy/Swing | Valisia Lekae Little | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -587,6 +825,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Musical Director | Paul Raiman |
+| Composer | Kurt Weill |
+| Conductor | Kevin Stites |
+| Lyricist | Bertolt Brecht |
+| Musical Director | Kevin Stites |
+| Original orchestrations by | Kurt Weill |
 | associate conductor | Paul Raiman |
 | conductor | Kevin Stites |
 
@@ -594,6 +838,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | William Briscoe |
+| Choreographer | Aszure Barton |
+| Director | Scott Elliott |
+| Roundabout Associate Artistic Director | Scott Ellis |
+| Roundabout Director of Artistic Development / Casting | Jim Carnahan |
+| Roundabout Director of Marketing | David B Steffen |
 | assistant choreographer | William Briscoe |
 | assistant director | Marie Masters |
 | choreographer | Aszure Barton |
@@ -606,6 +856,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design by | Courtney Logan |
+| Assistant Lighting Design by | Jennifer Schriever |
+| Assistant Scenic Design by | Shoko Kambara |
+| Associate Sound Design by | Tony Smolenski IV |
+| Costume Designer | Isaac Mizrahi |
+| Hair and Wig Designer | Paul Huntley |
+| Lighting Designer | Jason Lyons |
+| Make-up Designer | Chantel Miller |
+| Scenic Designer | Derek McLane |
+| Second Assistant Costume Designer | David Withrow |
+| Sound Designer | Ken Travis |
 | assistant costume designer | Courtney Logan |
 | assistant lighting designer | Jennifer Schriever |
 | assistant scenic designer | Shoko Kambara |
@@ -623,12 +884,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Roundabout Theatre Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Eliran Murphy Group, Ltd. |
+| Assistant Company Manager | Allyn Bard Rathus |
+| Company Manager | Nichole Larson |
+| Moving Light Programmer | Victor Seastone |
+| Musical Coordinator | John Miller |
+| Press Representative | Boneau  Bryan Brown |
+| Production Stage Manager | Peter Hanson |
+| Roundabout General Manager | Sydney Beers |
+| Roundabout Technical Supervisor | Steve Beers |
+| Stage Manager | Jon Krause |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant company manager | Allyn Bard Rathus |
 | company manager | Nichole Larson |
@@ -646,6 +918,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Cello and Accordion | Charles duChateau |
+| Guitar, Hawaiian Guitar, Banjo, and Mandolin | Greg Utzig |
+| Harmonium, Celeste, and Piano | Paul Raiman |
+| Percussion/Drums | Charles Descarfino |
+| Reeds | Eddie Salkin, Roger Rosenberg |
+| String Bass | Richard Sarpola |
+| Tenor Trombone | Johannes Pfannkuch |
+| Trumpets | Matthew Peterson, Timothy Schadt |
 | cello and accordion | Charles duChateau |
 | guitar, hawaiian guitar, banjo, and mandolin | Greg Utzig |
 | percussion/drums | Charles Descarfino |
@@ -714,15 +994,13 @@ Scene 4: "Thursday afternoon: Mac the Knife takes leave of his wife and flees fr
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Threepenny Opera](https://en.wikipedia.org/wiki/The_Threepenny_Opera) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-threepenny-opera-392567): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

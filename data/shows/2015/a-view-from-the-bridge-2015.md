@@ -237,15 +237,15 @@ people:
       name: "Tom Gibbons"
       person_id: "105402"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Jerome Martin"
       person_id: "54823"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Jake DeGroot"
       person_id: "51086"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Chris Cronin"
       person_id: "17689"
   producers:
@@ -330,12 +330,6 @@ people:
     - role: "Executive Producer"
       name: "John Johnson"
       person_id: "57844"
-    - role: "Producer"
-      name: "Jay Alix & Una Jackman"
-      person_id: "ibdbp-jayalixunajackman"
-    - role: "Producer"
-      name: "JFL Theatricals"
-      person_id: "50026"
   crew:
     - role: "general manager"
       name: "Joey+Parnes+Productions"
@@ -400,6 +394,9 @@ people:
     - role: "Stage Manager"
       name: "Dean R Greer"
       person_id: "22589"
+    - role: "Moving Light Programmer"
+      name: "Greg Purnell"
+      person_id: "ibdbp-gregpurnell"
     - role: "General Manager"
       name: "Joey+Parnes+Productions"
       person_id: "56666"
@@ -877,11 +874,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Lighting Design | Jake DeGroot |
+| Associate Lighting Design by | Jake DeGroot |
 | Associate Lighting Designer | Jake DeGroot |
-| Associate Scenic Design | Jerome Martin |
+| Associate Scenic Design by | Jerome Martin |
 | Associate Scenic Designer | Jerome Martin |
-| Associate Sound Design | Chris Cronin |
+| Associate Sound Design by | Chris Cronin |
 | Associate Sound Designer | Christopher Cronin |
 | Costume Design | An D'Huys |
 | Costume Designer | An D'Huys |
@@ -900,7 +897,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
-| Producer | Amanda Lipitz, Daryl Roth, Eli Bush, Heni Koenigsberg, JFL Theatricals, Jay Alix & Una Jackman, Jay Alix &amp; Una Jackman, John Gore, Jon B Platt, Just+For+Laughs+Theatricals, Lincoln Center Theater, Peter May, Robert G Bartner, Roger Berlind, Roy Furman, Ruth Hendel, Scott M. Delman, Scott Rudin, Sonia Friedman, Spring Sirkin, Stephanie P McClelland, The Young Vic, William Berlind |
+| Producer | Amanda Lipitz, Daryl Roth, Eli Bush, Heni Koenigsberg, Jay Alix &amp; Una Jackman, John Gore, Jon B Platt, Just+For+Laughs+Theatricals, Lincoln Center Theater, Peter May, Robert G Bartner, Roger Berlind, Roy Furman, Ruth Hendel, Scott M. Delman, Scott Rudin, Sonia Friedman, Spring Sirkin, Stephanie P McClelland, The Young Vic, William Berlind |
 | executive producer | Sue Wagner |
 | producer | JFL Theatricals |
 | producer (originally produced by) | Young Vic |
@@ -916,6 +913,7 @@ No music credits recorded.
 | Dialect Coach | Kate Wilson |
 | General Manager | Joey+Parnes+Productions |
 | General Press Representative | Philip+Rinaldi+Publicity |
+| Moving Light Programmer | Greg Purnell |
 | Press Representative | Amanda Kaus, Christopher Pineda, Juliana Hannett, Philip Rinaldi, Steven Rowe, Thomas Raynor |
 | Production Manager | Aurora Productions |
 | Production Photographer | Jan Versweyveld |

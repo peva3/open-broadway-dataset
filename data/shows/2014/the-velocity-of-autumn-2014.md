@@ -173,31 +173,31 @@ people:
       name: "Darron L West"
       person_id: "21339"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Edward Pierce"
       person_id: "28208"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Nick Francone"
       person_id: "84663"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Jen Price"
       person_id: "54396"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Nancy Palmatier"
       person_id: "83559"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Charles Coes"
       person_id: "16096"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Amanda Zieve"
       person_id: "4210"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Beth Lake"
       person_id: "pbp-bethlake"
   producers:
@@ -267,27 +267,6 @@ people:
     - role: "Associate Producer"
       name: "Michael Rubenstein"
       person_id: "pbp-michaelrubenstein"
-    - role: "Producer"
-      name: "Larry Kaye & HOP Theatricals"
-      person_id: "ibdbp-larrykayehoptheatricals"
-    - role: "Producer"
-      name: "Van Dean & The Broadway Consortium"
-      person_id: "ibdbp-vandeanthebroadwayconsortium"
-    - role: "Producer"
-      name: "Joan Raffe & Jhett Tolentino"
-      person_id: "ibdbp-joanraffejhetttolentino"
-    - role: "Producer"
-      name: "Catherine & Fred Adler"
-      person_id: "ibdbp-catherinefredadler"
-    - role: "Associate Producer"
-      name: "Joan & Marvin Rosenberg"
-      person_id: "ibdbp-joanmarvinrosenberg"
-    - role: "Associate Producer"
-      name: "Sharleen Cooper Cohen/John Perkoff & Michelle Schaap"
-      person_id: "ibdbp-sharleencoopercohenjohnperkoffmichelleschaap"
-    - role: "Associate Producer"
-      name: "Craig J. Horsley/Michael Rubenstein"
-      person_id: "ibdbp-craigjhorsleymichaelrubenstein"
   crew:
     - role: "general manager"
       name: "Foresight Theatrical"
@@ -340,19 +319,22 @@ people:
     - role: "Production Photographer"
       name: "Joan Marcus"
       person_id: "55972"
+    - role: "Lighting Programmer"
+      name: "Alan Schuster"
+      person_id: "pbp-alanschuster"
     - role: "General Manager"
       name: "Mark D Shacket"
       person_id: "74606"
-    - role: "Press Representative"
-      name: "Polk  Co"
-      person_id: "90270"
+    - role: "Technical Supervisor"
+      name: "Juniper Street Productions"
+      person_id: "61541"
     - role: "Advertising"
       name: "AKA"
       person_id: "pbp-aka"
     - role: "Marketing"
       name: "AKA"
       person_id: "pbp-aka"
-    - role: "Website Design & Internet Marketing"
+    - role: "Internet Marketing"
       name: "AKA"
       person_id: "pbp-aka"
   orchestra: []
@@ -534,15 +516,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Amanda Zieve |
+| Assistant Lighting Design by | Amanda Zieve |
 | Assistant Lighting Designer | Amanda Zieve |
-| Assistant Sound Design | Beth Lake |
+| Assistant Sound Design by | Beth Lake |
 | Assistant Sound Designer | Beth Lake |
-| Associate Costume Design | Nancy Palmatier |
+| Associate Costume Design by | Nancy Palmatier |
 | Associate Costume Designer | Nancy Palmatier |
-| Associate Scenic Design | Edward Pierce, Jen Price, Nick Francone |
+| Associate Scenic Design by | Edward Pierce, Jen Price, Nick Francone |
 | Associate Scenic Designer | Edward Pierce, Jennifer Price Fick, Nick Francone |
-| Associate Sound Design | Charles Coes |
+| Associate Sound Design by | Charles Coes |
 | Associate Sound Designer | Charles Coes |
 | Costume Design | Linda Cho |
 | Costume Designer | Linda Cho |
@@ -563,8 +545,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Craig J. Horsley, Craig J. Horsley/Michael Rubenstein, Joan & Marvin Rosenberg, Joan and Marvin Rosenberg, John Perkoff &amp; Michelle Schaap, Kimberly Loren Eaton, Lauren Class Schneider, Michael Rubenstein, Sharleen Cooper Cohen, Sharleen Cooper Cohen/John Perkoff & Michelle Schaap |
-| Producer | Catherine & Fred Adler, Catherine Adler, Dominick LaRuffa, Jr., Frederick R. Adler, Hop Theatricals, Joan Raffe & Jhett Tolentino, Joan Raffe &amp; Jhett Tolentino, KIRN Productions, Larry Kaye, Larry Kaye & HOP Theatricals, Michael J. Moritz, Jr., Rob Hinderliter, The Broadway Consortium, Van Dean, Van Dean & The Broadway Consortium |
+| Associate Producer | Craig J. Horsley, Joan and Marvin Rosenberg, John Perkoff &amp; Michelle Schaap, Kimberly Loren Eaton, Lauren Class Schneider, Michael Rubenstein, Sharleen Cooper Cohen |
+| Producer | Catherine Adler, Dominick LaRuffa, Jr., Frederick R. Adler, Hop Theatricals, Joan Raffe &amp; Jhett Tolentino, KIRN Productions, Larry Kaye, Michael J. Moritz, Jr., Rob Hinderliter, The Broadway Consortium, Van Dean |
 | associate producer | Lauren Class Schneider |
 | producer | Jhett Tolentino |
 | producer (in association with) | James Valletti, Jonathan Demar |
@@ -579,14 +561,16 @@ No music credits recorded.
 | Company Manager | Carol M. Oune |
 | General Manager | Foresight Theatrical, Mark D Shacket, Mark Shacket |
 | General Press Representative | Polk &amp; Co. |
+| Internet Marketing | AKA |
+| Lighting Programmer | Alan Schuster |
 | Marketing | AKA |
-| Press Representative | Colgan McNeil, Matt Polk, Polk  Co, Sasha Pensanti, Wayne Wolfe |
+| Press Representative | Colgan McNeil, Matt Polk, Sasha Pensanti, Wayne Wolfe |
 | Production Manager | Juniper Street Productions |
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | Bonnie L Becker |
 | Special Promotions | Jeffrey Solis |
 | Stage Manager | Scott Rowen |
-| Website Design & Internet Marketing | AKA |
+| Technical Supervisor | Juniper Street Productions |
 | casting | Geoff Josselson |
 | general manager | Foresight Theatrical |
 

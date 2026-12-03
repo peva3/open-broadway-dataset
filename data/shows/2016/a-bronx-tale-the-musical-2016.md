@@ -315,6 +315,12 @@ people:
       start: null
       end: null
     - character: "Understudy/Swing"
+      performer: "Trista Dollison"
+      person_id: "106195"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
       performer: "Michael Fatica"
       person_id: "78651"
       covers: null
@@ -446,7 +452,7 @@ people:
       name: "Glenn Slater"
       person_id: "40998"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Doug Besterman"
       person_id: "25574"
     - department: "music"
@@ -495,6 +501,10 @@ people:
       person_id: "pbp-stephenedlund"
     - department: "direction"
       role: "Associate Choreographer"
+      name: "Marc Kimelman"
+      person_id: "72016"
+    - department: "direction"
+      role: "Associate Choreographed by"
       name: "Marc Kimelman"
       person_id: "72016"
     - department: "design"
@@ -590,7 +600,7 @@ people:
       name: "Gareth Owen"
       person_id: "37598"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
     - department: "design"
@@ -598,31 +608,31 @@ people:
       name: "Anne Ford Coates"
       person_id: "5818"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Jared Rutherford"
       person_id: "pbp-jaredrutherford"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Mariah Hale"
       person_id: "73172"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Ryan O'Gara"
       person_id: "97551"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Josh Liebert"
       person_id: "60312"
     - department: "design"
-      role: "Associate Hair and Wig Design"
+      role: "Associate Hair and Wig Design by"
       name: "Giovanna Calabretta"
       person_id: "40659"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Tina McCartney"
       person_id: "pbp-tinamccartney"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Amanda Zieve"
       person_id: "4210"
   producers:
@@ -747,12 +757,24 @@ people:
     - role: "Company Manager"
       name: "Kimberly Shaw"
       person_id: "63863"
+    - role: "Moving Light Programmer"
+      name: "Sean Beach"
+      person_id: "99115"
     - role: "General Manager"
       name: "Dodger Management Group"
       person_id: "23691"
     - role: "Company Manager"
       name: "Miguel A. Ortiz"
       person_id: "ibdbp-miguelaortiz"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
+    - role: "Production Manager"
+      name: "Jeff Parvin"
+      person_id: "54211"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "Casting"
       name: "Tara Rubin Casting"
       person_id: "103089"
@@ -773,7 +795,7 @@ people:
       chair: null
     - instrument: "Musician"
       performer: "Adam Kaplan"
-      person_id: "pbp-adamkaplan"
+      person_id: "ibdbp-adamkaplan"
       chair: null
     - instrument: "Musician"
       performer: "Kimber Elayne Sprawl"
@@ -1673,6 +1695,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Sonny; Lorenzo | Charlie Marcus | Understudy/Swing |
 | Swing; Tyrone | Gerald Caesar | Understudy/Swing |
 | Tyrone | Gilbert L. Bailey II | Understudy/Swing |
+| Understudy/Swing | Trista Dollison | Understudy/Swing |
 | Understudy/Swing | Darius Wright | Understudy/Swing |
 | Understudy/Swing | Jhardon DiShon Milton | Understudy/Swing |
 | Understudy/Swing | Michael Fatica | Understudy/Swing |
@@ -1724,10 +1747,10 @@ No guest appearances recorded.
 | Composer | Alan Menken |
 | Conductor | Jonathan 'Smitti' Smith, Jonathan Smith |
 | Lyricist | Glenn Slater |
-| Music orchestrated by | Doug Besterman |
 | Musical Director | Jonathan Smith |
 | Musical Supervisor | Ron Melrose |
 | Orchestrations | Doug Besterman |
+| Orchestrator | Doug Besterman |
 | music supervisor and arranger | Ron Melrose |
 | musical director | Jonathan Smith |
 | orchestrator | Doug Besterman |
@@ -1736,6 +1759,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Marc Kimelman |
 | Associate Choreographer | Marc Kimelman |
 | Associate Director | Stephen Edlund |
 | Choreographer | Sergio Trujillo |
@@ -1748,24 +1772,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Tina McCartney |
+| Assistant Costume Design by | Tina McCartney |
 | Assistant Costume Designer | Tina McCartney |
-| Assistant Lighting Design | Amanda Zieve |
+| Assistant Lighting Design by | Amanda Zieve |
 | Assistant Lighting Designer | Amanda Zieve |
-| Associate Costume Design | Mariah Hale |
+| Associate Costume Design by | Mariah Hale |
 | Associate Costume Designer | Mariah Hale |
 | Associate Hair & Wig Designer | Giovanna Calabretta |
-| Associate Hair and Wig Design | Giovanna Calabretta |
-| Associate Lighting Design | Ryan O'Gara |
+| Associate Hair and Wig Design by | Giovanna Calabretta |
+| Associate Lighting Design by | Ryan O'Gara |
 | Associate Lighting Designer | Ryan O'Gara |
-| Associate Scenic Design | Jared Rutherford |
+| Associate Scenic Design by | Jared Rutherford |
 | Associate Scenic Designer | Jared Rutherford |
-| Associate Sound Design | Josh Liebert |
+| Associate Sound Design by | Josh Liebert |
 | Associate Sound Designer | Josh Liebert |
 | Costume Design | William Ivey Long |
 | Costume Designer | William Ivey Long |
 | Hair and Wig Design | Paul Huntley |
-| Hair and Wig Design by | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Howell Binkley |
 | Lighting Designer | Howell Binkley |
 | Make-up Designer | Anne Ford Coates |
@@ -1806,11 +1830,15 @@ No guest appearances recorded.
 | Fight Captain | Michael Barra, Wonu Ogunfowora |
 | General Manager | Dodger Management Group |
 | General Press Representative | Aperture Public Relations |
+| Moving Light Programmer | Sean Beach |
+| Musical Coordinator | John Miller |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Michelle Farabaugh, Susanne Tighe |
+| Production Manager | Jeff Parvin |
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | Beverly Jenkins, Michael Rico Cohen |
 | Promotions | Red Rising Marketing |
 | Stage Manager | Michael Rico Cohen, Paul J Smith |
+| Technical Supervisor | Hudson Theatrical Associates |
 | casting | Tara Rubin Casting |
 
 ## Orchestra

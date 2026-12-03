@@ -273,11 +273,11 @@ people:
       name: "Bob Dylan"
       person_id: "11977"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Michael Dansicker"
       person_id: "78581"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Bob Dylan"
       person_id: "11977"
     - department: "writing"
@@ -441,17 +441,49 @@ people:
       name: "Peter Hylenski"
       person_id: "89234"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Wilson Chin"
       person_id: "111878"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Jenny B Sawyers"
       person_id: "54639"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Costume Design by"
       name: "Mitchell Bloom"
       person_id: "81186"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Jeanne Koenig"
+      person_id: "53990"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Aland Henderson"
+      person_id: "1974"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Caroline Chao"
+      person_id: "14905"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Ben Krall"
+      person_id: "9236"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Hilary Manners"
+      person_id: "46961"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Carolyn Wong"
+      person_id: "15072"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "T J McEvoy"
+      person_id: "102803"
     - department: "design"
       role: "Make-up Designer"
       name: "Angelina Avallone"
@@ -506,13 +538,13 @@ people:
       name: "Rhoda Mayerson"
       person_id: "92386"
     - role: "Producer"
-      name: "Hal Luftig/Warren Trepp"
+      name: "Hal Luftig / Warren Trepp"
       person_id: "ibdbp-halluftigwarrentrepp"
     - role: "Producer"
-      name: "Rick Steiner/Mayerson Bell Staton Group"
+      name: "Rick Steiner / Mayerson Bell Staton Group"
       person_id: "ibdbp-ricksteinermayersonbellstatongroup"
     - role: "Producer"
-      name: "Jon B. Platt/Roland Sturm"
+      name: "Jon B. Platt / Roland Sturm"
       person_id: "ibdbp-jonbplattrolandsturm"
   crew:
     - role: "general manager"
@@ -614,6 +646,15 @@ people:
     - role: "Production Photographer"
       name: "Bruce Glikas"
       person_id: "pbp-bruceglikas"
+    - role: "Automated Lighting Programmer"
+      name: "Aland Henderson"
+      person_id: "1974"
+    - role: "Technical Supervisor"
+      name: "Smitty"
+      person_id: "100433"
+    - role: "Musical Coordinator"
+      name: "Howard Joines"
+      person_id: "47447"
     - role: "Casting"
       name: "Megan Larche"
       person_id: "77962"
@@ -623,6 +664,12 @@ people:
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
+    - role: "Production Assistant"
+      name: "James Valletti"
+      person_id: "52241"
+    - role: "Production Assistant"
+      name: "Jamie Greathouse"
+      person_id: "52342"
     - role: "Internet Marketing/Website Design"
       name: "Situation Marketing"
       person_id: "100363"
@@ -864,10 +911,10 @@ No guest appearances recorded.
 | Composer | Bob Dylan |
 | Conductor | Henry Aronson |
 | Lyricist | Bob Dylan |
-| Music orchestrated by | Bob Dylan, Michael Dansicker |
 | Musical Director | Henry Aronson |
 | Musical Supervisor | Michael Dansicker |
 | Orchestrations | Bob Dylan, Michael Dansicker |
+| Orchestrator | Bob Dylan, Michael Dansicker |
 | Vocal Arrangements | Michael Dansicker |
 | composer | Bob Dylan |
 | musical director | Henry Aronson |
@@ -890,14 +937,18 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Design | Ben Krall, Caroline Chao, Carolyn Wong, Hilary Manners |
+| Assistant Lighting Design by | Ben Krall, Caroline Chao, Carolyn Wong, Hilary Manners |
 | Assistant Sound Design | T J McEvoy |
+| Assistant Sound Design by | T J McEvoy |
 | Assistant to the Costume Designer | Sarah Sophia Turner |
 | Assistant to the Costume Designer - San Diego | Charlotte DeVaux Shields |
 | Assistant to the Set Designer - San Diego | Amanda Stephens |
-| Associate Costume Design | Matthew Pachtman, Mitchell Bloom |
+| Associate Costume Design | Matthew Pachtman |
 | Associate Costume Design - San Diego | Mitchell Bloom |
+| Associate Costume Design by | Matthew Pachtman, Mitchell Bloom |
 | Associate Lighting Design | Aland Henderson, Jeanne Koenig |
-| Associate Scenic Design | Jenny B Sawyers, Wilson Chin |
+| Associate Lighting Design by | Aland Henderson, Jeanne Koenig |
+| Associate Scenic Design by | Jenny B Sawyers, Wilson Chin |
 | Costume Design | Santo Loquasto |
 | Costume Designer | Santo Loquasto |
 | Lighting Design | Donald Holder |
@@ -923,7 +974,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Ginger Montel, Jesse Huot, Rhoda Mayerson |
-| Producer | Debra Black, East of Doheny, Hal Luftig, Hal Luftig/Warren Trepp, James L Nederlander, Jon B Platt, Jon B. Platt/Roland Sturm, Patrick Catullo, Rick Steiner, Rick Steiner/Mayerson Bell Staton Group, Roland Sturm, Terry Allen Kramer, The Mayerson Bell Staton Group, Warren Trepp |
+| Producer | Debra Black, East of Doheny, Hal Luftig, Hal Luftig / Warren Trepp, James L Nederlander, Jon B Platt, Jon B. Platt / Roland Sturm, Patrick Catullo, Rick Steiner, Rick Steiner / Mayerson Bell Staton Group, Roland Sturm, Terry Allen Kramer, The Mayerson Bell Staton Group, Warren Trepp |
 | associate producer | Ginger Montel |
 | producer | Warren Trepp |
 
@@ -934,17 +985,20 @@ No guest appearances recorded.
 | Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Stage Manager | Justin Scribner |
 | Associate Company Manager | Alexandra Gushin |
+| Automated Lighting Programmer | Aland Henderson |
 | Casting | Jack Bowdan, Jay Binder, Megan Larche, Megan Larche Dominick |
 | Company Manager | James Lawson |
 | Dance Captain | Alexander Brady |
 | General Manager | The Charlotte Wilcox Company |
 | General Press Representative | Adriana Douzos, Bill Coyle, Jeremy Shaffer, Shaffer Coyle Public Relations |
 | Internet Marketing/Website Design | Chris Powers, Damian Bazadona, Ian Bennett, Samantha Mobarek, Sara Fitzpatrick, Situation Marketing |
+| Musical Coordinator | Howard Joines |
 | Press Representative | Bill Coyle |
+| Production Assistant | James Valletti, Jamie Greathouse |
 | Production Photographer | Bruce Glikas, Richard Termine |
 | Production Stage Manager | Arthur Gaffin |
 | Stage Manager | David Sugarman |
-| Technical Supervisor | Smitty/Theatersmith, Inc. |
+| Technical Supervisor | Smitty, Smitty/Theatersmith, Inc. |
 | advertising | Inc. Spotco |
 | assistant stage manager | Justin Scribner |
 | associate company manager | Alexandra Gushin |

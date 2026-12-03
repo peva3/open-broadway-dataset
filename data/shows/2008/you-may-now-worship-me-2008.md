@@ -82,7 +82,7 @@ people:
       name: "Tom Kitt"
       person_id: "105470"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Tom Kitt"
       person_id: "105470"
     - department: "writing"
@@ -334,9 +334,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Music orchestrated by | Tom Kitt |
 | Musical Director | Tom Kitt |
 | Orchestrations | Tom Kitt |
+| Orchestrator | Tom Kitt |
 | orchestrator | Tom Kitt |
 
 ## Direction and Choreography

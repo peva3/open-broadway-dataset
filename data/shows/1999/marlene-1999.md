@@ -250,12 +250,6 @@ people:
     - role: "Associate Producer"
       name: "Herbert Goldsmith"
       person_id: "pbp-herbertgoldsmith"
-    - role: "Associate Producer"
-      name: "Mary Ellen Ashley"
-      person_id: "75733"
-    - role: "Associate Producer"
-      name: "Herbert Goldsmith Productions, Inc."
-      person_id: "ibdbp-herbertgoldsmithproductionsinc"
   crew:
     - role: "press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -320,9 +314,6 @@ people:
     - role: "Casting"
       name: "Ilene Starger C.S.A."
       person_id: "48134"
-    - role: "Press Representative"
-      name: "James LL Morrison & Associates"
-      person_id: "ibdbp-jamesllmorrisonassociates"
     - role: "Advertising"
       name: "Jon Bierman"
       person_id: "59010"
@@ -564,7 +555,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Alice Chebba Walsh, Anne L. Bernstein, Herbert Goldsmith, Herbert Goldsmith Productions, Inc., Jennifer Lee, Kimberly Vaughn, Mary Ellen Ashley, Mary Ellen Glass, Richard Samson |
+| Associate Producer | Alice Chebba Walsh, Anne L. Bernstein, Herbert Goldsmith, Jennifer Lee, Kimberly Vaughn, Mary Ellen Glass, Richard Samson |
 | Producer | Frederic B. Vogel, Ric Wanetik |
 | associate producer | Alice Chebba Walsh |
 | producer | Ric Wanetik |
@@ -579,7 +570,7 @@ No guest appearances recorded.
 | General Manager | Albert Poland |
 | General Press Representative | James LL Morrison |
 | Marketing | The Karpel Group |
-| Press Representative | Faith Wilson, James LL Morrison, James LL Morrison & Associates |
+| Press Representative | Faith Wilson, James LL Morrison |
 | Production Stage Manager | Arthur Gaffin |
 | Stage Manager | David Sugarman |
 | Technical Supervisor | Neil A Mazzella |

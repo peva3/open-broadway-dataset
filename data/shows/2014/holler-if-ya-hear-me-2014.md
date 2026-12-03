@@ -353,7 +353,7 @@ people:
       name: "Tupac Amaru Shakur"
       person_id: "ibdbp-tupacamarushakur"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Daryl Waters"
       person_id: "21371"
     - department: "music"
@@ -400,6 +400,10 @@ people:
       role: "Musical Staging and Choreography by"
       name: "Wayne Cilento"
       person_id: "109592"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Jared Grimes"
+      person_id: "53066"
     - department: "design"
       role: "scenic designer"
       name: "David Gallo"
@@ -525,7 +529,7 @@ people:
       name: "David Patridge"
       person_id: "22123"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Gregory Bazemore"
       person_id: "pbp-gregorybazemore"
     - department: "design"
@@ -533,31 +537,31 @@ people:
       name: "Zachary Borovay"
       person_id: "pbp-zacharyborovay"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Nick Francone"
       person_id: "84663"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Richard Gross"
       person_id: "pbp-richardgross"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Jen Price"
       person_id: "54396"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Stephen Davan"
       person_id: "101239"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Sankara McCain"
       person_id: "pbp-sankaramccain"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Alice Tavener"
       person_id: "pbp-alicetavener"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Brandon Baker"
       person_id: "12644"
   producers:
@@ -658,6 +662,9 @@ people:
     - role: "Marketing Outreach Services"
       name: "Walk Tall Girl Productions"
       person_id: "108793"
+    - role: "Moving Light Programmer"
+      name: "Jason Marin"
+      person_id: "53158"
     - role: "Production Manager"
       name: "Theatersmith Associates"
       person_id: "ibdbp-theatersmithassociates"
@@ -905,10 +912,10 @@ No guest appearances recorded.
 | Associate Conductor | Paul Masse |
 | Conductor | Zane Mark |
 | Lyricist | Tupac Amaru Shakur |
-| Music orchestrated by | Daryl Waters |
 | Musical Director | Zane Mark |
 | Musical Supervisor | Daryl Waters |
 | Orchestrations | Daryl Waters |
+| Orchestrator | Daryl Waters |
 | composer | Tupac Shakur |
 | musical supervisor | Daryl Waters |
 
@@ -916,6 +923,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Jared Grimes |
 | Associate Choreographer | Jared Grimes |
 | Associate Director | Kamilah Forbes |
 | Director | Kenny Leon |
@@ -929,23 +937,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Alice Tavener, Sankara McCain |
+| Assistant Costume Design by | Alice Tavener, Sankara McCain |
 | Assistant Costume Designer | Alice Tavener, Sankara McCain |
-| Assistant Lighting Design | Brandon Baker |
+| Assistant Lighting Design by | Brandon Baker |
 | Assistant Lighting Designer | Brandon Baker |
 | Assistant Projection Designer | Caite Hevner, Erik Scanlon |
-| Assistant Scenic Design | Jen Price, Stephen Davan |
+| Assistant Scenic Design by | Jen Price, Stephen Davan |
 | Assistant Scenic Designer | Jennifer Price Fick, Stephen Davan |
 | Assistant Wig Designer | Zotishia Belton |
-| Associate Costume Design | Richard Gross |
+| Associate Costume Design by | Richard Gross |
 | Associate Costume Designer | Richard Gross |
 | Associate Projection Designer | Driscoll Otto |
-| Associate Scenic Design | Nick Francone |
+| Associate Scenic Design by | Nick Francone |
 | Associate Scenic Designer | Nick Francone |
 | Associate Wig Designer | Joy Marcelle Langley |
 | Costume Design | Reggie Ray |
 | Costume Designer | Reggie Ray |
-| Hair and Wig Design by | Gregory Bazemore |
+| Hair and Wig Designer | Gregory Bazemore |
 | Lighting Design | Mike Baldassari |
 | Lighting Designer | Mike Baldassari |
 | Make-up Design | Joy Marcelle Langley |
@@ -992,6 +1000,7 @@ No guest appearances recorded.
 | General Press Representative | Aperture Public Relations |
 | Marketing | AKA |
 | Marketing Outreach Services | Marcia Pendelton, Walk Tall Girl Productions |
+| Moving Light Programmer | Jason Marin |
 | Music Copyist | Christopher Deschene |
 | Musical Coordinator | John Monaco |
 | Press Associate | Christine Olver |

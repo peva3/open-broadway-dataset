@@ -189,23 +189,23 @@ people:
       name: "Delilah"
       person_id: "ibdbp-delilah"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Frank McCullough"
       person_id: "35747"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Sarah Laux"
       person_id: "98756"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Craig Stelzenmuller"
       person_id: "19997"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Shannon Slaton"
       person_id: "99500"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Jacob A Climer"
       person_id: "50861"
   producers:
@@ -275,9 +275,6 @@ people:
     - role: "Assistant Producer"
       name: "Valerie Novakoff"
       person_id: "106619"
-    - role: "Producer"
-      name: "Jay & Cindy Gutterman"
-      person_id: "ibdbp-jaycindygutterman"
   crew:
     - role: "Technical Supervisor"
       name: "Aurora Productions"
@@ -324,12 +321,15 @@ people:
     - role: "Production Photographer"
       name: "Jim Cox"
       person_id: "pbp-jimcox"
-    - role: "Press Representative"
-      name: "Polk  Co"
-      person_id: "90270"
+    - role: "Moving Light Programmer"
+      name: "Alex Fogel"
+      person_id: "2486"
     - role: "Digital Marketing"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Fight Captain"
+      name: "Cain"
+      person_id: "ibdbp-cain"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -540,16 +540,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Jacob A Climer |
+| Assistant Costume Design by | Jacob A Climer |
 | Assistant Costume Designer | Jacob A Climer |
-| Associate Costume Design | Sarah Laux |
+| Associate Costume Design by | Sarah Laux |
 | Associate Costume Designer | Sarah Laux |
-| Associate Lighting Design | Craig Stelzenmuller |
+| Associate Lighting Design by | Craig Stelzenmuller |
 | Associate Lighting Designer | Craig Stelzenmuller |
 | Associate Projections Designer | Christopher Ash |
-| Associate Scenic Design | Frank McCullough |
+| Associate Scenic Design by | Frank McCullough |
 | Associate Scenic Designer | Frank McCullough |
-| Associate Sound Design | Shannon Slaton |
+| Associate Sound Design by | Shannon Slaton |
 | Associate Sound Designer | Shannon Slaton |
 | Associate Special Effects Designer | Megan Lang |
 | Costume Design | David Zinn |
@@ -575,7 +575,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Producer | Valerie Novakoff |
 | Executive Producer | 101 Productions, Ltd. |
-| Producer | Adam Zotovich, Bob Boyett, Caiola Productions, Douglas L. Meyer, Grove Entertainment, James D Stern, Jamie Kaye-Phillips, Jamie deRoy/Adam Roebuck, Jay & Cindy Gutterman, Jay and Cindy Gutterman, Jeffrey Finn, John Frost/Suzanne Jones, Larry Magid, Marc David Levine/Lauren Stein, Marco Gomez, Richard Winkler, Roy Putrino, The Denver Center for the Performing Arts, The Shubert Organization |
+| Producer | Adam Zotovich, Bob Boyett, Caiola Productions, Douglas L. Meyer, Grove Entertainment, James D Stern, Jamie Kaye-Phillips, Jamie deRoy/Adam Roebuck, Jay and Cindy Gutterman, Jeffrey Finn, John Frost/Suzanne Jones, Larry Magid, Marc David Levine/Lauren Stein, Marco Gomez, Richard Winkler, Roy Putrino, The Denver Center for the Performing Arts, The Shubert Organization |
 | executive producer | Ltd. 101 Productions |
 | producer | Adam Zotovich |
 
@@ -588,8 +588,10 @@ No guest appearances recorded.
 | Casting | Caparelliotis Casting |
 | Company Manager | Lizbeth Cone |
 | Digital Marketing | Serino Coyne |
+| Fight Captain | Cain |
 | General Press Representative | Polk &amp; Co. |
-| Press Representative | Colgan McNeil, Jessica Johnson, Matt Polk, Polk  Co |
+| Moving Light Programmer | Alex Fogel |
+| Press Representative | Colgan McNeil, Jessica Johnson, Matt Polk |
 | Production Photographer | Capture Imaging, Jeremy Daniel Photography, Jim Cox, Ryan Miller |
 | Production Stage Manager | Barclay Stiff |
 | Stage Manager | Kelly Levy |

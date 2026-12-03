@@ -81,12 +81,20 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "Greg Pliska"
+      person_id: "pbp-gregpliska"
     - department: "writing"
       role: "playwright"
       name: "AR Gurney"
       person_id: "429"
     - department: "writing"
       role: "Playwright"
+      name: "AR Gurney"
+      person_id: "429"
+    - department: "writing"
+      role: "Writer"
       name: "AR Gurney"
       person_id: "429"
     - department: "direction"
@@ -169,6 +177,50 @@ people:
       role: "Makeup for Ms. Ashford"
       name: "Craig Jessup"
       person_id: "pbp-craigjessup"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Rockwell"
+      person_id: "22204"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Japhy Weideman"
+      person_id: "53051"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Frank McCullough"
+      person_id: "35747"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Yael Lubetzky"
+      person_id: "112207"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Tom Morse"
+      person_id: "105525"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Luc Verschueren"
+      person_id: "69730"
   producers:
     - role: "producer"
       name: "Brannon Wiles"
@@ -291,6 +343,24 @@ people:
     - role: "Production Photographer"
       name: "Joan Marcus"
       person_id: "55972"
+    - role: "Light Programmer"
+      name: "Colin Scott"
+      person_id: "ibdbp-colinscott"
+    - role: "Casting"
+      name: "William Cantler CSA"
+      person_id: "110357"
+    - role: "Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Social Media/Interactive Marketing Services"
+      name: "Andy Drachenberg"
+      person_id: "pbp-andydrachenberg"
+    - role: "Social Media/Interactive Marketing Services"
+      name: "Lindsay Hoffman"
+      person_id: "ibdbp-lindsayhoffman"
+    - role: "Press Associate"
+      name: "Bill Coyle"
+      person_id: "ibdbp-billcoyle"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -492,7 +562,9 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | Greg Pliska |
 
 ## Direction and Choreography
 
@@ -506,16 +578,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design by | Matthew Pachtman |
 | Associate Costume Designer | Matthew Pachtman |
 | Associate Hair & Makeup Design | Luc Verschueren |
+| Associate Lighting Design by | Yael Lubetzky |
 | Associate Lighting Designer | Yael Lubetzky |
+| Associate Scenic Design by | Frank McCullough |
 | Associate Scenic Designer | Frank McCullough |
+| Associate Sound Design by | Christopher Cronin, Tom Morse |
 | Associate Sound Designer | Christopher Cronin, Thomas Morse |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Lighting Design | Japhy Weideman |
+| Lighting Designer | Japhy Weideman |
+| Make-up Designer | Campbell Young Associates, Luc Verschueren |
 | Makeup for Ms. Ashford | Craig Jessup |
 | Scenic Design | David Rockwell |
+| Scenic Designer | David Rockwell |
 | Sound Design | Peter Fitzgerald |
+| Sound Designer | Peter Fitzgerald |
 | Wig & Makeup Design | Campbell Young Associates |
 | costume designer | Ann Roth |
 | lighting designer | Japhy Weideman |
@@ -538,15 +619,18 @@ No music credits recorded.
 | --- | --- |
 | Advertising | AKA |
 | Assistant Stage Manager | Jereme Kyle Lewis |
-| Casting | Telsey + Company, William Cantler |
+| Casting | Telsey + Company, William Cantler, William Cantler CSA |
 | Company Manager | Lizbeth Cone |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Jeffrey Richards Associates |
+| Light Programmer | Colin Scott |
 | Marketing | Type A Marketing |
-| Press Representative | Alana Karpoff, Bill Coyle, Dan Fortune, Hayley Hall, Irene Gandy, Rachael Singer |
+| Press Associate | Bill Coyle |
+| Press Representative | Alana Karpoff, Bill Coyle, Dan Fortune, Hayley Hall, Irene Gandy, Jeffrey Richards Associates, Rachael Singer |
 | Production Photographer | Joan Marcus |
 | Production Properties Supervisor | Buist Bickley |
 | Production Stage Manager | James FitzSimmons |
+| Social Media/Interactive Marketing Services | Andy Drachenberg, Lindsay Hoffman |
 | Technical Supervisor | Hudson Theatrical Associates |
 | casting | William Cantler CSA |
 | general manager | Ltd. 101 Productions |
@@ -615,5 +699,6 @@ The last scene is directed toward the audience. Sylvia has died, and Greg and Ka
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sylvia (play)](https://en.wikipedia.org/wiki/Sylvia_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/sylvia-cort-theatre-vault-0000014131): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/sylvia-501241): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -99,9 +99,6 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
-    - role: "Press Representative"
-      name: "Sunshine, Sachs & Associates"
-      person_id: "ibdbp-sunshinesachsassociates"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -244,7 +241,7 @@ No direction and choreography credits recorded.
 | Advertising | Serino Coyne |
 | Associate General Manager | Holly Sutton |
 | General Manager | Niko Companies, Ltd. |
-| Press Representative | Sunshine Sachs &amp; Associates, Sunshine, Sachs & Associates, Whitney Tancred |
+| Press Representative | Sunshine Sachs &amp; Associates, Whitney Tancred |
 | Production Manager | Jason T. Vanderwoude |
 | general press representative | Sachs & Associates Sunshine |
 

@@ -157,7 +157,7 @@ people:
       name: "Glenn Merwede"
       person_id: "40983"
     - department: "direction"
-      role: "Roundabout Director of Casting and Artistic Development"
+      role: "Casting/Roundabout Director of Artistic Development"
       name: "Jim Carnahan"
       person_id: "55454"
     - department: "design"
@@ -217,15 +217,15 @@ people:
       name: "Donald DiNicola"
       person_id: "24222"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Antje Ellermann"
       person_id: "6288"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Bobby Pearce"
       person_id: "12318"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Steve Brady"
       person_id: "101488"
   producers:
@@ -308,9 +308,15 @@ people:
     - role: "Press Associate"
       name: "Amy Jacobs"
       person_id: "4379"
-    - role: "Press Associate"
-      name: "Kel Christofferson"
-      person_id: "ibdbp-kelchristofferson"
+    - role: "Production Assistant"
+      name: "Jonathan Donahue"
+      person_id: "59121"
+    - role: "Production Assistant"
+      name: "Lena Losey"
+      person_id: "65947"
+    - role: "Assistant to Mr. Howell"
+      name: "Irene Bohan"
+      person_id: "48397"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -608,12 +614,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting/Roundabout Director of Artistic Development | Jim Carnahan |
 | Director | David Leveaux |
 | Roundabout Artistic Director | Todd Haimes |
 | Roundabout Associate Artistic Director | Scott Ellis |
 | Roundabout Director of Artistic Development | Jim Carnahan |
 | Roundabout Director of Casting | Jim Carnahan |
-| Roundabout Director of Casting and Artistic Development | Jim Carnahan |
 | Roundabout Director of Marketing | David B Steffen |
 | Roundabout Executive Director of External Affairs | Julia C Levy |
 | Roundabout Founding Director | Gene Feist |
@@ -629,11 +635,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Steve Brady |
+| Assistant Lighting Design by | Steve Brady |
 | Assistant Lighting Designer | Steve Brady |
-| Associate Costume Design | Bobby Pearce |
+| Associate Costume Design by | Bobby Pearce |
 | Associate Costume Designer | Bobby Pearce |
-| Associate Scenic Design | Antje Ellermann |
+| Associate Scenic Design by | Antje Ellermann |
 | Associate Set Designer | Antje Ellermann |
 | Costume Design | Rob Howell |
 | Costume Designer | Rob Howell |
@@ -658,11 +664,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Eliran Murphy Group, The Eliran Murphy Group, Ltd. |
+| Assistant to Mr. Howell | Irene Bohan |
 | Company Manager | Jean Haring |
 | Dialect Coach | Kate Wilson |
 | General Press Representative | Aperture Public Relations |
-| Press Associate | Amy Jacobs, Kel Christofferson |
+| Press Associate | Amy Jacobs |
 | Press Representative | Adrian Bryan Brown, Amy Jacobs, Boneau  Bryan Brown |
+| Production Assistant | Jonathan Donahue, Lena Losey |
 | Production Coordinator | Kelly A Saxon |
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | Arthur Gaffin |

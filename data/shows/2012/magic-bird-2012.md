@@ -270,39 +270,39 @@ people:
       name: "Charles G LaPointe"
       person_id: "16325"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Rod Lemmond"
       person_id: "95261"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Kara Harmon"
       person_id: "pbp-karaharmon"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Ryan O'Gara"
       person_id: "97551"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Jason Crystal"
       person_id: "53112"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Amanda Stephens"
       person_id: "pbp-amandastephens"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "James Weinman"
       person_id: "ibdbp-jamesweinman"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Joe Doran"
       person_id: "pbp-joedoran"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Janie Bullard"
       person_id: "pbp-janiebullard"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "David Thomas"
       person_id: "pbp-davidthomas"
   producers:
@@ -346,11 +346,8 @@ people:
       name: "William Bloom"
       person_id: "pbp-williambloom"
     - role: "Producer"
-      name: "Tamara Tunie/Jeffrey Donovan"
+      name: "Tamara Tunie / Jeffrey Donovan"
       person_id: "ibdbp-tamaratuniejeffreydonovan"
-    - role: "Associate Producer"
-      name: "Richard Redmond & William Bloom"
-      person_id: "ibdbp-richardredmondwilliambloom"
   crew:
     - role: "Production Stage Manager"
       name: "J Philip Bassett"
@@ -385,9 +382,15 @@ people:
     - role: "Production Photographer"
       name: "Joan Marcus"
       person_id: "55972"
+    - role: "Moving Light Programmer"
+      name: "Sean Beach"
+      person_id: "99115"
     - role: "General Manager"
       name: "Bespoke Theatricals"
       person_id: "10137"
+    - role: "Associate General Manager"
+      name: "Danielle Saks"
+      person_id: "pbp-daniellesaks"
     - role: "Production Manager"
       name: "David Benken"
       person_id: "21536"
@@ -582,21 +585,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Joe Doran |
+| Assistant Lighting Design by | Joe Doran |
 | Assistant Lighting Designer | Joe Doran |
-| Assistant Scenic Design | Amanda Stephens, James Weinman |
+| Assistant Scenic Design by | Amanda Stephens, James Weinman |
 | Assistant Scenic Designer | Amanda Stephens |
-| Assistant Sound Design | David Thomas, Janie Bullard |
+| Assistant Sound Design by | David Thomas, Janie Bullard |
 | Assistant Sound Designer | David Thomas, Janie Bullard |
 | Assistant to the Scenic Designer | Emily Inglis, Sarah Wreede |
-| Associate Costume Design | Kara Harmon |
+| Associate Costume Design by | Kara Harmon |
 | Associate Costume Designer | Kara Harmon |
-| Associate Lighting Design | Ryan O'Gara |
+| Associate Lighting Design by | Ryan O'Gara |
 | Associate Lighting Designer | Ryan O'Gara |
 | Associate Media Designer | Daniel Brodie |
-| Associate Scenic Design | Rod Lemmond |
+| Associate Scenic Design by | Rod Lemmond |
 | Associate Scenic Designer | Rod Lemmond |
-| Associate Sound Design | Jason Crystal |
+| Associate Sound Design by | Jason Crystal |
 | Associate Sound Designer | Jason Crystal |
 | Costume Design | Paul Tazewell |
 | Costume Designer | Paul Tazewell |
@@ -621,8 +624,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Rachel Weinstein, Richard Redmond, Richard Redmond & William Bloom, William Bloom |
-| Producer | Fran Kirmser, Friends of Magic/Bird, Jeffrey Donovan, John Mara, Jr., Tamara Tunie, Tamara Tunie/Jeffrey Donovan, Tony Ponturo, W. Scott McGraw |
+| Associate Producer | Rachel Weinstein, Richard Redmond, William Bloom |
+| Producer | Fran Kirmser, Friends of Magic/Bird, Jeffrey Donovan, John Mara, Jr., Tamara Tunie, Tamara Tunie / Jeffrey Donovan, Tony Ponturo, W. Scott McGraw |
 | associate producer | Rachel Weinstein |
 | producer | Tony Ponturo |
 | producer (in association with) | Basketball Association |
@@ -632,6 +635,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
+| Associate General Manager | Danielle Saks |
 | Casting | Telsey + Company |
 | Company Manager | Doug Gaeta |
 | Dialect Coach | Stephen Gabis |
@@ -639,6 +643,7 @@ No music credits recorded.
 | General Press Representative | Kirmser Ponturo Group |
 | Marketing | Kirmser Ponturo Group |
 | Marketing Outreach | Walk Tall Girl Productions |
+| Moving Light Programmer | Sean Beach |
 | Press Representative | Fran Kirmser |
 | Press and Marketing | Kirmser Ponturo Group |
 | Production Manager | David Benken, Martin Pavloff, Rose Palombo |

@@ -247,31 +247,31 @@ people:
       name: "John Gromada"
       person_id: "57599"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Peter R Feuchtwanger"
       person_id: "89389"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Scott Traugott"
       person_id: "99074"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Robert J Martin"
       person_id: "94291"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Penny Beasley"
       person_id: "88771"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Anthony Stephen Terry"
       person_id: "6269"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Sten Severson"
       person_id: "101103"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Tony Smolenski IV"
       person_id: "105969"
     - department: "design"
@@ -400,6 +400,15 @@ people:
     - role: "Promotions"
       name: "HHC Marketing"
       person_id: "pbp-hhcmarketing"
+    - role: "Technical Supervisor"
+      name: "Colleen Houlehen"
+      person_id: "ibdbp-colleenhoulehen"
+    - role: "Technical Supervisor"
+      name: "John Kontogiannis"
+      person_id: "ibdbp-johnkontogiannis"
+    - role: "Technical Supervisor"
+      name: "Jacob Cook"
+      person_id: "ibdbp-jacobcook"
     - role: "Press Representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
@@ -649,19 +658,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Robert J Martin |
+| Assistant Costume Design by | Robert J Martin |
 | Assistant Costume Designer | Robert J Martin |
-| Assistant Lighting Design | Anthony Stephen Terry |
+| Assistant Lighting Design by | Anthony Stephen Terry |
 | Assistant Lighting Designer | Anthony Stephen Terry |
-| Assistant Sound Design | Tony Smolenski IV |
+| Assistant Sound Design by | Tony Smolenski IV |
 | Assistant Sound Designer | Tony Smolenski IV |
-| Associate Costume Design | Scott Traugott |
+| Associate Costume Design by | Scott Traugott |
 | Associate Costume Designer | Scott Traugott |
-| Associate Lighting Design | Penny Beasley |
+| Associate Lighting Design by | Penny Beasley |
 | Associate Lighting Designer | Penny Beasley |
-| Associate Scenic Design | Peter R Feuchtwanger |
+| Associate Scenic Design by | Peter R Feuchtwanger |
 | Associate Scenic Designer | Peter R Feuchtwanger |
-| Associate Sound Design | Sten Severson |
+| Associate Sound Design by | Sten Severson |
 | Associate Sound Designer | Sten Severson |
 | Costume Design | Francis O'Connor |
 | Costume Designer | Francis O'Connor |
@@ -709,7 +718,7 @@ No guest appearances recorded.
 | Production Stage Manager | David Hyslop |
 | Promotions | HHC Marketing |
 | Stage Manager | Deirdre McCrane |
-| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
+| Technical Supervisor | Colleen Houlehen, Jacob Cook, John Kontogiannis, Peter Fulbright, Tech Production Services, Inc. |
 | Website Design/Online Marketing | Damian Bazadona, Situation Marketing |
 | advertising | Inc. Serino Coyne |
 | casting | Jack Bowdan |

@@ -360,11 +360,23 @@ people:
       name: "Paul Arditti"
       person_id: "87427"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Scenic Design by"
+      name: "Jeffrey Hinchee"
+      person_id: "54304"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Caroline Chao"
+      person_id: "14905"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Mitchell Bloom"
+      person_id: "81186"
+    - department: "design"
+      role: "Associate Sound Design by"
       name: "David Stephen Baker"
       person_id: "22315"
   producers:
@@ -459,12 +471,18 @@ people:
     - role: "General Manager"
       name: "Sydney Beers"
       person_id: "102516"
+    - role: "Assistant Company Manager"
+      name: "Carly DiFulvio"
+      person_id: "14574"
     - role: "Casting"
       name: "Jim Carnahan C.S.A."
       person_id: "55455"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "Vocal and Speech Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
@@ -956,13 +974,17 @@ No music credits recorded.
 | --- | --- |
 | Assistant to the Costume Designer | Daryl A Stone |
 | Associate Costume Design | Mitchell Bloom |
+| Associate Costume Design by | Mitchell Bloom |
 | Associate Lighting Design | Caroline Chao |
+| Associate Lighting Design by | Caroline Chao |
 | Associate Scenic Design | Jeffrey Hinchee |
-| Associate Sound Design | David S Baker, David Stephen Baker |
+| Associate Scenic Design by | Jeffrey Hinchee |
+| Associate Sound Design | David S Baker |
+| Associate Sound Design by | David Stephen Baker |
 | Costume Design | Katrina Lindsay |
 | Costume Designer | Katrina Lindsay |
 | Hair Design | Paul Huntley |
-| Hair and Wig Design by | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Donald Holder |
 | Lighting Designer | Donald Holder |
 | Make-Up Design | Angelina Avallone |
@@ -992,7 +1014,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
-| Assistant Company Manager | Carly DiFulvio Allen |
+| Assistant Company Manager | Carly DiFulvio, Carly DiFulvio Allen |
 | Casting | Carrie Gardner, Jim Carnahan C.S.A. |
 | Company Manager | Nichole Jennino |
 | General Manager | Sydney Beers |
@@ -1005,6 +1027,7 @@ No music credits recorded.
 | Roundabout General Manager | Sydney Beers |
 | Roundabout Technical Supervisor | Steve Beers |
 | Stage Manager | Jamie Greathouse |
+| Vocal and Speech Coach | Deborah Hecht |
 | Voice and Speech Coach | Deborah Hecht |
 | advertising | Inc. Spotco |
 | assistant company manager | Carly DiFulvio |

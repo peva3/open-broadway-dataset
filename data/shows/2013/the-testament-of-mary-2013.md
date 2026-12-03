@@ -56,6 +56,10 @@ people:
       role: "playwright"
       name: "Colm TÃ³ibÃ­n"
       person_id: "19384"
+    - department: "writing"
+      role: "Writer"
+      name: "Colm Tóibín"
+      person_id: "pbp-colmtoibin"
     - department: "direction"
       role: "director"
       name: "Deborah Warner"
@@ -108,6 +112,42 @@ people:
       role: "Associate Sound Designer"
       name: "David Sanderson"
       person_id: "22248"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tom Pye"
+      person_id: "105571"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jennifer Tipton"
+      person_id: "54612"
+    - department: "design"
+      role: "Original Music and Sound Design by"
+      name: "Mel Mercier"
+      person_id: "78019"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Ben Gerlis"
+      person_id: "pbp-bengerlis"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Christine Peters"
+      person_id: "17964"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Alan Edwards"
+      person_id: "1807"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "David Sanderson"
+      person_id: "22248"
   producers:
     - role: "producer"
       name: "Stuart Thompson"
@@ -157,6 +197,9 @@ people:
     - role: "Producer"
       name: "Eli Bush"
       person_id: "pbp-elibush"
+    - role: "Producer"
+      name: "Sonia Friedman Productions / Tulchin Bartner Productions"
+      person_id: "ibdbp-soniafriedmanproductionstulchinbartnerproductions"
   crew:
     - role: "general manager"
       name: "Marshall B Purdy"
@@ -191,6 +234,15 @@ people:
     - role: "Production Photographer"
       name: "Paul Kolnik"
       person_id: "87759"
+    - role: "General Manager"
+      name: "Stuart Thompson Productions"
+      person_id: "101875"
+    - role: "General Manager"
+      name: "Marshall B Purdy"
+      person_id: "74969"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -457,13 +509,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design by | Matthew Pachtman |
 | Associate Costume Designer | Matthew Pachtman |
+| Associate Lighting Design by | Alan Edwards |
 | Associate Lighting Designer | Alan Edwards |
+| Associate Scenic Design by | Ben Gerlis, Christine Peters |
 | Associate Scenic Designer | Ben Gerlis, Christine Peters |
+| Associate Sound Design by | David Sanderson |
 | Associate Sound Designer | David Sanderson |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Lighting Design | Jennifer Tipton |
+| Lighting Designer | Jennifer Tipton |
 | Original Music and Sound Design | Mel Mercier |
+| Original Music and Sound Design by | Mel Mercier |
+| Scenic Designer | Tom Pye |
 | costume designer | Ann Roth |
 | lighting designer | Jennifer Tipton |
 | set designer | Tom Pye |
@@ -472,7 +532,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Broadway+Across+America, Daryl Roth, Eli Bush, Heni Koenigsberg, Jean Doumanian, Jon B Platt, Roger Berlind, Roy Furman, Scott M. Delman, Scott Rudin, Sonia Friedman Productions, Stephanie P McClelland, Stuart Thompson, The Araca Group, TulchinBartner Productions |
+| Producer | Broadway+Across+America, Daryl Roth, Eli Bush, Heni Koenigsberg, Jean Doumanian, Jon B Platt, Roger Berlind, Roy Furman, Scott M. Delman, Scott Rudin, Sonia Friedman Productions, Sonia Friedman Productions / Tulchin Bartner Productions, Stephanie P McClelland, Stuart Thompson, The Araca Group, TulchinBartner Productions |
 | producer | Stuart Thompson |
 
 ## Stage Crew
@@ -481,8 +541,10 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne |
 | Company Manager | Michael Bolgar |
+| General Manager | Marshall B Purdy, Stuart Thompson Productions |
 | Marketing | Serino Coyne |
 | Press Representative | Amanda Kaus, Philip Rinaldi, Ryan Hallett, Zoe Tarmy |
+| Production Manager | Aurora Productions |
 | Production Photographer | Paul Kolnik |
 | Production Stage Manager | Michael J Passaro |
 | Stage Manager | Pat Sosnow |
@@ -558,6 +620,7 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Testament of Mary (play)](https://en.wikipedia.org/wiki/The_Testament_of_Mary_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-testament-of-mary-493968): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

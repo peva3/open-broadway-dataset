@@ -478,6 +478,10 @@ people:
       role: "Assistant Choreographer"
       name: "Jennifer L Neuland"
       person_id: "54555"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Jennifer L Neuland"
+      person_id: "54555"
     - department: "design"
       role: "associate costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -567,9 +571,21 @@ people:
       name: "Bobby H Grayson"
       person_id: "12285"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Stephen Cowles"
       person_id: "101231"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Wallace G. Lane, Jr."
+      person_id: "pbp-wallaceglanejr"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Richard Dunning"
+      person_id: "92677"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Marcia Madeira"
+      person_id: "72173"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -607,9 +623,6 @@ people:
     - role: "Original Producer"
       name: "The Goodspeed Opera House"
       person_id: "pbp-thegoodspeedoperahouse"
-    - role: "Associate Producer"
-      name: "Herb Goldsmith"
-      person_id: "46492"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -698,15 +711,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jeffrey M Markowitz"
       person_id: "54326"
+    - role: "Music Preparation"
+      name: "Chelsea Music Services, Inc."
+      person_id: "pbp-chelseamusicservicesinc"
     - role: "Casting"
       name: "Howard Meltzer"
       person_id: "pbp-howardmeltzer"
-    - role: "National Tour Press Representative"
-      name: "TMG Marketing & Publicity"
-      person_id: "ibdbp-tmgmarketingpublicity"
-    - role: "General Press Representative"
-      name: "Peter Cromarty & Company"
-      person_id: "ibdbp-petercromartycompany"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
@@ -1164,6 +1174,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Jennifer L Neuland |
 | Assistant Choreographer | Jennifer L Neuland |
 | Choreographer | Peter Gennaro |
 | Director | Martin Charnin |
@@ -1175,10 +1186,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Scenic Design | Stephen Cowles |
+| Assistant Scenic Design by | Stephen Cowles |
 | Assistant Sound Design | Richard Dunning |
+| Assistant Sound Design by | Richard Dunning |
 | Associate Costume Design | Wallace G. Lane, Jr. |
+| Associate Costume Design by | Wallace G. Lane, Jr. |
 | Associate Lighting Design | Marcia Madeira |
+| Associate Lighting Design by | Marcia Madeira |
 | Costume Design | Theoni V Aldredge |
 | Costume Designer | Theoni V Aldredge |
 | Hair Design | Bobby H Grayson |
@@ -1203,7 +1217,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Herb Goldsmith, Herbert Goldsmith, Tamar Climan |
+| Associate Producer | Herbert Goldsmith, Tamar Climan |
 | Original Producer | The Goodspeed Opera House |
 | Producer | Al Nocciolino, Jujamcyn Theaters, Rodger Hess, Terri B. Childs, Timothy Childs |
 | associate producer | Herb Goldsmith |
@@ -1223,10 +1237,10 @@ No guest appearances recorded.
 | Company Manager | Kim Sellon |
 | Dance Captain | Jennifer L Neuland |
 | General Manager | Marvin A Krauss, Marvin A. Krauss Associates, Inc. |
-| General Press Representative | Peter Cromarty & Company |
+| Music Preparation | Chelsea Music Services, Inc. |
 | Musical Coordinator | John Monaco |
 | National Press Representative | Peter Cromarty |
-| National Tour Press Representative | TMG - The Marketing Group, TMG Marketing & Publicity |
+| National Tour Press Representative | TMG - The Marketing Group |
 | Production Company Manager | Kathleen Turner |
 | Production Stage Manager | Bryan Young |
 | Stage Manager | Jeffrey M Markowitz |

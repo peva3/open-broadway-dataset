@@ -92,10 +92,6 @@ people:
       role: "Associate Director"
       name: "Jemima James"
       person_id: "54386"
-    - department: "direction"
-      role: "Director"
-      name: "Kirsty Housley"
-      person_id: "63951"
     - department: "design"
       role: "designer"
       name: "Michael Levine"
@@ -216,12 +212,6 @@ people:
     - role: "Producer for Complicite"
       name: "Judith Dimant"
       person_id: "60682"
-    - role: "Producer"
-      name: "Barbara & Alan D. Marks"
-      person_id: "ibdbp-barbaraalandmarks"
-    - role: "Producer"
-      name: "Willette & Manny Klausner"
-      person_id: "ibdbp-willettemannyklausner"
   crew:
     - role: "general manager"
       name: "Joe Watson"
@@ -269,8 +259,11 @@ people:
       name: "Joan Marcus"
       person_id: "55972"
     - role: "General Manager"
-      name: "FGTM/Joe Watson"
+      name: "FGTM / Joe Watson"
       person_id: "ibdbp-fgtmjoewatson"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
     - role: "General Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -560,7 +553,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Director | Jemima James |
-| Director | Kirsty Housley, Simon McBurney |
+| Director | Simon McBurney |
 | associate director | Jemima James |
 | co-director | Kirsty Housley |
 | director | Simon McBurney |
@@ -587,7 +580,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Original Producer | Complicite |
-| Producer | Barbara & Alan D. Marks, Barbara &amp; Alan D. Marks, D. Rebecca Davies/Marks-Moore-Turnbull Group, Dan D'Angelo, Don Clark, Douglas L. Meyer, Gary Goddard Entertainment/Jerry Katell, Ian Bentley, James D Stern, Jim Kierstead, Larry Kroll/David L. Shapiro, Marc Routh, Richard Frankel, Steven Baruch, Timothy Headington, Tom Viertel, Willette & Manny Klausner, Willette &amp; Manny Klausner |
+| Producer | Barbara &amp; Alan D. Marks, D. Rebecca Davies/Marks-Moore-Turnbull Group, Dan D'Angelo, Don Clark, Douglas L. Meyer, Gary Goddard Entertainment/Jerry Katell, Ian Bentley, James D Stern, Jim Kierstead, Larry Kroll/David L. Shapiro, Marc Routh, Richard Frankel, Steven Baruch, Timothy Headington, Tom Viertel, Willette &amp; Manny Klausner |
 | Producer for Complicite | Judith Dimant |
 | producer | Tom Viertel |
 | producer (originally produced by) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -602,13 +595,14 @@ No music credits recorded.
 | Assistant Company Manager | Jason Haft |
 | Company Manager | Sammy Ledbetter |
 | Complicite Company Stage Manager | Joanne Woolley |
-| General Manager | FGTM/Joe Watson |
+| General Manager | FGTM / Joe Watson |
 | General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Press Representative | Chris Boneau, Jackie Green, Melissa Cohen |
 | Production Manager | Niall Black |
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | Adam John Hunter |
 | Stage Manager | William H Lang |
+| Technical Supervisor | Hudson Theatrical Associates |
 | Touring Production Manager | Thomas Pattullo |
 | company manager | Sammy Ledbetter |
 | general manager | Joe Watson |

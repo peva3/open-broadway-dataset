@@ -382,7 +382,7 @@ people:
       name: "Paul Huntley"
       person_id: "87708"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Robert Perdziola"
       person_id: "ibdbp-robertperdziola"
   producers:
@@ -444,6 +444,9 @@ people:
     - role: "General Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -752,7 +755,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Scenic Design | Robert Perdziola |
+| Associate Scenic Design by | Robert Perdziola |
 | Costume Design | Jane Greenwood |
 | Costume Designer | Jane Greenwood |
 | Hair and Wig Designer | Paul Huntley |
@@ -782,6 +785,7 @@ No music credits recorded.
 | Advertising | Nappi / Eliran Advertising, Ltd. |
 | Casting | Pat McCorkle |
 | Company Manager | Denys Baker |
+| Dialect Coach | Deborah Hecht |
 | General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Production Stage Manager | Jay Adler |
 | Roundabout General Manager | Ellen Richard |

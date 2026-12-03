@@ -317,15 +317,15 @@ people:
       name: "Paul Arditti"
       person_id: "87427"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Mitchell Bloom"
       person_id: "81186"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Fiona Simpson"
       person_id: "33777"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Christopher Cronin"
       person_id: "18047"
   producers:
@@ -648,11 +648,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Costume Design | Mitchell Bloom |
+| Associate Costume Design by | Mitchell Bloom |
 | Associate Costume Designer | Mitchell Bloom |
-| Associate Lighting Design | Fiona Simpson |
+| Associate Lighting Design by | Fiona Simpson |
 | Associate Lighting Designer | Fiona Simpson |
-| Associate Sound Design | Christopher Cronin |
+| Associate Sound Design by | Christopher Cronin |
 | Associate Sound Designer | Christopher Cronin |
 | Costume Design | Joan Wadge |
 | Costume Designer | Joan Wadge |

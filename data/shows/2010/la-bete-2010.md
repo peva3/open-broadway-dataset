@@ -172,6 +172,10 @@ people:
       role: "composer (incidental music)"
       name: "Claire van+Kampen"
       person_id: "18437"
+    - department: "music"
+      role: "Composer"
+      name: "Claire van+Kampen"
+      person_id: "18437"
     - department: "writing"
       role: "playwright"
       name: "David Hirson"
@@ -301,27 +305,35 @@ people:
       name: "Simon Baker"
       person_id: "100271"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair/Makeup Design by"
       name: "Campbell Young"
       person_id: "14109"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Nancy Thun"
       person_id: "83600"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Barry Doss"
       person_id: "8525"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Ted Mather"
       person_id: "103246"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Chris Cronin"
       person_id: "17689"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Scenic Design by"
+      name: "Ben Davies"
+      person_id: "pbp-bendavies"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "James Humphrey"
+      person_id: "pbp-jameshumphrey"
+    - department: "design"
+      role: "Assistant Sound Design by"
       name: "Josh Liebert"
       person_id: "60312"
   producers:
@@ -361,15 +373,6 @@ people:
     - role: "Producer"
       name: "Stephanie P. McClelland/Hagemann-Rosenthal"
       person_id: "pbp-stephaniepmcclellandhagemannrosenthal"
-    - role: "Producer"
-      name: "Scott Landis & Sonia Friedman Productions"
-      person_id: "ibdbp-scottlandissoniafriedmanproductions"
-    - role: "Producer"
-      name: "Robert G Bartner / Norman Tulchin"
-      person_id: "ibdbp-robertgbartnernormantulchin"
-    - role: "Producer"
-      name: "Stephanie P. McClelland / Hageman-Rosenthal"
-      person_id: "ibdbp-stephaniepmcclellandhagemanrosenthal"
   crew:
     - role: "marketing"
       name: "Anne Rippey"
@@ -446,6 +449,12 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Moving Light Programmer"
+      name: "Michael Hill"
+      person_id: "ibdbp-michaelhill"
+    - role: "Technical Supervisor"
+      name: "Aurora Productions"
+      person_id: "7773"
     - role: "US Casting"
       name: "Jim Carnahan C.S.A."
       person_id: "55455"
@@ -717,6 +726,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Claire van+Kampen |
 | composer (incidental music) | Claire van+Kampen |
 
 ## Direction and Choreography
@@ -733,21 +743,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design by | Ben Davies, James Humphrey |
 | Assistant Scenic Designer | Ben Davies, James Humphrey |
-| Assistant Sound Design | Josh Liebert |
+| Assistant Sound Design by | Josh Liebert |
 | Assistant Sound Designer | Josh Liebert |
-| Associate Costume Design | Barry Doss |
+| Associate Costume Design by | Barry Doss |
 | Associate Costume Designer | Barry Doss |
-| Associate Lighting Design | Ted Mather |
+| Associate Lighting Design by | Ted Mather |
 | Associate Lighting Designer | Ted Mather |
-| Associate Scenic Design | Nancy Thun |
+| Associate Scenic Design by | Nancy Thun |
 | Associate Scenic Designer | Nancy Thun |
-| Associate Sound Design | Chris Cronin |
+| Associate Sound Design by | Chris Cronin |
 | Associate Sound Designer | Christopher Cronin |
 | Costume Design | Mark Thompson |
 | Costume Designer | Mark Thompson |
 | Hair Design | Campbell Young Associates |
-| Hair and Wig Design by | Campbell Young |
+| Hair/Makeup Design by | Campbell Young |
 | Lighting Design | Hugh Vanstone |
 | Lighting Designer | Hugh Vanstone |
 | Make-Up Design | Campbell Young Associates |
@@ -767,7 +778,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Bob Boyett/Tim Levy, Bud Martin, Dan Frishwasser, Max Cooper, Philip Morgaman/Frankie J. Grande, Robert G Bartner / Norman Tulchin, Roger Berlind, Roy Furman, Scott Landis & Sonia Friedman Productions, Scott Landis &amp; Sonia Friedman Productions, Stephanie P. McClelland / Hageman-Rosenthal, Stephanie P. McClelland/Hagemann-Rosenthal, TulchinBartner Productions |
+| Producer | Bob Boyett/Tim Levy, Bud Martin, Dan Frishwasser, Max Cooper, Philip Morgaman/Frankie J. Grande, Roger Berlind, Roy Furman, Scott Landis &amp; Sonia Friedman Productions, Stephanie P. McClelland/Hagemann-Rosenthal, TulchinBartner Productions |
 | producer | Bud Martin |
 | producer (in association with) | Richard Winkler |
 
@@ -779,9 +790,11 @@ No guest appearances recorded.
 | Company Manager | John E Gendron |
 | General Press Representative | The Hartman Group |
 | Marketing | Anne Rippey, Type A Marketing |
+| Moving Light Programmer | Michael Hill |
 | Press Representative | Matt Ross, Michael Hartman, Nicole Capatasto, The Hartman Group |
 | Production Stage Manager | Ira Mont |
 | Stage Manager | Matthew Lacey |
+| Technical Supervisor | Aurora Productions |
 | U.K. Casting | Lisa Makin |
 | UK Casting | Lisa Makin |
 | US Casting | Jim Carnahan, Jim Carnahan C.S.A. |

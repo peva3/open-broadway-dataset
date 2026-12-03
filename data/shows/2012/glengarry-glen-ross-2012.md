@@ -117,6 +117,10 @@ people:
       role: "Playwright"
       name: "David Mamet"
       person_id: "22027"
+    - department: "writing"
+      role: "Writer"
+      name: "David Mamet"
+      person_id: "22027"
     - department: "direction"
       role: "director"
       name: "Daniel Sullivan"
@@ -171,6 +175,38 @@ people:
       person_id: "54586"
     - department: "design"
       role: "Assistant Costume Designer"
+      name: "China Lee"
+      person_id: "17620"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Eugene Lee"
+      person_id: "32381"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "James F Ingalls"
+      person_id: "51493"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Edward Pierce"
+      person_id: "28208"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Stephen Terry"
+      person_id: "101416"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Nick Francone"
+      person_id: "84663"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Jen Price"
+      person_id: "54396"
+    - department: "design"
+      role: "Assistant Costume Design by"
       name: "China Lee"
       person_id: "17620"
   producers:
@@ -307,6 +343,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Deanna Weiner"
       person_id: "pbp-deannaweiner"
+    - role: "General Manager"
+      name: "RichardsCliman Inc"
+      person_id: "93289"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
+    - role: "Casting"
+      name: "Will Cantler, CSA"
+      person_id: "ibdbp-willcantlercsa"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Digital Marketing Strategy"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Press Associate"
+      name: "Christopher Pineda"
+      person_id: "ibdbp-christopherpineda"
+    - role: "Press Associate"
+      name: "Thomas Raynor"
+      person_id: "pbp-thomasraynor"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -511,13 +571,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design by | China Lee |
 | Assistant Costume Designer | China Lee |
+| Assistant Scenic Design by | Jen Price, Nick Francone |
 | Assistant Scenic Designer | Jennifer Price Fick, Nick Francone |
+| Associate Lighting Design by | Stephen Terry |
 | Associate Lighting Designer | Anthony Stephen Terry |
+| Associate Scenic Design by | Edward Pierce |
 | Associate Scenic Designer | Edward Pierce |
 | Costume Design | Jess Goldstein |
+| Costume Designer | Jess Goldstein |
 | Lighting Design | James F Ingalls |
+| Lighting Designer | James F Ingalls |
 | Scenic Design | Eugene Lee |
+| Scenic Designer | Eugene Lee |
 | costume designer | Jess Goldstein |
 | lighting designer | James F Ingalls |
 | set designer | Eugene Lee |
@@ -537,16 +604,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
 | Advertising & Marketing | AKA |
 | Assistant Stage Manager | Deanna Weiner |
-| Casting | Telsey + Company, William Cantler |
+| Casting | Telsey + Company, Will Cantler, CSA, William Cantler |
 | Company Manager | Alexandra Agosta |
+| Digital Marketing Strategy | AKA |
+| General Manager | RichardsCliman Inc |
 | General Press Representative | Jeffrey Richards Associates |
 | Interactive Marketing Service | Broadway's+Best+Shows |
+| Marketing | AKA |
+| Press Associate | Christopher Pineda, Thomas Raynor |
 | Press Representative | Alana Karpoff, Christopher Pineda, Irene Gandy, Laura Kaplow-Goldman, Thomas Raynor |
 | Production Photographer | Scott Landis |
 | Production Stage Manager | Stephen M Kaus |
 | Stage Manager | Alex Lyu Volckhausen |
+| Technical Supervisor | Hudson Theatrical Associates |
 | general manager | RichardsCliman Inc |
 | general manager richards / climan, inc. | Tamar Climan |
 
@@ -611,4 +684,5 @@ Roma, unaware of Levene's fate, reveals his true intentions behind the partnersh
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Glengarry Glen Ross](https://en.wikipedia.org/wiki/Glengarry_Glen_Ross) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/glengarry-glen-ross-gerald-schoenfeld-theatre-vault-0000013965): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/glengarry-glen-ross-493046): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

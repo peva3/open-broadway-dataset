@@ -349,7 +349,7 @@ people:
       name: "Theodore Mann"
       person_id: "104166"
     - department: "direction"
-      role: "Associate Choreographer"
+      role: "Associate Choreographed by"
       name: "Bethany Pettigrew"
       person_id: "10362"
     - department: "design"
@@ -457,35 +457,35 @@ people:
       name: "Daniel Brodie"
       person_id: "20870"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Amanda Stephens"
       person_id: "pbp-amandastephens"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Katie Irish"
       person_id: "62761"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Joel Shier"
       person_id: "56614"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Michael Bogden"
       person_id: "78478"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Sarah Cubbage"
       person_id: "98709"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Rebecca Lasky"
       person_id: "91878"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Sara Jean Tosetti"
       person_id: "98633"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Rob Ross"
       person_id: "93623"
   producers:
@@ -546,12 +546,6 @@ people:
     - role: "Producer"
       name: "Michael McClernon"
       person_id: "78957"
-    - role: "Producer"
-      name: "Guillermo Wiechers & Juan Torres"
-      person_id: "ibdbp-guillermowiechersjuantorres"
-    - role: "Associate Producer"
-      name: "Dennis Grimaldi Productions"
-      person_id: "ibdbp-dennisgrimaldiproductions"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -637,6 +631,27 @@ people:
     - role: "Marketing"
       name: "The Influence Group"
       person_id: "pbp-theinfluencegroup"
+    - role: "Automated Lighting Programmer"
+      name: "Marc Polimeni"
+      person_id: "72042"
+    - role: "Associate General Manager"
+      name: "Matthew Krawiec"
+      person_id: "ibdbp-matthewkrawiec"
+    - role: "Assistant General Manager"
+      name: "Regina Mancha"
+      person_id: "ibdbp-reginamancha"
+    - role: "Technical Supervisor"
+      name: "Peter Fulbright"
+      person_id: "89162"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Music Preparation"
+      name: "Russ Bartmus"
+      person_id: "ibdbp-russbartmus"
+    - role: "Synthesizer Programmer"
+      name: "Randy Cohen"
+      person_id: "91355"
     - role: "Press Representative"
       name: "The Publicity Office"
       person_id: "103886"
@@ -1048,7 +1063,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Artistic Director, Circle in the Square | Theodore Mann |
-| Associate Choreographer | Bethany Pettigrew, Bethany Samuelson Pettigrew |
+| Associate Choreographed by | Bethany Pettigrew |
+| Associate Choreographer | Bethany Samuelson Pettigrew |
 | Associate Director | Kate Pines |
 | Choreographer | Christopher Gattelli |
 | Director | Daniel Goldstein |
@@ -1061,18 +1077,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Rebecca Lasky, Sara Jean Tosetti, Sarah Cubbage |
+| Assistant Costume Design by | Rebecca Lasky, Sara Jean Tosetti, Sarah Cubbage |
 | Assistant Costume Designer | Becky Lasky, Sara Jean Tosetti, Sarah Cubbage |
-| Assistant Lighting Design | Rob Ross |
+| Assistant Lighting Design by | Rob Ross |
 | Assistant Lighting Designer | Rob Ross |
 | Assistant Special Effects Designer | Don Foley |
-| Associate Costume Design | Katie Irish |
+| Associate Costume Design by | Katie Irish |
 | Associate Costume Designer | Katie Irish |
-| Associate Lighting Design | Joel Shier |
+| Associate Lighting Design by | Joel Shier |
 | Associate Lighting Designer | Joel Shier |
-| Associate Scenic Design | Amanda Stephens |
+| Associate Scenic Design by | Amanda Stephens |
 | Associate Scenic Designer | Amanda Stephens |
-| Associate Sound Design | Michael Bogden |
+| Associate Sound Design by | Michael Bogden |
 | Associate Sound Designer | Michael Bogden |
 | Associate Special Effects Designer | Aaron Waitz |
 | Costume Design | Miranda Hoffman |
@@ -1096,8 +1112,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Cedric Yau, Chris Welch, Dennis Grimaldi, Dennis Grimaldi Productions, Pivot Entertainment Group, Todd Miller |
-| Producer | Broadway+Across+America, Caiola Productions, Edgar Lansbury, Guillermo Wiechers & Juan Torres, Guillermo Wiechers &amp; Juan Torres, Hunter Arnold, Ken Davenport, Luigi Caiola, Michael McClernon, Mike McClernon, Rose Caiola, The People of Godspell, The Tolchin Family |
+| Associate Producer | Cedric Yau, Chris Welch, Dennis Grimaldi, Pivot Entertainment Group, Todd Miller |
+| Producer | Broadway+Across+America, Caiola Productions, Edgar Lansbury, Guillermo Wiechers &amp; Juan Torres, Hunter Arnold, Ken Davenport, Luigi Caiola, Michael McClernon, Mike McClernon, Rose Caiola, The People of Godspell, The Tolchin Family |
 | associate producer | Cedric Yau |
 | producer | Michael McClernon |
 
@@ -1106,17 +1122,23 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne |
+| Assistant General Manager | Regina Mancha |
 | Assistant Stage Manager | Colleen Danaher, Matt Schreiber |
+| Associate General Manager | Matthew Krawiec |
+| Automated Lighting Programmer | Marc Polimeni |
 | Casting | Craig Burns, Telsey + Company |
 | Company Manager | Ryan Lympus |
 | Dance Captain | Julia Mattison |
 | General Manager | The Charlotte Wilcox Company |
 | General Press Representative | The Publicity Office |
 | Marketing | Davenport Theatrical Enterprises, The Influence Group |
-| Music Preparation | JoAnn Kane Music Service |
+| Music Preparation | JoAnn Kane Music Service, Russ Bartmus |
+| Musical Coordinator | John Miller |
 | Press Representative | Jeremy Shaffer, Marc Thibodeau, Michael S Borowski, The Publicity Office |
 | Production Stage Manager | Beverly Jenkins, David O'Brien |
 | Stage Manager | Stephen R Gruse |
+| Synthesizer Programmer | Randy Cohen |
+| Technical Supervisor | Peter Fulbright |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Colleen Danaher |
 | casting | Telsey + Company |

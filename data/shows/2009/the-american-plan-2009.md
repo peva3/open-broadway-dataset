@@ -115,6 +115,10 @@ people:
       role: "Playwright"
       name: "Richard Greenberg"
       person_id: "92776"
+    - department: "writing"
+      role: "Writer"
+      name: "Richard Greenberg"
+      person_id: "92776"
     - department: "direction"
       role: "director"
       name: "David Grindley"
@@ -211,6 +215,50 @@ people:
       role: "Assistant Lighting Designer"
       name: "Bradley King"
       person_id: "12615"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jonathan Fensom"
+      person_id: "59128"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jonathan Fensom"
+      person_id: "59128"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Mark McCullough"
+      person_id: "74723"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Darron L West"
+      person_id: "21339"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Bray Poor"
+      person_id: "12692"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Jesse Poleshuck"
+      person_id: "55127"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Patrick Bevilacqua"
+      person_id: "87147"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Matthew Hubbs"
+      person_id: "76708"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Christine Peters"
+      person_id: "17964"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Bradley King"
+      person_id: "12615"
   producers:
     - role: "producer"
       name: "Manhattan+Theatre+Club"
@@ -282,6 +330,15 @@ people:
     - role: "Assistant Production Manager"
       name: "Kelsey Martinez"
       person_id: "pbp-kelseymartinez"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Press Associate"
+      name: "Christine Olver"
+      person_id: "17961"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -481,16 +538,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design by | Bradley King |
 | Assistant Lighting Designer | Bradley King |
+| Assistant Scenic Design by | Christine Peters |
 | Assistant Scenic Designer | Christine Peters |
+| Associate Costume Design by | Patrick Bevilacqua |
 | Associate Costume Designer | Patrick Bevilacqua |
+| Associate Scenic Design by | Jesse Poleshuck |
 | Associate Scenic Designer | Jesse Poleshuck |
+| Associate Sound Design by | Matthew Hubbs |
 | Associate Sound Designer | Matthew Hubbs |
 | Costume Design | Jonathan Fensom |
+| Costume Designer | Jonathan Fensom |
 | Lighting Design | Mark McCullough |
+| Lighting Designer | Mark McCullough |
 | Scenic Design | Jonathan Fensom |
+| Scenic Designer | Jonathan Fensom |
 | Sound Design | Bray Poor, Darron L West |
+| Sound Designer | Bray Poor, Darron L West |
 | Wig Design | Tom Watson |
+| Wig Designer | Tom Watson |
 | lighting designer | Mark McCullough |
 | production designer | Jonathan Fensom |
 | sound designer | Darron L West |
@@ -507,13 +574,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Production Manager | Kelsey Martinez |
 | Associate General Manager | Lindsey Sag |
 | Associate Production Manager | Philip Naudé |
 | Company Manager | Seth Shepsle |
 | MTC General Manager | Florie Seery |
-| Press Representative | Aaron Meier, Aperture Public Relations, Chris Boneau, Christine Olver |
+| Press Associate | Christine Olver |
+| Press Representative | Aaron Meier, Aperture Public Relations, Boneau  Bryan Brown, Chris Boneau, Christine Olver |
 | Production Manager | Kurt Gardner |
 | Production Photographer | Carol Rosegg |
 | Production Stage Manager | Laurie Goldfeder |
@@ -575,4 +643,5 @@ In 1960 Eva Adler, who is a widow, has a vacation home in the Catskill Mountains
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The American Plan](https://en.wikipedia.org/wiki/The_American_Plan) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-american-plan-478645): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

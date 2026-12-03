@@ -332,15 +332,15 @@ people:
       name: "Justin Levine"
       person_id: "61580"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Michael Friedman"
       person_id: "78676"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Gabriel Kahane"
       person_id: "ibdbp-gabrielkahane"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Justin Levine"
       person_id: "61580"
     - department: "writing"
@@ -508,19 +508,19 @@ people:
       name: "Bart Fasbender"
       person_id: "8616"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Michael Carnahan"
       person_id: "78522"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Sarah Laux"
       person_id: "98756"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "David Sanderson"
       person_id: "22248"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Jon Collins"
       person_id: "59017"
   producers:
@@ -590,24 +590,6 @@ people:
     - role: "Producer"
       name: "The Joseph Papp Public Theater / New York Shakespeare Festival"
       person_id: "pbp-thejosephpapppublictheaternewyorkshakespearefestival"
-    - role: "Producer"
-      name: "Norton Herrick & Herrick Entertainment"
-      person_id: "ibdbp-nortonherrickherrickentertainment"
-    - role: "Producer"
-      name: "Susan Quint Gallin/Mary Lu Roffe/Jennifer Manocherian"
-      person_id: "ibdbp-susanquintgallinmaryluroffejennifermanocherian"
-    - role: "Producer"
-      name: "Universal Pictures Stage Productions"
-      person_id: "ibdbp-universalpicturesstageproductions"
-    - role: "Producer"
-      name: "Nancy C. Paduano/Harold Thau"
-      person_id: "ibdbp-nancycpaduanoharoldthau"
-    - role: "Producer"
-      name: "Toula C. Phillips"
-      person_id: "ibdbp-toulacphillips"
-    - role: "Associate Producer"
-      name: "SD Wagner"
-      person_id: "97695"
   crew:
     - role: "assistant stage manager"
       name: "Alaina Taylor"
@@ -693,6 +675,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Musical Coordinator"
+      name: "Seymour Red Press"
+      person_id: "99389"
     - role: "Press Representative"
       name: "Jeffrey Richards Associates"
       person_id: "54339"
@@ -1001,8 +986,8 @@ No guest appearances recorded.
 | Conductor | Justin Levine |
 | Lyricist | Michael Friedman |
 | Music Director | Justin Levine |
-| Music orchestrated by | Gabriel Kahane, Justin Levine, Michael Friedman |
 | Musical Director | Justin Levine |
+| Orchestrator | Gabriel Kahane, Justin Levine, Michael Friedman |
 | composer | Michael Friedman |
 | orchestrator | Justin Levine |
 
@@ -1025,14 +1010,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Scenic Design | Jon Collins |
+| Assistant Scenic Design by | Jon Collins |
 | Assistant Set Designer | Jonathan Collins |
 | Assistant Sound Designer | Emma Wilk |
-| Associate Costume Design | Sarah Laux |
+| Associate Costume Design by | Sarah Laux |
 | Associate Costume Designer | Sarah Laux |
-| Associate Scenic Design | Michael Carnahan |
+| Associate Scenic Design by | Michael Carnahan |
 | Associate Set Designer | Michael Carnahan |
-| Associate Sound Design | David Sanderson |
+| Associate Sound Design by | David Sanderson |
 | Associate Sound Designer | David Sanderson |
 | Costume Design | Emily Rebholz |
 | Costume Designer | Emily Rebholz |
@@ -1059,9 +1044,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Jeremy Scott Blaustein, John Johnson, Mandy Hackett, Michael Crea, SD Wagner, Sue Wagner |
+| Associate Producer | Jeremy Scott Blaustein, John Johnson, Mandy Hackett, Michael Crea, Sue Wagner |
 | Executive Producer | Joey Parnes |
-| Producer | Center Theatre Group, Harold Thau, Jeffrey Richards, Jennifer Manocherian, Jerry Frankel, Mary Lu Roffe, Nancy C. Paduano, Nancy C. Paduano/Harold Thau, Norton Herrick & Herrick Entertainment, Norton Herrick &amp; Herrick Entertainment, Stewart F. Lane/Bonnie Comley, Susan Quint Gallin, Susan Quint Gallin/Mary Lu Roffe/Jennifer Manocherian, The Joseph Papp Public Theater / New York Shakespeare Festival, The Public Theater, Toula C. Phillips, Universal Pictures Stage Productions |
+| Producer | Center Theatre Group, Harold Thau, Jeffrey Richards, Jennifer Manocherian, Jerry Frankel, Mary Lu Roffe, Nancy C. Paduano, Norton Herrick &amp; Herrick Entertainment, Stewart F. Lane/Bonnie Comley, Susan Quint Gallin, The Joseph Papp Public Theater / New York Shakespeare Festival, The Public Theater |
 | associate producer | SD Wagner |
 | executive producer | Joey Parnes |
 | producer | Jeffrey Richards |
@@ -1082,6 +1067,7 @@ No guest appearances recorded.
 | General Press Representative | Jeffrey Richards Associates |
 | Interactive Marketing and Web Design | SPOTCo, Inc. |
 | Interactive Marketing and Website Design | SpotCo |
+| Musical Coordinator | Seymour Red Press |
 | Press Associate | Diana Rissetto, Elon Rutberg |
 | Press Representative | Alana Karpoff, Irene Gandy, Jeffrey Richards Associates |
 | Production Stage Manager | Arthur Gaffin |

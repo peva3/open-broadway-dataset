@@ -195,10 +195,6 @@ people:
       name: "Steve Dow"
       person_id: "101508"
     - department: "direction"
-      role: "Roundabout Director of Marketing & Audience Development"
-      name: "Robert Sweibel"
-      person_id: "pbp-robertsweibel"
-    - department: "direction"
       role: "Roundabout Director of Development"
       name: "Lynne Gugenheim Gregory"
       person_id: "70500"
@@ -291,7 +287,7 @@ people:
       name: "Clive Goodwin"
       person_id: "19186"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Tom Watson"
       person_id: "105667"
     - department: "design"
@@ -299,23 +295,23 @@ people:
       name: "Tommy Kurzman"
       person_id: "105742"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Daniel Urlie"
       person_id: "21082"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Aaron Spivey"
       person_id: "504"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Emma Wilk"
       person_id: "30924"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Evan Adamson"
       person_id: "pbp-evanadamson"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Frank McCullough"
       person_id: "35747"
   producers:
@@ -395,9 +391,6 @@ people:
     - role: "Casting"
       name: "Carrie Gardner C.S.A."
       person_id: "15108"
-    - role: "Press Representative"
-      name: "Polk  Co"
-      person_id: "90270"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
@@ -867,7 +860,6 @@ No music credits recorded.
 | Roundabout Adams Associate Artistic Director | Scott Ellis |
 | Roundabout Associate Managing Director | Steve Dow |
 | Roundabout Director of Development | Lynne Gugenheim Gregory |
-| Roundabout Director of Marketing & Audience Development | Robert Sweibel |
 | Roundabout Founding Director | Gene Feist |
 | director | Jonathan Kent |
 | fight director | J David Brimmer |
@@ -879,18 +871,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Scenic Design | Evan Adamson, Frank McCullough |
+| Assistant Scenic Design by | Evan Adamson, Frank McCullough |
 | Assistant Set Designer | Evan Adamson, Frank McCullough |
-| Associate Costume Design | Daniel Urlie |
+| Associate Costume Design by | Daniel Urlie |
 | Associate Costume Designer | Daniel Urlie |
-| Associate Lighting Design | Aaron Spivey |
+| Associate Lighting Design by | Aaron Spivey |
 | Associate Lighting Designer | Aaron Spivey |
-| Associate Sound Design | Emma Wilk |
+| Associate Sound Design by | Emma Wilk |
 | Associate Sound Designer | Emma Wilk |
 | Costume Design | Jane Greenwood |
 | Costume Designer | Jane Greenwood |
 | Hair and Wig Design | Tom Watson |
-| Hair and Wig Design by | Tom Watson |
+| Hair and Wig Designer | Tom Watson |
 | Lighting Design | Natasha Katz |
 | Lighting Designer | Natasha Katz |
 | Make-up Designer | Tommy Kurzman |
@@ -926,7 +918,7 @@ No music credits recorded.
 | General Manager, Roundabout Theatre Company | Sydney Beers |
 | General Press Representative | Polk &amp; Co. |
 | Interactive Marketing | Situation Interactive |
-| Press Representative | Alexandra Cutler, Jeffrey Fauver, Jessica Johnson, Matt Polk, Polk  Co |
+| Press Representative | Alexandra Cutler, Jeffrey Fauver, Jessica Johnson, Matt Polk |
 | Production Manager | Aurora Productions |
 | Production Photographer | Joan Marcus |
 | Production Properties Supervisor | Faye Armon-Troncoso |

@@ -188,11 +188,11 @@ people:
       name: "Donald Holder"
       person_id: "24273"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Warren Karp"
       person_id: "109519"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Hilary Manners"
       person_id: "46961"
   producers:
@@ -230,10 +230,10 @@ people:
       name: "Second Stage Theater"
       person_id: "99201"
     - role: "Producer"
-      name: "Jerry Frankel/Doug Nevin"
+      name: "Jerry Frankel / Doug Nevin"
       person_id: "ibdbp-jerryfrankeldougnevin"
     - role: "Producer"
-      name: "Jennifer Manocherian/Ina Meibach"
+      name: "Jennifer Manocherian / Ina Meibach"
       person_id: "ibdbp-jennifermanocherianinameibach"
   crew:
     - role: "assistant stage manager"
@@ -302,9 +302,6 @@ people:
     - role: "General Manager"
       name: "Roy Gabay Productions"
       person_id: "96534"
-    - role: "Press Representative"
-      name: "Richard Kornberg +Associates"
-      person_id: "92888"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
@@ -577,9 +574,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Lighting Design | Hilary Manners |
+| Associate Lighting Design by | Hilary Manners |
 | Associate Lighting Designer | Hilary Manners |
-| Associate Scenic Design | Warren Karp |
+| Associate Scenic Design by | Warren Karp |
 | Associate Set Designer | Warren Karp |
 | Costume Design | Jeff Mahshie |
 | Costume Designer | Jeff Mahshie |
@@ -598,7 +595,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Doug Nevin, Ina Lea Meibach, Jennifer Manocherian, Jennifer Manocherian/Ina Meibach, Jerry Frankel, Jerry Frankel/Doug Nevin, Morris Berchard, Roy Gabay, Second Stage Theater, Steve Bozeman, Susan Dietz, Ted Snowdon |
+| Producer | Doug Nevin, Ina Lea Meibach, Jennifer Manocherian, Jennifer Manocherian / Ina Meibach, Jerry Frankel, Jerry Frankel / Doug Nevin, Morris Berchard, Roy Gabay, Second Stage Theater, Steve Bozeman, Susan Dietz, Ted Snowdon |
 | producer | Second Stage Theatre |
 
 ## Stage Crew
@@ -610,7 +607,7 @@ No music credits recorded.
 | Casting | Mele Nagler |
 | Company Manager | Bruce Klinger |
 | General Manager | Roy Gabay, Roy Gabay Productions |
-| Press Representative | Don Summa, Richard Kornberg &amp; Associates, Richard Kornberg +Associates, Tom D'Ambrosio |
+| Press Representative | Don Summa, Richard Kornberg &amp; Associates, Tom D'Ambrosio |
 | Production Manager | Jeff Wild, Robert G. Mahon III |
 | Production Photographer | Carol Rosegg |
 | Production Stage Manager | Linda Marvel |

@@ -421,23 +421,23 @@ people:
       name: "Dan Moses Schreier"
       person_id: "20711"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Amanda Miller"
       person_id: "pbp-amandamiller"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Michael Carnahan"
       person_id: "78522"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Brian J Bustos"
       person_id: "12878"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Peter Bragg"
       person_id: "pbp-peterbragg"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Jana Hoglund"
       person_id: "52443"
   producers:
@@ -767,17 +767,17 @@ No guest appearances recorded.
 | Assistant Costume Designer | Angela Kahler |
 | Assistant to the Costume Designer | Lisa Loen |
 | Assistant to the Scenic Designer | Jason Sherwood |
-| Associate Costume Design | Brian J Bustos |
+| Associate Costume Design by | Brian J Bustos |
 | Associate Costume Designer | Brian J Bustos |
-| Associate Lighting Design | Peter Bragg |
+| Associate Lighting Design by | Peter Bragg |
 | Associate Lighting Designer | Peter Bragg |
-| Associate Scenic Design | Michael Carnahan |
+| Associate Scenic Design by | Michael Carnahan |
 | Associate Scenic Designer | Michael Carnahan |
-| Associate Sound Design | Jana Hoglund |
+| Associate Sound Design by | Jana Hoglund |
 | Associate Sound Designer | Jana Hoglund |
 | Costume Design | Soutra Gilmour |
 | Costume Designer | Soutra Gilmour |
-| Hair and Wig Design by | Amanda Miller |
+| Hair and Wig Designer | Amanda Miller |
 | Lighting Design | Japhy Weideman |
 | Lighting Designer | Japhy Weideman |
 | Scenic Designer | Soutra Gilmour |

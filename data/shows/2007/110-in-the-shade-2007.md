@@ -278,7 +278,7 @@ people:
       name: "Tom Jones"
       person_id: "105459"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Jonathan Tunick"
       person_id: "59210"
     - department: "music"
@@ -393,6 +393,10 @@ people:
       role: "Roundabout Founding Director"
       name: "Gene Feist"
       person_id: "37932"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Caitlin Carter"
+      person_id: "13971"
     - department: "direction"
       role: "Roundabout Director of Artistic Development/Casting"
       name: "Jim Carnahan"
@@ -514,15 +518,31 @@ people:
       name: "Dan Moses Schreier"
       person_id: "20711"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Tom Watson"
       person_id: "105667"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Jenny B Sawyers"
       person_id: "54639"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Assistant Scenic Design by"
+      name: "Tobin Ost"
+      person_id: "105186"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Ben Krall"
+      person_id: "9236"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Caroline Chao"
+      person_id: "14905"
+    - department: "design"
+      role: "Associate Sound Design by"
       name: "Phillip Scott Peglow"
       person_id: "ibdbp-phillipscottpeglow"
   producers:
@@ -632,6 +652,9 @@ people:
     - role: "Production Photographer"
       name: "Joan Marcus"
       person_id: "55972"
+    - role: "Moving Light Programmer"
+      name: "Victor Seastone"
+      person_id: "107234"
     - role: "Assistant Stage Manager"
       name: "Dan da Silva"
       person_id: "20776"
@@ -1140,9 +1163,9 @@ No guest appearances recorded.
 | Dance Music Arrangements | David Krane |
 | Dance music arranged by | David Krane |
 | Lyricist | Tom Jones |
-| Music orchestrated by | Jonathan Tunick |
 | Musical Director | Paul Gemignani |
 | Orchestrations | Jonathan Tunick |
+| Orchestrator | Jonathan Tunick |
 | composer | Harvey Schmidt |
 | conductor | Paul Gemignani |
 | dance music arranger | David Krane |
@@ -1153,6 +1176,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Caitlin Carter |
 | Assistant Choreographer | Caitlin Carter |
 | Assistant Director | Matt Cowart |
 | Assistant to the Director | Will Nunziata |
@@ -1186,17 +1210,23 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Design | Caroline Chao |
+| Assistant Lighting Design by | Caroline Chao |
 | Assistant Scenic Design | Tobin Ost |
+| Assistant Scenic Design by | Tobin Ost |
 | Assistant to the Costume Designer | Sarah Sophia Turner |
 | Assistant to the Scenic Designer | Kanae Heike |
 | Associate Costume Design | Matthew Pachtman |
+| Associate Costume Design by | Matthew Pachtman |
 | Associate Lighting Design | Ben Krall |
-| Associate Scenic Design | Jenny B Sawyers, Jenny Sawyers |
-| Associate Sound Design | Phillip Peglow, Phillip Scott Peglow |
+| Associate Lighting Design by | Ben Krall |
+| Associate Scenic Design | Jenny Sawyers |
+| Associate Scenic Design by | Jenny B Sawyers |
+| Associate Sound Design | Phillip Peglow |
+| Associate Sound Design by | Phillip Scott Peglow |
 | Costume Design | Santo Loquasto |
 | Costume Designer | Santo Loquasto |
 | Hair Design | Tom Watson |
-| Hair and Wig Design by | Tom Watson |
+| Hair and Wig Designer | Tom Watson |
 | Lighting Design | Christopher Akerlind |
 | Lighting Designer | Christopher Akerlind |
 | Make-Up Design | Angelina Avallone |
@@ -1234,6 +1264,7 @@ No guest appearances recorded.
 | Dance Captain | Matt Wall |
 | Dialect Coach | Stephen Gabis |
 | General Press Representative | Adrian Bryan Brown, Amy Kass, Aperture Public Relations, Jessica Johnson, Matt Polk |
+| Moving Light Programmer | Victor Seastone |
 | Press Representative | Boneau  Bryan Brown |
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | Peter Hanson |

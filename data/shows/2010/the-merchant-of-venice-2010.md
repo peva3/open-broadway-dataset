@@ -558,35 +558,31 @@ people:
       name: "ACME Sound Partners"
       person_id: "444"
     - department: "design"
-      role: "Sound Designer"
-      name: "Nevin Steinberg"
-      person_id: "84483"
-    - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Charles LaPointe"
       person_id: "16608"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "John Viesta"
       person_id: "58736"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Nick Borisjuk"
       person_id: "84646"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Rachel Nemec"
       person_id: "90860"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Jon Collins"
       person_id: "59017"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Tristan Scott Barton Raines"
       person_id: "ibdbp-tristanscottbartonraines"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "China Lee"
       person_id: "17620"
   producers:
@@ -689,30 +685,6 @@ people:
     - role: "Producer"
       name: "The Joseph Papp Public Theater / New York Shakespeare Festival"
       person_id: "pbp-thejosephpapppublictheaternewyorkshakespearefestival"
-    - role: "Producer"
-      name: "Debbie Bisno & Eva Price"
-      person_id: "ibdbp-debbiebisnoevaprice"
-    - role: "Producer"
-      name: "Universal Pictures Stage Productions"
-      person_id: "ibdbp-universalpicturesstageproductions"
-    - role: "Producer"
-      name: "Joseph & Matthew Deitch"
-      person_id: "ibdbp-josephmatthewdeitch"
-    - role: "Producer"
-      name: "Cathy Chernoff/Jay & Cindy Gutterman"
-      person_id: "ibdbp-cathychernoffjaycindygutterman"
-    - role: "Producer"
-      name: "Mallory Factor/Cheryl Lachowicz"
-      person_id: "ibdbp-malloryfactorcheryllachowicz"
-    - role: "Associate Producer"
-      name: "Joy Newman"
-      person_id: "ibdbp-joynewman"
-    - role: "Associate Producer"
-      name: "David Schumeister"
-      person_id: "ibdbp-davidschumeister"
-    - role: "Associate Producer"
-      name: "SD Wagner"
-      person_id: "97695"
   crew:
     - role: "press representative"
       name: "Candi Adams"
@@ -1337,25 +1309,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | China Lee, Tristan Scott Barton Raines |
+| Assistant Costume Design by | China Lee, Tristan Scott Barton Raines |
 | Assistant Costume Designer | China Lee, Tristan Raines |
-| Assistant Scenic Design | Jon Collins, Rachel Nemec |
+| Assistant Scenic Design by | Jon Collins, Rachel Nemec |
 | Assistant Scenic Designer | Jonathan Collins, Rachel Nemec |
 | Assistant to the Wig Designer | Leah J Loukas |
-| Associate Lighting Design | John Viesta |
+| Associate Lighting Design by | John Viesta |
 | Associate Lighting Designer | John Viesta |
-| Associate Sound Design | Nick Borisjuk |
+| Associate Sound Design by | Nick Borisjuk |
 | Associate Sound Designer | Nick Borisjuk |
 | Costume Design | Jess Goldstein |
 | Costume Designer | Jess Goldstein |
 | Hair and Wig Design | Charles G LaPointe |
-| Hair and Wig Design by | Charles LaPointe |
+| Hair and Wig Designer | Charles LaPointe |
 | Lighting Design | Kenneth Posner |
 | Lighting Designer | Kenneth Posner |
 | Scenic Design | Mark Wendland |
 | Scenic Designer | Mark Wendland |
 | Sound Design | ACME Sound Partners |
-| Sound Designer | ACME Sound Partners, Nevin Steinberg |
+| Sound Designer | ACME Sound Partners |
 | assistant costume designer | China Lee |
 | assistant scenic designer | Rachel Nemec |
 | associate lighting designer | John Viesta |
@@ -1372,9 +1344,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Producer | Michael Crea |
-| Associate Producer | Barry Edelstein, David Schumeister, Elon Rutberg, Jeremy Scott Blaustein, John Johnson, Joy Newman, Joy Newman/ David Schumeister, SD Wagner, Sue Wagner |
+| Associate Producer | Barry Edelstein, Elon Rutberg, Jeremy Scott Blaustein, John Johnson, Joy Newman/ David Schumeister, Sue Wagner |
 | Executive Producer | Joey Parnes |
-| Producer | Amy Nederlander, Broadway+Across+America, Cathy Chernoff, Cathy Chernoff/Jay & Cindy Gutterman, Cheryl Lachowicz, Debbie Bisno, Debbie Bisno & Eva Price, Eva Price, JK Productions, Jay and Cindy Gutterman, Jeffrey Richards, Jerry Frankel, Jonathan First, Joseph & Matthew Deitch, MEP, Mallory Factor, Mallory Factor/Cheryl Lachowicz, Matthew &amp; Joseph Deitch, Merritt Forrest Baer, Stewart F. Lane/Bonnie Comley, Terry Allen Kramer, The Araca Group, The Joseph Papp Public Theater / New York Shakespeare Festival, The Public Theater, The Shubert Organization, Universal Pictures Stage Productions, Universal Theatrical Group |
+| Producer | Amy Nederlander, Broadway+Across+America, Cathy Chernoff, Cheryl Lachowicz, Debbie Bisno, Eva Price, JK Productions, Jay and Cindy Gutterman, Jeffrey Richards, Jerry Frankel, Jonathan First, MEP, Mallory Factor, Matthew &amp; Joseph Deitch, Merritt Forrest Baer, Stewart F. Lane/Bonnie Comley, Terry Allen Kramer, The Araca Group, The Joseph Papp Public Theater / New York Shakespeare Festival, The Public Theater, The Shubert Organization, Universal Theatrical Group |
 | associate producer | SD Wagner |
 | executive producer | Joey Parnes |
 | producer | Jeffrey Richards |

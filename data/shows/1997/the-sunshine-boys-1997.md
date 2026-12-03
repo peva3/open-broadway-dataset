@@ -303,12 +303,12 @@ people:
     - role: "General Manager"
       name: "Niko Associates, Inc. (Manny Kladitis, Founder and President)"
       person_id: "ibdbp-nikoassociatesincmannykladitisfounderandpresident"
+    - role: "Technical Supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "Press Representative"
       name: "SpringerChicoine Public Relations"
       person_id: "100714"
-    - role: "Advertising"
-      name: "LeDonne, Wilner, & Weiner, Inc."
-      person_id: "ibdbp-ledonnewilnerweinerinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -646,7 +646,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
 | Assistant Stage Manager | Mitchell Erickson |
 | Casting | Deborah Brown |
 | Company Manager | Rick Shulman |
@@ -655,7 +655,7 @@ No music credits recorded.
 | Press Representative | Ann Guzzi, Brooke Olstein, Charles J. Siedenburg, Gary Springer, Shameka Lawrence, SpringerChicoine Public Relations, Susan Chicoine |
 | Production Stage Manager | Anita Ross |
 | Production Supervisor | Mitchell Erickson |
-| Technical Supervisor | Arthur P Siccardi, Theatrical Services, Inc. |
+| Technical Supervisor | Arthur P Siccardi, Arthur Siccardi, Theatrical Services, Inc. |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Mitchell Erickson |
 | casting | Deborah Brown |

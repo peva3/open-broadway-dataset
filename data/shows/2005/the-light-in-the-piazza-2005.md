@@ -267,6 +267,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Adam Overett"
+      person_id: "pbp-adamoverett"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Peter Samuel"
+      person_id: "89412"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -306,6 +318,22 @@ people:
       role: "Additional Orchestrations"
       name: "Bruce Coughlin"
       person_id: "13145"
+    - department: "music"
+      role: "Composer"
+      name: "Adam Guettel"
+      person_id: "784"
+    - department: "music"
+      role: "Lyricist"
+      name: "Adam Guettel"
+      person_id: "784"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Ted Sperling"
+      person_id: "103286"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Adam Guettel"
+      person_id: "784"
     - department: "writing"
       role: "bookwriter"
       name: "Alfred Uhry"
@@ -314,6 +342,10 @@ people:
       role: "source material (based on novella)"
       name: "Elizabeth Spencer"
       person_id: "29755"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Craig Lucas"
+      person_id: "19977"
     - department: "direction"
       role: "director"
       name: "Bartlett Sher"
@@ -430,6 +462,46 @@ people:
       role: "Assistant Sound Designer"
       name: "Jeffrey Yoshi Lee"
       person_id: "54371"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Michael Yeargan"
+      person_id: "79307"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Christopher Akerlind"
+      person_id: "18002"
+    - department: "design"
+      role: "Sound Designer"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Mikiko Suzuki"
+      person_id: "79668"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "David Newell"
+      person_id: "22100"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Michael Zecker"
+      person_id: "79311"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Michael J Spadaro"
+      person_id: "78801"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Jeffrey Yoshi Lee"
+      person_id: "54371"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Jerry Altenburg"
+      person_id: "54879"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -555,6 +627,30 @@ people:
     - role: "Assistant Company Manager"
       name: "Jessica Perlmeter Cochrane"
       person_id: "55195"
+    - role: "Music Preparation"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
+    - role: "General Press Representative"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Assistant to Mr. Lucas"
+      name: "Troy Miller"
+      person_id: "106232"
+    - role: "Production Assistant"
+      name: "Andrew Einhorn"
+      person_id: "ibdbp-andreweinhorn"
+    - role: "Production Assistant"
+      name: "Matthew Melchiorre"
+      person_id: "76736"
+    - role: "Production Assistant"
+      name: "Melanie T Morgan"
+      person_id: "78050"
+    - role: "Properties"
+      name: "Christopher Schneider"
+      person_id: "18146"
   orchestra:
     - instrument: "mandolin"
       performer: "Andrew Schwartz"
@@ -659,6 +755,26 @@ people:
     - instrument: "Violin"
       performer: "Matthew Lehmann"
       person_id: "76725"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Christian Hebel"
+      person_id: "17822"
+      chair: null
+    - instrument: "Violin"
+      performer: "James Tsao"
+      person_id: "52234"
+      chair: null
+    - instrument: "Violin"
+      performer: "Katherine Livolsi-Stern"
+      person_id: "ibdbp-katherinelivolsistern"
+      chair: null
+    - instrument: "Clarinet/English Horn/Oboe"
+      performer: "Richard Heckman"
+      person_id: "ibdbp-richardheckman"
+      chair: null
+    - instrument: "Bassoon/Contrabassoon"
+      performer: "Gili Sharett"
+      person_id: "40546"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1685,6 +1801,8 @@ Roles are alphabetical; the source does not preserve billing order.
 | Signora Naccarelli | Felicity LaFortune | Understudy/Swing |
 | Swing; Priest | Glenn Seven Allen | Understudy/Swing |
 | Swing; Tour Guide | Catherine LaValle | Understudy/Swing |
+| Understudy/Swing | Peter Samuel | Understudy/Swing |
+| Understudy/Swing | Adam Overett | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1703,9 +1821,12 @@ No guest appearances recorded.
 | --- | --- |
 | Additional Orchestrations | Bruce Coughlin |
 | Associate Conductor | Dan Riddle |
+| Composer | Adam Guettel |
 | Conductor | Ted Sperling |
+| Lyricist | Adam Guettel |
 | Musical Director | Ted Sperling |
 | Orchestrations | Adam Guettel, Ted Sperling |
+| Orchestrator | Adam Guettel, Ted Sperling |
 | composer | Adam Guettel |
 | musical director | Ted Sperling |
 | orchestrator (additional orchestrations) | Bruce Coughlin |
@@ -1730,15 +1851,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design by | David Newell, Michael Zecker |
 | Assistant Costume Designer | David Newell, Michael Zecker |
+| Assistant Lighting Design by | Michael J Spadaro |
 | Assistant Lighting Designer | Michael Spadaro |
+| Assistant Scenic Design by | Mikiko Suzuki |
 | Assistant Set Designer | Mikiko Suzuki MacAdams |
+| Assistant Sound Design by | Jeffrey Yoshi Lee |
 | Assistant Sound Designer | Jeffrey Yoshi Lee |
 | Costume Design | Catherine Zuber |
+| Costume Designer | Catherine Zuber |
 | Hair and Wig Design | Jerry Altenburg |
+| Hair and Wig Designer | Jerry Altenburg |
 | Lighting Design | Christopher Akerlind |
+| Lighting Designer | Christopher Akerlind |
 | Make-Up Design | Angelina Avallone |
+| Scenic Designer | Michael Yeargan |
 | Sound Design | ACME Sound Partners |
+| Sound Designer | ACME Sound Partners |
 | assistant costume designer | Michael Zecker |
 | assistant lighting designer | Michael J Spadaro |
 | assistant scenic designer | Mikiko Suzuki |
@@ -1762,9 +1892,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Jessica Perlmeter Cochrane |
 | Assistant Stage Manager | Claudia Lynch, Matthew Melchoirre |
+| Assistant to Mr. Lucas | Troy Miller |
 | Associate Company Manager | Josh Lowenthal |
 | Associate General Manager | Melanie Weinraub |
 | Associate Production Manager | Chris Akins |
@@ -1772,13 +1903,17 @@ No guest appearances recorded.
 | Company Manager | Matthew Markoff |
 | Dance Captain | Laura Griffith |
 | Dialect Coach | Ralph Zito |
+| General Press Representative | Philip Rinaldi |
 | LCT General Manager | Adam Siegel |
 | LCT General Press Agent | Philip Rinaldi |
 | LCT Press Associate | Barbara Carroll |
 | LCT Production Manager | Jeff Hamlin |
 | Music Copyist | Emily Grishman Music Preparation |
+| Music Preparation | Emily Grishman Music Preparation |
 | Musical Coordinator | Seymour Red Press |
+| Production Assistant | Andrew Einhorn, Matthew Melchiorre, Melanie T Morgan |
 | Production Stage Manager | Peter Wolf |
+| Properties | Christopher Schneider |
 | Stage Manager | Thom Widmann |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Jessica Perlmeter Cochrane |
@@ -1804,14 +1939,16 @@ No guest appearances recorded.
 | --- | --- |
 | Bass | Brian Cassier |
 | Bassoon | Gili Sharett |
+| Bassoon/Contrabassoon | Gili Sharett |
 | Cello | Ariane Lallemand, Peter Sachon |
-| Clarinet/English Horn/Oboe | Rick Heckman |
+| Clarinet/English Horn/Oboe | Richard Heckman, Rick Heckman |
+| Concert Master | Christian Hebel |
 | Concertmaster | Christian Hebel |
 | Guitar/Mandolin | Andrew Schwartz |
 | Harp | Victoria Drake |
 | Percussion | Billy Miller |
 | Piano, Celesta | Dan Riddle |
-| Violin | Christian Hebel, Jim Tsao, Katherine Livolsi-Landau, Lisa Matricardi, Matthew Lehmann, Sylvia D'Avanzo |
+| Violin | Christian Hebel, James Tsao, Jim Tsao, Katherine Livolsi-Landau, Katherine Livolsi-Stern, Lisa Matricardi, Matthew Lehmann, Sylvia D'Avanzo |
 | bass | Brian Cassier |
 | cello | Peter Sachon |
 | concert master | Christian Hebel |
@@ -1929,6 +2066,7 @@ No matter what Margaret tries, her daughter refuses to give her an inch, culmina
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Light in the Piazza (musical)](https://en.wikipedia.org/wiki/The_Light_in_the_Piazza_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-light-in-the-piazza-vivian-beaumont-theatre-vault-0000011218): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-light-in-the-piazza-390706): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

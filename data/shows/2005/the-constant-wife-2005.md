@@ -159,6 +159,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Mortimer Durham, Bentley"
+      performer: "Robert Ari"
+      person_id: "ibdbp-robertari"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -172,6 +178,10 @@ people:
       person_id: "108604"
     - department: "writing"
       role: "Playwright"
+      name: "W Somerset Maugham"
+      person_id: "108604"
+    - department: "writing"
+      role: "Writer"
       name: "W Somerset Maugham"
       person_id: "108604"
     - department: "direction"
@@ -230,6 +240,10 @@ people:
       role: "Roundabout Founding Director"
       name: "Gene Feist"
       person_id: "37932"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development / Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
     - department: "design"
       role: "scenic designer"
       name: "Allen Moyer"
@@ -302,6 +316,46 @@ people:
       role: "Assistant Lighting Designer"
       name: "Elizabeth Gaines"
       person_id: "29574"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Allen Moyer"
+      person_id: "3796"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Michael Krass"
+      person_id: "78863"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Mary Louise Geiger"
+      person_id: "76014"
+    - department: "design"
+      role: "Sound Designer"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jill Bc Du Boff"
+      person_id: "55367"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Warren Karp"
+      person_id: "109519"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Tracy Christensen"
+      person_id: "106065"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Dennis Ballard"
+      person_id: "22999"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Elizabeth Gaines"
+      person_id: "29574"
   producers:
     - role: "producer"
       name: "Roundabout Theatre Company"
@@ -309,6 +363,9 @@ people:
     - role: "Producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
+    - role: "Producer"
+      name: "The Roundabout Theatre Company"
+      person_id: "ibdbp-theroundabouttheatrecompany"
   crew:
     - role: "press representative"
       name: "Boneau  Bryan Brown"
@@ -394,6 +451,21 @@ people:
     - role: "Advertising"
       name: "Eliran Murphy Group"
       person_id: "pbp-eliranmurphygroup"
+    - role: "Roundabout Technical Supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "The Eliran Murphy Group, Ltd."
+      person_id: "ibdbp-theeliranmurphygroupltd"
+    - role: "Production Assistant"
+      name: "Joshua Pilote"
+      person_id: "60368"
+    - role: "Assistant to Mr. Krass"
+      name: "Jonathan Solari"
+      person_id: "59202"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -684,6 +756,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Constance Middleton | Kathleen McNenny | Understudy/Swing |
 | John Middleton, F.R.C.S.; Bernard Kersal | Tony Carlin | Understudy/Swing |
 | Martha; Marie-Louise | Tara Falk | Understudy/Swing |
+| Mortimer Durham, Bentley | Robert Ari | Understudy/Swing |
 | Mortimer Durham; Bentley | Bob Ari | Understudy/Swing |
 | Mrs. Culver; Barbara Fawcett | Lucy Martin | Understudy/Swing |
 
@@ -710,6 +783,7 @@ No guest appearances recorded.
 | Roundabout Artistic Director | Todd Haimes |
 | Roundabout Associate Artistic Director | Scott Ellis |
 | Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Artistic Development / Casting | Jim Carnahan |
 | Roundabout Director of Development | Jeffory Lawson |
 | Roundabout Director of Marketing | David B Steffen |
 | Roundabout Executive Director of External Affairs | Julia C Levy |
@@ -724,15 +798,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design by | Dennis Ballard |
 | Assistant Costume Designer | Dennis Ballard |
+| Assistant Lighting Design by | Elizabeth Gaines |
 | Assistant Lighting Designer | Elizabeth Gaines |
 | Assistant to the Costume Designer | Jonathan Solari |
+| Associate Costume Design by | Tracy Christensen |
 | Associate Costume Designer | Tracy Christensen |
+| Associate Scenic Design by | Warren Karp |
 | Associate Set Designer | Warren Karp |
 | Co-Sound Design | David Van+Tieghem, Jill Bc Du Boff |
 | Costume Design | Michael Krass |
+| Costume Designer | Michael Krass |
 | Hair and Wig Design | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Mary Louise Geiger |
+| Lighting Designer | Mary Louise Geiger |
+| Scenic Designer | Allen Moyer |
+| Sound Designer | David Van+Tieghem, Jill Bc Du Boff |
 | assistant costume designer | Dennis Ballard |
 | assistant lighting designer | Elizabeth Gaines |
 | associate costume designer | Tracy Christensen |
@@ -746,23 +829,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Roundabout Theatre Company |
+| Producer | Roundabout Theatre Company, The Roundabout Theatre Company |
 | producer | Roundabout Theatre Company |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
+| Advertising | Eliran Murphy Group, The Eliran Murphy Group, Ltd. |
 | Assistant Technical Supervisor | Elisa Kuhar |
+| Assistant to Mr. Krass | Jonathan Solari |
 | Casting | Jim Carnahan, Mele Nagler |
 | Company Manager | Denys Baker |
 | Dialect Coach | Deborah Hecht |
 | General Manager | Nichole Larson |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Jessica Johnson, Joe Perrotta, Matt Polk |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Jessica Johnson, Joe Perrotta, Matt Polk |
+| Production Assistant | Joshua Pilote |
 | Production Stage Manager | Lisa Buxbaum |
 | Roundabout General Manager | Sydney Beers |
+| Roundabout Technical Supervisor | Steve Beers |
 | Stage Manager | Leslie C Lyter |
 | Technical Supervisor | Steve Beers |
 | assistant to mr. krass | Jonathan Solari |
@@ -841,6 +927,7 @@ Called one of Maugham's "most clever and captivating creations", Constance is th
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Constant Wife](https://en.wikipedia.org/wiki/The_Constant_Wife) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-constant-wife-393019): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

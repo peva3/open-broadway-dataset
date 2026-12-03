@@ -515,6 +515,120 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Blanca Camcho"
+      person_id: "ibdbp-blancacamcho"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Michael Fielder"
+      person_id: "pbp-michaelfielder"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Ruben Flores"
+      person_id: "pbp-rubenflores"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Allison Thomas Lee"
+      person_id: "pbp-allisonthomaslee"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "José-Luis Lopez"
+      person_id: "pbp-joseluislopez"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Noemi Del Rio"
+      person_id: "pbp-noemidelrio"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Antuan Raimone"
+      person_id: "ibdbp-antuanraimone"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Alejandra Reyes"
+      person_id: "2415"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jon Rua"
+      person_id: "59062"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Marcos Santana"
+      person_id: "72215"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Elise Santora"
+      person_id: "29440"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Daniel J Watts"
+      person_id: "20953"
+      covers: null
+      start: null
+      end: null
+    - character: "Piragua Guy"
+      performer: "Danny Bolero"
+      person_id: "21149"
+      covers: null
+      start: null
+      end: null
+    - character: "Benny"
+      performer: "Dwayne Clark"
+      person_id: "25961"
+      covers: null
+      start: null
+      end: null
+    - character: "Benny"
+      performer: "Marcus Paul James"
+      person_id: "72233"
+      covers: null
+      start: null
+      end: null
+    - character: "Nina, Vanessa"
+      performer: "Courtney Reed"
+      person_id: "19914"
+      covers: null
+      start: null
+      end: null
+    - character: "Usnavi, Piragua Guy, Sonny"
+      performer: "Noah Rivera"
+      person_id: "85062"
+      covers: null
+      start: null
+      end: null
+    - character: "Nina, Vanessa, Carla"
+      performer: "Gabrielle Ruiz"
+      person_id: "pbp-gabrielleruiz"
+      covers: null
+      start: null
+      end: null
+    - character: "Benny"
+      performer: "Willis White"
+      person_id: "111815"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -558,8 +672,28 @@ people:
       role: "Music Arrangements"
       name: "Bill Sherman"
       person_id: "11274"
+    - department: "music"
+      role: "Composer"
+      name: "Lin Manuel Miranda"
+      person_id: "67693"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lin Manuel Miranda"
+      person_id: "67693"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Alex Lacamoire"
+      person_id: "2509"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Bill Sherman"
+      person_id: "11274"
     - department: "writing"
       role: "bookwriter"
+      name: "Quiara Alegría Hudes"
+      person_id: "90596"
+    - department: "writing"
+      role: "Book Writer"
       name: "Quiara Alegría Hudes"
       person_id: "90596"
     - department: "direction"
@@ -614,6 +748,10 @@ people:
       role: "Director of Marketing"
       name: "Scott A Moore"
       person_id: "98924"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Joey Dowling"
+      person_id: "56653"
     - department: "design"
       role: "sound designer"
       name: "ACME Sound Partners"
@@ -714,6 +852,66 @@ people:
       role: "Assistant Lighting Designer"
       name: "Greg Bloxham"
       person_id: "41876"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Anna Louizos"
+      person_id: "5609"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Paul Tazewell"
+      person_id: "88040"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Designer"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Charles LaPointe"
+      person_id: "16608"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Donyale Werle"
+      person_id: "24510"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Todd Potter"
+      person_id: "105247"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Michael Zecker"
+      person_id: "79311"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Mark T Simpson"
+      person_id: "74817"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Sten Severson"
+      person_id: "101103"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Hilary Noxon"
+      person_id: "46963"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Heather Dunbar"
+      person_id: "44852"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Caitlin Hunt"
+      person_id: "13975"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Greg Bloxham"
+      person_id: "41876"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Ryan O'Gara"
+      person_id: "97551"
   producers:
     - role: "associate producer"
       name: "Harold Newman"
@@ -754,6 +952,12 @@ people:
     - role: "Associate Producer"
       name: "Hal Newman"
       person_id: "pbp-halnewman"
+    - role: "Producer"
+      name: "Goodman / Grossman"
+      person_id: "ibdbp-goodmangrossman"
+    - role: "Producer"
+      name: "Everett / Skipper"
+      person_id: "ibdbp-everettskipper"
   crew:
     - role: "assistant dance captain"
       name: "Alejandra Reyes"
@@ -881,6 +1085,27 @@ people:
     - role: "Press Representative"
       name: "Matt Ross"
       person_id: "76622"
+    - role: "Automated Lighting Programmer"
+      name: "David Arch"
+      person_id: "21499"
+    - role: "Stage Manager"
+      name: "Amber Wedin"
+      person_id: "4228"
+    - role: "Music Copyist"
+      name: "Emily Grishman Music Preparation / Emily Grishman, Katharine Edmonds"
+      person_id: "ibdbp-emilygrishmanmusicpreparationemilygrishmankatharineedmonds"
+    - role: "Press Representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "Marketing"
+      name: "Scott A Moore"
+      person_id: "98924"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Moving Light Programmer"
+      name: "David Arch"
+      person_id: "21499"
   orchestra:
     - instrument: "keyboard 1"
       performer: "Alex Lacamoire"
@@ -1001,6 +1226,42 @@ people:
     - instrument: "Trumpet"
       performer: "Scott Wendholt"
       person_id: "99084"
+      chair: null
+    - instrument: "Lead Trumpet/Flugelhorn"
+      performer: "Raul Agraz"
+      person_id: "91443"
+      chair: null
+    - instrument: "Trumpet 2/Flugelhorn"
+      performer: "Trevor Neumann"
+      person_id: "106146"
+      chair: null
+    - instrument: "Saxophone/ Flute/Clarinet"
+      performer: "Dave Richards"
+      person_id: "21441"
+      chair: null
+    - instrument: "Saxophone/Flute/Piccolo"
+      performer: "Kristy Norter"
+      person_id: "64192"
+      chair: null
+    - instrument: "Drums, Latin/Brazilian percussion"
+      performer: "Andres Forero"
+      person_id: "4634"
+      chair: null
+    - instrument: "Percussion, Mallets, Timpani, Latin/Brazilian percussion"
+      performer: "Doug Hinrichs"
+      person_id: "25585"
+      chair: null
+    - instrument: "Percussion, Latin/Brazilian percussion"
+      performer: "Wilson Torres"
+      person_id: "111900"
+      chair: null
+    - instrument: "Bass/Fretless electric bass"
+      performer: "Irio O'Farrill Jr."
+      person_id: "48605"
+      chair: null
+    - instrument: "Guitar, Acoustic nylon/steel-string guitars"
+      performer: "Manny Moreira"
+      person_id: "71883"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -2263,19 +2524,38 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Abuela Claudia; Camila; Daniela | Doreen Montalvo | Understudy/Swing |
+| Benny | Willis White | Understudy/Swing |
+| Benny | Dwayne Clark | Understudy/Swing |
 | Benny | Joshua Henry | Understudy/Swing |
+| Benny | Marcus Paul James | Understudy/Swing |
 | Carla; Nina; Vanessa | Krysta Rodriguez | Understudy/Swing |
 | Grafitti Pete | Rickey Tripp | Understudy/Swing |
 | Kevin | Eliseo Roman | Understudy/Swing |
 | Kevin; Piragua Guy | Tony Chiroldes | Understudy/Swing |
 | Nina | Nina Lafarga | Understudy/Swing |
+| Nina, Vanessa | Courtney Reed | Understudy/Swing |
+| Nina, Vanessa, Carla | Gabrielle Ruiz | Understudy/Swing |
 | Nina; Vanessa | Janet Dacal | Understudy/Swing |
+| Piragua Guy | Danny Bolero | Understudy/Swing |
 | Sonny; Usnavi | Javier Muñoz | Understudy/Swing |
 | Sonny; Usnavi | Shaun Taylor Corbett | Understudy/Swing |
 | Swing; Abuela Claudia; Camila; Daniela | Blanca Camacho | Understudy/Swing |
 | Swing; Benny | Rogelio Douglas Jr. | Understudy/Swing |
 | Swing; Carla | Stephanie Klemons | Understudy/Swing |
 | Swing; Grafitti Pete; Usnavi | Michael Balderrama | Understudy/Swing |
+| Understudy/Swing | Daniel J Watts | Understudy/Swing |
+| Understudy/Swing | Alejandra Reyes | Understudy/Swing |
+| Understudy/Swing | Elise Santora | Understudy/Swing |
+| Understudy/Swing | Jon Rua | Understudy/Swing |
+| Understudy/Swing | Marcos Santana | Understudy/Swing |
+| Understudy/Swing | Antuan Raimone | Understudy/Swing |
+| Understudy/Swing | Blanca Camcho | Understudy/Swing |
+| Understudy/Swing | Allison Thomas Lee | Understudy/Swing |
+| Understudy/Swing | José-Luis Lopez | Understudy/Swing |
+| Understudy/Swing | Michael Fielder | Understudy/Swing |
+| Understudy/Swing | Noemi Del Rio | Understudy/Swing |
+| Understudy/Swing | Ruben Flores | Understudy/Swing |
+| Usnavi, Piragua Guy, Sonny | Noah Rivera | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -2324,10 +2604,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Joseph Church, Zachary Dietz |
+| Composer | Lin Manuel Miranda |
 | Conductor | Alex Lacamoire |
+| Lyricist | Lin Manuel Miranda |
 | Music Arrangements | Alex Lacamoire, Bill Sherman |
 | Music Orchestrator | Alex Lacamoire, Bill Sherman |
 | Musical Director | Alex Lacamoire |
+| Orchestrator | Alex Lacamoire, Bill Sherman |
 | composer | Lin Manuel Miranda |
 | music arranger | Bill Sherman |
 
@@ -2336,6 +2619,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Casey Hushion |
+| Associate Choreographed by | Joey Dowling |
 | Associate Choreographer | Joey Dowling |
 | Choreographer | Andy Blankenbuehler |
 | Director | Thomas Kail |
@@ -2353,17 +2637,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design by | Caitlin Hunt |
 | Assistant Costume Designer | Caitlin Hunt |
+| Assistant Lighting Design by | Greg Bloxham, Ryan O'Gara |
 | Assistant Lighting Designer | Greg Bloxham |
+| Assistant Scenic Design by | Heather Dunbar, Hilary Noxon |
 | Assistant Scenic Designer | Heather Dunbar, Hilary Noxon |
+| Associate Costume Design by | Michael Zecker |
 | Associate Costume Designer | Michael Zecker |
+| Associate Lighting Design by | Mark T Simpson |
 | Associate Lighting Designer | Mark T Simpson |
+| Associate Scenic Design by | Donyale Werle, Todd Potter |
 | Associate Scenic Designer | Donyale Werle, Todd Potter |
+| Associate Sound Design by | Sten Severson |
 | Associate Sound Designer | Sten Severson |
 | Costume Design | Paul Tazewell |
+| Costume Designer | Paul Tazewell |
 | Lighting Design | Howell Binkley |
+| Lighting Designer | Howell Binkley |
+| Scenic Designer | Anna Louizos |
 | Sound Design | ACME Sound Partners |
+| Sound Designer | ACME Sound Partners |
 | Wig Design | Charles G LaPointe |
+| Wig Designer | Charles LaPointe |
 | assistant costume designer | Caitlin Hunt |
 | assistant lighting designer | Ryan O'Gara |
 | assistant scenic designer | Hilary Noxon |
@@ -2382,7 +2678,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Hal Newman, Ruth Hendel |
-| Producer | Jeffrey Seller, Jill Furman, Kevin McCollum, Michael Skipper, Peter Fine, Robyn Goodman, Sander Jacobs, Sonny Everett, Walter Grossman |
+| Producer | Everett / Skipper, Goodman / Grossman, Jeffrey Seller, Jill Furman, Kevin McCollum, Michael Skipper, Peter Fine, Robyn Goodman, Sander Jacobs, Sonny Everett, Walter Grossman |
 | associate producer | Harold Newman |
 | producer | Mike Skipper |
 
@@ -2390,19 +2686,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Dance Captain | Alejandra Reyes, Michael Fielder, Stephanie Klemons |
 | Assistant Stage Manager | Heather Hogan, Michael T. Clarkston |
+| Automated Lighting Programmer | David Arch |
 | Casting | Telsey + Company |
 | Company Manager | Brig Berney |
 | Dance Captain | Alejandra Reyes, Michael Balderrama, Seth Stewart |
 | Fight Captain | Michael Balderrama |
 | General Manager | John S Corker, Lizbeth Cone |
 | General Press Representative | Barlow Hartman |
+| Marketing | Scott A Moore |
+| Moving Light Programmer | David Arch |
+| Music Copyist | Emily Grishman Music Preparation / Emily Grishman, Katharine Edmonds |
 | Musical Coordinator | Michael Keller |
-| Press Representative | John Barlow, Matt Ross, Melissa Bixler, Michael Hartman, Wayne Wolfe |
+| Press Representative | Barlow Hartman Public Relations, John Barlow, Matt Ross, Melissa Bixler, Michael Hartman, Wayne Wolfe |
 | Production Stage Manager | Beverly Jenkins, J Philip Bassett |
-| Stage Manager | Amber White, Kenneth J McGee |
+| Stage Manager | Amber Wedin, Amber White, Kenneth J McGee |
 | Technical Supervisor | Brian Lynch, Theatretech, Inc. |
 | advertising | Inc. Spotco |
 | assistant dance captain | Alejandra Reyes |
@@ -2425,17 +2725,26 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Bass | Irio O'Farrill Jr. |
+| Bass/Fretless electric bass | Irio O'Farrill Jr. |
 | Drums | Andres Forero |
+| Drums, Latin/Brazilian percussion | Andres Forero |
 | Guitar | Manny Moreira |
+| Guitar, Acoustic nylon/steel-string guitars | Manny Moreira |
 | Keyboard 1 | Alex Lacamoire, Zachary Dietz |
 | Keyboard 2 | Joseph Church, Zachary Dietz |
 | Keyboard Programming | Randy Cohen |
 | Lead Trumpet | Raul Agraz |
+| Lead Trumpet/Flugelhorn | Raul Agraz |
 | Percussion | Doug Hinrichs, Wilson Torres |
+| Percussion, Latin/Brazilian percussion | Wilson Torres |
+| Percussion, Mallets, Timpani, Latin/Brazilian percussion | Doug Hinrichs |
 | Reeds | Dave Richards, Kristy Norter |
+| Saxophone/ Flute/Clarinet | Dave Richards |
+| Saxophone/Flute/Piccolo | Kristy Norter |
 | Trombone 1 | Joe Fiedler |
 | Trombone 2 | Ryan Keberle |
 | Trumpet | Scott Wendholt, Trevor Neumann |
+| Trumpet 2/Flugelhorn | Trevor Neumann |
 | bass/fretless electric bass | Irio O'Farrill Jr. |
 | drums, latin/brazilian percussion | Andres Forero |
 | guitar, acoustic nylon/steel-string guitars | Manny Moreira |
@@ -2528,6 +2837,7 @@ Kevin and Camila host Nina, Benny, Usnavi, Vanessa, and Abuela Claudia for dinne
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [In the Heights](https://en.wikipedia.org/wiki/In_the_Heights) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/in-the-heights-richard-rodgers-theatre-vault-0000003064): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/in-the-heights-465745): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

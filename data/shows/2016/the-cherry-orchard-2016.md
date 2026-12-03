@@ -295,10 +295,6 @@ people:
       name: "Julia C Levy"
       person_id: "60922"
     - department: "direction"
-      role: "Roundabout Director of Marketing & Audience Development"
-      name: "Robert Sweibel"
-      person_id: "pbp-robertsweibel"
-    - department: "direction"
       role: "Roundabout Director of Development"
       name: "Lynne Gugenheim Gregory"
       person_id: "70500"
@@ -387,7 +383,7 @@ people:
       name: "Christopher Cronin"
       person_id: "18047"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
     - department: "design"
@@ -395,27 +391,27 @@ people:
       name: "Robert Amodeo"
       person_id: "93692"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Orit Jacoby Carroll"
       person_id: "86143"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Heather Lockard"
       person_id: "pbp-heatherlockard"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Aaron Porter"
       person_id: "pbp-aaronporter"
     - department: "design"
-      role: "Associate Wig Design"
+      role: "Associate Wig Design by"
       name: "Giovanna Calabretta"
       person_id: "40659"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Lauren Alvarez"
       person_id: "65057"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Kevin Heard"
       person_id: "pbp-kevinheard"
   producers:
@@ -489,18 +485,21 @@ people:
     - role: "General Manager, Roundabout Theatre Company"
       name: "Sydney Beers"
       person_id: "102516"
+    - role: "Moving Light Programmer"
+      name: "Kevin Wilson"
+      person_id: "63728"
     - role: "\"The Cherry Orchard\" General Manager"
       name: "Denise Cooper"
       person_id: "22954"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "Casting"
       name: "Jim Carnahan C.S.A."
       person_id: "55455"
-    - role: "Press Representative"
-      name: "Polk  Co"
-      person_id: "90270"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
@@ -733,7 +732,6 @@ No guest appearances recorded.
 | Founding Director, Roundabout Theatre Company | Gene Feist |
 | Roundabout Adams Associate Artistic Director | Scott Ellis |
 | Roundabout Director of Development | Lynne Gugenheim Gregory |
-| Roundabout Director of Marketing & Audience Development | Robert Sweibel |
 | Roundabout Founding Director | Gene Feist |
 | director | Simon Godwin |
 | fight director | Thomas Schall |
@@ -744,22 +742,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Scenic Design | Lauren Alvarez |
+| Assistant Scenic Design by | Lauren Alvarez |
 | Assistant Scenic Designer | Lauren Alvarez |
-| Assistant Sound Design | Kevin Heard |
+| Assistant Sound Design by | Kevin Heard |
 | Assistant Sound Designer | Kevin Heard |
-| Associate Costume Design | Heather Lockard |
+| Associate Costume Design by | Heather Lockard |
 | Associate Costume Designer | Heather Lockard |
-| Associate Lighting Design | Aaron Porter |
+| Associate Lighting Design by | Aaron Porter |
 | Associate Lighting Designer | Aaron Porter |
-| Associate Scenic Design | Orit Jacoby Carroll |
+| Associate Scenic Design by | Orit Jacoby Carroll |
 | Associate Set Designer | Orit Jacoby Carroll |
-| Associate Wig Design | Giovanna Calabretta |
+| Associate Wig Design by | Giovanna Calabretta |
 | Associate Wig Designer | Giovanna Calabretta |
 | Costume Design | Michael Krass |
 | Costume Designer | Michael Krass |
 | Hair and Wig Design | Paul Huntley |
-| Hair and Wig Design by | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Donald Holder |
 | Lighting Designer | Donald Holder |
 | Make-up Designer | Robert Amodeo |
@@ -793,7 +791,9 @@ No guest appearances recorded.
 | General Manager, Roundabout Theatre Company | Sydney Beers |
 | General Press Representative | Polk &amp; Co. |
 | Interactive Marketing | Situation Interactive |
-| Press Representative | Alexandra Cutler, Jeffrey Fauver, Jessica Johnson, Matt Polk, Polk  Co |
+| Moving Light Programmer | Kevin Wilson |
+| Musical Coordinator | John Miller |
+| Press Representative | Alexandra Cutler, Jeffrey Fauver, Jessica Johnson, Matt Polk |
 | Production Manager | Aurora Productions |
 | Production Props | Christine Goldman Bagwell |
 | Production Stage Manager | Jill Cordle |

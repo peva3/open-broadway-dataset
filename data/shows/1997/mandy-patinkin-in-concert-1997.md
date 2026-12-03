@@ -119,6 +119,10 @@ people:
       performer: "Paul Ford"
       person_id: "87607"
       chair: null
+    - instrument: "Musician"
+      performer: "Paul Ford"
+      person_id: "87607"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -279,6 +283,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Musician | Paul Ford |
 | Piano | Paul Ford |
 | musician | Paul Ford |
 

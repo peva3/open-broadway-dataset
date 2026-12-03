@@ -240,19 +240,19 @@ people:
       name: "Ken Travis"
       person_id: "63239"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Todd Potter"
       person_id: "105247"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Shannon Slaton"
       person_id: "99500"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Rachel Eichorn"
       person_id: "90838"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Courtney Logan"
       person_id: "19908"
   producers:
@@ -307,12 +307,6 @@ people:
     - role: "Co-Associate Producer"
       name: "URL Productions"
       person_id: "106379"
-    - role: "Associate Producer"
-      name: "Leah Frankel"
-      person_id: "ibdbp-leahfrankel"
-    - role: "Associate Producer"
-      name: "Ed Frankel"
-      person_id: "ibdbp-edfrankel"
   crew:
     - role: "production photographer"
       name: "Carol Rosegg"
@@ -389,15 +383,18 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
-    - role: "Props Coordinator"
-      name: "Kathy Fabian"
-      person_id: "62715"
+    - role: "Production Supervisor"
+      name: "Showman Fabricators"
+      person_id: "100000"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
-    - role: "Press Representative"
-      name: "Richard Kornberg +Associates"
-      person_id: "92888"
+    - role: "Production Assistant"
+      name: "Sara S Sahin"
+      person_id: "98659"
+    - role: "Props Coordinator"
+      name: "Kathy Fabian"
+      person_id: "62715"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -620,13 +617,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Courtney Logan |
+| Assistant Costume Design by | Courtney Logan |
 | Assistant Costume Designer | Courtney Logan |
-| Associate Lighting Design | Rachel Eichorn |
+| Associate Lighting Design by | Rachel Eichorn |
 | Associate Lighting Designer | Rachel Eichorn |
-| Associate Scenic Design | Todd Potter |
+| Associate Scenic Design by | Todd Potter |
 | Associate Set Designer | Todd Potter |
-| Associate Sound Design | Shannon Slaton |
+| Associate Sound Design by | Shannon Slaton |
 | Associate Sound Designer | Shannon Slaton |
 | Costume Design | Isaac Mizrahi |
 | Costume Designer | Isaac Mizrahi |
@@ -648,7 +645,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | CJ Entertainment/ URL Productions, Ed Frankel, Leah Frankel, Leah and Ed Frankel, Oliver Dow, Stephen Kocis |
+| Associate Producer | CJ Entertainment/ URL Productions, Leah and Ed Frankel, Oliver Dow, Stephen Kocis |
 | Co-Associate Producer | C J Entertainment, URL Productions |
 | Producer | Danzansky Partners, Ergo Entertainment, Geoff Rich, Robyn Goodman, Roy Gabay, Ruth Hendel, Walter Grossman |
 | associate producer | Stephen Kocis |
@@ -666,9 +663,11 @@ No music credits recorded.
 | General Manager | Roy Gabay |
 | General Press Representative | Richard Kornberg &amp; Associates |
 | Marketing | Margery Singer |
-| Press Representative | Carrie Friedman, Don Summa, Laura Kaplow-Goldman, Richard Kornberg +Associates, Tom D'Ambrosio |
+| Press Representative | Carrie Friedman, Don Summa, Laura Kaplow-Goldman, Tom D'Ambrosio |
+| Production Assistant | Sara S Sahin |
 | Production Manager | Showman Fabricators |
 | Production Stage Manager | Valerie A Peterson |
+| Production Supervisor | Showman Fabricators |
 | Properties Coordinator | Kathy FabianPropstar |
 | Props Coordinator | Kathy Fabian |
 | Stage Manager | Neil Krasnow |

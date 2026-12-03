@@ -574,11 +574,11 @@ people:
       name: "Joseph Joubert"
       person_id: "59705"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Ethan Popp"
       person_id: "31920"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Bryan Crook"
       person_id: "13292"
     - department: "music"
@@ -631,6 +631,10 @@ people:
       person_id: "98907"
     - department: "direction"
       role: "Assistant Choreographer"
+      name: "Brian H Brooks"
+      person_id: "12862"
+    - department: "direction"
+      role: "Assistant Choreographed by"
       name: "Brian H Brooks"
       person_id: "12862"
     - department: "design"
@@ -814,7 +818,7 @@ people:
       name: "Daniel Brodie"
       person_id: "20870"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Charles G LaPointe"
       person_id: "16325"
     - department: "design"
@@ -822,51 +826,51 @@ people:
       name: "J Jared Janas"
       person_id: "49556"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Rod Lemmond"
       person_id: "95261"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Cathy Parrott"
       person_id: "15524"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Aaron Spivey"
       person_id: "504"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Keith Caggiano"
       person_id: "62966"
     - department: "design"
-      role: "Associate Make-Up Design"
+      role: "Associate Make-Up Design by"
       name: "Elias Aguirre"
       person_id: "29310"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Miriam Grill"
       person_id: "pbp-miriamgrill"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Sarah Muxlow"
       person_id: "98776"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Sarah Sophia Lidz"
       person_id: "98805"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Robert J Martin"
       person_id: "94291"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Aileen Abercrombie"
       person_id: "1445"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Ken Elliott"
       person_id: "63155"
     - department: "design"
-      role: "Assistant Projection Design"
+      role: "Assistant Projection Design by"
       name: "Hannelore Williams"
       person_id: "pbp-hannelorewilliams"
   producers:
@@ -978,7 +982,7 @@ people:
       person_id: "23634"
     - role: "Associate General Manager"
       name: "David Roth"
-      person_id: "pbp-davidroth"
+      person_id: "ibdbp-davidroth"
     - role: "Company Manager"
       name: "Nathan Gehan"
       person_id: "83920"
@@ -1045,12 +1049,21 @@ people:
     - role: "Assistant Company Manager"
       name: "Johnny Lloyd"
       person_id: "pbp-johnnylloyd"
+    - role: "Moving Light Programmer"
+      name: "Sean Beach"
+      person_id: "99115"
     - role: "General Manager"
       name: "Bespoke Theatricals"
       person_id: "10137"
+    - role: "Associate Company Manager"
+      name: "Michelle H Tamagawa"
+      person_id: "79422"
     - role: "Production Manager"
       name: "David Benken"
       person_id: "21536"
+    - role: "Musical Coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
     - role: "Casting"
       name: "Bethany Knox C.S.A."
       person_id: "10360"
@@ -1063,6 +1076,9 @@ people:
     - role: "Marketing"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
+    - role: "Dance Captain"
+      name: "James Story"
+      person_id: "ibdbp-jamesstory"
   orchestra:
     - instrument: "keyboard 2"
       performer: "Alvin Hough"
@@ -2271,10 +2287,10 @@ No guest appearances recorded.
 | Dance Music Arrangements by | Zane Mark |
 | Lyricist | The Legendary Motown Catalog |
 | Music Director | Joseph Joubert |
-| Music orchestrated by | Bryan Crook, Ethan Popp |
 | Musical Director | Joseph Joubert |
 | Musical Supervisor | Ethan Popp |
 | Orchestrations | Bryan Crook, Ethan Popp |
+| Orchestrator | Bryan Crook, Ethan Popp |
 | associate conductor | Jason Michael Webb |
 | dance music arranger | Zane Mark |
 | lyricist (additional lyrics) | Syreeta Wright |
@@ -2286,6 +2302,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Brian H Brooks |
 | Assistant Choreographer | Brian H Brooks |
 | Associate Director | Schele Williams |
 | Choreographer | Patricia Wilcox, Warren Adams |
@@ -2299,32 +2316,32 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Aileen Abercrombie, Robert J Martin, Sarah Sophia Lidz |
+| Assistant Costume Design by | Aileen Abercrombie, Robert J Martin, Sarah Sophia Lidz |
 | Assistant Costume Designer | Aileen Abercrombie, Robert J Martin, Sarah Sophia Lidz |
-| Assistant Lighting Design | Ken Elliott |
+| Assistant Lighting Design by | Ken Elliott |
 | Assistant Lighting Designer | Ken Elliott |
-| Assistant Projection Design | Hannelore Williams |
+| Assistant Projection Design by | Hannelore Williams |
 | Assistant Projection Designer | Hannelore Williams |
-| Assistant Scenic Design | Miriam Grill, Sarah Muxlow |
+| Assistant Scenic Design by | Miriam Grill, Sarah Muxlow |
 | Assistant Scenic Designer | Amanda Stephens |
 | Assistant to the Costume Designer | Will Lowry |
 | Assistant to the Hair Designer | Gretchen Androsavich |
 | Assistant to the Scenic Designer | Emily Inglis, Miriam Grill, Sarah Wreede, Stephen Edwards |
-| Associate Costume Design | Cathy Parrott |
+| Associate Costume Design by | Cathy Parrott |
 | Associate Costume Designer | Cathy Parrott |
-| Associate Lighting Design | Aaron Spivey |
+| Associate Lighting Design by | Aaron Spivey |
 | Associate Lighting Designer | Aaron Spivey |
-| Associate Make-Up Design | Elias Aguirre |
+| Associate Make-Up Design by | Elias Aguirre |
 | Associate Make-Up Designer | Elias Aguirre |
-| Associate Scenic Design | Rod Lemmond |
+| Associate Scenic Design by | Rod Lemmond |
 | Associate Scenic Designer | Rod Lemmond |
-| Associate Sound Design | Keith Caggiano |
+| Associate Sound Design by | Keith Caggiano |
 | Associate Sound Designer | Keith Caggiano |
 | Associate to the Hair Designer | Leah J Loukas |
 | Costume Design | Emilio Sosa |
 | Costume Designer | ESosa |
 | Hair & Wig Design | Charles G LaPointe |
-| Hair and Wig Design by | Charles G LaPointe |
+| Hair and Wig Designer | Charles G LaPointe |
 | Lighting Design | Natasha Katz |
 | Lighting Designer | Natasha Katz |
 | Make-Up Design | J Jared Janas |
@@ -2369,17 +2386,19 @@ No guest appearances recorded.
 | Assistant Company Manager | Johnny Lloyd |
 | Assistant Dance Captain | Darius Crenshaw, Dionne Figgins, Jaquez, Preston W. Dugger III |
 | Assistant Stage Manager | Amber Dickerson, Cody Renard Richard, Mary Macleod |
-| Associate Company Manager | Michelle Tamagawa |
+| Associate Company Manager | Michelle H Tamagawa, Michelle Tamagawa |
 | Associate General Manager | David Roth, Nathan Gehan |
 | Casting | Bethany Knox, Bethany Knox C.S.A., Telsey + Company |
 | Company Manager | Megan Curren, Michelle Tamagawa, Nathan Gehan |
 | Creative Consultant | Christie Burton |
-| Dance Captain | Afra Hines, Dionne Figgins, Jamal Story |
+| Dance Captain | Afra Hines, Dionne Figgins, Jamal Story, James Story |
 | General Manager | Bespoke Theatricals |
 | General Press Representative | Aperture Public Relations |
 | Marketing | SPOTCo, Inc. |
 | Marketing Outreach | Marcia Pendelton, Walk Tall Girl Productions |
+| Moving Light Programmer | Sean Beach |
 | Music Preparation | Emily Grishman Music Preparation |
+| Musical Coordinator | Michael Keller |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Joe Perrotta, Michael Strassheim |
 | Production Manager | David Benken |
 | Production Photographer | Joan Marcus |

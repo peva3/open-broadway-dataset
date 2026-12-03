@@ -277,6 +277,10 @@ people:
       role: "Writer"
       name: "Bill Steinkellner"
       person_id: "11292"
+    - department: "writing"
+      role: "Additional Material by"
+      name: "John Paragon"
+      person_id: "58299"
     - department: "direction"
       role: "director"
       name: "Alex Timbers"
@@ -418,11 +422,11 @@ people:
       name: "ML Dogg"
       person_id: "70879"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Ve Neill"
       person_id: "106767"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Cookie Jordan"
       person_id: "19665"
     - department: "design"
@@ -438,23 +442,23 @@ people:
       name: "Jake Pinholster"
       person_id: "51100"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Rod Lemmond"
       person_id: "95261"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Grant WS Yeager"
       person_id: "41834"
     - department: "design"
-      role: "Associate Projection Design"
+      role: "Associate Projection Design by"
       name: "Daniel Brodie"
       person_id: "20870"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Kharen Zeunert"
       person_id: "63747"
     - department: "design"
-      role: "Assistant Projection Design"
+      role: "Assistant Projection Design by"
       name: "Price Johnston"
       person_id: "90398"
   producers:
@@ -512,6 +516,15 @@ people:
     - role: "Producer"
       name: "Scott Sanders Productions"
       person_id: "ibdbp-scottsandersproductions"
+    - role: "Producer"
+      name: "Élan V. McAllister"
+      person_id: "ibdbp-elanvmcallister"
+    - role: "Producer"
+      name: "Scott Zeilinger Productions / Radio Mouse Entertainment"
+      person_id: "ibdbp-scottzeilingerproductionsradiomouseentertainment"
+    - role: "Producer"
+      name: "StylesFour Productions / Randy Donaldson / Tim Laczynski"
+      person_id: "ibdbp-stylesfourproductionsrandydonaldsontimlaczynski"
   crew:
     - role: "puppet captain"
       name: "Adam Pagdon"
@@ -811,19 +824,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Kharen Zeunert |
+| Assistant Costume Design by | Kharen Zeunert |
 | Assistant Costume Designer | Kharen Zeunert |
-| Assistant Projection Design | Price Johnston |
+| Assistant Projection Design by | Price Johnston |
 | Assistant Projection Designer | Micah Stieglitz, Price Johnston |
-| Associate Lighting Design | Grant WS Yeager |
+| Associate Lighting Design by | Grant WS Yeager |
 | Associate Lighting Designer | Grant WS Yeager |
-| Associate Projection Design | Daniel Brodie |
+| Associate Projection Design by | Daniel Brodie |
 | Associate Projection Designer | Daniel Brodie |
-| Associate Scenic Design | Rod Lemmond |
+| Associate Scenic Design by | Rod Lemmond |
 | Associate Scenic Designer | Rod Lemmond |
 | Costume Design | Ann Closs Farley |
 | Costume Designer | Ann Closs Farley |
-| Hair and Wig Design by | Cookie Jordan, Ve Neill |
+| Hair and Wig Designer | Cookie Jordan, Ve Neill |
 | Lighting Design | Jeff Croiter |
 | Lighting Designer | Jeff Croiter |
 | Make-up Designer | Cookie Jordan, Ve Neill |
@@ -853,7 +866,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Anne Caruso, David J Foster, Jared Geller, Kelly Bush |
 | Lead Producer | Scott Sanders |
-| Producer | Adam S. Gordon, Allan S. Gordon, Carol R Fineman, Elan McAllister, Radio Mouse Entertainment, Randy Donaldson, Roy Miller, Scott Sanders Productions, StylesFour Productions, Timothy Laczynski, Zeilinger Productions |
+| Producer | Adam S. Gordon, Allan S. Gordon, Carol R Fineman, Elan McAllister, Radio Mouse Entertainment, Randy Donaldson, Roy Miller, Scott Sanders Productions, Scott Zeilinger Productions / Radio Mouse Entertainment, StylesFour Productions, StylesFour Productions / Randy Donaldson / Tim Laczynski, Timothy Laczynski, Zeilinger Productions, Élan V. McAllister |
 | associate producer | Jared Geller |
 | producer | Brian Zeilinger |
 

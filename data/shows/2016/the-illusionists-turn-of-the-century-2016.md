@@ -305,6 +305,12 @@ people:
     - role: "Marketing Consultant"
       name: "Marketing Entertainment Group of America, Inc."
       person_id: "pbp-marketingentertainmentgroupofamericainc"
+    - role: "Assistant Production Supervisor"
+      name: "Matthew Luppino"
+      person_id: "ibdbp-matthewluppino"
+    - role: "Music Contractor"
+      name: "William Meade"
+      person_id: "111167"
     - role: "Advertising"
       name: "AKA"
       person_id: "pbp-aka"
@@ -522,11 +528,13 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | AKA |
 | Advertising/Marketing | AKA |
+| Assistant Production Supervisor | Matthew Luppino |
 | Company Manager | Adam Jackson |
 | General Manager | MagicSpace Entertainment |
 | General Press Representative | Aperture Public Relations |
 | Marketing | AKA |
 | Marketing Consultant | Keith Hurd, Marketing Entertainment Group, Marketing Entertainment Group of America, Inc. |
+| Music Contractor | William Meade |
 | National Publicity | DKC |
 | National Publicity Representative | Brett Gold, Emily McGill, Jeff Klein, Laura Marvin |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Joe Perrotta, Michelle Farabaugh |

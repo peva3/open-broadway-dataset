@@ -383,6 +383,14 @@ people:
       role: "Assistant Choreographer"
       name: "Katie Spelman"
       person_id: "pbp-katiespelman"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Rebecca Howell"
+      person_id: "pbp-rebeccahowell"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Katie Spelman"
+      person_id: "pbp-katiespelman"
     - department: "design"
       role: "sound designer"
       name: "Dan Moses Schreier"
@@ -484,47 +492,47 @@ people:
       name: "Dan Moses Schreier"
       person_id: "20711"
     - department: "design"
-      role: "Hairs, Wigs & Make-up"
+      role: "Make-up"
       name: "Campbell Young Associates"
       person_id: "14111"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Jason Ardizzone-West"
       person_id: "pbp-jasonardizzonewest"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Tricia Barsamian"
       person_id: "106162"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Joel Shier"
       person_id: "56614"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Joshua Reid"
       person_id: "60369"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "A Ram Kim"
       person_id: "98"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Grace Laubacher"
       person_id: "pbp-gracelaubacher"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Rachel Nemec"
       person_id: "90860"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Becky Lasky"
       person_id: "pbp-beckylasky"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Brooke Cohen"
       person_id: "pbp-brookecohen"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Sarah Johnston"
       person_id: "98747"
   producers:
@@ -624,18 +632,6 @@ people:
     - role: "Producer"
       name: "The Almeida Theatre Company"
       person_id: "ibdbp-thealmeidatheatrecompany"
-    - role: "Producer"
-      name: "Paula & Stephen Reynolds"
-      person_id: "ibdbp-paulastephenreynolds"
-    - role: "Associate Producer"
-      name: "Jimmy & Sara Hendricks Batcheller"
-      person_id: "ibdbp-jimmysarahendricksbatcheller"
-    - role: "Associate Producer"
-      name: "Lucy Lee"
-      person_id: "ibdbp-lucylee"
-    - role: "Associate Producer"
-      name: "Jamie deRoy/Terry Schnuck"
-      person_id: "ibdbp-jamiederoyterryschnuck"
   crew:
     - role: "general manager"
       name: "Foresight Theatrical"
@@ -706,6 +702,9 @@ people:
     - role: "Production Photographer"
       name: "Jeremy Daniel"
       person_id: "pbp-jeremydaniel"
+    - role: "Moving Light Programmer"
+      name: "Alex Fogel"
+      person_id: "2486"
     - role: "General Manager"
       name: "Foresight Theatrical"
       person_id: "34423"
@@ -715,6 +714,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jeff Siebert"
       person_id: "54224"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Drum Programmer"
+      name: "James Abbott"
+      person_id: "51145"
+    - role: "Music Copyist"
+      name: "Benjamin Rauhala"
+      person_id: "pbp-benjaminrauhala"
     - role: "Casting"
       name: "Craig Burns CSA"
       person_id: "19956"
@@ -749,7 +757,11 @@ people:
       performer: "Jason Hart"
       person_id: "53127"
       chair: null
-    - instrument: "Acoustic & Electric Guitars"
+    - instrument: "Guitar II"
+      performer: "Charlie Rosen"
+      person_id: "17233"
+      chair: null
+    - instrument: "Electric Guitars"
       performer: "Thad DeBrock"
       person_id: "103631"
       chair: null
@@ -1277,7 +1289,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Katie Spelman |
 | Assistant Choreographer | Katie Spelman |
+| Associate Choreographed by | Rebecca Howell |
 | Associate Choreographer | Rebecca Howell |
 | Associate Director | Whitney Mosery |
 | Choreographer | Lynne Page |
@@ -1292,27 +1306,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Becky Lasky, Brooke Cohen |
+| Assistant Costume Design by | Becky Lasky, Brooke Cohen |
 | Assistant Costume Designer | Becky Lasky, Brooke Cohen |
-| Assistant Lighting Design | Sarah Johnston |
+| Assistant Lighting Design by | Sarah Johnston |
 | Assistant Lighting Designer | Sarah Johnston |
-| Assistant Scenic Design | A Ram Kim, Grace Laubacher, Rachel Nemec |
+| Assistant Scenic Design by | A Ram Kim, Grace Laubacher, Rachel Nemec |
 | Assistant Scenic Designer | A Ram Kim, Grace Laubacher, Rachel Nemec |
-| Associate Costume Design | Tricia Barsamian |
+| Associate Costume Design by | Tricia Barsamian |
 | Associate Costume Designer | Tricia Barsamian |
-| Associate Lighting Design | Joel Shier |
+| Associate Lighting Design by | Joel Shier |
 | Associate Lighting Designer | Joel Shier |
-| Associate Scenic Design | Jason Ardizzone-West |
+| Associate Scenic Design by | Jason Ardizzone-West |
 | Associate Scenic Designer | Jason Ardizzone-West |
-| Associate Sound Design | Joshua Reid |
+| Associate Sound Design by | Joshua Reid |
 | Associate Sound Designer | Joshua Reid |
 | Associate Video Designer & Animator | Austin Switser |
 | Costume Design | Katrina Lindsay |
 | Costume Designer | Katrina Lindsay |
 | Hair, Wigs & Make-up | Campbell Young Associates |
-| Hairs, Wigs & Make-up | Campbell Young Associates |
 | Lighting Design | Justin Townsend |
 | Lighting Designer | Justin Townsend |
+| Make-up | Campbell Young Associates |
 | Scenic Design | Es Devlin |
 | Scenic Designer | Es Devlin |
 | Sound Design | Dan Moses Schreier |
@@ -1327,9 +1341,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | CTM Productions, Carlos Arana, James Forbes Sheehan, Jamie deRoy/Terry Schnuck, Jimmy & Sara Hendricks Batcheller, Jimmy &amp; Sara Hendricks Batcheller, Lucy Lee, Nate Bolotin, Stella La Rue |
+| Associate Producer | CTM Productions, Carlos Arana, James Forbes Sheehan, Jimmy &amp; Sara Hendricks Batcheller, Nate Bolotin, Stella La Rue |
 | Executive Producer | Allan Williams, Foresight Theatrical |
-| Producer | Act 4 Entertainment, Center Theatre Group, Clip Service/A.C. Orange International, David Johnson, Gordon Meli Partners, Greenleaf Productions, J. Todd Harris, JAM Theatricals, Jeffrey Richards, Jesse Singer, Joanna Carson, John Frost, Nora Ariffin, Paula & Stephen Reynolds, Rebecca Gold, Steve &amp; Paula Reynolds, The Almeida Theatre, The Almeida Theatre Company, The Shubert Organization, Trevor Fetter, Will Trice |
+| Producer | Act 4 Entertainment, Center Theatre Group, Clip Service/A.C. Orange International, David Johnson, Gordon Meli Partners, Greenleaf Productions, J. Todd Harris, JAM Theatricals, Jeffrey Richards, Jesse Singer, Joanna Carson, John Frost, Nora Ariffin, Rebecca Gold, Steve &amp; Paula Reynolds, The Almeida Theatre, The Almeida Theatre Company, The Shubert Organization, Trevor Fetter, Will Trice |
 | associate producer | James Forbes Sheehan |
 | executive producer | Allan Williams |
 | producer | Will Trice |
@@ -1347,10 +1361,13 @@ No guest appearances recorded.
 | Company Manager | Daniel Hoyos |
 | Dance Captain | Holly James |
 | Digital Marketing | Situation Interactive |
-| Drum Programmer | Jim Abbott |
+| Drum Programmer | James Abbott, Jim Abbott |
 | General Manager | Foresight Theatrical |
 | General Press Representative | Jeffrey Richards Associates |
 | Marketing | Type A Marketing |
+| Moving Light Programmer | Alex Fogel |
+| Music Copyist | Benjamin Rauhala |
+| Musical Coordinator | John Miller |
 | Press Associate | Bill Coyle |
 | Press Representative | Alana Karpoff, Bill Coyle, Hayley Hall, Irene Gandy, Jeffrey Richards Associates, Rachael Singer |
 | Production Manager | Hudson Theatrical Associates |
@@ -1365,8 +1382,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Acoustic & Electric Guitars | Thad C. DeBrock, Thad DeBrock |
+| Acoustic & Electric Guitars | Thad C. DeBrock |
 | Drums | Marques Walls |
+| Electric Guitars | Thad DeBrock |
+| Guitar II | Charlie Rosen |
 | Keyboard & Guitar II | Charlie Rosen |
 | Keyboards | Jason Hart |
 | producer (chairman, the shubert organization) | Philip J Smith |

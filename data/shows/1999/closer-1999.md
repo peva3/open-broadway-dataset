@@ -210,9 +210,13 @@ people:
       name: "Simon Baker"
       person_id: "100271"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Ilona Somogyi"
       person_id: "48154"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Traci Klainer"
+      person_id: "106052"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -830,7 +834,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Design | Traci Klainer |
-| Associate Costume Design | Ilona Somogyi |
+| Assistant Lighting Design by | Traci Klainer |
+| Associate Costume Design by | Ilona Somogyi |
 | Associate Costume Designer | Ilona Somogyi |
 | Costume Design | Vicki Mortimer |
 | Costume Designer | Vicki Mortimer |

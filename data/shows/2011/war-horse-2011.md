@@ -688,13 +688,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Heine"
-      performer: "Sanit de Silva"
-      person_id: "ibdbp-sanitdesilva"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies:
     - character: "Albert Narracott; Billy Narracott; Private David Taylor"
       performer: "Stephen James Anthony"
@@ -813,12 +806,6 @@ people:
     - character: "Annie Gilbert; Joey as a foal; Matron Callaghan; Rose Narracott"
       performer: "Cat Walleck"
       person_id: "15291"
-      covers: null
-      start: null
-      end: null
-    - character: "Captain Charles Stewart, Lieutenant James Nicholls, Priest, Unteroffizier Klebb"
-      performer: "Sanit de Silva"
-      person_id: "ibdbp-sanitdesilva"
       covers: null
       start: null
       end: null
@@ -1112,7 +1099,7 @@ people:
       name: "Christopher Shutt"
       person_id: "18150"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
     - department: "design"
@@ -1304,6 +1291,9 @@ people:
     - role: "Marketing"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Associate General Manager"
+      name: "Jessica Niebanck"
+      person_id: "55188"
     - role: "Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -2394,7 +2384,6 @@ No pre-Broadway engagement recorded.
 | Emilie | Madeleine Rose Yen |
 | Goose; Joey; Topthorn | Jude Sandy |
 | Hauptmann Friedrich Müller; Priest | Peter Hermann |
-| Heine | Sanit de Silva |
 | Heine; Oberst Strauss; Thomas Bone | Bhavesh Patel |
 | Joey | Zach Villa |
 | Joey | Jeslyn Kelly |
@@ -2491,7 +2480,6 @@ Roles are alphabetical; the source does not preserve billing order.
 | Billy Narracott, Albert Narracott, Private David Taylor | Hunter Canning | Understudy/Swing |
 | Billy Narracott, Thomas Bone | Matt Dickson | Understudy/Swing |
 | Billy Narracott; Thomas Bone | David Pegram | Understudy/Swing |
-| Captain Charles Stewart, Lieutenant James Nicholls, Priest, Unteroffizier Klebb | Sanit de Silva | Understudy/Swing |
 | Captain Charles Stewart; Lieutenant James Nicholls; Priest; Unteroffizier Klebb | Sanjit De+Silva | Understudy/Swing |
 | Captain Charles Stewart; Lieutenant James Nicholls; Private David Taylor | Zach Appelman | Understudy/Swing |
 | Chapman Carter, Allan | David Lansbury | Understudy/Swing |
@@ -2591,7 +2579,7 @@ No guest appearances recorded.
 | Animation and Projection Design | 59+Productions |
 | Costume Designer | Rae Smith |
 | Hair and Wig Design | Paul Huntley |
-| Hair and Wig Design by | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Designer | Paule Constable |
 | Make-Up Design | Cynthia Demand |
 | Scenic Designer | Rae Smith |
@@ -2638,6 +2626,7 @@ No guest appearances recorded.
 | Assistant Company Manager | Rachel Scheer |
 | Assistant Stage Manager | Amy Marsico, Brian Bogin, Christopher Munnell, Lisa Iacucci |
 | Associate Company Manager | Jessica Perlmeter Cochrane, Josh Lowenthal |
+| Associate General Manager | Jessica Niebanck |
 | Company Manager | Jessica Perlmeter Cochrane, Josh Lowenthal, Lizbeth Cone, Matthew Markoff |
 | Dialect Coach | Gillian Lane Plescia |
 | Fight Captain | Elliot Villar, Ian Lassiter |

@@ -786,6 +786,14 @@ people:
       name: "Michael Gorman"
       person_id: "78714"
     - department: "direction"
+      role: "Choreography Re-Staged by"
+      name: "Baayork Lee"
+      person_id: "8018"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Michael Gorman"
+      person_id: "78714"
+    - department: "direction"
       role: "Originally choreographed by"
       name: "Michael Bennett"
       person_id: "78460"
@@ -793,10 +801,6 @@ people:
       role: "Originally co-choreographed by"
       name: "Bob Avian"
       person_id: "11920"
-    - department: "direction"
-      role: "Choreography Re-Staged by"
-      name: "Baayork Lee"
-      person_id: "8018"
     - department: "design"
       role: "sound designer"
       name: "ACME Sound Partners"
@@ -894,31 +898,27 @@ people:
       name: "ACME Sound Partners"
       person_id: "444"
     - department: "design"
-      role: "Sound Designer"
-      name: "Nevin Steinberg"
-      person_id: "84483"
-    - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "David Peterson"
       person_id: "22136"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Suzy Benzinger"
       person_id: "102414"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Patrick Wiley"
       person_id: "87278"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Yael Lubetzky"
       person_id: "112207"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Aaron Spivey"
       person_id: "504"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Michael Creason"
       person_id: "78555"
   producers:
@@ -1085,6 +1085,9 @@ people:
     - role: "Marketing Manager"
       name: "Apel"
       person_id: "pbp-apel"
+    - role: "Automated Lighting Programmer"
+      name: "Matthew Hudson"
+      person_id: "76709"
     - role: "Production Manager"
       name: "Arthur Siccardi"
       person_id: "7303"
@@ -1092,8 +1095,8 @@ people:
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
     - role: "Casting"
-      name: "Binder Casting"
-      person_id: "ibdbp-bindercasting"
+      name: "Jay Binder Casting"
+      person_id: "ibdbp-jaybindercasting"
     - role: "Casting"
       name: "Megan Larche"
       person_id: "77962"
@@ -1103,16 +1106,16 @@ people:
     - role: "Marketing"
       name: "TMG - The Marketing Group"
       person_id: "pbp-tmgthemarketinggroup"
-    - role: "Website Design & Online Marketing Strategy"
+    - role: "Online Marketing Strategy"
       name: "Situation Marketing"
       person_id: "100363"
-    - role: "Website Design & Online Marketing Strategy"
+    - role: "Online Marketing Strategy"
       name: "Damian Bazadona"
       person_id: "ibdbp-damianbazadona"
-    - role: "Website Design & Online Marketing Strategy"
+    - role: "Online Marketing Strategy"
       name: "Sara Fitzpatrick"
       person_id: "ibdbp-sarafitzpatrick"
-    - role: "Website Design & Online Marketing Strategy"
+    - role: "Online Marketing Strategy"
       name: "Steve Tate"
       person_id: "101602"
   orchestra:
@@ -1268,7 +1271,7 @@ people:
       performer: "Scott Wendholt"
       person_id: "99084"
       chair: null
-    - instrument: "Acoustic & electric bass"
+    - instrument: "electric bass"
       performer: "Bill Sloat"
       person_id: "11278"
       chair: null
@@ -2202,6 +2205,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Michael Gorman |
 | Assistant Choreographer | Michael Gorman |
 | Assistant Director | Peter Pileski |
 | Choreography Re-Staged by | Baayork Lee |
@@ -2221,17 +2225,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Patrick Wiley |
+| Assistant Costume Design by | Patrick Wiley |
 | Assistant Costume Designer | Patrick Wiley |
-| Assistant Lighting Design | Aaron Spivey |
+| Assistant Lighting Design by | Aaron Spivey |
 | Assistant Lighting Designer | Aaron Spivey |
-| Assistant Scenic Design | David Peterson |
+| Assistant Scenic Design by | David Peterson |
 | Assistant Scenic Designer | David Peterson |
-| Assistant Sound Design | Michael Creason |
+| Assistant Sound Design by | Michael Creason |
 | Assistant Sound Designer | Michael Creason |
-| Associate Costume Design | Suzy Benzinger |
+| Associate Costume Design by | Suzy Benzinger |
 | Associate Costume Designer | Suzy Benzinger |
-| Associate Lighting Design | Yael Lubetzky |
+| Associate Lighting Design by | Yael Lubetzky |
 | Associate Lighting Designer | Yael Lubetzky |
 | Costume Design | Theoni V Aldredge |
 | Costume Designer | Theoni V Aldredge |
@@ -2240,7 +2244,7 @@ No guest appearances recorded.
 | Scenic Design | Robin Wagner |
 | Scenic Designer | Robin Wagner |
 | Sound Design | ACME Sound Partners |
-| Sound Designer | ACME Sound Partners, Nevin Steinberg |
+| Sound Designer | ACME Sound Partners |
 | assistant costume designer | Patrick Wiley |
 | assistant lighting designer | Aaron Spivey |
 | assistant scenic designer | David Peterson |
@@ -2270,7 +2274,8 @@ No guest appearances recorded.
 | Assistant Stage Manager | Jon Krause, Kathryn L McKee, Michael Gorman, Timothy R Semon |
 | Associate Company Manager | Adam J Miller |
 | Associate General Manager | Aaron Lustbader |
-| Casting | Binder Casting, Jay Binder, Megan Larche, Megan Larche Dominick |
+| Automated Lighting Programmer | Matthew Hudson |
+| Casting | Jay Binder, Jay Binder Casting, Megan Larche, Megan Larche Dominick |
 | Company Manager | Adam J Miller, Susan Bell |
 | Dance Captain | Lyndy Franklin, Michael Gorman |
 | General Manager | Alan Wasser Associates |
@@ -2279,13 +2284,14 @@ No guest appearances recorded.
 | Marketing Manager | Apel |
 | Marketing Services | TMG - The Marketing Group |
 | Musical Coordinator | Michael Keller |
+| Online Marketing Strategy | Damian Bazadona, Sara Fitzpatrick, Situation Marketing, Steve Tate |
 | Press Representative | Andy Snyder, Barlow Hartman Public Relations, John Barlow, Michael Hartman, Wayne Wolfe |
 | Production Manager | Arthur P Siccardi, Arthur Siccardi |
 | Production Photographer | Paul Kolnik |
 | Production Stage Manager | Laurie Goldfeder, William Joseph Barnes |
 | Stage Manager | Justin Scribner, Laurie Goldfeder, Timothy R Semon |
 | Synthesizer Programmer | Bruce Samuels |
-| Website Design & Online Marketing Strategy | Damian Bazadona, Sara Fitzpatrick, Situation Interactive, Situation Marketing, Steve Tate |
+| Website Design & Online Marketing Strategy | Situation Interactive |
 | advertising | Inc. Serino Coyne |
 | assistant dance captain | Lyndy Franklin |
 | associate company manager | Adam J Miller |
@@ -2308,7 +2314,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Acoustic & electric bass | Bill Sloat |
 | Bass | William Sloat |
 | Bass Trombone | Jack Schatz |
 | Drums | Brian Brake |
@@ -2332,6 +2337,7 @@ No guest appearances recorded.
 | acoustic & electric bass | Bill Sloat |
 | bass trombone | Jack Schatz |
 | drums | Brian Brake |
+| electric bass | Bill Sloat |
 | keyboard 1 | Ann Gerschefski |
 | keyboard 2 | John O'Neill |
 | keyboard 3 | Maggie Torre |

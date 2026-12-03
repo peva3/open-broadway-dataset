@@ -230,6 +230,34 @@ people:
       role: "Associate Music Director"
       name: "Geoffrey Ko"
       person_id: "pbp-geoffreyko"
+    - department: "music"
+      role: "Composer"
+      name: "Joe Iconis"
+      person_id: "56350"
+    - department: "music"
+      role: "Lyricist"
+      name: "Joe Iconis"
+      person_id: "56350"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Charlie Rosen"
+      person_id: "17233"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Emily Marshall"
+      person_id: "30742"
+    - department: "music"
+      role: "Musical Director"
+      name: "Emily Marshall"
+      person_id: "30742"
+    - department: "music"
+      role: "Associate Musical Director"
+      name: "Geoffrey Ko"
+      person_id: "pbp-geoffreyko"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Charlie Rosen"
+      person_id: "17233"
     - department: "writing"
       role: "bookwriter"
       name: "Joe Tracz"
@@ -242,6 +270,10 @@ people:
       role: "Source Material"
       name: "Ned Vizzini"
       person_id: "84069"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Joe Tracz"
+      person_id: "56526"
     - department: "direction"
       role: "choreographer"
       name: "Chase Brock"
@@ -270,6 +302,10 @@ people:
       role: "Fight Director"
       name: "J David Brimmer"
       person_id: "49359"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Alicia Lundgren"
+      person_id: "3532"
     - department: "design"
       role: "projection designer"
       name: "Alex Basco Koch"
@@ -370,6 +406,86 @@ people:
       role: "Associate Make-up Designer"
       name: "Rachel Roberts"
       person_id: "90869"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Beowulf Boritt"
+      person_id: "9520"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bobby Frederick Tilley II"
+      person_id: "12276"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tyler Micoleau"
+      person_id: "106350"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Ryan Rumery"
+      person_id: "97556"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Alex Basco Koch"
+      person_id: "2453"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Dave Bova"
+      person_id: "21389"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Dave Bova"
+      person_id: "21389"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Jared Rutherford"
+      person_id: "pbp-jaredrutherford"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Amanda Jenks"
+      person_id: "pbp-amandajenks"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "James E. Lawlor III"
+      person_id: "pbp-jameselawloriii"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Brian McDonald"
+      person_id: "pbp-brianmcdonald"
+    - department: "design"
+      role: "Associate Projection Design by"
+      name: "John Erickson"
+      person_id: "pbp-johnerickson"
+    - department: "design"
+      role: "Associate Hair Design by"
+      name: "Cassie Williams"
+      person_id: "pbp-cassiewilliams"
+    - department: "design"
+      role: "Associate Makeup Design"
+      name: "Rachel Estabrook"
+      person_id: "ibdbp-rachelestabrook"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Alexis Distler"
+      person_id: "2804"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Martín Lara Avila"
+      person_id: "pbp-martinlaraavila"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Courtney Irizarry"
+      person_id: "pbp-courtneyirizarry"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Colin Chauche"
+      person_id: "pbp-colinchauche"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Hidenori Nakajo"
+      person_id: "46940"
+    - department: "design"
+      role: "Assistant Projection Design by"
+      name: "Stivo Arnoczy"
+      person_id: "pbp-stivoarnoczy"
   producers:
     - role: "producer"
       name: "Kumiko Yoshii"
@@ -452,6 +568,18 @@ people:
     - role: "Producer"
       name: "Harold F. Mills"
       person_id: "pbp-haroldfmills"
+    - role: "Producer"
+      name: "Gerald Goehring"
+      person_id: "pbp-geraldgoehring"
+    - role: "Producer"
+      name: "Marlene and Gary Cohen"
+      person_id: "ibdbp-marleneandgarycohen"
+    - role: "Producer"
+      name: "Viertel Routh Frankel Baruch Group"
+      person_id: "ibdbp-viertelrouthfrankelbaruchgroup"
+    - role: "Producer"
+      name: "Jenn Maley and Cori Stolbun"
+      person_id: "ibdbp-jennmaleyandcoristolbun"
   crew:
     - role: "production stage manager"
       name: "Amanda Michaels"
@@ -546,6 +674,21 @@ people:
     - role: "General Press Representatives"
       name: "Aperture Public Relations"
       person_id: "pbp-aperturepublicrelations"
+    - role: "Moving Lights Programmer"
+      name: "Brad Gray"
+      person_id: "12568"
+    - role: "Assistant Company Manager"
+      name: "Andrew Lieberman"
+      person_id: "4748"
+    - role: "Musical Coordinator"
+      name: "Michael Aarons"
+      person_id: "78404"
+    - role: "Casting"
+      name: "Adam Caldwell, CSA"
+      person_id: "ibdbp-adamcaldwellcsa"
+    - role: "Casting"
+      name: "Rebecca Scholl, CSA"
+      person_id: "ibdbp-rebeccaschollcsa"
   orchestra:
     - instrument: "Keyboard 1"
       performer: "Emily Marshall"
@@ -574,6 +717,62 @@ people:
     - instrument: "Bass"
       performer: "Dennis Michael Keefe"
       person_id: "pbp-dennismichaelkeefe"
+      chair: null
+    - instrument: "Longthorne"
+      performer: "Koenigsberg/Federman/Adler"
+      person_id: "pbp-koenigsbergfedermanadler"
+      chair: null
+    - instrument: "Longthorne"
+      performer: "YesBroadway Productions"
+      person_id: "pbp-yesbroadwayproductions"
+      chair: null
+    - instrument: "Longthorne"
+      performer: "Kumiko Yoshii"
+      person_id: "64204"
+      chair: null
+    - instrument: "Longthorne"
+      performer: "Bruce Robert Harris and Jack W. Batman"
+      person_id: "pbp-brucerobertharrisandjackwbatman"
+      chair: null
+    - instrument: "Longthorne"
+      performer: "Jay and Cindy Gutterman/Caiola Productions"
+      person_id: "pbp-jayandcindyguttermancaiolaproductions"
+      chair: null
+    - instrument: "Longthorne"
+      performer: "Phil Kenny/Jim Kierstead"
+      person_id: "pbp-philkennyjimkierstead"
+      chair: null
+    - instrument: "Longthorne"
+      performer: "deRoy/Winkler/Batchelder"
+      person_id: "pbp-deroywinklerbatchelder"
+      chair: null
+    - instrument: "Longthorne"
+      performer: "Jonathan Demar/Kim Vasquez"
+      person_id: "pbp-jonathandemarkimvasquez"
+      chair: null
+    - instrument: "Longthorne"
+      performer: "Brad Blume/Gemini Theatrical Investors LLC"
+      person_id: "pbp-bradblumegeminitheatricalinvestorsllc"
+      chair: null
+    - instrument: "Longthorne"
+      performer: "Alisa and Charlie Thorne"
+      person_id: "pbp-alisaandcharliethorne"
+      chair: null
+    - instrument: "Longthorne"
+      performer: "Fred and Randi Sternfeld"
+      person_id: "pbp-fredandrandisternfeld"
+      chair: null
+    - instrument: "Longthorne"
+      performer: "Connor Tinglum/Andrew Hendrick"
+      person_id: "pbp-connortinglumandrewhendrick"
+      chair: null
+    - instrument: "Longthorne"
+      performer: "Ashlee Latimer and Jenna Ushkowitz"
+      person_id: "ibdbp-ashleelatimerandjennaushkowitz"
+      chair: null
+    - instrument: "Longthorne"
+      performer: "Two River Theater"
+      person_id: "ibdbp-tworivertheater"
       chair: null
   replacements: []
   guest_appearances: []
@@ -1065,9 +1264,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Music Director | Geoffrey Ko |
+| Associate Musical Director | Geoffrey Ko |
+| Composer | Joe Iconis |
 | Conductor | Emily Marshall |
+| Lyricist | Joe Iconis |
+| Musical Director | Emily Marshall |
+| Musical Supervisor | Charlie Rosen |
 | Orchestrations | Charlie Rosen |
+| Orchestrator | Charlie Rosen |
 | Vocal Arrangements | Emily Marshall |
+| Vocal arrangements by | Emily Marshall |
 | composer & lyricist | Joe Iconis |
 | musical director | Emily Marshall |
 | orchestrator | Charlie Rosen |
@@ -1077,6 +1283,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Max Friedman |
+| Associate Choreographed by | Alicia Lundgren |
 | Associate Choreographer | Alicia Lundgren |
 | Choreographer | Chase Brock |
 | Director | Stephen Brackett |
@@ -1088,23 +1295,42 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design by | Courtney Irizarry, Martín Lara Avila |
 | Assistant Costume Designer | Courtney Irizarry, Martín Lara Avila |
+| Assistant Lighting Design by | Colin Chauche |
 | Assistant Lighting Designer | Colin Chauche |
+| Assistant Projection Design by | Stivo Arnoczy |
 | Assistant Projection Designer | Stivo Arnoczy |
+| Assistant Scenic Design by | Alexis Distler |
 | Assistant Scenic Designer | Alexis Distler |
+| Assistant Sound Design by | Hidenori Nakajo |
 | Assistant Sound Designer | Hidenori Nakajo |
+| Associate Costume Design by | Amanda Jenks |
 | Associate Costume Designer | Amanda Jenks |
+| Associate Hair Design by | Cassie Williams |
 | Associate Hair Designer | Cassie Williams |
+| Associate Lighting Design by | James E. Lawlor III |
 | Associate Lighting Designer | James E. Lawlor III |
 | Associate Make-up Designer | Rachel Roberts |
+| Associate Makeup Design | Rachel Estabrook |
+| Associate Projection Design by | John Erickson |
 | Associate Projection Designer | John Erickson |
+| Associate Scenic Design by | Jared Rutherford |
 | Associate Scenic Designer | Jared Rutherford |
+| Associate Sound Design by | Brian McDonald |
 | Associate Sound Designer | Brian McDonald |
 | Costume Design | Bobby Frederick Tilley II |
+| Costume Designer | Bobby Frederick Tilley II |
 | Lighting Design | Tyler Micoleau |
+| Lighting Designer | Tyler Micoleau |
+| Make-up Designer | Dave Bova |
 | Projection Design | Alex Basco Koch |
+| Projection Designer | Alex Basco Koch |
 | Scenic Design | Beowulf Boritt |
+| Scenic Designer | Beowulf Boritt |
 | Sound Design | Ryan Rumery |
+| Sound Designer | Ryan Rumery |
+| Wig Designer | Dave Bova |
 | Wig and Make Up Design | Dave Bova |
 | costume designer | Bobby Frederick Tilley II |
 | lighting designer | Tyler Micoleau |
@@ -1118,7 +1344,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Gerald Goehring |
-| Producer | 42nd.Club, Alisa and Charlie Thorne, Ashlee Latimer and Jenna Ushkowitz and Two River Theater, Ben Holtzman and Sammy Lopez, Brad Blume/Gemini Theatrical Investors LLC, Bruce Robert Harris and Jack W. Batman, Chris Blasting/Simpson &amp; Longthorne, Connor Tinglum/Andrew Hendrick, Fred and Randi Sternfeld, Gary &amp; Marlene Cohen, Harold F. Mills, JJ Maley and Cori Stolbun, Jay and Cindy Gutterman/Caiola Productions, Jennifer Ashley Tepper, Jenny Niederhoffer, Joan and Robert Rechnitz, Jonathan Demar/Kim Vasquez, Koenigsberg/Federman/Adler, Kumiko Yoshii, Marc David Levine, Michael F. Mitri, Phil Kenny/Jim Kierstead, The RFBV Group, YesBroadway Productions, deRoy/Winkler/Batchelder |
+| Producer | 42nd.Club, Alisa and Charlie Thorne, Ashlee Latimer and Jenna Ushkowitz and Two River Theater, Ben Holtzman and Sammy Lopez, Brad Blume/Gemini Theatrical Investors LLC, Bruce Robert Harris and Jack W. Batman, Chris Blasting/Simpson &amp; Longthorne, Connor Tinglum/Andrew Hendrick, Fred and Randi Sternfeld, Gary &amp; Marlene Cohen, Gerald Goehring, Harold F. Mills, JJ Maley and Cori Stolbun, Jay and Cindy Gutterman/Caiola Productions, Jenn Maley and Cori Stolbun, Jennifer Ashley Tepper, Jenny Niederhoffer, Joan and Robert Rechnitz, Jonathan Demar/Kim Vasquez, Koenigsberg/Federman/Adler, Kumiko Yoshii, Marc David Levine, Marlene and Gary Cohen, Michael F. Mitri, Phil Kenny/Jim Kierstead, The RFBV Group, Viertel Routh Frankel Baruch Group, YesBroadway Productions, deRoy/Winkler/Batchelder |
 | producer | Kumiko Yoshii |
 
 ## Stage Crew
@@ -1127,15 +1353,17 @@ No guest appearances recorded.
 | --- | --- |
 | Ableton Programmer | Dana Haynes, Taylor Williams |
 | Advertising | AKA |
-| Assistant Company Manager | Andy Lieberman |
+| Assistant Company Manager | Andrew Lieberman, Andy Lieberman |
 | Assistant Dance Captain | Talia Suskauer |
 | Assistant Stage Manager | Kaleigh Bernier |
-| Casting | Adam Caldwell, Rebecca Rebecca, Telsey + Company |
+| Casting | Adam Caldwell, Adam Caldwell, CSA, Rebecca Rebecca, Rebecca Scholl, CSA, Telsey + Company |
 | Company Manager | Daniel Hoyos |
 | Dance Captain | Anthony Chatmon II |
 | Fight Captain | Jason SweetTooth Williams |
 | General Manager | LDK Productions, Lisa Dozier King |
 | General Press Representatives | Aperture Public Relations, Keith Sherman &amp; Associates |
+| Moving Lights Programmer | Brad Gray |
+| Musical Coordinator | Michael Aarons |
 | Press Representative | Brett Oberman, Chris Boneau, Imani Punch, Keith Sherman, Logan Metzler, Michelle Farabaugh, Scott Klein |
 | Production Stage Manager | Amanda Michaels |
 | Production Supervisor | SenovvA |
@@ -1155,6 +1383,7 @@ No guest appearances recorded.
 | Guitar 1 | Mike Rosengarten |
 | Guitar 2/Ukulele | Charlie Rosen |
 | Keyboard 1 | Emily Marshall |
+| Longthorne | Alisa and Charlie Thorne, Ashlee Latimer and Jenna Ushkowitz, Brad Blume/Gemini Theatrical Investors LLC, Bruce Robert Harris and Jack W. Batman, Connor Tinglum/Andrew Hendrick, Fred and Randi Sternfeld, Jay and Cindy Gutterman/Caiola Productions, Jonathan Demar/Kim Vasquez, Koenigsberg/Federman/Adler, Kumiko Yoshii, Phil Kenny/Jim Kierstead, Two River Theater, YesBroadway Productions, deRoy/Winkler/Batchelder |
 | Theramin/Trumpet/Flugabone/Recorder | Danny Jonokuchi |
 | Woodwinds/Keyboard 2/Vocoder | Josh Plotner |
 
@@ -1234,6 +1463,7 @@ Afterward, the SQUIP informs Jeremy that Christine won't date him until his soci
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Be More Chill (musical)](https://en.wikipedia.org/wiki/Be_More_Chill_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/be-more-chilllyceum-theatre-2018-2019): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/be-more-chill-519720): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

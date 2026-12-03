@@ -202,6 +202,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "Slava Polunin"
+      person_id: "100412"
     - department: "design"
       role: "costume designer"
       name: "Slava Polunin"
@@ -252,6 +256,15 @@ people:
     - role: "Producer"
       name: "Kayla Greenspan"
       person_id: "62916"
+    - role: "Producer"
+      name: "David Carpenter and John Arthur Pinckard"
+      person_id: "ibdbp-davidcarpenterandjohnarthurpinckard"
+    - role: "Producer"
+      name: "David and Susan Buchanan/Michael T. Cohen/Gerry Ohrstrom"
+      person_id: "ibdbp-davidandsusanbuchananmichaeltcohengerryohrstrom"
+    - role: "Producer"
+      name: "Mark and Allison Law/John Paterakis/Kayla Greenspan"
+      person_id: "ibdbp-markandallisonlawjohnpaterakiskaylagreenspan"
   crew:
     - role: "Production Stage Manager"
       name: "Lee Micklin"
@@ -289,6 +302,24 @@ people:
     - role: "Digital Marketing & Advertising"
       name: "ARTHOUSE"
       person_id: "pbp-arthouse"
+    - role: "House Manager"
+      name: "Johannah-Joy G. Magyawe"
+      person_id: "ibdbp-johannahjoygmagyawe"
+    - role: "Assistant House Manager"
+      name: "Molly McQuilkin"
+      person_id: "ibdbp-mollymcquilkin"
+    - role: "Production Manager"
+      name: "Tinc Productions"
+      person_id: "pbp-tincproductions"
+    - role: "Technical Supervisor"
+      name: "Dmitry Ushakov"
+      person_id: "pbp-dmitryushakov"
+    - role: "Advertising"
+      name: "ARTHOUSE"
+      person_id: "pbp-arthouse"
+    - role: "Press Representative"
+      name: "Vivacity Media Group"
+      person_id: "pbp-vivacitymediagroup"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -457,7 +488,9 @@ No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Slava Polunin |
 
 ## Design
 
@@ -469,21 +502,25 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Carl Daikeler, Curt Cronin, David Carpenter, David and Susan Buchanan, EMK International, Gary Nelson, Gerry Ohrstrom, Hunter Arnold, John Arthur Pinckard, John Joseph, John Paterakis, Kayla Greenspan, Mark and Alison Law, Michael T. Cohen, Van Kaplan/Jeff Wald |
+| Producer | Carl Daikeler, Curt Cronin, David Carpenter, David Carpenter and John Arthur Pinckard, David and Susan Buchanan, David and Susan Buchanan/Michael T. Cohen/Gerry Ohrstrom, EMK International, Gary Nelson, Gerry Ohrstrom, Hunter Arnold, John Arthur Pinckard, John Joseph, John Paterakis, Kayla Greenspan, Mark and Alison Law, Mark and Allison Law/John Paterakis/Kayla Greenspan, Michael T. Cohen, Van Kaplan/Jeff Wald |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | ARTHOUSE, Serino Coyne |
 | Assistant Company Manager | Anna Elisabeth Wheeler |
+| Assistant House Manager | Molly McQuilkin |
 | Company Manager | Joel Glassman |
 | Digital Marketing & Advertising | ARTHOUSE |
 | General Manager | KGM Theatrical |
 | General Press Representative | Vivacity Media Group |
+| House Manager | Johannah-Joy G. Magyawe |
 | Marketing Strategy & Directions | On the Rialto |
-| Press Representative | Kelly Wells, Leslie Papa, Maggie Trabucco, Whitney Holden Gore |
+| Press Representative | Kelly Wells, Leslie Papa, Maggie Trabucco, Vivacity Media Group, Whitney Holden Gore |
+| Production Manager | Tinc Productions |
 | Production Stage Manager | Lee Micklin |
+| Technical Supervisor | Dmitry Ushakov |
 
 ## Orchestra
 
@@ -544,4 +581,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/slavas-snowshowstephen-sondheim-theatre-2019-2020): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/slavas-snowshow-523929): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

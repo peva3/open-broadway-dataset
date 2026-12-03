@@ -142,23 +142,23 @@ people:
       name: "Kevin Adams"
       person_id: "63579"
     - department: "design"
-      role: "Sound Designer"
+      role: "Co-Sound Design by"
       name: "Jill Bc Du Boff"
       person_id: "55367"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Dustin O'Neill"
       person_id: "25955"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Jenny B Sawyers"
       person_id: "54639"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Maiko Matsushima"
       person_id: "71700"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Elizabeth Gaines"
       person_id: "29574"
   producers:
@@ -192,9 +192,6 @@ people:
     - role: "Associate Producer"
       name: "Laura Wagner"
       person_id: "65029"
-    - role: "Associate Producer"
-      name: "Edward Nelson"
-      person_id: "28171"
   crew:
     - role: "production stage manager"
       name: "Arabella Powell"
@@ -268,6 +265,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Video Programmer"
+      name: "Paul Vershbow"
+      person_id: "88064"
     - role: "Stage Manager"
       name: "Elisa Guthertz"
       person_id: "29382"
@@ -437,20 +437,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Maiko Matsushima |
+| Assistant Costume Design by | Maiko Matsushima |
 | Assistant Costume Designer | Maiko Matsushima |
-| Assistant Lighting Design | Elizabeth Gaines |
+| Assistant Lighting Design by | Elizabeth Gaines |
 | Assistant Lighting Designer | Elizabeth Gaines |
-| Assistant Scenic Design | Dustin O'Neill, Jenny B Sawyers |
+| Assistant Scenic Design by | Dustin O'Neill, Jenny B Sawyers |
 | Assistant Scenic Designer | Dustin O'Neill, Jenny Sawyers |
 | Co-Sound Design | Jill Bc Du Boff |
+| Co-Sound Design by | Jill Bc Du Boff |
 | Costume Design | Susan Hilferty |
 | Costume Designer | Susan Hilferty |
 | Lighting Design | Kevin Adams |
 | Lighting Designer | Kevin Adams |
 | Original Music and Sound Design | David Van+Tieghem |
 | Scenic Designer | Robert Brill |
-| Sound Designer | Jill Bc Du Boff |
 | assistant costume designer | Maiko Matsushima |
 | assistant lighting designer | Elizabeth Gaines |
 | assistant scenic designer | Jenny Sawyers |
@@ -464,7 +464,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Allison Prouty, Clint Bond Jr., Edward J Nelson, Edward Nelson, Laura Wagner |
+| Associate Producer | Allison Prouty, Clint Bond Jr., Edward J Nelson, Laura Wagner |
 | Producer | East of Doheny, Harriet Newman Leve, The Araca Group |
 | associate producer | Laura Wagner |
 | producer | Harriet Newman Leve |
@@ -485,6 +485,7 @@ No music credits recorded.
 | Production Stage Manager | Arabella Powell |
 | Production Supervisor | Drew Siccardi |
 | Stage Manager | Elisa Guthertz |
+| Video Programmer | Paul Vershbow |
 | Vocal Coach | Deborah Hecht |
 | advertising | Inc. Spotco |
 | company manager | Julie Crosby |

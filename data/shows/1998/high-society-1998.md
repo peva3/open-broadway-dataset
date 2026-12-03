@@ -259,6 +259,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Sarah Solie Shannon"
+      person_id: "98804"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -306,6 +312,18 @@ people:
       role: "Dance Music Arrangements"
       name: "Glen Kelly"
       person_id: "40925"
+    - department: "music"
+      role: "Composer"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "music"
+      role: "Lyricist"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "music"
+      role: "Orchestrator"
+      name: "William David Brohn"
+      person_id: "110475"
     - department: "writing"
       role: "bookwriter"
       name: "Arthur Kopit"
@@ -322,6 +340,10 @@ people:
       role: "Playwright"
       name: "Philip Barry"
       person_id: "89661"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Arthur Kopit"
+      person_id: "7119"
     - department: "direction"
       role: "assistant director"
       name: "Anders Cato"
@@ -358,6 +380,18 @@ people:
       role: "Assistant Director"
       name: "Anders Cato"
       person_id: "4501"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Lar Lubovitch"
+      person_id: "64610"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Marcia Milgrom Dodge"
+      person_id: "72177"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Jules Ochoa"
+      person_id: "60880"
     - department: "design"
       role: "assistant to the scenic designer"
       name: "Andrew Sachs"
@@ -474,6 +508,82 @@ people:
       role: "Assistant Lighting Design"
       name: "Les Dickert"
       person_id: "66600"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Loy Arcenas"
+      person_id: "69701"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Myung Hee Cho"
+      person_id: "83236"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Emily Beck"
+      person_id: "30667"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Ann Keehbauch"
+      person_id: "pbp-annkeehbauch"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Russell Parkman"
+      person_id: "pbp-russellparkman"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Michael V Sims"
+      person_id: "79251"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Mikiko Uesugi"
+      person_id: "79671"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "MaryAnn D Smith"
+      person_id: "76366"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Jan Finnell"
+      person_id: "pbp-janfinnell"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Chad McArver"
+      person_id: "15773"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Les Dickert"
+      person_id: "66600"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Kai Harada"
+      person_id: "61692"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Assistant to the Scenic Designer"
+      name: "Anthony Bishop"
+      person_id: "ibdbp-anthonybishop"
+    - department: "design"
+      role: "Assistant to the Scenic Designer"
+      name: "Andrew Sachs"
+      person_id: "4790"
+    - department: "design"
+      role: "Assistant to the Scenic Designer"
+      name: "Matthew Anderson"
+      person_id: "ibdbp-matthewanderson"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -514,6 +624,9 @@ people:
     - role: "Original Producer"
       name: "American Conservatory Theatre"
       person_id: "pbp-americanconservatorytheatre"
+    - role: "Producer"
+      name: "Dodger Endemol Theatricals"
+      person_id: "23690"
   crew:
     - role: "press representative"
       name: "Boneau  Bryan Brown"
@@ -620,6 +733,24 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Associate General Manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Marketing"
+      name: "Margery Singer"
+      person_id: "72795"
+    - role: "Press Associate"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "Press Associate"
+      name: "Susanne Tighe"
+      person_id: "102256"
+    - role: "Press Associate"
+      name: "Jim Sapp"
+      person_id: "55552"
   orchestra:
     - instrument: "guitar / banjo"
       performer: "Andy Schwartz"
@@ -736,6 +867,18 @@ people:
     - instrument: "Woodwind 2"
       performer: "Dennis Anderson"
       person_id: "22995"
+      chair: null
+    - instrument: "Guitar / Banjo"
+      performer: "Andy Schwartz"
+      person_id: "4902"
+      chair: null
+    - instrument: "Solo Trumpet"
+      performer: "Bob Millikan"
+      person_id: "12094"
+      chair: null
+    - instrument: "Solo Trombone"
+      performer: "James Pugh"
+      person_id: "52039"
       chair: null
   replacements: []
   guest_appearances: []
@@ -1147,6 +1290,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Vince Pesce | Understudy/Swing |
 | Swing; Tracy Samantha Lord | Sarah Solie | Understudy/Swing |
 | Tracy Samantha Lord | Stacey Logan | Understudy/Swing |
+| Understudy/Swing | Sarah Solie Shannon | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1162,10 +1306,13 @@ No guest appearances recorded.
 | --- | --- |
 | 2nd Assistant Conductor | Thad Wheeler |
 | Associate Conductor | Nicholas Archer |
+| Composer | Cole Porter |
 | Conductor | Paul Gemignani |
 | Dance Music Arrangements | Glen Kelly |
+| Lyricist | Cole Porter |
 | Musical Director | Paul Gemignani |
 | Orchestrations | William David Brohn |
+| Orchestrator | William David Brohn |
 | associate conductor | Nicholas Archer |
 | conductor | Paul Gemignani |
 | dance music arranger | Glen Kelly |
@@ -1177,9 +1324,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Anders Cato |
+| Assistant to the Director | Jules Ochoa |
+| Associate Choreographed by | Marcia Milgrom Dodge |
 | Associate Musical Staging | Marcia Milgrom Dodge |
 | Choreographer | Lar Lubovitch |
 | Director | Christopher Renshaw |
+| Musical Staging | Lar Lubovitch |
 | assistant director | Anders Cato |
 | assistant to the director | Jules Ochoa |
 | associate choreographer | Marcia Milgrom Dodge |
@@ -1191,16 +1341,28 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Jan Finnell, MaryAnn D Smith |
+| Assistant Costume Design by | Jan Finnell, MaryAnn D Smith |
 | Assistant Lighting Design | Les Dickert |
+| Assistant Lighting Design by | Les Dickert |
 | Assistant Scenic Design | Ann Keehbauch, Emily Beck, Michael V Sims, Mikiko Uesugi, Russell Parkman |
+| Assistant Scenic Design by | Ann Keehbauch, Emily Beck, Michael V Sims, Mikiko Uesugi, Russell Parkman |
+| Assistant to the Scenic Designer | Andrew Sachs, Anthony Bishop, Matthew Anderson |
 | Associate Lighting Design | Chad McArver |
+| Associate Lighting Design by | Chad McArver |
 | Associate Scenic Design | Myung Hee Cho |
+| Associate Scenic Design by | Myung Hee Cho |
 | Associate Sound Design | Kai Harada |
+| Associate Sound Design by | Kai Harada |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Hair Design | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Howell Binkley |
+| Lighting Designer | Howell Binkley |
 | Make-up Design | Angelina Avallone |
+| Scenic Designer | Loy Arcenas |
 | Sound Design | Tony Meola |
+| Sound Designer | Tony Meola |
 | Wig Design | Paul Huntley |
 | assistant costume designer | MaryAnn D Smith |
 | assistant lighting designer | Les Dickert |
@@ -1222,7 +1384,7 @@ No guest appearances recorded.
 | Associate Producer | Kevin C Whitman |
 | Dodger Endemol Theatricals Lead Producer | Matt Olin |
 | Original Producer | American Conservatory Theatre |
-| Producer | Bill Haber, Endemol Theatre Productions, Hal Luftig, Lauren Mitchell, Richard Samson, Robert Gailus |
+| Producer | Bill Haber, Dodger Endemol Theatricals, Endemol Theatre Productions, Hal Luftig, Lauren Mitchell, Richard Samson, Robert Gailus |
 | associate producer | Kevin C Whitman |
 | producer | Dodger Endemol Theatricals |
 | producer (in association with) | Bill Haber |
@@ -1235,14 +1397,17 @@ No guest appearances recorded.
 | Advertising | Serino Coyne |
 | Assistant Company Manager | Thia Calloway |
 | Assistant Stage Manager | Tamlyn Freund |
+| Associate General Manager | Florie Seery |
 | Casting | Jay Binder |
 | Company Manager | Kimberly Kelley |
 | Dance Captain | Vince Pesce |
 | General Manager | Florie Seery, Stuart Thompson |
 | General Press Representative | Aperture Public Relations |
+| Marketing | Margery Singer |
 | Marketing Consultant | Margery Singer |
 | Music Contractor | Ronald Sell |
-| Press Representative | Adrian Bryan Brown, Amy Jacobs, Jim Sapp, Susanne Tighe |
+| Press Associate | Amy Jacobs, Jim Sapp, Susanne Tighe |
+| Press Representative | Adrian Bryan Brown, Amy Jacobs, Boneau  Bryan Brown, Jim Sapp, Susanne Tighe |
 | Production Stage Manager | Steven Zweigbaum |
 | Production Supervisor | Steven Zweigbaum |
 | Stage Manager | Rolt Smith |
@@ -1270,13 +1435,14 @@ No guest appearances recorded.
 | Cello | Clay C Ruede |
 | Concert Master | Suzanne Ornstein |
 | Drums | Paul Pizzuti |
+| Guitar / Banjo | Andy Schwartz |
 | Guitar/Banjo | Andrew Schwartz |
 | Keyboard 1 | Nicholas Archer |
 | Keyboard 2 | Paul Ford |
 | Percussion | Thad Wheeler |
 | Solo French Horn | Ronald Sell |
-| Solo Trombone | Jim Pugh |
-| Solo Trumpet | Robert Millikan |
+| Solo Trombone | James Pugh, Jim Pugh |
+| Solo Trumpet | Bob Millikan, Robert Millikan |
 | String Bass | Peter Donovan |
 | Viola | Richard Brice |
 | Violin | Suzanne Ornstein |
@@ -1372,6 +1538,7 @@ In the morning, Tracy realizes that she was in the pool with Mike and, her memor
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [High Society (musical)](https://en.wikipedia.org/wiki/High_Society_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/high-society-st-james-theatre-vault-0000004173): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/high-society-4867): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

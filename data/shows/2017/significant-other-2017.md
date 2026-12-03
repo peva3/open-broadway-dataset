@@ -172,13 +172,13 @@ people:
       name: "Joshua Harmon"
       person_id: "60356"
     - department: "writing"
-      role: "Developed during a residency at the National Playwrights Conference in 2013 at the"
-      name: "The Eugene O'Neill Theatre Center"
-      person_id: "ibdbp-theeugeneoneilltheatrecenter"
-    - department: "writing"
       role: "Writer"
       name: "Joshua Harmon"
       person_id: "60356"
+    - department: "writing"
+      role: "Developed during a residency at the National Playwrights Conference in 2013 at the"
+      name: "The Eugene O'Neill Theatre Center"
+      person_id: "ibdbp-theeugeneoneilltheatrecenter"
     - department: "direction"
       role: "producer (executive director, roundabout theatre company)"
       name: "Julia C Levy"
@@ -272,19 +272,19 @@ people:
       name: "Daniel Kluger"
       person_id: "20970"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "A Ram Kim"
       person_id: "98"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Alice Tavener"
       person_id: "pbp-alicetavener"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Alex Jainchill"
       person_id: "pbp-alexjainchill"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Danny Erdberg"
       person_id: "21166"
   producers:
@@ -363,15 +363,6 @@ people:
     - role: "Producer"
       name: "Spencer Ross"
       person_id: "ibdbp-spencerross"
-    - role: "Producer"
-      name: "Ira Pittelman & Tom Hulce"
-      person_id: "ibdbp-irapittelmantomhulce"
-    - role: "Producer"
-      name: "Mark S. Golub & David S. Golub"
-      person_id: "ibdbp-marksgolubdavidsgolub"
-    - role: "Producer"
-      name: "Darren P. DeVerna/Jeremiah J. Harris"
-      person_id: "ibdbp-darrenpdevernajeremiahjharris"
   crew:
     - role: "company manager"
       name: "Bruce Klinger"
@@ -427,7 +418,13 @@ people:
     - role: "Production Photographer"
       name: "Joan Marcus"
       person_id: "55972"
+    - role: "Light Programmer"
+      name: "Scott K. Tusing"
+      person_id: "ibdbp-scottktusing"
     - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Technical Supervisor"
       name: "Aurora Productions"
       person_id: "7773"
     - role: "Stage Manager"
@@ -660,13 +657,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Costume Design | Alice Tavener |
+| Associate Costume Design by | Alice Tavener |
 | Associate Costume Designer | Alice Tavener |
-| Associate Lighting Design | Alex Jainchill |
+| Associate Lighting Design by | Alex Jainchill |
 | Associate Lighting Designer | Alex Jainchill |
-| Associate Scenic Design | A Ram Kim |
+| Associate Scenic Design by | A Ram Kim |
 | Associate Scenic Designer | A Ram Kim |
-| Associate Sound Design | Danny Erdberg |
+| Associate Sound Design by | Danny Erdberg |
 | Associate Sound Designer | Danny Erdberg |
 | Costume Design | Kaye Voyce |
 | Costume Designer | Kaye Voyce |
@@ -686,7 +683,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | James Forbes Sheehan |
-| Producer | Aaron Priest, Adam S. Gordon, Caiola Productions, CandyWendyJamiePaula Productions, Cody Lassen, Darren P. DeVerna/Jeremiah J. Harris, Gabrielle Palitz, In Fine Company, Ira Pittelman & Tom Hulce, Ira Pittelman &amp; Tom Hulce, Jeffrey Richards, Jeremiah J. Harris &amp; Darren P. Deverna, Mark S. Golub & David S. Golub, Mark S. Golub &amp; David S. Golub, Patty Baker, Rebecca Gold, Ronald Frankel, Roundabout Theatre Company, Spencer B. Ross, Spencer Ross, Terry Schnuck, The Shubert Organization, Will Trice |
+| Producer | Aaron Priest, Adam S. Gordon, Caiola Productions, CandyWendyJamiePaula Productions, Cody Lassen, Gabrielle Palitz, In Fine Company, Ira Pittelman &amp; Tom Hulce, Jeffrey Richards, Jeremiah J. Harris &amp; Darren P. Deverna, Mark S. Golub &amp; David S. Golub, Patty Baker, Rebecca Gold, Ronald Frankel, Roundabout Theatre Company, Spencer B. Ross, Spencer Ross, Terry Schnuck, The Shubert Organization, Will Trice |
 | associate producer | James Forbes Sheehan |
 | producer | Will Trice |
 | producer (chief administrative officer, roundabout theatre company) | Steve Dow |
@@ -702,6 +699,7 @@ No music credits recorded.
 | Company Manager | Bruce Klinger |
 | General Manager | RichardsCliman Inc |
 | General Press Representative | Jeffrey Richards Associates |
+| Light Programmer | Scott K. Tusing |
 | Marketing and Promotions | Jeffrey Richards Associates |
 | Press Representative | Alana Karpoff, Eliza Ranieri, Irene Gandy, Rachael Singer |
 | Press/Marketing | Alana Karpoff, Rachael Singer |
@@ -709,6 +707,7 @@ No music credits recorded.
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | Samantha Watson |
 | Stage Manager | Kenneth J McGee |
+| Technical Supervisor | Aurora Productions |
 | casting | Carrie Gardner C.S.A. |
 | company manager | Bruce Klinger |
 | general manager richards / climan, inc. | Tamar Climan |

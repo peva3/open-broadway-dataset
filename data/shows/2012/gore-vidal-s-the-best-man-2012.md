@@ -474,31 +474,31 @@ people:
       name: "Angelina Avallone"
       person_id: "5008"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Aimee B Dombo"
       person_id: "1486"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Matthew Pachtman"
       person_id: "76749"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "John Viesta"
       person_id: "58736"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Alex Neumann"
       person_id: "2527"
     - department: "design"
-      role: "Associate Projection Design"
+      role: "Associate Projection Design by"
       name: "C. Andrew Bauer"
       person_id: "pbp-candrewbauer"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Erica Hemminger"
       person_id: "31299"
     - department: "design"
-      role: "Assistant Projection Design"
+      role: "Assistant Projection Design by"
       name: "Dan Scully"
       person_id: "20743"
   producers:
@@ -590,20 +590,17 @@ people:
       name: "Universal Pictures Stage Productions"
       person_id: "ibdbp-universalpicturesstageproductions"
     - role: "Producer"
-      name: "Barbara Manocherian/Michael Palitz"
+      name: "Barbara Manocherian / Michael Palitz"
       person_id: "ibdbp-barbaramanocherianmichaelpalitz"
     - role: "Producer"
-      name: "Ken Mahoney/The Broadway Consortium"
+      name: "Ken Mahoney / The Broadway Consortium"
       person_id: "ibdbp-kenmahoneythebroadwayconsortium"
     - role: "Producer"
-      name: "Larry Hirschhorn/Bennu Productions"
+      name: "Larry Hirschhorn / Bennu Productions"
       person_id: "ibdbp-larryhirschhornbennuproductions"
     - role: "Producer"
       name: "Paul Boskind and Martian Entertainment"
       person_id: "ibdbp-paulboskindandmartianentertainment"
-    - role: "Producer"
-      name: "Mark S. Golub & David S. Golub"
-      person_id: "ibdbp-marksgolubdavidsgolub"
   crew:
     - role: "general manager richards / climan, inc."
       name: "Tamar Climan"
@@ -659,6 +656,9 @@ people:
     - role: "General Manager"
       name: "RichardsCliman Inc"
       person_id: "93289"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Productions"
+      person_id: "ibdbp-hudsontheatricalproductions"
     - role: "Press Representative"
       name: "Jeffrey Richards Associates"
       person_id: "54339"
@@ -983,19 +983,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Projection Design | Dan Scully |
+| Assistant Projection Design by | Dan Scully |
 | Assistant Projection Designer | Dan Scully |
-| Assistant Scenic Design | Erica Hemminger |
+| Assistant Scenic Design by | Erica Hemminger |
 | Assistant Scenic Designer | Erica Hemminger |
-| Associate Costume Design | Matthew Pachtman |
+| Associate Costume Design by | Matthew Pachtman |
 | Associate Costume Designer | Matthew Pachtman |
-| Associate Lighting Design | John Viesta |
+| Associate Lighting Design by | John Viesta |
 | Associate Lighting Designer | John Viesta |
-| Associate Projection Design | C. Andrew Bauer |
+| Associate Projection Design by | C. Andrew Bauer |
 | Associate Projection Designer | C. Andrew Bauer |
-| Associate Scenic Design | Aimee B Dombo |
+| Associate Scenic Design by | Aimee B Dombo |
 | Associate Scenic Designer | Aimee B Dombo |
-| Associate Sound Design | Alex Neumann |
+| Associate Sound Design by | Alex Neumann |
 | Associate Sound Designer | Alex Neumann |
 | Costume Design | Ann Roth |
 | Costume Designer | Ann Roth |
@@ -1023,7 +1023,7 @@ No music credits recorded.
 | --- | --- |
 | Assistant Producer | Michael Crea |
 | Associate Producer | Stephanie Rosenberg |
-| Producer | Andy Sandberg, Barbara Manocherian, Barbara Manocherian/Michael Palitz, Bennu Productions, Carl Moellenberg, Cricket Hooper Jiranek, Fifty Church Street Productions, Harold Thau, INFINITY Stages, Jeffrey Richards, Jerry Frankel, Kathleen K Johnson, Ken Mahoney, Ken Mahoney/The Broadway Consortium, Larry Hirschhorn, Larry Hirschhorn/Bennu Productions, Mark S. Golub & David S. Golub, Mark S. Golub &amp; David S. Golub, Martian Entertainment, Michael Palitz, Patty Baker, Paul Boskind, Paul Boskind and Martian Entertainment, Rick Costello, Stewart F. Lane/Bonnie Comley, The Broadway Consortium, Universal Pictures Stage Productions, Universal Theatrical Group, Wendy Federman, Will Trice |
+| Producer | Andy Sandberg, Barbara Manocherian, Barbara Manocherian / Michael Palitz, Bennu Productions, Carl Moellenberg, Cricket Hooper Jiranek, Fifty Church Street Productions, Harold Thau, INFINITY Stages, Jeffrey Richards, Jerry Frankel, Kathleen K Johnson, Ken Mahoney, Ken Mahoney / The Broadway Consortium, Larry Hirschhorn, Larry Hirschhorn / Bennu Productions, Mark S. Golub &amp; David S. Golub, Martian Entertainment, Michael Palitz, Patty Baker, Paul Boskind, Paul Boskind and Martian Entertainment, Rick Costello, Stewart F. Lane/Bonnie Comley, The Broadway Consortium, Universal Pictures Stage Productions, Universal Theatrical Group, Wendy Federman, Will Trice |
 | associate producer | Stephanie Rosenberg |
 | producer | Will Trice |
 
@@ -1042,6 +1042,7 @@ No music credits recorded.
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | Matthew Farrell |
 | Stage Manager | Jason Brouillard, Kenneth J McGee |
+| Technical Supervisor | Hudson Theatrical Productions |
 | Website Design and Online Marketing Strategy | Situation Interactive |
 | Website Design/Online Marketing Strategy | Serino Coyne |
 | general manager richards / climan, inc. | Tamar Climan |

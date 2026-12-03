@@ -221,10 +221,6 @@ people:
       role: "Conductor"
       name: "Jeffrey Klitz"
       person_id: "54313"
-    - department: "music"
-      role: "Associate Conductor"
-      name: "Dave Keyes"
-      person_id: "21413"
     - department: "writing"
       role: "book/conceiver"
       name: "Don Scardino"
@@ -269,6 +265,10 @@ people:
       role: "Choreographer"
       name: "Joseph Malone"
       person_id: "ibdbp-josephmalone"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Allison Leo"
+      person_id: "3872"
     - department: "design"
       role: "associate scenic designer"
       name: "Brian Webb"
@@ -394,43 +394,43 @@ people:
       name: "John Arnone"
       person_id: "56788"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Brian Webb"
       person_id: "12969"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Wade Laboissonniere"
       person_id: "108752"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "MaryAnn D Smith"
       person_id: "76366"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Yael Lubetzky"
       person_id: "112207"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Tony Smolenski IV"
       person_id: "105969"
     - department: "design"
-      role: "Associate Projection Design"
+      role: "Associate Projection Design by"
       name: "Michael Clark"
       person_id: "78539"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Daniel Walker"
       person_id: "pbp-danielwalker"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Jessica Ford"
       person_id: "55161"
     - department: "design"
-      role: "Assistant Projection Design"
+      role: "Assistant Projection Design by"
       name: "Jennifer Kievit"
       person_id: "54553"
     - department: "design"
-      role: "Assistant Projection Design"
+      role: "Assistant Projection Design by"
       name: "Jason Thompson"
       person_id: "53202"
     - department: "design"
@@ -584,18 +584,36 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Automated Lighting Programmer"
+      name: "David Arch"
+      person_id: "21499"
     - role: "General Manager"
       name: "Maggie Edelman"
       person_id: "71623"
     - role: "Production Manager"
       name: "Arthur Siccardi"
       person_id: "7303"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
+    - role: "Production Assistant"
+      name: "Lauren Jones"
+      person_id: "65075"
+    - role: "Production Assistant"
+      name: "Ryan J. Bell"
+      person_id: "pbp-ryanjbell"
+    - role: "Production Assistant"
+      name: "Roseanna M Sharrow"
+      person_id: "96254"
+    - role: "Production Assistant"
+      name: "Melissa Jernigan"
+      person_id: "ibdbp-melissajernigan"
     - role: "Web Design and Online Marketing Strategy"
       name: "Situation Marketing"
       person_id: "100363"
@@ -868,7 +886,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Conductor | Dave Keyes |
 | Associate Music Director | Dave Keyes |
 | Composer | John Lennon |
 | Conductor | Jeffrey Klitz |
@@ -890,6 +907,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Allison Leo |
 | Assistant Choreographer | Allison Leo |
 | Associate Director | Dianne Trulock |
 | Choreographer | Joe Malone, Joseph Malone |
@@ -903,20 +921,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Jessica Ford |
+| Assistant Costume Design by | Jessica Ford |
 | Assistant Costume Designer | Jessica Ford |
-| Assistant Lighting Design | Daniel Walker |
+| Assistant Lighting Design by | Daniel Walker |
 | Assistant Lighting Designer | Daniel L. Walker |
-| Assistant Projection Design | Jason Thompson, Jennifer Kievit |
+| Assistant Projection Design by | Jason Thompson, Jennifer Kievit |
 | Assistant Projection Designer | Jason Thompson, Jennifer Kievit |
-| Associate Costume Design | MaryAnn D Smith, Wade Laboissonniere |
+| Associate Costume Design by | MaryAnn D Smith, Wade Laboissonniere |
 | Associate Costume Designer | MaryAnn D Smith, Wade Laboissonniere |
-| Associate Lighting Design | Yael Lubetzky |
+| Associate Lighting Design by | Yael Lubetzky |
 | Associate Lighting Designer | Yael Lubetzky |
-| Associate Projection Design | Michael Clark |
+| Associate Projection Design by | Michael Clark |
 | Associate Projection Designer | Michael Clark |
-| Associate Scenic Design | Brian Webb |
-| Associate Sound Design | Tony Smolenski IV |
+| Associate Scenic Design by | Brian Webb |
+| Associate Sound Design by | Tony Smolenski IV |
 | Associate Sound Designer | Tony Smolenski IV |
 | Costume Design | Jane Greenwood |
 | Costume Designer | Jane Greenwood |
@@ -961,6 +979,7 @@ No guest appearances recorded.
 | Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Stage Manager | Justin Scribner |
 | Associate Company Manager | Shaun Moorman |
+| Automated Lighting Programmer | David Arch |
 | Casting | Janet Foster |
 | Company Manager | Chris Morey |
 | Creative Consultant | Bob Eaton, Brian Hendel |
@@ -969,7 +988,9 @@ No guest appearances recorded.
 | General Manager | Maggie Edelman |
 | General Press Representative | Aperture Public Relations |
 | Marketing | TMG - The Marketing Group |
+| Musical Coordinator | John Miller |
 | Press Representative | Boneau  Bryan Brown, Chris Boneau, Juliana Hannett, Susanne Tighe |
+| Production Assistant | Lauren Jones, Melissa Jernigan, Roseanna M Sharrow, Ryan J. Bell |
 | Production Manager | Arthur P Siccardi, Arthur Siccardi |
 | Production Stage Manager | Arthur Gaffin |
 | Stage Manager | Laurie Goldfeder |

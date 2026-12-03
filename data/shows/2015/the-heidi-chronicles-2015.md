@@ -282,31 +282,31 @@ people:
       name: "Leah J Loukas"
       person_id: "65498"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Kacie Hultgren"
       person_id: "61681"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Heather Lockard"
       person_id: "pbp-heatherlockard"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Yael Lubetzky"
       person_id: "112207"
     - department: "design"
-      role: "Associate Projection Design"
+      role: "Associate Projection Design by"
       name: "C. Andrew Bauer"
       person_id: "pbp-candrewbauer"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "David Sanderson"
       person_id: "22248"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "JAX Messenger"
       person_id: "pbp-jaxmessenger"
     - department: "design"
-      role: "Assistant Projection Design"
+      role: "Assistant Projection Design by"
       name: "Grant McDonald"
       person_id: "pbp-grantmcdonald"
   producers:
@@ -379,12 +379,6 @@ people:
     - role: "Producer"
       name: "Susan Gallin"
       person_id: "ibdbp-susangallin"
-    - role: "Producer"
-      name: "Grimaldi & WSProductions"
-      person_id: "ibdbp-grimaldiwsproductions"
-    - role: "Producer"
-      name: "Jamie deRoy & friends"
-      person_id: "ibdbp-jamiederoyfriends"
   crew:
     - role: "general manager"
       name: "Bespoke Theatricals"
@@ -434,6 +428,9 @@ people:
     - role: "Production Photographer"
       name: "Joan Marcus"
       person_id: "55972"
+    - role: "Moving Light Programmer"
+      name: "Colin Scott"
+      person_id: "ibdbp-colinscott"
     - role: "General Manager"
       name: "Bespoke Theatricals"
       person_id: "10137"
@@ -775,19 +772,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | JAX Messenger |
+| Assistant Lighting Design by | JAX Messenger |
 | Assistant Lighting Designer | JAX Messenger |
-| Assistant Projection Design | Grant McDonald |
+| Assistant Projection Design by | Grant McDonald |
 | Assistant Projection Designer | Grant McDonald |
-| Associate Costume Design | Heather Lockard |
+| Associate Costume Design by | Heather Lockard |
 | Associate Costume Designer | Heather Lockard |
-| Associate Lighting Design | Yael Lubetzky |
+| Associate Lighting Design by | Yael Lubetzky |
 | Associate Lighting Designer | Yael Lubetzky |
-| Associate Projection Design | C. Andrew Bauer |
+| Associate Projection Design by | C. Andrew Bauer |
 | Associate Projection Designer | C. Andrew Bauer |
-| Associate Scenic Design | Kacie Hultgren |
+| Associate Scenic Design by | Kacie Hultgren |
 | Associate Scenic Designer | Kacie Hultgren |
-| Associate Sound Design | David Sanderson |
+| Associate Sound Design by | David Sanderson |
 | Associate Sound Designer | David Sanderson |
 | Costume Design | Jessica Pabst |
 | Costume Designer | Jessica Pabst |
@@ -814,7 +811,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Kathy Henderson, Steven Strauss |
-| Producer | Amy Kaissar, Eagle Productions LLC, Ed Goldstone, Gabrielle Palitz, Grimaldi & WSProductions, Grimaldi &amp; WSProductions, Jamie deRoy & friends, Jamie deRoy &amp; friends, Jeffrey Richards, Jerry Frankel, Jessica Genick, Ken Greiner, LTPS Productions, Mary Lu Roffe, Rebecca Gold, Sally Horchow, Stacy Jacobs, Susan Gallin, Susan Quint Gallin, Suzanne Friedman, Will Trice |
+| Producer | Amy Kaissar, Eagle Productions LLC, Ed Goldstone, Gabrielle Palitz, Grimaldi &amp; WSProductions, Jamie deRoy &amp; friends, Jeffrey Richards, Jerry Frankel, Jessica Genick, Ken Greiner, LTPS Productions, Mary Lu Roffe, Rebecca Gold, Sally Horchow, Stacy Jacobs, Susan Gallin, Susan Quint Gallin, Suzanne Friedman, Will Trice |
 | associate producer | Steven Strauss |
 | producer | Will Trice |
 
@@ -832,6 +829,7 @@ No music credits recorded.
 | Marketing | Alana Karpoff, Christopher Pineda, Irene Gandy, Thomas Raynor |
 | Marketing/Insights | AKA |
 | Marketing/Press Representative | Alana Karpoff, Christopher Pineda, Irene Gandy, Thomas Raynor |
+| Moving Light Programmer | Colin Scott |
 | Press Representative | Alana Karpoff, Christopher Pineda, Irene Gandy, Thomas Raynor |
 | Production Photographer | Joan Marcus |
 | Production Props Supervisor | Buist Bickley |

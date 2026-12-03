@@ -678,12 +678,6 @@ people:
       covers: null
       start: null
       end: null
-    - character: "Elder Cunningham"
-      performer: "Chase Ramsey"
-      person_id: "pbp-chaseramsey"
-      covers: null
-      start: null
-      end: null
     - character: "Understudy/Swing"
       performer: "Randy Aaron"
       person_id: "91346"
@@ -691,20 +685,20 @@ people:
       start: null
       end: null
     - character: "Understudy/Swing"
-      performer: "Kenny Francoeur"
-      person_id: "pbp-kennyfrancoeur"
+      performer: "CK Edwards"
+      person_id: "13923"
       covers: null
       start: null
       end: null
     - character: "Understudy/Swing"
-      performer: "Corey Hummerston"
-      person_id: "pbp-coreyhummerston"
+      performer: "Teralin Elise Jones"
+      person_id: "pbp-teralinelisejones"
       covers: null
       start: null
       end: null
     - character: "Understudy/Swing"
-      performer: "Keziah John-Paul"
-      person_id: "pbp-keziahjohnpaul"
+      performer: "Joshua Keen"
+      person_id: "pbp-joshuakeen"
       covers: null
       start: null
       end: null
@@ -715,26 +709,62 @@ people:
       start: null
       end: null
     - character: "Understudy/Swing"
-      performer: "Jevares Myrick"
-      person_id: "pbp-jevaresmyrick"
+      performer: "Andrew Nelin"
+      person_id: "pbp-andrewnelin"
       covers: null
       start: null
       end: null
-    - character: "Elder Price, Elder McKinley"
-      performer: "Naysh Fox"
-      person_id: "pbp-nayshfox"
+    - character: "Understudy/Swing"
+      performer: "Connor Olney"
+      person_id: "pbp-connorolney"
       covers: null
       start: null
       end: null
-    - character: "Elder Cunningham"
-      performer: "Chandler Reed"
-      person_id: "pbp-chandlerreed"
+    - character: "Understudy/Swing"
+      performer: "J Nycole Ralph"
+      person_id: "pbp-jnycoleralph"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jamard Richardson"
+      person_id: "pbp-jamardrichardson"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Arbender J Robinson"
+      person_id: "6434"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Leonard E. Sullivan"
+      person_id: "pbp-leonardesullivan"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Racquel Williams"
+      person_id: "pbp-racquelwilliams"
       covers: null
       start: null
       end: null
     - character: "Elder Price"
-      performer: "Alexander Ross"
-      person_id: "ibdbp-alexanderross"
+      performer: "Jack Baugh"
+      person_id: "pbp-jackbaugh"
+      covers: null
+      start: null
+      end: null
+    - character: "Elder Cunningham"
+      performer: "Jordan Matthew Brown"
+      person_id: "pbp-jordanmatthewbrown"
+      covers: null
+      start: null
+      end: null
+    - character: "Elder Cunningham"
+      performer: "Tony Moreno"
+      person_id: "pbp-tonymoreno"
       covers: null
       start: null
       end: null
@@ -744,33 +774,51 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Elder Price"
+      performer: "Thomas Doelger"
+      person_id: "pbp-thomasdoelger"
+      covers: null
+      start: null
+      end: null
+    - character: "Elder Cunningham"
+      performer: "Blake Morgan Ferris"
+      person_id: "pbp-blakemorganferris"
+      covers: null
+      start: null
+      end: null
     - character: "Nabulungi"
-      performer: "Tallia Brinson"
-      person_id: "pbp-talliabrinson"
+      performer: "Rosharra Francis"
+      person_id: "pbp-rosharrafrancis"
       covers: null
       start: null
       end: null
-    - character: "Mission President, Missionary Training Center Voice, Price's Dad, Joseph Smith, Elder Cunningham"
-      performer: "Christian Delcroix"
-      person_id: "17815"
+    - character: "Mafala Hatimbi, General"
+      performer: "Garfield Hammonds"
+      person_id: "pbp-garfieldhammonds"
       covers: null
       start: null
       end: null
-    - character: "General"
-      performer: "Donell James Foreman"
-      person_id: "pbp-donelljamesforeman"
+    - character: "Nabulungi"
+      performer: "Kristen Jeter"
+      person_id: "pbp-kristenjeter"
       covers: null
       start: null
       end: null
-    - character: "Price's Dad, Joseph Smith, Missionary Training Center Voice, Mission President, Elder McKinley"
+    - character: "Elder Price"
+      performer: "Vance Klassen"
+      person_id: "pbp-vanceklassen"
+      covers: null
+      start: null
+      end: null
+    - character: "Elder McKinley"
       performer: "John K. Kramer"
       person_id: "pbp-johnkkramer"
       covers: null
       start: null
       end: null
-    - character: "Elder Price"
-      performer: "Ben Laxton"
-      person_id: "pbp-benlaxton"
+    - character: "Elder McKinley, Missionary Training Center Voice, Price's Dad, Joseph Smith, Mission President"
+      performer: "Henry McGinniss"
+      person_id: "pbp-henrymcginniss"
       covers: null
       start: null
       end: null
@@ -789,6 +837,12 @@ people:
     - character: "Understudy/Swing"
       performer: "JR Bruno"
       person_id: "ibdbp-jrbruno"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Trevon Davis"
+      person_id: "106131"
       covers: null
       start: null
       end: null
@@ -817,14 +871,32 @@ people:
       start: null
       end: null
     - character: "Understudy/Swing"
+      performer: "Kenny Francoeur"
+      person_id: "pbp-kennyfrancoeur"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
       performer: "Eric Giancola"
       person_id: "31155"
       covers: null
       start: null
       end: null
     - character: "Understudy/Swing"
+      performer: "Eddie Grey"
+      person_id: "pbp-eddiegrey"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
       performer: "Jeff Heimbrock"
       person_id: "pbp-jeffheimbrock"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Corey Hummerston"
+      person_id: "pbp-coreyhummerston"
       covers: null
       start: null
       end: null
@@ -837,6 +909,18 @@ people:
     - character: "Understudy/Swing"
       performer: "Bre Jackson"
       person_id: "12694"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Keziah John-Paul"
+      person_id: "pbp-keziahjohnpaul"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Teralin Jones"
+      person_id: "ibdbp-teralinjones"
       covers: null
       start: null
       end: null
@@ -865,8 +949,26 @@ people:
       start: null
       end: null
     - character: "Understudy/Swing"
+      performer: "Jevares Myrick"
+      person_id: "pbp-jevaresmyrick"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Austin Nedrow"
+      person_id: "pbp-austinnedrow"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
       performer: "JJ Niemann"
       person_id: "pbp-jjniemann"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Nurney"
+      person_id: "pbp-nurney"
       covers: null
       start: null
       end: null
@@ -883,20 +985,8 @@ people:
       start: null
       end: null
     - character: "Understudy/Swing"
-      performer: "Jamard Richardson"
-      person_id: "pbp-jamardrichardson"
-      covers: null
-      start: null
-      end: null
-    - character: "Understudy/Swing"
       performer: "Travis Robertson"
       person_id: "pbp-travisrobertson"
-      covers: null
-      start: null
-      end: null
-    - character: "Understudy/Swing"
-      performer: "Arbender J Robinson"
-      person_id: "6434"
       covers: null
       start: null
       end: null
@@ -909,6 +999,18 @@ people:
     - character: "Understudy/Swing"
       performer: "CoCo Smith"
       person_id: "pbp-cocosmith"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Ayla Stackhouse"
+      person_id: "pbp-aylastackhouse"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Leonard Sullivan"
+      person_id: "ibdbp-leonardsullivan"
       covers: null
       start: null
       end: null
@@ -949,12 +1051,6 @@ people:
       start: null
       end: null
     - character: "Elder Cunningham"
-      performer: "Jordan Matthew Brown"
-      person_id: "pbp-jordanmatthewbrown"
-      covers: null
-      start: null
-      end: null
-    - character: "Elder Cunningham"
       performer: "Rob Colletti"
       person_id: "pbp-robcolletti"
       covers: null
@@ -963,6 +1059,12 @@ people:
     - character: "Elder Cunningham"
       performer: "J. Michael Finley"
       person_id: "ibdbp-jmichaelfinley"
+      covers: null
+      start: null
+      end: null
+    - character: "Elder Price, Elder McKinley"
+      performer: "Naysh Fox"
+      person_id: "pbp-nayshfox"
       covers: null
       start: null
       end: null
@@ -1002,6 +1104,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Elder Cunningham, Elder Cunningham"
+      performer: "Noah Marlowe"
+      person_id: "85060"
+      covers: null
+      start: null
+      end: null
     - character: "Elder Price"
       performer: "Jimmy Nicholas"
       person_id: "pbp-jimmynicholas"
@@ -1014,9 +1122,33 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Elder Cunningham"
+      performer: "Chase Ramsey"
+      person_id: "pbp-chaseramsey"
+      covers: null
+      start: null
+      end: null
+    - character: "Elder Cunningham"
+      performer: "Chandler Reed"
+      person_id: "pbp-chandlerreed"
+      covers: null
+      start: null
+      end: null
+    - character: "Elder Price"
+      performer: "Alexander Ross"
+      person_id: "ibdbp-alexanderross"
+      covers: null
+      start: null
+      end: null
     - character: "Elder Price"
       performer: "Nic Rouleau"
       person_id: "84525"
+      covers: null
+      start: null
+      end: null
+    - character: "Elder Price"
+      performer: "Paul Schwensen"
+      person_id: "pbp-paulschwensen"
       covers: null
       start: null
       end: null
@@ -1056,6 +1188,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Nabulungi"
+      performer: "Shanel Bailey"
+      person_id: "pbp-shanelbailey"
+      covers: null
+      start: null
+      end: null
     - character: "Missionary Training Center Voice, Price's Dad, Joseph Smith, Mission President, Elder McKinley"
       performer: "Jacob ben Widmar"
       person_id: "50910"
@@ -1068,9 +1206,33 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Nabulungi"
+      performer: "Tallia Brinson"
+      person_id: "pbp-talliabrinson"
+      covers: null
+      start: null
+      end: null
     - character: "General"
       performer: "Terren Wooten Clarke"
       person_id: "pbp-terrenwootenclarke"
+      covers: null
+      start: null
+      end: null
+    - character: "Mission President, Missionary Training Center Voice, Price's Dad, Joseph Smith, Elder Price, Elder Cunningham, Elder Cunningham"
+      performer: "Christian Delcroix"
+      person_id: "17815"
+      covers: null
+      start: null
+      end: null
+    - character: "Elder Price"
+      performer: "Daniel Fetter"
+      person_id: "pbp-danielfetter"
+      covers: null
+      start: null
+      end: null
+    - character: "General"
+      performer: "Donell James Foreman"
+      person_id: "pbp-donelljamesforeman"
       covers: null
       start: null
       end: null
@@ -1086,9 +1248,27 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Elder Price, Missionary Training Center Voice, Price's Dad, Joseph Smith, Mission President"
+      performer: "Ben Laxton"
+      person_id: "pbp-benlaxton"
+      covers: null
+      start: null
+      end: null
+    - character: "Nabulungi"
+      performer: "Stoney B. Mootoo"
+      person_id: "pbp-stoneybmootoo"
+      covers: null
+      start: null
+      end: null
     - character: "Mafala Hatimbi"
       performer: "Darius Nichols"
       person_id: "21279"
+      covers: null
+      start: null
+      end: null
+    - character: "Elder Cunningham"
+      performer: "Andrew Stevens Purdy"
+      person_id: "pbp-andrewstevenspurdy"
       covers: null
       start: null
       end: null
@@ -1191,34 +1371,30 @@ people:
       person_id: "756"
     - department: "music"
       role: "Composer"
-      name: "Robert Lopez"
-      person_id: "94444"
-    - department: "music"
-      role: "Composer"
       name: "Trey Parker"
       person_id: "106157"
+    - department: "music"
+      role: "Composer"
+      name: "Robert Lopez"
+      person_id: "94444"
     - department: "music"
       role: "Composer"
       name: "Matt Stone"
       person_id: "76632"
     - department: "music"
       role: "Lyricist"
-      name: "Robert Lopez"
-      person_id: "94444"
-    - department: "music"
-      role: "Lyricist"
       name: "Trey Parker"
       person_id: "106157"
+    - department: "music"
+      role: "Lyricist"
+      name: "Robert Lopez"
+      person_id: "94444"
     - department: "music"
       role: "Lyricist"
       name: "Matt Stone"
       person_id: "76632"
     - department: "music"
-      role: "Music orchestrated by"
-      name: "Larry Hochman"
-      person_id: "64720"
-    - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Stephen Oremus"
       person_id: "101358"
     - department: "music"
@@ -1235,16 +1411,16 @@ people:
       person_id: "76632"
     - department: "writing"
       role: "Book Writer"
+      name: "Trey Parker"
+      person_id: "106157"
+    - department: "writing"
+      role: "Book Writer"
       name: "Robert Lopez"
       person_id: "94444"
     - department: "writing"
       role: "Book Writer"
       name: "Matt Stone"
       person_id: "76632"
-    - department: "writing"
-      role: "Book Writer"
-      name: "Trey Parker"
-      person_id: "106157"
     - department: "direction"
       role: "choreographer"
       name: "Casey Nicholaw"
@@ -1299,12 +1475,16 @@ people:
       person_id: "pbp-stevencardwell"
     - department: "direction"
       role: "Director"
+      name: "Casey Nicholaw"
+      person_id: "15244"
+    - department: "direction"
+      role: "Director"
       name: "Trey Parker"
       person_id: "106157"
     - department: "direction"
-      role: "Director"
-      name: "Casey Nicholaw"
-      person_id: "15244"
+      role: "Associate Choreographed by"
+      name: "John MacInnis"
+      person_id: "58035"
     - department: "design"
       role: "costume designer"
       name: "Ann Roth"
@@ -1430,45 +1610,41 @@ people:
       name: "Josh Marquette"
       person_id: "60315"
     - department: "design"
-      role: "Associate Scenic Design"
-      name: "Frank McCullough"
-      person_id: "35747"
-    - department: "design"
-      role: "Associate Costume Design"
-      name: "Matthew Pachtman"
-      person_id: "76749"
-    - department: "design"
-      role: "Associate Costume Design"
-      name: "Michelle Matland"
-      person_id: "79433"
-    - department: "design"
-      role: "Associate Lighting Design"
-      name: "Jennifer Schriever"
-      person_id: "54603"
-    - department: "design"
-      role: "Associate Lighting Design"
-      name: "Benjamin Travis"
-      person_id: "9453"
-    - department: "design"
-      role: "Associate Sound Design"
-      name: "Ashley Hanson"
-      person_id: "7479"
-    - department: "design"
-      role: "Assistant Scenic Design"
-      name: "Lauren Alvarez"
-      person_id: "65057"
-    - department: "design"
-      role: "Assistant Scenic Design"
-      name: "Christine Peters"
-      person_id: "17964"
-    - department: "design"
-      role: "Assistant Lighting Design"
-      name: "Carl Faber"
-      person_id: "14269"
-    - department: "design"
       role: "Make-up Designer"
       name: "Randy Houston Mercer"
       person_id: "91372"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Frank McCullough"
+      person_id: "35747"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Michelle Matland"
+      person_id: "79433"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Benjamin Travis"
+      person_id: "9453"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Ashley Hanson"
+      person_id: "7479"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Lauren Alvarez"
+      person_id: "65057"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Christine Peters"
+      person_id: "17964"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Carl Faber"
+      person_id: "14269"
   producers:
     - role: "producer"
       name: "Scott Rudin"
@@ -1774,24 +1950,27 @@ people:
     - role: "Press Representative"
       name: "Kelly Guiod"
       person_id: "pbp-kellyguiod"
+    - role: "Moving Light Programmer"
+      name: "David Arch"
+      person_id: "21499"
     - role: "General Manager"
       name: "Stuart Thompson Productions"
       person_id: "101875"
-    - role: "Company Manager"
-      name: "Adam Miller"
-      person_id: "807"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
+    - role: "Musical Coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
     - role: "General Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "Dance Captain"
+      name: "Graham Bowen"
+      person_id: "41764"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
-    - role: "Interactive Marketing"
-      name: "AKA"
-      person_id: "pbp-aka"
     - role: "Press Associate"
       name: "Jim Byk"
       person_id: "55452"
@@ -1896,12 +2075,12 @@ people:
       person_id: "pbp-cianmccarthy"
       chair: null
     - instrument: "Keyboard"
-      performer: "Adam Ben David"
-      person_id: "756"
-      chair: null
-    - instrument: "Keyboard"
       performer: "Stephen Oremus"
       person_id: "101358"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Adam Ben David"
+      person_id: "756"
       chair: null
     - instrument: "Trombone"
       performer: "Randy Andos"
@@ -7011,6 +7190,8 @@ Roles are alphabetical; the source does not preserve billing order.
 | Elder Cunningham | Jared Gertner | Understudy/Swing |
 | Elder Cunningham | J. Michael Finley | Understudy/Swing |
 | Elder Cunningham | A.J. Holmes | Understudy/Swing |
+| Elder Cunningham | Andrew Stevens Purdy | Understudy/Swing |
+| Elder Cunningham | Blake Morgan Ferris | Understudy/Swing |
 | Elder Cunningham | Chandler Reed | Understudy/Swing |
 | Elder Cunningham | Chase Ramsey | Understudy/Swing |
 | Elder Cunningham | Coby Getzug | Understudy/Swing |
@@ -7019,47 +7200,62 @@ Roles are alphabetical; the source does not preserve billing order.
 | Elder Cunningham | Lee Slobotkin | Understudy/Swing |
 | Elder Cunningham | Nyk Bielak | Understudy/Swing |
 | Elder Cunningham | Rob Colletti | Understudy/Swing |
+| Elder Cunningham | Tony Moreno | Understudy/Swing |
+| Elder Cunningham, Elder Cunningham | Noah Marlowe | Understudy/Swing |
 | Elder Cunningham, Elder McKinley | Ryan Breslin | Understudy/Swing |
 | Elder Cunningham; Mission President; Price's Dad | Benjamin Schrader | Understudy/Swing |
 | Elder McKinley | Brian Sears | Understudy/Swing |
 | Elder McKinley | David Hull | Understudy/Swing |
 | Elder McKinley | Scott Barnhardt | Understudy/Swing |
+| Elder McKinley | John K. Kramer | Understudy/Swing |
 | Elder McKinley | Stephen Christopher Anthony | Understudy/Swing |
 | Elder McKinley, Joseph Smith, Mission President, Missionary Training Center Voice, Price's Dad | Hardy Weaver | Understudy/Swing |
+| Elder McKinley, Missionary Training Center Voice, Price's Dad, Joseph Smith, Mission President | Henry McGinniss | Understudy/Swing |
 | Elder Price | Stephen Mark Lukas | Understudy/Swing |
 | Elder Price | Bud Weber | Understudy/Swing |
 | Elder Price | Kyle Selig | Understudy/Swing |
 | Elder Price | Nic Rouleau | Understudy/Swing |
 | Elder Price | Alexander Ross | Understudy/Swing |
-| Elder Price | Ben Laxton | Understudy/Swing |
+| Elder Price | Daniel Fetter | Understudy/Swing |
 | Elder Price | Dom Simpson | Understudy/Swing |
 | Elder Price | Gabe Gibbs | Understudy/Swing |
+| Elder Price | Jack Baugh | Understudy/Swing |
 | Elder Price | Jimmy Nicholas | Understudy/Swing |
 | Elder Price | KJ Hippensteel | Understudy/Swing |
 | Elder Price | Liam Tobin | Understudy/Swing |
 | Elder Price | Miles Jacoby | Understudy/Swing |
+| Elder Price | Paul Schwensen | Understudy/Swing |
 | Elder Price | Ryan Bondy | Understudy/Swing |
+| Elder Price | Thomas Doelger | Understudy/Swing |
+| Elder Price | Vance Klassen | Understudy/Swing |
 | Elder Price, Elder McKinley | Naysh Fox | Understudy/Swing |
+| Elder Price, Missionary Training Center Voice, Price's Dad, Joseph Smith, Mission President | Ben Laxton | Understudy/Swing |
 | Elder Price; Mission President; Price's Dad | Kevin Duda | Understudy/Swing |
 | General | Donell James Foreman | Understudy/Swing |
 | General | Terren Wooten Clarke | Understudy/Swing |
 | Mafala Hatimbi | Darius Nichols | Understudy/Swing |
 | Mafala Hatimbi | John Eric Parker | Understudy/Swing |
-| Mission President, Missionary Training Center Voice, Price's Dad, Joseph Smith, Elder Cunningham | Christian Delcroix | Understudy/Swing |
+| Mafala Hatimbi, General | Garfield Hammonds | Understudy/Swing |
+| Mission President, Missionary Training Center Voice, Price's Dad, Joseph Smith, Elder Price, Elder Cunningham, Elder Cunningham | Christian Delcroix | Understudy/Swing |
 | Missionary Training Center Voice, Price's Dad, Joseph Smith, Mission President | J. Casey Barrett | Understudy/Swing |
 | Missionary Training Center Voice, Price's Dad, Joseph Smith, Mission President, Elder McKinley | Jacob ben Widmar | Understudy/Swing |
 | Nabulungi | Candice Marie Woods | Understudy/Swing |
 | Nabulungi | Destinee Rea | Understudy/Swing |
 | Nabulungi | Asmeret Ghebremichael | Understudy/Swing |
 | Nabulungi | Carole Denise Jones | Understudy/Swing |
+| Nabulungi | Kristen Jeter | Understudy/Swing |
+| Nabulungi | Rosharra Francis | Understudy/Swing |
+| Nabulungi | Shanel Bailey | Understudy/Swing |
+| Nabulungi | Stoney B. Mootoo | Understudy/Swing |
 | Nabulungi | Tallia Brinson | Understudy/Swing |
-| Price's Dad, Joseph Smith, Missionary Training Center Voice, Mission President, Elder McKinley | John K. Kramer | Understudy/Swing |
 | Swing | Graham Bowen | Understudy/Swing |
 | Swing; Elder Price | Nick Spangler | Understudy/Swing |
 | Swing; Mafala Hatimbi | Tyson Jennette | Understudy/Swing |
 | Understudy/Swing | Ta’Rea Campbell | Understudy/Swing |
+| Understudy/Swing | Trevon Davis | Understudy/Swing |
 | Understudy/Swing | Valisia LeKae | Understudy/Swing |
 | Understudy/Swing | Bre Jackson | Understudy/Swing |
+| Understudy/Swing | CK Edwards | Understudy/Swing |
 | Understudy/Swing | Christian Dante White | Understudy/Swing |
 | Understudy/Swing | Douglas Lyons | Understudy/Swing |
 | Understudy/Swing | Eric Giancola | Understudy/Swing |
@@ -7071,22 +7267,35 @@ Roles are alphabetical; the source does not preserve billing order.
 | Understudy/Swing | Michael D Jablonski | Understudy/Swing |
 | Understudy/Swing | Randy Aaron | Understudy/Swing |
 | Understudy/Swing | JR Bruno | Understudy/Swing |
+| Understudy/Swing | Leonard Sullivan | Understudy/Swing |
+| Understudy/Swing | Teralin Jones | Understudy/Swing |
+| Understudy/Swing | Andrew Nelin | Understudy/Swing |
+| Understudy/Swing | Austin Nedrow | Understudy/Swing |
+| Understudy/Swing | Ayla Stackhouse | Understudy/Swing |
 | Understudy/Swing | Camille Eanga-Selenge | Understudy/Swing |
 | Understudy/Swing | Christian Probst | Understudy/Swing |
 | Understudy/Swing | Christopher Rice | Understudy/Swing |
 | Understudy/Swing | CoCo Smith | Understudy/Swing |
+| Understudy/Swing | Connor Olney | Understudy/Swing |
 | Understudy/Swing | Corey Hummerston | Understudy/Swing |
 | Understudy/Swing | Daxton Bloomquist | Understudy/Swing |
 | Understudy/Swing | Delius Doherty | Understudy/Swing |
+| Understudy/Swing | Eddie Grey | Understudy/Swing |
 | Understudy/Swing | Jamaal Wilson | Understudy/Swing |
 | Understudy/Swing | Jamard Richardson | Understudy/Swing |
 | Understudy/Swing | Jeff Heimbrock | Understudy/Swing |
 | Understudy/Swing | Jevares Myrick | Understudy/Swing |
 | Understudy/Swing | JJ Niemann | Understudy/Swing |
+| Understudy/Swing | J Nycole Ralph | Understudy/Swing |
+| Understudy/Swing | Joshua Keen | Understudy/Swing |
 | Understudy/Swing | Kenny Francoeur | Understudy/Swing |
 | Understudy/Swing | Keziah John-Paul | Understudy/Swing |
+| Understudy/Swing | Leonard E. Sullivan | Understudy/Swing |
 | Understudy/Swing | Matthew Marks | Understudy/Swing |
+| Understudy/Swing | Nurney | Understudy/Swing |
+| Understudy/Swing | Racquel Williams | Understudy/Swing |
 | Understudy/Swing | Scott Difford | Understudy/Swing |
+| Understudy/Swing | Teralin Elise Jones | Understudy/Swing |
 | Understudy/Swing | Travis Robertson | Understudy/Swing |
 | Understudy/Swing | Trevor Leaderbrand | Understudy/Swing |
 
@@ -7250,9 +7459,8 @@ No guest appearances recorded.
 | Dance Music Arrangements | Glen Kelly |
 | Lyricist | Matt Stone, Robert Lopez, Trey Parker |
 | Music Director | Stephen Oremus |
-| Music orchestrated by | Larry Hochman, Stephen Oremus |
 | Musical Director | Stephen Oremus |
-| Orchestrator | Larry Hochman |
+| Orchestrator | Larry Hochman, Stephen Oremus |
 | Vocal Arrangements | Stephen Oremus |
 | Vocal arrangements by | Stephen Oremus |
 | associate music supervisor | Brian Usifer |
@@ -7266,6 +7474,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | John MacInnis |
 | Associate Choreographer | John MacInnis |
 | Associate Director | Jennifer Werner, Stephen Sposito, Steve Bebout |
 | Choreographer | Casey Nicholaw |
@@ -7282,17 +7491,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Carl Faber |
+| Assistant Lighting Design by | Carl Faber |
 | Assistant Lighting Designer | Carl Faber |
-| Assistant Scenic Design | Christine Peters, Lauren Alvarez |
+| Assistant Scenic Design by | Christine Peters, Lauren Alvarez |
 | Assistant Scenic Designer | Christine Peters, Lauren Alvarez |
-| Associate Costume Design | Matthew Pachtman, Michelle Matland |
+| Associate Costume Design by | Matthew Pachtman, Michelle Matland |
 | Associate Costume Designer | Matthew Pachtman, Michelle Matland |
-| Associate Lighting Design | Benjamin Travis, Jennifer Schriever |
+| Associate Lighting Design by | Benjamin Travis |
 | Associate Lighting Designer | Benjamin Travis |
-| Associate Scenic Design | Frank McCullough |
+| Associate Scenic Design by | Frank McCullough |
 | Associate Scenic Designer | Frank McCullough |
-| Associate Sound Design | Ashley Hanson |
+| Associate Sound Design by | Ashley Hanson |
 | Associate Sound Designer | Ashley Hanson, Cody Spencer |
 | Costume Design | Ann Roth |
 | Costume Designer | Ann Roth |
@@ -7340,18 +7549,19 @@ No guest appearances recorded.
 | Associate General Manager | Adam J Miller |
 | Casting | Carrie Gardner |
 | Co-Dance Captain | Jevares Myrick |
-| Company Manager | Adam J Miller, Adam Miller, Caitlyn Thomson, James Lawson, Justin Gleiberman, Shaun Moorman, Spencer Smith |
-| Dance Captain | Corey Hummerston, Joshua Keen |
+| Company Manager | Adam J Miller, Caitlyn Thomson, James Lawson, Justin Gleiberman, Shaun Moorman, Spencer Smith |
+| Dance Captain | Corey Hummerston, Graham Bowen, Joshua Keen |
 | Digital Advertising | SINE Digital |
 | Drum Programmer | Sean McDaniel |
 | Electronic Music Programmer | Randy Cohen |
 | General Manager | David Turner, Stuart Thompson Productions |
 | General Press Representative | Boneau  Bryan Brown |
-| Interactive Marketing | AKA |
 | Marketing | Serino Coyne |
 | Marketing Consultant | Crispin Ollington, Laura Matalon |
 | Marketing, Web Interactive | AKA |
+| Moving Light Programmer | David Arch |
 | Music Copyist | Emily Grishman Music Preparation |
+| Musical Coordinator | Michael Keller |
 | Press Associate | Christine Olver, Jim Byk |
 | Press Representative | Aperture Public Relations, Chris Boneau, Christian Heino, Christine Olver, Diane Vadnal, Gerilyn Shur, Jim Byk, Kelly Guiod, Louisa Pancoast, Maddie Greenberg, Michelle Farabaugh, Nathan Souza, Nina Ward, Shane Marshall Brown, The Press Room |
 | Production Manager | Aurora Productions |

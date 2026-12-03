@@ -224,31 +224,31 @@ people:
       name: "Campbell Young Associates"
       person_id: "14111"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Jerome Martin"
       person_id: "54823"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Matthew Pachtman"
       person_id: "76749"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Paul Hudson"
       person_id: "pbp-paulhudson"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Dan Walker"
       person_id: "20766"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Chris Cronin"
       person_id: "17689"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Josh Samuels"
       person_id: "60325"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "John Sully"
       person_id: "pbp-johnsully"
   producers:
@@ -345,15 +345,6 @@ people:
     - role: "Producer"
       name: "The John Gore Organization"
       person_id: "ibdbp-thejohngoreorganization"
-    - role: "Producer"
-      name: "Jay Alix & Una Jackman"
-      person_id: "ibdbp-jayalixunajackman"
-    - role: "Producer"
-      name: "Wendy Federman & Heni Koenigsberg"
-      person_id: "ibdbp-wendyfedermanhenikoenigsberg"
-    - role: "Producer"
-      name: "Benjamin Lowy & Adrian Salpeter"
-      person_id: "ibdbp-benjaminlowyadriansalpeter"
   crew:
     - role: "general manager"
       name: "Joey+Parnes+Productions"
@@ -391,6 +382,9 @@ people:
     - role: "Production Photographer"
       name: "Brigitte Lacombe"
       person_id: "13003"
+    - role: "Moving Light Programmer"
+      name: "Jeff Englander"
+      person_id: "ibdbp-jeffenglander"
     - role: "General Manager"
       name: "Joey+Parnes+Productions"
       person_id: "56666"
@@ -863,15 +857,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Sound Design | John Sully |
+| Assistant Sound Design by | John Sully |
 | Assistant Sound Designer | John Sully |
-| Associate Costume Design | Matthew Pachtman |
+| Associate Costume Design by | Matthew Pachtman |
 | Associate Costume Designer | Matthew Pachtman |
-| Associate Lighting Design | Dan Walker, Paul Hudson |
+| Associate Lighting Design by | Dan Walker, Paul Hudson |
 | Associate Lighting Designer | Daniel L. Walker, Paul Hudson |
-| Associate Scenic Design | Jerome Martin |
+| Associate Scenic Design by | Jerome Martin |
 | Associate Scenic Designer | Jerome Martin |
-| Associate Sound Design | Chris Cronin, Josh Samuels |
+| Associate Sound Design by | Chris Cronin, Josh Samuels |
 | Associate Sound Designer | Christopher Cronin, Josh Samuels |
 | Costume Design | Ann Roth |
 | Costume Designer | Ann Roth |
@@ -896,7 +890,7 @@ No music credits recorded.
 | --- | --- |
 | Associate Producer | Jillian Robbins, Tom Ishizuka |
 | Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
-| Producer | Barry Diller, Benjamin Lowy & Adrian Salpeter, Benjamin Lowy &amp; Adrian Salpeter, Candy Spelling, David Mirvish, Diana DiMenna, Eli Bush, Eric Falkenstein, Gabrielle Palitz, James L Nederlander, Jamie deRoy, Jason Blum, Jay Alix & Una Jackman, Jay Alix &amp; Una Jackman, John Gore Organization, Len Blavatnik, Patty Baker, Peter May, Richard Winkler, Rosalind Productions, Inc., Scott Rudin, Ted Snowdon, The John Gore Organization, Universal Theatrical Group, Wendy Federman & Heni Koenigsberg, Wendy Federman &amp; Heni Koenigsberg |
+| Producer | Barry Diller, Benjamin Lowy &amp; Adrian Salpeter, Candy Spelling, David Mirvish, Diana DiMenna, Eli Bush, Eric Falkenstein, Gabrielle Palitz, James L Nederlander, Jamie deRoy, Jason Blum, Jay Alix &amp; Una Jackman, John Gore Organization, Len Blavatnik, Patty Baker, Peter May, Richard Winkler, Rosalind Productions, Inc., Scott Rudin, Ted Snowdon, The John Gore Organization, Universal Theatrical Group, Wendy Federman &amp; Heni Koenigsberg |
 | associate producer | Jillian Robbins |
 | executive producer | Sue Wagner |
 | producer | Richard Winkler |
@@ -911,6 +905,7 @@ No music credits recorded.
 | Company Manager | Mike McLinden |
 | General Manager | Joey+Parnes+Productions |
 | General Press Representative | Sam+Rudy+Media+Relations |
+| Moving Light Programmer | Jeff Englander |
 | Press Representative | Jim Byk, Sam+Rudy+Media+Relations |
 | Production Manager | Aurora Productions |
 | Production Photographer | Brigitte Lacombe |

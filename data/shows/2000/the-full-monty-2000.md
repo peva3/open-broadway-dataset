@@ -409,6 +409,66 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Kate Baldwin"
+      person_id: "61985"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Julie Foldesi"
+      person_id: "61171"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Patti Mariano"
+      person_id: "87356"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "James Moye"
+      person_id: "51948"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Courtney Young"
+      person_id: "19917"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Sarah Zimmerman"
+      person_id: "98828"
+      covers: null
+      start: null
+      end: null
+    - character: "Vicki Nichols"
+      performer: "Heidi Blickenstaff"
+      person_id: "44925"
+      covers: null
+      start: null
+      end: null
+    - character: "Estelle Genovese, Vicki Nichols, Jeanette Burmeister"
+      performer: "Lori Chase"
+      person_id: "pbp-lorichase"
+      covers: null
+      start: null
+      end: null
+    - character: "Georgie Bukatinsky"
+      performer: "Sloan Just"
+      person_id: "100418"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Paul Whitty"
+      person_id: "88090"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -456,12 +516,32 @@ people:
       role: "Vocal and Incidental Music Arrangements"
       name: "Ted Sperling"
       person_id: "103286"
+    - department: "music"
+      role: "Composer"
+      name: "David Yazbek"
+      person_id: "22440"
+    - department: "music"
+      role: "Lyricist"
+      name: "David Yazbek"
+      person_id: "22440"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Harold Wheeler"
+      person_id: "43476"
+    - department: "music"
+      role: "Vocal and incidental music arrangements by"
+      name: "Ted Sperling"
+      person_id: "103286"
     - department: "writing"
       role: "source material (based on screenplay)"
       name: "Simon Beaufoy"
       person_id: "100272"
     - department: "writing"
       role: "bookwriter"
+      name: "Terrence McNally"
+      person_id: "103493"
+    - department: "writing"
+      role: "Book Writer"
       name: "Terrence McNally"
       person_id: "103493"
     - department: "direction"
@@ -494,6 +574,10 @@ people:
       person_id: "pbp-philipshneidman"
     - department: "direction"
       role: "Assistant Choreographer"
+      name: "Michele Lynch"
+      person_id: "79385"
+    - department: "direction"
+      role: "Assistant Choreographed by"
       name: "Michele Lynch"
       person_id: "79385"
     - department: "design"
@@ -542,6 +626,38 @@ people:
       person_id: "79382"
     - department: "design"
       role: "Associate Sound Designer"
+      name: "Nevin Steinberg"
+      person_id: "84483"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Arnone"
+      person_id: "56788"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Robert Morgan"
+      person_id: "94566"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tom Clark"
+      person_id: "105334"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Brian Webb"
+      person_id: "12969"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Michele K Short"
+      person_id: "79382"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Mark T Simpson"
+      person_id: "74817"
+    - department: "design"
+      role: "Associate Sound Design by"
       name: "Nevin Steinberg"
       person_id: "84483"
   producers:
@@ -636,6 +752,15 @@ people:
     - role: "Company Manager"
       name: "Matthew Markoff"
       person_id: "76734"
+    - role: "Press Representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "Press Associate"
+      name: "Joseph Perrotta"
+      person_id: "ibdbp-josephperrotta"
+    - role: "Production Assistant"
+      name: "Stephen R Gruse"
+      person_id: "101378"
   orchestra:
     - instrument: "Keyboards"
       performer: "Zane Mark"
@@ -684,6 +809,22 @@ people:
     - instrument: "Trumpet"
       performer: "Robert Millikan"
       person_id: "pbp-robertmillikan"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Bob Millikan"
+      person_id: "12094"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Kevin Batchelor"
+      person_id: "pbp-kevinbatchelor"
+      chair: null
+    - instrument: "Trombones"
+      performer: "Mike Boschen"
+      person_id: "79572"
+      chair: null
+    - instrument: "Trombones"
+      performer: "Herb Besson"
+      person_id: "46481"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1837,8 +1978,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Buddy "Keno" Walsh | Angelo Fraboni | Understudy/Swing |
 | Dave Bukatinsky | Jimmy Smagula | Understudy/Swing |
+| Estelle Genovese, Vicki Nichols, Jeanette Burmeister | Lori Chase | Understudy/Swing |
 | Estelle Genovese; Georgie Bukatinsky; Pam Lukowski; Vicki Nichols | Laura Marie Duncan | Understudy/Swing |
 | Ethan Girard | Denis Jones | Understudy/Swing |
+| Georgie Bukatinsky | Sloan Just | Understudy/Swing |
 | Georgie Bukatinsky | Jannie Jones | Understudy/Swing |
 | Harold Nichols | Todd Weeks | Understudy/Swing |
 | Jeanette Burmeister | Patti Perkins | Understudy/Swing |
@@ -1848,6 +1991,14 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Ethan Girard; Malcolm MacGregor | Jason Opsahl | Understudy/Swing |
 | Swing; Jerry Lukowski | Matthew Stocke | Understudy/Swing |
 | Swing; Noah "Horse" T. Simmons | Ronald Wyche | Understudy/Swing |
+| Understudy/Swing | Courtney Young | Understudy/Swing |
+| Understudy/Swing | James Moye | Understudy/Swing |
+| Understudy/Swing | Julie Foldesi | Understudy/Swing |
+| Understudy/Swing | Kate Baldwin | Understudy/Swing |
+| Understudy/Swing | Patti Mariano | Understudy/Swing |
+| Understudy/Swing | Paul Whitty | Understudy/Swing |
+| Understudy/Swing | Sarah Zimmerman | Understudy/Swing |
+| Vicki Nichols | Heidi Blickenstaff | Understudy/Swing |
 | Vicki Nichols | Liz McConahay | Understudy/Swing |
 
 ## Cast Replacements
@@ -1878,10 +2029,14 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Conductor | Howard Joines |
 | Associate Conductor | Zane Mark |
+| Composer | David Yazbek |
 | Conductor | Kimberly Grigsby |
+| Lyricist | David Yazbek |
 | Musical Director | Ted Sperling |
 | Orchestrations | Harold Wheeler |
+| Orchestrator | Harold Wheeler |
 | Vocal and Incidental Music Arrangements | Ted Sperling |
+| Vocal and incidental music arrangements by | Ted Sperling |
 | associate conductor | Zane Mark |
 | conductor | Kimberly Grigsby |
 | lyricist | David Yazbek |
@@ -1892,6 +2047,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Michele Lynch |
 | Assistant Choreographer | Michele Lynch |
 | Assistant Director | Philip Shneidman |
 | Choreographer | Jerry Mitchell |
@@ -1905,14 +2061,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design by | Michele K Short |
 | Associate Costume Designer | Michele K Short |
+| Associate Lighting Design by | Mark T Simpson |
 | Associate Lighting Designer | Mark T Simpson |
+| Associate Scenic Design by | Brian Webb |
 | Associate Scenic Designer | Brian Webb |
+| Associate Sound Design by | Nevin Steinberg |
 | Associate Sound Designer | Nevin Steinberg |
 | Costume Design | Robert Morgan |
+| Costume Designer | Robert Morgan |
 | Lighting Design | Howell Binkley |
+| Lighting Designer | Howell Binkley |
 | Scenic Design | John Arnone |
+| Scenic Designer | John Arnone |
 | Sound Design | Tom Clark |
+| Sound Designer | Tom Clark |
 | costume designer | Robert Morgan |
 | lighting designer | Howell Binkley |
 | scenic designer | John Arnone |
@@ -1936,7 +2100,9 @@ No guest appearances recorded.
 | General Manager | The Charlotte Wilcox Company |
 | Marketing | The Walton Group |
 | Musical Coordinator | Ronald Sell |
-| Press Representative | Barlow Hartman, Michael Hartman, Wayne Wolfe |
+| Press Associate | Joseph Perrotta |
+| Press Representative | Barlow Hartman, Barlow Hartman Public Relations, Michael Hartman, Wayne Wolfe |
+| Production Assistant | Stephen R Gruse |
 | Production Stage Manager | Nancy Harrington |
 | Production Supervisor | Gene O'Donovan |
 | Stage Manager | Julie Baldauff, Stephen R Gruse |
@@ -1964,7 +2130,9 @@ No guest appearances recorded.
 | Piano | Dan Lipton |
 | Reeds | Lino Gomez, Paul Vercesi |
 | Trombone | Herb Besson, Mike Boschen |
+| Trombones | Herb Besson, Mike Boschen |
 | Trumpet | Kevin Batchelor, Robert Millikan |
+| Trumpets | Bob Millikan, Kevin Batchelor |
 
 ## Other Credits
 
@@ -2053,6 +2221,7 @@ While relocated to Buffalo, New York, the musical closely follows the film.
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Full Monty (musical)](https://en.wikipedia.org/wiki/The_Full_Monty_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-full-monty-eugene-oneill-theatre-vault-0000004693): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-full-monty-12548): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

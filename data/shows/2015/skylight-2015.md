@@ -161,19 +161,19 @@ people:
       name: "Paul Arditti"
       person_id: "87427"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Rosalind Coombes"
       person_id: "95974"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Jake DeGroot"
       person_id: "51086"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Tony Smolenski"
       person_id: "ibdbp-tonysmolenski"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Sarah Cubbage"
       person_id: "98709"
   producers:
@@ -249,9 +249,6 @@ people:
     - role: "Executive Producer"
       name: "John Johnson"
       person_id: "57844"
-    - role: "Producer"
-      name: "Jay Alix & Una Jackman"
-      person_id: "ibdbp-jayalixunajackman"
   crew:
     - role: "Production Manager"
       name: "Aurora Productions"
@@ -292,6 +289,12 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Moving Light Programmer"
+      name: "Jay Penfield"
+      person_id: "53334"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
@@ -693,13 +696,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Sarah Cubbage |
+| Assistant Costume Design by | Sarah Cubbage |
 | Assistant Costume Designer | Sarah Cubbage |
-| Associate Lighting Design | Jake DeGroot |
+| Associate Lighting Design by | Jake DeGroot |
 | Associate Lighting Designer | Jake DeGroot |
-| Associate Scenic Design | Rosalind Coombes |
+| Associate Scenic Design by | Rosalind Coombes |
 | Associate Scenic Designer | Rosalind Coombes |
-| Associate Sound Design | Tony Smolenski |
+| Associate Sound Design by | Tony Smolenski |
 | Associate Sound Designer | Tony Smolenski IV |
 | Designer | Bob Crowley |
 | Lighting Design | Natasha Katz |
@@ -716,7 +719,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
-| Producer | Carlos Arana, Catherine Adler, David Mirvish, Eli Bush, Heni Koenigsberg, Jay Alix & Una Jackman, Jay Alix &amp; Una Jackman, Jon B Platt, Robert Fox, Roger Berlind, Roy Furman, Scott M. Delman, Scott Rudin, Spring Sirkin, Stephanie P McClelland, Stuart Thompson, The Araca Group, The Shubert Organization, True Love Productions, William Berlind |
+| Producer | Carlos Arana, Catherine Adler, David Mirvish, Eli Bush, Heni Koenigsberg, Jay Alix &amp; Una Jackman, Jon B Platt, Robert Fox, Roger Berlind, Roy Furman, Scott M. Delman, Scott Rudin, Spring Sirkin, Stephanie P McClelland, Stuart Thompson, The Araca Group, The Shubert Organization, True Love Productions, William Berlind |
 | executive producer | Sue Wagner |
 | producer | Stuart Thompson |
 
@@ -728,7 +731,9 @@ No guest appearances recorded.
 | Assistant Company Manager | Mike McLinden |
 | Casting | Jim Carnahan, Jim Carnahan Casting |
 | Company Manager | David Van+Zyll+de+Jong |
+| Dialect Coach | Kate Wilson |
 | General Press Representative | Philip+Rinaldi+Publicity |
+| Moving Light Programmer | Jay Penfield |
 | Press Representative | Alex Hawkins, Amanda Kaus, Juliana Hannett, Philip Rinaldi |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | William Joseph Barnes |

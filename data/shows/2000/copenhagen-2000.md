@@ -167,7 +167,7 @@ people:
       name: "Jordan Pankin"
       person_id: "pbp-jordanpankin"
     - department: "design"
-      role: "Scenic Designer"
+      role: "Designer"
       name: "Peter J Davison"
       person_id: "89239"
     - department: "design"
@@ -186,6 +186,14 @@ people:
       role: "Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Steve Brady"
+      person_id: "101488"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Jordan Pankin"
+      person_id: "pbp-jordanpankin"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -275,6 +283,9 @@ people:
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
+    - role: "Costume Supervisor"
+      name: "Charlotte Bird"
+      person_id: "17267"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -783,12 +794,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Design | Steve Brady |
+| Assistant Lighting Design by | Steve Brady |
 | Assistant Sound Design | Jordan Pankin |
+| Assistant Sound Design by | Jordan Pankin |
 | Costume Design | Charlotte Bird |
+| Designer | Peter J Davison |
 | Lighting Design | Mark Henderson, Michael Lincoln |
 | Lighting Designer | Mark Henderson, Michael Lincoln |
 | Scenic Design | Peter J Davison |
-| Scenic Designer | Peter J Davison |
 | Sound Design | Tony Meola |
 | Sound Designer | Tony Meola |
 | Wig Design | Paul Huntley |
@@ -813,6 +826,7 @@ No music credits recorded.
 | Advertising | SPOTCo, Inc., SpotCo |
 | Casting | Jim Carnahan |
 | Company Manager | Elizabeth M Blitzer |
+| Costume Supervisor | Charlotte Bird |
 | General Manager | Joey Parnes |
 | General Press Representative | Aperture Public Relations |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Dennis Crowley |

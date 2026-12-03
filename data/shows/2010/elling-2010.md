@@ -162,6 +162,10 @@ people:
       role: "Stage and Film Adaptation by"
       name: "Axel Hellstenius"
       person_id: "7868"
+    - department: "writing"
+      role: "Stage and Film Adaptation in collaboration with"
+      name: "Petter Næss"
+      person_id: "ibdbp-petternæss"
     - department: "direction"
       role: "assistant director"
       name: "Alexander Greenfield"
@@ -267,27 +271,27 @@ people:
       name: "David Van+Tieghem"
       person_id: "22374"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Tom Watson"
       person_id: "105667"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Christine Peters"
       person_id: "17964"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Nicole Moody"
       person_id: "84789"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Ryan Park"
       person_id: "97552"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Justin Partier"
       person_id: "61588"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "David Sanderson"
       person_id: "22248"
   producers:
@@ -370,7 +374,7 @@ people:
       name: "David Lazar"
       person_id: "21969"
     - role: "Producer"
-      name: "Howard Panter/Ambassador Theatre Group"
+      name: "Howard Panter / Ambassador Theatre Group"
       person_id: "ibdbp-howardpanterambassadortheatregroup"
     - role: "Producer"
       name: "Bob Bartner"
@@ -388,7 +392,7 @@ people:
       name: "Elling Ellingsen and Magnus Karlsen"
       person_id: "ibdbp-ellingellingsenandmagnuskarlsen"
     - role: "Producer"
-      name: "Bill Ballard/David Mirvish"
+      name: "Bill Ballard / David Mirvish"
       person_id: "ibdbp-billballarddavidmirvish"
     - role: "Producer"
       name: "Dodger Theatricals"
@@ -635,18 +639,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Costume Design | Nicole Moody, Ryan Park |
+| Associate Costume Design by | Nicole Moody, Ryan Park |
 | Associate Costume Designer | Nicole Moody, Ryan Park |
-| Associate Lighting Design | Justin Partier |
+| Associate Lighting Design by | Justin Partier |
 | Associate Lighting Designer | Justin Partier |
-| Associate Scenic Design | Christine Peters |
+| Associate Scenic Design by | Christine Peters |
 | Associate Scenic Designer | Christine Peters |
-| Associate Sound Design | David Sanderson |
+| Associate Sound Design by | David Sanderson |
 | Associate Sound Designer | David Sanderson |
 | Costume Design | Catherine Zuber |
 | Costume Designer | Catherine Zuber |
 | Hair and Wig Design | Tom Watson |
-| Hair and Wig Design by | Tom Watson |
+| Hair and Wig Designer | Tom Watson |
 | Lighting Design | Kenneth Posner |
 | Lighting Designer | Kenneth Posner |
 | Scenic Design | Scott Pask |
@@ -668,7 +672,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Tali Pelman |
 | Executive Producer | David Lazar |
-| Producer | Bill Ballard/David Mirvish, Bill Kenwright, Bob Bartner, Burnt Umber, Burnt Umber Productions, Cameron/Mathieu, David Mirvish, Deborah Barrera, Deborah Taylor, Dodger Theatricals, Elling Ellingsen, Elling Ellingsen and Magnus Karlsen, Finalo Dwyer, Finola Dwyer, Harris Karma Productions, Howard Panter, Howard Panter/Ambassador Theatre Group, Jay Kuo, Jayne Baron Sherman, John O'Boyle, Lorenzo Thione, Magnus Karlsen, Robert Driemeyer, Robert G Bartner, Ronnie Planalp, The+Dodgers, Toledo Productions, William O.S. Ballard |
+| Producer | Bill Ballard / David Mirvish, Bill Kenwright, Bob Bartner, Burnt Umber, Burnt Umber Productions, Cameron/Mathieu, David Mirvish, Deborah Barrera, Deborah Taylor, Dodger Theatricals, Elling Ellingsen, Elling Ellingsen and Magnus Karlsen, Finalo Dwyer, Finola Dwyer, Harris Karma Productions, Howard Panter, Howard Panter / Ambassador Theatre Group, Jay Kuo, Jayne Baron Sherman, John O'Boyle, Lorenzo Thione, Magnus Karlsen, Robert Driemeyer, Robert G Bartner, Ronnie Planalp, The+Dodgers, Toledo Productions, William O.S. Ballard |
 | associate producer | Tali Pelman |
 | executive producer | David Lazar |
 | producer | Burnt Umber |

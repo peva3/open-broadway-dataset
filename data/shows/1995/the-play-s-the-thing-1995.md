@@ -147,6 +147,10 @@ people:
       role: "Dramaturg"
       name: "Jonathan Bernstein"
       person_id: "59097"
+    - department: "writing"
+      role: "Writer"
+      name: "Ferenc Molnár"
+      person_id: "33674"
     - department: "direction"
       role: "roundabout director of marketing"
       name: "David B Steffen"
@@ -219,6 +223,26 @@ people:
       role: "Hair Design"
       name: "David H Lawrence"
       person_id: "21808"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Stephan Olson"
+      person_id: "101110"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Douglas J Cuomo"
+      person_id: "25697"
+    - department: "design"
+      role: "Hair Designer"
+      name: "David H Lawrence"
+      person_id: "21808"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -226,6 +250,9 @@ people:
     - role: "Producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
+    - role: "Producer"
+      name: "The Roundabout Theatre Company"
+      person_id: "ibdbp-theroundabouttheatrecompany"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -281,6 +308,12 @@ people:
     - role: "Advertising"
       name: "Nappi / Eliran / Murphy, Ltd."
       person_id: "pbp-nappieliranmurphyltd"
+    - role: "Production Supervisor"
+      name: "Jay Adler"
+      person_id: "53230"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -486,10 +519,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jess Goldstein |
+| Costume Designer | Jess Goldstein |
 | Hair Design | David H Lawrence |
+| Hair Designer | David H Lawrence |
 | Lighting Design | Peter Kaczorowski |
+| Lighting Designer | Peter Kaczorowski |
 | Scenic Design | Stephan Olson |
+| Scenic Designer | Stephan Olson |
 | Sound Design | Douglas J Cuomo |
+| Sound Designer | Douglas J Cuomo |
 | costume designer | Jess Goldstein |
 | hair designer | David H Lawrence |
 | lighting designer | Peter Kaczorowski |
@@ -500,7 +538,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Roundabout Theatre Company |
+| Producer | Roundabout Theatre Company, The Roundabout Theatre Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -511,8 +549,9 @@ No music credits recorded.
 | Casting | Pat McCorkle |
 | Company Manager | Denys Baker |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Cindy Valk, Susanne Tighe |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Cindy Valk, Susanne Tighe |
 | Production Stage Manager | Denise Yaney |
+| Production Supervisor | Jay Adler |
 | Roundabout Assistant General Manager | Kelly Welch |
 | Roundabout General Manager | Ellen Richard |
 | Roundabout Production Supervisor | Jay Adler |
@@ -581,4 +620,5 @@ Turai and his collaborator bring a young composer, Albert Adam, on a surprise vi
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Play's the Thing](https://en.wikipedia.org/wiki/The_Play%27s_the_Thing) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-plays-the-thing-criterion-center-stage-right-vault-0000003815): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-plays-the-thing-4303): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

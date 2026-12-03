@@ -467,6 +467,14 @@ people:
       role: "Associate Choreographer"
       name: "Mark Myars"
       person_id: "74743"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Nicole Wolcott"
+      person_id: "pbp-nicolewolcott"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Mark Myars"
+      person_id: "74743"
     - department: "design"
       role: "sound designer"
       name: "Brian Ronan"
@@ -564,35 +572,35 @@ people:
       name: "Joseph Dulude II"
       person_id: "59554"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Brett Banakis"
       person_id: "ibdbp-brettbanakis"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Sarah Laux"
       person_id: "98756"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Joel Shier"
       person_id: "56614"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Cody Spencer"
       person_id: "19254"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Jason Ardizzone-West"
       person_id: "pbp-jasonardizzonewest"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Rachel Nemec"
       person_id: "90860"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Ren LaDassor"
       person_id: "pbp-renladassor"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Nick Solyom"
       person_id: "84715"
   producers:
@@ -711,9 +719,15 @@ people:
     - role: "General Manager"
       name: "321 Theatrical Management"
       person_id: "88"
-    - role: "Press Representative"
-      name: "Polk  Co"
-      person_id: "90270"
+    - role: "Technical Supervisor"
+      name: "Jake Bell"
+      person_id: "51083"
+    - role: "Technical Supervisor"
+      name: "Lily Twining"
+      person_id: "67674"
+    - role: "Musical Coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
     - role: "Marketing"
       name: "bdb+marketing"
       person_id: "112664"
@@ -773,6 +787,10 @@ people:
     - instrument: "Violin"
       performer: "Matthew Lehmann"
       person_id: "76725"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Sylvia D'Avanzo"
+      person_id: "102628"
       chair: null
     - instrument: "Reeds"
       performer: "David Noland"
@@ -1376,6 +1394,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Mark Myars, Nicole Wolcott |
 | Associate Choreographer | Mark Myars, Nicole Wolcott |
 | Associate Director | David Alpert |
 | Choreographer | Larry Keigwin |
@@ -1387,19 +1406,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Ren LaDassor |
+| Assistant Costume Design by | Ren LaDassor |
 | Assistant Costume Designer | Ren LaDassor |
-| Assistant Lighting Design | Nick Solyom |
+| Assistant Lighting Design by | Nick Solyom |
 | Assistant Lighting Designer | Nick Solyom |
-| Assistant Scenic Design | Jason Ardizzone-West, Rachel Nemec |
+| Assistant Scenic Design by | Jason Ardizzone-West, Rachel Nemec |
 | Assistant Scenic Designer | Jason Ardizzone-West, Rachel Nemec |
-| Associate Costume Design | Sarah Laux |
+| Associate Costume Design by | Sarah Laux |
 | Associate Costume Designer | Sarah Laux |
-| Associate Lighting Design | Joel Shier |
+| Associate Lighting Design by | Joel Shier |
 | Associate Lighting Designer | Joel Shier |
-| Associate Scenic Design | Brett Banakis |
+| Associate Scenic Design by | Brett Banakis |
 | Associate Scenic Designer | Brett J Banakis |
-| Associate Sound Design | Cody Spencer |
+| Associate Sound Design by | Cody Spencer |
 | Associate Sound Designer | Cody Spencer |
 | Costume Design | Emily Rebholz |
 | Costume Designer | Emily Rebholz |
@@ -1443,10 +1462,12 @@ No guest appearances recorded.
 | Marketing | bdb+marketing |
 | Marketing Services | bdb+marketing |
 | Music Preparation | Emily Grishman, Katharine Edmonds |
-| Press Representative | Frances White, Matt Polk, Polk  Co, Sasha Pensanti, Tom D'Ambrosio |
+| Musical Coordinator | Michael Keller |
+| Press Representative | Frances White, Matt Polk, Sasha Pensanti, Tom D'Ambrosio |
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | Judith Schoenfeld |
 | Stage Manager | Matthew Leiner, Paul J Smith, Timothy Eaker |
+| Technical Supervisor | Jake Bell, Lily Twining |
 | general manager | 321 Theatrical Management |
 | general press representative | The Hartman Group |
 
@@ -1456,6 +1477,7 @@ No guest appearances recorded.
 | --- | --- |
 | Bass | Brian Hamm |
 | Cello | Alisa Horn |
+| Concert Master | Sylvia D'Avanzo |
 | Concertmaster | Sylvia D'Avanzo |
 | Drums | Damien Bassman |
 | Drums/Percussion | Damien Bassman |

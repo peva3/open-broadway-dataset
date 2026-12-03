@@ -191,20 +191,13 @@ people:
     - role: "Wardrobe provided by"
       name: "Kenneth Cole"
       person_id: "ibdbp-kennethcole"
-    - role: "Press Representative"
-      name: "Keith Sherman Associates"
-      person_id: "63023"
     - role: "Advertising"
       name: "The Eliran Murphy Group, Ltd."
       person_id: "ibdbp-theeliranmurphygroupltd"
     - role: "Advertising"
       name: "Jon Bierman"
       person_id: "59010"
-  orchestra:
-    - instrument: "Piano provided by"
-      performer: "Steinway & Sons"
-      person_id: "ibdbp-steinwaysons"
-      chair: null
+  orchestra: []
   replacements: []
   guest_appearances: []
 box_office:
@@ -312,6 +305,7 @@ recordings: []
 flags:
   - "no-wikipedia-match"
 gaps:
+  - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -418,7 +412,7 @@ No guest appearances recorded.
 | General Manager | Snug Harbor Productions, Steven Chaikelson |
 | General Press Representative | Keith Sherman &amp; Associates |
 | Marketing | The Walton Group |
-| Press Representative | Brett Oberman, Dan Fortune, Keith Sherman Associates, Miller Wright, Peter Kindlon |
+| Press Representative | Brett Oberman, Dan Fortune, Miller Wright, Peter Kindlon |
 | Production Stage Manager | Arthur Gaffin |
 | Technical Supervisor | Neil A Mazzella |
 | Wardrobe provided by | Kenneth Cole |
@@ -433,9 +427,7 @@ No guest appearances recorded.
 
 ## Orchestra
 
-| Role | Person |
-| --- | --- |
-| Piano provided by | Steinway & Sons |
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -478,6 +470,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
+- No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

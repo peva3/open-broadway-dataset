@@ -171,11 +171,11 @@ people:
       name: "Neil Patel"
       person_id: "84157"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "David Barber"
       person_id: "21519"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Timothy R Mackabee"
       person_id: "105092"
     - department: "design"
@@ -183,7 +183,7 @@ people:
       name: "Michael Krass"
       person_id: "78863"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Tracy Christensen"
       person_id: "106065"
     - department: "design"
@@ -191,7 +191,7 @@ people:
       name: "Brian MacDevitt"
       person_id: "12901"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Charles Pennebaker"
       person_id: "16828"
     - department: "design"
@@ -199,7 +199,7 @@ people:
       name: "Dan Moses Schreier"
       person_id: "20711"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Tony Smolenski IV"
       person_id: "105969"
     - department: "design"
@@ -512,13 +512,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Costume Design | Tracy Christensen |
+| Associate Costume Design by | Tracy Christensen |
 | Associate Costume Designer | Tracy Christensen |
-| Associate Lighting Design | Charles Pennebaker |
+| Associate Lighting Design by | Charles Pennebaker |
 | Associate Lighting Designer | Charles Pennebaker |
-| Associate Scenic Design | David Barber, Timothy R Mackabee |
+| Associate Scenic Design by | David Barber, Timothy R Mackabee |
 | Associate Set Designer | David Barber, Timothy R Mackabee |
-| Associate Sound Design | Tony Smolenski IV |
+| Associate Sound Design by | Tony Smolenski IV |
 | Associate Sound Designer | Tony Smolenski IV |
 | Costume Design | Michael Krass |
 | Costume Designer | Michael Krass |

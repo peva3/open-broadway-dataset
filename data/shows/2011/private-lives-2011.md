@@ -118,6 +118,10 @@ people:
       role: "Playwright"
       name: "Noel Coward"
       person_id: "85087"
+    - department: "writing"
+      role: "Writer"
+      name: "Noel Coward"
+      person_id: "85087"
     - department: "direction"
       role: "fight director"
       name: "Alison De Burgh"
@@ -215,7 +219,7 @@ people:
       name: "Chris Cronin"
       person_id: "17689"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Vivien Leone"
       person_id: "108228"
     - department: "design"
@@ -254,15 +258,6 @@ people:
     - role: "Producer"
       name: "David Mirvish"
       person_id: "22070"
-    - role: "Producer"
-      name: "Duncan C. Weldon & Paul Elliott"
-      person_id: "ibdbp-duncancweldonpaulelliott"
-    - role: "Producer"
-      name: "Terri & Timothy Childs"
-      person_id: "ibdbp-territimothychilds"
-    - role: "Producer"
-      name: "Bill Ballard"
-      person_id: "pbp-billballard"
   crew:
     - role: "Production Manager"
       name: "Patrick Molony"
@@ -312,7 +307,7 @@ people:
     - role: "Advertising"
       name: "AKA"
       person_id: "pbp-aka"
-    - role: "Digital & Interactive Marketing by"
+    - role: "Interactive Marketing by"
       name: "AKA"
       person_id: "pbp-aka"
   orchestra: []
@@ -517,7 +512,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Lighting Design | Vivien Leone |
+| Associate Lighting Design by | Vivien Leone |
 | Associate Lighting Designer | Vivien Leone |
 | Costume Design | Rob Howell |
 | Costume Designer | Rob Howell |
@@ -538,7 +533,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Bill Ballard, David Mirvish, Duncan C Weldon, Duncan C. Weldon & Paul Elliott, Paul Elliott, Sonia Friedman Productions, Terri & Timothy Childs, Terri B. Childs, Theatre Royal Bath, Timothy Childs, William O.S. Ballard |
+| Producer | David Mirvish, Duncan C Weldon, Paul Elliott, Sonia Friedman Productions, Terri B. Childs, Theatre Royal Bath, Timothy Childs, William O.S. Ballard |
 | producer | Duncan C Weldon |
 
 ## Stage Crew
@@ -549,9 +544,9 @@ No guest appearances recorded.
 | Advertising & Marketing | AKA |
 | Company Manager | Cathy Kwon |
 | Dialect Coach | Jill McCulloch |
-| Digital & Interactive Marketing by | AKA |
 | General Manager | Alan Wasser, Allan Williams, Mark D Shacket |
 | General Press Representative | Aperture Public Relations |
+| Interactive Marketing by | AKA |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Jackie Green, Kelly Guiod |
 | Production Manager | Patrick Molony |
 | Production Stage Manager | Howard Jepson |

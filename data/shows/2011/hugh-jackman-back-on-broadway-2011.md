@@ -302,19 +302,19 @@ people:
       name: "Alexander V Nichols"
       person_id: "2717"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Kacie Hultgren"
       person_id: "61681"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Martha Bromelmeier"
       person_id: "75048"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "John Demous"
       person_id: "57259"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Anthony Pearson"
       person_id: "6235"
   producers:
@@ -358,9 +358,15 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Moving Light Programmer"
+      name: "David Arch"
+      person_id: "21499"
     - role: "General Manager"
       name: "Bespoke Theatricals"
       person_id: "10137"
+    - role: "Music Preparation"
+      name: "Tim Brown"
+      person_id: "104924"
     - role: "General Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -677,11 +683,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to the Lighting Designer | Brandon Baker |
-| Associate Costume Design | Martha Bromelmeier |
+| Associate Costume Design by | Martha Bromelmeier |
 | Associate Costume Designer | Martha Bromelmeier |
-| Associate Lighting Design | Anthony Pearson, John Demous |
+| Associate Lighting Design by | Anthony Pearson, John Demous |
 | Associate Lighting Designer | Anthony Pearson, John Demous |
-| Associate Scenic Design | Kacie Hultgren |
+| Associate Scenic Design by | Kacie Hultgren |
 | Associate Scenic Designer | Kacie Hultgren |
 | Associate Sound Designer | David Patridge |
 | Costume Design | William Ivey Long |
@@ -717,6 +723,8 @@ No guest appearances recorded.
 | Company Manager | Heidi Neven |
 | General Manager | Bespoke Theatricals |
 | General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
+| Moving Light Programmer | David Arch |
+| Music Preparation | Tim Brown |
 | Online Marketing | SpotCo+Interactive |
 | Press Representative | Adrian Bryan Brown, Jackie Green, Kelly Guiod |
 | Production Stage Manager | Kim Vernace |

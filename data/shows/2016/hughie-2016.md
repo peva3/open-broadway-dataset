@@ -158,15 +158,15 @@ people:
       name: "Daniel Mueller"
       person_id: "pbp-danielmueller"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Amanda Seymour"
       person_id: "pbp-amandaseymour"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Gina Scherr"
       person_id: "40603"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Christopher Cronin"
       person_id: "18047"
   producers:
@@ -221,27 +221,6 @@ people:
     - role: "Producer"
       name: "Falkenstein Simons LTD"
       person_id: "pbp-falkensteinsimonsltd"
-    - role: "Producer"
-      name: "Joan Raffe & Jhett Tolentino"
-      person_id: "ibdbp-joanraffejhetttolentino"
-    - role: "Producer"
-      name: "Arielle Tepper Madover"
-      person_id: "6542"
-    - role: "Producer"
-      name: "CJ E&M"
-      person_id: "ibdbp-cjem"
-    - role: "Producer"
-      name: "Seaview Productions"
-      person_id: "ibdbp-seaviewproductions"
-    - role: "Producer"
-      name: "Taylor Weinstein Theatricals"
-      person_id: "ibdbp-taylorweinsteintheatricals"
-    - role: "Producer"
-      name: "Michael Watt"
-      person_id: "79281"
-    - role: "Producer"
-      name: "The Shubert Organization"
-      person_id: "103908"
     - role: "Executive Producer"
       name: "101 Productions, Ltd."
       person_id: "pbp-101productionsltd"
@@ -282,15 +261,21 @@ people:
     - role: "Production Photographer"
       name: "Marc Brenner"
       person_id: "pbp-marcbrenner"
+    - role: "Lighting Programmer"
+      name: "Zach Peletz"
+      person_id: "ibdbp-zachpeletz"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
-    - role: "Press Representative"
-      name: "Polk  Co"
-      person_id: "90270"
     - role: "Advertising/Marketing/Digital"
       name: "AKA"
       person_id: "pbp-aka"
+    - role: "Vocal Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
+    - role: "Movement Coach"
+      name: "Taaj Jaharah"
+      person_id: "pbp-taajjaharah"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -514,14 +499,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Costume Design | Amanda Seymour |
+| Associate Costume Design by | Amanda Seymour |
 | Associate Costume Designer | Amanda Seymour |
-| Associate Lighting Design | Gina Scherr |
+| Associate Lighting Design by | Gina Scherr |
 | Associate Lighting Designer | Gina Scherr |
 | Associate Scenic Designer | Daniel Mueller, Lee Newby |
 | Associate Scenic Designer (U.K.) | Lee Newby |
 | Associate Scenic Designer (U.S.) | Daniel Mueller |
-| Associate Sound Design | Christopher Cronin |
+| Associate Sound Design by | Christopher Cronin |
 | Associate Sound Designer | Christopher Cronin |
 | Costume Designer | Christopher Oram |
 | Lighting Design | Neil Austin |
@@ -537,7 +522,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | 101 Productions, Ltd. |
-| Producer | Adam Zotovich, Arielle Tepper, Arielle Tepper Madover, Bob Boyett, CJ E&M, CJ ENM, Darren Bagert, Debbie Bisno, Falkenstein Simons LTD, Hagemann Rosenthal Associates, Jeffrey Finn, Joan Raffe & Jhett Tolentino, Joan Raffe &amp; Jhett Tolentino, Julie Boardman, Martin McCallum, Michael Grandage Company, Michael Watt, Seaview, Seaview Productions, Stacey Mindich, Taylor Weinstein Theatricals, The Shubert Organization |
+| Producer | Adam Zotovich, Arielle Tepper, Bob Boyett, CJ ENM, Darren Bagert, Debbie Bisno, Falkenstein Simons LTD, Hagemann Rosenthal Associates, Jeffrey Finn, Joan Raffe &amp; Jhett Tolentino, Julie Boardman, Martin McCallum, Michael Grandage Company, Seaview, Stacey Mindich |
 | executive producer | Ltd. 101 Productions |
 | producer | Adam Zotovich |
 
@@ -550,12 +535,15 @@ No guest appearances recorded.
 | Casting | Calleri Casting |
 | Company Manager | Lizbeth Cone |
 | General Press Representative | Polk &amp; Co. |
-| Press Representative | Colgan McNeil, Matt Polk, Polk  Co, Wayne Wolfe |
+| Lighting Programmer | Zach Peletz |
+| Movement Coach | Taaj Jaharah |
+| Press Representative | Colgan McNeil, Matt Polk, Wayne Wolfe |
 | Production Manager | Aurora Productions |
 | Production Photographer | Marc Brenner |
 | Production Properties Supervisor | Buist Bickley |
 | Production Stage Manager | Peter Wolf |
 | Stage Manager | Lisa Buxbaum |
+| Vocal Coach | Kate Wilson |
 | Voice Coach for Mr. Whitaker | Kate Wilson |
 
 ## Orchestra

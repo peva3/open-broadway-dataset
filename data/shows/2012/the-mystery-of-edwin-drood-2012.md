@@ -417,17 +417,13 @@ people:
       name: "Rupert Holmes"
       person_id: "96883"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Rupert Holmes"
       person_id: "96883"
     - department: "music"
       role: "Musical Director"
       name: "Paul Gemignani"
       person_id: "87628"
-    - department: "music"
-      role: "Assistant Conductor"
-      name: "Tony Geralis"
-      person_id: "ibdbp-tonygeralis"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Charles Dickens"
@@ -516,6 +512,10 @@ people:
       role: "Roundabout Founding Director"
       name: "Gene Feist"
       person_id: "37932"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Angie Canuel"
+      person_id: "5035"
     - department: "design"
       role: "assistant scenic designer"
       name: "Aimee B Dombo"
@@ -629,7 +629,7 @@ people:
       name: "Tony Meola"
       person_id: "105935"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
     - department: "design"
@@ -637,35 +637,35 @@ people:
       name: "Angelina Avallone"
       person_id: "5008"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Jeremy W Foil"
       person_id: "54761"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Tom Beall"
       person_id: "105292"
     - department: "design"
-      role: "Associate Hair and Wig Design"
+      role: "Associate Hair and Wig Design by"
       name: "Giovanna Calabretta"
       person_id: "40659"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Aimee Dombo"
       person_id: "ibdbp-aimeedombo"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Ken Elliott"
       person_id: "63155"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Adair Mallory"
       person_id: "pbp-adairmallory"
     - department: "design"
-      role: "Assistant Hair and Wig Design"
+      role: "Assistant Hair and Wig Design by"
       name: "Carrie Rohm"
       person_id: "pbp-carrierohm"
     - department: "design"
-      role: "Assistant Make-Up Design"
+      role: "Assistant Make-Up Design by"
       name: "Robert Amodeo"
       person_id: "93692"
   producers:
@@ -754,6 +754,21 @@ people:
     - role: "Press Representative"
       name: "Steven Pipps"
       person_id: "pbp-stevenpipps"
+    - role: "Moving Light Programmer"
+      name: "Alex Fogel"
+      person_id: "2486"
+    - role: "Associate General Manager"
+      name: "Maggie Cantrick"
+      person_id: "ibdbp-maggiecantrick"
+    - role: "Technical Supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
+    - role: "Music Preparation"
+      name: "Emily Grishman Music Preparation / Emily Grishman, Katharine Edmonds"
+      person_id: "ibdbp-emilygrishmanmusicpreparationemilygrishmankatharineedmonds"
+    - role: "Music Preparation"
+      name: "Katharine Edmonds"
+      person_id: "62160"
     - role: "Casting"
       name: "Jim Carnahan C.S.A."
       person_id: "55455"
@@ -1347,15 +1362,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Conductor | Antony Geralis, Tony Geralis |
+| Assistant Conductor | Antony Geralis |
 | Associate Conductor | Mark Mitchell |
 | Composer | Rupert Holmes |
 | Conductor | Paul Gemignani |
 | Lyricist | Rupert Holmes |
-| Music orchestrated by | Rupert Holmes |
 | Musical Director | Paul Gemignani |
 | Orchestration Associate | Ben Krauss |
 | Orchestrations | Rupert Holmes |
+| Orchestrator | Rupert Holmes |
 | lyricist | Rupert Holmes |
 | musical director | Paul Gemignani |
 | orchestrator | Rupert Holmes |
@@ -1364,6 +1379,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Angie Canuel |
 | Associate Choreographer | Angie Canuel |
 | Associate Director | Dave Solomon |
 | Choreographer | Warren Carlyle |
@@ -1389,29 +1405,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Hair and Wig Design | Carrie Rohm |
-| Assistant Lighting Design | Ken Elliott |
+| Assistant Hair and Wig Design by | Carrie Rohm |
+| Assistant Lighting Design by | Ken Elliott |
 | Assistant Lighting Designer | Ken Elliott |
-| Assistant Make-Up Design | Robert Amodeo |
+| Assistant Make-Up Design by | Robert Amodeo |
 | Assistant Make-up Designer | Robert Amodeo |
-| Assistant Scenic Design | Aimee Dombo |
+| Assistant Scenic Design by | Aimee Dombo |
 | Assistant Scenic Designer | Aimee B Dombo |
-| Assistant Sound Design | Adair Mallory |
+| Assistant Sound Design by | Adair Mallory |
 | Assistant Sound Designer | Adair Mallory, David Gotwald, Reece Nunez |
 | Assistant Wig/Hair Designer | Carrie Rohm |
 | Assistant to the Costume Designer | Jennifer Raskopf |
 | Assistant to the Lighting Designer | Luamar Cervejeira |
 | Assistant to the Scenic Designer | Aaron Sheckler, Deborah Wheatley |
-| Associate Costume Design | Tom Beall |
+| Associate Costume Design by | Tom Beall |
 | Associate Costume Designer | Thomas M Beall |
-| Associate Hair and Wig Design | Giovanna Calabretta |
-| Associate Scenic Design | Jeremy W Foil |
+| Associate Hair and Wig Design by | Giovanna Calabretta |
+| Associate Scenic Design by | Jeremy W Foil |
 | Associate Scenic Designer | Jeremy W Foil |
 | Associate Wig/Hair Designer | Giovanna Calabretta |
 | Costume Design | William Ivey Long |
 | Costume Designer | William Ivey Long |
 | Hair and Wig Design | Paul Huntley |
-| Hair and Wig Design by | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Brian Nason |
 | Lighting Designer | Brian Nason |
 | Make-up Design | Angelina Avallone |
@@ -1441,6 +1457,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Stage Manager | Zac Chandler |
+| Associate General Manager | Maggie Cantrick |
 | Casting | Carrie Gardner, Carrie Gardner C.S.A., Jim Carnahan, Jim Carnahan C.S.A., Stephen Kopel, Stephen Kopel C.S.A. |
 | Company Manager | James Lawson |
 | Dance Captain | Justin Greer |
@@ -1448,12 +1465,15 @@ No guest appearances recorded.
 | Fight Captain | Kyle Coffman |
 | General Press Representative | Aperture Public Relations, Polk &amp; Co. |
 | Interactive Marketing | Situation Interactive |
+| Moving Light Programmer | Alex Fogel |
+| Music Preparation | Emily Grishman Music Preparation / Emily Grishman, Katharine Edmonds, Katharine Edmonds |
 | Press Representative | Adrian Bryan Brown, Amy Kass, Boneau  Bryan Brown, Jessica Johnson, Layne McNish, Matt Polk, Steven Pipps |
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | Lori M Doyle |
 | Roundabout Technical Supervisor | Steve Beers |
 | Stage Manager | Scott Taylor Rollison |
 | Synthesizer Programmer | Randy Cohen |
+| Technical Supervisor | Steve Beers |
 
 ## Orchestra
 

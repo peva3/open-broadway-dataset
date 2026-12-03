@@ -790,6 +790,10 @@ people:
       name: "Stephen Brooker"
       person_id: "101213"
     - department: "music"
+      role: "Composer"
+      name: "Claude Michel Schönberg"
+      person_id: "18817"
+    - department: "music"
       role: "Lyricist"
       name: "Herbert Kretzmer"
       person_id: "46650"
@@ -845,6 +849,14 @@ people:
       role: "Book Writer"
       name: "Alain Boublil"
       person_id: "1729"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Claude Michel Schönberg"
+      person_id: "18817"
+    - department: "writing"
+      role: "Additional material by"
+      name: "James Fenton"
+      person_id: "51507"
     - department: "direction"
       role: "associate casting director"
       name: "Dunja Vitolic"
@@ -1172,9 +1184,21 @@ people:
     - role: "Dance Captain"
       name: "Marissa McGowan"
       person_id: "74282"
+    - role: "Moving Lights Programmer"
+      name: "Alan Boyd"
+      person_id: "ibdbp-alanboyd"
+    - role: "Moving Lights Programmer"
+      name: "Robert Halliday"
+      person_id: "94201"
     - role: "Associate Company Manager"
       name: "Christopher D'Angelo"
       person_id: "18053"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Music Copyists"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
     - role: "Casting"
       name: "Tara Rubin Casting"
       person_id: "103089"
@@ -2055,6 +2079,7 @@ No guest appearances recorded.
 | Assistant Conductor | Annbritt duChateau, Mat Eisenstein |
 | Associate Conductor | Paul Raiman |
 | Co-Orchestrator | Stephen Metcalfe |
+| Composer | Claude Michel Schönberg |
 | Conductor | Kevin Stites |
 | Lyricist | Herbert Kretzmer |
 | Music Director | Kevin Stites |
@@ -2145,8 +2170,11 @@ No guest appearances recorded.
 | Dance Captain | Marissa McGowan, Matt Clemens |
 | General Manager | Alan Wasser Associates, Allan Williams, Robert Nolan |
 | General Press Representative | The Publicity Office |
+| Moving Lights Programmer | Alan Boyd, Robert Halliday |
 | Music Copyist (UK) | Dakota Music Service |
 | Music Copyist (US) | Emily Grishman Music Preparation |
+| Music Copyists | Emily Grishman Music Preparation |
+| Musical Coordinator | John Miller |
 | Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski |
 | Production Photographer | Joan Marcus, Michael Le Poer Trench |
 | Production Stage Manager | Michael J Passaro |

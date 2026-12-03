@@ -523,9 +523,29 @@ people:
       name: "Peter Fitzgerald"
       person_id: "89144"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Dan Kuchar"
+      person_id: "20678"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Philip S Rosenberg"
+      person_id: "89837"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Daniela Galli"
+      person_id: "ibdbp-danielagalli"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Thomas Beall"
+      person_id: "ibdbp-thomasbeall"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -582,6 +602,12 @@ people:
     - role: "Roundabout General Manager"
       name: "Sydney Davolos"
       person_id: "102532"
+    - role: "Company Manager"
+      name: "Sydney Davolos"
+      person_id: "102532"
+    - role: "Assistant Company Manager"
+      name: "Jean Haring"
+      person_id: "53582"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -900,10 +926,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design by | Thomas Beall |
+| Assistant Scenic Design by | Daniela Galli |
+| Assistant Sound Design by | Peter Fitzgerald |
+| Associate Lighting Design by | Philip S Rosenberg |
+| Associate Scenic Design by | Dan Kuchar |
 | Costume Design | William Ivey Long |
 | Costume Designer | William Ivey Long |
 | Hair and Wig Design | Paul Huntley |
-| Hair and Wig Design by | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Paul Gallo |
 | Lighting Designer | Paul Gallo |
 | Scenic Design | Tony Walton |
@@ -928,7 +959,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Eliran Murphy Group, The Eliran Murphy Group, Ltd. |
-| Company Manager | Jean Haring |
+| Assistant Company Manager | Jean Haring |
+| Company Manager | Jean Haring, Sydney Davolos |
 | Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Production Stage Manager | Andrea J Testani |
 | Roundabout General Manager | Sydney Beers, Sydney Davolos |

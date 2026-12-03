@@ -282,29 +282,29 @@ people:
       name: "Michael Laudati"
       person_id: "78881"
     - department: "design"
-      role: "Associate Scenic Design"
-      name: "Michael Anania"
-      person_id: "78417"
-    - department: "design"
       role: "Make-up Designer"
       name: "Michael Laudati"
       person_id: "78881"
     - department: "design"
-      role: "Assistant Costume Design"
-      name: "Sarah J Holden"
-      person_id: "98740"
+      role: "Associate Scenic Design by"
+      name: "Michael Anania"
+      person_id: "78417"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "D M Wood"
       person_id: "20355"
     - department: "design"
-      role: "Assistant Lighting Design"
-      name: "Mike Berelson"
-      person_id: "79568"
-    - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Duncan Edwards"
       person_id: "25927"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Sarah J Holden"
+      person_id: "98740"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Mike Berelson"
+      person_id: "79568"
   producers:
     - role: "producer"
       name: "Bud Yorkin"
@@ -418,9 +418,6 @@ people:
     - role: "Production Manager"
       name: "Arthur Siccardi"
       person_id: "7303"
-    - role: "Press Representative"
-      name: "Bill Evans +Associates"
-      person_id: "11121"
     - role: "Advertising"
       name: "The Eliran Murphy Group, Ltd."
       person_id: "ibdbp-theeliranmurphygroupltd"
@@ -609,15 +606,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Sarah J Holden |
+| Assistant Costume Design by | Sarah J Holden |
 | Assistant Costume Designer | Sarah J Holden |
-| Assistant Lighting Design | Mike Berelson |
+| Assistant Lighting Design by | Mike Berelson |
 | Assistant Lighting Designer | Mike Berelson |
-| Associate Lighting Design | D M Wood |
+| Associate Lighting Design by | D M Wood |
 | Associate Lighting Designer | D M Wood |
-| Associate Scenic Design | Michael Anania |
+| Associate Scenic Design by | Michael Anania |
 | Associate Scenic Designer | Michael Anania |
-| Associate Sound Design | Duncan Edwards |
+| Associate Sound Design by | Duncan Edwards |
 | Associate Sound Designer | Duncan Edwards |
 | Costume Design | Teresa Snider Stein |
 | Costume Designer | Teresa Snider Stein |
@@ -662,7 +659,7 @@ No music credits recorded.
 | General Manager | Leonard Soloway, Leonard Soloway Prods |
 | General Press Representative | Bill Evans &amp; Associates |
 | Marketing | HHC Marketing, The Walton Group |
-| Press Representative | Bill Evans +Associates, Jim Randolph |
+| Press Representative | Jim Randolph |
 | Production Manager | Arthur P Siccardi, Arthur Siccardi |
 | Production Stage Manager | Warren Crane |
 | Stage Manager | Marlene Mancini |

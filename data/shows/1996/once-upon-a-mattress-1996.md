@@ -448,7 +448,7 @@ people:
       name: "Eric Stern"
       person_id: "31258"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Bruce Coughlin"
       person_id: "13145"
     - department: "music"
@@ -612,9 +612,37 @@ people:
       name: "Tom Morse"
       person_id: "105525"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Shelley Barclay"
+      person_id: "99706"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Eric Renschler"
+      person_id: "31232"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "MaryAnn D Smith"
+      person_id: "76366"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Rita Kogler"
+      person_id: "93495"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Alexandra Pontone"
+      person_id: "2762"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "JR Conklin"
+      person_id: "49976"
   producers:
     - role: "executive producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -758,6 +786,9 @@ people:
     - role: "Production Stage Manager"
       name: "Steve Beckler"
       person_id: "101480"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -1267,9 +1298,9 @@ No guest appearances recorded.
 | Incidental Music Arrangements | Eric Stern |
 | Incidental music arranged by | Eric Stern |
 | Lyricist | Marshall Barer |
-| Music orchestrated by | Bruce Coughlin |
 | Musical Director | Eric Stern |
 | Orchestrations | Bruce Coughlin |
+| Orchestrator | Bruce Coughlin |
 | Vocal Arrangements | Eric Stern |
 | Vocal arrangements by | Eric Stern |
 | assistant conductor | Adam Ben David |
@@ -1294,16 +1325,22 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | MaryAnn D Smith |
+| Assistant Costume Design by | MaryAnn D Smith |
 | Assistant Lighting Design | Alexandra Pontone |
+| Assistant Lighting Design by | Alexandra Pontone |
 | Assistant Scenic Design | Eric Renschler, Shelley Barclay |
+| Assistant Scenic Design by | Eric Renschler, Shelley Barclay |
 | Assistant to Lighting Designer | D M Wood |
 | Associate Costume Design | Angelina Avallone |
+| Associate Costume Design by | Angelina Avallone |
 | Associate Lighting Design | Rita Kogler |
+| Associate Lighting Design by | Rita Kogler |
 | Associate Sound Design | JR Conklin |
+| Associate Sound Design by | JR Conklin |
 | Costume Design | Jane Greenwood |
 | Costume Designer | Jane Greenwood |
 | Hair and Wig Design | Paul Huntley |
-| Hair and Wig Design by | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Pat Collins |
 | Lighting Designer | Pat Collins |
 | Scenic Design | John Lee Beatty |
@@ -1347,6 +1384,7 @@ No guest appearances recorded.
 | General Manager | David, Strong, Warner, Inc. |
 | Marketing Consultant | Margery Singer |
 | Music Preparation | Peter Miller |
+| Musical Coordinator | John Miller |
 | Press Associate | Amy Jacobs, Susanne Tighe |
 | Press Representative | Adrian Bryan Brown, Amy Jacobs, Aperture Public Relations, Boneau  Bryan Brown, Susanne Tighe |
 | Production Manager | Peter Fulbright |

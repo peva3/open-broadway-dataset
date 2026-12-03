@@ -466,6 +466,10 @@ people:
       role: "Musical Director"
       name: "James Sampliner"
       person_id: "52125"
+    - department: "music"
+      role: "Dance Music Arranger"
+      name: "David Chase"
+      person_id: "21615"
     - department: "writing"
       role: "source material (based on screenplay)"
       name: "Tim Herlihy"
@@ -518,6 +522,10 @@ people:
       role: "5th Avenue Theatre Managing Director"
       name: "Marilynn Sheldon"
       person_id: "pbp-marilynnsheldon"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "JoAnn M Hunter"
+      person_id: "55798"
     - department: "design"
       role: "associate costume designer"
       name: "Brian Russman"
@@ -647,43 +655,43 @@ people:
       name: "Joe Dulude II"
       person_id: "56306"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Orit Carroll"
       person_id: "ibdbp-oritcarroll"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Lauren Alvarez"
       person_id: "65057"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Edmund A. Lefevre Jr."
       person_id: "27272"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Brian Russman"
       person_id: "12943"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Charles Pennebaker"
       person_id: "16828"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Rachel Eichorn"
       person_id: "90838"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Anne McMills"
       person_id: "5871"
     - department: "design"
-      role: "Associate Hair and Wig Design"
+      role: "Associate Hair and Wig Design by"
       name: "Josh Marquette"
       person_id: "60315"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Janine Marie McCabe"
       person_id: "ibdbp-janinemariemccabe"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "T J McEvoy"
       person_id: "102803"
   producers:
@@ -730,7 +738,7 @@ people:
       name: "James D. Stern Productions"
       person_id: "ibdbp-jamesdsternproductions"
     - role: "Producer"
-      name: "Osher/Staton/Bell/Mayerson Group"
+      name: "Osher / Staton / Bell / Mayerson Group"
       person_id: "ibdbp-osherstatonbellmayersongroup"
   crew:
     - role: "dance captain"
@@ -829,9 +837,15 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Automated Lighting Programmer"
+      name: "Tim Rodgers"
+      person_id: "104993"
     - role: "Company Manager"
       name: "Edward Nelson"
       person_id: "28171"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "Casting"
       name: "Bernard Telsey Casting, Inc."
       person_id: "ibdbp-bernardtelseycastinginc"
@@ -1579,6 +1593,7 @@ No guest appearances recorded.
 | Associate Conductor | John Samorian |
 | Composer | Matthew Sklar |
 | Conductor | James Sampliner, Jim Vukovich |
+| Dance Music Arranger | David Chase |
 | Incidental & Dance Music Arranger | David Chase |
 | Lyricist | Chad Beguelin |
 | Music Director | James Sampliner, Jim Vukovich |
@@ -1597,6 +1612,7 @@ No guest appearances recorded.
 | 5th Avenue Theatre Managing Director | Marilynn Sheldon |
 | 5th Avenue Theatre Producing Artistic Director | David Armstrong |
 | Assistant Director | Jen Bender |
+| Associate Choreographed by | JoAnn M Hunter |
 | Associate Choreographer | JoAnn M Hunter |
 | Choreographer | Rob Ashford |
 | Director | John Rando |
@@ -1609,21 +1625,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Janine Marie McCabe |
+| Assistant Costume Design by | Janine Marie McCabe |
 | Assistant Costume Designer | Janine McCabe |
-| Assistant Lighting Design | Anne McMills, Rachel Eichorn |
+| Assistant Lighting Design by | Anne McMills, Rachel Eichorn |
 | Assistant Lighting Designer | Anne McMills, Rachel Eichorn |
-| Assistant Scenic Design | Edmund A. Lefevre Jr., Lauren Alvarez |
+| Assistant Scenic Design by | Edmund A. Lefevre Jr., Lauren Alvarez |
 | Assistant Scenic Designer | Lauren Alvarez, Ted LeFevre |
-| Assistant Sound Design | T J McEvoy |
+| Assistant Sound Design by | T J McEvoy |
 | Assistant Sound Designer | T J McEvoy |
-| Associate Costume Design | Brian Russman |
+| Associate Costume Design by | Brian Russman |
 | Associate Costume Designer | Brian Russman |
-| Associate Hair and Wig Design | Josh Marquette |
+| Associate Hair and Wig Design by | Josh Marquette |
 | Associate Hair/Wig Designer | Josh Marquette |
-| Associate Lighting Design | Charles Pennebaker |
+| Associate Lighting Design by | Charles Pennebaker |
 | Associate Lighting Designer | Charles Pennebaker |
-| Associate Scenic Design | Orit Carroll |
+| Associate Scenic Design by | Orit Carroll |
 | Associate Scenic Designer | Orit Jacoby Carroll |
 | Costume Design | Gregory Gale |
 | Costume Designer | Gregory Gale |
@@ -1653,7 +1669,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Mark Kaufman |
-| Producer | Douglas L. Meyer, JAM Theatricals, James D Stern, James D. Stern Productions, Margo Lion, New Line Cinema, Osher/Staton/Bell/Mayerson Group, Rick Steiner, Roy Furman, The Araca Group, The Osher, Staton, Bell Mayerson Group |
+| Producer | Douglas L. Meyer, JAM Theatricals, James D Stern, James D. Stern Productions, Margo Lion, New Line Cinema, Osher / Staton / Bell / Mayerson Group, Rick Steiner, Roy Furman, The Araca Group, The Osher, Staton, Bell Mayerson Group |
 | executive producer | Mark Kaufman |
 | producer | JAM Theatricals |
 | producer (in association with) | Gary Winnick |
@@ -1666,6 +1682,7 @@ No guest appearances recorded.
 | Assistant Dance Captain | Michael McGurk |
 | Assistant Stage Manager | Janet Takami |
 | Associate Company Manager | Beverly Edwards |
+| Automated Lighting Programmer | Tim Rodgers |
 | Casting | Bernard Telsey, Bernard Telsey Casting, Inc. |
 | Company Manager | Edward J Nelson, Edward Nelson |
 | Dance Captain | Angelique Ilo |
@@ -1674,6 +1691,7 @@ No guest appearances recorded.
 | General Manager | The Charlotte Wilcox Company |
 | General Press Representative | Richard Kornberg &amp; Associates |
 | Marketing | The Araca Group |
+| Musical Coordinator | John Miller |
 | Press Representative | Carrie Friedman, Don Summa, Richard Kornberg |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | Rolt Smith |

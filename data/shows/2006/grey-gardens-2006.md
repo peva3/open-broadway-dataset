@@ -260,7 +260,7 @@ people:
       name: "Scott Frankel"
       person_id: "98975"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Bruce Coughlin"
       person_id: "13145"
     - department: "writing"
@@ -301,6 +301,10 @@ people:
       person_id: "56696"
     - department: "direction"
       role: "Associate Choreographer"
+      name: "Jodi Moccia"
+      person_id: "56192"
+    - department: "direction"
+      role: "Associate Choreographed by"
       name: "Jodi Moccia"
       person_id: "56192"
     - department: "design"
@@ -432,13 +436,45 @@ people:
       name: "Wendall K Harrington"
       person_id: "109666"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Scenic Design by"
+      name: "Warren Karp"
+      person_id: "109519"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Joel Silver"
+      person_id: "56617"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "John Viesta"
+      person_id: "58736"
+    - department: "design"
+      role: "Associate Projection Design by"
+      name: "Zachary Borovay"
+      person_id: "pbp-zacharyborovay"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "David Stollings"
+      person_id: "22320"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Scott Traugott"
+      person_id: "99074"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Donald Sanders"
+      person_id: "24366"
+    - department: "design"
+      role: "Associate Costume Design by"
       name: "Patrick Chevillot"
       person_id: "87157"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Robert J Martin"
+      person_id: "94291"
   producers:
     - role: "executive producer"
       name: "Beth Williams"
@@ -471,7 +507,7 @@ people:
       name: "Beth Williams"
       person_id: "10352"
     - role: "Producer"
-      name: "Randall L. Wreghitt/Mort Swinsky"
+      name: "Randall L. Wreghitt / Mort Swinsky"
       person_id: "ibdbp-randalllwreghittmortswinsky"
   crew:
     - role: "marketing"
@@ -588,9 +624,15 @@ people:
     - role: "Stage Manager"
       name: "Stephen R Gruse"
       person_id: "101378"
+    - role: "Automated Lights Programmer"
+      name: "Josh Weitzman"
+      person_id: "60331"
     - role: "Company Manager"
       name: "Mark D Shacket"
       person_id: "74606"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "Press Representative"
       name: "The Publicity Office"
       person_id: "103886"
@@ -1207,9 +1249,9 @@ No guest appearances recorded.
 | Composer | Scott Frankel |
 | Conductor | Lawrence Yurman |
 | Lyricist | Michael Korie |
-| Music orchestrated by | Bruce Coughlin |
 | Musical Director | Lawrence Yurman |
 | Orchestrations | Bruce Coughlin |
+| Orchestrator | Bruce Coughlin |
 | composer | Scott Frankel |
 | musical director | Lawrence Yurman |
 | orchestrator | Bruce Coughlin |
@@ -1218,6 +1260,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Jodi Moccia |
 | Associate Choreographer | Jodi Moccia |
 | Associate Director | Johanna McKeon |
 | Director | Michael Greif |
@@ -1232,15 +1275,21 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Robert J Martin |
+| Assistant Costume Design by | Robert J Martin |
 | Assistant Lighting Design | Joel Silver, John Viesta |
+| Assistant Lighting Design by | Joel Silver, John Viesta |
 | Assistant Sound Design | David Stollings |
-| Associate Costume Design | Donald Sanders, Patrick Chevillot, Scott Traugott |
+| Assistant Sound Design by | David Stollings |
+| Associate Costume Design | Donald Sanders, Scott Traugott |
+| Associate Costume Design by | Donald Sanders, Patrick Chevillot, Scott Traugott |
 | Associate Projection Design | Zachary Borovay |
+| Associate Projection Design by | Zachary Borovay |
 | Associate Scenic Design | Warren Karp |
+| Associate Scenic Design by | Warren Karp |
 | Costume Design | William Ivey Long |
 | Costume Designer | William Ivey Long |
 | Hair Design | Paul Huntley |
-| Hair and Wig Design by | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Peter Kaczorowski |
 | Lighting Designer | Peter Kaczorowski |
 | Projection Design | Wendall K Harrington |
@@ -1268,7 +1317,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Beth Williams |
-| Producer | East of Doheny, Edwin W Schloss, Michael Alden, Morton Swinsky, Randall L Wreghitt, Randall L. Wreghitt/Mort Swinsky, Staunch Entertainment |
+| Producer | East of Doheny, Edwin W Schloss, Michael Alden, Morton Swinsky, Randall L Wreghitt, Randall L. Wreghitt / Mort Swinsky, Staunch Entertainment |
 | executive producer | Beth Williams |
 | producer | Randall L Wreghitt |
 | producer (in association with) | Playwrights Horizons |
@@ -1280,6 +1329,7 @@ No guest appearances recorded.
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Carrie Sherriff |
 | Assistant Stage Manager | Colleen Danaher, Stephen R Gruse |
+| Automated Lights Programmer | Josh Weitzman |
 | Casting | Telsey + Company |
 | Company Manager | Mark D Shacket, Mark Shacket |
 | Dance Captain | Megan Lewis |
@@ -1287,6 +1337,7 @@ No guest appearances recorded.
 | General Manager | Alan Wasser, Alan Wasser Associates, Allan Williams |
 | General Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski, The Publicity Office |
 | Marketing | TMG - The Marketing Group |
+| Musical Coordinator | John Miller |
 | Press Representative | The Publicity Office |
 | Production Manager | Juniper Street Productions |
 | Production Photographer | Joan Marcus |

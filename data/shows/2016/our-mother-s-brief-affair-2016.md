@@ -213,19 +213,19 @@ people:
       name: "Fitz Patton"
       person_id: "33792"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Jisun Kim"
       person_id: "55734"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Michael Growler"
       person_id: "78735"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Robert Sambrato"
       person_id: "pbp-robertsambrato"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Patrick LaChance"
       person_id: "87216"
   producers:
@@ -299,6 +299,9 @@ people:
     - role: "Stage Manager"
       name: "Garrett Rollins"
       person_id: "pbp-garrettrollins"
+    - role: "Lighting Programmer"
+      name: "John Wilson"
+      person_id: "58843"
     - role: "MTC General Manager"
       name: "Florie Seery"
       person_id: "34349"
@@ -314,6 +317,9 @@ people:
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
+    - role: "Vocal Coach"
+      name: "Deb Hecht"
+      person_id: "ibdbp-debhecht"
     - role: "Marketing Manager, Sales and Promotions"
       name: "Tony Lance"
       person_id: "105916"
@@ -497,12 +503,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Robert Sambrato |
+| Assistant Lighting Design by | Robert Sambrato |
 | Assistant Lighting Designer | Robert Sambrato |
-| Assistant Sound Design | Patrick LaChance |
-| Associate Costume Design | Michael Growler |
+| Assistant Sound Design by | Patrick LaChance |
+| Associate Costume Design by | Michael Growler |
 | Associate Costume Designer | Michael Growler |
-| Associate Scenic Design | Jisun Kim |
+| Associate Scenic Design by | Jisun Kim |
 | Associate Scenic Designer | Jisun Kim |
 | Costume Design | Tom Broecker |
 | Costume Designer | Tom Broecker |
@@ -538,6 +544,7 @@ No music credits recorded.
 | Casting | Caparelliotis Casting |
 | Company Manager | Erin Moeller |
 | General Manager | Florie Seery |
+| Lighting Programmer | John Wilson |
 | MTC Associate General Manager | Lindsey Sag |
 | MTC General Manager | Florie Seery |
 | Marketing Manager, Sales and Promotions | Tony Lance |
@@ -546,7 +553,7 @@ No music credits recorded.
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | Diane DiVita, Jenna Woods |
 | Stage Manager | Garrett Rollins, Jenna Woods |
-| Vocal Coach | Deborah Hecht |
+| Vocal Coach | Deb Hecht, Deborah Hecht |
 | casting | Caparelliotis Casting |
 | production stage manager | Diane DiVita |
 | stage manager | Jenna Woods |

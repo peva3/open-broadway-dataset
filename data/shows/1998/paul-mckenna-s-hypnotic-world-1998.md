@@ -89,9 +89,6 @@ people:
     - role: "Press Representative"
       name: "Cromarty and Company"
       person_id: "20059"
-    - role: "Advertising"
-      name: "LeDonne, Wilner, & Weiner, Inc."
-      person_id: "ibdbp-ledonnewilnerweinerinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -218,7 +215,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
 | General Manager | Maria Di Dia, Maria Productions, Inc. |
 | General Press Representative | Peter Cromarty |
 | Press Representative | Cromarty and Company |

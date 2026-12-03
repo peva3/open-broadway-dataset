@@ -289,6 +289,10 @@ people:
       role: "Playwright"
       name: "George Bernard Shaw"
       person_id: "38378"
+    - department: "writing"
+      role: "Writer"
+      name: "Bernard Shaw"
+      person_id: "ibdbp-bernardshaw"
     - department: "direction"
       role: "director"
       name: "Daniel Sullivan"
@@ -337,6 +341,30 @@ people:
       role: "Artistic Director, Manhattan Theatre Club"
       name: "Lynne Meadow"
       person_id: "70508"
+    - department: "direction"
+      role: "MTC Director of Production"
+      name: "Joshua Helman"
+      person_id: "60357"
+    - department: "direction"
+      role: "MTC Director of Artistic Operations"
+      name: "Amy Gilkes Loe"
+      person_id: "pbp-amygilkesloe"
+    - department: "direction"
+      role: "MTC Director of Marketing"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
+    - department: "direction"
+      role: "MTC Director of Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - department: "direction"
+      role: "MTC Director of Play Development"
+      name: "Elizabeth Rothman"
+      person_id: "pbp-elizabethrothman"
+    - department: "direction"
+      role: "MTC Director of Development"
+      name: "Lynne Randall"
+      person_id: "70514"
     - department: "design"
       role: "projection designer"
       name: "Christopher Ash"
@@ -409,6 +437,50 @@ people:
       role: "Associate Sound Designer"
       name: "Patrick LaChance"
       person_id: "87216"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Justin Townsend"
+      person_id: "61605"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Obadiah Eaves"
+      person_id: "85640"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Christopher Ash"
+      person_id: "18004"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Tommy Kurzman"
+      person_id: "105742"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Orit Jacoby Carroll"
+      person_id: "86143"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Daniel Urlie"
+      person_id: "21082"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Sarah Johnston"
+      person_id: "98747"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Patrick LaChance"
+      person_id: "87216"
   producers:
     - role: "producer (executive producer, manhattan theatre club)"
       name: "Barry Grove"
@@ -428,6 +500,12 @@ people:
     - role: "Executive Producer, Manhattan Theatre Club"
       name: "Barry Grove"
       person_id: "8536"
+    - role: "MTC Associate Artistic Producer"
+      name: "Stephen M Kaus"
+      person_id: "101330"
+    - role: "MTC Line Producer"
+      name: "Nicki Hunter"
+      person_id: "pbp-nickihunter"
   crew:
     - role: "Casting"
       name: "Caparelliotis Casting"
@@ -468,6 +546,21 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Lighting Programmer"
+      name: "Brad Gray"
+      person_id: "12568"
+    - role: "Production Stage Manager"
+      name: "Jane Grey"
+      person_id: "52593"
+    - role: "Associate Production Manager"
+      name: "Celeste Lagrotteria"
+      person_id: "pbp-celestelagrotteria"
+    - role: "Assistant Production Manager"
+      name: "Sarah Pier"
+      person_id: "ibdbp-sarahpier"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -745,6 +838,12 @@ No music credits recorded.
 | Director of Marketing, Manhattan Theatre Club | Debra Waxman Pilla |
 | Director of Play Development, Manhattan Theatre Club | Elizabeth Rothman |
 | Director of Production, Manhattan Theatre Club | Joshua Helman |
+| MTC Director of Artistic Operations | Amy Gilkes Loe |
+| MTC Director of Casting | Nancy Piccione |
+| MTC Director of Development | Lynne Randall |
+| MTC Director of Marketing | Debra Waxman Pilla |
+| MTC Director of Play Development | Elizabeth Rothman |
+| MTC Director of Production | Joshua Helman |
 | director | Daniel Sullivan |
 | producer (artistic director, manhattan theatre club) | Lynne Meadow |
 
@@ -752,17 +851,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design by | Daniel Urlie |
 | Associate Costume Designer | Daniel Urlie |
+| Associate Lighting Design by | Sarah Johnston |
 | Associate Lighting Designer | Sarah Johnston |
+| Associate Scenic Design by | Orit Jacoby Carroll |
 | Associate Scenic Designer | Orit Jacoby Carroll |
+| Associate Sound Design by | Patrick LaChance |
 | Associate Sound Designer | Patrick LaChance |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Hair & Wig Design | Tom Watson |
+| Hair and Wig Designer | Tom Watson |
 | Lighting Design | Justin Townsend |
+| Lighting Designer | Justin Townsend |
+| Make-up Designer | Tommy Kurzman |
 | Makeup Design | Tommy Kurzman |
 | Projection Design | Christopher Ash |
+| Projection Designer | Christopher Ash |
 | Scenic Design | Scott Pask |
+| Scenic Designer | Scott Pask |
 | Sound Design | Obadiah Eaves |
+| Sound Designer | Obadiah Eaves |
 | costume designer | Jane Greenwood |
 | hair & wig designer | Tom Watson |
 | lighting designer | Justin Townsend |
@@ -777,6 +887,8 @@ No music credits recorded.
 | --- | --- |
 | Executive Producer, Manhattan Theatre Club | Barry Grove |
 | Line Producer, Manhattan Theatre Club | Nicki Hunter |
+| MTC Associate Artistic Producer | Stephen M Kaus |
+| MTC Line Producer | Nicki Hunter |
 | Producer | Manhattan+Theatre+Club |
 | producer | Manhattan+Theatre+Club |
 | producer (executive producer, manhattan theatre club) | Barry Grove |
@@ -787,13 +899,16 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne |
+| Assistant Production Manager | Sarah Pier |
+| Associate Production Manager | Celeste Lagrotteria |
 | Casting | Caparelliotis Casting, Kelly Gillespie |
 | Company Manager | Robert Carroll |
 | Dialect Coach | Deborah Hecht |
 | General Manager | Florie Seery |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Adriana Douzos, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
-| Production Stage Manager | Jane Grey-Jones |
+| Lighting Programmer | Brad Gray |
+| Press Representative | Adriana Douzos, Boneau  Bryan Brown, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
+| Production Stage Manager | Jane Grey, Jane Grey-Jones |
 | Stage Manager | Howard Tilkin |
 
 ## Orchestra
@@ -867,6 +982,7 @@ Joan accepts …
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Saint Joan (play)](https://en.wikipedia.org/wiki/Saint_Joan_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/saint-joan-samuel-j-friedman-theatre-2017-2018): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/saint-joan-515949): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

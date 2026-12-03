@@ -255,27 +255,27 @@ people:
       name: "Fitz Patton"
       person_id: "33792"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Jacob A Climer"
       person_id: "50861"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Joshua Reid"
       person_id: "60369"
     - department: "design"
-      role: "Associate Projection Design"
+      role: "Associate Projection Design by"
       name: "Jonathan Weiss"
       person_id: "59220"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Sarah Laux"
       person_id: "98756"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Chris Thielking"
       person_id: "pbp-christhielking"
     - department: "design"
-      role: "Assistant Projection Design"
+      role: "Assistant Projection Design by"
       name: "Kathleen Donnelly"
       person_id: "pbp-kathleendonnelly"
   producers:
@@ -361,6 +361,12 @@ people:
     - role: "Production Manager"
       name: "Joshua Helman"
       person_id: "60357"
+    - role: "Associate Production Manager"
+      name: "Bethany Weinstein"
+      person_id: "10364"
+    - role: "Assistant Production Manager"
+      name: "Kevin Service"
+      person_id: "ibdbp-kevinservice"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -587,16 +593,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Sarah Laux |
+| Assistant Costume Design by | Sarah Laux |
 | Assistant Costume Designer | Jacob A Climer, Sarah Laux |
-| Assistant Lighting Design | Chris Thielking |
+| Assistant Lighting Design by | Chris Thielking |
 | Assistant Lighting Designer | Chris Thielking |
-| Assistant Projection Design | Kathleen Donnelly |
+| Assistant Projection Design by | Kathleen Donnelly |
 | Assistant Projection Designer | Kathleen Donnelly |
-| Associate Costume Design | Jacob A Climer |
-| Associate Projection Design | Jonathan Weiss |
+| Associate Costume Design by | Jacob A Climer |
+| Associate Projection Design by | Jonathan Weiss |
 | Associate Projection Designer | Jonathan Weiss |
-| Associate Sound Design | Joshua Reid |
+| Associate Sound Design by | Joshua Reid |
 | Associate Sound Designer | Joshua Reid |
 | Costume Design | David Zinn |
 | Costume Designer | David Zinn |
@@ -634,6 +640,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
+| Assistant Production Manager | Kevin Service |
+| Associate Production Manager | Bethany Weinstein |
 | Casting | Caparelliotis Casting, Telsey + Company |
 | Company Manager | Erin Moeller |
 | General Press Representative | Aperture Public Relations |

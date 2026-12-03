@@ -131,12 +131,20 @@ people:
       role: "Composer"
       name: "Richard Woodbury"
       person_id: "93270"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Richard Woodbury"
+      person_id: "93270"
     - department: "writing"
       role: "playwright"
       name: "Horton Foote"
       person_id: "47331"
     - department: "writing"
       role: "Playwright"
+      name: "Horton Foote"
+      person_id: "47331"
+    - department: "writing"
+      role: "Writer"
       name: "Horton Foote"
       person_id: "47331"
     - department: "direction"
@@ -199,6 +207,22 @@ people:
       role: "Assistant to Lighting Designer"
       name: "Peter West"
       person_id: "89473"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Thomas Lynch"
+      person_id: "104615"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David C Woolard"
+      person_id: "21586"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "James F Ingalls"
+      person_id: "51493"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Richard Woodbury"
+      person_id: "93270"
   producers:
     - role: "producer"
       name: "Anita Waxman"
@@ -294,6 +318,18 @@ people:
     - role: "Advertising"
       name: "Grey Entertainment, Inc."
       person_id: "pbp-greyentertainmentinc"
+    - role: "Company Manager"
+      name: "Steven Chaikelson"
+      person_id: "101637"
+    - role: "Casting"
+      name: "Bernard Telsey Casting, Inc."
+      person_id: "ibdbp-bernardtelseycastinginc"
+    - role: "Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Advertising"
+      name: "Jon Bierman"
+      person_id: "59010"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -578,6 +614,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | Richard Woodbury |
+| Incidental music by | Richard Woodbury |
 
 ## Direction and Choreography
 
@@ -596,9 +633,13 @@ No guest appearances recorded.
 | Assistant to Lighting Designer | Peter West |
 | Assistant to Scenic Designer | Matthew Bliss |
 | Costume Design | David C Woolard |
+| Costume Designer | David C Woolard |
 | Lighting Design | James F Ingalls |
+| Lighting Designer | James F Ingalls |
 | Scenic Design | Thomas Lynch |
+| Scenic Designer | Thomas Lynch |
 | Sound Design | Richard Woodbury |
+| Sound Designer | Richard Woodbury |
 | costume designer | David C Woolard |
 | lighting designer | James F Ingalls |
 | scenic designer | Thomas Lynch |
@@ -618,13 +659,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc. |
-| Casting | Telsey + Company |
-| Company Manager | Nick Kaledin |
+| Advertising | Grey Entertainment, Inc., Jon Bierman |
+| Casting | Bernard Telsey Casting, Inc., Telsey + Company |
+| Company Manager | Nick Kaledin, Steven Chaikelson |
 | General Manager | Robert Cole Productions, Inc. |
 | General Press Representative | Jeffrey Richards Associates |
 | Marketing | FourFront, Inc. |
-| Press Representative | Irene Gandy, Roger Bean |
+| Press Representative | Irene Gandy, Jeffrey Richards Associates, Roger Bean |
 | Production Stage Manager | Susie Cordon |
 | Stage Manager | John Handy |
 | Technical Supervisor | Gene O'Donovan |
@@ -703,6 +744,7 @@ Will talks about his only son, Bill, who had moved to Atlanta. Bill drowned six 
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Young Man from Atlanta](https://en.wikipedia.org/wiki/The_Young_Man_from_Atlanta) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-young-man-from-atlanta-4741): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

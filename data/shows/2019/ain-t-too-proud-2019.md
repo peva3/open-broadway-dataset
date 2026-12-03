@@ -305,6 +305,18 @@ people:
       start: null
       end: null
     - character: "Understudy/Swing"
+      performer: "Jeremy Cohen"
+      person_id: "54719"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "J. Daughtry"
+      person_id: "pbp-jdaughtry"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
       performer: "Drew Wildman Foster"
       person_id: "pbp-drewwildmanfoster"
       covers: null
@@ -323,8 +335,26 @@ people:
       start: null
       end: null
     - character: "Understudy/Swing"
+      performer: "Aaron Patterson"
+      person_id: "ibdbp-aaronpatterson"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Sir Brock Warren"
+      person_id: "pbp-sirbrockwarren"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
       performer: "Correy West"
       person_id: "pbp-correywest"
+      covers: null
+      start: null
+      end: null
+    - character: "Paul Williams, Melvin Franklin"
+      performer: "Darius Jordan Lee"
+      person_id: "pbp-dariusjordanlee"
       covers: null
       start: null
       end: null
@@ -337,12 +367,6 @@ people:
     - character: "David Ruffin, Eddie Kendricks, Otis Williams"
       performer: "Jarran Muse"
       person_id: "53087"
-      covers: null
-      start: null
-      end: null
-    - character: "Understudy/Swing"
-      performer: "Jeremy Cohen"
-      person_id: "54719"
       covers: null
       start: null
       end: null
@@ -397,6 +421,10 @@ people:
       role: "Book Writer"
       name: "Dominique Morisseau"
       person_id: "23891"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Sarah Rose Leonard"
+      person_id: "pbp-sarahroseleonard"
     - department: "direction"
       role: "director"
       name: "Des McAnuff"
@@ -441,6 +469,10 @@ people:
       role: "Assistant Director"
       name: "Drew Wildman Foster"
       person_id: "pbp-drewwildmanfoster"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Edgar Godineaux"
+      person_id: "26904"
     - department: "design"
       role: "hair and wig designer"
       name: "Charles G LaPointe"
@@ -546,31 +578,35 @@ people:
       name: "Charles G LaPointe"
       person_id: "16325"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Justin Humphres"
       person_id: "pbp-justinhumphres"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Rachel Attridge"
       person_id: "90824"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Ryan O'Gara"
       person_id: "97551"
     - department: "design"
-      role: "Associate Projection Design"
+      role: "Co-Sound Designer"
+      name: "Walter Trarbach"
+      person_id: "109339"
+    - department: "design"
+      role: "Associate Projection Design by"
       name: "Robert Figueira"
       person_id: "pbp-robertfigueira"
     - department: "design"
-      role: "Associate Wig Design"
+      role: "Associate Wig Design by"
       name: "Ashley Rae Callahan"
       person_id: "pbp-ashleyraecallahan"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Naftali Wayne"
       person_id: "pbp-naftaliwayne"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "John Daniel McKenna"
       person_id: "pbp-johndanielmckenna"
   producers:
@@ -724,36 +760,6 @@ people:
     - role: "Producer"
       name: "Get Lifted"
       person_id: "pbp-getlifted"
-    - role: "Producer"
-      name: "Ira Pittelman & Tom Hulce"
-      person_id: "ibdbp-irapittelmantomhulce"
-    - role: "Producer"
-      name: "EMI Entertainment World, Inc."
-      person_id: "ibdbp-emientertainmentworldinc"
-    - role: "Producer"
-      name: "Stephen Byrd"
-      person_id: "ibdbp-stephenbyrd"
-    - role: "Producer"
-      name: "Alia Jones"
-      person_id: "ibdbp-aliajones"
-    - role: "Producer"
-      name: "Ruth & Steve Hendel"
-      person_id: "ibdbp-ruthstevehendel"
-    - role: "Producer"
-      name: "Stephen & Nancy Gabriel"
-      person_id: "ibdbp-stephennancygabriel"
-    - role: "Producer"
-      name: "Robyn & Larry Gottesdiener"
-      person_id: "ibdbp-robynlarrygottesdiener"
-    - role: "Producer"
-      name: "The John Gore Organization"
-      person_id: "ibdbp-thejohngoreorganization"
-    - role: "Producer"
-      name: "Willette & Manny Klausner"
-      person_id: "ibdbp-willettemannyklausner"
-    - role: "Producer"
-      name: "No Guarantees"
-      person_id: "ibdbp-noguarantees"
   crew:
     - role: "production stage manager"
       name: "Molly Meg Legal"
@@ -795,8 +801,8 @@ people:
       name: "Charley Layton"
       person_id: "pbp-charleylayton"
     - role: "General Manager"
-      name: "Corker Group LLC"
-      person_id: "pbp-corkergroupllc"
+      name: "Corker Group, LLC"
+      person_id: "ibdbp-corkergroupllc"
     - role: "General Manager"
       name: "John S Corker"
       person_id: "58481"
@@ -851,18 +857,24 @@ people:
     - role: "Press Representative"
       name: "Briana Sanchez"
       person_id: "pbp-brianasanchez"
+    - role: "Moving Light Programmer"
+      name: "Alex Fogel"
+      person_id: "2486"
     - role: "General Manager"
       name: "John Corker"
       person_id: "ibdbp-johncorker"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "Casting"
       name: "Tara Rubin Casting"
       person_id: "103089"
     - role: "Casting"
       name: "Merri Sugarman, CSA"
       person_id: "ibdbp-merrisugarmancsa"
-    - role: "Press Representative"
-      name: "DKC/O&M"
-      person_id: "ibdbp-dkcom"
     - role: "Marketing and Press Outreach"
       name: "Linda J. Stewart"
       person_id: "pbp-lindajstewart"
@@ -1500,15 +1512,19 @@ Roles are alphabetical; the source does not preserve billing order.
 | David Ruffin, Eddie Kendricks, Otis Williams | Jarran Muse | Understudy/Swing |
 | David Ruffin, Otis Williams, Eddie Kendricks | Elijah Ahmad Lewis | Understudy/Swing |
 | Eddie Kendricks | E Clayton Cornelious | Understudy/Swing |
+| Paul Williams, Melvin Franklin | Darius Jordan Lee | Understudy/Swing |
 | Paul Williams; Melvin Franklin | Shawn Bowers | Understudy/Swing |
 | Swing | Esther Antoine | Understudy/Swing |
 | Swing; Otis Williams; Eddie Kendricks; David Ruffin | Jelani Remy | Understudy/Swing |
 | Swing; Otis Williams; Melvin Franklin; David Ruffin | Marcus Paul James | Understudy/Swing |
 | Swing; Otis Williams; Paul Williams; Eddie Kendricks | Curtis Wiley | Understudy/Swing |
 | Understudy/Swing | Jeremy Cohen | Understudy/Swing |
+| Understudy/Swing | Aaron Patterson | Understudy/Swing |
 | Understudy/Swing | Correy West | Understudy/Swing |
 | Understudy/Swing | Drew Wildman Foster | Understudy/Swing |
 | Understudy/Swing | Jamari Johnson Williams | Understudy/Swing |
+| Understudy/Swing | J. Daughtry | Understudy/Swing |
+| Understudy/Swing | Sir Brock Warren | Understudy/Swing |
 | Understudy/Swing | Ta'Nika Gibson | Understudy/Swing |
 
 ## Cast Replacements
@@ -1556,6 +1572,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Drew Wildman Foster, Kimille Howard, Nicholas Kowerko |
+| Associate Choreographed by | Edgar Godineaux |
 | Associate Choreographer | Edgar Godineaux |
 | Choreographer | Sergio Trujillo |
 | Director | Des McAnuff |
@@ -1569,20 +1586,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Naftali Wayne |
+| Assistant Lighting Design by | Naftali Wayne |
 | Assistant Lighting Designer | Naftali Wayne |
-| Assistant Sound Design | John Daniel McKenna |
+| Assistant Sound Design by | John Daniel McKenna |
 | Assistant Sound Designer | John Daniel McKenna |
-| Associate Costume Design | Rachel Attridge |
+| Associate Costume Design by | Rachel Attridge |
 | Associate Costume Designer | Rachel Attridge |
-| Associate Lighting Design | Ryan O'Gara |
+| Associate Lighting Design by | Ryan O'Gara |
 | Associate Lighting Designer | Ryan O'Gara |
-| Associate Projection Design | Robert Figueira |
+| Associate Projection Design by | Robert Figueira |
 | Associate Projection Designer | Robert Figueira |
-| Associate Scenic Design | Justin Humphres |
+| Associate Scenic Design by | Justin Humphres |
 | Associate Scenic Designer | Justin Humphres |
-| Associate Wig Design | Ashley Rae Callahan |
+| Associate Wig Design by | Ashley Rae Callahan |
 | Associate Wig Designer | Ashley Rae Callahan |
+| Co-Sound Designer | Walter Trarbach |
 | Costume Design | Paul Tazewell |
 | Costume Designer | Paul Tazewell |
 | Hair and Wig Design | Charles G LaPointe |
@@ -1608,7 +1626,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Melanie Bafitis |
 | Executive Producer | Danielle Brooks, Otis Williams |
-| Producer | Alia Jones, Alia Jones-Harvey, Berkeley Repertory Theatre, Cheryl Wiesenfeld, Christopher Maring, Darren Bagert, David Binder, David Mirvish, Deborah Barrera, EMI Entertainment World, Inc., EMI Music Publishing, Gabrielle Palitz, Get Lifted, Hani Farsi, Harriet Newman Leve, Ira Pittelman, Ira Pittelman & Tom Hulce, Jeffrey Finn, John Gore Organization, Josh Berger, Karmazin-McCabe, Ken Schur, Koenigsberg-Krauss, Loraine Alterman Boyle, Marianne Mills, Mickey Liddell, Mike Evans, Mike Karns, No Guarantees, No Guarantees Productions, Rashad V. Chambers, Robert Ahrens, Robyn & Larry Gottesdiener, Robyn &amp; Larry Gottesdiener, Ron Simons, Ruth & Steve Hendel, Ruth &amp; Stephen Hendel, Sheldon Stone, SonyATV+Music+Publishing, Stacy Jacobs, Stephen & Nancy Gabriel, Stephen &amp; Nancy Gabriel, Stephen Byrd, Stephen C. Byrd, Stuart Weitzman, Susan Quint Gallin, The Araca Group, The John Gore Organization, Tom Hulce, Universal Music Theatrical, Wendy Federman, Willette & Manny Klausner, Willette &amp; Manny Klausner, Zell/Kierstead, deRoy/Winkler |
+| Producer | Alia Jones-Harvey, Berkeley Repertory Theatre, Cheryl Wiesenfeld, Christopher Maring, Darren Bagert, David Binder, David Mirvish, Deborah Barrera, EMI Music Publishing, Gabrielle Palitz, Get Lifted, Hani Farsi, Harriet Newman Leve, Ira Pittelman, Jeffrey Finn, John Gore Organization, Josh Berger, Karmazin-McCabe, Ken Schur, Koenigsberg-Krauss, Loraine Alterman Boyle, Marianne Mills, Mickey Liddell, Mike Evans, Mike Karns, No Guarantees Productions, Rashad V. Chambers, Robert Ahrens, Robyn &amp; Larry Gottesdiener, Ron Simons, Ruth &amp; Stephen Hendel, Sheldon Stone, SonyATV+Music+Publishing, Stacy Jacobs, Stephen &amp; Nancy Gabriel, Stephen C. Byrd, Stuart Weitzman, Susan Quint Gallin, The Araca Group, Tom Hulce, Universal Music Theatrical, Wendy Federman, Willette &amp; Manny Klausner, Zell/Kierstead, deRoy/Winkler |
 | associate producer | Melanie Bafitis |
 | producer | Inc. Emi Entertainment World |
 
@@ -1626,14 +1644,17 @@ No guest appearances recorded.
 | Dance Captain | Christian Thompson, Esther Antoine |
 | Dialect Coach | Charley Layton, Quentin Moore |
 | Fight Captain | Saint Aubyn |
-| General Manager | Corker Group LLC, John Corker, John S Corker, RCI Theatricals |
+| General Manager | Corker Group, LLC, John Corker, John S Corker, RCI Theatricals |
 | General Press Representative | DKC/O&amp;M |
 | Marketing and Press Outreach | Linda J. Stewart |
+| Moving Light Programmer | Alex Fogel |
 | Music Preparation | Steven M Alper |
-| Press Representative | Aaron Meier, Briana Sanchez, DKC/O&M, Gerilyn Shur, Michael Jorgensen, Rick Miramontez, Sammy Wolfin |
+| Musical Coordinator | John Miller |
+| Press Representative | Aaron Meier, Briana Sanchez, Gerilyn Shur, Michael Jorgensen, Rick Miramontez, Sammy Wolfin |
 | Press and Marketing Outreach | Linda J. Stewart |
 | Production Stage Manager | Molly Meg Legal |
 | Stage Manager | Jay Carey |
+| Technical Supervisor | Hudson Theatrical Associates |
 | production stage manager | Molly Meg Legal |
 
 ## Orchestra

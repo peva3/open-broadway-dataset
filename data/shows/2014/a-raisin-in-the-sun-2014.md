@@ -267,27 +267,27 @@ people:
       name: "Mia M Neal"
       person_id: "78377"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Nancy Thun"
       person_id: "83600"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Matthew Pachtman"
       person_id: "76749"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Jennifer Schriever"
       person_id: "54603"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Drew Levy"
       person_id: "25825"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Andrew Cissna"
       person_id: "pbp-andrewcissna"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Alex Neumann"
       person_id: "2527"
   producers:
@@ -355,11 +355,8 @@ people:
       name: "Joi Gresham"
       person_id: "58994"
     - role: "Producer"
-      name: "Sonia Friedman/Tulchin Bartner"
+      name: "Sonia Friedman / Tulchin Bartner"
       person_id: "ibdbp-soniafriedmantulchinbartner"
-    - role: "Producer"
-      name: "Joan Raffe & Jhett Tolentino"
-      person_id: "ibdbp-joanraffejhetttolentino"
     - role: "Executive Producer"
       name: "SD Wagner"
       person_id: "97695"
@@ -409,15 +406,18 @@ people:
     - role: "Production Photographer"
       name: "Brigitte Lacombe"
       person_id: "13003"
+    - role: "Moving Light Programmer"
+      name: "Michael Hill"
+      person_id: "ibdbp-michaelhill"
     - role: "Production Stage Manager"
       name: "Narda E Alcorn"
       person_id: "83700"
     - role: "Casting"
       name: "Heidi Griffiths, C.S.A."
       person_id: "ibdbp-heidigriffithscsa"
-    - role: "Creative Advertising Design & Website"
-      name: "BLT Communications, Inc."
-      person_id: "ibdbp-bltcommunicationsinc"
+    - role: "Vocal Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "Marketing"
       name: "Walker Communications"
       person_id: "ibdbp-walkercommunications"
@@ -807,18 +807,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Andrew Cissna |
+| Assistant Lighting Design by | Andrew Cissna |
 | Assistant Lighting Designer | Andrew Cissna |
-| Assistant Sound Design | Alex Neumann |
+| Assistant Sound Design by | Alex Neumann |
 | Assistant Sound Designer | Alex Neumann |
 | Assistant Wig Designer | Jalyn Riggleman |
-| Associate Costume Design | Matthew Pachtman |
+| Associate Costume Design by | Matthew Pachtman |
 | Associate Costume Designer | Matthew Pachtman |
-| Associate Lighting Design | Jennifer Schriever |
+| Associate Lighting Design by | Jennifer Schriever |
 | Associate Lighting Designer | Jen Schriever |
-| Associate Scenic Design | Nancy Thun |
+| Associate Scenic Design by | Nancy Thun |
 | Associate Scenic Designer | Nancy Thun |
-| Associate Sound Design | Drew Levy |
+| Associate Sound Design by | Drew Levy |
 | Associate Sound Designer | Drew Levy |
 | Costume Design | Ann Roth |
 | Costume Designer | Ann Roth |
@@ -839,7 +839,7 @@ No music credits recorded.
 | --- | --- |
 | Associate Producer | Joi Gresham |
 | Executive Producer | Joey Parnes, John Johnson, SD Wagner, Sue Wagner |
-| Producer | Daryl Roth, Eli Bush, Heni Koenigsberg, Joan Raffe & Jhett Tolentino, Joan Raffe &amp; Jhett Tolentino, Jon B Platt, Roger Berlind, Roy Furman, Ruth Hendel, Scott M. Delman, Scott Rudin, Sonia Friedman Productions, Sonia Friedman/Tulchin Bartner, Stephanie P McClelland, The Araca Group, TulchinBartner Productions |
+| Producer | Daryl Roth, Eli Bush, Heni Koenigsberg, Joan Raffe &amp; Jhett Tolentino, Jon B Platt, Roger Berlind, Roy Furman, Ruth Hendel, Scott M. Delman, Scott Rudin, Sonia Friedman / Tulchin Bartner, Sonia Friedman Productions, Stephanie P McClelland, The Araca Group, TulchinBartner Productions |
 | associate producer | Joi Gresham |
 | executive producer | SD Wagner |
 | producer | Jhett Tolentino |
@@ -851,16 +851,18 @@ No music credits recorded.
 | Advertising | Serino Coyne |
 | Casting | Heidi Griffiths, Heidi Griffiths, C.S.A. |
 | Company Manager | Penelope Daulton |
-| Creative Advertising Design & Website | BLT Communications, BLT Communications, Inc. |
+| Creative Advertising Design & Website | BLT Communications |
 | Dialect Coach | Kate Wilson |
 | Fight Captain | Jason Dirden |
 | General Press Representative | Philip+Rinaldi+Publicity |
 | Marketing | Walker Communications, Walker International Communications Group |
+| Moving Light Programmer | Michael Hill |
 | Press Representative | Amanda Kaus, Emily McGill, Philip Rinaldi |
 | Production Manager | Aurora Productions |
 | Production Photographer | Brigitte Lacombe |
 | Production Stage Manager | Narda Alcorn, Narda E Alcorn |
 | Stage Manager | Michael P Zaleski |
+| Vocal Coach | Kate Wilson |
 
 ## Orchestra
 

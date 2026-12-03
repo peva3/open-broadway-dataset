@@ -267,7 +267,7 @@ people:
       name: "Jimmy Van+Heusen"
       person_id: "55714"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Barry Levitt"
       person_id: "8557"
     - department: "music"
@@ -371,7 +371,7 @@ people:
       name: "James Youmans"
       person_id: "52319"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Deborah Edelman"
       person_id: "22678"
     - department: "design"
@@ -379,9 +379,21 @@ people:
       name: "Judy Dearing"
       person_id: "60773"
     - department: "design"
+      role: "Associate Costume Design by"
+      name: "Deborah Edelman"
+      person_id: "22678"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Melissa Crawford"
+      person_id: "78094"
+    - department: "design"
       role: "Lighting Designer"
       name: "Richard Nelson"
       person_id: "93005"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Susan Chute"
+      person_id: "102059"
     - department: "design"
       role: "Sound Designer"
       name: "T Richard Fitzgerald"
@@ -499,9 +511,6 @@ people:
     - role: "Advertising"
       name: "Nappi / Eliran / Murphy, Ltd."
       person_id: "pbp-nappieliranmurphyltd"
-    - role: "General Press Representative"
-      name: "Keith Sherman Associates"
-      person_id: "63023"
     - role: "Press Associate"
       name: "Jim Byk"
       person_id: "55452"
@@ -855,8 +864,8 @@ No guest appearances recorded.
 | Conductor | Barry Levitt |
 | Lyricist | Johnny Burke |
 | Music Orchestrations | Barry Levitt |
-| Music orchestrated by | Barry Levitt |
 | Musical Director | Barry Levitt |
+| Orchestrator | Barry Levitt |
 | Vocal Arrangements | Barry Levitt |
 | Vocal arrangements by | Barry Levitt |
 | composer | Jimmy Van+Heusen |
@@ -877,9 +886,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Melissa Crawford |
+| Assistant Costume Design by | Melissa Crawford |
 | Assistant Lighting Design | Susan Chute |
-| Assistant Scenic Design | Deborah Edelman, Robert John Andrusko |
+| Assistant Lighting Design by | Susan Chute |
+| Assistant Scenic Design | Robert John Andrusko |
+| Assistant Scenic Design by | Deborah Edelman |
 | Associate Costume Design | Deborah Edelman |
+| Associate Costume Design by | Deborah Edelman |
 | Costume Design | Judy Dearing |
 | Costume Designer | Judy Dearing |
 | Dedicated to Costume Designer | Judy Dearing |
@@ -924,7 +937,7 @@ No guest appearances recorded.
 | Casting | Pat McCorkle, Tim Sutton |
 | Company Manager | Peter Bogyo |
 | General Manager | Paul B Berkowsky |
-| General Press Representative | Keith Sherman &amp; Associates, Keith Sherman Associates |
+| General Press Representative | Keith Sherman &amp; Associates |
 | Press Associate | Jim Byk, Stuart Ginsberg |
 | Press Representative | Jim Byk, Stuart Ginsberg |
 | Production Stage Manager | Mary Porter Hall |

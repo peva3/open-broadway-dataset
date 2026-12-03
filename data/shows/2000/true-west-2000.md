@@ -295,6 +295,9 @@ people:
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "Internet Marketing by"
+      name: "Theatre.com Inc."
+      person_id: "ibdbp-theatrecominc"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -765,6 +768,7 @@ No guest appearances recorded.
 | Company Manager | Alan R Markinson |
 | General Manager | Roy Gabay |
 | General Press Representative | Aperture Public Relations |
+| Internet Marketing by | Theatre.com Inc. |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Brian Rubin, Johnny Woodnal |
 | Production Stage Manager | William Joseph Barnes |
 | Production Supervisor | Aurora Productions, Gene O'Donovan |

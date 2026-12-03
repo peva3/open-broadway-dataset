@@ -439,6 +439,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Julie Baldauff"
       person_id: "61136"
+    - role: "Dialect/Vocal Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -798,6 +801,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | Deirdre McCrane, Julie Baldauff |
 | Company Manager | Edward J Nelson, Nina Skriloff |
 | Dialect Coach | Deborah Hecht |
+| Dialect/Vocal Coach | Deborah Hecht |
 | LCT Assistant General Manager | Andrew Flatt |
 | LCT Casting | Daniel Swee |
 | LCT General Manager | Steven C Callahan |

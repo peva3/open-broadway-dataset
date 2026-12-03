@@ -236,7 +236,7 @@ people:
       name: "Cynthia Kortman"
       person_id: "20212"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Larry Hochman"
       person_id: "64720"
     - department: "music"
@@ -267,10 +267,6 @@ people:
       role: "Conductor"
       name: "Cynthia Kortman"
       person_id: "20212"
-    - department: "music"
-      role: "Assistant Conductor"
-      name: "Paul Hostetter"
-      person_id: "87703"
     - department: "writing"
       role: "source material"
       name: "Deena Rosenberg"
@@ -321,6 +317,10 @@ people:
       person_id: "pbp-billfennelly"
     - department: "direction"
       role: "Associate Choreographer"
+      name: "Richard Montoya"
+      person_id: "92989"
+    - department: "direction"
+      role: "Associate Choreographed by"
       name: "Richard Montoya"
       person_id: "92989"
     - department: "design"
@@ -404,13 +404,25 @@ people:
       name: "Abe Jacob"
       person_id: "562"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Costume Design by"
+      name: "Patrick Chevillot"
+      person_id: "87157"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Amanda Ford"
+      person_id: "4178"
+    - department: "design"
+      role: "Assistant Sound Design by"
       name: "Christopher Cronin"
       person_id: "18047"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Mark Menard"
       person_id: "74729"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Kenneth L Schutz"
+      person_id: "63381"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -475,7 +487,7 @@ people:
       person_id: "78841"
     - role: "Music Preparation"
       name: "Holly Carroll"
-      person_id: "pbp-hollycarroll"
+      person_id: "ibdbp-hollycarroll"
     - role: "Production Supervisor"
       name: "Fred Gallo Jr."
       person_id: "36409"
@@ -539,9 +551,6 @@ people:
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
-    - role: "Advertising"
-      name: "Berenter Greenhouse & Webster"
-      person_id: "ibdbp-berentergreenhousewebster"
   orchestra:
     - instrument: "trumpet 2"
       performer: "Bud Burridge"
@@ -781,16 +790,15 @@ No guest appearances recorded.
 | --- | --- |
 | Additional Orchestrations | Gary S Fagin, Jack Cortner, Jay Dryer, Joe Gianono, Ned Ginsburg |
 | Additional orchestrations by | Gary S Fagin, Jack Cortner, Jay Dryer, Joe Gianono, Ned Ginsburg |
-| Assistant Conductor | Paul Hostetter |
 | Associate Conductor | Paul Hostetter, Paul J. Ascenzo |
 | Composer | George Gershwin |
 | Conductor | Cynthia Kortman, Cynthia Kortman Westphal |
 | Lyricist | Ira Gershwin |
 | Music Arrangements | Mel Marvin |
-| Music orchestrated by | Larry Hochman |
 | Musical Director | Cynthia Kortman, Cynthia Kortman Westphal |
 | Musical Supervisor | Cynthia Kortman, Cynthia Kortman Westphal |
 | Orchestrations | Larry Hochman |
+| Orchestrator | Larry Hochman |
 | Vocal Arrangements | Mel Marvin |
 | composer | George Gershwin |
 | composer/lyricist | Ira Gershwin |
@@ -804,6 +812,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Richard Montoya |
 | Associate Choreographer | Richard Montoya |
 | Associate Director | Bill Fennelly |
 | Choreographer | David Marques |
@@ -817,8 +826,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Amanda Ford, Patrick Chevillot |
+| Assistant Costume Design by | Amanda Ford, Patrick Chevillot |
 | Assistant Lighting Design | Kenneth L Schutz |
-| Assistant Sound Design | Christopher Cronin, Mark Menard |
+| Assistant Lighting Design by | Kenneth L Schutz |
+| Assistant Sound Design by | Christopher Cronin, Mark Menard |
 | Associate Sound Design | Christopher Cronin, Mark Menard |
 | Costume Design | Paul Tazewell |
 | Costume Designer | Paul Tazewell |
@@ -850,7 +861,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Berenter Greenhouse & Webster, Berenter Greenhouse &amp; Webster |
+| Advertising | Berenter Greenhouse &amp; Webster |
 | Assistant Stage Manager | Tracy Burns |
 | Casting | Bernard Telsey, Bernard Telsey Casting, Inc. |
 | Company Manager | James Lawson |

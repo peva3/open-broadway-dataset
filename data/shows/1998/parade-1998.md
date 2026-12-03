@@ -581,6 +581,22 @@ people:
       role: "Musical Supervisor"
       name: "Eric Stern"
       person_id: "31258"
+    - department: "music"
+      role: "Composer"
+      name: "Jason Robert Brown"
+      person_id: "53182"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jason Robert Brown"
+      person_id: "53182"
+    - department: "music"
+      role: "Assistant Musical Director"
+      name: "Henry Aronson"
+      person_id: "45987"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Don Sebesky"
+      person_id: "24103"
     - department: "writing"
       role: "source material (based on concept)"
       name: "Alfred Uhry"
@@ -593,6 +609,10 @@ people:
       role: "LCT Dramaturg"
       name: "Anne Cattaneo"
       person_id: "5791"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Alfred Uhry"
+      person_id: "3070"
     - department: "direction"
       role: "assistant to the director"
       name: "Brad Rouse"
@@ -643,6 +663,22 @@ people:
       person_id: "4519"
     - department: "direction"
       role: "Livent (U.S.) Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Rob Ashford"
+      person_id: "93578"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Brad Rouse"
+      person_id: "12582"
+    - department: "direction"
+      role: "LCT Director of Marketing"
+      name: "Thomas Cott"
+      person_id: "104409"
+    - department: "direction"
+      role: "Livent Artistic Director"
       name: "Todd Haimes"
       person_id: "105230"
     - department: "design"
@@ -713,6 +749,50 @@ people:
       role: "Livent (U.S.) Chairman & Chief Executive Officer"
       name: "Roy Furman"
       person_id: "96532"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Riccardo Hernandez"
+      person_id: "92430"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Judith Dolan"
+      person_id: "60683"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jonathan Deans"
+      person_id: "59116"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Chad McArver"
+      person_id: "15773"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Kurt Fischer"
+      person_id: "64212"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Paul Weimer"
+      person_id: "88082"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Sheila Kehoe"
+      person_id: "pbp-sheilakehoe"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Cherie Trotter"
+      person_id: "17478"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -735,6 +815,9 @@ people:
     - role: "LCT Musical Theatre Associate Producer"
       name: "Ira Weitzman"
       person_id: "48377"
+    - role: "Livent Senior Producer"
+      name: "Marty Bell"
+      person_id: "pbp-martybell"
   crew:
     - role: "production stage manager"
       name: "Clayton Phillips"
@@ -829,6 +912,18 @@ people:
     - role: "Promotions"
       name: "Keith Hurd"
       person_id: "62987"
+    - role: "Company Manager"
+      name: "Mala Mosher"
+      person_id: "71736"
+    - role: "Casting"
+      name: "Beth Russell"
+      person_id: "10340"
+    - role: "Casting"
+      name: "Mark Simon"
+      person_id: "74804"
+    - role: "Press Representative"
+      name: "Philip+Rinaldi+Publicity"
+      person_id: "89827"
   orchestra:
     - instrument: "cello"
       performer: "Chungsun Kim"
@@ -957,6 +1052,18 @@ people:
     - instrument: "Woodwinds"
       performer: "Ed Matthew"
       person_id: "pbp-edmatthew"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Rick Heckman"
+      person_id: "93327"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Ed Matthew"
+      person_id: "pbp-edmatthew"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Mark Thrasher"
+      person_id: "74822"
       chair: null
   replacements: []
   guest_appearances: []
@@ -1649,11 +1756,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestrations | Jason Robert Brown |
+| Assistant Musical Director | Henry Aronson |
 | Associate Conductor | Henry Aronson |
+| Composer | Jason Robert Brown |
 | Conductor | Eric Stern |
+| Lyricist | Jason Robert Brown |
 | Music Orchestrator | Don Sebesky |
 | Musical Director | Eric Stern |
 | Musical Supervisor | Eric Stern |
+| Orchestrator | Don Sebesky |
 | composer | Jason Robert Brown |
 | musical director | Eric Stern |
 | orchestrator | Don Sebesky |
@@ -1662,14 +1773,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Rob Ashford |
 | Assistant Choreographer | Rob Ashford |
+| Assistant to the Director | Brad Rouse |
 | Casting Director | Mark Simon |
 | Choreographer | Patricia Birch |
 | Director | Harold Prince |
 | LCT Artistic Director | Andre Bishop |
 | LCT Director of Development | Hattie K Jutagir |
+| LCT Director of Marketing | Thomas Cott |
 | LCT Director of Marketing & Special Projects | Thomas Cott |
 | Livent (U.S.) Artistic Director | Todd Haimes |
+| Livent Artistic Director | Todd Haimes |
 | assistant to the director | Brad Rouse |
 | choreographer | Patricia Birch |
 | director | Harold Prince |
@@ -1681,14 +1796,23 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Cherie Trotter, Sheila Kehoe |
+| Assistant Costume Design by | Cherie Trotter, Sheila Kehoe |
 | Assistant Scenic Design | Paul Weimer |
+| Assistant Scenic Design by | Paul Weimer |
 | Associate Lighting Design | Chad McArver |
+| Associate Lighting Design by | Chad McArver |
 | Associate Sound Design | Kurt Fischer, Peter Hylenski |
+| Associate Sound Design by | Kurt Fischer, Peter Hylenski |
 | Costume Design | Judith Dolan |
+| Costume Designer | Judith Dolan |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Howell Binkley |
+| Lighting Designer | Howell Binkley |
 | Livent (U.S.) Chairman & Chief Executive Officer | Roy Furman |
 | Scenic Design | Riccardo Hernandez |
+| Scenic Designer | Riccardo Hernandez |
 | Sound Design | Jonathan Deans |
+| Sound Designer | Jonathan Deans |
 | Wigs and Hairstyles | Paul Huntley |
 | costume designer | Judith Dolan |
 | hair and wig designer | Paul Huntley |
@@ -1703,6 +1827,7 @@ No guest appearances recorded.
 | LCT Executive Producer | Bernard Gersten |
 | LCT Musical Theatre Associate Producer | Ira Weitzman |
 | Livent (U.S.) Senior Producer | Marty Bell |
+| Livent Senior Producer | Marty Bell |
 | Producer | Lincoln Center Theater |
 | lct musical theatre associate producer | Ira Weitzman |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1717,7 +1842,8 @@ No guest appearances recorded.
 | Assistant General Manager | Andrew Flatt |
 | Assistant Stage Manager | Joshua Halperin, Lisa Dawn Cave |
 | Assistant to Harold Prince | Brad Rouse |
-| Company Manager | Mala Yee Mosher |
+| Casting | Beth Russell, Mark Simon |
+| Company Manager | Mala Mosher, Mala Yee Mosher |
 | Dance Captain | Rob Ashford |
 | Dialect Coach | Deborah Hecht |
 | LCT Assistant Production Manager | Paul Smithyman |
@@ -1725,6 +1851,7 @@ No guest appearances recorded.
 | LCT General Press Agent | Philip Rinaldi |
 | LCT Production Manager | Jeff Hamlin |
 | Musical Coordinator | John Miller |
+| Press Representative | Philip+Rinaldi+Publicity |
 | Production Stage Manager | Clayton Phillips |
 | Promotions | Keith Hurd |
 | Senior Vice President, Casting & Creative Development | Beth Russell |
@@ -1759,6 +1886,7 @@ No guest appearances recorded.
 | Tenor Trombone | Vernon Post |
 | Trumpet | Alex Holton, Terry Szor |
 | Violin/Viola | Karen Milne, Mia Wu |
+| Woodwind | Ed Matthew, Mark Thrasher, Rick Heckman |
 | Woodwinds | Chuck Wilson, Ed Matthew, Mark Thrasher, Rick Heckman |
 | cello | Chungsun Kim |
 | concert master | Rick Dolan |
@@ -1864,6 +1992,7 @@ Leo's trial begins, presided over by Judge Roan. A hysterical crowd gathers outs
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Parade (musical)](https://en.wikipedia.org/wiki/Parade_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/parade-vivian-beaumont-theatre-vault-0000011233): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/parade-5704): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -513,7 +513,7 @@ people:
       name: "Stephen Schwartz"
       person_id: "101397"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Larry Hochman"
       person_id: "64720"
     - department: "music"
@@ -570,6 +570,10 @@ people:
       person_id: "78388"
     - department: "direction"
       role: "Assistant Choreographer"
+      name: "Brad Musgrove"
+      person_id: "12579"
+    - department: "direction"
+      role: "Assistant Choreographed by"
       name: "Brad Musgrove"
       person_id: "12579"
     - department: "design"
@@ -693,31 +697,31 @@ people:
       name: "Garth Helm"
       person_id: "37664"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Jeffrey Hinchee"
       person_id: "54304"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Anthony Pearson"
       person_id: "6235"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Drew Levy"
       person_id: "25825"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Nick Francone"
       person_id: "84663"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Jennifer Price Fick"
       person_id: "54586"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Jessica Worsnop"
       person_id: "55214"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Jonathan Spencer"
       person_id: "59203"
   producers:
@@ -859,51 +863,6 @@ people:
     - role: "Executive Producer"
       name: "Alecia Parker"
       person_id: "2406"
-    - role: "Producer"
-      name: "Barry & Fran Weissler"
-      person_id: "ibdbp-barryfranweissler"
-    - role: "Producer"
-      name: "Howard & Janet Kagan"
-      person_id: "ibdbp-howardjanetkagan"
-    - role: "Producer"
-      name: "Kyodo Tokyo"
-      person_id: "ibdbp-kyodotokyo"
-    - role: "Producer"
-      name: "A&A Gordon/Brunish Trinchero"
-      person_id: "ibdbp-aagordonbrunishtrinchero"
-    - role: "Producer"
-      name: "Tom Smedes/Peter Stern"
-      person_id: "ibdbp-tomsmedespeterstern"
-    - role: "Producer"
-      name: "David Robbins/Bryan S. Weingarten"
-      person_id: "ibdbp-davidrobbinsbryansweingarten"
-    - role: "Producer"
-      name: "Philip Hagemann/Murray Rosenthal"
-      person_id: "ibdbp-philiphagemannmurrayrosenthal"
-    - role: "Producer"
-      name: "Jim Kierstead/Carlos Arana/Myla Lerner"
-      person_id: "ibdbp-jimkiersteadcarlosaranamylalerner"
-    - role: "Producer"
-      name: "Hugh Hayes/Jamie Cesa/Jonathan Reinis"
-      person_id: "ibdbp-hughhayesjamiecesajonathanreinis"
-    - role: "Producer"
-      name: "Sharon A. Carr/Patricia R. Klausner"
-      person_id: "ibdbp-sharonacarrpatriciarklausner"
-    - role: "Producer"
-      name: "Square+1+Theatrics"
-      person_id: "100717"
-    - role: "Producer"
-      name: "Wendy Federman/Carl Moellenberg"
-      person_id: "ibdbp-wendyfedermancarlmoellenberg"
-    - role: "Producer"
-      name: "Bruce Robert Harris/Jack W. Batman"
-      person_id: "ibdbp-brucerobertharrisjackwbatman"
-    - role: "Producer"
-      name: "Infinity Theatre Company/Michael Rubenstein"
-      person_id: "ibdbp-infinitytheatrecompanymichaelrubenstein"
-    - role: "Producer"
-      name: "Michael A. Alden/Dale Badway/Ken Mahoney"
-      person_id: "ibdbp-michaelaaldendalebadwaykenmahoney"
   crew:
     - role: "general manager"
       name: "BJ Holt"
@@ -1037,6 +996,12 @@ people:
     - role: "Marketing Strategy"
       name: "Jared Fine"
       person_id: "pbp-jaredfine"
+    - role: "Automated Lighting Programmer"
+      name: "Timothy F Rogers"
+      person_id: "105052"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -2491,10 +2456,10 @@ No guest appearances recorded.
 | Conductor | Charlie Alterman |
 | Lyricist | Stephen Schwartz |
 | Music Director | Charlie Alterman |
-| Music orchestrated by | Larry Hochman |
 | Musical Director | Charlie Alterman |
 | Musical Supervisor | Nadia DiGiallonardo |
 | Orchestrations | Larry Hochman |
+| Orchestrator | Larry Hochman |
 | associate conductor | Sonny Paladino |
 | composer | Stephen Schwartz |
 | conductor | Charlie Alterman |
@@ -2505,6 +2470,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Brad Musgrove |
 | Assistant Choreographer | Brad Musgrove |
 | Assistant Director | Mia Walker |
 | Associate Director | Nancy Harrington |
@@ -2520,17 +2486,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Jessica Worsnop |
+| Assistant Costume Design by | Jessica Worsnop |
 | Assistant Costume Designer | Jessica Worsnop |
-| Assistant Lighting Design | Jonathan Spencer |
+| Assistant Lighting Design by | Jonathan Spencer |
 | Assistant Lighting Designer | Jonathan Spencer |
-| Assistant Scenic Design | Jennifer Price Fick, Nick Francone |
+| Assistant Scenic Design by | Jennifer Price Fick, Nick Francone |
 | Assistant Scenic Designer | Jennifer Price Fick, Nick Francone |
-| Associate Lighting Design | Anthony Pearson |
+| Associate Lighting Design by | Anthony Pearson |
 | Associate Lighting Designer | Anthony Pearson |
-| Associate Scenic Design | Jeffrey Hinchee |
+| Associate Scenic Design by | Jeffrey Hinchee |
 | Associate Scenic Designer | Jeffrey Hinchee |
-| Associate Sound Design | Drew Levy |
+| Associate Sound Design by | Drew Levy |
 | Associate Sound Designer | Drew Levy |
 | Costume Design | Dominique Lemieux |
 | Costume Design Assistant | Jason Bishop |
@@ -2560,7 +2526,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | James L Simon |
 | Executive Producer | Alecia Parker |
-| Producer | A&A Gordon/Brunish Trinchero, Adam S. Gordon, Allan S. Gordon, Allen Spivak, Barry & Fran Weissler, Barry &amp; Fran Weissler, Ben Feldman, Brisa Trinchero, Broadway+Across+America, Bruce Robert Harris, Bruce Robert Harris/Jack W. Batman, Carl Moellenberg, Carlos Arana, Corey Brunish, Dale Badway, David &amp; Jill Robbins, David Robbins/Bryan S. Weingarten, Howard & Janet Kagan, Howard &amp; Janet Kagan, Hugh Hayes, Hugh Hayes/Jamie Cesa/Jonathan Reinis, Independent Presenters Network, Infinity Theatre Company, Infinity Theatre Company/Michael Rubenstein, Jack W. Batman, Jamie Cesa, Jim Kierstead, Jim Kierstead/Carlos Arana/Myla Lerner, Jonathan Reinis, Joshua Goodman, Ken Mahoney, Kyodo Tokyo, Kyodo Tokyo, Inc, Lisa Matlin, Margie and Bryan Weingarten, Michael A. Alden, Michael A. Alden/Dale Badway/Ken Mahoney, Michael Rubenstein, Murray Rosenthal, Myla Lerner, Norton Herrick, Patricia R. Klausner, Peter Stern, Philip Hagemann, Philip Hagemann/Murray Rosenthal, Rebecca Gold, Sharon A. Carr, Sharon A. Carr/Patricia R. Klausner, Square+1+Theatrics, Stephen E. McManus, Tanninger Entertainment, Tom Smedes, Tom Smedes/Peter Stern, Wendy Federman, Wendy Federman/Carl Moellenberg |
+| Producer | Adam S. Gordon, Allan S. Gordon, Allen Spivak, Barry &amp; Fran Weissler, Ben Feldman, Brisa Trinchero, Broadway+Across+America, Bruce Robert Harris, Carl Moellenberg, Carlos Arana, Corey Brunish, Dale Badway, David &amp; Jill Robbins, Howard &amp; Janet Kagan, Hugh Hayes, Independent Presenters Network, Infinity Theatre Company, Jack W. Batman, Jamie Cesa, Jim Kierstead, Jonathan Reinis, Joshua Goodman, Ken Mahoney, Kyodo Tokyo, Inc, Lisa Matlin, Margie and Bryan Weingarten, Michael A. Alden, Michael Rubenstein, Murray Rosenthal, Myla Lerner, Norton Herrick, Patricia R. Klausner, Peter Stern, Philip Hagemann, Rebecca Gold, Sharon A. Carr, Stephen E. McManus, Tanninger Entertainment, Tom Smedes, Wendy Federman |
 | associate producer | James L Simon |
 | executive producer | Alecia Parker |
 | producer | Barry Weissler |
@@ -2573,6 +2539,7 @@ No guest appearances recorded.
 | Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Dance Captain | Philip Rosenberg |
 | Assistant Stage Manager | Marian DeWitt, Michael Ulreich, Stephen R Gruse |
+| Automated Lighting Programmer | Timothy F Rogers |
 | Casting | Benton Whitley, Benton Whitley, C.S.A., Duncan Stewart, Duncan Stewart, C.S.A., StewartWhitley |
 | Company Manager | Daniel Hoyos, Jeff Klein |
 | Dance Captain | Brad Musgrove, Philip Rosenberg |
@@ -2582,6 +2549,7 @@ No guest appearances recorded.
 | Marketing Strategy | Clint Bond Jr., Jared Fine, Ken Sperr |
 | Marketing Strategy by | Clint Bond Jr. |
 | Music Preparation | Chelsea Music Services, Inc., Donald Oliver, Paul Holderbaum |
+| Musical Coordinator | John Miller |
 | Press Representative | Adrian Bryan Brown, Amy Kass, Boneau  Bryan Brown, Heath Schwartz |
 | Production Stage Manager | Michael J Passaro, Nancy Harrington, Pat Sosnow, Thomas J Gates |
 | Stage Manager | Julie Baldauff, Michael Danek |

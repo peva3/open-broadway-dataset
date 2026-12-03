@@ -543,6 +543,10 @@ people:
       name: "Larry Moore"
       person_id: "64757"
     - department: "music"
+      role: "Associate Musical Director"
+      name: "David Gursky"
+      person_id: "21803"
+    - department: "music"
       role: "Musical Supervisor"
       name: "Rob Berman"
       person_id: "93584"
@@ -616,6 +620,14 @@ people:
       person_id: "86734"
     - department: "direction"
       role: "Assistant Choreographer"
+      name: "Angie Canuel"
+      person_id: "5035"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Parker Esse"
+      person_id: "86734"
+    - department: "direction"
+      role: "Assistant Choreographed by"
       name: "Angie Canuel"
       person_id: "5035"
     - department: "design"
@@ -743,7 +755,7 @@ people:
       name: "Scott Lehrer"
       person_id: "99012"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Wendy Parson"
       person_id: "109706"
     - department: "design"
@@ -751,39 +763,39 @@ people:
       name: "Wendy Parson"
       person_id: "109706"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Neno Russell"
       person_id: "84416"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Anthony Pearson"
       person_id: "6235"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Kacie Hultgren"
       person_id: "61681"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Nicky Tobolski"
       person_id: "84741"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Christopher Mueller"
       person_id: "pbp-christophermueller"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Bonnie McCoy"
       person_id: "12435"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Jonathan Spencer"
       person_id: "59203"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Ashley Hanson"
       person_id: "7479"
     - department: "design"
-      role: "Assistant Hair and Wig Design"
+      role: "Assistant Hair and Wig Design by"
       name: "Jorie Mars Malan"
       person_id: "59291"
   producers:
@@ -842,7 +854,7 @@ people:
       name: "Nicole Kastrinos"
       person_id: "84782"
     - role: "Producer"
-      name: "Debbie Bisno/Myla Lerner"
+      name: "Debbie Bisno / Myla Lerner"
       person_id: "ibdbp-debbiebisnomylalerner"
   crew:
     - role: "music preparation"
@@ -953,6 +965,21 @@ people:
     - role: "General Manager"
       name: "Frankel Green Theatrical Management"
       person_id: "36121"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
+    - role: "Production Assistant"
+      name: "John Bantay"
+      person_id: "56834"
+    - role: "Production Assistant"
+      name: "Andrew Zachary Cohen"
+      person_id: "ibdbp-andrewzacharycohen"
+    - role: "Production Assistant"
+      name: "John Murdock"
+      person_id: "ibdbp-johnmurdock"
+    - role: "Musical Coordinator"
+      name: "Seymour Red Press"
+      person_id: "99389"
     - role: "General Press Representative"
       name: "Richard Kornberg"
       person_id: "92887"
@@ -962,9 +989,6 @@ people:
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
-    - role: "Internet Marketing & Website Design"
-      name: "Art Meets Commerce"
-      person_id: "6792"
   orchestra:
     - instrument: "harp"
       performer: "Anna Reinersman"
@@ -1114,6 +1138,14 @@ people:
       performer: "Bryan Crook"
       person_id: "13292"
       chair: null
+    - instrument: "Keyboard Programming"
+      performer: "Randy Cohen"
+      person_id: "91355"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Suzanne Ornstein"
+      person_id: "102367"
+      chair: null
     - instrument: "Violins"
       performer: "Maura Giannini"
       person_id: "pbp-mauragiannini"
@@ -1165,10 +1197,6 @@ people:
     - instrument: "French Horns"
       performer: "Nancy Billmann"
       person_id: "83428"
-      chair: null
-    - instrument: "Keyboard Programming"
-      performer: "Randy Cohen"
-      person_id: "91355"
       chair: null
   replacements: []
   guest_appearances: []
@@ -1664,6 +1692,7 @@ No guest appearances recorded.
 | Additional Orchestrations by | Larry Moore |
 | Assistant Conductor | Joshua Clayton |
 | Associate Conductor | David Gursky |
+| Associate Musical Director | David Gursky |
 | Composer | Burton Lane |
 | Conductor | Rob Berman, Robert Berman |
 | Lyricist | EY Harburg |
@@ -1687,7 +1716,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Angie Canuel |
 | Assistant Choreographer | Angie Canuel |
+| Associate Choreographed by | Parker Esse |
 | Associate Choreographer | Parker Esse |
 | Associate Director | Seth Sklar Heyn |
 | Choreographer | Warren Carlyle |
@@ -1701,23 +1732,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Bonnie McCoy, Christopher Mueller, Nicky Tobolski |
+| Assistant Costume Design by | Bonnie McCoy, Christopher Mueller, Nicky Tobolski |
 | Assistant Costume Designer | Bonnie McCoy, Christopher Mueller, Nicole Tobolski |
-| Assistant Hair and Wig Design | Jorie Mars Malan |
-| Assistant Lighting Design | Jonathan Spencer |
+| Assistant Hair and Wig Design by | Jorie Mars Malan |
+| Assistant Lighting Design by | Jonathan Spencer |
 | Assistant Lighting Designer | Jonathan Spencer |
-| Assistant Scenic Design | Kacie Hultgren |
+| Assistant Scenic Design by | Kacie Hultgren |
 | Assistant Scenic Designer | Kacie Hultgren |
-| Assistant Sound Design | Ashley Hanson |
+| Assistant Sound Design by | Ashley Hanson |
 | Assistant Sound Designer | Ashley Hanson |
 | Assistant Wig & Hair Designer | Jorie Mars Malan |
-| Associate Costume Design | Neno Russell |
+| Associate Costume Design by | Neno Russell |
 | Associate Costume Designer | Neno Russell |
-| Associate Lighting Design | Anthony Pearson |
+| Associate Lighting Design by | Anthony Pearson |
 | Associate Lighting Designer | Anthony Pearson |
 | Costume Design | Toni Leslie James |
 | Costume Designer | Toni Leslie James |
-| Hair and Wig Design by | Wendy Parson |
+| Hair and Wig Designer | Wendy Parson |
 | Hair, Wig & Make-Up Design | Wendy Parson |
 | Lighting Design | Ken Billington |
 | Lighting Designer | Ken Billington |
@@ -1746,7 +1777,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Andrew Hartman, Gail Lawrence |
 | Executive Producer | Nicole Kastrinos |
-| Producer | Alan D. Marks, Bernard Abrams, David M. Milch, David Richenthal, Debbie Bisno, Debbie Bisno/Myla Lerner, Jack Viertel, Jujamcyn Theaters, Michael Speyer, Myla Lerner, Stephen Moore |
+| Producer | Alan D. Marks, Bernard Abrams, David M. Milch, David Richenthal, Debbie Bisno, Debbie Bisno / Myla Lerner, Jack Viertel, Jujamcyn Theaters, Michael Speyer, Myla Lerner, Stephen Moore |
 | associate producer | Gail Lawrence |
 | executive producer | Nicole Kastrinos |
 | producer | Jack Viertel |
@@ -1768,12 +1799,14 @@ No guest appearances recorded.
 | General Manager | Frankel Green Theatrical Management |
 | General Press Representative | Don Summa, Richard Kornberg, Richard Kornberg &amp; Associates |
 | Internet Marketing & Web Design | Art Meets Commerce |
-| Internet Marketing & Website Design | Art Meets Commerce |
 | Marketing | Type A Marketing |
 | Music Preparation | Brian Allan Hobbs |
+| Musical Coordinator | Seymour Red Press |
 | Press Representative | Billy Zavelson, Don Summa, Richard Kornberg, Tommy Wesely |
+| Production Assistant | Andrew Zachary Cohen, John Bantay, John Murdock |
 | Production Stage Manager | Tripp Phillips |
 | Stage Manager | Jason Hindelang |
+| Technical Supervisor | Hudson Theatrical Associates |
 | advertising | Inc. Spotco |
 | assistant dance captain | Grasan Kingsberry |
 | assistant stage manager | Thomas J Gates |
@@ -1799,6 +1832,7 @@ No guest appearances recorded.
 | Bass | John Beal |
 | Cello | Deborah Assael Migliore, Roger Shell |
 | Cellos | Deborah Assael, Roger Shell |
+| Concert Master | Suzanne Ornstein |
 | Drums and Percussion | Billy Miller |
 | French Horn | Leise Anschuetz Ballou, Nancy Billmann |
 | French Horns | Leise Anschuetz Ballou, Nancy Billmann |

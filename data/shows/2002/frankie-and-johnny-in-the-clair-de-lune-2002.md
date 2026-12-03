@@ -207,23 +207,23 @@ people:
       name: "Paul Huntley"
       person_id: "87708"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Eric Renschler"
       person_id: "31232"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Shelley Barclay"
       person_id: "99706"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Bobby Tilley"
       person_id: "12345"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Jason Lyons"
       person_id: "53155"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Marc Salzberg"
       person_id: "72053"
     - department: "design"
@@ -671,13 +671,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Costume Design | Bobby Tilley |
+| Associate Costume Design by | Bobby Tilley |
 | Associate Costume Designer | Bobby Tilley |
-| Associate Lighting Design | Jason Lyons |
+| Associate Lighting Design by | Jason Lyons |
 | Associate Lighting Designer | Jason Lyons |
-| Associate Scenic Design | Eric Renschler, Shelley Barclay |
+| Associate Scenic Design by | Eric Renschler, Shelley Barclay |
 | Associate Set Designer | Eric Renschler, Shelley Barclay |
-| Associate Sound Design | Marc Salzberg |
+| Associate Sound Design by | Marc Salzberg |
 | Associate Sound Designer | Marc Salzberg |
 | Costume Design | Laura Bauer |
 | Costume Designer | Laura Bauer |

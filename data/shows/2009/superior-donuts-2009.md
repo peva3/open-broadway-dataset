@@ -185,6 +185,10 @@ people:
       role: "Dramaturg"
       name: "Edward Sobel"
       person_id: "28303"
+    - department: "writing"
+      role: "Writer"
+      name: "Tracy Letts"
+      person_id: "106077"
     - department: "direction"
       role: "fight director"
       name: "Rick Sordelet"
@@ -297,6 +301,50 @@ people:
       role: "Assistant Costume Designer"
       name: "Kristina Lucka"
       person_id: "64175"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Schuette"
+      person_id: "52137"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ana Kuzmanic"
+      person_id: "4465"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Christopher Akerlind"
+      person_id: "18002"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Rob Milburn"
+      person_id: "93612"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Michael Bodeen"
+      person_id: "pbp-michaelbodeen"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Chuck LaPointe"
+      person_id: "18219"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Ben Krall"
+      person_id: "9236"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Jeremy J Lee"
+      person_id: "54734"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Jonathan Collins"
+      person_id: "59113"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Andrew Boyce"
+      person_id: "pbp-andrewboyce"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Kristina Lucka"
+      person_id: "64175"
   producers:
     - role: "producer (world premiere)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -391,6 +439,21 @@ people:
     - role: "Associate Producer"
       name: "Donna Roehn Ward"
       person_id: "24477"
+    - role: "Producer"
+      name: "Karmichelle Productions / Robert G. Bartner"
+      person_id: "ibdbp-karmichelleproductionsrobertgbartner"
+    - role: "Producer"
+      name: "Barry and Carole Kaye / Irv Welzer"
+      person_id: "ibdbp-barryandcarolekayeirvwelzer"
+    - role: "Producer"
+      name: "Charlie McAteer"
+      person_id: "ibdbp-charliemcateer"
+    - role: "Producer"
+      name: "Michael Gardner / David Jaroslowicz"
+      person_id: "ibdbp-michaelgardnerdavidjaroslowicz"
+    - role: "Producer"
+      name: "Roy Gottlieb / Raise the Roof Two"
+      person_id: "ibdbp-roygottliebraisetherooftwo"
   crew:
     - role: "production stage manager"
       name: "Arthur Gaffin"
@@ -479,6 +542,15 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Press Associate"
+      name: "Elon Rutberg"
+      person_id: "30211"
+    - role: "Press Associate"
+      name: "Alana Karpoff"
+      person_id: "1973"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -770,15 +842,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design by | Kristina Lucka |
 | Assistant Costume Designer | Kristina Lucka |
+| Assistant Scenic Design by | Andrew Boyce, Jonathan Collins |
 | Assistant Set Designer | Andrew Boyce, Jonathan Collins |
+| Associate Lighting Design by | Ben Krall |
 | Associate Lighting Designer | Ben Krall |
+| Associate Sound Design by | Jeremy J Lee |
 | Associate Sound Designer | Jeremy Lee |
 | Costume Design | Ana Kuzmanic |
+| Costume Designer | Ana Kuzmanic |
 | Hair & Wig Design | Charles G LaPointe |
+| Hair and Wig Designer | Chuck LaPointe |
 | Lighting Design | Christopher Akerlind |
+| Lighting Designer | Christopher Akerlind |
 | Scenic Design | James Schuette |
+| Scenic Designer | James Schuette |
 | Sound Design | Michael Bodeen, Rob Milburn |
+| Sound Designer | Michael Bodeen, Rob Milburn |
 | assistant costume designer | Kristina Lucka |
 | assistant scenic designer | Jonathan Collins |
 | associate lighting designer | Ben Krall |
@@ -794,7 +875,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Donna Roehn Ward, Jeremy Scott Blaustein, Patrick Daly, Susan Jean Steiger |
-| Producer | Andrew Asnes, Awaken Entertainment, Barry &amp; Carole Kaye, Charles McAteer, Chase Mishkin, Dasha Epstein, David Jaroslawicz, Debra Black, Dena Hammerstein/Pam Pariseau, George Kaufman, Irving Welzer, Jean Doumanian, Jeffrey Richards, Jerry Frankel, Kathleen K Johnson, Michael Gardner, Michelle Schneider, Raise the Roof Two, Rebecca Gold, Robert G Bartner, Roy Gottlieb, Sharon Karmazin, Stewart F. Lane/Bonnie Comley, Terry Schnuck |
+| Producer | Andrew Asnes, Awaken Entertainment, Barry &amp; Carole Kaye, Barry and Carole Kaye / Irv Welzer, Charles McAteer, Charlie McAteer, Chase Mishkin, Dasha Epstein, David Jaroslawicz, Debra Black, Dena Hammerstein/Pam Pariseau, George Kaufman, Irving Welzer, Jean Doumanian, Jeffrey Richards, Jerry Frankel, Karmichelle Productions / Robert G. Bartner, Kathleen K Johnson, Michael Gardner, Michael Gardner / David Jaroslowicz, Michelle Schneider, Raise the Roof Two, Rebecca Gold, Robert G Bartner, Roy Gottlieb, Roy Gottlieb / Raise the Roof Two, Sharon Karmazin, Stewart F. Lane/Bonnie Comley, Terry Schnuck |
 | associate producer | Donna Roehn Ward |
 | producer | Terry Schnuck |
 | producer (world premiere) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -803,7 +884,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Associate General Manager | Michael Sag |
 | Company Manager | Mary Miller |
 | Fight Captain | Michael Rossmy |
@@ -812,6 +893,7 @@ No music credits recorded.
 | Interactive Marketing | Situation Interactive |
 | New York Casting | Telsey + Company |
 | Original Casting | Erica Daniels |
+| Press Associate | Alana Karpoff, Elon Rutberg |
 | Press Representative | Alana Karpoff, Diana Rissetto, Elon Rutberg |
 | Production Stage Manager | Arthur Gaffin |
 | Stage Manager | Lauren Hickman |
@@ -890,6 +972,7 @@ The play focuses on the relationship between despondent Arthur Przybyszewski, a 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Superior Donuts](https://en.wikipedia.org/wiki/Superior_Donuts) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/superior-donuts-music-box-theatre-vault-0000013322): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/superior-donuts-484305): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

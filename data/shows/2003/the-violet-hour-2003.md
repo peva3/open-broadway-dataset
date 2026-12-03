@@ -287,23 +287,23 @@ people:
       name: "Scott Myers"
       person_id: "99030"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Matt Downs McAdon"
       person_id: "pbp-mattdownsmcadon"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Justin Townsend"
       person_id: "61605"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Junghyun Georgia Lee"
       person_id: "61530"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Elizabeth Gaines"
       person_id: "29574"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Josh Bender"
       person_id: "60285"
     - department: "design"
@@ -393,6 +393,9 @@ people:
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Press Associate"
       name: "Jim Byk"
       person_id: "55452"
@@ -615,13 +618,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Junghyun Georgia Lee |
+| Assistant Costume Design by | Junghyun Georgia Lee |
 | Assistant Costume Designer | Junghyun Georgia Lee |
-| Assistant Lighting Design | Elizabeth Gaines |
+| Assistant Lighting Design by | Elizabeth Gaines |
 | Assistant Lighting Designer | Elizabeth Gaines |
-| Assistant Scenic Design | Justin Townsend, Matt Downs McAdon |
+| Assistant Scenic Design by | Justin Townsend, Matt Downs McAdon |
 | Assistant Set Designer | Justin Townsend, Matt Downs McAdon |
-| Assistant Sound Design | Josh Bender |
+| Assistant Sound Design by | Josh Bender |
 | Assistant Sound Designer | Josh Bender |
 | Associate Special Effects Designer | Patrick Boyd |
 | Costume Design | Jane Greenwood |
@@ -662,6 +665,7 @@ No music credits recorded.
 | MTC General Manager | Harold Wolpert |
 | Press Associate | Aaron Meier, Jim Byk, Karalee Dawn |
 | Press Representative | Aaron Meier, Boneau  Bryan Brown, Chris Boneau, Jim Byk, Karalee Dawn |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Ed Fitzgerald |
 | Stage Manager | James FitzSimmons |
 | Vocal Coach | Walton Wilson |

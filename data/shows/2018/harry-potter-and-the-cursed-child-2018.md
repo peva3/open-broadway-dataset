@@ -779,30 +779,16 @@ people:
       start: null
       end: null
       note: null
-    - character: "Broadway debut"
+    - character: "Hermione Granger - ?"
+      performer: "Rachel Christopher"
+      person_id: "ibdbp-rachelchristopher"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Broadway debut Other Roles - ?"
       performer: "Chance Marshuan Hill"
       person_id: "ibdbp-chancemarshuanhill"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Scorpius Malfoy - ?"
-      performer: "Erik C. Peterson"
-      person_id: "ibdbp-erikcpeterson"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Broadway debut"
-      performer: "William Rhem Jr."
-      person_id: "ibdbp-williamrhemjr"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Rose Granger-Weasley - ?"
-      performer: "Maya Olivia Thomas"
-      person_id: "ibdbp-mayaoliviathomas"
       billing: null
       start: null
       end: null
@@ -972,13 +958,9 @@ people:
       name: "Nuno Silva"
       person_id: "pbp-nunosilva"
     - department: "direction"
-      role: "Executive Director"
-      name: "Diane Benjamin"
-      person_id: "23342"
-    - department: "direction"
-      role: "Director of Ticketing and Revenue"
-      name: "Brent McCreary"
-      person_id: "12759"
+      role: "Assistant Technical Director"
+      name: "Jordan Noble-Davis"
+      person_id: "ibdbp-jordannobledavis"
     - department: "direction"
       role: "US Casting Director"
       name: "Jim Carnahan C.S.A."
@@ -991,6 +973,14 @@ people:
       role: "International Marketing Director"
       name: "Meg Massey"
       person_id: "ibdbp-megmassey"
+    - department: "direction"
+      role: "Executive Director"
+      name: "Diane Benjamin"
+      person_id: "23342"
+    - department: "direction"
+      role: "Director of Ticketing and Revenue"
+      name: "Brent McCreary"
+      person_id: "12759"
     - department: "design"
       role: "video designer"
       name: "Ash J Woodward"
@@ -1124,7 +1114,7 @@ people:
       name: "Christine Jones"
       person_id: "17932"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Carole Hancock"
       person_id: "14866"
     - department: "design"
@@ -1415,18 +1405,36 @@ people:
     - role: "Lyric Theatre General Manager"
       name: "Hayley Sharples"
       person_id: "ibdbp-hayleysharples"
+    - role: "Moving Light Programmer"
+      name: "Daniel Haggerty"
+      person_id: "ibdbp-danielhaggerty"
+    - role: "US Moving Light Programmer"
+      name: "Caroline Chao"
+      person_id: "14905"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
     - role: "Assistant Stage Manager"
       name: "Andrea O Saraffian"
       person_id: "4598"
-    - role: "US Production Props Supervisor"
-      name: "Buist Bickley"
-      person_id: "13458"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "Vocal Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
+    - role: "Dialect Coach"
+      name: "Danièle Lydon"
+      person_id: "pbp-danielelydon"
+    - role: "Dialect Coach"
+      name: "Andrew Wade"
+      person_id: "4817"
+    - role: "Vocal Captain"
+      name: "Brian Abraham"
+      person_id: "12793"
+    - role: "US Production Props Supervisor"
+      name: "Buist Bickley"
+      person_id: "13458"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -4324,8 +4332,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Albus | Sam Clemmett |
 | Albus Potter | Sam Clemmett |
-| Broadway debut | Chance Marshuan Hill |
-| Broadway debut | William Rhem Jr. |
+| Broadway debut Other Roles - ? | Chance Marshuan Hill |
 | Draco | Alex Price |
 | Draco Malfoy | Alex Price |
 | Ensemble | Stephen Bradbury |
@@ -4367,6 +4374,7 @@ No pre-Broadway engagement recorded.
 | Harry Potter | Jamie Parker |
 | Hermione | Noma Dumezweni |
 | Hermione Granger | Noma Dumezweni |
+| Hermione Granger - ? | Rachel Christopher |
 | Performer | Stephen Bradbury |
 | Performer | Stuart Ward |
 | Performer | Susan Heyward |
@@ -4398,10 +4406,8 @@ No pre-Broadway engagement recorded.
 | Performer | Shirine Babb |
 | Ron | Paul Thornley |
 | Ron Weasley; Ensemble | Paul Thornley |
-| Rose Granger-Weasley - ? | Maya Olivia Thomas |
 | Scorpius | Anthony Boyle |
 | Scorpius Malfoy | Anthony Boyle |
-| Scorpius Malfoy - ? | Erik C. Peterson |
 | Unnamed role | Cara Ricketts |
 | Unnamed role | David Abeles |
 | Unnamed role | Diane Davis |
@@ -4568,7 +4574,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Director | Banji Aborisade |
 | Assistant Movement Director | Timothy Hughes |
-| Assistant Technical Director | Jordan Noble-Davies |
+| Assistant Technical Director | Jordan Noble-Davies, Jordan Noble-Davis |
 | Associate Director | Conner Wilson |
 | Associate Movement Director | Benjamin Wheelwright |
 | Director | John Tiffany |
@@ -4604,7 +4610,7 @@ No guest appearances recorded.
 | Associate Sound Designer | Pete Malkin |
 | Co-Video Designer | Ash J Woodward, Finn Ross |
 | Costume Designer | Katrina Lindsay |
-| Hair and Wig Design by | Carole Hancock |
+| Hair and Wig Designer | Carole Hancock |
 | Hair, Wigs & Make-up | Carole Hancock |
 | International Associate Lighting Designer | Nick Solyom |
 | International Costume Design Associate | Sabine Lemaître |
@@ -4654,6 +4660,7 @@ No guest appearances recorded.
 | Associate General Manager | AJ Orth, Kate Egan, Lisa Jaeger, Mattea Cogliano-Benedict, Michael Demniak, Taylor Courtney |
 | Commercial Press Representative | LaForce |
 | Company Manager | Adam Jackson, Claire Manning, Claire Trempe, Deirdre Murphy, Kate Egan |
+| Dialect Coach | Andrew Wade, Danièle Lydon |
 | General Manager | Kate Egan, Mattea Cogliano-Benedict, Michael Demniak |
 | General Press Representative | Aperture Public Relations |
 | Influencer Marketing | Our Time Influence |
@@ -4662,6 +4669,7 @@ No guest appearances recorded.
 | Marketing Consultant | Michele Groner |
 | Movement Captain | Chelsey Arce, James Brown III, John Alix |
 | Movement/Fight Captain | Adeola Role, Benjamin Wheelwright |
+| Moving Light Programmer | Daniel Haggerty |
 | Press Representative | Adrian Bryan Brown, Angela Yamarone, Boneau  Bryan Brown, Chris Boneau, Heath Schwartz, Jordan Goins, Kelly Guiod, Michelle Farabaugh |
 | Production Manager | Juniper Street Productions |
 | Production Photographer | Manuel Harlan, Matthew Murphy |
@@ -4672,8 +4680,10 @@ No guest appearances recorded.
 | U.S. Vocal Coach | Deborah Hecht |
 | U.S. Voice & Dialect Coach | Andrew Wade, Liz Hayes |
 | US Casting Associate | Alexandre Bleau |
+| US Moving Light Programmer | Caroline Chao |
 | US Production Props Supervisor | Buist Bickley |
-| Vocal Captain | Brian Thomas Abraham |
+| Vocal Captain | Brian Abraham, Brian Thomas Abraham |
+| Vocal Coach | Deborah Hecht |
 
 ## Orchestra
 

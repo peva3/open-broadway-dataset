@@ -212,7 +212,7 @@ people:
       start: null
       end: null
       note: null
-    - character: "Marcus \"South of the Border\""
+    - character: "Marcus (\"South of the Border\")"
       performer: "muMs"
       person_id: "ibdbp-mums"
       billing: null
@@ -454,7 +454,7 @@ No pre-Broadway engagement recorded.
 | Jesse | Justin Long |
 | Joyce | Rachel Dratch |
 | Marcus | muMs da Schemer |
-| Marcus "South of the Border" | muMs |
+| Marcus ("South of the Border") | muMs |
 | Maria | Maria Bello |
 | Marlon | Alan Tudyk |
 | Maylene | Anna Paquin |

@@ -434,31 +434,31 @@ people:
       name: "Paul Huntley"
       person_id: "87708"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Yoshinori Tanokura"
       person_id: "112317"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Brian C. Hemesath"
       person_id: "pbp-brianchemesath"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Nikki Moody"
       person_id: "pbp-nikkimoody"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "David Newell"
       person_id: "22100"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Aaron Spivey"
       person_id: "504"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Alex Fogel"
       person_id: "2486"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Matthew Hubbs"
       person_id: "76708"
   producers:
@@ -976,15 +976,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Brian C. Hemesath, David Newell, Nikki Moody |
+| Assistant Costume Design by | Brian C. Hemesath, David Newell, Nikki Moody |
 | Assistant Costume Designer | Brian C. Hemesath, David Newell, Nikki Moody |
-| Assistant Lighting Design | Alex Fogel |
+| Assistant Lighting Design by | Alex Fogel |
 | Assistant Lighting Designer | Alex Fogel |
-| Assistant Scenic Design | Yoshinori Tanokura |
+| Assistant Scenic Design by | Yoshinori Tanokura |
 | Assistant Scenic Designer | Yoshinori Tanokura |
-| Assistant Sound Design | Matthew Hubbs |
+| Assistant Sound Design by | Matthew Hubbs |
 | Assistant Sound Designer | Matthew Hubbs |
-| Associate Lighting Design | Aaron Spivey |
+| Associate Lighting Design by | Aaron Spivey |
 | Associate Lighting Designer | Aaron Spivey |
 | Costume Design | Catherine Zuber |
 | Costume Designer | Catherine Zuber |

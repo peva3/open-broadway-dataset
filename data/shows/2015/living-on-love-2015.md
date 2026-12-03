@@ -242,29 +242,21 @@ people:
       name: "Scott Lehrer"
       person_id: "99012"
     - department: "design"
-      role: "Wig & Hair Design by"
+      role: "Hair Designer"
       name: "Tom Watson"
       person_id: "105667"
     - department: "design"
-      role: "Associate Scenic Design"
-      name: "Jason Sherwood"
-      person_id: "53189"
-    - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "John Viesta"
       person_id: "58736"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Heather Lockard"
       person_id: "pbp-heatherlockard"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Benjamin Furiga"
       person_id: "9397"
-    - department: "design"
-      role: "Assistant Scenic Design"
-      name: "Grace Laubacher"
-      person_id: "pbp-gracelaubacher"
   producers:
     - role: "producer"
       name: "John Yonover"
@@ -306,7 +298,7 @@ people:
       name: "The Williamstown Theatre Festival"
       person_id: "pbp-thewilliamstowntheatrefestival"
     - role: "Producer"
-      name: "Chet Kallianpur/Lucas Mageno"
+      name: "Chet Kallianpur / Lucas Mageno"
       person_id: "ibdbp-chetkallianpurlucasmageno"
   crew:
     - role: "Production Stage Manager"
@@ -348,9 +340,15 @@ people:
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
-    - role: "Advertising & Marketing"
+    - role: "Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Marketing"
       name: "Crystal Chase"
       person_id: "ibdbp-crystalchase"
+    - role: "Vocal Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -538,18 +536,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Scenic Design | Grace Laubacher |
 | Assistant Set Designer | Grace Laubacher |
-| Associate Costume Design | Heather Lockard |
+| Associate Costume Design by | Heather Lockard |
 | Associate Costume Designer | Heather Lockard |
-| Associate Lighting Design | John Viesta |
+| Associate Lighting Design by | John Viesta |
 | Associate Lighting Designer | John Viesta |
-| Associate Scenic Design | Jason Sherwood |
 | Associate Set Designer | Jason Sherwood |
-| Associate Sound Design | Benjamin Furiga |
+| Associate Sound Design by | Benjamin Furiga |
 | Associate Sound Designer | Benjamin Furiga |
 | Costume Design | Michael Krass |
 | Costume Designer | Michael Krass |
+| Hair Designer | Tom Watson |
 | Lighting Design | Peter Kaczorowski |
 | Lighting Designer | Peter Kaczorowski |
 | Scenic Design | Derek McLane |
@@ -557,7 +554,6 @@ No music credits recorded.
 | Sound Design | Scott Lehrer |
 | Sound Designer | Scott Lehrer |
 | Wig & Hair Design | Tom Watson |
-| Wig & Hair Design by | Tom Watson |
 | costume design | Michael Krass |
 | lighting design | Peter Kaczorowski |
 | scenic design | Derek McLane |
@@ -567,7 +563,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Alix Ritchie/John Yonover, Chet Kallianpur/Lucas Mageno, Glass Half Full Productions, Judith M. Box, Just+For+Laughs+Theatricals, No Soucy Productions, Philip Morgaman, Ryan Chang, Scott Landis, Stephanie P McClelland, The Williamstown Theatre Festival |
+| Producer | Alix Ritchie/John Yonover, Chet Kallianpur / Lucas Mageno, Glass Half Full Productions, Judith M. Box, Just+For+Laughs+Theatricals, No Soucy Productions, Philip Morgaman, Ryan Chang, Scott Landis, Stephanie P McClelland, The Williamstown Theatre Festival |
 | producer | John Yonover |
 | producer (in association with) | Williamstown Theatre Festival |
 | producer (producer, williamstown theatre festival) | Stephen M Kaus |
@@ -576,14 +572,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | AKA, Crystal Chase |
+| Advertising & Marketing | AKA |
 | Assistant Stage Manager | Stephen R Gruse |
 | Casting | Calleri Casting, James Calleri, James Calleri, CSA |
 | Company Manager | Lizbeth Cone |
 | General Press Representative | Aperture Public Relations |
+| Marketing | AKA, Crystal Chase |
 | Press Representative | Amy Kass, Boneau  Bryan Brown, Chris Boneau, Heath Schwartz |
 | Production Stage Manager | Beverly Jenkins |
 | Technical Supervisor | Aurora Productions |
+| Vocal Coach | Deborah Hecht |
 
 ## Orchestra
 

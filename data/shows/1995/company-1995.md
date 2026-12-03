@@ -266,13 +266,13 @@ people:
       name: "Wally Harper"
       person_id: "108876"
     - department: "music"
+      role: "Assistant Musical Director"
+      name: "James Moore"
+      person_id: "51931"
+    - department: "music"
       role: "Conductor"
       name: "David Loud"
       person_id: "22008"
-    - department: "music"
-      role: "Associate Conductor"
-      name: "James Moore"
-      person_id: "51931"
     - department: "writing"
       role: "bookwriter"
       name: "George Furth"
@@ -333,6 +333,10 @@ people:
       role: "Roundabout Founding Director"
       name: "Gene Feist"
       person_id: "37932"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Sarah Miles"
+      person_id: "98774"
     - department: "direction"
       role: "Roundabout Director of Marketing"
       name: "David Steffen"
@@ -434,15 +438,15 @@ people:
       name: "Elaine McCarthy"
       person_id: "28909"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Dan Kuchar"
       person_id: "20678"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Amy Appleyard"
       person_id: "4332"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Jason Kruegar"
       person_id: "53146"
   producers:
@@ -534,6 +538,12 @@ people:
     - role: "Advertising"
       name: "Nappi / Eliran / Murphy, Ltd."
       person_id: "pbp-nappieliranmurphyltd"
+    - role: "Moving Light Programmer"
+      name: "Josh Weitzman"
+      person_id: "60331"
+    - role: "Production Supervisor"
+      name: "Jay Adler"
+      person_id: "53230"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -857,8 +867,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Musical Director | David Evans |
-| Associate Conductor | David Evans, James Moore |
+| Assistant Musical Director | David Evans, James Moore |
+| Associate Conductor | David Evans |
 | Composer | Stephen Sondheim |
 | Conductor | David Loud, James Moore |
 | Lyricist | Stephen Sondheim |
@@ -879,6 +889,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Sarah Miles |
 | Assistant Choreographer | Sarah Miles |
 | Director | Scott Ellis |
 | Musical Staging | Rob Marshall |
@@ -897,11 +908,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Amy Appleyard |
+| Assistant Lighting Design by | Amy Appleyard |
 | Assistant Lighting Designer | Amy Appleyard |
-| Assistant Scenic Design | Dan Kuchar |
+| Assistant Scenic Design by | Dan Kuchar |
 | Assistant Set Designer | Daniel Kuchar |
-| Assistant Sound Design | Jason Kruegar |
+| Assistant Sound Design by | Jason Kruegar |
 | Assistant Sound Designer | Jason P Krueger |
 | Costume Design | William Ivey Long |
 | Costume Designer | William Ivey Long |
@@ -941,10 +952,12 @@ No guest appearances recorded.
 | Company Manager | Denys Baker |
 | Dance Captain | Nancy Hess |
 | General Press Representative | Aperture Public Relations |
+| Moving Light Programmer | Josh Weitzman |
 | Music Copyist | Peggy Serra |
 | Musical Coordinator | Seymour Red Press |
 | Press Representative | Adrian Bryan Brown, Andy Shearer, Boneau  Bryan Brown, Susanne Tighe |
 | Production Stage Manager | Lori M Doyle |
+| Production Supervisor | Jay Adler |
 | Roundabout Assistant General Manager | Kelly Welch |
 | Roundabout General Manager | Ellen Richard |
 | Roundabout Production Supervisor | Jay Adler |

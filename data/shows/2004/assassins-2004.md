@@ -297,7 +297,7 @@ people:
       name: "Stephen Sondheim"
       person_id: "101404"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Michael Starobin"
       person_id: "79203"
     - department: "writing"
@@ -525,7 +525,7 @@ people:
       name: "Dan Moses Schreier"
       person_id: "20711"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Tom Watson"
       person_id: "105667"
     - department: "design"
@@ -533,31 +533,19 @@ people:
       name: "Elaine J McCarthy"
       person_id: "28888"
     - department: "design"
-      role: "Assistant Scenic Design"
-      name: "Michael Byrnes"
-      person_id: "pbp-michaelbyrnes"
-    - department: "design"
-      role: "Assistant Scenic Design"
-      name: "Antje Ellermann"
-      person_id: "6288"
-    - department: "design"
-      role: "Assistant Scenic Design"
-      name: "Jenny B Sawyers"
-      person_id: "54639"
-    - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Maiko Matsushima"
       person_id: "71700"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Scott Davis"
       person_id: "98954"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "David Bullard"
       person_id: "21571"
     - department: "design"
-      role: "Assistant Projection Design"
+      role: "Assistant Projection Design by"
       name: "Jacob Daniel Pinholster"
       person_id: "50867"
   producers:
@@ -646,15 +634,27 @@ people:
     - role: "Advertising"
       name: "Eliran Murphy Group"
       person_id: "pbp-eliranmurphygroup"
-    - role: "Roundabout General Manager"
-      name: "Sydney Davolos"
-      person_id: "102532"
     - role: "House Manager"
       name: "LaConya Robinson"
       person_id: "64466"
+    - role: "Roundabout General Manager"
+      name: "Sydney Davolos"
+      person_id: "102532"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "Production Assistant"
+      name: "Timothy Semon"
+      person_id: "105099"
+    - role: "Production Assistant"
+      name: "David Solomon"
+      person_id: "22299"
+    - role: "Production Assistant"
+      name: "Brendan Clifford"
+      person_id: "12735"
+    - role: "Italian Language Coach"
+      name: "Franco D'Allesandro"
+      person_id: "35130"
   orchestra:
     - instrument: "oboe, english horn, piccolo, clarinet, alto sax"
       performer: "Andrew Shreeves"
@@ -1300,8 +1300,8 @@ No guest appearances recorded.
 | Composer | Stephen Sondheim |
 | Lyricist | Stephen Sondheim |
 | Music Orchestrations | Michael Starobin |
-| Music orchestrated by | Michael Starobin |
 | Musical Director | Paul Gemignani |
+| Orchestrator | Michael Starobin |
 | lyricist | Stephen Sondheim |
 | musical director | Paul Gemignani |
 | orchestrator | Michael Starobin |
@@ -1332,20 +1332,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Maiko Matsushima |
+| Assistant Costume Design by | Maiko Matsushima |
 | Assistant Costume Designer | Maiko Matsushima |
-| Assistant Lighting Design | Scott Davis |
+| Assistant Lighting Design by | Scott Davis |
 | Assistant Lighting Designer | Scott Davis |
-| Assistant Projection Design | Jacob Daniel Pinholster |
+| Assistant Projection Design by | Jacob Daniel Pinholster |
 | Assistant Projection Designer | Jacob Daniel Pinholster |
-| Assistant Scenic Design | Antje Ellermann, Jenny B Sawyers, Michael Byrnes |
 | Assistant Set Designer | Antje Ellermann, Daniel Meeker, Jenny Sawyers, Michael Byrnes, Todd Ivins |
-| Associate Sound Design | David Bullard |
+| Associate Sound Design by | David Bullard |
 | Associate Sound Designer | David Bullard |
 | Costume Design | Susan Hilferty |
 | Costume Designer | Susan Hilferty |
 | Hair Design | Tom Watson |
-| Hair and Wig Design by | Tom Watson |
+| Hair and Wig Designer | Tom Watson |
 | Lead Assistant Set Designer | Tobin Ost |
 | Lighting Design | Jules Fisher, Peggy Eisenhauer |
 | Lighting Designer | Jules Fisher, Peggy Eisenhauer |
@@ -1387,7 +1386,9 @@ No guest appearances recorded.
 | Dance Captain | Brandon Sean Wardell |
 | General Press Representative | Aperture Public Relations |
 | House Manager | LaConya Robinson |
+| Italian Language Coach | Franco D'Allesandro |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Jessica Johnson, Matt Polk |
+| Production Assistant | Brendan Clifford, David Solomon, Timothy Semon |
 | Production Stage Manager | William Joseph Barnes |
 | Roundabout General Manager | Sydney Beers, Sydney Davolos |
 | Roundabout Technical Supervisor | Steve Beers |

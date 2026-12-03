@@ -428,7 +428,7 @@ people:
       name: "Billie Joe Armstrong"
       person_id: "pbp-billiejoearmstrong"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Tom Kitt"
       person_id: "105470"
     - department: "music"
@@ -495,6 +495,10 @@ people:
       role: "Managing Director, Berkeley Repertory Theatre"
       name: "Susan Medak"
       person_id: "102146"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Lorin Latarro"
+      person_id: "68668"
     - department: "design"
       role: "associate lighting designer"
       name: "Aaron Sporer"
@@ -656,19 +660,19 @@ people:
       name: "Amy Jean Wright"
       person_id: "pbp-amyjeanwright"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Edward Coco"
       person_id: "27773"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Chloe Chapin"
       person_id: "17645"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Aaron Sporer"
       person_id: "505"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Ashley Hanson"
       person_id: "7479"
     - department: "design"
@@ -676,15 +680,15 @@ people:
       name: "Dan Scully"
       person_id: "20743"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Damon Pelletier"
       person_id: "20592"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Janice Lopez"
       person_id: "52991"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Benjamin Travis"
       person_id: "9453"
   producers:
@@ -778,30 +782,6 @@ people:
     - role: "Associate Producer"
       name: "Christopher Maring"
       person_id: "pbp-christophermaring"
-    - role: "Producer"
-      name: "Tom Hulce & Ira Pittelman"
-      person_id: "ibdbp-tomhulceirapittelman"
-    - role: "Producer"
-      name: "Ruth and Stephen Hendel"
-      person_id: "ibdbp-ruthandstephenhendel"
-    - role: "Producer"
-      name: "Vivek J. Tiwary and Gary Kaplan"
-      person_id: "ibdbp-vivekjtiwaryandgarykaplan"
-    - role: "Producer"
-      name: "Aged In Wood and Burnt Umber"
-      person_id: "ibdbp-agedinwoodandburntumber"
-    - role: "Producer"
-      name: "HOP Theatricals and Jeffrey Finn"
-      person_id: "ibdbp-hoptheatricalsandjeffreyfinn"
-    - role: "Producer"
-      name: "Bensinger Filerman and Moellenberg Taylor"
-      person_id: "ibdbp-bensingerfilermanandmoellenbergtaylor"
-    - role: "Producer"
-      name: "Allan S. Gordon and Elan V. McAllister"
-      person_id: "ibdbp-allansgordonandelanvmcallister"
-    - role: "Associate Producer"
-      name: "Lorenzo Thione and Jay Kuo"
-      person_id: "ibdbp-lorenzothioneandjaykuo"
   crew:
     - role: "general manager"
       name: "Abbie M Strassler"
@@ -908,6 +888,15 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Moving Light Programmer"
+      name: "Victor Seastone"
+      person_id: "107234"
+    - role: "Musical Coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
+    - role: "Assistant Synthesizer Programmer"
+      name: "Bryan Cook"
+      person_id: "pbp-bryancook"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
@@ -1657,9 +1646,9 @@ No guest appearances recorded.
 | Music Director | Carmel Dean |
 | Music Orchestrations | Tom Kitt |
 | Music Supervisor | Tom Kitt |
-| Music orchestrated by | Tom Kitt |
 | Musical Director | Carmel Dean |
 | Musical Supervisor | Tom Kitt |
+| Orchestrator | Tom Kitt |
 | associate conductor | Jared Stein |
 | music arranger | Tom Kitt |
 
@@ -1669,6 +1658,7 @@ No guest appearances recorded.
 | --- | --- |
 | Artistic Director, Berkeley Repertory Theatre | Tony Taccone |
 | Assistant Director | Austin Regan |
+| Associate Choreographed by | Lorin Latarro |
 | Associate Choreographer | Lorin Latarro |
 | Associate Director | Johanna McKeon |
 | Choreographer | Steven Hoggett |
@@ -1683,19 +1673,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Janice Lopez |
+| Assistant Costume Design by | Janice Lopez |
 | Assistant Costume Designer | Janice Lopez |
-| Assistant Lighting Design | Benjamin Travis |
+| Assistant Lighting Design by | Benjamin Travis |
 | Assistant Lighting Designer | Benjamin Travis |
-| Assistant Scenic Design | Damon Pelletier |
+| Assistant Scenic Design by | Damon Pelletier |
 | Assistant Set Designer | Damon Pelletier |
-| Associate Costume Design | Chloe Chapin |
+| Associate Costume Design by | Chloe Chapin |
 | Associate Costume Designer | Chloe Chapin |
-| Associate Lighting Design | Aaron Sporer |
+| Associate Lighting Design by | Aaron Sporer |
 | Associate Lighting Designer | Aaron Sporer |
-| Associate Scenic Design | Edward Coco |
+| Associate Scenic Design by | Edward Coco |
 | Associate Set Designer | Edward Coco |
-| Associate Sound Design | Ashley Hanson |
+| Associate Sound Design by | Ashley Hanson |
 | Associate Sound Designer | Ashley Hanson |
 | Associate Video/Projection Design | Dan Scully |
 | Associate Video/Projection Designer | Dan Scully |
@@ -1736,8 +1726,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Christopher Maring, Jay Kuo, Lorenzo Thione, Lorenzo Thione and Jay Kuo, Pat Magnarella, SenovvA, Tix Productions, Tracy Straus and Barney Straus |
-| Producer | Aged In Wood and Burnt Umber, Aged in Wood, Allan S. Gordon, Allan S. Gordon and Elan V. McAllister, Bensinger Filerman and Moellenberg Taylor, Berkeley Repertory Theatre, Burnt Umber Productions, Carl Moellenberg, Chris Bensinger, Deborah Barrera, Elan McAllister, Gary Kaplan, HOP Theatricals and Jeffrey Finn, Hop Theatricals, Ira Pittelman, Jeffrey Finn, Larry Welk, Latitude Link, Michael Filerman, Ruth Hendel, Ruth and Stephen Hendel, Scott M. Delman, Stephen Hendel, Tom Hulce, Tom Hulce & Ira Pittelman, Vivek J. Tiwary, Vivek J. Tiwary and Gary Kaplan |
+| Associate Producer | Christopher Maring, Jay Kuo, Lorenzo Thione, Pat Magnarella, SenovvA, Tix Productions, Tracy Straus and Barney Straus |
+| Producer | Aged in Wood, Allan S. Gordon, Berkeley Repertory Theatre, Burnt Umber Productions, Carl Moellenberg, Chris Bensinger, Deborah Barrera, Elan McAllister, Gary Kaplan, Hop Theatricals, Ira Pittelman, Jeffrey Finn, Larry Welk, Latitude Link, Michael Filerman, Ruth Hendel, Scott M. Delman, Stephen Hendel, Tom Hulce, Vivek J. Tiwary |
 | associate producer | Tix Productions |
 | producer | Larry Welk |
 | producer (in association with) | John Pinckard |
@@ -1750,6 +1740,7 @@ No guest appearances recorded.
 | Assistant Company Manager | Rachel Scheer |
 | Assistant Dance Captain | Ben Thompson |
 | Assistant Stage Manager | Bethany Russell |
+| Assistant Synthesizer Programmer | Bryan Cook |
 | Casting | Carrie Gardner, Carrie Gardner C.S.A., Jim Carnahan, Jim Carnahan C.S.A. |
 | Company Manager | Kimberly Helms |
 | Dance Captain | Lorin Latarro |
@@ -1757,7 +1748,9 @@ No guest appearances recorded.
 | General Press Representative | The Hartman Group |
 | Interactive Marketing | Situation Interactive |
 | Marketing | Type A Marketing |
+| Moving Light Programmer | Victor Seastone |
 | Music Preparation | Colleen Darnall |
+| Musical Coordinator | Michael Keller |
 | Press Representative | Alyssa Hart, Leslie Papa, Michael Hartman |
 | Production Stage Manager | James Harker |
 | Stage Manager | Freda Farrell |

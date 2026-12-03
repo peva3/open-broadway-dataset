@@ -117,6 +117,42 @@ people:
       role: "Associate Sound Design"
       name: "ien DeNio"
       person_id: "pbp-iendenio"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Takeshi Kata"
+      person_id: "102947"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ben Stanton"
+      person_id: "9304"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jill Bc Du Boff"
+      person_id: "55367"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Caite Hevner"
+      person_id: "13967"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Mikiko Suzuki MacAdams"
+      person_id: "79669"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Jungah Han"
+      person_id: "pbp-jungahhan"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Adam Honoré"
+      person_id: "pbp-adamhonore"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "ien DeNio"
+      person_id: "pbp-iendenio"
+    - department: "design"
+      role: "Assistant Projection Design by"
+      name: "Brian Pacelli"
+      person_id: "pbp-brianpacelli"
   producers:
     - role: "producer"
       name: "Jeffrey Seller"
@@ -160,6 +196,9 @@ people:
     - role: "Executive Producer"
       name: "Maggie Brohn"
       person_id: "71617"
+    - role: "Producer"
+      name: "Spencer Ross"
+      person_id: "ibdbp-spencerross"
   crew:
     - role: "general manager"
       name: "Baseline Theatrical"
@@ -194,6 +233,21 @@ people:
     - role: "Advertising"
       name: "RPM"
       person_id: "pbp-rpm"
+    - role: "Moving Light Programmer"
+      name: "Colin Scott"
+      person_id: "ibdbp-colinscott"
+    - role: "General Manager"
+      name: "Baseline Theatrical"
+      person_id: "8650"
+    - role: "General Manager"
+      name: "Nick Lugo"
+      person_id: "84688"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
+    - role: "Press Representative"
+      name: "Rubenstein"
+      person_id: "pbp-rubenstein"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -394,13 +448,21 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Projection Design | Brian Pacelli |
+| Assistant Projection Design by | Brian Pacelli |
 | Associate Lighting Design | Adam Honoré |
+| Associate Lighting Design by | Adam Honoré |
 | Associate Scenic Design | Jungah Han, Mikiko Suzuki MacAdams |
+| Associate Scenic Design by | Jungah Han, Mikiko Suzuki MacAdams |
 | Associate Sound Design | ien DeNio |
+| Associate Sound Design by | ien DeNio |
 | Lighting Design | Ben Stanton |
+| Lighting Designer | Ben Stanton |
 | Projection Design | Caite Hevner |
+| Projection Designer | Caite Hevner |
 | Scenic Design | Takeshi Kata |
+| Scenic Designer | Takeshi Kata |
 | Sound Design | Jill Bc Du Boff |
+| Sound Designer | Jill Bc Du Boff |
 | lighting designer | Ben Stanton |
 | projection designer | Caite Hevner |
 | scenic designer | Takeshi Kata |
@@ -411,7 +473,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Maggie Brohn |
-| Producer | Andrew O'Connor, Atlantic Theater Company, Derren Brown, J.J. Abrams, Jeffrey Seller, Michael Vine, Mirvish Productions, Oliver Roth, Paul Sandler, Spencer B. Ross, Thomas Kail, Vaudeville NY Limited |
+| Producer | Andrew O'Connor, Atlantic Theater Company, Derren Brown, J.J. Abrams, Jeffrey Seller, Michael Vine, Mirvish Productions, Oliver Roth, Paul Sandler, Spencer B. Ross, Spencer Ross, Thomas Kail, Vaudeville NY Limited |
 | producer | Jeffrey Seller |
 
 ## Stage Crew
@@ -421,10 +483,13 @@ No music credits recorded.
 | Advertising | RPM |
 | Assistant General Manager | Dylan Pager |
 | Company Manager | James Viggiano |
+| General Manager | Baseline Theatrical, Nick Lugo |
 | General Press Representative | Rubenstein |
-| Press Representative | Alexis Reynolds, Amy Jacobs, Juliana Hannett, Nicole Suder |
+| Moving Light Programmer | Colin Scott |
+| Press Representative | Alexis Reynolds, Amy Jacobs, Juliana Hannett, Nicole Suder, Rubenstein |
 | Production Stage Manager | Cynthia Cahill |
 | Stage Manager | Stephen Milosevich |
+| Technical Supervisor | Hudson Theatrical Associates |
 | general manager | Baseline Theatrical |
 
 ## Orchestra
@@ -486,4 +551,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/derren-brown-secretcort-theatre-2019-2020): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/derren-brown-secret-522958): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

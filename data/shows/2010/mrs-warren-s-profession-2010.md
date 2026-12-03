@@ -136,6 +136,10 @@ people:
       role: "Playwright"
       name: "George Bernard Shaw"
       person_id: "38378"
+    - department: "writing"
+      role: "Writer"
+      name: "George Bernard Shaw"
+      person_id: "38378"
     - department: "direction"
       role: "assistant director"
       name: "Alexander Greenfield"
@@ -288,6 +292,50 @@ people:
       role: "Assistant Lighting Designer"
       name: "Peter Hoerburger"
       person_id: "89225"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Designer"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Frank McCullough"
+      person_id: "35747"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "brandon wolcott"
+      person_id: "112665"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Lauren Alvarez"
+      person_id: "65057"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Jeffrey Hinchee"
+      person_id: "54304"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Nicole Moody"
+      person_id: "84789"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Peter Hoerburger"
+      person_id: "89225"
   producers:
     - role: "Producer"
       name: "Roundabout Theatre Company"
@@ -362,6 +410,24 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Company Manager"
+      name: "Carly DiFulvio"
+      person_id: "14574"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "Casting"
+      name: "Carrie Gardner C.S.A."
+      person_id: "15108"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -576,16 +642,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design by | Nicole Moody |
 | Assistant Costume Designer | Nicole Moody |
+| Assistant Lighting Design by | Peter Hoerburger |
 | Assistant Lighting Designer | Peter Hoerburger |
+| Assistant Scenic Design by | Jeffrey Hinchee, Lauren Alvarez |
 | Assistant Scenic Designer | Jeffrey Hinchee, Lauren Alvarez |
 | Assistant to the Costume Designer | Ryan Park |
+| Associate Scenic Design by | Frank McCullough |
 | Associate Scenic Designer | Frank McCullough |
+| Associate Sound Design by | brandon wolcott |
 | Associate Sound Designer | brandon wolcott |
 | Costume Design | Catherine Zuber |
+| Costume Designer | Catherine Zuber |
 | Hair and Wig Design | Tom Watson |
+| Hair and Wig Designer | Tom Watson |
 | Lighting Design | Kenneth Posner |
+| Lighting Designer | Kenneth Posner |
+| Scenic Designer | Scott Pask |
 | Sound Design | David Van+Tieghem |
+| Sound Designer | David Van+Tieghem |
 | assistant costume designer | Nicole Moody |
 | assistant lighting designer | Peter Hoerburger |
 | assistant scenic designer | Jeffrey Hinchee |
@@ -608,12 +684,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Additional Dialect Coaching | Deborah Hecht |
-| Advertising | SpotCo |
-| Company Manager | Carly DiFulvio Allen |
+| Advertising | SPOTCo, Inc., SpotCo |
+| Casting | Carrie Gardner C.S.A., Jim Carnahan C.S.A. |
+| Company Manager | Carly DiFulvio, Carly DiFulvio Allen |
 | General Manager | Rebecca Habel |
-| General Press Representative | Aperture Public Relations |
+| General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Interactive Marketing | Situation Interactive |
 | Press Representative | Adrian Bryan Brown, Amy Kass, Jessica Johnson, Matt Polk |
+| Production Manager | Aurora Productions |
 | Production Stage Manager | James FitzSimmons |
 | Roundabout General Manager | Sydney Beers |
 | Stage Manager | Bryce McDonald |
@@ -689,4 +767,5 @@ However, her opinion changes when Vivie discovers that her mother continues to o
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Mrs. Warren's Profession](https://en.wikipedia.org/wiki/Mrs._Warren%27s_Profession) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/mrs-warrens-profession-american-airlines-theatre-vault-0000013665): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/mrs-warrens-profession-488367): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

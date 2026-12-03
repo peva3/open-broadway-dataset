@@ -463,11 +463,11 @@ people:
       name: "Lin Manuel Miranda"
       person_id: "67693"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Tom Kitt"
       person_id: "105470"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Alex Lacamoire"
       person_id: "2509"
     - department: "music"
@@ -510,6 +510,10 @@ people:
       role: "Assistant Director"
       name: "Holly Anne Ruggiero"
       person_id: "47164"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Stephanie Klemons"
+      person_id: "101147"
     - department: "design"
       role: "costume designer"
       name: "Andrea Lauer"
@@ -623,39 +627,39 @@ people:
       name: "Brian Ronan"
       person_id: "12938"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Charles G LaPointe"
       person_id: "16325"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Amanda Stephens"
       person_id: "pbp-amandastephens"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Amanda Whidden"
       person_id: "4208"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Peter Hoerburger"
       person_id: "89225"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Keith Caggiano"
       person_id: "62966"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Cody Spencer"
       person_id: "19254"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Tristan Raines"
       person_id: "pbp-tristanraines"
     - department: "design"
-      role: "Assistant Hair Design"
+      role: "Assistant Hair Design by"
       name: "Leah Loukas"
       person_id: "65503"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Grant Wilcoxen"
       person_id: "pbp-grantwilcoxen"
   producers:
@@ -690,14 +694,8 @@ people:
       name: "Megan Larche Dominick"
       person_id: "pbp-meganlarchedominick"
     - role: "Producer"
-      name: "Universal Stage Productions/Glenn Ross"
+      name: "Universal Stage Productions / Glenn Ross"
       person_id: "ibdbp-universalstageproductionsglennross"
-    - role: "Producer"
-      name: "Beacon Communications/Armyan Bernstein & Charlie Lyons"
-      person_id: "ibdbp-beaconcommunicationsarmyanbernsteincharlielyons"
-    - role: "Associate Producer"
-      name: "Megan Larche"
-      person_id: "77962"
   crew:
     - role: "Music Preparation"
       name: "Emily Grishman Music Preparation"
@@ -777,6 +775,15 @@ people:
     - role: "General Manager"
       name: "321 Theatrical Management"
       person_id: "88"
+    - role: "Musical Coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
+    - role: "Synthesizer Programmer"
+      name: "Randy Cohen"
+      person_id: "91355"
+    - role: "Dance Captain"
+      name: "Rod Harrelson"
+      person_id: "95256"
     - role: "Press Representative"
       name: "The Hartman Group"
       person_id: "103794"
@@ -1280,9 +1287,9 @@ No guest appearances recorded.
 | Conductor | Dave Pepin |
 | Lyricist | Amanda Green, Lin Manuel Miranda |
 | Music Director | Dave Pepin |
-| Music orchestrated by | Alex Lacamoire, Tom Kitt |
 | Musical Director | Dave Pepin |
 | Musical Supervisor | Alex Lacamoire |
+| Orchestrator | Alex Lacamoire, Tom Kitt |
 | composer | Lin Manuel Miranda |
 | music supervisor | Alex Lacamoire |
 | orchestrator | Tom Kitt |
@@ -1292,6 +1299,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Holly Anne Ruggiero |
+| Associate Choreographed by | Stephanie Klemons |
 | Associate Choreographer | Stephanie Klemons |
 | Choreographer | Andy Blankenbuehler |
 | Director | Andy Blankenbuehler |
@@ -1301,27 +1309,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Tristan Raines |
+| Assistant Costume Design by | Tristan Raines |
 | Assistant Costume Designer | Tristan Raines |
-| Assistant Hair Design | Leah Loukas |
+| Assistant Hair Design by | Leah Loukas |
 | Assistant Hair Designer | Leah J Loukas |
-| Assistant Lighting Design | Grant Wilcoxen |
+| Assistant Lighting Design by | Grant Wilcoxen |
 | Assistant Lighting Designer | Grant Wilcoxen |
 | Assistant to the Lighting Designer | Jamie Roderick |
 | Assistant to the Scenic Designer | Stephen Edwards |
-| Associate Costume Design | Amanda Whidden |
+| Associate Costume Design by | Amanda Whidden |
 | Associate Costume Designer | Amanda Whidden |
-| Associate Lighting Design | Peter Hoerburger |
+| Associate Lighting Design by | Peter Hoerburger |
 | Associate Lighting Designer | Peter Hoerburger |
-| Associate Scenic Design | Amanda Stephens |
+| Associate Scenic Design by | Amanda Stephens |
 | Associate Scenic Designer | Amanda Stephens |
-| Associate Sound Design | Cody Spencer, Keith Caggiano |
+| Associate Sound Design by | Cody Spencer, Keith Caggiano |
 | Associate Sound Designer | Cody Spencer, Keith Caggiano |
 | Associate Video Designer | Daniel Brodie |
 | Costume Design | Andrea Lauer |
 | Costume Designer | Andrea Lauer |
 | Hair and Wig Design | Charles G LaPointe |
-| Hair and Wig Design by | Charles G LaPointe |
+| Hair and Wig Designer | Charles G LaPointe |
 | Lighting Design | Jason Lyons |
 | Lighting Designer | Jason Lyons |
 | Scenic Design | David Korins |
@@ -1341,9 +1349,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Megan Larche, Megan Larche Dominick |
+| Associate Producer | Megan Larche Dominick |
 | Executive Producer | Kristin Caskey, Mike Isaacson |
-| Producer | Armyan Bernstein, Beacon Communications, Beacon Communications/Armyan Bernstein & Charlie Lyons, Charlie Lyons, Glenn Ross, Universal Stage Productions/Glenn Ross, Universal Theatrical Group |
+| Producer | Armyan Bernstein, Beacon Communications, Charlie Lyons, Glenn Ross, Universal Stage Productions / Glenn Ross, Universal Theatrical Group |
 | associate producer | Megan Larche |
 | producer | Glenn Ross |
 
@@ -1358,18 +1366,20 @@ No guest appearances recorded.
 | Assistant Stunt Captain | Billie Sue Roe |
 | Casting | Rachel Hoffman, Rachel Hoffman CSA, Telsey + Company |
 | Company Manager | Michael Bolgar |
-| Dance Captain | Adrianna Parson |
+| Dance Captain | Adrianna Parson, Rod Harrelson |
 | Dance and Stunt Captain | Rod Harrelson |
 | Digital Marketing | Situation Interactive |
 | General Manager | 321 Theatrical Management |
 | General Press Representative | The Hartman Group |
 | Marketing Direction | Anne Rippey, Type A Marketing |
 | Music Preparation | Emily Grishman Music Preparation |
+| Musical Coordinator | Michael Keller |
 | Press Representative | Leslie Papa, Matt Ross, Michael Hartman, Nicole Capatasto, The Hartman Group, Whitney Holden Gore |
 | Production Stage Manager | Bonnie Panson |
 | Production Supervisor | Lisa Dawn Cave |
 | Stage Manager | Ryan J. Bell |
 | Stunt Captain | Billie Sue Roe |
+| Synthesizer Programmer | Randy Cohen |
 | Technical Supervisor | Jake Bell |
 
 ## Orchestra

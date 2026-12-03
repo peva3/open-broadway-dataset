@@ -681,9 +681,9 @@ people:
       name: "Gabriela Garcia"
       person_id: "pbp-gabrielagarcia"
     - department: "direction"
-      role: "Assistant Director"
-      name: "David Solomon"
-      person_id: "22299"
+      role: "Assistant Choreographed by"
+      name: "Peter Gregus"
+      person_id: "89190"
     - department: "design"
       role: "assistant costume designer"
       name: "Derek Moreno"
@@ -749,6 +749,10 @@ people:
       name: "Herrick Goldman"
       person_id: "46888"
     - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Susan Nicholson"
+      person_id: "pbp-susannicholson"
+    - department: "design"
       role: "Costume Designer"
       name: "Michael Growler"
       person_id: "78735"
@@ -756,6 +760,10 @@ people:
       role: "Sound Designer"
       name: "Shannon Slaton"
       person_id: "99500"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Derek Moreno"
+      person_id: "23126"
     - department: "design"
       role: "Make-up Designer"
       name: "Make Up For Ever"
@@ -1127,8 +1135,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Peter Gregus |
 | Assistant Choreographer | Peter Gregus |
-| Assistant Director | Dave Solomon, David Solomon, Michael O'Donnell |
+| Assistant Director | Dave Solomon, Michael O'Donnell |
 | Assistant to the Choreographer | Gabriela Garcia |
 | Choreographer | Denis Jones |
 | Director | Mark S Hoebee |
@@ -1140,7 +1149,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Derek Moreno |
+| Assistant Costume Design by | Derek Moreno |
 | Associate Lighting Design | Susan Nicholson |
+| Associate Lighting Design by | Susan Nicholson |
 | Costume Design | Michael Growler |
 | Costume Designer | Michael Growler |
 | Lighting Design | Herrick Goldman |

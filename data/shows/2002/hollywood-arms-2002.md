@@ -343,7 +343,19 @@ people:
       name: "Michael Bodeen"
       person_id: "pbp-michaelbodeen"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Lighting Design by"
+      name: "Burke J Wilmore"
+      person_id: "13496"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Cherie Trotter"
+      person_id: "17478"
+    - department: "design"
+      role: "Associate Scenic Design by"
       name: "Hector Fernandez"
       person_id: "44904"
   producers:
@@ -365,9 +377,6 @@ people:
     - role: "Associate Producer"
       name: "Ostar Productions"
       person_id: "86294"
-    - role: "Associate Producer"
-      name: "OSTAR Enterprises"
-      person_id: "85635"
   crew:
     - role: "associate general manager"
       name: "Aaron Lustbader"
@@ -697,9 +706,12 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Scenic Design | Hector Fernandez |
 | Associate Costume Design | Cherie Trotter |
+| Associate Costume Design by | Cherie Trotter |
 | Associate Lighting Design | Burke J Wilmore |
-| Associate Scenic Design | Hector Fernandez |
+| Associate Lighting Design by | Burke J Wilmore |
+| Associate Scenic Design by | Hector Fernandez |
 | Associate Sound Design | Christopher Cronin |
+| Associate Sound Design by | Christopher Cronin |
 | Costume Design | Judith Dolan |
 | Costume Designer | Judith Dolan |
 | Lighting Design | Howell Binkley |
@@ -721,7 +733,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | OSTAR Enterprises, Ostar Productions |
+| Associate Producer | Ostar Productions |
 | Producer | Arielle Tepper, Harold Prince |
 | associate producer | OSTAR Enterprises |
 | producer | Harold Prince |

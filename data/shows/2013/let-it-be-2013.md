@@ -155,6 +155,10 @@ people:
       role: "U.S. Director"
       name: "John Maher"
       person_id: "58047"
+    - department: "direction"
+      role: "Creative Director"
+      name: "Scott Christensen"
+      person_id: "98945"
     - department: "design"
       role: "Scenic Design"
       name: "Tim McQuillen-Wright"
@@ -242,7 +246,7 @@ people:
       person_id: "101508"
     - role: "Associate General Manager"
       name: "David Roth"
-      person_id: "pbp-davidroth"
+      person_id: "ibdbp-davidroth"
     - role: "Associate General Manager"
       name: "Danielle Saks"
       person_id: "pbp-daniellesaks"
@@ -270,9 +274,12 @@ people:
     - role: "General Manager"
       name: "Bespoke Theatricals"
       person_id: "10137"
-    - role: "Press & PR"
-      name: "The Hartman Group"
-      person_id: "103794"
+    - role: "Technical Supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
+    - role: "Technical Supervisor"
+      name: "Pat Sullivan"
+      person_id: "86871"
     - role: "Advertising"
       name: "AKA"
       person_id: "pbp-aka"
@@ -437,6 +444,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Creative Director | Scott Christensen |
 | Director | John Maher |
 | Production & Creative Director | Scott Christensen |
 | U.S. Director | John Maher |
@@ -477,11 +485,10 @@ No guest appearances recorded.
 | General Manager | Bespoke Theatricals |
 | General Press Representative | The Hartman Group |
 | Marketing | AKA |
-| Press & PR | The Hartman Group |
 | Press Representative | Matt Ross, Michael Hartman, Nicole Capatasto |
 | Production Photographer | Chad Batka |
 | Production Stage Manager | Bonnie L Becker |
-| Technical Supervisor | Arthur P Siccardi, Patrick Sullivan |
+| Technical Supervisor | Arthur P Siccardi, Arthur Siccardi, Pat Sullivan, Patrick Sullivan |
 | general manager | Bespoke Theatricals |
 
 ## Orchestra

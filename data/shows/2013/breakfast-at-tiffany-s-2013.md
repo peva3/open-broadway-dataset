@@ -458,27 +458,27 @@ people:
       name: "Wendall K Harrington"
       person_id: "109666"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Erica Hemminger"
       person_id: "31299"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Scott Traugott"
       person_id: "99074"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Angela M Kahler"
       person_id: "4966"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Gina Scherr"
       person_id: "40603"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Chris Cronin"
       person_id: "17689"
     - department: "design"
-      role: "Associate Projection Design"
+      role: "Associate Projection Design by"
       name: "Michael Clark"
       person_id: "78539"
     - department: "design"
@@ -525,9 +525,6 @@ people:
     - role: "Associate Producer"
       name: "Adam Parr"
       person_id: "pbp-adamparr"
-    - role: "Producer"
-      name: "Colin Ingram & Donovan Mannato"
-      person_id: "ibdbp-coliningramdonovanmannato"
   crew:
     - role: "general manager"
       name: "Bespoke Theatricals"
@@ -589,6 +586,9 @@ people:
     - role: "Integrated Marketing & Sponsorships"
       name: "Indomitable Entertainment"
       person_id: "pbp-indomitableentertainment"
+    - role: "Moving Light Programmer"
+      name: "Marc Polimeni"
+      person_id: "72042"
     - role: "General Manager"
       name: "Bespoke Theatricals"
       person_id: "10137"
@@ -598,9 +598,6 @@ people:
     - role: "Casting"
       name: "Zoe E. Rotter, C.S.A."
       person_id: "ibdbp-zoeerottercsa"
-    - role: "Press Representative"
-      name: "O+M Co"
-      person_id: "85596"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
@@ -827,15 +824,15 @@ No music credits recorded.
 | Assistant Costume Designer | Angela Kahler |
 | Assistant Projection Designer | Olivia Sebesky |
 | Assistant to the Projection Designer | Timothy Reed |
-| Associate Costume Design | Angela M Kahler, Scott Traugott |
+| Associate Costume Design by | Angela M Kahler, Scott Traugott |
 | Associate Costume Designer | Scott Traugott |
-| Associate Lighting Design | Gina Scherr |
+| Associate Lighting Design by | Gina Scherr |
 | Associate Lighting Designer | Gina Scherr |
-| Associate Projection Design | Michael Clark |
+| Associate Projection Design by | Michael Clark |
 | Associate Projection Designer | Michael Clark |
-| Associate Scenic Design | Erica Hemminger |
+| Associate Scenic Design by | Erica Hemminger |
 | Associate Set Designer | Erica Hemminger |
-| Associate Sound Design | Chris Cronin |
+| Associate Sound Design by | Chris Cronin |
 | Associate Sound Designer | Christopher Cronin |
 | Costume Design | Colleen Atwood |
 | Costume Designer | Colleen Atwood |
@@ -866,7 +863,7 @@ No music credits recorded.
 | --- | --- |
 | Associate Producer | Adam Parr, Ilene Starger, May Chu, Michael Fong/John Schmidt, Robert L. Hutt |
 | Lead Producer | Colin Ingram |
-| Producer | Colin Ingram & Donovan Mannato, Dominic Ianno, Donovan Mannato, Geoffrey Thomas, Paul Edwards, Stephane Bibeau |
+| Producer | Dominic Ianno, Donovan Mannato, Geoffrey Thomas, Paul Edwards, Stephane Bibeau |
 | producer | Geoffrey Thomas |
 | producer (in association with) | Ilene Starger |
 
@@ -886,7 +883,8 @@ No music credits recorded.
 | Integrated Marketing & Sponsorships | Indomitable Entertainment |
 | Integrated Marketing and Sponsorships | Indomitable Entertainment |
 | Marketing | SPOTCo, Inc. |
-| Press Representative | Michael Jorgensen, O+M Co, Rick Miramontez, Ryan Ratelle |
+| Moving Light Programmer | Marc Polimeni |
+| Press Representative | Michael Jorgensen, Rick Miramontez, Ryan Ratelle |
 | Props Supervisor | Kathy FabianPropstar |
 | Stage Manager | J Philip Bassett |
 | Technical Supervisor | Hudson Theatrical Associates, Neil A Mazzella |

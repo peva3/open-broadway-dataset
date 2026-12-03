@@ -609,7 +609,7 @@ people:
       name: "Timothy Mason"
       person_id: "105082"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Michael Starobin"
       person_id: "79203"
     - department: "music"
@@ -688,6 +688,10 @@ people:
       role: "Choreography Re-Staged by"
       name: "Bob Richard"
       person_id: "12130"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Shane Rhoades"
+      person_id: "99477"
     - department: "design"
       role: "sound designer"
       name: "ACME Sound Partners"
@@ -821,15 +825,7 @@ people:
       name: "ACME Sound Partners"
       person_id: "444"
     - department: "design"
-      role: "Sound Designer"
-      name: "Nevin Steinberg"
-      person_id: "84483"
-    - department: "design"
-      role: "Special Effects Designer"
-      name: "Gregory Meeh"
-      person_id: "41991"
-    - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Thomas Augustine"
       person_id: "104342"
     - department: "design"
@@ -837,33 +833,37 @@ people:
       name: "Angelina Avallone"
       person_id: "5008"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Eric Renschler"
       person_id: "31232"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Yoshinori Tanakura"
       person_id: "112316"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "D M Wood"
       person_id: "20355"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Nancy Palmatier"
       person_id: "83559"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Chris Meyers"
       person_id: "17741"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Jeffrey Yoshi Lee"
+      person_id: "54371"
+    - department: "design"
+      role: "Special Effects Designer"
+      name: "Gregory Meeh"
+      person_id: "41991"
     - department: "design"
       role: "Assistant Special Effects Designer"
       name: "Jeremy Chernick"
       person_id: "54717"
-    - department: "design"
-      role: "Assistant Sound Design"
-      name: "Jeffrey Yoshi Lee"
-      person_id: "54371"
   producers:
     - role: "executive producer"
       name: "James Sanna"
@@ -920,7 +920,7 @@ people:
       name: "Bernie Abrams"
       person_id: "ibdbp-bernieabrams"
     - role: "Producer"
-      name: "Spark Productions/Maximum Entertainment/Jonathan Reinis"
+      name: "Spark Productions / Maximum Entertainment / Jonathan Reinis"
       person_id: "ibdbp-sparkproductionsmaximumentertainmentjonathanreinis"
   crew:
     - role: "press representative"
@@ -1028,6 +1028,12 @@ people:
     - role: "Advertising"
       name: "Margeotes Fertitta Powell"
       person_id: "72759"
+    - role: "Assistant General Manager"
+      name: "Kathryn Schwarz"
+      person_id: "62688"
+    - role: "Musical Coordinator"
+      name: "Seymour Red Press"
+      person_id: "99389"
     - role: "Press Representative"
       name: "Alison Brod Public Relations"
       person_id: "pbp-alisonbrodpublicrelations"
@@ -1396,9 +1402,9 @@ No guest appearances recorded.
 | Dance Music Arrangements | David Krane |
 | Incidental Music | Joshua Rosenblum |
 | Lyricist | Timothy Mason |
-| Music orchestrated by | Michael Starobin |
 | Musical Director | Joshua Rosenblum |
 | Orchestrations | Michael Starobin |
+| Orchestrator | Michael Starobin |
 | Original Composer of "You're a Mean One, Mr. Grinch" and "Welcome, Christmas" | Albert Hague |
 | Vocal Arrangements | Joshua Rosenblum |
 | Vocal arrangements by | Joshua Rosenblum |
@@ -1414,6 +1420,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Artistic Director, Old Globe Theatre | Jack O'Brien |
+| Assistant Choreographed by | Shane Rhoades |
 | Assistant Choreographer | Shane Rhoades |
 | Assistant Director | West Hyler |
 | Associate Technical Director | Bradley Thompson |
@@ -1436,24 +1443,24 @@ No guest appearances recorded.
 | 1st assistant lighting designer | Benjamin Travis |
 | 2nd Assistant Lighting Designer | Keri Thibodeau |
 | 2nd assistant lighting designer | Keri Thibodeau |
-| Assistant Costume Design | Chris Meyers |
+| Assistant Costume Design by | Chris Meyers |
 | Assistant Costume Designer | Christine Meyers |
-| Assistant Scenic Design | Yoshinori Tanakura |
+| Assistant Scenic Design by | Yoshinori Tanakura |
 | Assistant Scenic Designer | Yoshinori Tanokura |
-| Assistant Sound Design | Jeffrey Yoshi Lee |
+| Assistant Sound Design by | Jeffrey Yoshi Lee |
 | Assistant Sound Designer | Jeffrey Yoshi Lee |
 | Assistant Special Effects Designer | Jeremy Chernick |
-| Associate Costume Design | Nancy Palmatier |
+| Associate Costume Design by | Nancy Palmatier |
 | Associate Costume Designer | Nancy Palmatier |
-| Associate Lighting Design | D M Wood |
+| Associate Lighting Design by | D M Wood |
 | Associate Lighting Designer | D M Wood |
-| Associate Scenic Design | Eric Renschler |
+| Associate Scenic Design by | Eric Renschler |
 | Associate Scenic Designer | Eric Renschler |
 | Associate Wig Designer | Carmel Varygas |
 | Costume Design | Robert Morgan |
 | Costume Designer | Robert Morgan |
 | Hair Design | Thomas Augustine |
-| Hair and Wig Design by | Thomas Augustine |
+| Hair and Wig Designer | Thomas Augustine |
 | Lighting Design | Pat Collins |
 | Lighting Designer | Pat Collins |
 | Make-Up Design | Angelina Avallone |
@@ -1461,7 +1468,7 @@ No guest appearances recorded.
 | Scenic Design | John Lee Beatty |
 | Scenic Designer | John Lee Beatty |
 | Sound Design | ACME Sound Partners |
-| Sound Designer | ACME Sound Partners, Nevin Steinberg |
+| Sound Designer | ACME Sound Partners |
 | Special Effects Designer | Gregory Meeh |
 | Wig Design | Thomas Augustine |
 | assistant costume designer | Chris Meyers |
@@ -1484,7 +1491,7 @@ No guest appearances recorded.
 | Executive Producer | James Sanna |
 | Original Producer | The Children's Theatre Company |
 | Presenter | Target Stores |
-| Producer | Allen Spivak, Bernard Abrams, Bernie Abrams, EMI Music Publishing, Janet Pailet, Jonathan Reinis, MEP, Michael Speyer, Running Subway, Spark Productions, Spark Productions/Maximum Entertainment/Jonathan Reinis |
+| Producer | Allen Spivak, Bernard Abrams, Bernie Abrams, EMI Music Publishing, Janet Pailet, Jonathan Reinis, MEP, Michael Speyer, Running Subway, Spark Productions, Spark Productions / Maximum Entertainment / Jonathan Reinis |
 | executive producer | James Sanna |
 | presenter | Target Stores |
 | producer | Running Subway |
@@ -1499,6 +1506,7 @@ No guest appearances recorded.
 | 2nd assistant stage manager | Jordana Williams |
 | Advertising | Margeotes Fertitta Powell |
 | Assistant Company Manager | Alyssa Mann |
+| Assistant General Manager | Kathryn Schwarz |
 | Associate Company Manager | Jolie Gabler |
 | Casting | Telsey + Company |
 | Company Manager | Heidi Neven |
@@ -1506,6 +1514,7 @@ No guest appearances recorded.
 | General Manager | David Waggett, Running Subway |
 | General Press Representative | Alison Brod, Alison Brod Public Relations, Jodi Hassan, Robin Edlow |
 | Marketing | Tomm Miller |
+| Musical Coordinator | Seymour Red Press |
 | Press Representative | Alison Brod Public Relations |
 | Production Stage Manager | Michael Brunner |
 | Synthesizer Programmer | Bruce Samuels |

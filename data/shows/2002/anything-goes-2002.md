@@ -348,7 +348,7 @@ people:
       name: "Cole Porter"
       person_id: "19271"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Michael Gibson"
       person_id: "78695"
     - department: "writing"
@@ -704,9 +704,9 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Cole Porter |
 | Lyricist | Cole Porter |
-| Music orchestrated by | Michael Gibson |
 | Musical Director | David Chase |
 | Orchestrations | Michael Gibson |
+| Orchestrator | Michael Gibson |
 | composer | Cole Porter |
 | dance music arranger | Tom Fay |
 | musical director | David Chase |

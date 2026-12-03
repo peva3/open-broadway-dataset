@@ -371,39 +371,39 @@ people:
       name: "Lucy Mackinnon"
       person_id: "70034"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "A Ram Kim"
       person_id: "98"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Michelle Ridley"
       person_id: "79447"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Ken Elliott"
       person_id: "63155"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Charles Coes"
       person_id: "16096"
     - department: "design"
-      role: "Associate Projection Design"
+      role: "Associate Projection Design by"
       name: "Olivia Sebesky"
       person_id: "86025"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Rachel Nemec"
       person_id: "90860"
     - department: "design"
-      role: "Assistant Costume Design"
-      name: "Sylvania Hardesty"
-      person_id: "pbp-sylvaniahardesty"
+      role: "Assistant Costume Design by"
+      name: "Sylvana Hardesty"
+      person_id: "ibdbp-sylvanahardesty"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Stephen Dee"
       person_id: "pbp-stephendee"
     - department: "design"
-      role: "Assistant Wig Design"
+      role: "Assistant Wig Design by"
       name: "Ashley Callahan"
       person_id: "ibdbp-ashleycallahan"
   producers:
@@ -458,6 +458,9 @@ people:
     - role: "Producer"
       name: "Jon B Platt"
       person_id: "59009"
+    - role: "Producer"
+      name: "The Lowy Salpeter Company"
+      person_id: "ibdbp-thelowysalpetercompany"
   crew:
     - role: "company manager"
       name: "Edward Nelson"
@@ -498,6 +501,9 @@ people:
     - role: "Production Photographer"
       name: "Joan Marcus"
       person_id: "55972"
+    - role: "Moving Light Programmer"
+      name: "Michael Hill"
+      person_id: "ibdbp-michaelhill"
     - role: "General Manager"
       name: "Thompson Turner Productions"
       person_id: "104838"
@@ -823,23 +829,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Sylvania Hardesty |
+| Assistant Costume Design by | Sylvana Hardesty |
 | Assistant Costume Designer | Sylvania Hardesty |
-| Assistant Scenic Design | Rachel Nemec |
+| Assistant Scenic Design by | Rachel Nemec |
 | Assistant Scenic Designer | Rachel Nemec |
-| Assistant Sound Design | Stephen Dee |
+| Assistant Sound Design by | Stephen Dee |
 | Assistant Sound Designer | Stephen Dee |
-| Assistant Wig Design | Ashley Callahan |
+| Assistant Wig Design by | Ashley Callahan |
 | Assistant Wig Designer | Ashley Rae Callahan |
-| Associate Costume Design | Michelle Ridley |
+| Associate Costume Design by | Michelle Ridley |
 | Associate Costume Designer | Michelle Ridley |
-| Associate Lighting Design | Ken Elliott |
+| Associate Lighting Design by | Ken Elliott |
 | Associate Lighting Designer | Ken Elliott |
-| Associate Projection Design | Olivia Sebesky |
+| Associate Projection Design by | Olivia Sebesky |
 | Associate Projection Designer | Olivia Sebesky |
-| Associate Scenic Design | A Ram Kim |
+| Associate Scenic Design by | A Ram Kim |
 | Associate Scenic Designer | A Ram Kim |
-| Associate Sound Design | Charles Coes |
+| Associate Sound Design by | Charles Coes |
 | Associate Sound Designer | Charles Coes |
 | Costume Design | Clint Ramos |
 | Costume Designer | Clint Ramos |
@@ -867,7 +873,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Kevin Emrick |
-| Producer | Benjamin Lowy &amp; Adrian Salpeter, Franki De La Vega, Gregory Holt, Jane Bergère, John Breglio, John Gore, Jon B Platt, LaRuffa Hysell Group, Louise L. Gund, Scott M. Delman, Stuart Thompson, Tim Levy, TulchinBartner Productions |
+| Producer | Benjamin Lowy &amp; Adrian Salpeter, Franki De La Vega, Gregory Holt, Jane Bergère, John Breglio, John Gore, Jon B Platt, LaRuffa Hysell Group, Louise L. Gund, Scott M. Delman, Stuart Thompson, The Lowy Salpeter Company, Tim Levy, TulchinBartner Productions |
 | associate producer | Kevin Emrick |
 | producer | Stuart Thompson |
 | producer (executive producer, lincoln center theater) | Bernard Gersten |
@@ -882,6 +888,7 @@ No music credits recorded.
 | Company Manager | Edward J Nelson, Edward Nelson |
 | General Manager | David Turner, Thompson Turner Productions, Toni Marie Davis |
 | General Press Representative | Aperture Public Relations, Chris Boneau, Kelly Guiod, Susanne Tighe |
+| Moving Light Programmer | Michael Hill |
 | Press Representative | Boneau  Bryan Brown |
 | Production Manager | Aurora Productions |
 | Production Photographer | Joan Marcus |

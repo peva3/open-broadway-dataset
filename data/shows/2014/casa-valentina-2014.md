@@ -222,10 +222,6 @@ people:
       role: "MTC Artistic Director"
       name: "Lynne Meadow"
       person_id: "70508"
-    - department: "direction"
-      role: "Assistant Director"
-      name: "David Perlow"
-      person_id: "ibdbp-davidperlow"
     - department: "design"
       role: "hair designer"
       name: "Jason Hayes"
@@ -311,7 +307,7 @@ people:
       name: "Fitz Patton"
       person_id: "33792"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Jason P. Hayes"
       person_id: "ibdbp-jasonphayes"
     - department: "design"
@@ -319,39 +315,39 @@ people:
       name: "Jason P. Hayes"
       person_id: "ibdbp-jasonphayes"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Orit Carroll"
       person_id: "ibdbp-oritcarroll"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Richard Schurkamp"
       person_id: "93127"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Lauren Alvarez"
       person_id: "65057"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Jeffrey Hinchee"
       person_id: "54304"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Jerome Martin"
       person_id: "54823"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Kirk Fitzgerald"
       person_id: "pbp-kirkfitzgerald"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Justin Stasiw"
       person_id: "pbp-justinstasiw"
     - department: "design"
-      role: "Assistant Hair and Wig Design"
+      role: "Assistant Hair and Wig Design by"
       name: "Davion Edwards"
       person_id: "pbp-davionedwards"
     - department: "design"
-      role: "Assistant Make-Up Design"
+      role: "Assistant Make-Up Design by"
       name: "Davion Edwards"
       person_id: "pbp-davionedwards"
   producers:
@@ -440,6 +436,12 @@ people:
     - role: "Production Manager"
       name: "Joshua Helman"
       person_id: "60357"
+    - role: "Associate Production Manager"
+      name: "Bethany Weinstein"
+      person_id: "10364"
+    - role: "Assistant Production Manager"
+      name: "Steven Dalton"
+      person_id: "pbp-stevendalton"
     - role: "Casting"
       name: "Nancy Piccione"
       person_id: "83565"
@@ -780,7 +782,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Director | David Nathan Perlow, David Perlow |
+| Assistant Director | David Nathan Perlow |
 | Director | Joe Mantello |
 | MTC Artistic Director | Lynne Meadow |
 | MTC Director of Artistic Development | Jerry Patch |
@@ -796,22 +798,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Hair and Wig Design | Davion Edwards |
+| Assistant Hair and Wig Design by | Davion Edwards |
 | Assistant Hair, Wig & Make-up Designer | Davion Edwards |
-| Assistant Lighting Design | Kirk Fitzgerald |
+| Assistant Lighting Design by | Kirk Fitzgerald |
 | Assistant Lighting Designer | Kirk Fitzgerald |
-| Assistant Make-Up Design | Davion Edwards |
-| Assistant Scenic Design | Jeffrey Hinchee, Jerome Martin, Lauren Alvarez |
+| Assistant Make-Up Design by | Davion Edwards |
+| Assistant Scenic Design by | Jeffrey Hinchee, Jerome Martin, Lauren Alvarez |
 | Assistant Scenic Designer | Jeffrey Hinchee, Jerome Martin, Lauren Alvarez |
-| Assistant Sound Design | Justin Stasiw |
+| Assistant Sound Design by | Justin Stasiw |
 | Assistant Sound Designer | Justin Stasiw |
-| Associate Costume Design | Richard Schurkamp |
+| Associate Costume Design by | Richard Schurkamp |
 | Associate Costume Designer | Richard Schurkamp |
-| Associate Scenic Design | Orit Carroll |
+| Associate Scenic Design by | Orit Carroll |
 | Associate Scenic Designer | Orit Jacoby Carroll |
 | Costume Design | Rita Ryack |
 | Costume Designer | Rita Ryack |
-| Hair and Wig Design by | Jason P. Hayes |
+| Hair and Wig Designer | Jason P. Hayes |
 | Hair, Wig & Make-up Design | Jason Hayes |
 | Lighting Design | Justin Townsend |
 | Lighting Designer | Justin Townsend |
@@ -844,6 +846,8 @@ No guest appearances recorded.
 | --- | --- |
 | Additional Casting | Telsey + Company |
 | Advertising | SPOTCo, Inc., SpotCo |
+| Assistant Production Manager | Steven Dalton |
+| Associate Production Manager | Bethany Weinstein |
 | Casting | Caparelliotis Casting, Nancy Piccione |
 | Company Manager | Erin Moeller |
 | General Press Representative | Aperture Public Relations |

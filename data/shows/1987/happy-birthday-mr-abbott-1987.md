@@ -608,6 +608,10 @@ people:
       name: "Donald Pippin"
       person_id: "24351"
     - department: "music"
+      role: "Associate Musical Director"
+      name: "Nicholas Archer"
+      person_id: "84531"
+    - department: "music"
       role: "American Dance Machine Conductor"
       name: "James Raitt"
       person_id: "52064"
@@ -652,11 +656,11 @@ people:
       name: "Peter Fitzgerald"
       person_id: "89144"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Anna Louizos"
       person_id: "5609"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Stuart Duke"
       person_id: "ibdbp-stuartduke"
     - department: "design"
@@ -674,6 +678,12 @@ people:
       name: "Barry Brown"
       person_id: "8513"
   crew:
+    - role: "Production Supervisor"
+      name: "James Pentecost"
+      person_id: "52023"
+    - role: "Production Coordinator"
+      name: "James Pentecost"
+      person_id: "52023"
     - role: "Stage Manager"
       name: "Amy Pell"
       person_id: "4416"
@@ -701,6 +711,9 @@ people:
     - role: "American Dance Machine Stage Manager"
       name: "Michael Trent"
       person_id: "ibdbp-michaeltrent"
+    - role: "Music Contractor"
+      name: "John Monaco"
+      person_id: "58182"
     - role: "Press Representative"
       name: "Shirley+Herz+Associates"
       person_id: "99919"
@@ -902,6 +915,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | American Dance Machine Conductor | James Raitt |
+| Associate Musical Director | Nicholas Archer |
 | Musical Director | Donald Pippin |
 | New Orchestrations by | Chris Bankey, Jim Tyler, Michael Gibson |
 | New Vocal Arrangements by | Donald Pippin |
@@ -921,8 +935,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Stuart Duke |
-| Assistant Scenic Design | Anna Louizos |
+| Assistant Lighting Design by | Stuart Duke |
+| Assistant Scenic Design by | Anna Louizos |
 | Costume Designer | Theoni V Aldredge |
 | Lighting Designer | Natasha Katz |
 | Scenic Designer | John Falabella |
@@ -943,7 +957,10 @@ No guest appearances recorded.
 | Advertising | Dan Jinks, Fisher / LeDonne / Wilner, Jon Wilner |
 | American Dance Machine Stage Manager | Michael Trent |
 | Assistant Stage Manager | Allan Sobek, Janet Friedman, Lauren Class Schneider, Mary Lawson, Michael Passaro, Sondra Katz |
+| Music Contractor | John Monaco |
 | Press Representative | David Roggensack, Shirley Herz, Shirley+Herz+Associates |
+| Production Coordinator | James Pentecost |
+| Production Supervisor | James Pentecost |
 | Stage Manager | Amy Pell, Peggy Peterson |
 
 ## Orchestra

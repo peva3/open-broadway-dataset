@@ -385,7 +385,7 @@ people:
       name: "Henry Krieger"
       person_id: "46221"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Harold Wheeler"
       person_id: "43476"
     - department: "writing"
@@ -430,6 +430,14 @@ people:
       person_id: "52939"
     - department: "direction"
       role: "Assistant Choreographer"
+      name: "Brandon Bieber"
+      person_id: "12645"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Janet Rothermel"
+      person_id: "52939"
+    - department: "direction"
+      role: "Assistant Choreographed by"
       name: "Brandon Bieber"
       person_id: "12645"
     - department: "design"
@@ -569,35 +577,35 @@ people:
       name: "Cookie Jordan"
       person_id: "19665"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Dick Jaris"
       person_id: "23481"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Sky Switser"
       person_id: "100399"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Jeanne Koenig"
       person_id: "53990"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Justin Stasiw"
       person_id: "pbp-justinstasiw"
     - department: "design"
-      role: "Associate Wig & Hair Design"
+      role: "Hair Designer"
       name: "Liz Printz"
       person_id: "pbp-lizprintz"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "TJ Greenway"
       person_id: "pbp-tjgreenway"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Justin Hall"
       person_id: "61571"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Jennifer Reiser"
       person_id: "pbp-jenniferreiser"
   producers:
@@ -685,30 +693,6 @@ people:
     - role: "Producer"
       name: "Jujamcyn Theaters"
       person_id: "pbp-jujamcyntheaters"
-    - role: "Producer"
-      name: "Joan Raffe & Jhett Tolentino"
-      person_id: "ibdbp-joanraffejhetttolentino"
-    - role: "Producer"
-      name: "Universal Stage Productions"
-      person_id: "106440"
-    - role: "Producer"
-      name: "Joined At The Hip Productions"
-      person_id: "ibdbp-joinedatthehipproductions"
-    - role: "Producer"
-      name: "CJ E&M/Mike Coolik"
-      person_id: "ibdbp-cjemmikecoolik"
-    - role: "Producer"
-      name: "Catherine & Fred Adler"
-      person_id: "ibdbp-catherinefredadler"
-    - role: "Producer"
-      name: "Bredeweg & Carlberg"
-      person_id: "ibdbp-bredewegcarlberg"
-    - role: "Producer"
-      name: "Highbrow & Nahem"
-      person_id: "ibdbp-highbrownahem"
-    - role: "Producer"
-      name: "Weatherby & Fishman Theatrical"
-      person_id: "ibdbp-weatherbyfishmantheatrical"
   crew:
     - role: "general manager"
       name: "Foresight Theatrical"
@@ -770,12 +754,15 @@ people:
     - role: "Production Photographer"
       name: "Joan Marcus"
       person_id: "55972"
+    - role: "Moving Lighting Programmer"
+      name: "Philip Galler"
+      person_id: "ibdbp-philipgaller"
+    - role: "Musical Coordinator"
+      name: "Howard Joines"
+      person_id: "47447"
     - role: "Casting"
       name: "Laura Stanczyk Casting, CSA"
       person_id: "ibdbp-laurastanczykcastingcsa"
-    - role: "Press Representative"
-      name: "O+M Co"
-      person_id: "85596"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
@@ -855,9 +842,17 @@ people:
       performer: "Tim Cook"
       person_id: "pbp-timcook"
       chair: null
+    - instrument: "Associate Keyboard Programmer"
+      performer: "Tim Crook"
+      person_id: "pbp-timcrook"
+      chair: null
     - instrument: "Trombone/Tuba"
       performer: "Nate Mayland"
       person_id: "ibdbp-natemayland"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Cenovia Cummins"
+      person_id: "15747"
       chair: null
   replacements: []
   guest_appearances: []
@@ -1190,9 +1185,9 @@ No guest appearances recorded.
 | Composer | Henry Krieger |
 | Conductor | Sam Davis |
 | Lyricist | Bill Russell |
-| Music orchestrated by | Harold Wheeler |
 | Musical Director | Sam Davis |
 | Orchestrations | Harold Wheeler |
+| Orchestrator | Harold Wheeler |
 | composer | Henry Krieger |
 | orchestrations | Harold Wheeler |
 
@@ -1200,7 +1195,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Brandon Bieber |
 | Assistant Choreographer | Brandon Bieber |
+| Associate Choreographed by | Janet Rothermel |
 | Associate Choreographer | Janet Rothermel |
 | Associate Director | Dave Solomon |
 | Choreographer | Anthony Van+Laast |
@@ -1214,24 +1211,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Justin Hall |
+| Assistant Costume Design by | Justin Hall |
 | Assistant Costume Designer | Justin Hall |
-| Assistant Lighting Design | Jennifer Reiser |
+| Assistant Lighting Design by | Jennifer Reiser |
 | Assistant Lighting Designer | Jennifer Reiser |
-| Assistant Scenic Design | TJ Greenway |
+| Assistant Scenic Design by | TJ Greenway |
 | Assistant Scenic Designer | TJ Greenway |
-| Associate Costume Design | Sky Switser |
+| Associate Costume Design by | Sky Switser |
 | Associate Costume Designer | Sky Switser |
-| Associate Lighting Design | Jeanne Koenig |
+| Associate Lighting Design by | Jeanne Koenig |
 | Associate Lighting Designer | Jeanne Koenig |
-| Associate Scenic Design | Dick Jaris |
+| Associate Scenic Design by | Dick Jaris |
 | Associate Scenic Designer | Richard Jaris |
-| Associate Sound Design | Justin Stasiw |
+| Associate Sound Design by | Justin Stasiw |
 | Associate Sound Designer | Justin Stasiw |
-| Associate Wig & Hair Design | Liz Printz |
 | Associate Wig & Hair Designer | Liz Printz |
 | Costume Design | Paul Tazewell |
 | Costume Designer | Paul Tazewell |
+| Hair Designer | Liz Printz |
 | Hair and Wig Design | Charles G LaPointe |
 | Lighting Design | Jules Fisher, Peggy Eisenhauer |
 | Lighting Designer | Jules Fisher, Peggy Eisenhauer |
@@ -1257,7 +1254,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Bredeweg & Carlberg, Bredeweg &amp; Carlberg, CJ E&M/Mike Coolik, CJ E&amp;M/Mike Coolik, Catherine & Fred Adler, Catherine &amp; Fred Adler, Clear Channel Spectacolor, Curtis Forsythe, Darren Bagert, Gloken, Highbrow & Nahem, Highbrow &amp; Nahem, Jayne Baron Sherman, Jim Kierstead, Joan Raffe & Jhett Tolentino, Joan Raffe &amp; Jhett Tolentino, Joined At The Hip, Joined At The Hip Productions, Jujamcyn Theaters, Marc David Levine, Martin Massman, Matthew Masten, Michael M. Kaiser, Nobile Lehner Shea Productions, Pretty Freaks, ShadowCatcher Entertainment, Universal Stage Productions, Universal Theatrical Group, Weatherby & Fishman Theatrical, Weatherby &amp; Fishman Theatrical |
+| Producer | Bredeweg &amp; Carlberg, CJ E&amp;M/Mike Coolik, Catherine &amp; Fred Adler, Clear Channel Spectacolor, Curtis Forsythe, Darren Bagert, Gloken, Highbrow &amp; Nahem, Jayne Baron Sherman, Jim Kierstead, Joan Raffe &amp; Jhett Tolentino, Joined At The Hip, Jujamcyn Theaters, Marc David Levine, Martin Massman, Matthew Masten, Michael M. Kaiser, Nobile Lehner Shea Productions, Pretty Freaks, ShadowCatcher Entertainment, Universal Theatrical Group, Weatherby &amp; Fishman Theatrical |
 | producer | Justin Weatherby |
 | producer (executive vice president, jujamcyn theaters) | Paul Libin |
 | producer (in association with) | La Jolla Playhouse |
@@ -1279,7 +1276,9 @@ No guest appearances recorded.
 | General Manager | Foresight Theatrical |
 | General Press Representative | DKC/O&amp;M |
 | Marketing | Type A Marketing |
-| Press Representative | Andrew Esposito, Andy Snyder, Jaron Caldwell, O+M Co, Philip Carrubba, Rick Miramontez |
+| Moving Lighting Programmer | Philip Galler |
+| Musical Coordinator | Howard Joines |
+| Press Representative | Andrew Esposito, Andy Snyder, Jaron Caldwell, Philip Carrubba, Rick Miramontez |
 | Production Manager | Juniper Street Productions |
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | Linda Marvel |
@@ -1291,9 +1290,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Keyboard Programmer | Taylor Williams, Tim Cook |
+| Associate Keyboard Programmer | Taylor Williams, Tim Cook, Tim Crook |
 | Bass | Steve Count |
 | Cello | Stephanie Cummins |
+| Concert Master | Cenovia Cummins |
 | Drums | Larry Lelli |
 | Guitars/Banjo | Brian Koonin |
 | Horn | Kyle Hoyt |

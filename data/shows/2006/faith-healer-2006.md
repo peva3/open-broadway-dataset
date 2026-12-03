@@ -189,7 +189,7 @@ people:
       name: "Christopher Cronin"
       person_id: "18047"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Kristina Kloss"
       person_id: "64173"
   producers:
@@ -650,7 +650,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Lighting Design | Kristina Kloss |
+| Associate Lighting Design by | Kristina Kloss |
 | Associate Lighting Designer | Kristina Kloss |
 | Costume Design | Jonathan Fensom |
 | Costume Designer | Jonathan Fensom |

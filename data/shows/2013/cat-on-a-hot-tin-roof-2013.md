@@ -368,7 +368,7 @@ people:
       name: "Adam Cork"
       person_id: "766"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
     - department: "design"
@@ -376,19 +376,19 @@ people:
       name: "Angelina Avallone"
       person_id: "5008"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Timothy R Mackabee"
       person_id: "105092"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Justin Hall"
       person_id: "61571"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Dan Walker"
       person_id: "20766"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Chris Cronin"
       person_id: "17689"
   producers:
@@ -480,6 +480,9 @@ people:
     - role: "Production Photographer"
       name: "Joan Marcus"
       person_id: "55972"
+    - role: "Moving Light Programmer"
+      name: "Sean Beach"
+      person_id: "99115"
     - role: "General Manager"
       name: "Stuart Thompson Productions"
       person_id: "101875"
@@ -489,6 +492,9 @@ people:
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
+    - role: "Dialect and Vocal Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "Casting"
       name: "Daniel Swee"
       person_id: "21074"
@@ -498,7 +504,7 @@ people:
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
-    - role: "Website Design & Online Marketing"
+    - role: "Online Marketing"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
     - role: "Press Associate"
@@ -765,17 +771,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to the Costume Designer | Heather Lockard |
-| Associate Costume Design | Justin Hall |
+| Associate Costume Design by | Justin Hall |
 | Associate Costume Designer | Justin Hall |
-| Associate Lighting Design | Dan Walker |
+| Associate Lighting Design by | Dan Walker |
 | Associate Lighting Designer | Daniel L. Walker |
-| Associate Scenic Design | Timothy R Mackabee |
+| Associate Scenic Design by | Timothy R Mackabee |
 | Associate Scenic Designer | Timothy R Mackabee |
-| Associate Sound Design | Chris Cronin |
+| Associate Sound Design by | Chris Cronin |
 | Associate Sound Designer | Christopher Cronin |
 | Costume Design | Julie Weiss |
 | Costume Designer | Julie Weiss |
-| Hair and Wig Design by | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Neil Austin |
 | Lighting Designer | Neil Austin |
 | Make-up Design | Angelina Avallone |
@@ -805,16 +811,19 @@ No guest appearances recorded.
 | Casting | Daniel Swee |
 | Company Manager | Carol M. Oune |
 | Dialect & Vocal Coach | Deborah Hecht |
+| Dialect and Vocal Coach | Deborah Hecht |
 | Fight Captain | Will Cobbs |
 | General Manager | Patrick Gracey, Stuart Thompson Productions |
 | General Press Representative | Aperture Public Relations |
+| Moving Light Programmer | Sean Beach |
+| Online Marketing | SPOTCo, Inc. |
 | Press Associate | Christine Olver |
 | Press Representative | Boneau  Bryan Brown, Chris Boneau, Christine Olver, Susanne Tighe |
 | Production Manager | Aurora Productions |
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | Lisa Dawn Cave |
 | Stage Manager | Paul J Smith |
-| Website Design & Online Marketing | SPOTCo, Inc., SpotCo |
+| Website Design & Online Marketing | SpotCo |
 | general manager | Stuart Thompson Productions |
 
 ## Orchestra

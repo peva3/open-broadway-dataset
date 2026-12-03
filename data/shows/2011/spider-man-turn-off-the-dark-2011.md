@@ -1044,7 +1044,7 @@ people:
       name: "The Edge"
       person_id: "pbp-theedge"
     - department: "music"
-      role: "Arrangements & Orchestrations"
+      role: "Orchestrations"
       name: "David Campbell"
       person_id: "21597"
     - department: "music"
@@ -1175,6 +1175,10 @@ people:
       role: "Additional Choreography by"
       name: "Chase Brock"
       person_id: "17428"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Cherice Barton"
+      person_id: "pbp-chericebarton"
     - department: "direction"
       role: "Technical Director"
       name: "Fred Gallo"
@@ -1368,63 +1372,63 @@ people:
       name: "Howard Werner"
       person_id: "47564"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Rob Bissinger"
       person_id: "93588"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Mary Nemecek Peterson"
       person_id: "76142"
     - department: "design"
-      role: "Associate Make-Up Design"
+      role: "Associate Make-Up Design by"
       name: "Angela Johnson"
       person_id: "4961"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Vivien Leone"
       person_id: "108228"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Brian Hsieh"
       person_id: "12875"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Keith Caggiano"
       person_id: "62966"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Tijana Bjelajac"
       person_id: "pbp-tijanabjelajac"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Szu-Feng Chen"
       person_id: "pbp-szufengchen"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Heather Dunbar"
       person_id: "44852"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Mimi Lien"
       person_id: "80182"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Qin (Lucy) Lu"
       person_id: "ibdbp-qinlucylu"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Angela M Kahler"
       person_id: "4966"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Katie Irish"
       person_id: "62761"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Caroline Chao"
       person_id: "14905"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Carolyn Wong"
       person_id: "15072"
   producers:
@@ -1524,27 +1528,6 @@ people:
     - role: "Executive Producer"
       name: "Adam Silberman"
       person_id: "827"
-    - role: "Producer"
-      name: "Michael Cohl & Jeremiah J. Harris"
-      person_id: "ibdbp-michaelcohljeremiahjharris"
-    - role: "Producer"
-      name: "Hello Entertainment/David Garfinkle/Tony Adams"
-      person_id: "ibdbp-helloentertainmentdavidgarfinkletonyadams"
-    - role: "Producer"
-      name: "Norton Herrick & Herrick Entertainment"
-      person_id: "ibdbp-nortonherrickherrickentertainment"
-    - role: "Producer"
-      name: "Billy Rovzar & Fernando Rovzar"
-      person_id: "ibdbp-billyrovzarfernandorovzar"
-    - role: "Producer"
-      name: "Omneity Entertainment/Richard G. Weinberg"
-      person_id: "ibdbp-omneityentertainmentrichardgweinberg"
-    - role: "Producer"
-      name: "S2BN Entertainment"
-      person_id: "ibdbp-s2bnentertainment"
-    - role: "Producer"
-      name: "Mayerson/Gould/Hauser/Tysoe"
-      person_id: "ibdbp-mayersongouldhausertysoe"
     - role: "Music Producer"
       name: "Louie Zakarian"
       person_id: "pbp-louiezakarian"
@@ -1747,6 +1730,9 @@ people:
     - role: "Advertising & Marketing"
       name: "AKA"
       person_id: "pbp-aka"
+    - role: "Automated Lighting Programmer"
+      name: "Richard Tyndall"
+      person_id: "93215"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -1756,9 +1742,15 @@ people:
     - role: "Second Assistant Stage Manager"
       name: "Jenny Slattery"
       person_id: "54674"
-    - role: "Press Representative"
-      name: "O+M Co"
-      person_id: "85596"
+    - role: "Musical Coordinator"
+      name: "Antoine Silverman"
+      person_id: "6293"
+    - role: "Creative Consultant"
+      name: "Philip William McKinley"
+      person_id: "89874"
+    - role: "Internet Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
   orchestra:
     - instrument: "Concertmaster"
       performer: "Antoine Silverman"
@@ -1836,9 +1828,17 @@ people:
       performer: "Mark Baechle"
       person_id: "pbp-markbaechle"
       chair: null
+    - instrument: "Piano Vocal Score Coordinator"
+      performer: "Mark Baechle"
+      person_id: "pbp-markbaechle"
+      chair: null
     - instrument: "Hammered Dulcet/Percussion"
       performer: "Bill Ruyle"
       person_id: "11262"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Antoine Silverman"
+      person_id: "6293"
       chair: null
     - instrument: "Trumpets"
       performer: "Don Downs"
@@ -1847,10 +1847,6 @@ people:
     - instrument: "Trumpets"
       performer: "Tony Kadleck"
       person_id: "105910"
-      chair: null
-    - instrument: "Piano Vocal Score Coordinator"
-      performer: "Mark Baechle"
-      person_id: "pbp-markbaechle"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -3260,7 +3256,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Arrangements/Vocal Arrangements | Dawn Kenny, Rori Coleman |
-| Arrangements & Orchestrations | David Campbell |
 | Arrangements and Orchestrations | David Campbell |
 | Associate Conductor | Charles duChateau |
 | Composer | Bono, The Edge |
@@ -3270,6 +3265,7 @@ No guest appearances recorded.
 | Music Supervisor | Teese Gohl |
 | Musical Director | Kimberly Grigsby |
 | Musical Supervisor | Teese Gohl |
+| Orchestrations | David Campbell |
 | Vocal Arrangements | David Campbell, Kimberly Grigsby, Teese Gohl |
 | Vocal arrangements by | David Campbell, Kimberly Grigsby, Teese Gohl |
 | composer | Bono |
@@ -3284,6 +3280,7 @@ No guest appearances recorded.
 | Additional Choreography | Chase Brock |
 | Additional Choreography by | Chase Brock |
 | Aerial Choreographer | Daniel Ezralow |
+| Assistant Choreographed by | Cherice Barton |
 | Assistant Choreographer | Cherice Barton |
 | Assistant Director | Dodd Loomis, Eileen F Haggerty |
 | Associate Choreographer | Jason Snow |
@@ -3307,23 +3304,23 @@ No guest appearances recorded.
 | --- | --- |
 | Aerial Designer | Scott Rogers |
 | Aerial Rigging Designer | Jaque Paquin |
-| Assistant Costume Design | Angela M Kahler, Katie Irish |
+| Assistant Costume Design by | Angela M Kahler, Katie Irish |
 | Assistant Costume Designer | Angela Kahler, Katie Irish, Michael Hannah |
 | Assistant Hair Designer | Cory McCutcheon |
-| Assistant Lighting Design | Caroline Chao, Carolyn Wong |
+| Assistant Lighting Design by | Caroline Chao, Carolyn Wong |
 | Assistant Lighting Designer | Caroline Chao, Carolyn Wong, Michael Jones |
-| Assistant Scenic Design | Heather Dunbar, Mimi Lien, Qin (Lucy) Lu, Szu-Feng Chen, Tijana Bjelajac |
+| Assistant Scenic Design by | Heather Dunbar, Mimi Lien, Qin (Lucy) Lu, Szu-Feng Chen, Tijana Bjelajac |
 | Assistant Set Designer | Chisato Uno, Frank McCullough, Heather Dunbar, Mimi Lien, Qin, Robert Pyzocha, Szu-Feng Chen, Tijana Bjelajac |
 | Assistant Video Designer | Sarah Jakubasz |
-| Associate Costume Design | Mary Nemecek Peterson |
+| Associate Costume Design by | Mary Nemecek Peterson |
 | Associate Costume Designer | Mary Nemecek Peterson |
-| Associate Lighting Design | Vivien Leone |
+| Associate Lighting Design by | Vivien Leone |
 | Associate Lighting Designer | Vivien Leone |
-| Associate Make-Up Design | Angela Johnson |
+| Associate Make-Up Design by | Angela Johnson |
 | Associate Make-Up Designer | Angela Johnson |
-| Associate Scenic Design | Rob Bissinger |
+| Associate Scenic Design by | Rob Bissinger |
 | Associate Scenic Designer | Robert Bissinger |
-| Associate Sound Design | Brian Hsieh, Keith Caggiano |
+| Associate Sound Design by | Brian Hsieh, Keith Caggiano |
 | Associate Sound Designer | Brian Hsieh, Keith Caggiano |
 | Costume Designer | Eiko Ishioka |
 | Electronic Music Designer | Billy Jay Stein |
@@ -3354,7 +3351,7 @@ No guest appearances recorded.
 | Consulting Producer | Jeffrey Auerbach |
 | Executive Producer | Adam Silberman, Glenn Orsher, Martin McCallum, Stephen Howard |
 | Music Producer | Louie Zakarian, Paul Bogaev |
-| Producer | Billy Rovzar, Billy Rovzar & Fernando Rovzar, Fernando Rovzar, Hello Entertainment, Hello Entertainment/David Garfinkle/Tony Adams, JAM Theatricals, James L Nederlander, Jeffrey B. Hecktman, Jeremiah J Harris, Land Line Productions, Mayerson/Gould/Hauser/Tysoe, Michael Cohl, Michael Cohl & Jeremiah J. Harris, Norton Herrick & Herrick Entertainment, Norton Herrick &amp; Herrick Entertainment, Omneity Entertainment, Omneity Entertainment/Richard G. Weinberg, Patricia Lambrecht, Paul McGuinness, Richard G Weinberg, S2BN Entertainment, S2BN Entertainment Corporation, Sony Pictures Entertainment, Stephen Bronfman, Terry Allen Kramer, The Mayerson/Gould/Hauser/Tysoe Group, Tony Adams |
+| Producer | Billy Rovzar, Fernando Rovzar, Hello Entertainment, JAM Theatricals, James L Nederlander, Jeffrey B. Hecktman, Jeremiah J Harris, Land Line Productions, Michael Cohl, Norton Herrick &amp; Herrick Entertainment, Omneity Entertainment, Patricia Lambrecht, Paul McGuinness, Richard G Weinberg, S2BN Entertainment Corporation, Sony Pictures Entertainment, Stephen Bronfman, Terry Allen Kramer, The Mayerson/Gould/Hauser/Tysoe Group, Tony Adams |
 | associate producer | Anne Tanaka |
 | consulting producer | Jeffrey Auerbach |
 | executive producer | Adam Silberman |
@@ -3373,18 +3370,21 @@ No guest appearances recorded.
 | Assistant Dance Captain | Drew Heflin, Marcus Bellamy |
 | Assistant Stage Manager | Jason Brouillard, Jim Athens, Matthew Aaron Stern, Theresa Bailey |
 | Associate Company Manager | Thom Mitchell |
+| Automated Lighting Programmer | Richard Tyndall |
 | Casting | Telsey + Company |
 | Co-Production Stage Manager | Kathleen E Purvis |
 | Company Manager | Doug Gaeta, Marc Borsak, Ryan Conway |
-| Creative Consultant | Philip Wm. McKinley |
+| Creative Consultant | Philip William McKinley, Philip Wm. McKinley |
 | Dance Captain | Ari Loeb, Ashley Adamek, Dana Marie Ingraham, Erin Elliott, Natalie Lomonte |
 | Dialect Coach | Deborah Hecht |
 | First Assistant Stage Manager | Andrew Neal |
 | General Manager | Aaron Lustbader, Alan Wasser, Allan Williams |
 | General Press Representative | DKC/O&amp;M |
+| Internet Marketing | Situation Interactive |
 | Marketing | Keith Hurd |
 | Music Copyist | Bettie Rossi, David Wolfson, Don Rice, Jody Jarowey, Roy Williams, Russ Anixter, Steven Cohen |
-| Press Representative | Andrew Esposito, Andy Snyder, Elizabeth Wagner, Jaron Caldwell, Michael Jorgensen, Molly Barnett, O+M Co, Rick Miramontez, Ryan Ratelle, Sam Corbett |
+| Musical Coordinator | Antoine Silverman |
+| Press Representative | Andrew Esposito, Andy Snyder, Elizabeth Wagner, Jaron Caldwell, Michael Jorgensen, Molly Barnett, Rick Miramontez, Ryan Ratelle, Sam Corbett |
 | Production Manager | Juniper Street Productions, MB Productions |
 | Production Photographer/Videographer | Jacob Cohl |
 | Production Stage Manager | C Randall White, Kathleen E Purvis, Theresa Bailey |
@@ -3402,6 +3402,7 @@ No guest appearances recorded.
 | --- | --- |
 | Bass | Aiden Moore, Richard Hammond |
 | Cello | Anja Wood |
+| Concert Master | Antoine Silverman |
 | Concertmaster | Antoine Silverman |
 | Drums | Jon Epcar |
 | French Horn | Theresa MacDonnell |

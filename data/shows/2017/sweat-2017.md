@@ -343,23 +343,23 @@ people:
       name: "Leah J Loukas"
       person_id: "65498"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Kacie Hultgren"
       person_id: "61681"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Christopher Metzger"
       person_id: "18119"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Joanna Lynne Staub"
       person_id: "56090"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Rob Sambrato"
       person_id: "93625"
     - department: "design"
-      role: "Assistant Projection Design"
+      role: "Assistant Projection Design by"
       name: "Daniel Vatsky"
       person_id: "21086"
   producers:
@@ -460,9 +460,15 @@ people:
     - role: "Production Photographer"
       name: "Joan Marcus"
       person_id: "55972"
+    - role: "Moving Light Programmer"
+      name: "Caroline Chao"
+      person_id: "14905"
     - role: "General Manager"
       name: "Thompson Turner Productions"
       person_id: "104838"
+    - role: "Technical Supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
     - role: "Casting"
       name: "Heidi Griffiths, C.S.A."
       person_id: "ibdbp-heidigriffithscsa"
@@ -475,6 +481,9 @@ people:
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
+    - role: "Voice Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -897,15 +906,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Rob Sambrato |
+| Assistant Lighting Design by | Rob Sambrato |
 | Assistant Lighting Designer | Robert Sambrato |
-| Assistant Projection Design | Daniel Vatsky |
+| Assistant Projection Design by | Daniel Vatsky |
 | Assistant Projection Designer | Daniel Vatsky |
-| Associate Costume Design | Christopher Metzger |
+| Associate Costume Design by | Christopher Metzger |
 | Associate Costume Designer | Christopher Metzger |
-| Associate Scenic Design | Kacie Hultgren |
+| Associate Scenic Design by | Kacie Hultgren |
 | Associate Scenic Designer | Kacie Hultgren |
-| Associate Sound Design | Joanna Lynne Staub |
+| Associate Sound Design by | Joanna Lynne Staub |
 | Associate Sound Designer | Joanna Lynne Staub |
 | Costume Design | Jennifer Moeller |
 | Costume Designer | Jennifer Moeller |
@@ -949,12 +958,15 @@ No music credits recorded.
 | Company Manager | Daniel Hoyos |
 | General Manager | Thompson Turner Productions |
 | General Press Representative | Aperture Public Relations |
+| Moving Light Programmer | Caroline Chao |
 | Press Representative | Aaron Meier, Amy Kass, Boneau  Bryan Brown, Chris Boneau |
 | Production Coordinator | Aurora Productions |
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | Donald Fried |
 | Stage Manager | Alexandra Hall |
+| Technical Supervisor | Steve Beers |
 | Vocal Coach | Kate Wilson |
+| Voice Coach | Kate Wilson |
 | company manager | Daniel Hoyos |
 | general manager | Thompson Turner Productions |
 | moving light programmer | Caroline Chao |

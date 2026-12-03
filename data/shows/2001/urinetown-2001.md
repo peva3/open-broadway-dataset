@@ -291,7 +291,7 @@ people:
       covers: null
       start: null
       end: null
-    - character: "Penelope Pennywise"
+    - character: "Penelope Pennywise, Hope Cladwell"
       performer: "Michele Ragusa"
       person_id: "79392"
       covers: null
@@ -345,7 +345,7 @@ people:
       name: "Greg Kotis"
       person_id: "41890"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Bruce Coughlin"
       person_id: "13145"
     - department: "writing"
@@ -388,6 +388,10 @@ people:
       role: "Fight Director"
       name: "Rick Sordelet"
       person_id: "93359"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Michele Lynch"
+      person_id: "79385"
     - department: "direction"
       role: "Assistant to the Director"
       name: "David Kennedy"
@@ -501,15 +505,31 @@ people:
       name: "Lew Mead"
       person_id: "66960"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Darlene Dannenfelser"
       person_id: "21295"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Orit Carroll"
       person_id: "ibdbp-oritcarroll"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Costume Design by"
+      name: "Michele Wynne"
+      person_id: "79401"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Lora LaVon"
+      person_id: "pbp-loralavon"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Yael Lubetzky"
+      person_id: "112207"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Matthew Piercy"
+      person_id: "76755"
+    - department: "design"
+      role: "Assistant Sound Design by"
       name: "Charles Vorce"
       person_id: "17086"
   producers:
@@ -679,12 +699,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Joseph Bowerman"
       person_id: "ibdbp-josephbowerman"
+    - role: "Music Preparation"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
+    - role: "Dance Captain"
+      name: "Joseph Bowerman"
+      person_id: "ibdbp-josephbowerman"
     - role: "Press Associate"
       name: "Jim Byk"
       person_id: "55452"
@@ -2040,7 +2066,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Mr. McQueen; Robbie The Stockfish / Business Man #1; Tiny Tom / Dr. Billeaux | Lawrence Street | Understudy/Swing |
 | Mr. McQueen; Senator Fipp | Rick Crom | Understudy/Swing |
 | Penelope Pennywise | Kay Walbye | Understudy/Swing |
-| Penelope Pennywise | Michele Ragusa | Understudy/Swing |
+| Penelope Pennywise, Hope Cladwell | Michele Ragusa | Understudy/Swing |
 | Penelope Pennywise, Old Woman / Josephine Strong, Little Becky Two Shoes / Mrs. Millennium, Soupy Sue / Cladwell's Secretary | Joanna Glushak | Understudy/Swing |
 | Swing; Billy Boy Bill / Business Man #2; Bobby Strong; Officer Lockstock; Robbie The Stockfish / Business Man #1; Tiny Tom / Dr. Billeaux | Peter Reardon | Understudy/Swing |
 | Swing; Caldwell B. Cladwell; Officer Barrel; Officer Lockstock; Senator Fipp | Don Richard | Understudy/Swing |
@@ -2081,9 +2107,9 @@ No guest appearances recorded.
 | Composer | Mark Hollmann |
 | Conductor | Ed Goldschneider |
 | Lyricist | Greg Kotis, Mark Hollmann |
-| Music orchestrated by | Bruce Coughlin |
 | Musical Director | Edward Strauss |
 | Orchestrations | Bruce Coughlin |
+| Orchestrator | Bruce Coughlin |
 | composer | Mark Hollmann |
 | conductor | Ed Goldschneider |
 | lyricist | Greg Kotis |
@@ -2094,6 +2120,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Michele Lynch |
 | Assistant Choreographer | Michele Lynch |
 | Assistant to the Director | David Kennedy |
 | Director | John Rando |
@@ -2110,15 +2137,19 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Design | Matthew Piercy |
+| Assistant Lighting Design by | Matthew Piercy |
 | Assistant Sound Design | Charles Vorce |
+| Assistant Sound Design by | Charles Vorce |
 | Associate Costume Design | Lora LaVon, Michele Wynne |
+| Associate Costume Design by | Lora LaVon, Michele Wynne |
 | Associate Lighting Design | Yael Lubetzky |
-| Associate Scenic Design | Orit Carroll, Orit Jacoby Carroll |
-| Associate Sound Design | Charles Vorce |
+| Associate Lighting Design by | Yael Lubetzky |
+| Associate Scenic Design | Orit Jacoby Carroll |
+| Associate Scenic Design by | Orit Carroll |
 | Costume Design | Gregory Gale, Jonathan Bixby |
 | Costume Designer | Gregory Gale, Jonathan Bixby |
 | Hair and Wig Design | Darlene Dannenfelser |
-| Hair and Wig Design by | Darlene Dannenfelser |
+| Hair and Wig Designer | Darlene Dannenfelser |
 | Lighting Design | Brian MacDevitt |
 | Lighting Designer | Brian MacDevitt |
 | Sound Design | Jeff Curtis, Lewis Mead |
@@ -2153,11 +2184,12 @@ No guest appearances recorded.
 | Billy Boy Bill / Business Man #2 | Lawrence Street |
 | Casting | Cindi Rush, Jay Binder, Laura Stanczyk |
 | Company Manager | J Anthony Magner, Marc Borsak |
-| Dance Captain | Joe Bowerman, Peggy Taphorn |
+| Dance Captain | Joe Bowerman, Joseph Bowerman, Peggy Taphorn |
 | Fight Captain | Peter Reardon |
 | General Manager | Dodger Management Group (Sally Campbell Morse, Robert C. Strickstein) |
 | General Press Representative | Aperture Public Relations |
 | Marketing | Dodger Marketing |
+| Music Preparation | Emily Grishman Music Preparation |
 | Music Preparation Services | Emily Grishman Music Preparation |
 | Musical Coordinator | John Miller |
 | Press Associate | Jackie Green, Jim Byk, Martine Sainvil |

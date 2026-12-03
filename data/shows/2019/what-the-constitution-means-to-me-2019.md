@@ -94,6 +94,10 @@ people:
       role: "Writer"
       name: "Heidi Schreck"
       person_id: "44935"
+    - department: "writing"
+      role: "Additional Material"
+      name: "Danny Wolohan"
+      person_id: "21218"
     - department: "direction"
       role: "director"
       name: "Oliver Butler"
@@ -187,19 +191,23 @@ people:
       name: "Sinan Refik Zafar"
       person_id: "pbp-sinanrefikzafar"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Lawrence E. Moten III"
       person_id: "pbp-lawrenceemoteniii"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Costume Design by"
+      name: "Siena Zoë Allen"
+      person_id: "pbp-sienazoeallen"
+    - department: "design"
+      role: "Associate Sound Design by"
       name: "Josh Samuels"
       person_id: "60325"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Jessie Bonaventure"
       person_id: "pbp-jessiebonaventure"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "David Shocket"
       person_id: "pbp-davidshocket"
   producers:
@@ -306,6 +314,9 @@ people:
     - role: "Stage Manager"
       name: "Noah Silva"
       person_id: "pbp-noahsilva"
+    - role: "Lighting Programmer"
+      name: "Grant Wilcoxen"
+      person_id: "pbp-grantwilcoxen"
     - role: "General Manager"
       name: "321 Theatrical Management"
       person_id: "88"
@@ -315,6 +326,12 @@ people:
     - role: "Advertising/Marketing"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Debate Coach"
+      name: "Erin Szczechowski"
+      person_id: "ibdbp-erinszczechowski"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -691,14 +708,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | David Shocket |
+| Assistant Lighting Design by | David Shocket |
 | Assistant Lighting Designer | David Shocket |
-| Assistant Scenic Design | Jessie Bonaventure |
+| Assistant Scenic Design by | Jessie Bonaventure |
 | Assistant Scenic Designer | Jessie Bonaventure |
+| Associate Costume Design by | Siena Zoë Allen |
 | Associate Costume Designer | Siena Zoë Allen |
-| Associate Scenic Design | Lawrence E. Moten III |
+| Associate Scenic Design by | Lawrence E. Moten III |
 | Associate Scenic Designer | Lawrence E. Moten III |
-| Associate Sound Design | Josh Samuels |
+| Associate Sound Design by | Josh Samuels |
 | Associate Sound Designer | Josh Samuels |
 | Costume Design | Michael Krass |
 | Costume Designer | Michael Krass |
@@ -730,10 +748,13 @@ No music credits recorded.
 | Associate General Manager | Danielle Karliner Naish |
 | Casting | Taylor Williams |
 | Company Manager | Margaret Skoglund |
+| Debate Coach | Erin Szczechowski |
 | General Manager | 321 Theatrical Management |
 | General Manager - Second Stage | Sara Danielsen |
 | General Press Representative | Print Shop PR |
+| Lighting Programmer | Grant Wilcoxen |
 | Press Representative | Claire Wojciechowski, Liz Lombardi, Matt Ross, Matt Ross Public Relations, Nicole Capatasto, Sarah Sgro |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Arabella Powell, Terri K. Kohler |
 | Stage Manager | Noah Silva, Terri K. Kohler |
 | Vocal Coach | Dawn-Elin Fraser |

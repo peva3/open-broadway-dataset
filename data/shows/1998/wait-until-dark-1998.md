@@ -370,6 +370,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Technical Supervisor"
+      name: "Neil Mazzella"
+      person_id: "84144"
     - role: "Casting"
       name: "Bernard Telsey Casting, Inc."
       person_id: "ibdbp-bernardtelseycastinginc"
@@ -634,7 +637,7 @@ No music credits recorded.
 | Production Stage Manager | Michael Brunner |
 | Second Fight Captain | Danny Mastrogiorgio |
 | Stage Manager | Linda Barnes |
-| Technical Supervisor | Neil A Mazzella |
+| Technical Supervisor | Neil A Mazzella, Neil Mazzella |
 | advertising | Inc. Serino Coyne |
 | casting | Inc. Bernard Telsey Casting |
 | casting (additional casting) | Samantha Eden Casting |

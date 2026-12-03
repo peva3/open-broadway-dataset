@@ -256,6 +256,18 @@ people:
       role: "Sound Designer"
       name: "Jonathan F Suffolk"
       person_id: "59124"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Mitchell Bloom"
+      person_id: "81186"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Mark Nayden"
+      person_id: "74747"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Mike Baldassari"
+      person_id: "79566"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -870,8 +882,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Costume Design | Mitchell Bloom |
+| Associate Costume Design by | Mitchell Bloom |
 | Associate Lighting Design | Mike Baldassari |
+| Associate Lighting Design by | Mike Baldassari |
 | Associate Scenic Design | Mark Nayden |
+| Associate Scenic Design by | Mark Nayden |
 | Costume Design | Stephen Brimson Lewis |
 | Costume Designer | Stephen Brimson Lewis |
 | Lighting Design | Mark Henderson |

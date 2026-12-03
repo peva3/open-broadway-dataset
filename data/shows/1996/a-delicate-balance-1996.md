@@ -329,6 +329,18 @@ people:
       name: "Vincent Roppatte"
       person_id: "107463"
     - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Shelley Barclay"
+      person_id: "99706"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "MaryAnn D Smith"
+      person_id: "76366"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Rita Kogler"
+      person_id: "93495"
+    - department: "design"
       role: "Assistant to Scenic Designer"
       name: "Michael Schweikhardt"
       person_id: "79151"
@@ -413,12 +425,18 @@ people:
     - role: "Company Manager"
       name: "Edward J Nelson"
       person_id: "28009"
+    - role: "Assistant Company Manager"
+      name: "Mala Yee"
+      person_id: "71738"
     - role: "Press Representative"
       name: "Philip Rinaldi"
       person_id: "89826"
     - role: "Press Assistant"
       name: "Brian Rubin"
       person_id: "12940"
+    - role: "Production Assistant"
+      name: "Shelley Bernstein"
+      person_id: "99709"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -907,8 +925,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | MaryAnn D Smith |
+| Assistant Costume Design by | MaryAnn D Smith |
 | Assistant Lighting Design | Rita Kogler |
+| Assistant Lighting Design by | Rita Kogler |
 | Assistant Scenic Design | Eric Renschler, Michael Schweikhardt, Shelley Barclay |
+| Assistant Scenic Design by | Shelley Barclay |
 | Assistant to Costume Designer | Angelina Avallone |
 | Assistant to Lighting Designer | Alexandra Pontone |
 | Assistant to Scenic Designer | Eric Renschler, Michael Schweikhardt |
@@ -950,7 +971,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Russek Advertising |
-| Assistant Company Manager | Mala Yee Mosher |
+| Assistant Company Manager | Mala Yee, Mala Yee Mosher |
 | Assistant Stage Manager | Richard Hester |
 | Associate General Manager | Patrick Herold |
 | Company Manager | Edward J Nelson, Florie Seery |
@@ -961,6 +982,7 @@ No music credits recorded.
 | Press | Philip Rinaldi |
 | Press Assistant | Brian Rubin |
 | Press Representative | Philip Rinaldi |
+| Production Assistant | Shelley Bernstein |
 | Stage Manager | Michael Brunner |
 | assistant company manager | Mala Yee |
 | assistant stage manager | Richard Hester |

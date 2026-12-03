@@ -275,23 +275,23 @@ people:
       name: "Obadiah Eaves"
       person_id: "85640"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Jenny B Sawyers"
       person_id: "54639"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Wilson Chin"
       person_id: "111878"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Sarah Laux"
       person_id: "98756"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Michael J Spadaro"
       person_id: "78801"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Mark Huang"
       person_id: "74668"
   producers:
@@ -663,15 +663,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Sarah Laux |
+| Assistant Costume Design by | Sarah Laux |
 | Assistant Costume Designer | Sarah Laux |
-| Assistant Lighting Design | Michael J Spadaro |
+| Assistant Lighting Design by | Michael J Spadaro |
 | Assistant Lighting Designer | Michael Spadaro |
-| Assistant Scenic Design | Wilson Chin |
+| Assistant Scenic Design by | Wilson Chin |
 | Assistant Scenic Designer | Wilson Chin |
-| Assistant Sound Design | Mark Huang |
+| Assistant Sound Design by | Mark Huang |
 | Assistant Sound Designer | Mark Huang |
-| Associate Scenic Design | Jenny B Sawyers |
+| Associate Scenic Design by | Jenny B Sawyers |
 | Associate Scenic Designer | Jenny Sawyers |
 | Costume Design | Kaye Voyce |
 | Costume Designer | Kaye Voyce |

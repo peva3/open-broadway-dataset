@@ -201,10 +201,6 @@ people:
       name: "Doug Hughes"
       person_id: "25587"
     - department: "direction"
-      role: "Assistant Director"
-      name: "Mark Schneider"
-      person_id: "74792"
-    - department: "direction"
       role: "Roundabout Director of Artistic Development / Casting"
       name: "Jim Carnahan"
       person_id: "55454"
@@ -216,6 +212,10 @@ people:
       role: "Roundabout Director of Marketing"
       name: "David B Steffen"
       person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "assistant lighting designer"
       name: "Aaron Spivey"
@@ -245,31 +245,31 @@ people:
       name: "Catherine Zuber"
       person_id: "15490"
     - department: "design"
-      role: "Original Music and Sound Design by"
-      name: "David Van+Tieghem"
-      person_id: "22374"
-    - department: "design"
       role: "Lighting Designer"
       name: "Peter Kaczorowski"
       person_id: "89260"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Sound Designer"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "Assistant Scenic Design by"
       name: "Eric Renschler"
       person_id: "31232"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Yoshi Tanokura"
       person_id: "ibdbp-yoshitanokura"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "David Newell"
       person_id: "22100"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Aaron Spivey"
       person_id: "504"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Jill Bc Du Boff"
       person_id: "55367"
   producers:
@@ -322,6 +322,12 @@ people:
     - role: "Stage Manager"
       name: "Amy Patricia Stern"
       person_id: "4414"
+    - role: "Roundabout Technical Supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
+    - role: "Assistant Technical Supervisor"
+      name: "Elisa Kuhar"
+      person_id: "29384"
     - role: "Casting"
       name: "Mele Nagler"
       person_id: "78071"
@@ -531,11 +537,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Director | Mark Schneider |
 | Director | Doug Hughes |
 | Roundabout Associate Artistic Director | Scott Ellis |
 | Roundabout Director of Artistic Development / Casting | Jim Carnahan |
 | Roundabout Director of Marketing | David B Steffen |
+| Roundabout Founding Director | Gene Feist |
 | assistant director | Mark Schneider |
 | director | Doug Hughes |
 | roundabout associate artistic director | Scott Ellis |
@@ -546,14 +552,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | David Newell |
-| Assistant Lighting Design | Aaron Spivey |
-| Assistant Scenic Design | Eric Renschler, Yoshi Tanokura |
-| Associate Sound Design | Jill Bc Du Boff |
+| Assistant Costume Design by | David Newell |
+| Assistant Lighting Design by | Aaron Spivey |
+| Assistant Scenic Design by | Eric Renschler, Yoshi Tanokura |
+| Associate Sound Design by | Jill Bc Du Boff |
 | Costume Designer | Catherine Zuber |
 | Lighting Designer | Peter Kaczorowski |
-| Original Music and Sound Design by | David Van+Tieghem |
 | Scenic Designer | John Lee Beatty |
+| Sound Designer | David Van+Tieghem |
 | assistant lighting designer | Aaron Spivey |
 | costume designer | Catherine Zuber |
 | lighting designer | Peter Kaczorowski |
@@ -572,12 +578,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | The Eliran Murphy Group, Ltd. |
+| Assistant Technical Supervisor | Elisa Kuhar |
 | Casting | Joanne DeNaut, Mele Nagler |
 | Company Manager | Denys Baker |
 | General Manager | Nichole Larson |
 | Press Representative | Boneau  Bryan Brown, Joe Perrotta |
 | Production Stage Manager | Leslie C Lyter |
 | Roundabout General Manager | Sydney Beers |
+| Roundabout Technical Supervisor | Steve Beers |
 | Stage Manager | Amy Patricia Stern |
 | casting | Mele Nagler |
 | company manager | Denys Baker |

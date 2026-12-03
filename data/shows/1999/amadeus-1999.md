@@ -424,6 +424,26 @@ people:
       role: "Associate Lighting Design"
       name: "Tony Simpson"
       person_id: "105968"
+    - department: "design"
+      role: "Designer"
+      name: "William Dudley"
+      person_id: "110522"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paule Constable"
+      person_id: "88198"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Matt McKenzie"
+      person_id: "76609"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Tony Simpson"
+      person_id: "105968"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Nancy Thun"
+      person_id: "83600"
   producers:
     - role: "producer"
       name: "Kim Poster"
@@ -458,6 +478,12 @@ people:
     - role: "Associate Producer"
       name: "Marc Epstein"
       person_id: "71999"
+    - role: "Producer"
+      name: "SFX Theatrical Group"
+      person_id: "97725"
+    - role: "Producer"
+      name: "Center Theatre Group / Ahmanson Theatre (Gordon Davidson, Artistic/Producing Director)"
+      person_id: "ibdbp-centertheatregroupahmansontheatregordondavidsonartisticprodu"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -531,6 +557,33 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Technical Supervisor"
+      name: "Elliot Bertoni"
+      person_id: "ibdbp-elliotbertoni"
+    - role: "Technical Supervisor"
+      name: "Eric Hansen"
+      person_id: "ibdbp-erichansen"
+    - role: "U. K. Casting"
+      name: "Gillian Diamond"
+      person_id: "40555"
+    - role: "U. S. Casting"
+      name: "Pat McCorkle"
+      person_id: "86830"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "U. K. Marketing"
+      name: "A. K. A. Ltd."
+      person_id: "pbp-akaltd"
+    - role: "U. S. Marketing"
+      name: "The Nancy Richards Group"
+      person_id: "pbp-thenancyrichardsgroup"
+    - role: "Internet Marketing"
+      name: "Toby Simkin"
+      person_id: "105198"
+    - role: "Internet Marketing"
+      name: "BuyBroadway"
+      person_id: "ibdbp-buybroadway"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -988,10 +1041,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Lighting Design | Tony Simpson |
+| Associate Lighting Design by | Tony Simpson |
 | Associate Scenic Design | Nancy Thun |
+| Associate Scenic Design by | Nancy Thun |
+| Designer | William Dudley |
 | Lighting Design | Paule Constable |
+| Lighting Designer | Paule Constable |
 | Scenic Design | William Dudley |
 | Sound Design | Matt McKenzie |
+| Sound Designer | Matt McKenzie |
 | associate lighting designer | Tony Simpson |
 | associate scenic designer | Nancy Thun |
 | lighting designer | Paule Constable |
@@ -1003,7 +1061,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Bradley R. Bernstein, Marc Epstein, Old Ivy Productions |
-| Producer | Adam Epstein, Center Theatre Group, Clear Channel Entertainment, Kim Poster, PW Productions Ltd |
+| Producer | Adam Epstein, Center Theatre Group, Center Theatre Group / Ahmanson Theatre (Gordon Davidson, Artistic/Producing Director), Clear Channel Entertainment, Kim Poster, PW Productions Ltd, SFX Theatrical Group |
 | associate producer | Marc Epstein |
 | producer | Kim Poster |
 | producer (in association with) | Old Ivy Productions |
@@ -1017,11 +1075,16 @@ No music credits recorded.
 | Company Manager | LA Glassburn |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Jackie Green, Steven Padla |
+| Internet Marketing | BuyBroadway, Toby Simkin |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Jackie Green, Steven Padla |
 | Production Manager | Peter Fulbright |
 | Production Stage Manager | Susie Cordon |
 | Stage Manager | Allison Sommers |
-| Technical Supervisor | Tech Production Services, Inc. |
+| Technical Supervisor | Elliot Bertoni, Eric Hansen, Tech Production Services, Inc. |
+| U. K. Casting | Gillian Diamond |
+| U. K. Marketing | A. K. A. Ltd. |
+| U. S. Casting | Pat McCorkle |
+| U. S. Marketing | The Nancy Richards Group |
 | UK Casting | Gillian Diamond |
 | UK Marketing | A. K. A. Ltd. |
 | US Casting | Pat McCorkle |
@@ -1107,6 +1170,7 @@ Salieri recounts how for the next thirty years, he was honored as the "greatest"
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Amadeus (play)](https://en.wikipedia.org/wiki/Amadeus_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/amadeus-music-box-theatre-vault-0000002575): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/amadeus-10706): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

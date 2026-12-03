@@ -284,23 +284,23 @@ people:
       name: "Obadiah Eaves"
       person_id: "85640"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Tom Watson"
       person_id: "105667"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Jisun Kim"
       person_id: "55734"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Daniel Urlie"
       person_id: "21082"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Jessica Paz"
       person_id: "55191"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Nick Flinn"
       person_id: "pbp-nickflinn"
   producers:
@@ -374,12 +374,18 @@ people:
     - role: "Production Photographer"
       name: "Joan Marcus"
       person_id: "55972"
+    - role: "Lighting Programmer"
+      name: "Marc Polimeni"
+      person_id: "72042"
     - role: "General Manager"
       name: "Florie Seery"
       person_id: "34349"
     - role: "Production Manager"
       name: "Joshua Helman"
       person_id: "60357"
+    - role: "Assistant Production Manager"
+      name: "Kevin Service"
+      person_id: "ibdbp-kevinservice"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -769,18 +775,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Nick Flinn |
+| Assistant Lighting Design by | Nick Flinn |
 | Assistant Lighting Designer | Nick Flinn |
-| Associate Costume Design | Daniel Urlie |
+| Associate Costume Design by | Daniel Urlie |
 | Associate Costume Designer | Daniel Urlie |
-| Associate Scenic Design | Jisun Kim |
+| Associate Scenic Design by | Jisun Kim |
 | Associate Scenic Designer | Jisun Kim |
-| Associate Sound Design | Jessica Paz |
+| Associate Sound Design by | Jessica Paz |
 | Associate Sound Designer | Jessica Paz |
 | Costume Design | Jane Greenwood |
 | Costume Designer | Jane Greenwood |
 | Hair & Wig Design | Tom Watson |
-| Hair and Wig Design by | Tom Watson |
+| Hair and Wig Designer | Tom Watson |
 | Lighting Design | Peter Kaczorowski |
 | Lighting Designer | Peter Kaczorowski |
 | Make-Up Designer | Angelina Avallone |
@@ -812,9 +818,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
+| Assistant Production Manager | Kevin Service |
 | Company Manager | Erin Moeller |
 | General Manager | Florie Seery |
 | General Press Representative | Aperture Public Relations |
+| Lighting Programmer | Marc Polimeni |
 | MTC Associate General Manager | Lindsey Sag |
 | MTC General Manager | Florie Seery |
 | MTC Production Manager | Joshua Helman |

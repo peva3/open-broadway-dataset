@@ -337,7 +337,7 @@ people:
       name: "Iris Rainer Dart"
       person_id: "48632"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Michael Starobin"
       person_id: "79203"
     - department: "music"
@@ -585,6 +585,10 @@ people:
       name: "Jorge Vargas"
       person_id: "59289"
     - department: "design"
+      role: "Scenic Designer"
+      name: "Riccardo Hernandez"
+      person_id: "92430"
+    - department: "design"
       role: "Costume Designer"
       name: "Ann Hould Ward"
       person_id: "5304"
@@ -601,7 +605,7 @@ people:
       name: "Dan Moses Schreier"
       person_id: "20711"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
     - department: "design"
@@ -613,63 +617,63 @@ people:
       name: "Elaine J McCarthy"
       person_id: "28888"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Peter West"
       person_id: "89473"
     - department: "design"
-      role: "Associate Hair and Wig Design"
+      role: "Associate Hair and Wig Design by"
       name: "Giovanna Calabretta"
       person_id: "40659"
     - department: "design"
-      role: "Associate Projection Design"
+      role: "Associate Projection Design by"
       name: "Shawn E Boyle"
       person_id: "99586"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Andrew Boyce"
       person_id: "pbp-andrewboyce"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Maruti Evans"
       person_id: "pbp-marutievans"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Jenny B Sawyers"
       person_id: "54639"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Christopher Vergara"
       person_id: "18167"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Stephen Terry"
       person_id: "101416"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Sooyeon Hong"
       person_id: "pbp-sooyeonhong"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "David Bullard"
       person_id: "21571"
     - department: "design"
-      role: "Assistant Make-Up Design"
+      role: "Assistant Make-Up Design by"
       name: "Jorge Vargas"
       person_id: "59289"
     - department: "design"
-      role: "Assistant Projection Design"
+      role: "Assistant Projection Design by"
       name: "Richard Latta"
       person_id: "pbp-richardlatta"
     - department: "design"
-      role: "Assistant Projection Design"
+      role: "Assistant Projection Design by"
       name: "Caitlin O'Connor"
       person_id: "pbp-caitlinoconnor"
     - department: "design"
-      role: "Assistant Projection Design"
+      role: "Assistant Projection Design by"
       name: "Austin Switser"
       person_id: "7802"
     - department: "design"
-      role: "Assistant Projection Design"
+      role: "Assistant Projection Design by"
       name: "Vita Tzykun"
       person_id: "108096"
     - department: "design"
@@ -807,9 +811,18 @@ people:
     - role: "Dance Captain"
       name: "Brad Bradley"
       person_id: "12560"
+    - role: "Moving Light Programmer"
+      name: "Gregory Bloxham"
+      person_id: "41950"
+    - role: "Assistant Company Manager"
+      name: "Laura Stuart"
+      person_id: "65023"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
+    - role: "Music Contractor"
+      name: "Bruce Eidem"
+      person_id: "13161"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -915,9 +928,13 @@ people:
       performer: "Don Peretz"
       person_id: "pbp-donperetz"
       chair: null
+    - instrument: "Concert Master"
+      performer: "Sylvia D'Avanzo"
+      person_id: "102628"
+      chair: null
     - instrument: "Cello"
-      performer: "Deborah Assael"
-      person_id: "22662"
+      performer: "Deb Assael-Migliore"
+      person_id: "ibdbp-debassaelmigliore"
       chair: null
     - instrument: "Oboe, EH, FL, Clarinet, Tenor"
       performer: "Steve Lyon"
@@ -1266,9 +1283,9 @@ No guest appearances recorded.
 | Composer | Artie Butler, Mike Stoller |
 | Dance Music Arrangements | Alex Lacamoire |
 | Lyricist | Iris Rainer Dart |
-| Music orchestrated by | Michael Starobin |
 | Musical Director | Paul Gemignani |
 | Orchestrations | Michael Starobin |
+| Orchestrator | Michael Starobin |
 | composer | Mike Stoller |
 | composer (additional music) | Mark Warshavsky |
 | dance music arranger | Alex Lacamoire |
@@ -1306,28 +1323,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Christopher Vergara |
+| Assistant Costume Design by | Christopher Vergara |
 | Assistant Costume Designer | Christopher Vergara |
-| Assistant Lighting Design | Sooyeon Hong, Stephen Terry |
+| Assistant Lighting Design by | Sooyeon Hong, Stephen Terry |
 | Assistant Lighting Designer | Anthony Stephen Terry, Sooyeon Hong |
-| Assistant Make-Up Design | Jorge Vargas |
+| Assistant Make-Up Design by | Jorge Vargas |
 | Assistant Make-Up Designer | Jorge Vargas |
-| Assistant Projection Design | Austin Switser, Caitlin O'Connor, Richard Latta, Vita Tzykun |
+| Assistant Projection Design by | Austin Switser, Caitlin O'Connor, Richard Latta, Vita Tzykun |
 | Assistant Projection Designer | Austin Switser, Caitlin O'Connor, Richard Latta, Vita Tzykun |
-| Assistant Scenic Design | Andrew Boyce, Jenny B Sawyers, Maruti Evans |
+| Assistant Scenic Design by | Andrew Boyce, Jenny B Sawyers, Maruti Evans |
 | Assistant Set Designer | Andrew Boyce, Jenny Sawyers, Maruti Evans |
-| Assistant Sound Design | David Bullard |
-| Associate Hair and Wig Design | Giovanna Calabretta |
-| Associate Lighting Design | Peter West |
+| Assistant Sound Design by | David Bullard |
+| Associate Hair and Wig Design by | Giovanna Calabretta |
+| Associate Lighting Design by | Peter West |
 | Associate Lighting Designer | Peter West |
-| Associate Projection Design | Shawn E Boyle |
+| Associate Projection Design by | Shawn E Boyle |
 | Associate Projection Designer | Shawn E Boyle |
 | Associate Sound Designer | David Bullard |
 | Associate Wig and Hair Designer | Giovanna Calabretta |
 | Costume Design | Ann Hould Ward |
 | Costume Designer | Ann Hould Ward |
 | Hair & Wig Design | Paul Huntley |
-| Hair and Wig Design by | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | James F Ingalls |
 | Lighting Designer | Howell Binkley, James F Ingalls |
 | Make-Up Design | Angelina Avallone |
@@ -1335,6 +1352,7 @@ No guest appearances recorded.
 | Projection Design | Elaine J McCarthy |
 | Projection Designer | Elaine J McCarthy |
 | Projection Programmer | Paul Vershbow |
+| Scenic Designer | Riccardo Hernandez |
 | Sound Design | Dan Moses Schreier |
 | Sound Designer | Dan Moses Schreier |
 | assistant costume designer | Christopher Vergara |
@@ -1369,7 +1387,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
-| Assistant Company Manager | Laura Wilson |
+| Assistant Company Manager | Laura Stuart, Laura Wilson |
 | Casting | Jim Carnahan C.S.A., Stephen Kopel |
 | Company Manager | Karl Baudendistel |
 | Dance Captain | Brad Bradley, Rachel Bress |
@@ -1379,6 +1397,8 @@ No guest appearances recorded.
 | General Press Representative | Aperture Public Relations |
 | Interactive Marketing | Situation Interactive |
 | Marketing | Situation Interactive |
+| Moving Light Programmer | Gregory Bloxham |
+| Music Contractor | Bruce Eidem |
 | Press Representative | Adrian Bryan Brown, Amanda De Souza, Amy Kass, Boneau  Bryan Brown, Jessica Johnson, Matt Polk, Seena Hodges, Susanne Tighe |
 | Production Manager | Aurora Productions |
 | Production Properties Supervisor | Peter Sarafin |
@@ -1408,9 +1428,10 @@ No guest appearances recorded.
 | --- | --- |
 | 1st Violin | Sylvia D'Avanzo |
 | Bass | John Beal |
-| Cello | Deborah Assael, Deborah Assael Migliore |
+| Cello | Deb Assael-Migliore, Deborah Assael Migliore |
 | Clarinet, Bass Clarinet, Bassoon, Baritone | Don McGeen |
 | Clarinet, Flute, Piccolo, Alto Sax, Soprano Sax | Greg Thymius |
+| Concert Master | Sylvia D'Avanzo |
 | Concertmaster | Sylvia D'Avanzo |
 | Drummer, Small Percussion | Don Peretz, Larry Lelli |
 | Flute, Piccolo, Alto Sax, Soprano Sax | Greg Thymius |

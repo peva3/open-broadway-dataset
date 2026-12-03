@@ -556,7 +556,7 @@ people:
       name: "Stephen Sondheim"
       person_id: "101404"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Jonathan Tunick"
       person_id: "59210"
     - department: "music"
@@ -597,6 +597,10 @@ people:
       person_id: "22229"
     - department: "direction"
       role: "Assistant Choreographer"
+      name: "Sara Edwards"
+      person_id: "98621"
+    - department: "direction"
+      role: "Assistant Choreographed by"
       name: "Sara Edwards"
       person_id: "98621"
     - department: "design"
@@ -704,7 +708,7 @@ people:
       name: "Kai Harada"
       person_id: "61692"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "David Brian Brown"
       person_id: "21564"
     - department: "design"
@@ -712,39 +716,39 @@ people:
       name: "Joe Dulude II"
       person_id: "56306"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Erica Hemminger"
       person_id: "31299"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Shoko Kambara"
       person_id: "99984"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Matthew Pachtman"
       person_id: "76749"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Yael Lubetzky"
       person_id: "112207"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Jana Hoglund"
       person_id: "52443"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Brett Banakis"
       person_id: "ibdbp-brettbanakis"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Irma Escobar"
       person_id: "ibdbp-irmaescobar"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Sky Switser"
       person_id: "100399"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Joel Shier"
       person_id: "56614"
   producers:
@@ -830,6 +834,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jamie Greathouse"
       person_id: "52342"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -908,7 +915,7 @@ people:
       chair: null
     - instrument: "Violin"
       performer: "Ashley Horne"
-      person_id: "pbp-ashleyhorne"
+      person_id: "ibdbp-ashleyhorne"
       chair: null
     - instrument: "Violin"
       performer: "Robert Shaw"
@@ -969,6 +976,10 @@ people:
     - instrument: "Keyboard Programmer"
       performer: "Randy Cohen"
       person_id: "91355"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Rick Dolan"
+      person_id: "93315"
       chair: null
     - instrument: "Violins"
       performer: "Ashley Horn"
@@ -1739,9 +1750,9 @@ No guest appearances recorded.
 | Dance Music Arranger | John Berkman |
 | Lyricist | Stephen Sondheim |
 | Music Director | James Moore |
-| Music orchestrated by | Jonathan Tunick |
 | Musical Director | James Moore |
 | Orchestrations | Jonathan Tunick |
+| Orchestrator | Jonathan Tunick |
 | composer | Stephen Sondheim |
 | musical director | "i" James Moore |
 | orchestrator | Jonathan Tunick |
@@ -1750,6 +1761,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Sara Edwards |
 | Assistant Choreographer | Sara Edwards |
 | Associate Director | David Ruttura |
 | Choreographer | Warren Carlyle |
@@ -1761,26 +1773,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Irma Escobar, Sky Switser |
+| Assistant Costume Design by | Irma Escobar, Sky Switser |
 | Assistant Costume Designer | Irma Brainard, Sky Switser |
-| Assistant Lighting Design | Joel Shier |
+| Assistant Lighting Design by | Joel Shier |
 | Assistant Lighting Designer | Joel Shier |
-| Assistant Scenic Design | Brett Banakis |
+| Assistant Scenic Design by | Brett Banakis |
 | Assistant Scenic Designer | Brett J Banakis |
-| Associate Costume Design | Matthew Pachtman |
+| Associate Costume Design by | Matthew Pachtman |
 | Associate Costume Designer | Matthew Pachtman |
 | Associate Hair/Wig Designer | Richard Orton |
-| Associate Lighting Design | Yael Lubetzky |
+| Associate Lighting Design by | Yael Lubetzky |
 | Associate Lighting Designer | Yael Lubetzky |
-| Associate Scenic Design | Erica Hemminger, Shoko Kambara |
+| Associate Scenic Design by | Erica Hemminger, Shoko Kambara |
 | Associate Scenic Designer | Erica Hemminger, Shoko Kambara |
-| Associate Sound Design | Jana Hoglund |
+| Associate Sound Design by | Jana Hoglund |
 | Associate Sound Designer | Jana Hoglund |
 | Chairman of the Kennedy Center | David M. Rubenstein |
 | Costume Design | Gregg Barnes |
 | Costume Designer | Gregg Barnes |
 | Hair & Wig Design | David Brian Brown |
-| Hair and Wig Design by | David Brian Brown |
+| Hair and Wig Designer | David Brian Brown |
 | Lighting Design | Natasha Katz |
 | Lighting Designer | Natasha Katz |
 | Make-Up Design | Joe Dulude II |
@@ -1818,6 +1830,7 @@ No guest appearances recorded.
 | General Manager | Alan Wasser, Allan Williams, Mark D Shacket |
 | General Press Representative | Aperture Public Relations |
 | Marketing | Type A Marketing |
+| Musical Coordinator | John Miller |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Heath Schwartz, Michael Strassheim |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | Arthur Gaffin |
@@ -1831,6 +1844,7 @@ No guest appearances recorded.
 | --- | --- |
 | Bass | Ray Kilday, Raymond Kilday |
 | Cello | Laura Bontrager, Sarah Hewitt Roth |
+| Concert Master | Rick Dolan |
 | Concertmaster | Rick Dolan |
 | Drums | Rich Rosenzweig |
 | French Horn | William De Vos |

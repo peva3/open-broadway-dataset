@@ -481,6 +481,18 @@ people:
     - role: "U.S. Tour Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "Promotions"
+      name: "Boneau / Bryan-Brown Promotions"
+      person_id: "ibdbp-boneaubryanbrownpromotions"
+    - role: "Promotions"
+      name: "Scott Walton"
+      person_id: "99078"
+    - role: "Promotions"
+      name: "Meredith Westgate Moore"
+      person_id: "78242"
+    - role: "Promotions"
+      name: "Paula Mallino"
+      person_id: "ibdbp-paulamallino"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -824,7 +836,7 @@ No guest appearances recorded.
 | Production Manager | Geoff Locker |
 | Production Stage Manager | Eric Lumsden |
 | Production Supervisor | Alan Hall |
-| Promotions | Aperture Public Relations |
+| Promotions | Aperture Public Relations, Boneau / Bryan-Brown Promotions, Meredith Westgate Moore, Paula Mallino, Scott Walton |
 | RSC Marketing (Development) | Michael Simmons |
 | RSC Production Manager | Geoff Locker |
 | RSC Production Stage Manager | Eric Lumsden |

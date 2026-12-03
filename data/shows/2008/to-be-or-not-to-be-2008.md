@@ -400,19 +400,19 @@ people:
       name: "Josh Marquette"
       person_id: "60315"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Donyale Werle"
       person_id: "24510"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Matthew Pachtman"
       person_id: "76749"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Ryan O'Gara"
       person_id: "97551"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Matthew Hubbs"
       person_id: "76708"
   producers:
@@ -519,6 +519,9 @@ people:
     - role: "Production Photographer"
       name: "Joan Marcus"
       person_id: "55972"
+    - role: "Moving Light Programmer"
+      name: "Marc Polimeni"
+      person_id: "72042"
     - role: "MTC Production Manager"
       name: "Kurt Gardner"
       person_id: "64216"
@@ -737,13 +740,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to the Projection Designers | Daniel Brodie |
-| Associate Costume Design | Matthew Pachtman |
+| Associate Costume Design by | Matthew Pachtman |
 | Associate Costume Designer | Matthew Pachtman |
-| Associate Lighting Design | Ryan O'Gara |
+| Associate Lighting Design by | Ryan O'Gara |
 | Associate Lighting Designer | Ryan O'Gara |
-| Associate Scenic Design | Donyale Werle |
+| Associate Scenic Design by | Donyale Werle |
 | Associate Scenic Designer | Donyale Werle |
-| Associate Sound Design | Matthew Hubbs |
+| Associate Sound Design by | Matthew Hubbs |
 | Associate Sound Designer | Matthew Hubbs |
 | Costume Design | Gregg Barnes |
 | Costume Designer | Gregg Barnes |
@@ -790,6 +793,7 @@ No music credits recorded.
 | Dialect Coach | Charlotte Fleck |
 | MTC General Manager | Florie Seery |
 | MTC Production Manager | Kurt Gardner |
+| Moving Light Programmer | Marc Polimeni |
 | Press Associate | Christine Olver |
 | Press Representative | Aaron Meier, Aperture Public Relations, Boneau  Bryan Brown, Chris Boneau, Christine Olver, Matt Ross |
 | Production Manager | Kurt Gardner |

@@ -1128,12 +1128,6 @@ people:
       covers: null
       start: null
       end: null
-    - character: "Motormouth Maybelle"
-      performer: "Charlotte Crossley"
-      person_id: "17286"
-      covers: null
-      start: null
-      end: null
     - character: "Corny Collins, Principal, Harriman F. Spritzer, Mr. Pinky, Guard"
       performer: "Michael Cunio"
       person_id: "pbp-michaelcunio"
@@ -1465,6 +1459,10 @@ people:
       role: "Associate Choreographer"
       name: "Michele Lynch"
       person_id: "79385"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Michele Lynch"
+      person_id: "79385"
     - department: "design"
       role: "associate hair and wig designer"
       name: "Amy Solomon"
@@ -1586,10 +1584,6 @@ people:
       name: "Paul Miller"
       person_id: "87847"
     - department: "design"
-      role: "The world premiere of HAIRSPRAY was produced with"
-      name: "The 5th Avenue Theatre"
-      person_id: "pbp-the5thavenuetheatre"
-    - department: "design"
       role: "Scenic Designer"
       name: "David Rockwell"
       person_id: "22204"
@@ -1614,41 +1608,49 @@ people:
       name: "Randy Houston Mercer"
       person_id: "91372"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Richard Jaris"
       person_id: "92854"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Emily Beck"
       person_id: "30667"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Robert Bissinger"
       person_id: "93774"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Ted LeFevre"
       person_id: "pbp-tedlefevre"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Martha Bromelmeier"
       person_id: "75048"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Laura Oppenheimer"
       person_id: "64987"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Philip Rosenberg"
       person_id: "89833"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Paul Miller"
       person_id: "87847"
     - department: "design"
-      role: "Associate Hair and Wig Design"
+      role: "Associate Sound Design by"
+      name: "John Shivers"
+      person_id: "58553"
+    - department: "design"
+      role: "Associate Hair and Wig Design by"
       name: "Amy Solomon"
       person_id: "4438"
+    - department: "design"
+      role: "The world premiere of HAIRSPRAY was produced with"
+      name: "The 5th Avenue Theatre"
+      person_id: "pbp-the5thavenuetheatre"
   producers:
     - role: "associate producer"
       name: "Daniel C Staton"
@@ -1710,9 +1712,6 @@ people:
     - role: "Producer"
       name: "GFO"
       person_id: "ibdbp-gfo"
-    - role: "Associate Producer"
-      name: "The Aspen Group"
-      person_id: "ibdbp-theaspengroup"
   crew:
     - role: "promotions"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -1882,12 +1881,42 @@ people:
     - role: "Press Representative"
       name: "Alyssa Hart"
       person_id: "pbp-alyssahart"
+    - role: "Automated Lighting Programmer"
+      name: "Paul J Sonnleitner"
+      person_id: "87715"
+    - role: "Technical Supervisor"
+      name: "Colleen Houlehen"
+      person_id: "ibdbp-colleenhoulehen"
+    - role: "Technical Supervisor"
+      name: "Elliot Bertoni"
+      person_id: "ibdbp-elliotbertoni"
+    - role: "Technical Supervisor"
+      name: "Jarid Sumner"
+      person_id: "ibdbp-jaridsumner"
+    - role: "Technical Supervisor"
+      name: "Michael Altbaum"
+      person_id: "78412"
+    - role: "Music Preparation"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
+    - role: "Assistant Musical Coordinator"
+      name: "Matthew Ettinger"
+      person_id: "ibdbp-matthewettinger"
+    - role: "Assistant Musical Coordinator"
+      name: "Chuck Butler"
+      person_id: "ibdbp-chuckbutler"
     - role: "Casting"
       name: "Bernard Telsey Casting, Inc."
       person_id: "ibdbp-bernardtelseycastinginc"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
+    - role: "Promotions"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Assistant to William Ivey-Long"
+      name: "Donald Sanders"
+      person_id: "24366"
   orchestra:
     - instrument: "trombone"
       performer: "Birch Johnson"
@@ -5106,7 +5135,6 @@ Roles are alphabetical; the source does not preserve billing order.
 | Little Inez | Judine Richárd | Understudy/Swing |
 | Little Inez | Shayna Steele | Understudy/Swing |
 | Little Inez | Iris Burruss | Understudy/Swing |
-| Motormouth Maybelle | Charlotte Crossley | Understudy/Swing |
 | Motormouth Maybelle | Danielle Lee Greaves | Understudy/Swing |
 | Motormouth Maybelle | Kamilah Martin | Understudy/Swing |
 | Motormouth Maybelle, Little Inez | Carla J Hargrove | Understudy/Swing |
@@ -5285,6 +5313,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Michele Lynch |
 | Associate Choreographer | Michele Lynch |
 | Associate Director | Matt Lenz |
 | Choreographer | Jerry Mitchell |
@@ -5298,20 +5327,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Laura Oppenheimer |
+| Assistant Costume Design by | Laura Oppenheimer |
 | Assistant Costume Designer | Laura Oppenheimer |
-| Assistant Lighting Design | Paul Miller |
+| Assistant Lighting Design by | Paul Miller |
 | Assistant Lighting Designer | Paul Miller |
-| Assistant Scenic Design | Emily Beck, Robert Bissinger, Ted LeFevre |
+| Assistant Scenic Design by | Emily Beck, Robert Bissinger, Ted LeFevre |
 | Assistant Set Designer | Emily Beck, Robert Bissinger, Ted LeFevre |
-| Associate Costume Design | Martha Bromelmeier |
+| Associate Costume Design by | Martha Bromelmeier |
 | Associate Costume Designer | Martha Bromelmeier |
-| Associate Hair and Wig Design | Amy Solomon |
-| Associate Lighting Design | Philip Rosenberg |
+| Associate Hair and Wig Design by | Amy Solomon |
+| Associate Lighting Design by | Philip Rosenberg |
 | Associate Lighting Designer | Philip S Rosenberg |
-| Associate Scenic Design | Richard Jaris |
+| Associate Scenic Design by | Richard Jaris |
 | Associate Set Designer | Richard Jaris |
 | Associate Sound Design | John Shivers |
+| Associate Sound Design by | John Shivers |
 | Associate Wig and Hair Designer | Amy Solomon |
 | Costume Design | William Ivey Long |
 | Costume Designer | William Ivey Long |
@@ -5345,7 +5375,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Aspen Group, Daniel C Staton, Rhoda Mayerson, The Aspen Group |
+| Associate Producer | Aspen Group, Daniel C Staton, Rhoda Mayerson |
 | Producer | Adam Epstein, Douglas L. Meyer, Elan McAllister, Frederic H Mayerson, GFO, James D Stern, Margo Lion, New Line Cinema, Rick Steiner, SEL, Sports and Entertainment Limited, The Baruch-Viertel-Routh-Frankel Group, The Gordon/Frost Organization, The RFBV Group |
 | associate producer | Daniel C Staton |
 | producer | Tom Viertel |
@@ -5357,23 +5387,27 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Tracy Geltman |
+| Assistant Musical Coordinator | Chuck Butler, Matthew Ettinger |
 | Assistant Stage Manager | Jason Brouillard, Marisha Ploski, Thomas J Gates |
 | Assistant to David Rockwell | Joanie Schlafer, Michael Dereskewicz |
 | Assistant to William Ivey Long | Donald Sanders |
-| Assistant to William Ivey-Long | Melissa-Anne Blizzard |
+| Assistant to William Ivey-Long | Donald Sanders, Melissa-Anne Blizzard |
 | Associate Company Manager | Aliza Wassner, Tracy Geltman |
+| Automated Lighting Programmer | Paul J Sonnleitner |
 | Casting | Bernard Telsey, Bernard Telsey Casting, Inc., Craig Burns |
 | Company Manager | Aliza Wassner, Marc Borsak, Sammy Ledbetter |
 | Dance Captain | Brooke Engen, Greg Graham, Jason Snow, Joe Abraham, Lindsay Thomas, Michelle Kittrell, Robbie Roby, Rusty Mowery |
 | General Manager | Laura Green, Richard Frankel Productions |
 | General Press Representative | Richard Kornberg &amp; Associates |
+| Music Preparation | Emily Grishman Music Preparation |
 | Musical Coordinator | John Miller |
 | Press Representative | Alyssa Hart, Carrie Friedman, Don Summa, Richard Kornberg, Rick Miramontez, Tom D'Ambrosio |
 | Production Stage Manager | Frank Lombardi, Lois Griffing, Steven Beckler |
 | Production Supervisor | Steven Beckler |
+| Promotions | TMG - The Marketing Group |
 | Promotions/Marketing | TMG - The Marketing Group |
 | Stage Manager | J Philip Bassett, Marisha Ploski |
-| Technical Supervisor | Tech Production Services, Inc. |
+| Technical Supervisor | Colleen Houlehen, Elliot Bertoni, Jarid Sumner, Michael Altbaum, Tech Production Services, Inc. |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Tracy Geltman |
 | assistant stage manager | Marisha Ploski |

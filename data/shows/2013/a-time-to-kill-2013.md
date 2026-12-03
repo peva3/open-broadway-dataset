@@ -177,7 +177,7 @@ people:
       start: null
       end: null
       note: null
-    - character: "DeWayne Looney a deputy"
+    - character: "DeWayne Looney (a deputy)"
       performer: "Jeffery M Bender"
       person_id: "54261"
       billing: null
@@ -375,7 +375,7 @@ people:
       name: "Jeff Sugg"
       person_id: "54232"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
     - department: "design"
@@ -383,27 +383,27 @@ people:
       name: "Ashley Ryan"
       person_id: "7489"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "David Burke"
       person_id: "21573"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Cory Pattak"
       person_id: "19858"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Will Pickens"
       person_id: "110030"
     - department: "design"
-      role: "Associate Projection Design"
+      role: "Associate Projection Design by"
       name: "Daniel Vatsky"
       person_id: "21086"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Vicki Davis"
       person_id: "107096"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Jamie Roderick"
       person_id: "pbp-jamieroderick"
   producers:
@@ -474,22 +474,22 @@ people:
       name: "Square+1+Theatrics"
       person_id: "100717"
     - role: "Producer"
-      name: "Judith Ann Abrams/Jayne Sherman"
+      name: "Judith Ann Abrams / Jayne Sherman"
       person_id: "ibdbp-judithannabramsjaynesherman"
     - role: "Producer"
-      name: "David Bryant/Rock Candy Productions"
+      name: "David Bryant / Rock Candy Productions"
       person_id: "ibdbp-davidbryantrockcandyproductions"
     - role: "Producer"
-      name: "Bryan K.L. Byrd III/The Storyline Project"
+      name: "Bryan K.L. Byrd III / The StoryLine Project"
       person_id: "ibdbp-bryanklbyrdiiithestorylineproject"
     - role: "Producer"
-      name: "Mary Beth Dale/Avram Freedberg"
+      name: "Mary Beth Dale / Avram Freedberg"
       person_id: "ibdbp-marybethdaleavramfreedberg"
     - role: "Producer"
-      name: "Elliot Masie/Sara Beth Zivitz"
-      person_id: "ibdbp-elliotmasiesarabethzivitz"
+      name: "Elliott Masie / Sara Beth Zivitz"
+      person_id: "ibdbp-elliottmasiesarabethzivitz"
     - role: "Producer"
-      name: "Philip Meissner/Slosberg Productions"
+      name: "Philip Meissner / Slosberg Productions"
       person_id: "ibdbp-philipmeissnerslosbergproductions"
   crew:
     - role: "Production Stage Manager"
@@ -537,15 +537,15 @@ people:
     - role: "Production Photographer"
       name: "Carol Rosegg"
       person_id: "14815"
+    - role: "Moving Light Programmer"
+      name: "Colin Scott"
+      person_id: "ibdbp-colinscott"
     - role: "General Manager"
       name: "101 Productions, Ltd."
       person_id: "pbp-101productionsltd"
     - role: "Casting"
       name: "Tara Rubin Casting"
       person_id: "103089"
-    - role: "Press Representative"
-      name: "O+M Co"
-      person_id: "85596"
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
@@ -678,7 +678,7 @@ No pre-Broadway engagement recorded.
 | Court Reporter | Tijuana Ricks |
 | Court Reporter; Deputy Nesbitt | Tijuana T. Ricks |
 | Deputy Looney | Jeffrey M. Bender |
-| DeWayne Looney a deputy | Jeffery M Bender |
+| DeWayne Looney (a deputy) | Jeffery M Bender |
 | Drew Tyndale | John Procaccino |
 | Drew Tyndale/W.T. Bass | John Procaccino |
 | Ellen Roark | Ashley Williams |
@@ -738,24 +738,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Jamie Roderick |
+| Assistant Lighting Design by | Jamie Roderick |
 | Assistant Lighting Designer | Jamie Roderick |
-| Assistant Scenic Design | Vicki Davis |
+| Assistant Scenic Design by | Vicki Davis |
 | Assistant Scenic Designer | Vicki Davis |
 | Assistant to the Costume Designer | Claire Aquila |
 | Assistant to the Scenic Designer | William Moser |
-| Associate Costume Design | David Burke |
+| Associate Costume Design by | David Burke |
 | Associate Costume Designer | David Burke |
-| Associate Lighting Design | Cory Pattak |
+| Associate Lighting Design by | Cory Pattak |
 | Associate Lighting Designer | Cory Pattak |
-| Associate Projection Design | Daniel Vatsky |
+| Associate Projection Design by | Daniel Vatsky |
 | Associate Projection Designer | Daniel Vatsky |
-| Associate Sound Design | Will Pickens |
+| Associate Sound Design by | Will Pickens |
 | Associate Sound Designer | Will Pickens |
 | Costume Design | David C Woolard |
 | Costume Designer | David C Woolard |
 | Hair & Wig Design | Paul Huntley |
-| Hair and Wig Design by | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Jeff Croiter |
 | Lighting Designer | Jeff Croiter |
 | Make-up Design | Ashley Ryan |
@@ -778,7 +778,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Co-Producer | Avram Freedberg/Mary Beth Dale, Bryan K.L. Byrd III, David Bryant, Elliott Masie, Jayne Baron Sherman, Jonathan Mann, Judith Ann Abrams, Martian Entertainment, Peter May, Philip M. Meissner, Rock Candy Theatricals, Sara Beth Zivitz, Slosberg Productions, Tanninger Entertainment, The StoryLine Project |
-| Producer | Bryan K.L. Byrd III/The Storyline Project, Daryl Roth, David Bryant/Rock Candy Productions, Elliot Masie/Sara Beth Zivitz, Eva Price, Jonathan Mann, Judith Ann Abrams/Jayne Sherman, Martian Entertainment, Mary Beth Dale/Avram Freedberg, Peter May, Philip Meissner/Slosberg Productions, Square+1+Theatrics |
+| Producer | Bryan K.L. Byrd III / The StoryLine Project, Daryl Roth, David Bryant / Rock Candy Productions, Elliott Masie / Sara Beth Zivitz, Eva Price, Jonathan Mann, Judith Ann Abrams / Jayne Sherman, Martian Entertainment, Mary Beth Dale / Avram Freedberg, Peter May, Philip Meissner / Slosberg Productions, Square+1+Theatrics |
 | producer | Sara Beth Zivitz |
 
 ## Stage Crew
@@ -794,7 +794,8 @@ No music credits recorded.
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | DKC/O&amp;M |
 | Marketing | Serino Coyne |
-| Press Representative | O+M Co, Pete Sanders, Rick Miramontez, Scott Braun |
+| Moving Light Programmer | Colin Scott |
+| Press Representative | Pete Sanders, Rick Miramontez, Scott Braun |
 | Production Photographer | Carol Rosegg |
 | Production Stage Manager | James Latus |
 | Special Promotions | Jeffrey Solis |

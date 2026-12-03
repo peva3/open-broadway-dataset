@@ -432,19 +432,19 @@ people:
       name: "Brian Ronan"
       person_id: "12938"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Warren Karp"
       person_id: "109519"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Tracy Christensen"
       person_id: "106065"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Dale Knoth"
       person_id: "20528"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Mike Farfalla"
       person_id: "79592"
   producers:
@@ -536,6 +536,9 @@ people:
     - role: "Stage Manager"
       name: "Jonathan Donahue"
       person_id: "59121"
+    - role: "Associate General Manager"
+      name: "Jean Haring"
+      person_id: "53582"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -1008,13 +1011,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Tracy Christensen |
+| Assistant Costume Design by | Tracy Christensen |
 | Assistant Costume Designer | Tracy Christensen |
-| Assistant Lighting Design | Dale Knoth |
+| Assistant Lighting Design by | Dale Knoth |
 | Assistant Lighting Designer | Dale Knoth |
-| Assistant Scenic Design | Warren Karp |
+| Assistant Scenic Design by | Warren Karp |
 | Assistant Set Designer | Warren Karp |
-| Assistant Sound Design | Mike Farfalla |
+| Assistant Sound Design by | Mike Farfalla |
 | Assistant Sound Designer | Mike Farfalla |
 | Costume Design | Michael Krass |
 | Costume Designer | Michael Krass |
@@ -1045,6 +1048,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Eliran Murphy Group, The Eliran Murphy Group, Ltd. |
+| Associate General Manager | Jean Haring |
 | Casting | Mele Nagler |
 | Company Manager | Denys Baker |
 | General Press Representative | Aperture Public Relations |

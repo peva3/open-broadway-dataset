@@ -266,6 +266,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Emil Hahn, Werner Lammpe, Fredrich Hoffstetter"
+      performer: "Mitch Erickson"
+      person_id: "81165"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -275,6 +281,10 @@ people:
       person_id: "22374"
     - department: "music"
       role: "Composer"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "music"
+      role: "Incidental music by"
       name: "David Van+Tieghem"
       person_id: "22374"
     - department: "writing"
@@ -365,6 +375,46 @@ people:
       role: "Assistant Projection Design"
       name: "Randolph S Briggs"
       person_id: "91337"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Noone"
+      person_id: "51977"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Designer"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Elaine J McCarthy"
+      person_id: "28888"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Jason Lyons"
+      person_id: "53155"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Jill DuBoff"
+      person_id: "55379"
+    - department: "design"
+      role: "Assistant Projection Design by"
+      name: "Michael Clark"
+      person_id: "78539"
+    - department: "design"
+      role: "Assistant Projection Design by"
+      name: "Randolph S Briggs"
+      person_id: "91337"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -448,6 +498,15 @@ people:
     - role: "Advertising"
       name: "Eliran Murphy Group"
       person_id: "pbp-eliranmurphygroup"
+    - role: "General Manager"
+      name: "Niko Associates, Inc. (Manny Kladitis, Founder and President)"
+      person_id: "ibdbp-nikoassociatesincmannykladitisfounderandpresident"
+    - role: "Technical Supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
+    - role: "Casting"
+      name: "Binder Casting"
+      person_id: "ibdbp-bindercasting"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -772,6 +831,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Colonel Parker | Philip LeStrange | Understudy/Swing |
 | Court Interpreter 1; Dr. Wickert; General Merrin | Peter Kybart | Understudy/Swing |
 | Elsa Lindnow; Maria Wallner; Mrs. Habelstadt | Jurian Hughes | Understudy/Swing |
+| Emil Hahn, Werner Lammpe, Fredrich Hoffstetter | Mitch Erickson | Understudy/Swing |
 | Ernst Janning | Peter Maloney | Understudy/Swing |
 | Geuter; Judge Ives; Judge Norris | Reno Roop | Understudy/Swing |
 | Hahn; Hoffstetter; Lammpe | Mitchell Erickson | Understudy/Swing |
@@ -791,6 +851,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | David Van+Tieghem |
+| Incidental music by | David Van+Tieghem |
 | composer (incidental music) | David Van+Tieghem |
 
 ## Direction and Choreography
@@ -808,13 +869,22 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Projection Design | Michael Clark, Randolph S Briggs |
+| Assistant Projection Design by | Michael Clark, Randolph S Briggs |
 | Associate Lighting Design | Jason Lyons |
+| Associate Lighting Design by | Jason Lyons |
 | Associate Sound Design | Jill Bc Du Boff |
+| Associate Sound Design by | Jill DuBoff |
 | Costume Design | Jess Goldstein |
+| Costume Designer | Jess Goldstein |
 | Hair Design | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Brian MacDevitt |
+| Lighting Designer | Brian MacDevitt |
 | Projection Design | Elaine J McCarthy |
+| Projection Designer | Elaine J McCarthy |
+| Scenic Designer | James Noone |
 | Sound Design | David Van+Tieghem |
+| Sound Designer | David Van+Tieghem |
 | Wig Design | Paul Huntley |
 | costume designer | Jess Goldstein |
 | hair and wig designer | Paul Huntley |
@@ -838,15 +908,15 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Eliran Murphy Group |
 | Assistant Stage Manager | Christine Catti |
-| Casting | Jay Binder |
+| Casting | Binder Casting, Jay Binder |
 | Company Manager | Bethanie Smith |
 | Dialect Coach | Susan Kellermann |
-| General Manager | Carl Pasbjerg, Niko Companies, Ltd. |
+| General Manager | Carl Pasbjerg, Niko Associates, Inc. (Manny Kladitis, Founder and President), Niko Companies, Ltd. |
 | General Press Representative | SpringerChicoine Public Relations |
 | Press Representative | Ann Guzzi, Gary Springer, Joe Trentacosta, Michelle Moretta, Susan Chicoine |
 | Production Stage Manager | Anita Ross |
 | Production Supervisor | Mitchell Erickson |
-| Technical Supervisor | Arthur P Siccardi |
+| Technical Supervisor | Arthur P Siccardi, Arthur Siccardi |
 | company manager | Bethanie Smith |
 | general manager | Carl Pasbjerg |
 | general press representative | SpringerChicoine Public Relations |
@@ -922,6 +992,7 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/judgment-at-nuremberg-12819): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -343,31 +343,31 @@ people:
       name: "David Van+Tieghem"
       person_id: "22374"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Tom Watson"
       person_id: "105667"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Kacie Hultgren"
       person_id: "61681"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Dave Sanderson"
       person_id: "21446"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Patrick Bevilacqua"
       person_id: "87147"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Nicole Moody"
       person_id: "84789"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Ryan Park"
       person_id: "97552"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Jake DeGroot"
       person_id: "51086"
   producers:
@@ -489,9 +489,9 @@ people:
     - role: "General Manager"
       name: "RichardsCliman Inc"
       person_id: "93289"
-    - role: "Press Representative"
-      name: "Richard Kornberg +Associates"
-      person_id: "92888"
+    - role: "Fight Captain"
+      name: "Fred Arsenault"
+      person_id: "36292"
     - role: "Marketing"
       name: "Type A Marketing"
       person_id: "106356"
@@ -827,17 +827,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Nicole Moody, Patrick Bevilacqua, Ryan Park |
+| Assistant Costume Design by | Nicole Moody, Patrick Bevilacqua, Ryan Park |
 | Assistant Costume Designer | Nicole Moody, Patrick Bevilacqua, Ryan Park |
-| Assistant Lighting Design | Jake DeGroot |
+| Assistant Lighting Design by | Jake DeGroot |
 | Assistant Lighting Designer | Jake DeGroot |
-| Associate Scenic Design | Kacie Hultgren |
+| Associate Scenic Design by | Kacie Hultgren |
 | Associate Scenic Designer | Kacie Hultgren |
-| Associate Sound Design | Dave Sanderson |
+| Associate Sound Design by | Dave Sanderson |
 | Associate Sound Designer | David Sanderson |
 | Costume Design | Catherine Zuber |
 | Costume Designer | Catherine Zuber |
-| Hair and Wig Design by | Tom Watson |
+| Hair and Wig Designer | Tom Watson |
 | Hair/Wig Design | Tom Watson |
 | Lighting Design | Peter Kaczorowski |
 | Lighting Designer | Peter Kaczorowski |
@@ -873,12 +873,12 @@ No music credits recorded.
 | Advertising | Serino Coyne |
 | Casting | Jack Bowdan, Jay Binder |
 | Company Manager | Brig Berney |
-| Fight Captain | Freddy Arsenault |
+| Fight Captain | Fred Arsenault, Freddy Arsenault |
 | General Manager | RichardsCliman Inc |
 | General Press Representative | Richard Kornberg &amp; Associates |
 | Marketing | Type A Marketing |
 | Marketing Services | Type A Marketing |
-| Press Representative | Billy Zavelson, Danielle McGarry, Don Summa, Richard Kornberg, Richard Kornberg +Associates |
+| Press Representative | Billy Zavelson, Danielle McGarry, Don Summa, Richard Kornberg |
 | Production Stage Manager | Tripp Phillips |
 | Stage Manager | Jason Hindelang |
 | Technical Supervisor | Larry Morley |

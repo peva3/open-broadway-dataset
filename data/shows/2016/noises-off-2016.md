@@ -146,6 +146,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Garry Lejeune"
+      performer: "Lorenzo Pisoni"
+      person_id: "68570"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -233,10 +239,6 @@ people:
       role: "Roundabout Director of Development"
       name: "Lynne Gugenheim Gregory"
       person_id: "70500"
-    - department: "direction"
-      role: "Roundabout Director of Marketing & Audience Development"
-      name: "Robert Sweibel"
-      person_id: "pbp-robertsweibel"
     - department: "design"
       role: "sound designer"
       name: "Christopher Cronin"
@@ -310,25 +312,29 @@ people:
       name: "Christopher Cronin"
       person_id: "18047"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Grace Laubacher"
       person_id: "pbp-gracelaubacher"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Joseph Blaha"
       person_id: "ibdbp-josephblaha"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Tess James"
       person_id: "pbp-tessjames"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Josh Liebert"
       person_id: "60312"
+    - department: "design"
+      role: "Associate Hair and Wig Design by"
+      name: "Giovanna Calabretta"
+      person_id: "40659"
   producers:
     - role: "producer"
       name: "Roundabout Theatre Company"
@@ -397,9 +403,6 @@ people:
     - role: "Casting"
       name: "Stephen Kopel C.S.A."
       person_id: "101316"
-    - role: "Press Representative"
-      name: "Polk  Co"
-      person_id: "90270"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
@@ -714,6 +717,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Brooke Ashton; Poppy Norton-Taylor | Meredith Forlenza | Understudy/Swing |
 | Dotty Otley; Belinda Blair | Pippa Pearthree | Understudy/Swing |
 | Frederick Fellowes; Tim Allgood | Jonathan Fielding | Understudy/Swing |
+| Garry Lejeune | Lorenzo Pisoni | Understudy/Swing |
 | Selsdon Mowbray | Bill Buell | Understudy/Swing |
 
 ## Cast Replacements
@@ -747,7 +751,6 @@ No music credits recorded.
 | Roundabout Adams Associate Artistic Director | Scott Ellis |
 | Roundabout Associate Managing Director | Steve Dow |
 | Roundabout Director of Development | Lynne Gugenheim Gregory |
-| Roundabout Director of Marketing & Audience Development | Robert Sweibel |
 | Roundabout Founding Director | Gene Feist |
 | director | Jeremy Herrin |
 | producer (artistic director, roundabout theatre company) | Todd Haimes |
@@ -758,19 +761,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Joseph Blaha |
+| Assistant Costume Design by | Joseph Blaha |
 | Assistant Costume Designer | Joseph S. Blaha |
 | Associate Hair and Wig Design | Giovanna Calabretta |
-| Associate Lighting Design | Tess James |
+| Associate Hair and Wig Design by | Giovanna Calabretta |
+| Associate Lighting Design by | Tess James |
 | Associate Lighting Designer | Tess James |
-| Associate Scenic Design | Grace Laubacher |
+| Associate Scenic Design by | Grace Laubacher |
 | Associate Set Designer | Grace Laubacher |
-| Associate Sound Design | Josh Liebert |
+| Associate Sound Design by | Josh Liebert |
 | Associate Sound Designer | Josh Liebert |
 | Costume Design | Michael Krass |
 | Costume Designer | Michael Krass |
 | Hair and Wig Design | Paul Huntley |
-| Hair and Wig Design by | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Jane Cox |
 | Lighting Designer | Jane Cox |
 | Scenic Designer | Derek McLane |
@@ -802,7 +806,7 @@ No music credits recorded.
 | General Manager, Roundabout Theatre Company | Sydney Beers |
 | General Press Representative | Polk &amp; Co. |
 | Interactive Marketing | Situation Interactive |
-| Press Representative | Alexandra Cutler, Jeffrey Fauver, Jessica Johnson, Matt Polk, Polk  Co |
+| Press Representative | Alexandra Cutler, Jeffrey Fauver, Jessica Johnson, Matt Polk |
 | Production Manager | Aurora Productions |
 | Production Properties Supervisor | Kate Lundell |
 | Production Stage Manager | Linda Marvel |

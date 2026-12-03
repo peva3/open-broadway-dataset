@@ -286,7 +286,7 @@ people:
       name: "Nick Eilerman"
       person_id: "84662"
     - department: "direction"
-      role: "Associate Choreographer"
+      role: "Associate Choreographed by"
       name: "Jessica Hartman"
       person_id: "55165"
     - department: "design"
@@ -370,23 +370,23 @@ people:
       name: "Mark Adam Rampmeyer"
       person_id: "74553"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Jonathan Collins"
       person_id: "59113"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Matthew Pachtman"
       person_id: "76749"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Craig Stelzenmuller"
       person_id: "19997"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Zach Williamson"
       person_id: "112465"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Jeremy Cunningham"
       person_id: "54722"
     - department: "design"
@@ -434,7 +434,7 @@ people:
       name: "Transport Group Theatre Company"
       person_id: "pbp-transportgrouptheatrecompany"
     - role: "Producer"
-      name: "Takonkiet Viravan/Scenario Thailand"
+      name: "Takonkiet Viravan / Scenario Thailand"
       person_id: "ibdbp-takonkietviravanscenariothailand"
   crew:
     - role: "Music Copyist"
@@ -482,6 +482,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Moving Light Programmer"
+      name: "David Arch"
+      person_id: "21499"
     - role: "General Manager"
       name: "Alan Wasser Associates"
       person_id: "1954"
@@ -491,6 +494,12 @@ people:
     - role: "Production Stage Manager"
       name: "Lois L Griffing"
       person_id: "68347"
+    - role: "Musical Coordinator"
+      name: "Dean Sharenow"
+      person_id: "22593"
+    - role: "Music Preparation"
+      name: "Alex Vorse"
+      person_id: "pbp-alexvorse"
     - role: "Marketing"
       name: "Type A Marketing"
       person_id: "106356"
@@ -789,7 +798,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Nick Eilerman |
-| Associate Choreographer | Jessica Hartman |
+| Associate Choreographed by | Jessica Hartman |
 | Associate Choreographer/Resident Choreographer | Jessica Hartman |
 | Choreographer | Dan Knechtges |
 | Director | Dan Knechtges |
@@ -800,15 +809,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Jeremy Cunningham |
+| Assistant Lighting Design by | Jeremy Cunningham |
 | Assistant Lighting Designer | Jeremy Cunningham |
-| Associate Costume Design | Matthew Pachtman |
+| Associate Costume Design by | Matthew Pachtman |
 | Associate Costume Designer | Matthew Pachtman |
-| Associate Lighting Design | Craig Stelzenmuller |
+| Associate Lighting Design by | Craig Stelzenmuller |
 | Associate Lighting Designer | Craig Stelzenmuller |
-| Associate Scenic Design | Jonathan Collins |
+| Associate Scenic Design by | Jonathan Collins |
 | Associate Scenic Designer | Jonathan Collins |
-| Associate Sound Design | Zach Williamson |
+| Associate Sound Design by | Zach Williamson |
 | Associate Sound Designer | Zach Williamson |
 | Co-Costume Design | David C Woolard, Thomas Charles LeGalley |
 | Costume Designer | David C Woolard, Thomas Charles LeGalley |
@@ -831,7 +840,7 @@ No guest appearances recorded.
 | --- | --- |
 | New York Premiere Producer | Transport Group Theatre Company |
 | Original Producer | Dallas Theater Center |
-| Producer | Alan Wasser, Broadway+Across+America, Hilary A Williams, James G. Robinson, John Breglio, Joseph Smith, Michael McCabe, Paula Herold, Takonkiet Viravan, Takonkiet Viravan/Scenario Thailand |
+| Producer | Alan Wasser, Broadway+Across+America, Hilary A Williams, James G. Robinson, John Breglio, Joseph Smith, Michael McCabe, Paula Herold, Takonkiet Viravan, Takonkiet Viravan / Scenario Thailand |
 | producer | Hilary A Williams |
 | producer` | Takonkiet Viravan |
 
@@ -849,7 +858,10 @@ No guest appearances recorded.
 | General Press Representative | The Hartman Group |
 | Marketing | Anne Rippey, Type A Marketing |
 | Marketing Direction | Anne Rippey, Type A Marketing |
+| Moving Light Programmer | David Arch |
 | Music Copyist | Alex Vorse |
+| Music Preparation | Alex Vorse |
+| Musical Coordinator | Dean Sharenow |
 | Press Representative | Frances White, Michael Hartman, Tom D'Ambrosio |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | Lois Griffing, Lois L Griffing |

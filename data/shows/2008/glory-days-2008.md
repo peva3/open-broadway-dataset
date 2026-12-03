@@ -191,10 +191,6 @@ people:
       role: "Director"
       name: "Eric D Schaeffer"
       person_id: "31138"
-    - department: "direction"
-      role: "Assistant Director"
-      name: "Matt Gardnier"
-      person_id: "ibdbp-mattgardnier"
     - department: "design"
       role: "scenic designer"
       name: "James Kronzer"
@@ -268,9 +264,17 @@ people:
       name: "Peter Hylenski"
       person_id: "89234"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Larry Brown"
       person_id: "64655"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Nick Houfek"
+      person_id: "84672"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Keith Caggiano"
+      person_id: "62966"
   producers:
     - role: "producer (in association with)"
       name: "Signature Theatre"
@@ -375,6 +379,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Music Copyist"
+      name: "Kaye Houston Music"
+      person_id: "62914"
     - role: "Casting"
       name: "Tara Rubin Casting"
       person_id: "103089"
@@ -415,6 +422,10 @@ people:
       performer: "Damien Bassman"
       person_id: "20582"
       chair: null
+    - instrument: "Keyboard Programmer"
+      performer: "Randy Cohen"
+      person_id: "91355"
+      chair: null
     - instrument: "Guitar/Steel-string acoustic guitar/12-string acoustic guitar"
       performer: "Alec Berlin"
       person_id: "2381"
@@ -426,10 +437,6 @@ people:
     - instrument: "Bass/Guitar"
       performer: "Gary Bristol"
       person_id: "37679"
-      chair: null
-    - instrument: "Keyboard Programmer"
-      performer: "Randy Cohen"
-      person_id: "91355"
       chair: null
   replacements: []
   guest_appearances: []
@@ -582,7 +589,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Director | Matt Gardnier, Matthew Gardiner |
+| Assistant Director | Matthew Gardiner |
 | Director | Eric D Schaeffer, Eric Schaeffer |
 | assistant director | Matthew Gardiner |
 | director | Eric D Schaeffer |
@@ -592,9 +599,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Design | Nick Houfek |
-| Assistant Scenic Design | Larry Brown |
+| Assistant Lighting Design by | Nick Houfek |
+| Assistant Scenic Design by | Larry Brown |
 | Assistant to the Set Designer | Jeremy W Foil |
 | Associate Sound Design | Keith Caggiano |
+| Associate Sound Design by | Keith Caggiano |
 | Costume Design | Sasha Ludwig Siegel |
 | Costume Designer | Sasha Ludwig Siegel |
 | Lighting Design | Mark Lanks |
@@ -629,6 +638,7 @@ No guest appearances recorded.
 | General Press Representative | Aperture Public Relations |
 | Marketing | Marcia Pendelton, Walk Tall Girl Productions |
 | Music Contractor | Michael Keller |
+| Music Copyist | Kaye Houston Music |
 | Press Representative | Adrian Bryan Brown, Adriana Douzos, Boneau  Bryan Brown, Jim Byk, Matt Ross |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | Gregg N Kirsopp |

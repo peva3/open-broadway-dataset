@@ -143,6 +143,10 @@ people:
       role: "Playwright"
       name: "Tom Stoppard"
       person_id: "105628"
+    - department: "writing"
+      role: "Writer"
+      name: "Tom Stoppard"
+      person_id: "105628"
     - department: "direction"
       role: "producer (managing director, roundabout theatre company)"
       name: "Harold Wolpert"
@@ -199,6 +203,10 @@ people:
       role: "Roundabout Founding Director"
       name: "Gene Feist"
       person_id: "37932"
+    - department: "direction"
+      role: "Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "sound design"
       name: "Bray Poor"
@@ -253,6 +261,42 @@ people:
       person_id: "pbp-tessjames"
     - department: "design"
       role: "Associate Sound Designer"
+      name: "Charles Coes"
+      person_id: "16096"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Kaye Voyce"
+      person_id: "62912"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Mark Barton"
+      person_id: "74573"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Bray Poor"
+      person_id: "12692"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Dave Bova"
+      person_id: "21389"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "J Jared Janas"
+      person_id: "49556"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Amy Jean Wright"
+      person_id: "pbp-amyjeanwright"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Tess James"
+      person_id: "pbp-tessjames"
+    - department: "design"
+      role: "Associate Sound Design by"
       name: "Charles Coes"
       person_id: "16096"
   producers:
@@ -329,6 +373,21 @@ people:
     - role: "Production Photographer"
       name: "Joan Marcus"
       person_id: "55972"
+    - role: "\"The Real Thing\" General Manager"
+      name: "Denise Cooper"
+      person_id: "22954"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "Casting"
+      name: "Carrie Gardner C.S.A."
+      person_id: "15108"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -530,6 +589,7 @@ No music credits recorded.
 | --- | --- |
 | Assistant Director | Lee Sunday Evans |
 | Director | Sam Gold |
+| Founding Director | Gene Feist |
 | Roundabout Adams Associate Artistic Director | Scott Ellis |
 | Roundabout Artistic Director | Todd Haimes |
 | Roundabout Director of Artistic Development | Jim Carnahan |
@@ -547,15 +607,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design by | Amy Jean Wright |
 | Associate Costume Designer | Amy Jean Wright |
+| Associate Lighting Design by | Tess James |
 | Associate Lighting Designer | Tess James |
 | Associate Set Designer | Tim McMath |
+| Associate Sound Design by | Charles Coes |
 | Associate Sound Designer | Charles Coes |
 | Costume Design | Kaye Voyce |
+| Costume Designer | Kaye Voyce |
 | Hair Design | Tom Watson |
+| Hair Designer | Tom Watson |
 | Lighting Design | Mark Barton |
+| Lighting Designer | Mark Barton |
 | Make-up Design | Dave Bova, J Jared Janas |
+| Make-up Designer | Dave Bova, J Jared Janas |
 | Sound Design | Bray Poor |
+| Sound Designer | Bray Poor |
 | costume design | Kaye Voyce |
 | hair design | Tom Watson |
 | lighting design | Mark Barton |
@@ -573,15 +641,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| "The Real Thing" General Manager | Denise Cooper |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Associate Properties Supervisor | John Estep |
-| Casting | Carrie Gardner, Jim Carnahan |
+| Casting | Carrie Gardner, Carrie Gardner C.S.A., Jim Carnahan, Jim Carnahan C.S.A. |
 | Company Manager | Carly DiFulvio Allen |
 | Dialect Coach | Kate Wilson |
 | General Manager | Denise Cooper |
 | General Press Representative | Polk &amp; Co. |
 | Interactive Marketing | Situation Interactive |
 | Press Representative | Alexandra Cutler, Jeffrey Fauver, Jessica Johnson, Matt Polk |
+| Production Manager | Aurora Productions |
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | Charles Means |
 | Props Supervisor | Kathy FabianPropstar |
@@ -644,4 +714,5 @@ Setting: London in 1982
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Real Thing (play)](https://en.wikipedia.org/wiki/The_Real_Thing_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-real-thing-american-airlines-theatre-vault-0000014043): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-real-thing-495658): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -207,7 +207,7 @@ people:
     - department: "design"
       role: "Associate Set Designer"
       name: "David Swayze"
-      person_id: "pbp-davidswayze"
+      person_id: "ibdbp-davidswayze"
     - department: "design"
       role: "Associate Costume Designer"
       name: "Cherie Trotter"

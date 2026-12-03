@@ -187,17 +187,17 @@ people:
       name: "Philip G Allen"
       person_id: "89719"
     - department: "design"
-      role: "Assistant to the Set Designer"
-      name: "Jim O'Donnell"
-      person_id: "55530"
-    - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Rob Bevenger"
       person_id: "93587"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Stephen Boulmetis"
       person_id: "101207"
+    - department: "design"
+      role: "Assistant to the Set Designer"
+      name: "Jim O'Donnell"
+      person_id: "55530"
   producers:
     - role: "producer"
       name: "Marcia Seligson"
@@ -335,6 +335,15 @@ people:
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "Production Assistant"
+      name: "Griffin Hamill"
+      person_id: "ibdbp-griffinhamill"
+    - role: "Production Assistant"
+      name: "Beth Larson"
+      person_id: "ibdbp-bethlarson"
+    - role: "Production Assistant"
+      name: "Ryan Mekenian"
+      person_id: "97549"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
@@ -504,9 +513,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Rob Bevenger |
+| Assistant Costume Design by | Rob Bevenger |
 | Assistant Costume Designer | Rob Bevenger |
-| Assistant Lighting Design | Stephen Boulmetis |
+| Assistant Lighting Design by | Stephen Boulmetis |
 | Assistant Lighting Designer | Stephen Boulmetis |
 | Assistant to the Set Designer | Jim O'Donnell |
 | Costume Design | Helen Butler |
@@ -547,6 +556,7 @@ No music credits recorded.
 | General Press Representative | Aperture Public Relations |
 | Marketing | Leanne Schanzer Promotions |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Jackie Green, Juliana Hannett, Susanne Tighe |
+| Production Assistant | Beth Larson, Griffin Hamill, Ryan Mekenian |
 | Production Stage Manager | Jim Semmelman |
 | Stage Manager | Marci Glotzer |
 | Technical Supervisor | Larry Morley |

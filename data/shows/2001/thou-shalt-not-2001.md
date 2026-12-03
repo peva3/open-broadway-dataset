@@ -380,6 +380,18 @@ people:
       role: "Music Arrangements"
       name: "Harry Connick Jr."
       person_id: "43851"
+    - department: "music"
+      role: "Composer"
+      name: "Harry Connick Jr."
+      person_id: "43851"
+    - department: "music"
+      role: "Lyricist"
+      name: "Harry Connick Jr."
+      person_id: "43851"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Harry Connick Jr."
+      person_id: "43851"
     - department: "writing"
       role: "lct dramaturg"
       name: "Anne Cattaneo"
@@ -392,6 +404,10 @@ people:
       role: "LCT Dramaturg"
       name: "Anne Cattaneo"
       person_id: "5791"
+    - department: "writing"
+      role: "Book Writer"
+      name: "David Thompson"
+      person_id: "22341"
     - department: "direction"
       role: "lct casting director"
       name: "Daniel Swee"
@@ -464,6 +480,18 @@ people:
       role: "LCT Artistic Director"
       name: "Andre Bishop"
       person_id: "4519"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Tara Young"
+      person_id: "103093"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Lisa Shriver"
+      person_id: "68054"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Scott Taylor"
+      person_id: "99071"
     - department: "design"
       role: "hair and wig designer"
       name: "Paul Huntley"
@@ -546,6 +574,66 @@ people:
       person_id: "79474"
     - department: "design"
       role: "Assistant Sound Design"
+      name: "Sunil Rajan"
+      person_id: "pbp-sunilrajan"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Thomas Lynch"
+      person_id: "104615"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Randy Houston Mercer"
+      person_id: "91372"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Martha Bromelmeier"
+      person_id: "75048"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Richard Jaris"
+      person_id: "92854"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Molly Hughes"
+      person_id: "pbp-mollyhughes"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Adrian W Jones"
+      person_id: "1180"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Heesoo Kim"
+      person_id: "44923"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Laura Oppenheimer"
+      person_id: "64987"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Michele Disco"
+      person_id: "79377"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Mick Addison Smith"
+      person_id: "ibdbp-mickaddisonsmith"
+    - department: "design"
+      role: "Assistant Sound Design by"
       name: "Sunil Rajan"
       person_id: "pbp-sunilrajan"
   producers:
@@ -646,6 +734,27 @@ people:
     - role: "Advertising"
       name: "Rave Advertising"
       person_id: "pbp-raveadvertising"
+    - role: "Automated Lighting Programmer"
+      name: "Josh Weitzman"
+      person_id: "60331"
+    - role: "Music Copyist"
+      name: "Randa Kirshbaum"
+      person_id: "pbp-randakirshbaum"
+    - role: "Casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
+    - role: "Advertising"
+      name: "James Russek"
+      person_id: "52107"
+    - role: "Advertising"
+      name: "rave!"
+      person_id: "ibdbp-rave"
+    - role: "Production Assistant"
+      name: "Jason J Carroll"
+      person_id: "53138"
+    - role: "Production Assistant"
+      name: "Seth Sklar Heyn"
+      person_id: "99351"
   orchestra:
     - instrument: "bass"
       performer: "Benjamin Franklin Brown"
@@ -1044,10 +1153,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Gregory J Dlugos |
+| Composer | Harry Connick Jr. |
 | Conductor | Phil Reno |
+| Lyricist | Harry Connick Jr. |
 | Music Arrangements | Harry Connick Jr. |
 | Musical Director | Phil Reno |
 | Orchestrations | Harry Connick Jr. |
+| Orchestrator | Harry Connick Jr. |
 | associate conductor | Gregory J Dlugos |
 | composer | Harry Connick Jr. |
 | conductor | Phil Reno |
@@ -1057,8 +1169,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Lisa Shriver, Scott Taylor |
 | Assistant Choreographer | Lisa Shriver, Scott Taylor |
 | Assistant Director | Scott Bishop |
+| Associate Choreographed by | Tara Young |
 | Associate Choreographer | Tara Young |
 | Associate Director | Tara Young |
 | Choreographer | Susan Stroman |
@@ -1080,15 +1194,26 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Laura Oppenheimer |
+| Assistant Costume Design by | Laura Oppenheimer |
 | Assistant Lighting Design | Michele Disco, Mick Smith |
+| Assistant Lighting Design by | Michele Disco, Mick Addison Smith |
 | Assistant Scenic Design | Adrian W Jones, Heesoo Kim, Molly Hughes, Richard Jaris |
+| Assistant Scenic Design by | Adrian W Jones, Heesoo Kim, Molly Hughes, Richard Jaris |
 | Assistant Sound Design | Sunil Rajan |
+| Assistant Sound Design by | Sunil Rajan |
 | Associate Costume Design | Martha Bromelmeier |
+| Associate Costume Design by | Martha Bromelmeier |
 | Costume Design | William Ivey Long |
+| Costume Designer | William Ivey Long |
 | Hair Design | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Peter Kaczorowski |
+| Lighting Designer | Peter Kaczorowski |
 | Make-Up Design | Randy Houston Mercer |
+| Make-up Designer | Randy Houston Mercer |
+| Scenic Designer | Thomas Lynch |
 | Sound Design | Scott Lehrer |
+| Sound Designer | Scott Lehrer |
 | Wig Design | Paul Huntley |
 | costume designer | William Ivey Long |
 | hair and wig designer | Paul Huntley |
@@ -1111,10 +1236,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Rave Advertising |
+| Advertising | James Russek, Rave Advertising, rave! |
 | Assistant Company Manager | Dhyana Colony |
 | Assistant Stage Manager | Lisa Buxbaum, Mark Dobrow |
-| Casting | The TRC Company |
+| Automated Lighting Programmer | Josh Weitzman |
+| Casting | Tara Rubin Casting, The TRC Company |
 | Company Manager | LA Glassburn |
 | Dance Captain | James Hadley, Pam Bradley |
 | Dialect Coach | Tim Monich |
@@ -1123,7 +1249,9 @@ No guest appearances recorded.
 | LCT General Manager | Steven C Callahan |
 | LCT General Press Agent | Philip Rinaldi |
 | LCT Production Manager | Jeff Hamlin |
+| Music Copyist | Randa Kirshbaum |
 | Musical Coordinator | John Miller |
+| Production Assistant | Jason J Carroll, Seth Sklar Heyn |
 | Production Stage Manager | Peter Wolf |
 | Synthesizer Programmer | Bruce Samuels |
 | Technical Supervisor | O'Donovan &amp; Bradford |
@@ -1227,6 +1355,7 @@ The jazz pianist Laurent LeClaire returns to New Orleans from World War II and r
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Thou Shalt Not (musical)](https://en.wikipedia.org/wiki/Thou_Shalt_Not_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/thou-shalt-not-plymouth-theatre-vault-0000009549): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/thou-shalt-not-12881): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

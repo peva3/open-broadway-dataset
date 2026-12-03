@@ -349,19 +349,19 @@ people:
       name: "Leah J Loukas"
       person_id: "65498"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Caleb Levengood"
       person_id: "13994"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Justin Hall"
       person_id: "61571"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Dan Ozminkowski"
       person_id: "20721"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Josh Liebert"
       person_id: "60312"
   producers:
@@ -467,24 +467,6 @@ people:
     - role: "Producer"
       name: "TCG Entertainment"
       person_id: "ibdbp-tcgentertainment"
-    - role: "Producer"
-      name: "Michael J. Moritz Jr./Brunish & Trinchero"
-      person_id: "ibdbp-michaeljmoritzjrbrunishtrinchero"
-    - role: "Producer"
-      name: "Ragovoy Entertainment"
-      person_id: "ibdbp-ragovoyentertainment"
-    - role: "Producer"
-      name: "Bob and Laurie Wolfe/Neil Kahanovitz"
-      person_id: "ibdbp-bobandlauriewolfeneilkahanovitz"
-    - role: "Producer"
-      name: "Mike Stoller & Corky Hale Stoller"
-      person_id: "ibdbp-mikestollercorkyhalestoller"
-    - role: "Producer"
-      name: "Jeremiah H. Harris"
-      person_id: "ibdbp-jeremiahhharris"
-    - role: "Producer"
-      name: "Jerry Rosenberg/AJ Michaels"
-      person_id: "ibdbp-jerryrosenbergajmichaels"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -591,6 +573,9 @@ people:
     - role: "Advertising & Marketing"
       name: "twenty6two"
       person_id: "pbp-twenty6two"
+    - role: "Moving Light Programmer"
+      name: "Alex Fogel"
+      person_id: "2486"
     - role: "General Manager"
       name: "Bespoke Theatricals"
       person_id: "10137"
@@ -600,15 +585,15 @@ people:
     - role: "Production Manager"
       name: "Hudson Theatrical Associates"
       person_id: "47629"
+    - role: "Music Contractor"
+      name: "Howard Joines"
+      person_id: "47447"
     - role: "Casting"
       name: "Laura Stanczyk C.S.A."
       person_id: "65014"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
-    - role: "Advertising"
-      name: "Serino Coyne"
-      person_id: "pbp-serinocoyne"
     - role: "Marketing"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
@@ -981,13 +966,13 @@ No guest appearances recorded.
 | Assistant Projection Designer | David Bengali, Lucy Mackinnon |
 | Assistant Video Designer | C. Andrew Bauer |
 | Assistant to the Hair/Wig Designer | Jessica Ray Harrison |
-| Associate Costume Design | Justin Hall |
+| Associate Costume Design by | Justin Hall |
 | Associate Costume Designer | Justin Hall |
-| Associate Lighting Design | Dan Ozminkowski |
+| Associate Lighting Design by | Dan Ozminkowski |
 | Associate Lighting Designer | Dan Ozminkowski |
-| Associate Scenic Design | Caleb Levengood |
+| Associate Scenic Design by | Caleb Levengood |
 | Associate Scenic Designer | Caleb Levengood |
-| Associate Sound Design | Josh Liebert |
+| Associate Sound Design by | Josh Liebert |
 | Associate Sound Designer | Josh Liebert |
 | Costume Design | Amy Clark |
 | Costume Designer | Amy Clark |
@@ -1016,7 +1001,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Nicole Kastrinos, Red Awning |
-| Producer | AJ Michaels, Bill Ham, Bob &amp; Laurie Wolfe, Bob and Laurie Wolfe/Neil Kahanovitz, Brisa Trinchero, Claudio Loureiro, Corey Brunish, Corky Hale Stoller, Daniel Chilewich, Darren P. Deverna, Ginger Productions, Herb Spivak, Jeffrey Jampol, Jeremiah H. Harris, Jeremiah J Harris, Jerry Rosenberg, Jerry Rosenberg/AJ Michaels, Keith Mardak, Michael Cohl, Michael J. Moritz Jr./Brunish & Trinchero, Michael J. Moritz, Jr., Mike Stoller, Mike Stoller & Corky Hale Stoller, Neil Kahanovitz, Ragovoy Entertainment, Ragovoy Entertainment LLC, Red Tail Entertainment, Richard Winkler, Stephen Tenenbaum, Susan DuBow, TCG Entertainment, TCG Entertainment, LLC, Tanya Grubich, Todd Gershwin |
+| Producer | AJ Michaels, Bill Ham, Bob &amp; Laurie Wolfe, Brisa Trinchero, Claudio Loureiro, Corey Brunish, Corky Hale Stoller, Daniel Chilewich, Darren P. Deverna, Ginger Productions, Herb Spivak, Jeffrey Jampol, Jeremiah J Harris, Jerry Rosenberg, Keith Mardak, Michael Cohl, Michael J. Moritz, Jr., Mike Stoller, Neil Kahanovitz, Ragovoy Entertainment LLC, Red Tail Entertainment, Richard Winkler, Stephen Tenenbaum, Susan DuBow, TCG Entertainment, TCG Entertainment, LLC, Tanya Grubich, Todd Gershwin |
 | executive producer | Red Awning |
 | presenter (in association with) | Inc. Jam |
 | producer | Laurie Wolfe |
@@ -1026,7 +1011,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Advertising & Marketing | AKA, Serino Coyne, twenty6two |
 | Associate General Manager | Steve Dow |
 | Casting | Laura Stanczyk, Laura Stanczyk C.S.A. |
@@ -1037,6 +1021,8 @@ No guest appearances recorded.
 | General Manager | Bespoke Theatricals |
 | General Press Representative | Aperture Public Relations |
 | Marketing | Serino Coyne |
+| Moving Light Programmer | Alex Fogel |
+| Music Contractor | Howard Joines |
 | Press Representative | Aaron Meier, Amy Kass, Boneau  Bryan Brown, Chris Boneau, Michelle Farabaugh |
 | Production Manager | Hudson Theatrical Associates |
 | Production Photographer | Joan Marcus |

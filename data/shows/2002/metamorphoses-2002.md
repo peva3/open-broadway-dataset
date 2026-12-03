@@ -385,6 +385,9 @@ people:
     - role: "Original Producer"
       name: "Lookingglass Theatre Company"
       person_id: "68497"
+    - role: "Producer"
+      name: "Élan V. McAllister"
+      person_id: "ibdbp-elanvmcallister"
   crew:
     - role: "stage manager"
       name: "Anjali Bidani"
@@ -452,12 +455,15 @@ people:
     - role: "General Manager"
       name: "Roy Gabay+Theatrical Management"
       person_id: "96535"
-    - role: "Press Representative"
-      name: "Richard Kornberg +Associates"
-      person_id: "92888"
+    - role: "Production Supervisor"
+      name: "Mahon  Davis"
+      person_id: "71670"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
+    - role: "Production Assistant"
+      name: "Dan Burmester"
+      person_id: "20606"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1072,7 +1078,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Original Producer | Lookingglass Theatre Company |
-| Producer | Allan S. Gordon, Dede Harris, Elan McAllister, Jane Bergère, Morton Swinsky, Randall L Wreghitt, Robyn Goodman, Roy Gabay, Ruth Hendel, Sharon Karmazin |
+| Producer | Allan S. Gordon, Dede Harris, Elan McAllister, Jane Bergère, Morton Swinsky, Randall L Wreghitt, Robyn Goodman, Roy Gabay, Ruth Hendel, Sharon Karmazin, Élan V. McAllister |
 | producer | Randall L Wreghitt |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh, Second Stage Theatre |
 | producer (original producer) | Lookingglass Theatre Company |
@@ -1085,9 +1091,10 @@ No guest appearances recorded.
 | Company Manager | Cheryl Dennis |
 | General Manager | Roy Gabay, Roy Gabay+Theatrical Management |
 | General Press Representative | Richard Kornberg &amp; Associates |
-| Press Representative | Don Summa, Richard Kornberg +Associates, Tom D'Ambrosio |
+| Press Representative | Don Summa, Tom D'Ambrosio |
+| Production Assistant | Dan Burmester |
 | Production Stage Manager | Charles M. Turner III, Debra A Acquavella |
-| Production Supervisor | Peter Davis, Robert G. Mahon III |
+| Production Supervisor | Mahon  Davis, Peter Davis, Robert G. Mahon III |
 | Stage Manager | Anjali Bidani, Heather Fields |
 | Sub-Assistant Stage Manager | Brendan Smith |
 | advertising | Inc. Serino Coyne |

@@ -789,7 +789,7 @@ people:
       name: "Ethan Popp"
       person_id: "31920"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Ethan Popp"
       person_id: "31920"
     - department: "writing"
@@ -832,6 +832,10 @@ people:
       role: "Resident Director"
       name: "Adam Dannheisser"
       person_id: "767"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Robert Tatad"
+      person_id: "94880"
     - department: "design"
       role: "make-up designer"
       name: "Angelina Avallone"
@@ -997,7 +1001,7 @@ people:
       name: "Peter Hylenski"
       person_id: "89234"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Tom Watson"
       person_id: "105667"
     - department: "design"
@@ -1005,47 +1009,47 @@ people:
       name: "Angelina Avallone"
       person_id: "5008"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Jo Winiarski"
       person_id: "55792"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Karl Ruckdeschel"
       person_id: "61927"
     - department: "design"
-      role: "Associate Projection Design"
+      role: "Associate Projection Design by"
       name: "Austin Switser"
       person_id: "7802"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Julia Broer"
       person_id: "pbp-juliabroer"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Colleen Kesterson"
       person_id: "19359"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Driscoll Otto"
       person_id: "25845"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Keith Caggiano"
       person_id: "62966"
     - department: "design"
-      role: "Assistant Projection Design"
+      role: "Assistant Projection Design by"
       name: "Daniel Brodie"
       person_id: "20870"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Maiko Chii"
       person_id: "pbp-maikochii"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Alexis Distler"
       person_id: "2804"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Buist Bickley"
       person_id: "13458"
   producers:
@@ -1338,15 +1342,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Matthew Dicarlo"
       person_id: "76680"
+    - role: "Technical Supervisor"
+      name: "Colleen Houlehen"
+      person_id: "ibdbp-colleenhoulehen"
+    - role: "Technical Supervisor"
+      name: "Miranda Wigginton"
+      person_id: "ibdbp-mirandawigginton"
     - role: "General Press Representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
+    - role: "Dance Captain"
+      name: "Bahiyah Sayyed Gaines"
+      person_id: "8077"
     - role: "Associate Press Representative"
       name: "Matt Shea"
       person_id: "76628"
+    - role: "Promotions"
+      name: "The Pekoe Group"
+      person_id: "103860"
     - role: "Internet Marketing/Website Design"
       name: "Art Meets Commerce"
       person_id: "6792"
@@ -3407,10 +3423,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Conductor | Henry Aronson |
-| Music orchestrated by | Ethan Popp |
 | Musical Director | Henry Aronson |
 | Musical Supervisor | Ethan Popp |
 | Orchestrations | Ethan Popp |
+| Orchestrator | Ethan Popp |
 | composer (additional music) | Peter Wolf |
 | conductor | Henry Aronson |
 | music arranger | Ethan Popp |
@@ -3419,6 +3435,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Robert Tatad |
 | Associate Choreographer | Robert Tatad |
 | Associate Director | Adam John Hunter |
 | Choreographer | Kelly Devine |
@@ -3432,29 +3449,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Colleen Kesterson, Julia Broer |
+| Assistant Costume Design by | Colleen Kesterson, Julia Broer |
 | Assistant Costume Designer | Colleen Kesterson, Julia Broer |
-| Assistant Lighting Design | Driscoll Otto |
+| Assistant Lighting Design by | Driscoll Otto |
 | Assistant Lighting Designer | Driscoll Otto, Sean Beach |
-| Assistant Projection Design | Daniel Brodie |
+| Assistant Projection Design by | Daniel Brodie |
 | Assistant Projection Designer | Austin Switser, Daniel Brodie |
-| Assistant Scenic Design | Alexis Distler, Buist Bickley, Maiko Chii |
+| Assistant Scenic Design by | Alexis Distler, Buist Bickley, Maiko Chii |
 | Assistant Scenic Designer | Alexis Distler, Buist Bickley, Maiko Chii |
 | Assistant Sound Designer | Drew Levy |
-| Associate Costume Design | Karl Ruckdeschel |
+| Associate Costume Design by | Karl Ruckdeschel |
 | Associate Costume Designer | Karl Ruckdeschel |
 | Associate Lighting Designer | Grant Wilcoxen |
-| Associate Projection Design | Austin Switser |
+| Associate Projection Design by | Austin Switser |
 | Associate Projection Designer | Daniel Brodie |
 | Associate Projection Designer/Projection Programmer | Austin Switser |
-| Associate Scenic Design | Jo Winiarski |
+| Associate Scenic Design by | Jo Winiarski |
 | Associate Scenic Designer | Jo Winiarski |
-| Associate Sound Design | Keith Caggiano |
+| Associate Sound Design by | Keith Caggiano |
 | Associate Sound Designer | Keith Caggiano |
 | Costume Design | Gregory Gale |
 | Costume Designer | Gregory Gale |
 | Hair and Wig Design | Tom Watson |
-| Hair and Wig Design by | Tom Watson |
+| Hair and Wig Designer | Tom Watson |
 | Lighting Design | Jason Lyons |
 | Lighting Designer | Jason Lyons |
 | Make-Up Design | Angelina Avallone |
@@ -3500,7 +3517,7 @@ No guest appearances recorded.
 | Associate Press Representative | Matt Shea |
 | Casting | Telsey + Company, Tiffany Little Canfield |
 | Company Manager | Tracy Geltman |
-| Dance Captain | Bahiyah Hibah, Cristy Candler, Jenifer Foote, Jennifer Rias, Tessa Alves, Valerie Stanois |
+| Dance Captain | Bahiyah Hibah, Bahiyah Sayyed Gaines, Cristy Candler, Jenifer Foote, Jennifer Rias, Tessa Alves, Valerie Stanois |
 | General Manager | Frankel Green Theatrical Management, Leslie Ledbetter |
 | General Press Representative | Barlow Hartman, Barlow Hartman Public Relations, The Hartman Group, Vivacity Media Group |
 | Internet Marketing/Web Design | Art Meets Commerce |
@@ -3514,10 +3531,11 @@ No guest appearances recorded.
 | Production Manager | Peter Fulbright |
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | Claudia Lynch, Justin Scribner, Matt DiCarlo |
+| Promotions | The Pekoe Group |
 | Stage Manager | Adam John Hunter, Andrea Saraffian, Joanne E. McInerney, Justin Scribner |
 | Substitute Stage Manager | Andrew Morton, Bryan Bradford, Heather Weiss, Joanne E. McInerney, Leanne Long |
 | Synthesizer Programmer | Randy Cohen |
-| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
+| Technical Supervisor | Colleen Houlehen, Miranda Wigginton, Peter Fulbright, Tech Production Services, Inc. |
 | Vocal Coach | Liz Caplan |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Susan Keappock |

@@ -258,6 +258,10 @@ people:
       role: "Incidental Music Arrangements"
       name: "Robert Waldman"
       person_id: "94954"
+    - department: "music"
+      role: "Incidental music arranged by"
+      name: "Robert Waldman"
+      person_id: "94954"
     - department: "writing"
       role: "lct dramaturg"
       name: "Anne Cattaneo"
@@ -274,6 +278,10 @@ people:
       role: "LCT Dramaturg"
       name: "Anne Cattaneo"
       person_id: "5791"
+    - department: "writing"
+      role: "Writer"
+      name: "Anton Chekhov"
+      person_id: "pbp-antonchekhov"
     - department: "direction"
       role: "lct casting director"
       name: "Daniel Swee"
@@ -386,6 +394,58 @@ people:
       role: "Assistant Sound Design"
       name: "Matt Schlofner"
       person_id: "pbp-mattschlofner"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "James F Ingalls"
+      person_id: "51493"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Aural Fixation"
+      person_id: "7757"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Shelley Barclay"
+      person_id: "99706"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Wade Laboissonniere"
+      person_id: "108752"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Fabio Toblini"
+      person_id: "33355"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Amy Appleyard"
+      person_id: "4332"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Matthew Frey"
+      person_id: "pbp-matthewfrey"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Brian Haynsworth"
+      person_id: "12868"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Christopher Landy"
+      person_id: "pbp-christopherlandy"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Matt Schlofner"
+      person_id: "pbp-mattschlofner"
   producers:
     - role: "Producer"
       name: "Lincoln Center Theater"
@@ -442,12 +502,22 @@ people:
     - role: "Advertising"
       name: "Russek Advertising"
       person_id: "96911"
+    - role: "Company Manager"
+      name: "Mala Mosher"
+      person_id: "71736"
+    - role: "General Press Representative"
+      name: "Philip Rinaldi"
+      person_id: "89826"
   orchestra:
     - instrument: "composer (incidental music - \"andante cantabile\" from string quartet # 1 in d)"
       performer: "Peter Ilyich Tchaikovsky"
       person_id: "89236"
       chair: null
     - instrument: "Incidental Music (\"Andante Cantabile\" from String Quartet # 1 in D)"
+      performer: "Peter Ilyich Tchaikovsky"
+      person_id: "89236"
+      chair: null
+    - instrument: "\"Andante Cantabile\" from String Quartet # 1 in D by"
       performer: "Peter Ilyich Tchaikovsky"
       person_id: "89236"
       chair: null
@@ -748,6 +818,7 @@ No guest appearances recorded.
 | --- | --- |
 | Incidental Music | Robert Waldman |
 | Incidental Music Arrangements | Robert Waldman |
+| Incidental music arranged by | Robert Waldman |
 | Original Music Arrangements | Robert Waldman |
 | composer (incidental music) | Robert Waldman |
 
@@ -770,15 +841,24 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Fabio Toblini, Wade Laboissonniere |
+| Assistant Costume Design by | Fabio Toblini, Wade Laboissonniere |
 | Assistant Lighting Design | Amy Appleyard, Brian Haynsworth, Christopher Landy, Matthew Frey |
+| Assistant Lighting Design by | Amy Appleyard, Brian Haynsworth, Christopher Landy, Matthew Frey |
 | Assistant Scenic Design | Shelley Barclay |
+| Assistant Scenic Design by | Shelley Barclay |
 | Assistant Sound Design | Matt Schlofner |
+| Assistant Sound Design by | Matt Schlofner |
 | Costume Design | Catherine Zuber |
+| Costume Designer | Catherine Zuber |
 | Lighting Design | James F Ingalls |
+| Lighting Designer | James F Ingalls |
 | Make-Up Consultant | Ruth Pongstaphone |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Aural Fixation |
+| Sound Designer | Aural Fixation |
 | Wig Design | Paul Huntley |
+| Wig Designer | Paul Huntley |
 | costume designer | Catherine Zuber |
 | lighting designer | James F Ingalls |
 | scenic designer | John Lee Beatty |
@@ -800,7 +880,8 @@ No guest appearances recorded.
 | Assistant Company Manager | Gregory John D'Angelo |
 | Assistant General Manager | Andrew Flatt |
 | Assistant Stage Manager | Deirdre McCrane |
-| Company Manager | Mala Yee Mosher |
+| Company Manager | Mala Mosher, Mala Yee Mosher |
+| General Press Representative | Philip Rinaldi |
 | LCT General Manager | Steven C Callahan |
 | LCT General Press Agent | Philip Rinaldi |
 | LCT Production Manager | Jeff Hamlin |
@@ -817,6 +898,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| "Andante Cantabile" from String Quartet # 1 in D by | Peter Ilyich Tchaikovsky |
 | Incidental Music ("Andante Cantabile" from String Quartet # 1 in D) | Peter Ilyich Tchaikovsky |
 | composer (incidental music - "andante cantabile" from string quartet # 1 in d) | Peter Ilyich Tchaikovsky |
 
@@ -886,6 +968,7 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/ivanov-vivian-beaumont-theatre-vault-0000011236): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/ivanov-4763): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

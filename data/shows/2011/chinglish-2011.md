@@ -186,10 +186,6 @@ people:
       role: "Executive Director, Goodman Theatre"
       name: "Roche E. Schulfer"
       person_id: "pbp-rocheeschulfer"
-    - department: "direction"
-      role: "Assistant Director"
-      name: "Johnson Henshaw"
-      person_id: "58988"
     - department: "design"
       role: "costume designer"
       name: "Anita Yavich"
@@ -307,23 +303,23 @@ people:
       name: "Shawn Duan"
       person_id: "pbp-shawnduan"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Rod Lemmond"
       person_id: "95261"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Sarah Smith"
       person_id: "98801"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Ariel Benjamin"
       person_id: "6533"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Charles Coes"
       person_id: "16096"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Nancy Palmatier"
       person_id: "83559"
   producers:
@@ -417,27 +413,6 @@ people:
     - role: "Assistant Producer"
       name: "Michael Crea"
       person_id: "78554"
-    - role: "Producer"
-      name: "Jay & Cindy Gutterman/Cathy Chernoff"
-      person_id: "ibdbp-jaycindyguttermancathychernoff"
-    - role: "Producer"
-      name: "Heni Koenigsberg/Lily Fan"
-      person_id: "ibdbp-henikoenigsberglilyfan"
-    - role: "Producer"
-      name: "Joseph & Matthew Deitch"
-      person_id: "ibdbp-josephmatthewdeitch"
-    - role: "Producer"
-      name: "Ronald & Marc Frankel"
-      person_id: "ibdbp-ronaldmarcfrankel"
-    - role: "Producer"
-      name: "Barry & Carole Kaye"
-      person_id: "ibdbp-barrycarolekaye"
-    - role: "Producer"
-      name: "Filerman Bensinger"
-      person_id: "ibdbp-filermanbensinger"
-    - role: "Producer"
-      name: "David & Barbara Stoller"
-      person_id: "ibdbp-davidbarbarastoller"
   crew:
     - role: "general press representative"
       name: "Alana Karpoff"
@@ -520,6 +495,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Moving Light Programmer"
+      name: "Sean Beach"
+      person_id: "99115"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
     - role: "Casting"
       name: "Heidi Griffiths, C.S.A."
       person_id: "ibdbp-heidigriffithscsa"
@@ -820,7 +801,6 @@ No music credits recorded.
 | --- | --- |
 | Artistic Director, Goodman Theatre | Robert Falls |
 | Artistic Director, Public Theater | Oskar Eustis |
-| Assistant Director | Johnson Henshaw |
 | Assistant Director/Script Coordinator | Johnson Henshaw |
 | Director | Leigh Silverman |
 | Executive Director, Goodman Theatre | Roche E. Schulfer |
@@ -831,14 +811,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Nancy Palmatier |
+| Assistant Costume Design by | Nancy Palmatier |
 | Assistant Costume Designer | Nancy Palmatier, Sarah Smith |
-| Associate Costume Design | Sarah Smith |
-| Associate Lighting Design | Ariel Benjamin |
+| Associate Costume Design by | Sarah Smith |
+| Associate Lighting Design by | Ariel Benjamin |
 | Associate Lighting Designer | Ariel Benjamin |
-| Associate Scenic Design | Rod Lemmond |
+| Associate Scenic Design by | Rod Lemmond |
 | Associate Set Designer | Rod Lemmond |
-| Associate Sound Design | Charles Coes |
+| Associate Sound Design by | Charles Coes |
 | Associate Sound Designer | Charles Coes |
 | Costume Design | Anita Yavich |
 | Costume Designer | Anita Yavich |
@@ -869,7 +849,7 @@ No music credits recorded.
 | --- | --- |
 | Assistant Producer | Michael Crea |
 | Associate Producer | Jeremy Scott Blaustein |
-| Producer | Barry & Carole Kaye, Barry &amp; Carole Kaye, Cathy Chernoff, Chris Bensinger, Dasha Epstein, David & Barbara Stoller, David &amp; Barbara Stoller, Filerman Bensinger, Heni Koenigsberg, Heni Koenigsberg/Lily Fan, Herbert Goldsmith, Hunter Arnold, JAM Theatricals, Jay & Cindy Gutterman/Cathy Chernoff, Jay and Cindy Gutterman, Jeffrey Richards, Jerry Frankel, Joseph & Matthew Deitch, Ken Davenport, Lily Fan, Marc Frankel, Mary Casey, Mary Lu Roffe, Matthew &amp; Joseph Deitch, Michael Filerman, Olympus Theatricals, Playful Productions, Ronald & Marc Frankel, Ronald Frankel, Roy Gottlieb, The Broadway Consortium |
+| Producer | Barry &amp; Carole Kaye, Cathy Chernoff, Chris Bensinger, Dasha Epstein, David &amp; Barbara Stoller, Heni Koenigsberg, Herbert Goldsmith, Hunter Arnold, JAM Theatricals, Jay and Cindy Gutterman, Jeffrey Richards, Jerry Frankel, Ken Davenport, Lily Fan, Marc Frankel, Mary Casey, Mary Lu Roffe, Matthew &amp; Joseph Deitch, Michael Filerman, Olympus Theatricals, Playful Productions, Ronald Frankel, Roy Gottlieb, The Broadway Consortium |
 | associate producer | Jeremy Scott Blaustein |
 | producer | JAM Theatricals |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -886,11 +866,13 @@ No music credits recorded.
 | General Manager | RichardsCliman Inc |
 | General Press Representative | Alana Karpoff, Irene Gandy, Jeffrey Richards Associates |
 | Interactive Marketing | Andy Drachenberg, Broadway's+Best+Shows, Christopher Pineda |
+| Moving Light Programmer | Sean Beach |
 | Online Marketing | Jim Glaub, Serino Coyne |
 | Online Marketing Associate | Mark Seeley |
 | Press Representative | Alana Karpoff, Irene Gandy, Ryan Hallett |
 | Production Stage Manager | Stephen M Kaus |
 | Stage Manager | Jillian M Oliver |
+| Technical Supervisor | Hudson Theatrical Associates |
 | casting | Jordan Thaler |
 | company manager | Elizabeth M Talmage |
 | dialect coach | Kate Wilson |

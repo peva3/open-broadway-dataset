@@ -829,7 +829,7 @@ people:
       name: "Sheldon Harnick"
       person_id: "99680"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Don Walker"
       person_id: "24133"
     - department: "music"
@@ -884,6 +884,10 @@ people:
       role: "Choreographic Consultant"
       name: "Newton Cole"
       person_id: "84499"
+    - department: "direction"
+      role: "Associate Musical Staging by"
+      name: "Gustavo Zajac"
+      person_id: "42297"
     - department: "direction"
       role: "Choreography by and Original New York Stage Production Directed by"
       name: "Jerome Robbins"
@@ -1029,7 +1033,7 @@ people:
       name: "ACME Sound Partners"
       person_id: "444"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "David Brian Brown"
       person_id: "21564"
     - department: "design"
@@ -1037,47 +1041,47 @@ people:
       name: "Randy Houston Mercer"
       person_id: "91372"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Larry Gruber"
       person_id: "64710"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "John Deegan"
       person_id: "pbp-johndeegan"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Todd Potter"
       person_id: "105247"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Amy Smith"
       person_id: "4437"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Tracy Christensen"
       person_id: "106065"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Brian J Bustos"
       person_id: "12878"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Amanda Clark"
       person_id: "4171"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Jason Lyons"
       person_id: "53155"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Charles Pennebaker"
       person_id: "16828"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Anne E. McMills"
       person_id: "ibdbp-anneemcmills"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Jeffrey Yoshi Lee"
       person_id: "54371"
   producers:
@@ -1241,6 +1245,9 @@ people:
     - role: "Company Manager"
       name: "Gregg Arst"
       person_id: "41927"
+    - role: "Moving Light Programmer"
+      name: "David Arch"
+      person_id: "21499"
     - role: "Production Manager"
       name: "Gene O'Donovan"
       person_id: "38003"
@@ -1253,6 +1260,36 @@ people:
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
+    - role: "Production Assistant"
+      name: "Jeff Cureton"
+      person_id: "ibdbp-jeffcureton"
+    - role: "Production Assistant"
+      name: "Karyn Meek"
+      person_id: "61963"
+    - role: "Production Assistant"
+      name: "James Valletti"
+      person_id: "52241"
+    - role: "Assistant to Mr. Pye"
+      name: "Alan Bain"
+      person_id: "ibdbp-alanbain"
+    - role: "Assistant to Mr. Pye"
+      name: "Gaetane Bertol"
+      person_id: "ibdbp-gaetanebertol"
+    - role: "Assistant to Mr. Pye"
+      name: "Daniela Salgado Galli"
+      person_id: "pbp-danielasalgadogalli"
+    - role: "Assistant to Mr. Pye"
+      name: "Joanie Schlafer"
+      person_id: "56071"
+    - role: "Assistant to Ms. Mortimer"
+      name: "Lynette Mauro"
+      person_id: "70399"
+    - role: "Assistant to Ms. Mortimer"
+      name: "Courtney Logan"
+      person_id: "19908"
+    - role: "Assistant to Mr. MacDevitt"
+      name: "Jennifer Schriever"
+      person_id: "54603"
   orchestra:
     - instrument: "trombone/euphonium"
       performer: "Ben Harrington"
@@ -1433,6 +1470,10 @@ people:
     - instrument: "Violin"
       performer: "Entcho Todorov"
       person_id: "31068"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Martin Agee"
+      person_id: "75206"
       chair: null
     - instrument: "Viola"
       performer: "Debra Shufelt"
@@ -2576,9 +2617,9 @@ No guest appearances recorded.
 | Conductor | Kevin Stites |
 | Incidental Music Arrangements | Kevin Stites |
 | Lyricist | Sheldon Harnick |
-| Music orchestrated by | Don Walker |
 | Musical Director | Kevin Stites |
 | Orchestrations | Don Walker |
+| Orchestrator | Don Walker |
 | associate conductor | Charles duChateau |
 | composer | Jerry Bock |
 | conductor | Kevin Stites |
@@ -2592,6 +2633,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Director | Eli Gonda |
 | Associate Musical Staging | Gustavo Zajac |
+| Associate Musical Staging by | Gustavo Zajac |
 | Choreographer/Original Director | Jerome Robbins |
 | Choreographic Consultant | Newton Cole |
 | Choreography by and Original New York Stage Production Directed by | Jerome Robbins |
@@ -2605,24 +2647,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Amanda Clark, Brian J Bustos |
+| Assistant Costume Design by | Amanda Clark, Brian J Bustos |
 | Assistant Costume Designer | Amanda Clark, Brian J Bustos, Lynette Mauro |
-| Assistant Lighting Design | Anne E. McMills, Charles Pennebaker |
+| Assistant Lighting Design by | Anne E. McMills, Charles Pennebaker |
 | Assistant Lighting Designer | Anne McMills, Charles Pennebaker |
-| Assistant Scenic Design | Amy Smith, John Deegan, Todd Potter |
+| Assistant Scenic Design by | Amy Smith, John Deegan, Todd Potter |
 | Assistant Scenic Designer | Amy Smith, John Deegan, Todd Potter |
-| Assistant Sound Design | Jeffrey Yoshi Lee |
+| Assistant Sound Design by | Jeffrey Yoshi Lee |
 | Assistant Sound Designer | Jeffrey Yoshi Lee |
-| Associate Costume Design | Tracy Christensen |
+| Associate Costume Design by | Tracy Christensen |
 | Associate Costume Designer | Tracy Christensen |
-| Associate Lighting Design | Jason Lyons |
-| Associate Scenic Design | Larry Gruber |
+| Associate Lighting Design by | Jason Lyons |
+| Associate Scenic Design by | Larry Gruber |
 | Associate Scenic Designer | Larry Gruber |
 | Costume Design | Vicki Mortimer |
 | Costume Designer | Vicki Mortimer |
 | First Assistant Scenic Designer | Dawn Robyn Petrilk |
 | Hair and Wig Design | David Brian Brown |
-| Hair and Wig Design by | David Brian Brown |
+| Hair and Wig Designer | David Brian Brown |
 | Lighting Design | Brian MacDevitt |
 | Lighting Designer | Brian MacDevitt |
 | Make-Up Design | Randy Houston Mercer |
@@ -2660,6 +2702,9 @@ No guest appearances recorded.
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Dance Captain | Mark Moreau |
 | Assistant Stage Manager | Jon Krause, Matthew Aaron Stern |
+| Assistant to Mr. MacDevitt | Jennifer Schriever |
+| Assistant to Mr. Pye | Alan Bain, Daniela Salgado Galli, Gaetane Bertol, Joanie Schlafer |
+| Assistant to Ms. Mortimer | Courtney Logan, Lynette Mauro |
 | Associate Company Manager | Gregg Arst |
 | Casting | Jim Carnahan |
 | Company Manager | Bruce Klinger, Gregg Arst |
@@ -2668,8 +2713,10 @@ No guest appearances recorded.
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Barlow Hartman, Barlow Hartman Public Relations |
 | Marketing | Wade Kirby |
+| Moving Light Programmer | David Arch |
 | Musical Coordinator | Michael Keller |
 | Press Representative | Candi Adams, John Barlow, Michael Hartman, Wayne Wolfe |
+| Production Assistant | James Valletti, Jeff Cureton, Karyn Meek |
 | Production Manager | Gene O'Donovan |
 | Production Stage Manager | David John O'Brien, David O'Brien |
 | Stage Manager | Jenny Dewar |
@@ -2704,6 +2751,7 @@ No guest appearances recorded.
 | Bassoon | Marc Goldberg |
 | Cello | Charles duChateau, Peter Sachon |
 | Clarinet/Flute | Andrew Sterman, Jonathan Levine, Martha Hyde |
+| Concert Master | Martin Agee |
 | Concertmaster | Martin Agee |
 | Drums/Percussion | Billy Miller |
 | Flute | Brian Miller |

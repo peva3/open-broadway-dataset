@@ -630,6 +630,10 @@ people:
       role: "Fight Director"
       name: "Rick Sordelet"
       person_id: "93359"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Leonora Stapleton"
+      person_id: "66535"
     - department: "design"
       role: "assistant lighting designer"
       name: "Aaron Spivey"
@@ -783,35 +787,35 @@ people:
       name: "Naomi Donne"
       person_id: "83666"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Brian Webb"
       person_id: "12969"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Frank McCullough"
       person_id: "35747"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Mary Nemecek Peterson"
       person_id: "76142"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Daryl Stone"
       person_id: "21369"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Yael Lubetzky"
       person_id: "112207"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Aaron Spivey"
       person_id: "504"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "David Patridge"
       person_id: "22123"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Jeremy Lee"
       person_id: "54741"
     - department: "design"
@@ -973,9 +977,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Allison A Lee"
       person_id: "3856"
-    - role: "Automation by"
-      name: "Foy Inventerprise, Inc"
-      person_id: "ibdbp-foyinventerpriseinc"
+    - role: "Automated Lighting Programmer"
+      name: "Aland Henderson"
+      person_id: "1974"
+    - role: "Musical Coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
+    - role: "Music Preparation"
+      name: "Anixter+Rice+Music+Service"
+      person_id: "5172"
+    - role: "Dance Captain"
+      name: "Marlyn Oritz"
+      person_id: "74896"
     - role: "Casting"
       name: "Bernard Telsey Casting, Inc."
       person_id: "ibdbp-bernardtelseycastinginc"
@@ -985,6 +998,21 @@ people:
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
+    - role: "Dialogue and Vocal Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
+    - role: "Production Assistant"
+      name: "Ryan J. Bell"
+      person_id: "pbp-ryanjbell"
+    - role: "Production Assistant"
+      name: "Sarah Bierenbaum"
+      person_id: "98690"
+    - role: "Music Production Assistant"
+      name: "Brian Allan Hobbs"
+      person_id: "12795"
+    - role: "Automation by"
+      name: "Foy Inventerprise, Inc"
+      person_id: "ibdbp-foyinventerpriseinc"
   orchestra:
     - instrument: "flutes"
       performer: "Anders Bostrom"
@@ -1770,6 +1798,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Leonora Stapleton |
 | Assistant Choreographer | Leonora Stapleton |
 | Associate Director | Jeff Lee |
 | Choreographer | Meryl Tankard |
@@ -1786,21 +1815,21 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Aerial Designer | Angela Phillips |
-| Assistant Costume Design | Daryl Stone |
+| Assistant Costume Design by | Daryl Stone |
 | Assistant Costume Designer | Daryl A Stone |
-| Assistant Lighting Design | Aaron Spivey |
+| Assistant Lighting Design by | Aaron Spivey |
 | Assistant Lighting Designer | Aaron Spivey |
-| Assistant Scenic Design | Frank McCullough |
+| Assistant Scenic Design by | Frank McCullough |
 | Assistant Scenic Designer | Frank McCullough |
-| Assistant Sound Design | Jeremy Lee |
+| Assistant Sound Design by | Jeremy Lee |
 | Assistant Sound Designer | Jeremy Lee |
-| Associate Costume Design | Mary Nemecek Peterson |
+| Associate Costume Design by | Mary Nemecek Peterson |
 | Associate Costume Designer | Mary Nemecek Peterson |
-| Associate Lighting Design | Yael Lubetzky |
+| Associate Lighting Design by | Yael Lubetzky |
 | Associate Lighting Designer | Yael Lubetzky |
-| Associate Scenic Design | Brian Webb |
+| Associate Scenic Design by | Brian Webb |
 | Associate Scenic Designer | Brian Webb |
-| Associate Sound Design | David Patridge |
+| Associate Sound Design by | David Patridge |
 | Associate Sound Designer | David Patridge |
 | Costume Design | Bob Crowley |
 | Costume Designer | Bob Crowley |
@@ -1852,16 +1881,22 @@ No guest appearances recorded.
 | Assistant Dance Captain | Stefan Raulston |
 | Assistant Stage Manager | Allison A Lee, Julia P Jones, Robert M Armitage, Tanya Gillette |
 | Associate Company Manager | Eduardo Castro |
+| Automated Lighting Programmer | Aland Henderson |
 | Automation by | Foy Inventerprise, Inc |
 | Casting | Bernard Telsey, Bernard Telsey Casting, Inc. |
 | Company Manager | Randy Meyer |
-| Dance Captain | Marlyn Ortiz |
+| Dance Captain | Marlyn Oritz, Marlyn Ortiz |
 | Dialogue & Vocal Coach | Deborah Hecht |
+| Dialogue and Vocal Coach | Deborah Hecht |
 | Fight Captain | Stefan Raulston |
 | General Press Representative | Aperture Public Relations |
 | Music Copyist | Anixter Rice Music Services |
+| Music Preparation | Anixter+Rice+Music+Service |
+| Music Production Assistant | Brian Allan Hobbs |
+| Musical Coordinator | Michael Keller |
 | Press Assistant | Matt Ross |
 | Press Representative | Boneau  Bryan Brown, Chris Boneau, Jim Byk, Juliana Hannett, Matt Polk |
+| Production Assistant | Ryan J. Bell, Sarah Bierenbaum |
 | Production Stage Manager | Clifford Schwartz, Frank Lombardi |
 | Production Supervisor | Clifford Schwartz |
 | Stage Manager | Frank Lombardi, Kenneth J McGee |

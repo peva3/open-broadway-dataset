@@ -246,11 +246,11 @@ people:
       name: "Marco Vogt"
       person_id: "pbp-marcovogt"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Ken Goodwin"
       person_id: "pbp-kengoodwin"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Brendan Aanes"
       person_id: "ibdbp-brendanaanes"
   producers:
@@ -287,15 +287,6 @@ people:
     - role: "Executive Producer"
       name: "William Franzblau"
       person_id: "110634"
-    - role: "Producer"
-      name: "Dr. & Mrs. Bud Negley"
-      person_id: "ibdbp-drmrsbudnegley"
-    - role: "Producer"
-      name: "Jules & Fran Belkin"
-      person_id: "ibdbp-julesfranbelkin"
-    - role: "Producer"
-      name: "Two Hands Entertainment, Inc."
-      person_id: "ibdbp-twohandsentertainmentinc"
   crew:
     - role: "advertising"
       name: "AKA NYC"
@@ -333,9 +324,21 @@ people:
     - role: "Production Photographer"
       name: "Matthew Murphy"
       person_id: "pbp-matthewmurphy"
+    - role: "Lighting Programmer"
+      name: "Greg Bloxham"
+      person_id: "41876"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
+    - role: "Production Supervisor"
+      name: "Russell Felton"
+      person_id: "ibdbp-russellfelton"
+    - role: "Musical Coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
+    - role: "Music Contractor"
+      name: "Michael Keller"
+      person_id: "78841"
     - role: "Press Representative"
       name: "Vivacity Media Group"
       person_id: "pbp-vivacitymediagroup"
@@ -609,9 +612,9 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Sound Design | Brendan Aanes |
+| Assistant Sound Design by | Brendan Aanes |
 | Assistant Sound Designer | Brandon Aanes |
-| Associate Sound Design | Ken Goodwin |
+| Associate Sound Design by | Ken Goodwin |
 | Associate Sound Designer | Ken Goodwin |
 | Costume Design | Cynthia Nordstrom |
 | Costume Designer | Cynthia Nordstrom |
@@ -630,7 +633,7 @@ No direction and choreography credits recorded.
 | Associate Producer | Maggie Seidel-Laws |
 | Executive Producer | William Franzblau |
 | Music Producer | Robert Kinkel |
-| Producer | Dr. & Mrs. Bud Negley, Dr. &amp; Mrs. Bud Negley, Franzblau Media Inc., Hughes Wall LLC, Jules & Fran Belkin, Jules &amp; Frank Belkin, M2M Entertainment, RT Entertainment Inc., Two Hands Entertainment, Inc., Two Hands Entertaniment, Inc. |
+| Producer | Dr. &amp; Mrs. Bud Negley, Franzblau Media Inc., Hughes Wall LLC, Jules &amp; Frank Belkin, M2M Entertainment, RT Entertainment Inc., Two Hands Entertaniment, Inc. |
 | producer | Jeff Rowland |
 
 ## Stage Crew
@@ -640,10 +643,14 @@ No direction and choreography credits recorded.
 | Advertising/Marketing/Digital | AKA, AKA NYC |
 | Company Manager | Maggie Seidel-Laws |
 | General Press Representative | PFA Media, Vivacity Media Group |
+| Lighting Programmer | Greg Bloxham |
 | Marketing Consultant | Keith Hurd, Marketing Entertainment Group, Marketing Entertainment Group of America, Inc. |
+| Music Contractor | Michael Keller |
+| Musical Coordinator | Michael Keller |
 | Press Representative | Ailsa Hoke, Kevin Chiaramonte, Leslie Papa, PFA Media, Vivacity Media Group, Whitney Holden Gore |
 | Production Manager | Juniper Street Productions |
 | Production Photographer | Matthew Murphy |
+| Production Supervisor | Russell Felton |
 | advertising | AKA NYC |
 
 ## Orchestra

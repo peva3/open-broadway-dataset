@@ -490,6 +490,14 @@ people:
       role: "Assistant Choreographer"
       name: "Barry Busby"
       person_id: "8515"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Kim Craven"
+      person_id: "63785"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Barry Busby"
+      person_id: "8515"
     - department: "design"
       role: "scenic design"
       name: "Anna Louizos"
@@ -591,19 +599,19 @@ people:
       name: "Drew Levy"
       person_id: "25825"
     - department: "design"
-      role: "Wig & Hair Designs"
+      role: "Hair Designs"
       name: "Charles G LaPointe"
       person_id: "16325"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Jeremy W Foil"
       person_id: "54761"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Ryan O'Gara"
       person_id: "97551"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Will Pickens"
       person_id: "110030"
     - department: "design"
@@ -611,19 +619,19 @@ people:
       name: "Liz Printz"
       person_id: "pbp-lizprintz"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Todd Potter"
       person_id: "105247"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "China Lee"
       person_id: "17620"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Sam Brooks"
       person_id: "pbp-sambrooks"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Nick Flinn"
       person_id: "pbp-nickflinn"
   producers:
@@ -681,9 +689,6 @@ people:
     - role: "Associate Producer"
       name: "David Goldyn"
       person_id: "21779"
-    - role: "Producer"
-      name: "Susan Dietz & Lenny Beer"
-      person_id: "ibdbp-susandietzlennybeer"
   crew:
     - role: "props supervisor"
       name: "Kathy FabianPropstar"
@@ -772,18 +777,27 @@ people:
     - role: "Interactive Marketing"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Moving Light Programmer"
+      name: "David John Arch"
+      person_id: "ibdbp-davidjohnarch"
+    - role: "Associate Company Manager"
+      name: "Mandy Tate"
+      person_id: "pbp-mandytate"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
     - role: "Production Stage Manager"
       name: "Matthew Dicarlo"
       person_id: "76680"
-    - role: "Props"
-      name: "Kathy Fabian"
-      person_id: "62715"
-    - role: "Props"
-      name: "Propstar"
-      person_id: "ibdbp-propstar"
+    - role: "Musical Coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
+    - role: "Associate Musical Coordinator"
+      name: "Michael Aarons"
+      person_id: "78404"
+    - role: "Music Preparation"
+      name: "Chelsea Music"
+      person_id: "ibdbp-chelseamusic"
     - role: "Casting"
       name: "Justin Huff, C.S.A."
       person_id: "ibdbp-justinhuffcsa"
@@ -796,6 +810,12 @@ people:
     - role: "Marketing"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
+    - role: "Props"
+      name: "Kathy Fabian"
+      person_id: "62715"
+    - role: "Props"
+      name: "Propstar"
+      person_id: "ibdbp-propstar"
   orchestra:
     - instrument: "Piano"
       performer: "James Sampliner"
@@ -852,6 +872,10 @@ people:
     - instrument: "Drums"
       performer: "Jamie Eblen"
       person_id: "pbp-jamieeblen"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Todd Reynolds"
+      person_id: "105248"
       chair: null
     - instrument: "Violin/Viola"
       performer: "Monica Davis"
@@ -1299,7 +1323,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Barry Busby |
 | Assistant Choreographer | Barry Busby |
+| Associate Choreographed by | Kim Craven |
 | Associate Choreographer | Kim Craven |
 | Associate Director | Jen Bender |
 | Choreographer | Denis Jones |
@@ -1313,22 +1339,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | China Lee, Sam Brooks |
+| Assistant Costume Design by | China Lee, Sam Brooks |
 | Assistant Costume Designer | China Lee, Sam Brooks |
-| Assistant Lighting Design | Nick Flinn |
+| Assistant Lighting Design by | Nick Flinn |
 | Assistant Lighting Designer | Nick Flinn |
-| Assistant Scenic Design | Todd Potter |
+| Assistant Scenic Design by | Todd Potter |
 | Assistant Scenic Designer | Todd Potter |
 | Associate Hair/Wig Designer | Liz Printz |
-| Associate Lighting Design | Ryan O'Gara |
+| Associate Lighting Design by | Ryan O'Gara |
 | Associate Lighting Designer | Ryan O'Gara |
-| Associate Scenic Design | Jeremy W Foil |
+| Associate Scenic Design by | Jeremy W Foil |
 | Associate Scenic Designer | Jeremy W Foil |
-| Associate Sound Design | Will Pickens |
+| Associate Sound Design by | Will Pickens |
 | Associate Sound Designer | Will Pickens |
 | Associate Wig/Hair Designer | Liz Printz |
 | Costume Design | Brian C. Hemesath |
 | Costume Designer | Brian Hemesath |
+| Hair Designs | Charles G LaPointe |
 | Hair and Wig Design | Charles G LaPointe |
 | Lighting Design | Howell Binkley |
 | Lighting Designer | Howell Binkley |
@@ -1337,7 +1364,6 @@ No guest appearances recorded.
 | Scenic Designer | Anna Louizos |
 | Sound Design | Drew Levy, Scott Lehrer |
 | Sound Designer | Drew Levy, Scott Lehrer |
-| Wig & Hair Designs | Charles G LaPointe |
 | costume design | Brian Hemesath |
 | hair and wig design | Charles G LaPointe |
 | lighting design | Howell Binkley |
@@ -1349,7 +1375,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | David Goldyn |
-| Producer | Dan Farah, Dan Frishwasser, Dena Hammerstein, Howard Hoffman/Anna Czekaj, Important Musicals, King's Leaves, LG Scott, Leslie Greif/Thom Beers, Martin Markinson, Metro Card, Rich Entertainment Group, Roy Gabay, Sharon Karmazin, Susan Dietz & Lenny Beer, Susan Dietz &amp; Lenny Beer |
+| Producer | Dan Farah, Dan Frishwasser, Dena Hammerstein, Howard Hoffman/Anna Czekaj, Important Musicals, King's Leaves, LG Scott, Leslie Greif/Thom Beers, Martin Markinson, Metro Card, Rich Entertainment Group, Roy Gabay, Sharon Karmazin, Susan Dietz &amp; Lenny Beer |
 | associate producer | David Goldyn |
 | producer | LG Scott |
 | producer (in association with) | Rick Steiner |
@@ -1362,6 +1388,8 @@ No guest appearances recorded.
 | Advertising & Marketing | Serino Coyne |
 | Advertising/Marketing | SpotCo |
 | Assistant Stage Manager | Andrea Cibelli |
+| Associate Company Manager | Mandy Tate |
+| Associate Musical Coordinator | Michael Aarons |
 | Casting | Justin Huff, Justin Huff, C.S.A., Telsey + Company |
 | Company Manager | Chris Aniello |
 | Dance Captain | Barry Busby |
@@ -1369,7 +1397,9 @@ No guest appearances recorded.
 | General Press Representative | Aperture Public Relations, DKC/O&amp;M |
 | Interactive Marketing | Damian Bazadona, Eric Bornemann, Katryn Geane, Serino Coyne, Situation Interactive |
 | Marketing | SPOTCo, Inc. |
-| Music Preparation | Chelsea Music Services, Inc., Donald Oliver, Paul Holderbaum |
+| Moving Light Programmer | David John Arch |
+| Music Preparation | Chelsea Music, Chelsea Music Services, Inc., Donald Oliver, Paul Holderbaum |
+| Musical Coordinator | Michael Keller |
 | Press Representative | Aaron Meier, Adrian Bryan Brown, Amy Kass, Boneau  Bryan Brown, Matthew Troillett, Rick Miramontez, Ryan Ratelle |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Matt DiCarlo, Matthew Dicarlo |
@@ -1383,6 +1413,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Bass | Bob Renino, Robert Renino |
+| Concert Master | Todd Reynolds |
 | Drums | Jamie Eblen |
 | French Horn | Shelagh Abate |
 | Guitar/Ukulele | Gary Sieger |

@@ -379,6 +379,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Violet Weston, Mattie Fae Aiken"
+      performer: "Barbara Kingsley"
+      person_id: "pbp-barbarakingsley"
+      covers: null
+      start: null
+      end: null
     - character: "Bill Fordham, Steve Heidebrecht, Little Charles, Sheriff Deon Gilbeau"
       performer: "Aaron Serotsky"
       person_id: "501"
@@ -569,35 +575,35 @@ people:
       name: "Richard Woodbury"
       person_id: "93270"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Kevin Depinet"
       person_id: "pbp-kevindepinet"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Matthew D. Jordan"
       person_id: "pbp-matthewdjordan"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Martin Andrew Orlowicz"
       person_id: "pbp-martinandreworlowicz"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Stephen T Sorenson"
       person_id: "101412"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Amelia Dombrowski"
       person_id: "4252"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Kathleen Dobbins"
       person_id: "62466"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Kristina Kloss"
       person_id: "64173"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Joanna Lynne Staub"
       person_id: "56090"
   producers:
@@ -665,20 +671,8 @@ people:
       name: "The Weinstein Company"
       person_id: "103957"
     - role: "Producer"
-      name: "Debra Black/Daryl Roth"
+      name: "Debra Black / Daryl Roth"
       person_id: "ibdbp-debrablackdarylroth"
-    - role: "Producer"
-      name: "Ronald & Marc Frankel/Barbara Freitag"
-      person_id: "ibdbp-ronaldmarcfrankelbarbarafreitag"
-    - role: "Producer"
-      name: "Rick Steiner/Staton Bell Group"
-      person_id: "ibdbp-ricksteinerstatonbellgroup"
-    - role: "Producer"
-      name: "The Steppenwolf Theatre Company"
-      person_id: "ibdbp-thesteppenwolftheatrecompany"
-    - role: "Assistant Producer"
-      name: "Noah Himmelstein"
-      person_id: "85057"
   crew:
     - role: "marketing"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -785,6 +779,9 @@ people:
     - role: "Assistant Company Manager"
       name: "Erica Ezold"
       person_id: "31296"
+    - role: "Production Supervisor"
+      name: "Jane Grey"
+      person_id: "52593"
     - role: "New York Casting"
       name: "Stuart Howard"
       person_id: "101838"
@@ -1774,6 +1771,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Little Charles | Troy West | Understudy/Swing |
 | Mattie Fae Aiken; Violet Weston | Susanne Marley | Understudy/Swing |
 | Sheriff Deon Gilbeau, Steve Heidebrecht, Bill Fordham, Charlie Aiken, Beverly Weston | Scott Jaeck | Understudy/Swing |
+| Violet Weston, Mattie Fae Aiken | Barbara Kingsley | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1813,13 +1811,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Amelia Dombrowski |
+| Assistant Costume Design by | Amelia Dombrowski |
 | Assistant Costume Designer | Amelia Dombrowski |
-| Assistant Lighting Design | Kathleen Dobbins, Kristina Kloss |
+| Assistant Lighting Design by | Kathleen Dobbins, Kristina Kloss |
 | Assistant Lighting Designer | Kathleen Dobbins, Kristina Kloss |
-| Assistant Scenic Design | Kevin Depinet, Martin Andrew Orlowicz, Matthew D. Jordan, Stephen T Sorenson |
+| Assistant Scenic Design by | Kevin Depinet, Martin Andrew Orlowicz, Matthew D. Jordan, Stephen T Sorenson |
 | Assistant Set Designer | Kevin Depinet, Martin Andrew Orlowicz, Matthew D. Jordan, Stephen T Sorenson |
-| Assistant Sound Design | Joanna Lynne Staub |
+| Assistant Sound Design by | Joanna Lynne Staub |
 | Assistant Sound Designer | Joanna Lynne Staub |
 | Costume Design | Ana Kuzmanic |
 | Costume Designer | Ana Kuzmanic |
@@ -1842,8 +1840,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Producer | Ben West, Mark Barber, Noah Himmelstein, Patrick Daly |
-| Producer | Barbara Freitag, Daryl Roth, Debra Black, Debra Black/Daryl Roth, Jean Doumanian, Jeffrey Richards, Jennifer Manocherian, Jerry Frankel, Marc Frankel, Ostar Productions, Rick Steiner, Rick Steiner/Staton Bell Group, Ronald & Marc Frankel/Barbara Freitag, Ronald Frankel, Staton Bell Group, Steve Traxler, The Steppenwolf Theatre Company, The Weinstein Company, Weinstein Live Entertainment |
+| Assistant Producer | Ben West, Mark Barber, Patrick Daly |
+| Producer | Barbara Freitag, Daryl Roth, Debra Black, Debra Black / Daryl Roth, Jean Doumanian, Jeffrey Richards, Jennifer Manocherian, Jerry Frankel, Marc Frankel, Ostar Productions, Rick Steiner, Ronald Frankel, Staton Bell Group, Steve Traxler, The Weinstein Company, Weinstein Live Entertainment |
 | assistant producer | Ben West |
 | original producer (commissioned by and world premiere production) | Steppenwolf Theatre Company |
 | producer | Steve Traxler |
@@ -1866,7 +1864,7 @@ No guest appearances recorded.
 | Press Associate | Elon Rutberg, Judith Hansen, Noah Himmelstein |
 | Press Representative | Elon Rutberg, Irene Gandy, Jeffrey Richards Associates, Judith Hansen, Noah Himmelstein |
 | Production Stage Manager | Deb Styer |
-| Production Supervisor | Jane Grey-Jones |
+| Production Supervisor | Jane Grey, Jane Grey-Jones |
 | Stage Manager | Cambra Overend |
 | Technical Supervisor | Christopher C Smith, Smitty/Theatersmith, Inc. |
 | Website Design/Internet Marketing | Damian Bazadona, John Lanasa, Situation Interactive, Situation Marketing |

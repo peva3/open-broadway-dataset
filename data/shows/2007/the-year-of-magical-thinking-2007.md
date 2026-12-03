@@ -190,6 +190,30 @@ people:
       role: "Make-up Designer"
       name: "Naomi Donne"
       person_id: "83666"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Bryan Johnson"
+      person_id: "13302"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Jeffrey Hinchee"
+      person_id: "54304"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Michelle Matland"
+      person_id: "79433"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Bobby Harrell"
+      person_id: "12287"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Walter Trarbach"
+      person_id: "109339"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Tony Smolenski IV"
+      person_id: "105969"
   producers:
     - role: "producer"
       name: "Scott Rudin"
@@ -603,9 +627,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Costume Design | Michelle Matland |
+| Associate Costume Design by | Michelle Matland |
 | Associate Lighting Design | Bobby Harrell |
+| Associate Lighting Design by | Bobby Harrell |
 | Associate Scenic Design | Bryan Johnson, Jeffrey Hinchee |
+| Associate Scenic Design by | Bryan Johnson, Jeffrey Hinchee |
 | Associate Sound Design | Tony Smolenski IV, Walter Trarbach |
+| Associate Sound Design by | Tony Smolenski IV, Walter Trarbach |
 | Costume Design | Ann Roth |
 | Costume Designer | Ann Roth |
 | Hair Design | Naomi Donne |

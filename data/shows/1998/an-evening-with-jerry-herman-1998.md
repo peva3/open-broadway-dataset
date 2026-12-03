@@ -142,6 +142,10 @@ people:
       role: "Sound Designer"
       name: "Peter Fitzgerald"
       person_id: "89144"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "John McKernon"
+      person_id: "58124"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -225,12 +229,15 @@ people:
     - role: "General Manager"
       name: "Niko Associates, Inc. (Manny Kladitis, Founder and President)"
       person_id: "ibdbp-nikoassociatesincmannykladitisfounderandpresident"
+    - role: "Technical Supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
+    - role: "Assistant Technical Supervisor"
+      name: "Pat Sullivan"
+      person_id: "86871"
     - role: "Press Representative"
       name: "Cromarty and Company"
       person_id: "20059"
-    - role: "Advertising"
-      name: "LeDonne, Wilner, & Weiner, Inc."
-      person_id: "ibdbp-ledonnewilnerweinerinc"
   orchestra:
     - instrument: "bass"
       performer: "Jared Egan"
@@ -412,6 +419,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Lighting Design | John McKernon |
+| Associate Lighting Design by | John McKernon |
 | Lighting Design | Ken Billington |
 | Lighting Designer | Ken Billington |
 | Scenic Designer | Kenneth Foy |
@@ -436,7 +444,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Assistant Technical Supervisor | Pat Sullivan |
 | Company Manager | Rick Shulman |
 | General Manager | Niko Associates, Inc. (Manny Kladitis, Founder and President), Niko Companies, Ltd. |
 | General Press Representative | Peter Cromarty |
@@ -444,7 +453,7 @@ No guest appearances recorded.
 | Press Representative | Alice C. Herrick, Cromarty and Company, Dan Swartz, Peter Cromarty |
 | Production Stage Manager | Jim Semmelman |
 | Stage Manager | Marci Glotzer |
-| Technical Supervisor | Arthur P Siccardi |
+| Technical Supervisor | Arthur P Siccardi, Arthur Siccardi |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Rick Shulman |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

@@ -179,39 +179,35 @@ people:
       name: "Peter Howard"
       person_id: "89231"
     - department: "music"
-      role: "Music orchestrated by"
-      name: "Michael Abene"
-      person_id: "pbp-michaelabene"
-    - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "William David Brohn"
       person_id: "110475"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Jorge Calendrelli"
       person_id: "pbp-jorgecalendrelli"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Ned Ginsburg"
       person_id: "pbp-nedginsburg"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Russell Kassoff"
       person_id: "96969"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Peter Matz"
       person_id: "89326"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Don Sebesky"
       person_id: "24103"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Jonathan Tunick"
       person_id: "59210"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Torrie Zito"
       person_id: "106016"
     - department: "music"
@@ -248,6 +244,10 @@ people:
       person_id: "57249"
     - department: "direction"
       role: "Associate Choreographer"
+      name: "Joey Pizzi"
+      person_id: "56667"
+    - department: "direction"
+      role: "Associate Choreographed by"
       name: "Joey Pizzi"
       person_id: "56667"
     - department: "design"
@@ -343,9 +343,25 @@ people:
       name: "Batwin & Robin Productions, Inc."
       person_id: "ibdbp-batwinrobinproductionsinc"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
+      name: "Frank Hartenstein"
+      person_id: "35543"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "David Kutos"
+      person_id: "21941"
+    - department: "design"
+      role: "Assistant Scenic Design by"
       name: "Brian Webb"
       person_id: "12969"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Patrick Wiley"
+      person_id: "87278"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Chad McArver"
+      person_id: "15773"
     - department: "design"
       role: "Projection Programmer"
       name: "Paul Vershbow"
@@ -478,6 +494,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Moving Light Programmer"
+      name: "Richard Tyndall"
+      person_id: "93215"
+    - role: "Technical Supervisor"
+      name: "Neil Mazzella"
+      person_id: "84144"
     - role: "Press Representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
@@ -637,6 +659,10 @@ people:
       performer: "Ethel Abelson"
       person_id: "31923"
       chair: null
+    - instrument: "Concert Master"
+      performer: "Lisa Brooke"
+      person_id: "67963"
+      chair: null
     - instrument: "Reeds"
       performer: "Mike Migliore"
       person_id: "79617"
@@ -787,10 +813,9 @@ No guest appearances recorded.
 | Dance Music Arrangements | David Krane, Peter Howard |
 | Music Arrangements | Billy Stritch, Marvin Hamlisch |
 | Music Orchestrator | Don Sebesky, Jonathan Tunick, Jorge Calendrelli, Ned Ginsburg, Peter Matz, Russell Kassoff, Torrie Zito, William David Brohn |
-| Music orchestrated by | Don Sebesky, Jonathan Tunick, Jorge Calendrelli, Michael Abene, Ned Ginsburg, Peter Matz, Russell Kassoff, Torrie Zito, William David Brohn |
 | Musical Director | Bill LaVorgna |
 | Musical Supervisor | Billy Stritch, Marvin Hamlisch |
-| Orchestrator | Michael Abene |
+| Orchestrator | Don Sebesky, Jonathan Tunick, Jorge Calendrelli, Michael Abene, Ned Ginsburg, Peter Matz, Russell Kassoff, Torrie Zito, William David Brohn |
 | Vocal Arrangements | Billy Stritch |
 | Vocal arrangements by | Billy Stritch |
 | conductor | Bill LaVorgna |
@@ -802,6 +827,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Joey Pizzi |
 | Associate Choreographer | Joey Pizzi |
 | Choreographer | John DeLuca |
 | Director | Fred Ebb |
@@ -814,8 +840,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Patrick Wiley |
+| Assistant Costume Design by | Patrick Wiley |
 | Assistant Lighting Design | Chad McCarver |
-| Assistant Scenic Design | Brian Webb, David Kutos, Frank Hartenstein |
+| Assistant Lighting Design by | Chad McArver |
+| Assistant Scenic Design | David Kutos, Frank Hartenstein |
+| Assistant Scenic Design by | Brian Webb, David Kutos, Frank Hartenstein |
 | Associate Scenic Design | Brian Webb |
 | Costume Design | Bob Mackie |
 | Costume Designer | Bob Mackie |
@@ -861,12 +890,13 @@ No guest appearances recorded.
 | Company Manager | Judith Drasner |
 | Dance Captain | Alec Timerman |
 | General Manager | 101 Productions, Ltd. |
+| Moving Light Programmer | Richard Tyndall |
 | Music Contractor | Russell Kassoff |
 | Music Preparation | Chelsea Music Services, Inc., Music Preparation International |
 | Press Representative | Barlow Hartman, Barlow Hartman Public Relations, John Barlow, Michael Hartman |
 | Production Stage Manager | Karl Lengel |
 | Stage Manager | Sherry Cohen |
-| Technical Supervisor | Hudson Theatrical Associates, Neil A Mazzella |
+| Technical Supervisor | Hudson Theatrical Associates, Neil A Mazzella, Neil Mazzella |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Todd Shotz |
 | associate general manager | David Auster |
@@ -887,6 +917,7 @@ No guest appearances recorded.
 | Bass | Sean Smith |
 | Bass Trombone | George Flynn |
 | Cello | Monica LaVorgna |
+| Concert Master | Lisa Brooke |
 | Concertmaster | Lisa Brooke |
 | Drums | Bill LaVorgna |
 | French Horn | Kaitilin Mahoney |

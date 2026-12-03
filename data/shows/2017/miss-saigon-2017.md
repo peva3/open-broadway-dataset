@@ -716,6 +716,10 @@ people:
       name: "William David Brohn"
       person_id: "110475"
     - department: "music"
+      role: "Composer"
+      name: "Claude Michel Schönberg"
+      person_id: "18817"
+    - department: "music"
       role: "Lyricist"
       name: "Richard Maltby Jr."
       person_id: "92949"
@@ -724,7 +728,7 @@ people:
       name: "Alain Boublil"
       person_id: "1729"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "William David Brohn"
       person_id: "110475"
     - department: "music"
@@ -791,6 +795,14 @@ people:
       role: "Additional Choreography by"
       name: "Geoffrey Garratt"
       person_id: "38195"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Benjamin Osborne"
+      person_id: "pbp-benjaminosborne"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Jesse Robb"
+      person_id: "pbp-jesserobb"
     - department: "design"
       role: "costume designer"
       name: "Andreane Neofitou"
@@ -864,19 +876,19 @@ people:
       name: "Luke Halls"
       person_id: "70164"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Christine Peters"
       person_id: "17964"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "John Viesta"
       person_id: "58736"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Adam Fisher"
       person_id: "pbp-adamfisher"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Tyler M. Perry"
       person_id: "pbp-tylermperry"
     - department: "design"
@@ -978,15 +990,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Cate Agis"
       person_id: "pbp-cateagis"
+    - role: "Automated Lighting Programmer"
+      name: "Warren Letton"
+      person_id: "pbp-warrenletton"
     - role: "General Manager"
       name: "Aaron Lustbader"
       person_id: "490"
     - role: "General Manager"
       name: "Foresight Theatrical"
       person_id: "34423"
+    - role: "Associate General Manager"
+      name: "Matthew Eastaugh"
+      person_id: "ibdbp-mattheweastaugh"
     - role: "U.K. Production Manager"
       name: "Jerry Donaldson"
       person_id: "ibdbp-jerrydonaldson"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "Casting"
       name: "Tara Rubin Casting"
       person_id: "103089"
@@ -996,6 +1017,12 @@ people:
     - role: "Press Representative"
       name: "The Publicity Office"
       person_id: "103886"
+    - role: "Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Assistant Dance Captain"
+      name: "Ericka Hunter"
+      person_id: "31330"
   orchestra:
     - instrument: "Keyboard"
       performer: "Danny Percefull"
@@ -1076,6 +1103,10 @@ people:
     - instrument: "Violin"
       performer: "Rachel Handman Robison"
       person_id: "pbp-rachelhandmanrobison"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Una Tone"
+      person_id: "pbp-unatone"
       chair: null
     - instrument: "Trumpet/Flugel"
       performer: "Dan Urness"
@@ -1711,12 +1742,13 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Conductor | Will Curry |
 | Associate Conductor | Danny Percefull |
+| Composer | Claude Michel Schönberg |
 | Conductor | James Moore |
 | Lyricist | Alain Boublil, Richard Maltby Jr. |
-| Music orchestrated by | William David Brohn |
 | Musical Director | James Moore |
 | Musical Supervisor | Stephen Brooker |
 | Orchestrations | William David Brohn |
+| Orchestrator | William David Brohn |
 | composer | Claude Michel Schönberg |
 | lyricist | Richard Maltby Jr. |
 | music director | James Moore |
@@ -1729,6 +1761,7 @@ No guest appearances recorded.
 | --- | --- |
 | Additional Choreography | Geoffrey Garratt |
 | Additional Choreography by | Geoffrey Garratt |
+| Associate Choreographed by | Benjamin Osborne, Jesse Robb |
 | Associate Choreographer | Benjamin Osborne, Jesse Robb |
 | Associate Director | Seth Sklar Heyn |
 | Director | Laurence Connor |
@@ -1744,13 +1777,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Tyler M. Perry |
+| Assistant Lighting Design by | Tyler M. Perry |
 | Assistant Lighting Designer | Tyler M. Perry |
-| Associate Lighting Design | John Viesta |
+| Associate Lighting Design by | John Viesta |
 | Associate Lighting Designer | John Viesta |
-| Associate Scenic Design | Christine Peters |
+| Associate Scenic Design by | Christine Peters |
 | Associate Scenic Designer | Christine Peters |
-| Associate Sound Design | Adam Fisher |
+| Associate Sound Design by | Adam Fisher |
 | Associate Sound Designer | Adam Fisher |
 | Costume Design | Andreane Neofitou |
 | Costume Designer | Andreane Neofitou |
@@ -1782,11 +1815,12 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising & Marketing | AKA |
 | Assistant Company Manager | Ben Finn |
-| Assistant Dance Captain | Ericka Hunter Yang, Julius Sermonia |
+| Assistant Dance Captain | Ericka Hunter, Ericka Hunter Yang, Julius Sermonia |
 | Assistant Production Manager | Andrea Torres |
 | Assistant Stage Manager | Cate Agis, Raynelle Wright |
-| Associate General Manager | Matt Eastaugh |
+| Associate General Manager | Matt Eastaugh, Matthew Eastaugh |
 | Associate Synthesizer Programmer | David Weiser |
+| Automated Lighting Programmer | Warren Letton |
 | Casting | Merri Sugarman, Merri Sugarman, CSA, Tara Rubin Casting, The TRC Company |
 | Company Manager | Cathy Kwon |
 | Dance Captain | Carol Angeli, Charlie Williams |
@@ -1794,6 +1828,8 @@ No guest appearances recorded.
 | Fight Captain | Julius Sermonia |
 | General Manager | Aaron Lustbader, Foresight Theatrical |
 | General Press Representative | The Publicity Office |
+| Marketing | AKA |
+| Musical Coordinator | John Miller |
 | Press Representative | Marc Thibodeau, Michael S Borowski, The Publicity Office |
 | Production Manager | Kevin Broomell |
 | Production Photographer | Matthew Murphy, Michael Le Poer Trench |
@@ -1810,6 +1846,7 @@ No guest appearances recorded.
 | Bass | Dave Romano |
 | Bb Clarinet/Alto Sax/Flute | Jonathan Levine |
 | Cello | Laura Bontrager |
+| Concert Master | Una Tone |
 | Concertmaster | Una Tone |
 | Drums/Percussion | Ray Marchica |
 | Flute/Piccolo/Asian Flutes | Andrew Rehrig |

@@ -238,7 +238,7 @@ people:
       name: "Broken Chord"
       person_id: "13052"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Cookie Jordan"
       person_id: "19665"
     - department: "design"
@@ -246,19 +246,19 @@ people:
       name: "Cookie Jordan"
       person_id: "19665"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Ryan Howell"
       person_id: "pbp-ryanhowell"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Christopher Vergara"
       person_id: "18167"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Ben Green"
       person_id: "pbp-bengreen"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Michael Prieto"
       person_id: "pbp-michaelprieto"
   producers:
@@ -386,9 +386,9 @@ people:
     - role: "Production Manager"
       name: "Tech Production Services, Inc."
       person_id: "pbp-techproductionservicesinc"
-    - role: "Press Representative"
-      name: "DKC/O&M"
-      person_id: "ibdbp-dkcom"
+    - role: "Voice and Dialect Coach"
+      name: "Beth McGuire"
+      person_id: "10317"
     - role: "Casting"
       name: "Jordan Thaler, C.S.A."
       person_id: "ibdbp-jordanthalercsa"
@@ -401,6 +401,9 @@ people:
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
+    - role: "Movement Coach"
+      name: "Taaj Jaharah"
+      person_id: "pbp-taajjaharah"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -842,16 +845,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Costume Design | Christopher Vergara |
+| Associate Costume Design by | Christopher Vergara |
 | Associate Costume Designer | Christopher Vergara |
-| Associate Lighting Design | Ben Green |
+| Associate Lighting Design by | Ben Green |
 | Associate Lighting Designer | Ben Green |
-| Associate Scenic Design | Ryan Howell |
+| Associate Scenic Design by | Ryan Howell |
 | Associate Scenic Designer | Ryan Howell |
-| Associate Sound Design | Michael Prieto |
+| Associate Sound Design by | Michael Prieto |
 | Associate Sound Designer | Michael Prieto |
 | Costume Designer | Clint Ramos |
-| Hair and Wig Design by | Cookie Jordan |
+| Hair and Wig Designer | Cookie Jordan |
 | Hair, Wig & Make-up Design | Cookie Jordan |
 | Lighting Design | Jen Schriever |
 | Lighting Designer | Jen Schriever |
@@ -887,12 +890,14 @@ No music credits recorded.
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | DKC/O&amp;M |
 | Marketing & Social Media | The Pekoe Group |
-| Press Representative | DKC/O&M, Jaron Caldwell, Michael Jorgensen, Rick Miramontez, Scott Braun |
+| Movement Coach | Taaj Jaharah |
+| Press Representative | Jaron Caldwell, Michael Jorgensen, Rick Miramontez, Scott Braun |
 | Production Manager | Aurora Productions, Tech Production Services, Inc. |
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | Diane DiVita |
 | Stage Manager | Gwendolyn M Gilliam |
 | Voice & Dialect Coach | Beth McGuire |
+| Voice and Dialect Coach | Beth McGuire |
 | general manager | Ltd. 101 Productions |
 
 ## Orchestra

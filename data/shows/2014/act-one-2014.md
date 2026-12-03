@@ -487,23 +487,19 @@ people:
       name: "Dan Moses Schreier"
       person_id: "20711"
     - department: "design"
-      role: "Hair and Wig Design by"
-      name: "Tom Watson"
-      person_id: "105667"
-    - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Alexis Distler"
       person_id: "2804"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Daniel Urlie"
       person_id: "21082"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "John Demous"
       person_id: "57259"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Joshua Reid"
       person_id: "60369"
   producers:
@@ -565,15 +561,24 @@ people:
     - role: "General Manager"
       name: "Jessica Niebanck"
       person_id: "55188"
+    - role: "Associate General Manager"
+      name: "Meghan Lantzy"
+      person_id: "77983"
     - role: "Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "Associate Production Manager"
+      name: "Paul Smithyman"
+      person_id: "87999"
     - role: "Assistant Stage Manager"
       name: "Christopher R Munnell"
       person_id: "18137"
     - role: "General Press Representative"
       name: "Philip Rinaldi"
       person_id: "89826"
+    - role: "Dialect and Vocal Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
@@ -980,17 +985,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Costume Design | Daniel Urlie |
+| Associate Costume Design by | Daniel Urlie |
 | Associate Costume Designer | Daniel Urlie |
-| Associate Lighting Design | John Demous |
+| Associate Lighting Design by | John Demous |
 | Associate Lighting Designer | John Demous |
-| Associate Scenic Design | Alexis Distler |
+| Associate Scenic Design by | Alexis Distler |
 | Associate Set Designer | Alexis Distler |
-| Associate Sound Design | Joshua Reid |
+| Associate Sound Design by | Joshua Reid |
 | Associate Sound Designer | Joshua Reid |
 | Costume Design | Jane Greenwood |
 | Costume Designer | Jane Greenwood |
-| Hair and Wig Design by | Tom Watson |
 | Hair and Wig Designer | Tom Watson |
 | Lighting Design | Ken Billington |
 | Lighting Designer | Ken Billington |
@@ -1017,8 +1021,11 @@ No guest appearances recorded.
 | Advertising, Marketing, Digital | SpotCo |
 | Assistant Company Manager | Jessica Fried |
 | Assistant Stage Manager | Christopher Munnell, Christopher R Munnell, Janet Takami |
+| Associate General Manager | Meghan Lantzy |
+| Associate Production Manager | Paul Smithyman |
 | Casting | Daniel Swee |
 | Company Manager | Matthew Markoff |
+| Dialect and Vocal Coach | Deborah Hecht |
 | General Manager | Jessica Niebanck |
 | General Press Representative | Philip Rinaldi, Philip+Rinaldi+Publicity |
 | LCT Associate General Manager | Meghan Lantzy |

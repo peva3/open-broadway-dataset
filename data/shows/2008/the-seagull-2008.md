@@ -281,6 +281,22 @@ people:
       role: "U.S. Associate Sound Designer"
       name: "Joanna Lynne Staub"
       person_id: "56090"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Hildegard Bechtler"
+      person_id: "47046"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Hildegard Bechtler"
+      person_id: "47046"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Mumford"
+      person_id: "89348"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Ian Dickinson"
+      person_id: "47908"
   producers:
     - role: "producer"
       name: "Norman Tulchin"
@@ -360,6 +376,9 @@ people:
     - role: "Original Producer"
       name: "The Royal Court Theatre"
       person_id: "pbp-theroyalcourttheatre"
+    - role: "Associate Producer for RBT"
+      name: "Tim Levy"
+      person_id: "104963"
   crew:
     - role: "company manager"
       name: "Adam Miller"
@@ -427,6 +446,30 @@ people:
     - role: "Production Photographer"
       name: "Joan Marcus"
       person_id: "55972"
+    - role: "General Manager"
+      name: "Stuart Thompson Productions"
+      person_id: "101875"
+    - role: "General Manager"
+      name: "David Turner"
+      person_id: "22366"
+    - role: "Company Manager"
+      name: "Adam Miller"
+      person_id: "807"
+    - role: "U.S. Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Press Associate"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Associate"
+      name: "Matt Ross"
+      person_id: "76622"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -693,9 +736,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Hildegard Bechtler |
+| Costume Designer | Hildegard Bechtler |
 | Lighting Design | Peter Mumford |
+| Lighting Designer | Peter Mumford |
 | Scenic Design | Hildegard Bechtler |
+| Scenic Designer | Hildegard Bechtler |
 | Sound Design | Ian Dickinson |
+| Sound Designer | Ian Dickinson |
 | U.K. Associate Costume Designer | Laura Hunt |
 | U.K. Associate Lighting Designer | Steve Andrews |
 | U.K. Associate Scenic Designer | Luke Smith |
@@ -715,6 +762,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer for RBT | Tim Levy |
 | Associate Producer for Robert Boyett Theatricals | Tim Levy |
 | Original Producer | The Royal Court Theatre |
 | Producer | Bob Boyett, Cindy Gutterman, Dede Harris, Dena Hammerstein, Eric Falkenstein, Fox Theatricals, Jacki Barlia Florin, Jamie deRoy, Jay Gutterman, Joe McGinnis, Karl Sydow, Larry Hirschhorn, Morton Swinsky, Norman Tulchin, Olympus Theatricals, Robert G Bartner, Sharon Karmazin, Sonia Friedman Productions, Spring Sirkin, Steven Tulchin, Tara Smith, Weinstein Live Entertainment |
@@ -725,15 +773,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Company Manager | Adam J Miller |
-| Press Representative | Adrian Bryan Brown, Aperture Public Relations, Jim Byk, Matt Ross |
+| Advertising | SPOTCo, Inc., SpotCo |
+| Company Manager | Adam J Miller, Adam Miller |
+| General Manager | David Turner, Stuart Thompson Productions |
+| Press Associate | Jim Byk, Matt Ross |
+| Press Representative | Adrian Bryan Brown, Aperture Public Relations, Boneau  Bryan Brown, Jim Byk, Matt Ross |
 | Production Manager | Aurora Productions |
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | Arthur Gaffin |
 | Stage Manager | Jamie Greathouse |
 | U.K. Casting | Lisa Makin |
-| U.S. Casting | Jim Carnahan |
+| U.S. Casting | Jim Carnahan, Jim Carnahan C.S.A. |
 | advertising | Inc. Spotco |
 | casting (uk) | Lisa Makin |
 | casting (us) | Jim Carnahan |
@@ -819,5 +869,6 @@ It is winter two years later, in the drawing room that has been …
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Seagull](https://en.wikipedia.org/wiki/The_Seagull) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-seagull-walter-kerr-theatre-vault-0000010033): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-seagull-480037): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

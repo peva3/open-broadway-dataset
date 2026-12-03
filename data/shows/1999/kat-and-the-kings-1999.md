@@ -173,10 +173,6 @@ people:
       role: "Musical Supervisor"
       name: "Gary Hind"
       person_id: "37714"
-    - department: "music"
-      role: "Associate Conductor"
-      name: "Francisco Contento"
-      person_id: "35116"
     - department: "writing"
       role: "Book Writer"
       name: "David Kramer"
@@ -282,9 +278,13 @@ people:
       name: "Sebastian Frost"
       person_id: "99189"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Andrew Voeller"
       person_id: "4815"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Jeffrey M Whitsett"
+      person_id: "54327"
   producers:
     - role: "producer"
       name: "Judith Rosenbauer"
@@ -380,15 +380,30 @@ people:
     - role: "Promotions"
       name: "Leanne Schanzer"
       person_id: "65525"
+    - role: "Technical Supervisor"
+      name: "Elliot Bertoni"
+      person_id: "ibdbp-elliotbertoni"
+    - role: "Technical Supervisor"
+      name: "Eric Hansen"
+      person_id: "ibdbp-erichansen"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "US Casting"
       name: "Jay Binder"
       person_id: "53242"
-    - role: "Press Representative"
-      name: "Helene Davis"
-      person_id: "45776"
+    - role: "General Press Representative"
+      name: "Helene Davis Publicity"
+      person_id: "45777"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
+    - role: "Marketing/Promotions"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Marketing Consultant"
+      name: "Marcia Pendelton"
+      person_id: "72182"
   orchestra:
     - instrument: "bass"
       performer: "Francisco Centeno"
@@ -755,7 +770,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Conductor | Francisco Centeno, Francisco Contento |
+| Associate Conductor | Francisco Centeno |
 | Composer | Taliep Petersen |
 | Conductor | Jeff Lams |
 | Lyricist | David Kramer |
@@ -785,8 +800,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design by | Jeffrey M Whitsett |
 | Assistant Lighting Designer | Jeffrey Whitsett |
-| Associate Lighting Design | Andrew Voeller |
+| Associate Lighting Design by | Andrew Voeller |
 | Associate Lighting Designer | Andrew Voeller |
 | Costume Design | Saul Radomsky |
 | Costume Designer | Saul Radomsky |
@@ -820,13 +836,16 @@ No guest appearances recorded.
 | Assistant Stage Manager | Laurie Goldfeder |
 | Company Manager | Steven H David |
 | General Manager | David W. Caldwell, Richard Frankel Productions |
-| General Press Representative | Helene Davis |
-| Press Representative | Beth Stevens, Helene Davis |
+| General Press Representative | Helene Davis, Helene Davis Publicity |
+| Marketing Consultant | Marcia Pendelton |
+| Marketing/Promotions | TMG - The Marketing Group |
+| Musical Coordinator | John Miller |
+| Press Representative | Beth Stevens |
 | Production Stage Manager | Pat Sosnow |
 | Promotions | Leanne Schanzer |
 | Promotions/Marketing | TMG - The Marketing Group |
 | Stage Manager | Paul J Smith |
-| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
+| Technical Supervisor | Elliot Bertoni, Eric Hansen, Peter Fulbright, Tech Production Services, Inc. |
 | U.S. Casting | Jay Binder |
 | US Casting | Jay Binder |
 | advertising | Inc. Spotco |

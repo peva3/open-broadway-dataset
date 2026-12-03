@@ -466,15 +466,15 @@ people:
       name: "Michael Justiniano"
       person_id: "pbp-michaeljustiniano"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Karyl Newman"
       person_id: "61960"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Adam Scher"
       person_id: "pbp-adamscher"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Christina Ruales Desrosiers"
       person_id: "pbp-christinarualesdesrosiers"
   producers:
@@ -584,6 +584,18 @@ people:
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
+    - role: "Fight Captain"
+      name: "Joel Leffert"
+      person_id: "56592"
+    - role: "New York Dialect Coach"
+      name: "Brooks Baldwin"
+      person_id: "13087"
+    - role: "New York Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "London Production Photographer"
+      name: "Donald Cooper"
+      person_id: "pbp-donaldcooper"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1140,9 +1152,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Christina Ruales Desrosiers |
+| Assistant Costume Design by | Christina Ruales Desrosiers |
 | Assistant Costume Designer | Christina Ruales Desrosiers |
-| Assistant Scenic Design | Adam Scher, Karyl Newman |
+| Assistant Scenic Design by | Adam Scher, Karyl Newman |
 | Assistant Set Designer | Adam Scher, Karyl Newman |
 | Costume Design | Karyl Newman |
 | Costume Designer | Karyl Newman |
@@ -1177,10 +1189,14 @@ No guest appearances recorded.
 | Assistant Stage Manager | Lisa Iacucci |
 | Casting | Elizabeth R Woodman, Liz Woodman |
 | Company Manager | Bruce Klinger |
+| Fight Captain | Joel Leffert |
 | General Manager | Florie Seery, Stuart Thompson Productions |
 | General Press Representative | Philip+Rinaldi+Publicity |
 | London Dialect Coach | Joan Washington |
+| London Production Photographer | Donald Cooper |
 | NY Dialect Coach | Brooks Baldwin |
+| New York Dialect Coach | Brooks Baldwin |
+| New York Production Photographer | Joan Marcus |
 | Press Representative | Barbara Carroll, Philip Rinaldi, Philip+Rinaldi+Publicity |
 | Production Stage Manager | Michael Brunner |
 | Technical Supervisor | Aurora Productions |

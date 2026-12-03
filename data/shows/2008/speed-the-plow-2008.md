@@ -225,27 +225,27 @@ people:
       name: "Brian MacDevitt"
       person_id: "12901"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Bobby Tilley"
       person_id: "12345"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Michael O'Connor"
       person_id: "79019"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Caroline Chao"
       person_id: "14905"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Jeffrey Hinchee"
       person_id: "54304"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Orit Jacoby Carroll"
       person_id: "86143"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Lauren Alvarez"
       person_id: "65057"
   producers:
@@ -325,7 +325,7 @@ people:
       name: "Scott Delman"
       person_id: "98955"
     - role: "Producer"
-      name: "Jamie deRoy/Carl Moellenberg"
+      name: "Jamie deRoy / Carl Moellenberg"
       person_id: "ibdbp-jamiederoycarlmoellenberg"
   crew:
     - role: "casting"
@@ -722,11 +722,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Scenic Design | Jeffrey Hinchee, Lauren Alvarez, Orit Jacoby Carroll |
+| Assistant Scenic Design by | Jeffrey Hinchee, Lauren Alvarez, Orit Jacoby Carroll |
 | Assistant Set Designer | Jeffrey Hinchee, Lauren Alvarez, Orit Jacoby Carroll |
-| Associate Costume Design | Bobby Tilley |
+| Associate Costume Design by | Bobby Tilley |
 | Associate Costume Designer | Bobby Tilley |
-| Associate Lighting Design | Caroline Chao, Michael O'Connor |
+| Associate Lighting Design by | Caroline Chao, Michael O'Connor |
 | Associate Lighting Designer | Caroline Chao, Michael O'Connor |
 | Costume Design | Laura Bauer |
 | Costume Designer | Laura Bauer |
@@ -747,7 +747,7 @@ No music credits recorded.
 | --- | --- |
 | Associate Producer | Debbie Bisno, Rebecca Gold |
 | Original Producer | Lincoln Center Theater |
-| Producer | Adam Sansiveri, Alan D. Marks, Bat-Barry Productions, Blue Spruce Productions, Carl Moellenberg, Dede Harris, Ergo Entertainment, JAM Theatricals, JK Productions, Jamie deRoy, Jamie deRoy/Carl Moellenberg, Jeffrey Richards, Jerry Frankel, Ken Davenport, Nicholas Quinn Rosenkranz, Ostar Productions, Patty Ann McKinnon, Peggy Hill, Ronald Frankel, Scott Delman, Scott M. Delman |
+| Producer | Adam Sansiveri, Alan D. Marks, Bat-Barry Productions, Blue Spruce Productions, Carl Moellenberg, Dede Harris, Ergo Entertainment, JAM Theatricals, JK Productions, Jamie deRoy, Jamie deRoy / Carl Moellenberg, Jeffrey Richards, Jerry Frankel, Ken Davenport, Nicholas Quinn Rosenkranz, Ostar Productions, Patty Ann McKinnon, Peggy Hill, Ronald Frankel, Scott Delman, Scott M. Delman |
 | associate producer | Rebecca Gold |
 | producer | JAM Theatricals |
 

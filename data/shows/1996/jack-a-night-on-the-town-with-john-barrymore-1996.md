@@ -144,9 +144,6 @@ people:
     - role: "Advertising"
       name: "Russek Advertising"
       person_id: "96911"
-    - role: "Press Representative"
-      name: "Peter Cromarty & Company"
-      person_id: "ibdbp-petercromartycompany"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -304,7 +301,6 @@ No music credits recorded.
 | Company Manager | Joann Swanson |
 | General Manager | Richard Martini |
 | General Press Representative | Cromarty and Company, Peter Cromarty |
-| Press Representative | Peter Cromarty & Company |
 | Production Stage Manager | Thomas P Carr |
 | Stage Manager | Newton Cole |
 | Technical Supervisor | Christopher C Smith |

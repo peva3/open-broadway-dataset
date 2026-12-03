@@ -193,27 +193,27 @@ people:
       name: "Michael Bodeen"
       person_id: "pbp-michaelbodeen"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Courtney O’Neill"
       person_id: "pbp-courtneyoneill"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Matthew Pachtman"
       person_id: "76749"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Benjamin Travis"
       person_id: "9453"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Christopher Cronin"
       person_id: "18047"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Josh Liebert"
       person_id: "60312"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Sarah Cubbage"
       person_id: "98709"
   producers:
@@ -290,14 +290,8 @@ people:
       name: "Sonia Friedman"
       person_id: "ibdbp-soniafriedman"
     - role: "Producer"
-      name: "Tulchin/Bartner"
+      name: "Tulchin / Bartner"
       person_id: "ibdbp-tulchinbartner"
-    - role: "Producer"
-      name: "Joan Raffe & Jhett Tolentino"
-      person_id: "ibdbp-joanraffejhetttolentino"
-    - role: "Producer"
-      name: "Catherine & Fred Adler"
-      person_id: "ibdbp-catherinefredadler"
   crew:
     - role: "Production Stage Manager"
       name: "Cambra Overend"
@@ -341,6 +335,9 @@ people:
     - role: "Portrait and Production Photographer"
       name: "Brigitte Lacombe"
       person_id: "13003"
+    - role: "Moving Light Programmer"
+      name: "Michael Hill"
+      person_id: "ibdbp-michaelhill"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -625,15 +622,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Sarah Cubbage |
+| Assistant Costume Design by | Sarah Cubbage |
 | Assistant Costume Designer | Sarah Cubbage |
-| Associate Costume Design | Matthew Pachtman |
+| Associate Costume Design by | Matthew Pachtman |
 | Associate Costume Designer | Matthew Pachtman |
-| Associate Lighting Design | Benjamin Travis |
+| Associate Lighting Design by | Benjamin Travis |
 | Associate Lighting Designer | Benjamin Travis |
-| Associate Scenic Design | Courtney O’Neill |
+| Associate Scenic Design by | Courtney O’Neill |
 | Associate Scenic Designer | Courtney O’Neill |
-| Associate Sound Design | Christopher Cronin, Josh Liebert |
+| Associate Sound Design by | Christopher Cronin, Josh Liebert |
 | Associate Sound Designer | Christopher Cronin, Josh Liebert |
 | Costume Design | Ann Roth |
 | Costume Designer | Ann Roth |
@@ -653,7 +650,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
-| Producer | Catherine & Fred Adler, Catherine Adler, Daryl Roth, Eli Bush, Frederick R. Adler, Heni Koenigsberg, Joan Raffe & Jhett Tolentino, Joan Raffe &amp; Jhett Tolentino, Jon B Platt, Roger Berlind, Roy Furman, Ruth Hendel, Scott M. Delman, Scott Rudin, Sonia Friedman, Sonia Friedman Productions, Stephanie P McClelland, The Araca Group, The Shubert Organization, Tulchin/Bartner, TulchinBartner Productions, William Berlind |
+| Producer | Catherine Adler, Daryl Roth, Eli Bush, Frederick R. Adler, Heni Koenigsberg, Joan Raffe &amp; Jhett Tolentino, Jon B Platt, Roger Berlind, Roy Furman, Ruth Hendel, Scott M. Delman, Scott Rudin, Sonia Friedman, Sonia Friedman Productions, Stephanie P McClelland, The Araca Group, The Shubert Organization, Tulchin / Bartner, TulchinBartner Productions, William Berlind |
 | executive producer | Sue Wagner |
 | producer | Norman Tulchin |
 
@@ -665,6 +662,7 @@ No music credits recorded.
 | Assistant Company Manager | Mike McLinden |
 | Casting | Telsey + Company, Will Cantler, CSA, William Cantler |
 | Company Manager | Kit Ingui |
+| Moving Light Programmer | Michael Hill |
 | Portrait and Production Photographer | Brigitte Lacombe |
 | Press Representative | Amanda Kaus, Emily McGill, Philip Rinaldi, Philip+Rinaldi+Publicity |
 | Production Manager | Aurora Productions |

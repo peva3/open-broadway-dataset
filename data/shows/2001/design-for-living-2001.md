@@ -133,10 +133,6 @@ people:
       role: "composer (incidental music)"
       name: "Douglas J Cuomo"
       person_id: "25697"
-    - department: "music"
-      role: "Incidental music by"
-      name: "Douglas J Cuomo"
-      person_id: "25697"
     - department: "writing"
       role: "playwright"
       name: "Noel Coward"
@@ -310,17 +306,25 @@ people:
       name: "Jimmy Paul"
       person_id: "55690"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Bobby Pearce"
       person_id: "12318"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Scenic Design by"
+      name: "Adam Stockhausen"
+      person_id: "pbp-adamstockhausen"
+    - department: "design"
+      role: "Assistant Lighting Design by"
       name: "Ben Kato"
       person_id: "9229"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Tony Smolenski IV"
       person_id: "105969"
+    - department: "design"
+      role: "Make-up Consultant"
+      name: "James Kaliardos"
+      person_id: "ibdbp-jameskaliardos"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -382,19 +386,31 @@ people:
       person_id: "76618"
     - role: "Press Representative"
       name: "Kel Christofferson"
-      person_id: "ibdbp-kelchristofferson"
+      person_id: "pbp-kelchristofferson"
     - role: "Advertising"
       name: "Eliran Murphy Group"
       person_id: "pbp-eliranmurphygroup"
     - role: "Roundabout General Manager"
       name: "Sydney Davolos"
       person_id: "102532"
+    - role: "Casting"
+      name: "Amy Christopher"
+      person_id: "4348"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
     - role: "Advertising"
       name: "The Eliran Murphy Group, Ltd."
       person_id: "ibdbp-theeliranmurphygroupltd"
+    - role: "Additional Assistant to Mr. Brill"
+      name: "Kris Stone"
+      person_id: "64119"
+    - role: "Additional Assistant to Mr. Brill"
+      name: "Joshua Spitzig"
+      person_id: "ibdbp-joshuaspitzig"
+    - role: "Additional Assistant to Mr. Brill"
+      name: "John Conners"
+      person_id: "ibdbp-johnconners"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -584,7 +600,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Incidental music by | Douglas J Cuomo |
 | composer (incidental music) | Douglas J Cuomo |
 
 ## Direction and Choreography
@@ -614,12 +629,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Ben Kato |
+| Assistant Lighting Design by | Ben Kato |
 | Assistant Lighting Designer | Ben Kato |
+| Assistant Scenic Design by | Adam Stockhausen |
 | Assistant Set Designer | Adam Stockhausen |
-| Assistant Sound Design | Tony Smolenski IV |
+| Assistant Sound Design by | Tony Smolenski IV |
 | Assistant Sound Designer | Tony Smolenski IV |
-| Associate Costume Design | Bobby Pearce |
+| Associate Costume Design by | Bobby Pearce |
 | Associate Costume Designer | Bobby Pearce |
 | Costume Design | Bruce Pask |
 | Costume Designer | Bruce Pask |
@@ -627,6 +643,7 @@ No guest appearances recorded.
 | Hair Designer | Jimmy Paul |
 | Lighting Design | James Vermeulen |
 | Lighting Designer | James Vermeulen |
+| Make-up Consultant | James Kaliardos |
 | Ms. Ehle's Wig Design | Paul Huntley |
 | Ms. Ehle's wig designed by | Paul Huntley |
 | Scenic Design | Robert Brill |
@@ -652,7 +669,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Assistant to Mr. Brill | John Conners, Joshua Spitzig, Kris Stone |
 | Advertising | Eliran Murphy Group, The Eliran Murphy Group, Ltd. |
+| Casting | Amy Christopher |
 | Company Manager | Jean Haring |
 | General Press Representative | Aperture Public Relations |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Kel Christofferson, Matt Polk |

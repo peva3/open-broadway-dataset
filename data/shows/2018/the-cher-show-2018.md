@@ -507,13 +507,17 @@ people:
       name: "Zane Mark"
       person_id: "112516"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Daryl Waters"
       person_id: "21371"
     - department: "music"
       role: "Musical Director"
       name: "Andrew Resnick"
       person_id: "4784"
+    - department: "music"
+      role: "Associate Musical Director"
+      name: "Sinai Tabak"
+      person_id: "pbp-sinaitabak"
     - department: "music"
       role: "Musical Supervisor"
       name: "Daryl Waters"
@@ -576,6 +580,10 @@ people:
       person_id: "106101"
     - department: "direction"
       role: "Associate Choreographer"
+      name: "Mark Myars"
+      person_id: "74743"
+    - department: "direction"
+      role: "Associate Choreographed by"
       name: "Mark Myars"
       person_id: "74743"
     - department: "direction"
@@ -739,7 +747,7 @@ people:
       name: "Darrel Maloney"
       person_id: "21308"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Charles G LaPointe"
       person_id: "16325"
     - department: "design"
@@ -747,27 +755,27 @@ people:
       name: "Cookie Jordan"
       person_id: "19665"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Mary Hamrick Williamson"
       person_id: "ibdbp-maryhamrickwilliamson"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Sarah Laux"
       person_id: "98756"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Brian J Bustos"
       person_id: "12878"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Paul Toben"
       person_id: "88046"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Jason Crystal"
       person_id: "53112"
     - department: "design"
-      role: "Associate Hair and Wig Design"
+      role: "Associate Hair and Wig Design by"
       name: "Rachael Geier"
       person_id: "pbp-rachaelgeier"
     - department: "design"
@@ -775,27 +783,27 @@ people:
       name: "Joya Giambrone"
       person_id: "pbp-joyagiambrone"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "A Ram Kim"
       person_id: "98"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Amanda Jenks"
       person_id: "pbp-amandajenks"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Michelle Ridley"
       person_id: "79447"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Meriwether Snipes"
       person_id: "ibdbp-meriwethersnipes"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Timothy Reed"
       person_id: "105094"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Connor Wang"
       person_id: "pbp-connorwang"
   producers:
@@ -890,6 +898,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Haley Wilson"
       person_id: "pbp-haleywilson"
+    - role: "Moving Light Programmer"
+      name: "Benny Kirkham"
+      person_id: "ibdbp-bennykirkham"
     - role: "General Manager"
       name: "Baseline Theatrical"
       person_id: "8650"
@@ -899,6 +910,9 @@ people:
     - role: "General Manager"
       name: "Nick Lugo"
       person_id: "84688"
+    - role: "Musical Coordinator"
+      name: "Dean Sharenow"
+      person_id: "22593"
     - role: "Casting"
       name: "Patrick Goodwin C.S.A."
       person_id: "87185"
@@ -1627,13 +1641,14 @@ No guest appearances recorded.
 | --- | --- |
 | Additional Orchestrations | Steve Orich |
 | Associate Conductor | Sinai Tabak |
+| Associate Musical Director | Sinai Tabak |
 | Conductor | Andrew Resnick |
 | Dance Music Arrangements | Daryl Waters, Zane Mark |
 | Music Director | Andrew Resnick |
-| Music orchestrated by | Daryl Waters |
 | Musical Director | Andrew Resnick |
 | Musical Supervisor | Daryl Waters |
 | Orchestrations | Daryl Waters |
+| Orchestrator | Daryl Waters |
 | music director | Andrew Resnick |
 | orchestrations and arrangements | Daryl Waters |
 | orchestrations, arrangements, & musical supervision | Daryl Waters |
@@ -1642,6 +1657,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Mark Myars |
 | Associate Choreographer | Mark Myars |
 | Associate Director | Travis Greisler |
 | Choreographer | Christopher Gattelli |
@@ -1662,32 +1678,32 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Amanda Jenks, Meriwether Snipes, Michelle Ridley |
+| Assistant Costume Design by | Amanda Jenks, Meriwether Snipes, Michelle Ridley |
 | Assistant Costume Designer | Amanda Jenks, M. Meriwether Snipes, Michelle Ridley |
-| Assistant Lighting Design | Timothy Reed |
+| Assistant Lighting Design by | Timothy Reed |
 | Assistant Lighting Designer | Timothy Reed |
-| Assistant Scenic Design | A Ram Kim |
+| Assistant Scenic Design by | A Ram Kim |
 | Assistant Set Designer | A Ram Kim |
-| Assistant Sound Design | Connor Wang |
+| Assistant Sound Design by | Connor Wang |
 | Assistant Sound Designer | Connor Wang |
 | Assistant Video Designer | Johnny Moreno |
-| Associate Costume Design | Brian J Bustos, Sarah Laux |
+| Associate Costume Design by | Brian J Bustos, Sarah Laux |
 | Associate Costume Designer | Brian J Bustos, Sarah Laux |
-| Associate Hair and Wig Design | Rachael Geier |
-| Associate Lighting Design | Paul Toben |
+| Associate Hair and Wig Design by | Rachael Geier |
+| Associate Lighting Design by | Paul Toben |
 | Associate Lighting Designer | Paul Toben |
 | Associate Makeup Design | Joya Giambrone |
 | Associate Makeup Designer | Joya Giambrone |
-| Associate Scenic Design | Mary Hamrick Williamson |
+| Associate Scenic Design by | Mary Hamrick Williamson |
 | Associate Set Designer | Mary Hamrick |
-| Associate Sound Design | Jason Crystal |
+| Associate Sound Design by | Jason Crystal |
 | Associate Sound Designer | Jason Crystal |
 | Associate Video Designer | Brian McMullen |
 | Associate Wig & Hair Designer | Rachael Geier |
 | Costume Design | Bob Mackie |
 | Costume Designer | Bob Mackie |
 | Hair & Wig Design | Charles G LaPointe |
-| Hair and Wig Design by | Charles G LaPointe |
+| Hair and Wig Designer | Charles G LaPointe |
 | Lighting Design | Kevin Adams |
 | Lighting Designer | Kevin Adams |
 | Make-up Designer | Cookie Jordan |
@@ -1727,7 +1743,9 @@ No guest appearances recorded.
 | Dialect Coach | Kate Wilson |
 | General Manager | Andy Jones, Baseline Theatrical, Nick Lugo |
 | General Press Representative | Rubenstein |
+| Moving Light Programmer | Benny Kirkham |
 | Music Preparation | Adriana Grace, Emily Grishman |
+| Musical Coordinator | Dean Sharenow |
 | Press Representative | Alexis Reynolds, Amy Jacobs, Brady Littlefield, Juliana Hannett, Nicole Suder, Rubenstein |
 | Production Stage Manager | Frank Lombardi, Michael J Passaro |
 | Stage Manager | Michelle Bosch |

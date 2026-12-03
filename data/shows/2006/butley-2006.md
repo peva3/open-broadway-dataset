@@ -194,10 +194,6 @@ people:
       role: "Huntington Theatre Company Managing Director"
       name: "Michael Maso"
       person_id: "pbp-michaelmaso"
-    - department: "direction"
-      role: "Assistant Director"
-      name: "Michael Matthews"
-      person_id: "78945"
     - department: "design"
       role: "scenic designer"
       name: "Alexander Dodge"
@@ -295,27 +291,27 @@ people:
       name: "John Gromada"
       person_id: "57599"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "David Brian Brown"
       person_id: "21564"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Kevin Judge"
       person_id: "63652"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Stephen Boulmetis"
       person_id: "101207"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Michelle Matland"
       person_id: "79433"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "David S Baker"
       person_id: "22233"
     - department: "design"
-      role: "Assistant Wig Design"
+      role: "Assistant Wig Design by"
       name: "Carole Morales"
       person_id: "14874"
   producers:
@@ -371,14 +367,11 @@ people:
       name: "Stephanie McClelland"
       person_id: "ibdbp-stephaniemcclelland"
     - role: "Producer"
-      name: "Barbara Manocherian/Larry Hirschhorn"
+      name: "Barbara Manocherian / Larry Hirschhorn"
       person_id: "ibdbp-barbaramanocherianlarryhirschhorn"
     - role: "Producer"
-      name: "Jeffrey Sine/Frederick Zollo"
+      name: "Jeffrey Sine / Frederick Zollo"
       person_id: "ibdbp-jeffreysinefrederickzollo"
-    - role: "Assistant Producer"
-      name: "SD Wagner"
-      person_id: "97695"
   crew:
     - role: "marketing"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -691,7 +684,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Director | Michael Matthews |
 | Director | Nicholas Martin |
 | Huntington Theatre Company Artistic Director | Nicholas Martin |
 | Huntington Theatre Company Managing Director | Michael Maso |
@@ -702,20 +694,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Michelle Matland |
+| Assistant Costume Design by | Michelle Matland |
 | Assistant Costume Designer | Michelle Matland |
 | Assistant Lighting Designer | Stephen Boulmetis |
-| Assistant Scenic Design | Kevin Judge |
+| Assistant Scenic Design by | Kevin Judge |
 | Assistant Set Designer | Kevin Judge |
-| Assistant Sound Design | David S Baker |
+| Assistant Sound Design by | David S Baker |
 | Assistant Sound Designer | David S Baker |
-| Assistant Wig Design | Carole Morales |
+| Assistant Wig Design by | Carole Morales |
 | Assistant Wig Designer | Carole Morales |
-| Associate Lighting Design | Stephen Boulmetis |
+| Associate Lighting Design by | Stephen Boulmetis |
 | Costume Design | Ann Roth |
 | Costume Designer | Ann Roth |
 | Hair Design | David Brian Brown |
-| Hair and Wig Design by | David Brian Brown |
+| Hair and Wig Designer | David Brian Brown |
 | Lighting Design | David Weiner |
 | Lighting Designer | David Weiner |
 | Scenic Design | Alexander Dodge |
@@ -737,10 +729,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Producer | SD Wagner, Sue Wagner |
+| Assistant Producer | Sue Wagner |
 | Associate Producer | Tommy DeMaio |
 | Executive Producer | Joey Parnes |
-| Producer | Barbara Freitag, Barbara Manocherian, Barbara Manocherian/Larry Hirschhorn, Chase Mishkin, Debra Black, Elizabeth I McCann, Eric Falkenstein, Frederick Zollo, Huntington Theatre Company, Jeffrey A. Sine, Jeffrey Sine/Frederick Zollo, Larry Hirschhorn, Stephanie McClelland, Stephanie P McClelland |
+| Producer | Barbara Freitag, Barbara Manocherian, Barbara Manocherian / Larry Hirschhorn, Chase Mishkin, Debra Black, Elizabeth I McCann, Eric Falkenstein, Frederick Zollo, Huntington Theatre Company, Jeffrey A. Sine, Jeffrey Sine / Frederick Zollo, Larry Hirschhorn, Stephanie McClelland, Stephanie P McClelland |
 | executive producer | Joey Parnes |
 | producer | Frederick Zollo |
 

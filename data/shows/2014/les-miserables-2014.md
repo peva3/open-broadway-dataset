@@ -995,6 +995,10 @@ people:
       name: "Stephen Brooker"
       person_id: "101213"
     - department: "music"
+      role: "Composer"
+      name: "Claude Michel Schönberg"
+      person_id: "18817"
+    - department: "music"
       role: "Lyricist"
       name: "Herbert Kretzmer"
       person_id: "46650"
@@ -1014,10 +1018,6 @@ people:
       role: "New Orchestrations by"
       name: "Stephen Brooker"
       person_id: "101213"
-    - department: "music"
-      role: "Associate Conductor"
-      name: "Mark C. Mitchell"
-      person_id: "ibdbp-markcmitchell"
     - department: "writing"
       role: "additional material"
       name: "James Fenton"
@@ -1046,6 +1046,14 @@ people:
       role: "Book Writer"
       name: "Alain Boublil"
       person_id: "1729"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Claude Michel Schönberg"
+      person_id: "18817"
+    - department: "writing"
+      role: "Additional material by"
+      name: "James Fenton"
+      person_id: "51507"
     - department: "direction"
       role: "musical staging"
       name: "Geoffrey Garratt"
@@ -1187,35 +1195,35 @@ people:
       name: "Fifty-Nine Productions"
       person_id: "ibdbp-fiftynineproductions"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Campbell Young Associates"
       person_id: "14111"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Luc Verschueren"
       person_id: "69730"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Christine Peters"
       person_id: "17964"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Helen Toth"
       person_id: "pbp-helentoth"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Karen Spahn"
       person_id: "61836"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Adam Fisher"
       person_id: "pbp-adamfisher"
     - department: "design"
-      role: "Associate Hair and Wig Design"
+      role: "Associate Hair and Wig Design by"
       name: "Susan Corrado"
       person_id: "pbp-susancorrado"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Travis Chinick"
       person_id: "pbp-travischinick"
   producers:
@@ -1364,13 +1372,16 @@ people:
     - role: "Casting"
       name: "Tara Rubin Casting"
       person_id: "103089"
-    - role: "Website & Interactive Marketing Associate"
+    - role: "Interactive Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Interactive Marketing Associate"
       name: "Brian DeVito"
       person_id: "pbp-briandevito"
-    - role: "Website & Interactive Marketing Associate"
+    - role: "Interactive Marketing Associate"
       name: "Whitney Creighton"
       person_id: "ibdbp-whitneycreighton"
-    - role: "Website & Interactive Marketing Associate"
+    - role: "Interactive Marketing Associate"
       name: "Crystal Chase"
       person_id: "ibdbp-crystalchase"
   orchestra:
@@ -2791,7 +2802,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Brian Hertz, Danny Percefull, Will Curry |
-| Associate Conductor | Danny Percefull, Eric Ebbenga, Mark C. Mitchell, Mark Mitchell |
+| Associate Conductor | Danny Percefull, Eric Ebbenga, Mark Mitchell |
+| Composer | Claude Michel Schönberg |
 | Conductor | Danny Percefull, James Lowe, Mark Mitchell |
 | Lyricist | Herbert Kretzmer |
 | Musical Director | James Lowe |
@@ -2822,22 +2834,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Travis Chinick |
+| Assistant Costume Design by | Travis Chinick |
 | Assistant Costume Designer | Travis Chinick |
-| Associate Costume Design | Helen Toth |
+| Associate Costume Design by | Helen Toth |
 | Associate Costume Designer | Helen Toth |
 | Associate Hair & Wig Designer | Susan Corrado |
-| Associate Hair and Wig Design | Susan Corrado |
-| Associate Lighting Design | Karen Spahn |
+| Associate Hair and Wig Design by | Susan Corrado |
+| Associate Lighting Design by | Karen Spahn |
 | Associate Lighting Designer | Karen Spahn |
-| Associate Scenic Design | Christine Peters |
+| Associate Scenic Design by | Christine Peters |
 | Associate Scenic Designer | Christine Peters |
-| Associate Sound Design | Adam Fisher |
+| Associate Sound Design by | Adam Fisher |
 | Associate Sound Designer | Adam Fisher |
 | Costume Design | Andreane Neofitou, Christine Rowland |
 | Costume Designer | Andreane Neofitou, Christine Rowland |
 | Hair & Wig Design | Campbell Young Associates, Luc Verschueren |
-| Hair and Wig Design by | Campbell Young Associates, Luc Verschueren |
+| Hair and Wig Designer | Campbell Young Associates, Luc Verschueren |
 | Lighting Design | Paule Constable |
 | Lighting Designer | Paule Constable |
 | Projections Realization | 59 Studio |
@@ -2876,6 +2888,8 @@ No guest appearances recorded.
 | Fight Captain | Alan Shaw, Ben Gunderson, Davin De Santis, Max Quinlan |
 | General Manager | Aaron Lustbader, Foresight Theatrical |
 | General Press Representative | The Publicity Office |
+| Interactive Marketing | Serino Coyne |
+| Interactive Marketing Associate | Brian DeVito, Crystal Chase, Whitney Creighton |
 | Marketing | AKA, Type A Marketing |
 | Musical Coordinator | John Miller |
 | Press Representative | Jeremy Shaffer, Marc Thibodeau, Michael S Borowski |
@@ -2884,7 +2898,6 @@ No guest appearances recorded.
 | Production Stage Manager | Davin De Santis, Trinity Wheeler |
 | Stage Manager | Davin De Santis, Mary Kathryn Flynt, Michelle Heller |
 | Website & Interactive Marketing | Serino Coyne |
-| Website & Interactive Marketing Associate | Brian DeVito, Crystal Chase, Whitney Creighton |
 | general manager | Foresight Theatrical |
 
 ## Orchestra

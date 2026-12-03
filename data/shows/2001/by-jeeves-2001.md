@@ -237,13 +237,13 @@ people:
       name: "Michael O'Flaherty"
       person_id: "79021"
     - department: "music"
-      role: "Lyricist"
-      name: "Alan Ayckbourn"
-      person_id: "1753"
-    - department: "music"
       role: "Composer"
       name: "Andrew Lloyd+Webber"
       person_id: "4750"
+    - department: "music"
+      role: "Lyricist"
+      name: "Alan Ayckbourn"
+      person_id: "1753"
     - department: "music"
       role: "Conductor"
       name: "Michael O'Flaherty"
@@ -344,6 +344,10 @@ people:
       role: "Hair Designer"
       name: "Bobby H Grayson"
       person_id: "12285"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Kurt Fischer"
+      person_id: "64212"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -732,6 +736,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Sound Design by | Kurt Fischer |
 | Assistant Sound Designer | Kurt Fischer |
 | Costume Design | Louise Belson |
 | Costume Designer | Louise Belson |

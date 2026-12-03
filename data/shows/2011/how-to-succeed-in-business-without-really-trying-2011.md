@@ -503,6 +503,12 @@ people:
       start: null
       end: null
     - character: "Understudy/Swing"
+      performer: "Lorin Latarro"
+      person_id: "68668"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
       performer: "Ian Liberto"
       person_id: "47932"
       covers: null
@@ -522,7 +528,7 @@ people:
       end: null
     - character: "Rosemary Pillkington"
       performer: "Abby Church"
-      person_id: "ibdbp-abbychurch"
+      person_id: "pbp-abbychurch"
       covers: null
       start: null
       end: null
@@ -602,17 +608,13 @@ people:
       name: "Frank Loesser"
       person_id: "35685"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Doug Besterman"
       person_id: "25574"
     - department: "music"
       role: "Musical Director"
       name: "David Chase"
       person_id: "21615"
-    - department: "music"
-      role: "Associate Conductor"
-      name: "Matt Perri"
-      person_id: "76617"
     - department: "writing"
       role: "bookwriter"
       name: "Jack Weinstock"
@@ -662,9 +664,17 @@ people:
       name: "Charlie Williams"
       person_id: "17246"
     - department: "direction"
-      role: "Associate Choreographer"
+      role: "Associate Choreographed by"
       name: "Christopher Bailey"
       person_id: "18008"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Sarah O’Gleby"
+      person_id: "98781"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Charlie Williams"
+      person_id: "17246"
     - department: "design"
       role: "assistant scenic designer"
       name: "Brett J Banakis"
@@ -774,7 +784,7 @@ people:
       name: "Jon Weston"
       person_id: "59075"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Tom Watson"
       person_id: "105667"
     - department: "design"
@@ -782,47 +792,47 @@ people:
       name: "Ashley Ryan"
       person_id: "7489"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Shoko Kambara"
       person_id: "99984"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Ryan O'Gara"
       person_id: "97551"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Jason Strangfeld"
       person_id: "53194"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Brett Banakis"
       person_id: "ibdbp-brettbanakis"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Nicole Moody"
       person_id: "84789"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "David Newell"
       person_id: "22100"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Liam O'Brien"
       person_id: "67112"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Ryan Park"
       person_id: "97552"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Sean Beach"
       person_id: "99115"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Amanda Zieve"
       person_id: "4210"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Michael Eisenberg"
       person_id: "78629"
   producers:
@@ -908,23 +918,20 @@ people:
       name: "Michael McCabe"
       person_id: "78954"
     - role: "Producer"
-      name: "Takonkiet Viravan/Scenario Thailand"
+      name: "Takonkiet Viravan / Scenario Thailand"
       person_id: "ibdbp-takonkietviravanscenariothailand"
     - role: "Producer"
-      name: "Jen Namoff/Fakston Productions"
+      name: "Jen Namoff / Fakston Productions"
       person_id: "ibdbp-jennamofffakstonproductions"
     - role: "Producer"
-      name: "Two Left Feet Productions/Power Arts"
+      name: "Two Left Feet Productions / Power Arts"
       person_id: "ibdbp-twoleftfeetproductionspowerarts"
     - role: "Producer"
-      name: "Hop Theatricals, LLC/Paul Chau/Daniel Frishwasser/Michael Jackowitz"
+      name: "Hop Theatricals, LLC / Paul Chau / Daniel Frishwasser / Michael Jackowitz"
       person_id: "ibdbp-hoptheatricalsllcpaulchaudanielfrishwassermichaeljackowitz"
     - role: "Producer"
-      name: "Michael Speyer-Bernie Abrams/Jacki Barlia Florin-Adam Blanshay/Arlene Scanlan/TBS Service"
+      name: "Michael Speyer-Bernie Abrams / Jacki Barlia Florin-Adam Blanshay / Arlene Scanlan / TBS Service"
       person_id: "ibdbp-michaelspeyerbernieabramsjackibarliaflorinadamblanshayarlene"
-    - role: "Associate Producer"
-      name: "Stageventures 2010 Limited Partnership"
-      person_id: "100778"
   crew:
     - role: "Music Preparation"
       name: "Anixter Rice Music Services"
@@ -1016,12 +1023,21 @@ people:
     - role: "Assistant Company Manager"
       name: "Katrina Elliott"
       person_id: "pbp-katrinaelliott"
+    - role: "Moving Light Programmer"
+      name: "Eric Norris"
+      person_id: "31218"
     - role: "General Manager"
       name: "Mark D Shacket"
       person_id: "74606"
     - role: "Company Manager"
       name: "Penny Daulton"
       person_id: "88773"
+    - role: "Musical Coordinator"
+      name: "Howard Joines"
+      person_id: "47447"
+    - role: "Music Preparation"
+      name: "Anixter+Rice+Music+Service"
+      person_id: "5172"
     - role: "Casting"
       name: "Tara Rubin Casting"
       person_id: "103089"
@@ -1140,7 +1156,7 @@ people:
       character: "J.B. Biggley"
     - role: "Replacement Performer"
       name: "Abby Church"
-      person_id: "ibdbp-abbychurch"
+      person_id: "pbp-abbychurch"
       character: "Kathy; Scrub Woman; Rosemary Pilkington"
     - role: "Replacement Performer"
       name: "Synthia Link"
@@ -2084,6 +2100,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Understudy/Swing | Holly Ann Butler | Understudy/Swing |
 | Understudy/Swing | Ian Liberto | Understudy/Swing |
 | Understudy/Swing | J Austin Eyer | Understudy/Swing |
+| Understudy/Swing | Lorin Latarro | Understudy/Swing |
 | Understudy/Swing | Karl Warden | Understudy/Swing |
 
 ## Cast Replacements
@@ -2119,15 +2136,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Conductor | Lawrence Goldberg, Matt Perri, Matthew Antonio Perri |
+| Associate Conductor | Lawrence Goldberg, Matthew Antonio Perri |
 | Composer | Frank Loesser |
 | Conductor | David Chase, Matthew Antonio Perri |
 | Lyricist | Frank Loesser |
 | Music Arrangements | David Chase |
 | Music Director | David Chase |
-| Music orchestrated by | Doug Besterman |
 | Musical Director | David Chase |
 | Orchestrations | Doug Besterman |
+| Orchestrator | Doug Besterman |
 | composer | Frank Loesser |
 | music arranger | David Chase |
 | orchestrator | Doug Besterman |
@@ -2136,8 +2153,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Charlie Williams, Sarah O’Gleby |
 | Assistant Choreographer | Charlie Williams, Sarah O’Gleby |
-| Associate Choreographer | Chris Bailey, Christopher Bailey |
+| Associate Choreographed by | Christopher Bailey |
+| Associate Choreographer | Chris Bailey |
 | Associate Director | Stephen Sposito |
 | Choreographer | Rob Ashford |
 | Director | Rob Ashford |
@@ -2147,24 +2166,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | David Newell, Liam O'Brien, Nicole Moody, Ryan Park |
+| Assistant Costume Design by | David Newell, Liam O'Brien, Nicole Moody, Ryan Park |
 | Assistant Costume Designer | David Newell, Liam O'Brian, Nicole Moody, Ryan Park |
-| Assistant Lighting Design | Amanda Zieve, Sean Beach |
+| Assistant Lighting Design by | Amanda Zieve, Sean Beach |
 | Assistant Lighting Designer | Amanda Zieve, Sean Beach |
-| Assistant Scenic Design | Brett Banakis |
+| Assistant Scenic Design by | Brett Banakis |
 | Assistant Scenic Designer | Brett J Banakis |
-| Assistant Sound Design | Michael Eisenberg |
+| Assistant Sound Design by | Michael Eisenberg |
 | Assistant Sound Designer | Michael Eisenberg |
-| Associate Lighting Design | Ryan O'Gara |
+| Associate Lighting Design by | Ryan O'Gara |
 | Associate Lighting Designer | Ryan O'Gara |
-| Associate Scenic Design | Shoko Kambara |
+| Associate Scenic Design by | Shoko Kambara |
 | Associate Scenic Designer | Shoko Kambara |
-| Associate Sound Design | Jason Strangfeld |
+| Associate Sound Design by | Jason Strangfeld |
 | Associate Sound Designer/Sound Engineer | Jason Strangfeld |
 | Costume Design | Catherine Zuber |
 | Costume Designer | Catherine Zuber |
 | Hair and Wig Design | Tom Watson |
-| Hair and Wig Design by | Tom Watson |
+| Hair and Wig Designer | Tom Watson |
 | Lighting Design | Howell Binkley |
 | Lighting Designer | Howell Binkley |
 | Make-Up Design | Ashley Ryan |
@@ -2184,9 +2203,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Stage Ventures, Stageventures 2010 Limited Partnership |
+| Associate Producer | Stage Ventures |
 | Executive Producer | Beth Williams |
-| Producer | Adam Blanshay, Arlene Scanlan, Bernard Abrams, Broadway+Across+America, Candy Spelling, Craig Zadan, Dan Frishwasser, Fakston Productions, Hilary A Williams, Hop Theatricals, Hop Theatricals, LLC/Paul Chau/Daniel Frishwasser/Michael Jackowitz, Jacki Barlia Florin, Jen Namoff, Jen Namoff/Fakston Productions, Joseph Smith, Michael Jackowitz, Michael McCabe, Michael McCabeJoseph Smith, Michael Speyer, Michael Speyer-Bernie Abrams/Jacki Barlia Florin-Adam Blanshay/Arlene Scanlan/TBS Service, Neil Meron, Paul Chau, Power Arts, TBS Services, Inc., Takonkiet Viravan, Takonkiet Viravan/Scenario Thailand, Two Left Feet Productions, Two Left Feet Productions/Power Arts |
+| Producer | Adam Blanshay, Arlene Scanlan, Bernard Abrams, Broadway+Across+America, Candy Spelling, Craig Zadan, Dan Frishwasser, Fakston Productions, Hilary A Williams, Hop Theatricals, Hop Theatricals, LLC / Paul Chau / Daniel Frishwasser / Michael Jackowitz, Jacki Barlia Florin, Jen Namoff, Jen Namoff / Fakston Productions, Joseph Smith, Michael Jackowitz, Michael McCabe, Michael McCabeJoseph Smith, Michael Speyer, Michael Speyer-Bernie Abrams / Jacki Barlia Florin-Adam Blanshay / Arlene Scanlan / TBS Service, Neil Meron, Paul Chau, Power Arts, TBS Services, Inc., Takonkiet Viravan, Takonkiet Viravan / Scenario Thailand, Two Left Feet Productions, Two Left Feet Productions / Power Arts |
 | associate producer | Stageventures 2010 Limited Partnership |
 | producer | Craig Zadan |
 
@@ -2205,7 +2224,9 @@ No guest appearances recorded.
 | General Manager | Alan Wasser, Allan Williams, Mark D Shacket, Mark Shacket |
 | General Press Representative | The Hartman Group |
 | Marketing | Anne Rippey, Type A Marketing |
-| Music Preparation | Anixter Rice Music Services |
+| Moving Light Programmer | Eric Norris |
+| Music Preparation | Anixter Rice Music Services, Anixter+Rice+Music+Service |
+| Musical Coordinator | Howard Joines |
 | Press Representative | Matt Ross, Michael Hartman, Nicole Capatasto, Wayne Wolfe |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | Kristen Harris, Michael J Passaro |

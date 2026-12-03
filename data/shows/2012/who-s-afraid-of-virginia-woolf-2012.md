@@ -191,15 +191,15 @@ people:
       name: "Michael Bodeen"
       person_id: "pbp-michaelbodeen"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Angela R. Harner"
       person_id: "ibdbp-angelarharner"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Joshua Benghiat"
       person_id: "pbp-joshuabenghiat"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Chris Cronin"
       person_id: "17689"
   producers:
@@ -275,21 +275,6 @@ people:
     - role: "Assistant Producer"
       name: "PJ Miller"
       person_id: "86525"
-    - role: "Producer"
-      name: "Amy Danis & Mark Johannes"
-      person_id: "ibdbp-amydanismarkjohannes"
-    - role: "Producer"
-      name: "Mark S. Golub & David S. Golub"
-      person_id: "ibdbp-marksgolubdavidsgolub"
-    - role: "Producer"
-      name: "Dramatic Forces/Angelina Fiordellisi"
-      person_id: "ibdbp-dramaticforcesangelinafiordellisi"
-    - role: "Producer"
-      name: "Luigi & Rose Caiola"
-      person_id: "ibdbp-luigirosecaiola"
-    - role: "Producer"
-      name: "Kirmser Ponturo Fund"
-      person_id: "ibdbp-kirmserponturofund"
   crew:
     - role: "general manager richards / climan, inc."
       name: "Tamar Climan"
@@ -339,6 +324,9 @@ people:
     - role: "General Manager"
       name: "RichardsCliman Inc"
       person_id: "93289"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
     - role: "Casting"
       name: "Erica Daniels, C.S.A."
       person_id: "ibdbp-ericadanielscsa"
@@ -823,11 +811,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Angela R. Harner |
+| Assistant Costume Design by | Angela R. Harner |
 | Assistant Costume Designer | Angela Harner |
-| Associate Lighting Design | Joshua Benghiat |
+| Associate Lighting Design by | Joshua Benghiat |
 | Associate Lighting Designer | Joshua Benghiat |
-| Associate Sound Design | Chris Cronin |
+| Associate Sound Design by | Chris Cronin |
 | Associate Sound Designer | Christopher Cronin |
 | Costume Design | Nan Cibula Jenkins |
 | Costume Designer | Nan Cibula |
@@ -848,7 +836,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Producer | Michael Crea, PJ Miller |
-| Producer | Amy Danis, Amy Danis & Mark Johannes, Angelina Fiordellisi, Caiola Productions, Cheryl Lachowicz, Dramatic Forces, Dramatic Forces/Angelina Fiordellisi, GFOUR Productions, JAM Theatricals, Jeffrey Richards, Jerry Frankel, Kathleen K Johnson, Ken Greiner, Kirmser Ponturo Fund, Kirmser Ponturo Group, Kit Seidel, Luigi & Rose Caiola, Mark Johannes, Mark S. Golub & David S. Golub, Mark S. Golub &amp; David S. Golub, Mary Lu Roffe, Michael Palitz, Patty Baker, Richard Gross, Susan Quint Gallin, Will Trice |
+| Producer | Amy Danis, Angelina Fiordellisi, Caiola Productions, Cheryl Lachowicz, Dramatic Forces, GFOUR Productions, JAM Theatricals, Jeffrey Richards, Jerry Frankel, Kathleen K Johnson, Ken Greiner, Kirmser Ponturo Group, Kit Seidel, Mark Johannes, Mark S. Golub &amp; David S. Golub, Mary Lu Roffe, Michael Palitz, Patty Baker, Richard Gross, Susan Quint Gallin, Will Trice |
 | producer | Will Trice |
 
 ## Stage Crew
@@ -867,6 +855,7 @@ No music credits recorded.
 | Production Photographer | Michael Brosilow |
 | Production Stage Manager | Malcolm Ewen |
 | Stage Manager | James Latus |
+| Technical Supervisor | Hudson Theatrical Associates |
 | general manager richards / climan, inc. | Tamar Climan |
 
 ## Orchestra

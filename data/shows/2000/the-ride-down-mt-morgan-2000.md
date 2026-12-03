@@ -274,27 +274,27 @@ people:
       name: "Paul Huntley"
       person_id: "87708"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Jesse Poleshuck"
       person_id: "55127"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "David Kutos"
       person_id: "21941"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Michael McDonald"
       person_id: "78961"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Jane Cox"
       person_id: "52524"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Jeff Carlson"
       person_id: "pbp-jeffcarlson"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Catherine D Mardis"
       person_id: "15353"
   producers:
@@ -425,6 +425,9 @@ people:
     - role: "General Manager"
       name: "Marvin A. Krauss Associates, Inc."
       person_id: "ibdbp-marvinakraussassociatesinc"
+    - role: "Assistant Technical Supervisor"
+      name: "Lori Byars"
+      person_id: "ibdbp-loribyars"
     - role: "NYSF Casting"
       name: "Jordan Thaler"
       person_id: "59268"
@@ -434,12 +437,12 @@ people:
     - role: "Press Representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
-    - role: "Mr. Stewart's wardrobe by"
-      name: "Brioni"
-      person_id: "pbp-brioni"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
+    - role: "Mr. Stewart's wardrobe by"
+      name: "Brioni"
+      person_id: "pbp-brioni"
   orchestra:
     - instrument: "Chariman, The Shubert Organization"
       performer: "Gerald Schoenfeld"
@@ -733,15 +736,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Michael McDonald |
+| Assistant Costume Design by | Michael McDonald |
 | Assistant Costume Designer | Michael McDonald |
-| Assistant Lighting Design | Jane Cox |
+| Assistant Lighting Design by | Jane Cox |
 | Assistant Lighting Designer | Jane Cox, Jean Paul Szczepanski |
-| Assistant Scenic Design | David Kutos |
+| Assistant Scenic Design by | David Kutos |
 | Assistant Set Designer | David Kutos |
-| Assistant Sound Design | Catherine D Mardis, Jeff Carlson |
+| Assistant Sound Design by | Catherine D Mardis, Jeff Carlson |
 | Assistant Sound Designer | Catherine D Mardis, Jeff Carlson |
-| Associate Scenic Design | Jesse Poleshuck |
+| Associate Scenic Design by | Jesse Poleshuck |
 | Associate Set Designer | Jesse Poleshuck |
 | Costume Design | Elizabeth Hope Clancy |
 | Costume Designer | Elizabeth Hope Clancy |
@@ -780,6 +783,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Amy Ehrenberg |
+| Assistant Technical Supervisor | Lori Byars |
 | Casting | Heidi Griffiths, Jordan Thaler, Pat McCorkle |
 | Company Manager | Erich Hamner |
 | Dialect Coach | Deborah Hecht |

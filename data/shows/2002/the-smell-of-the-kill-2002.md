@@ -155,6 +155,14 @@ people:
       role: "Cleveland Play House Managing Director"
       name: "Dean R. Gladden"
       person_id: "pbp-deanrgladden"
+    - department: "direction"
+      role: "Associate Casting Director"
+      name: "Andrew M. Zerman"
+      person_id: "pbp-andrewmzerman"
+    - department: "direction"
+      role: "Assistant Casting Director"
+      name: "Lara Tal"
+      person_id: "ibdbp-laratal"
     - department: "design"
       role: "assistant lighting designer"
       name: "Ben Stanton"
@@ -244,25 +252,21 @@ people:
       name: "Dan Moses Schreier"
       person_id: "20711"
     - department: "design"
-      role: "Hair Designer"
+      role: "Makeup"
       name: "Mitch Ely"
       person_id: "81164"
     - department: "design"
-      role: "Make-up Designer"
-      name: "Mitch Ely"
-      person_id: "81164"
+      role: "Assistant Scenic Design by"
+      name: "Toni Barton"
+      person_id: "105784"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Ben Stanton"
       person_id: "9304"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Tony Smolenski IV"
       person_id: "105969"
-    - department: "design"
-      role: "Assistant Scenic Design"
-      name: "Toni Barton"
-      person_id: "105784"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -358,7 +362,10 @@ people:
     - role: "General Manager"
       name: "Roy Gabay+Theatrical Management"
       person_id: "96535"
-    - role: "General Press Representative"
+    - role: "Technical Supervisor"
+      name: "Larry Morley"
+      person_id: "64758"
+    - role: "Press Agent"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
     - role: "Advertising"
@@ -534,7 +541,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Casting Director | Lara Tal |
 | Assistant Director | Carolyn Cantor |
+| Associate Casting Director | Andrew M. Zerman |
 | Cleveland Play House Artistic Director | Peter Hackett |
 | Cleveland Play House Managing Director | Dean R. Gladden |
 | Director | Christopher Ashley |
@@ -547,21 +556,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Ben Stanton |
+| Assistant Lighting Design by | Ben Stanton |
 | Assistant Lighting Designer | Ben Stanton |
-| Assistant Scenic Design | Toni Barton |
+| Assistant Scenic Design by | Toni Barton |
 | Assistant Scenic Designer | Toni Barton |
-| Assistant Sound Design | Tony Smolenski IV |
+| Assistant Sound Design by | Tony Smolenski IV |
 | Assistant Sound Designer | Tony Smolenski IV |
 | Assistant Wardrobe Designer | Amanda Whidden |
 | Costume Design | David C Woolard |
 | Costume Designer | David C Woolard |
 | Hair Design | Mitch Ely |
-| Hair Designer | Mitch Ely |
 | Lighting Design | Kenneth Posner |
 | Lighting Designer | Kenneth Posner |
 | Make-Up Design | Mitch Ely |
-| Make-up Designer | Mitch Ely |
+| Makeup | Mitch Ely |
 | Scenic Design | David Gallo |
 | Scenic Designer | David Gallo |
 | Sound Design | Dan Moses Schreier |
@@ -594,11 +602,13 @@ No music credits recorded.
 | Company Manager | William Cannon |
 | Dialect Coach | Stephen Gabis |
 | General Manager | Roy Gabay, Roy Gabay+Theatrical Management |
-| General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
+| General Press Representative | Aperture Public Relations |
+| Press Agent | Boneau  Bryan Brown |
 | Press Associate | Martine Sainvil |
 | Press Representative | Adrian Bryan Brown, Jackie Green, Martine Sainvil |
 | Production Manager | Larry Morley |
 | Production Stage Manager | David Hyslop |
+| Technical Supervisor | Larry Morley |
 | advertising | Inc. Spotco |
 | assistant stage manager | James Mountcastle |
 | casting | Johnson Liff Associates |

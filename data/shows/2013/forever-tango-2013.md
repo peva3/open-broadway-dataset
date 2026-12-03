@@ -267,7 +267,7 @@ people:
       name: "Lisandro Adrover"
       person_id: "68071"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Lisandro Adrover"
       person_id: "68071"
     - department: "writing"
@@ -350,6 +350,54 @@ people:
       role: "Choreographer"
       name: "Gaspar Godoy"
       person_id: "37792"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Zumo Leguizamón"
+      person_id: "ibdbp-zumoleguizamon"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Belen Bartolome"
+      person_id: "9022"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Florencia Blanco"
+      person_id: "34326"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Hernan Lazart"
+      person_id: "46883"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Natalia Turelli"
+      person_id: "83779"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Ariel Manzanares"
+      person_id: "6538"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Diego Ortega"
+      person_id: "23566"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Aldana Silveyra"
+      person_id: "2351"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Sebastian Ripoll"
+      person_id: "99194"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Mariana Bojanich"
+      person_id: "73257"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Soledad Buss"
+      person_id: "100487"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Cesar Peral"
+      person_id: "15750"
     - department: "design"
       role: "Lighting Design"
       name: "Luis Bravo"
@@ -370,6 +418,10 @@ people:
       role: "Costume Designer"
       name: "Argemira Affonso"
       person_id: "6507"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Rolando Obregón"
+      person_id: "pbp-rolandoobregon"
     - department: "design"
       role: "Make-up Designer"
       name: "Jean Luc Don Vito"
@@ -408,9 +460,6 @@ people:
     - role: "Producer"
       name: "Luis Bravo Productions"
       person_id: "70122"
-    - role: "Associate Producer"
-      name: "Christine L. Barkley/CBA"
-      person_id: "ibdbp-christinelbarkleycba"
   crew:
     - role: "press agent"
       name: "O+M Co"
@@ -457,15 +506,15 @@ people:
     - role: "General Manager"
       name: "Joe Watson"
       person_id: "56537"
-    - role: "Press Representative"
-      name: "O+M Co"
-      person_id: "85596"
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
     - role: "Marketing"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Press Consultant"
+      name: "Publi-City"
+      person_id: "pbp-publicity"
   orchestra:
     - instrument: "Bass"
       performer: "Hector Pineda"
@@ -678,15 +727,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Arrangements & Orchestrations | Lisandro Adrover |
-| Music orchestrated by | Lisandro Adrover |
 | Orchestra Conductor | Victor Lavallén |
+| Orchestrator | Lisandro Adrover |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
 | Assistant Director | Marcela Durán |
-| Choreographer | Gaspar Godoy, Juan Paulo Horvath, Marcela Durán, Victoria Galoto |
+| Choreographer | Aldana Silveyra, Ariel Manzanares, Belen Bartolome, Cesar Peral, Diego Ortega, Florencia Blanco, Gaspar Godoy, Hernan Lazart, Juan Paulo Horvath, Marcela Durán, Mariana Bojanich, Natalia Turelli, Sebastian Ripoll, Soledad Buss, Victoria Galoto, Zumo Leguizamón |
 | Choreography | Ariel Manzanares &amp; Natalia Turelli, Diego Ortega &amp; Aldana Silveyra, Florencia Blanco, Gaspar Godoy, Hernan Lazart, Juan Paulo Horvath, Marcela Durán, Sebastián Ripoll &amp; Mariana Bojanich, Soledad Buss &amp; César Peral, Victoria Galoto, “Zumo Leguizamón &amp; Belén Bartolomé |
 | Director | Luis Bravo |
 | Orchestra Director | Victor Lavallén |
@@ -702,12 +751,13 @@ No guest appearances recorded.
 | Make-up Designer | Jean Luc Don Vito |
 | Make-up and Hair Design | Jean Luc Don Vito |
 | Sound Design | Rolando Obregón |
+| Sound Designer | Rolando Obregón |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Christine L Barkley, Christine L. Barkley/CBA |
+| Associate Producer | Christine L Barkley |
 | Executive Producer | Red Awning |
 | Producer | Jujamcyn Theaters, Luis Bravo, Luis Bravo Productions |
 | associate producer | Christine L Barkley |
@@ -730,7 +780,8 @@ No guest appearances recorded.
 | Hispanic Marketing & Press Consultant | Publi-City |
 | Marketing | Serino Coyne |
 | New York Company Manager | Sammy Ledbetter |
-| Press Representative | Michael Jorgensen, O+M Co, Rick Miramontez, Ryan Ratelle |
+| Press Consultant | Publi-City |
+| Press Representative | Michael Jorgensen, Rick Miramontez, Ryan Ratelle |
 | Production Manager | Carlos Diaz |
 | Technical Supervisor | Hudson Theatrical Associates, Neil A Mazzella |
 | press agent | O+M Co |

@@ -150,10 +150,6 @@ people:
       name: "Casey Reitz"
       person_id: "15245"
     - department: "direction"
-      role: "2ST Director of Marketing & Communications"
-      name: "Laura DiLorenzo"
-      person_id: "pbp-lauradilorenzo"
-    - department: "direction"
       role: "2ST Director of Finance"
       name: "Samuel J. Bellinger"
       person_id: "pbp-samueljbellinger"
@@ -230,23 +226,23 @@ people:
       name: "Darron L West"
       person_id: "21339"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "TJ Greenway"
       person_id: "pbp-tjgreenway"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Dick Jaris"
       person_id: "23481"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Tina McCartney"
       person_id: "pbp-tinamccartney"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Justin A. Partier"
       person_id: "ibdbp-justinapartier"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Charles Coes"
       person_id: "16096"
   producers:
@@ -326,6 +322,9 @@ people:
     - role: "2ST Production Manager"
       name: "Bethany Weinstein Stewert"
       person_id: "pbp-bethanyweinsteinstewert"
+    - role: "Assistant Production Manager"
+      name: "Justin Bell"
+      person_id: "ibdbp-justinbell"
     - role: "Casting"
       name: "Adam Caldwell, CSA"
       person_id: "ibdbp-adamcaldwellcsa"
@@ -335,9 +334,6 @@ people:
     - role: "Casting"
       name: "Karyn Casl, CSA"
       person_id: "ibdbp-karyncaslcsa"
-    - role: "Press Representative"
-      name: "Polk  Co"
-      person_id: "90270"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -658,7 +654,6 @@ No music credits recorded.
 | --- | --- |
 | 2ST Director of Development | Rob Mooney |
 | 2ST Director of Finance | Samuel J. Bellinger |
-| 2ST Director of Marketing & Communications | Laura DiLorenzo |
 | Associate Director | Susanna Wolk |
 | Director | Trip Cullman |
 | Director of Development, Second Stage Theatre | Rob Mooney |
@@ -674,13 +669,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Costume Design | Tina McCartney |
+| Associate Costume Design by | Tina McCartney |
 | Associate Costume Designer | Tina McCartney |
-| Associate Lighting Design | Justin A. Partier |
+| Associate Lighting Design by | Justin A. Partier |
 | Associate Lighting Designer | Justin Partier |
-| Associate Scenic Design | Dick Jaris, TJ Greenway |
+| Associate Scenic Design by | Dick Jaris, TJ Greenway |
 | Associate Scenic Designer | Richard Jaris, TJ Greenway |
-| Associate Sound Design | Charles Coes |
+| Associate Sound Design by | Charles Coes |
 | Associate Sound Designer | Charles Coes |
 | Costume Design | Paloma Young |
 | Costume Designer | Paloma Young |
@@ -711,12 +706,13 @@ No music credits recorded.
 | 2ST General Manager | Seth Shepsle |
 | 2ST Production Manager | Bethany Weinstein Stewert |
 | Advertising | RPM |
+| Assistant Production Manager | Justin Bell |
 | Casting | Adam Caldwell, Adam Caldwell, CSA, Karyn Casl, Karyn Casl, CSA, Telsey + Company, William Cantler, William Cantler CSA |
 | Company Manager | Jonathan Whitton |
 | Dialect Coach | Kate Wilson |
 | General Manager | Seth Shepsle |
 | General Press Representative | Polk &amp; Co. |
-| Press Representative | Kelly Stotmeister, Lauren Murphy, Matt Polk, Polk  Co, Tom D'Ambrosio |
+| Press Representative | Kelly Stotmeister, Lauren Murphy, Matt Polk, Tom D'Ambrosio |
 | Production Manager | Bethany Weinstein Stewert |
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | Barclay Stiff |

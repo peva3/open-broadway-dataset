@@ -446,9 +446,13 @@ people:
       name: "Scott Lehrer"
       person_id: "99012"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "David Brian Brown"
       person_id: "21564"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Ted LeFevre"
+      person_id: "pbp-tedlefevre"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -529,6 +533,9 @@ people:
     - role: "LCT Casting"
       name: "Daniel Swee"
       person_id: "21074"
+    - role: "Dialect Coach"
+      name: "Elizabeth A Smith"
+      person_id: "29475"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1072,11 +1079,12 @@ No guest appearances recorded.
 | Associate Hair Design | Leslie Evers |
 | Associate Lighting Design | Shelly Sabel |
 | Associate Scenic Design | Ted LeFevre |
+| Associate Scenic Design by | Ted LeFevre |
 | Associate Sound Design | Marc Salzberg |
 | Costume Design | Bob Crowley |
 | Costume Designer | Bob Crowley |
 | Hair Design | David Brian Brown |
-| Hair and Wig Design by | David Brian Brown |
+| Hair and Wig Designer | David Brian Brown |
 | Lighting Design | Brian MacDevitt |
 | Lighting Designer | Brian MacDevitt |
 | Scenic Designer | Bob Crowley |
@@ -1105,7 +1113,7 @@ No guest appearances recorded.
 | Assistant Company Manager | Anthony LaTorella |
 | Assistant Stage Manager | Jennifer N Rogers, John J Harmon |
 | Company Manager | Gillian Roth |
-| Dialect Coach | Elizabeth Smith |
+| Dialect Coach | Elizabeth A Smith, Elizabeth Smith |
 | LCT Assistant Production Manager | Paul Smithyman |
 | LCT Associate General Manager | Mala Yee Mosher |
 | LCT Casting | Daniel Swee |

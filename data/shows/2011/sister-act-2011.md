@@ -573,6 +573,12 @@ people:
       start: null
       end: null
     - character: "Understudy/Swing"
+      performer: "Jacqui Graziano"
+      person_id: "pbp-jacquigraziano"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
       performer: "T+Oliver Reid"
       person_id: "102823"
       covers: null
@@ -581,6 +587,12 @@ people:
     - character: "Curtis Jackson"
       performer: "Melvin Abston"
       person_id: "pbp-melvinabston"
+      covers: null
+      start: null
+      end: null
+    - character: "Joey, Monsignor O' Hara"
+      performer: "Chris Bohannon"
+      person_id: "17678"
       covers: null
       start: null
       end: null
@@ -602,9 +614,39 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Deloris Van Cartier , Tina, Michelle"
+      performer: "Kimberly Marable"
+      person_id: "63858"
+      covers: null
+      start: null
+      end: null
+    - character: "Mother Superior"
+      performer: "Trisha Rapier"
+      person_id: "106194"
+      covers: null
+      start: null
+      end: null
     - character: "Mary Theresa"
       performer: "Jessica Sheridan"
       person_id: "55204"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Martin-of-tours, Mary Theresa"
+      performer: "Jennifer Simard"
+      person_id: "54604"
+      covers: null
+      start: null
+      end: null
+    - character: "Joey, Monsignor O' Hara"
+      performer: "Danny Stiles"
+      person_id: "21209"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Robert"
+      performer: "Chelsea Morgan Stock"
+      person_id: "17461"
       covers: null
       start: null
       end: null
@@ -684,7 +726,7 @@ people:
       name: "Brent-Alan Huffman"
       person_id: "pbp-brentalanhuffman"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Doug Besterman"
       person_id: "25574"
     - department: "music"
@@ -747,10 +789,6 @@ people:
       role: "Board of Directors"
       name: "Stage Entertainment"
       person_id: "pbp-stageentertainment"
-    - department: "direction"
-      role: "Associate Director"
-      name: "Steven Bebout"
-      person_id: "ibdbp-stevenbebout"
     - department: "direction"
       role: "Director of Creative Development"
       name: "Ulrike Burger-Brujis"
@@ -832,11 +870,11 @@ people:
       name: "John Shivers"
       person_id: "58553"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "David Brian Brown"
       person_id: "21564"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Andrew D Edwards"
       person_id: "4682"
     - department: "design"
@@ -844,19 +882,19 @@ people:
       name: "Amy Clark"
       person_id: "4349"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Yael Lubetzky"
       person_id: "112207"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "David Patridge"
       person_id: "22123"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Marina Reti"
       person_id: "pbp-marinareti"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Jonathan Spencer"
       person_id: "59203"
   producers:
@@ -887,9 +925,6 @@ people:
     - role: "Executive Producer"
       name: "Beverley D. Mac Keen"
       person_id: "pbp-beverleydmackeen"
-    - role: "Producer"
-      name: "Bill Taylor & Rebecca Quigley"
-      person_id: "ibdbp-billtaylorrebeccaquigley"
   crew:
     - role: "general manager"
       name: "321 Theatrical Management"
@@ -981,9 +1016,21 @@ people:
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
+    - role: "Production Supervisor"
+      name: "Steve Beckler"
+      person_id: "101480"
     - role: "Production Stage Manager"
       name: "Steve Beckler"
       person_id: "101480"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Music Preparation"
+      name: "Russell Anixter"
+      person_id: "ibdbp-russellanixter"
+    - role: "Music Preparation"
+      name: "Donald Rice"
+      person_id: "ibdbp-donaldrice"
     - role: "Press Representative"
       name: "The Hartman Group"
       person_id: "103794"
@@ -2071,8 +2118,11 @@ Roles are alphabetical; the source does not preserve billing order.
 | Curtis Jackson | Melvin Abston | Understudy/Swing |
 | Deloris Van Cartier | Rashidra Scott | Understudy/Swing |
 | Deloris Van Cartier , Tina, Michelle | Alysha Deslorieux | Understudy/Swing |
+| Deloris Van Cartier , Tina, Michelle | Kimberly Marable | Understudy/Swing |
 | Deloris Van Cartier; Michelle; Tina | Corbin Reid | Understudy/Swing |
 | Eddie; Pablo; TJ | Charl Brown | Understudy/Swing |
+| Joey, Monsignor O' Hara | Chris Bohannon | Understudy/Swing |
+| Joey, Monsignor O' Hara | Danny Stiles | Understudy/Swing |
 | Joey, Monsignor O' Hara | Aaron Kaburick | Understudy/Swing |
 | Joey; Monsignor O'Hara | Blake Hammond | Understudy/Swing |
 | Joey; Monsignor O'Hara | Kevin Ligon | Understudy/Swing |
@@ -2080,11 +2130,14 @@ Roles are alphabetical; the source does not preserve billing order.
 | Mary Lazarus | Roberta Wall | Understudy/Swing |
 | Mary Lazarus | Roberta B. Wall | Understudy/Swing |
 | Mary Lazarus; Mother Superior | Jennifer Allen | Understudy/Swing |
+| Mary Martin-of-tours, Mary Theresa | Jennifer Simard | Understudy/Swing |
 | Mary Patrick | Holly Davis | Understudy/Swing |
 | Mary Patrick | Marissa Perry | Understudy/Swing |
+| Mary Robert | Chelsea Morgan Stock | Understudy/Swing |
 | Mary Robert | Christina DeCicco | Understudy/Swing |
 | Mary Robert; Michelle; Tina | Lael Van+Keuren | Understudy/Swing |
 | Mary Theresa | Jessica Sheridan | Understudy/Swing |
+| Mother Superior | Trisha Rapier | Understudy/Swing |
 | Mother Superior | Wendy James | Understudy/Swing |
 | Swing | Louise Madison | Understudy/Swing |
 | Swing | Natalie Bradshaw | Understudy/Swing |
@@ -2092,6 +2145,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Curtis Jackson | Lance Roberts | Understudy/Swing |
 | Swing; Eddie; Pablo; TJ | Ernie Pruneda | Understudy/Swing |
 | Understudy/Swing | T+Oliver Reid | Understudy/Swing |
+| Understudy/Swing | Jacqui Graziano | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -2134,9 +2188,9 @@ No guest appearances recorded.
 | Lyricist | Glenn Slater |
 | Music Director | Brent-Alan Huffman |
 | Music Supervisor | Michael Kosarin |
-| Music orchestrated by | Doug Besterman |
 | Musical Director | Brent-Alan Huffman |
 | Orchestrations | Doug Besterman |
+| Orchestrator | Doug Besterman |
 | Vocal and Incidental Music Arrangements | Michael Kosarin |
 | Vocal arrangements by | Michael Kosarin |
 | assistant conductor | Aron Accurso |
@@ -2152,7 +2206,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Director | Stephen Edlund |
 | Associate Choreographer | Ben Clare |
-| Associate Director | Steve Bebout, Steven Bebout |
+| Associate Director | Steve Bebout |
 | Board of Directors | Stage Entertainment |
 | Choreographer | Anthony Van+Laast |
 | Director | Jerry Zaks |
@@ -2165,20 +2219,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Marina Reti |
+| Assistant Costume Design by | Marina Reti |
 | Assistant Costume Designer | Marina Reti |
-| Assistant Lighting Design | Jonathan Spencer |
+| Assistant Lighting Design by | Jonathan Spencer |
 | Assistant Lighting Designer | Jonathan Spencer |
 | Associate Costume Designer | Diane Williams |
-| Associate Lighting Design | Yael Lubetzky |
+| Associate Lighting Design by | Yael Lubetzky |
 | Associate Lighting Designer | Yael Lubetzky |
-| Associate Scenic Design | Andrew D Edwards |
+| Associate Scenic Design by | Andrew D Edwards |
 | Associate Scenic Designer | Andrew D Edwards |
-| Associate Sound Design | David Patridge |
+| Associate Sound Design by | David Patridge |
 | Associate Sound Designer | David Patridge |
 | Costume Design | Lez Brotherston |
 | Costume Designer | Lez Brotherston |
-| Hair and Wig Design by | David Brian Brown |
+| Hair and Wig Designer | David Brian Brown |
 | Lighting Design | Natasha Katz |
 | Lighting Designer | Natasha Katz |
 | Scenic Designer | Klara Zieglerova |
@@ -2198,7 +2252,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Tom Leonardis |
 | Executive Producer | Beverley D. Mac Keen |
-| Producer | Bill Taylor, Bill Taylor & Rebecca Quigley, Joop Van+Den+Ende, Rebecca Quigley, Stage Entertainment, Whoopi Goldberg |
+| Producer | Bill Taylor, Joop Van+Den+Ende, Rebecca Quigley, Stage Entertainment, Whoopi Goldberg |
 | associate producer | Tom Leonardis |
 | producer | Joop Van+Den+Ende |
 
@@ -2217,11 +2271,12 @@ No guest appearances recorded.
 | General Press Representative | The Hartman Group |
 | Interactive Marketing | SPOTCo, Inc. |
 | Marketing | AKA, SpotCo |
-| Music Preparation | Anixter Rice Music Services |
+| Music Preparation | Anixter Rice Music Services, Donald Rice, Russell Anixter |
+| Musical Coordinator | John Miller |
 | Press Representative | Frances White, Michael Hartman, Michelle Bergmann, The Hartman Group, Tom D'Ambrosio |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Jason Trubitt, Steve Beckler, Steven Beckler |
-| Production Supervisor | Steven Beckler |
+| Production Supervisor | Steve Beckler, Steven Beckler |
 | Stage Manager | J Philip Bassett, Jason Trubitt, Mary Macleod |
 | company manager | Roeya Banuazizi |
 | general manager | 321 Theatrical Management |

@@ -102,11 +102,7 @@ people:
     - role: "Advertising"
       name: "Grey Entertainment, Inc."
       person_id: "pbp-greyentertainmentinc"
-  orchestra:
-    - instrument: "Piano supplied by"
-      performer: "Steinway & Sons"
-      person_id: "ibdbp-steinwaysons"
-      chair: null
+  orchestra: []
   replacements: []
   guest_appearances: []
 box_office:
@@ -166,6 +162,7 @@ flags:
   - "no-wikipedia-match"
 gaps:
   - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -265,9 +262,7 @@ No design credits recorded.
 
 ## Orchestra
 
-| Role | Person |
-| --- | --- |
-| Piano supplied by | Steinway & Sons |
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -310,6 +305,7 @@ No plot summary recorded.
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
+- No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

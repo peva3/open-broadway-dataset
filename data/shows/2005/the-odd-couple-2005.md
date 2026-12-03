@@ -281,23 +281,23 @@ people:
       name: "David Brian Brown"
       person_id: "21564"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Eric Renschler"
       person_id: "31232"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Yoshi Tanokura"
       person_id: "ibdbp-yoshitanokura"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "John Glaser"
       person_id: "57560"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Philip Rosenberg"
       person_id: "89833"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Jill Bc Du Boff"
       person_id: "55367"
   producers:
@@ -389,12 +389,15 @@ people:
     - role: "Assistant Company Manager"
       name: "Jason Ferguson"
       person_id: "pbp-jasonferguson"
+    - role: "Technical Supervisor"
+      name: "Brian Lynch"
+      person_id: "12898"
+    - role: "Technical Supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
     - role: "Casting"
       name: "Bernard Telsey Casting, Inc."
       person_id: "ibdbp-bernardtelseycastinginc"
-    - role: "Press Representative"
-      name: "Bill Evans +Associates"
-      person_id: "11121"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
@@ -715,15 +718,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | John Glaser |
+| Assistant Costume Design by | John Glaser |
 | Assistant Costume Designer | John Glaser |
-| Assistant Scenic Design | Yoshi Tanokura |
+| Assistant Scenic Design by | Yoshi Tanokura |
 | Assistant Scenic Designer | Yoshinori Tanokura |
-| Associate Lighting Design | Philip Rosenberg |
+| Associate Lighting Design by | Philip Rosenberg |
 | Associate Lighting Designer | Philip S Rosenberg |
-| Associate Scenic Design | Eric Renschler |
+| Associate Scenic Design by | Eric Renschler |
 | Associate Scenic Designer | Eric Renschler |
-| Associate Sound Design | Jill Bc Du Boff |
+| Associate Sound Design by | Jill Bc Du Boff |
 | Associate Sound Designer | Jill Bc Du Boff |
 | Costume Design | Ann Roth |
 | Costume Designer | Ann Roth |
@@ -763,9 +766,10 @@ No guest appearances recorded.
 | Company Manager | John E Gendron |
 | General Manager | Abbie M Strassler |
 | General Press Representative | Bill Evans &amp; Associates |
-| Press Representative | Bill Evans +Associates, Jim Randolph |
+| Press Representative | Jim Randolph |
 | Production Stage Manager | Jill Cordle, William Joseph Barnes |
 | Stage Manager | Jill Cordle, Richard Costabile |
+| Technical Supervisor | Brian Lynch, Neil A Mazzella |
 | advertising | Inc. Serino Coyne |
 | casting | Inc. Bernard Telsey Casting |
 | company manager | John E Gendron |

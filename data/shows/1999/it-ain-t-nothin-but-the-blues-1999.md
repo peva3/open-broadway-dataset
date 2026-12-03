@@ -107,6 +107,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Performer"
+      performer: "Robin Lyon"
+      person_id: "pbp-robinlyon"
+      covers: null
+      start: null
+      end: null
+    - character: "Performer"
+      performer: "CE Smith"
+      person_id: "13900"
+      covers: null
+      start: null
+      end: null
+    - character: "Performer"
+      performer: "Scott Wakefield"
+      person_id: "99077"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -122,10 +140,6 @@ people:
       role: "Musical Director"
       name: "Dan Wheetman"
       person_id: "20768"
-    - department: "music"
-      role: "Musical Director"
-      name: "Jim Ehinger"
-      person_id: "55474"
     - department: "writing"
       role: "bookwriter"
       name: "Dan Wheetman"
@@ -139,23 +153,23 @@ people:
       name: "Lenora Inez Brown"
       person_id: "65991"
     - department: "writing"
-      role: "Book Writer"
+      role: "Writer"
       name: "Charles Bevel"
       person_id: "pbp-charlesbevel"
     - department: "writing"
-      role: "Book Writer"
+      role: "Writer"
       name: "Lita Gaithers"
       person_id: "pbp-litagaithers"
     - department: "writing"
-      role: "Book Writer"
+      role: "Writer"
       name: "Randal   Myler"
       person_id: "91280"
     - department: "writing"
-      role: "Book Writer"
+      role: "Writer"
       name: "Ron Taylor"
       person_id: "95698"
     - department: "writing"
-      role: "Book Writer"
+      role: "Writer"
       name: "Dan Wheetman"
       person_id: "20768"
     - department: "direction"
@@ -226,6 +240,14 @@ people:
       role: "Sound Designer"
       name: "Edward Cosla"
       person_id: "27786"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Sarah Lambert"
+      person_id: "pbp-sarahlambert"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Curtis V. Hodge"
+      person_id: "pbp-curtisvhodge"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -287,18 +309,9 @@ people:
     - role: "Producer"
       name: "CTM Productions (David Jiranek, David Weil, Cricket Hooper)"
       person_id: "ibdbp-ctmproductionsdavidjiranekdavidweilcrickethooper"
-    - role: "Associate Producer"
-      name: "Electric Factory Concerts"
-      person_id: "ibdbp-electricfactoryconcerts"
-    - role: "Associate Producer"
-      name: "Adam Friedson"
-      person_id: "ibdbp-adamfriedson"
-    - role: "Associate Producer"
-      name: "David Friedson"
-      person_id: "ibdbp-davidfriedson"
-    - role: "Associate Producer"
-      name: "Richard Martini"
-      person_id: "92962"
+    - role: "Producer"
+      name: "Anne Squadron"
+      person_id: "ibdbp-annesquadron"
   crew:
     - role: "marketing"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -366,9 +379,15 @@ people:
     - role: "Casting"
       name: "Stephanie Klapper"
       person_id: "101145"
+    - role: "General Manager"
+      name: "EKTM"
+      person_id: "ibdbp-ektm"
     - role: "Stage Manager"
       name: "Mark C Sharp"
       person_id: "74596"
+    - role: "Music Preparation"
+      name: "Emily Grishman"
+      person_id: "30708"
     - role: "Press Representative"
       name: "James LL Morrison"
       person_id: "51774"
@@ -879,6 +898,9 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Carter; Eloise; Gretha | Debra Laws | Understudy/Swing |
+| Performer | CE Smith | Understudy/Swing |
+| Performer | Scott Wakefield | Understudy/Swing |
+| Performer | Robin Lyon | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -899,7 +921,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Musical Director | Dan Wheetman, Jim Ehinger |
+| Musical Director | Dan Wheetman |
 | musical director | Dan Wheetman |
 | musical director (vocal) | Lita Gaithers+Owens |
 
@@ -917,6 +939,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Design | Curtis V. Hodge |
+| Assistant Lighting Design by | Curtis V. Hodge |
+| Assistant Scenic Design by | Sarah Lambert |
 | Costume Design | Enid Turnbull |
 | Costume Designer | Enid Turnbull |
 | Lighting Design | Don Darnutzer |
@@ -933,9 +957,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Adam Friedson, David Friedson, Electric Factory Concerts, Marcia Roberts, Murray Schwartz, Richard Martini, Ron Taylor |
+| Associate Producer | Marcia Roberts, Murray Schwartz, Ron Taylor |
 | Original Producer | Alabama Shakespeare Festival, Crossroads Theatre Company, San Diego Repertory Theatre |
-| Producer | Anita Waxman, Anne Strickland Squadron, CTM Productions, CTM Productions (David Jiranek, David Weil, Cricket Hooper), Chase Mishkin, Elizabeth Williams, Eric Krebs, Jonathan Reinis, Lawrence Horowitz, Lincoln Center Theater |
+| Producer | Anita Waxman, Anne Squadron, Anne Strickland Squadron, CTM Productions, CTM Productions (David Jiranek, David Weil, Cricket Hooper), Chase Mishkin, Elizabeth Williams, Eric Krebs, Jonathan Reinis, Lawrence Horowitz, Lincoln Center Theater |
 | associate producer | Murray Schwartz |
 | producer (in association with) | Crossroads Theater Company, Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | Alabama Shakespeare Festival |
@@ -948,9 +972,10 @@ No guest appearances recorded.
 | Assistant Stage Manager | Mark C Sharp |
 | Casting | Stephanie Klapper |
 | Company Manager | Bob Reilly |
-| General Manager | Eric Krebs, Jonathan Shulman |
+| General Manager | EKTM, Eric Krebs, Jonathan Shulman |
 | General Press Representative | James LL Morrison |
 | Marketing | Pro-Marketing |
+| Music Preparation | Emily Grishman |
 | Press Representative | James LL Morrison, Richard Kornberg &amp; Associates, Tom D'Ambrosio |
 | Production Stage Manager | Doug Hosney, Gwendolyn M Gilliam |
 | Promotions | Pro-Marketing |

@@ -605,7 +605,7 @@ people:
       name: "Joshua Rosenblum"
       person_id: "60370"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Michael Starobin"
       person_id: "79203"
     - department: "music"
@@ -688,10 +688,6 @@ people:
       role: "Original Choreography by"
       name: "John DeLuca"
       person_id: "57249"
-    - department: "direction"
-      role: "Choreographer"
-      name: "Bob Richard"
-      person_id: "12130"
     - department: "design"
       role: "sound designer"
       name: "ACME Sound Partners"
@@ -837,17 +833,21 @@ people:
       name: "ACME Sound Partners"
       person_id: "444"
     - department: "design"
-      role: "Sound Designer"
-      name: "Nevin Steinberg"
-      person_id: "84483"
-    - department: "design"
       role: "Make-up Designer"
       name: "Angelina Avallone"
       person_id: "5008"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Thomas Augustine"
       person_id: "104342"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Yoshinori Tanokura"
+      person_id: "112317"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "D M Wood"
+      person_id: "20355"
     - department: "design"
       role: "1st Assistant Lighting Designer"
       name: "Benjamin Travis"
@@ -856,6 +856,18 @@ people:
       role: "2nd Assistant Lighting Designer"
       name: "Lauren Phillips"
       person_id: "65089"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Nancy Palmatier"
+      person_id: "83559"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Sarah Smith"
+      person_id: "98801"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Jeffrey Yoshi Lee"
+      person_id: "54371"
   producers:
     - role: "executive producer"
       name: "James Sanna"
@@ -920,9 +932,6 @@ people:
     - role: "Producer"
       name: "Maximum Entertainment"
       person_id: "ibdbp-maximumentertainment"
-    - role: "Associate Producer"
-      name: "Joshua Rosenblum"
-      person_id: "60370"
   crew:
     - role: "press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -1038,15 +1047,18 @@ people:
     - role: "VP Marketing"
       name: "Tomm Miller"
       person_id: "105699"
+    - role: "Moving Light Programmer"
+      name: "David Arch"
+      person_id: "21499"
+    - role: "Assistant General Manager"
+      name: "Kathryn Schwarz"
+      person_id: "62688"
     - role: "1st Assistant Stage Manager"
       name: "James D Latus"
       person_id: "51382"
     - role: "Press Representative"
       name: "Alison Brod Public Relations"
       person_id: "pbp-alisonbrodpublicrelations"
-    - role: "Marketing & Advertising"
-      name: "Running Subway"
-      person_id: "96866"
   orchestra:
     - instrument: "trumpet"
       performer: "Christian Jaudes"
@@ -1391,8 +1403,8 @@ No guest appearances recorded.
 | Incidental music by | Joshua Rosenblum |
 | Lyricist | Timothy Mason |
 | Music Orchestrations | Michael Starobin |
-| Music orchestrated by | Michael Starobin |
 | Musical Director | Joshua Rosenblum |
+| Orchestrator | Michael Starobin |
 | Vocal Arrangements | Joshua Rosenblum |
 | Vocal arrangements by | Joshua Rosenblum |
 | associate conductor | Sue Anschutz |
@@ -1409,7 +1421,6 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Director | Caitlin Moon |
 | Associate Choreographer to Mr. Richard | Shane Rhoades |
-| Choreographer | Bob Richard |
 | Co-Choreographer | Bob Richard |
 | Director | Mathew August, Matt August |
 | Original Choreography | John DeLuca |
@@ -1433,15 +1444,20 @@ No guest appearances recorded.
 | 2nd Assistant Lighting Designer | Lauren Phillips |
 | 2nd assistant lighting designer | Lauren Phillips |
 | Assistant Costume Design | Sarah Smith |
+| Assistant Costume Design by | Sarah Smith |
 | Assistant Scenic Design | Yoshinori Tanokura |
+| Assistant Scenic Design by | Yoshinori Tanokura |
 | Assistant Sound Design | Jeffrey Yoshi Lee |
+| Assistant Sound Design by | Jeffrey Yoshi Lee |
 | Assistant Special Effects Designer | Jeremy Chernick |
 | Associate Costume Design | Nancy Palmatier |
+| Associate Costume Design by | Nancy Palmatier |
 | Associate Lighting Design | D M Wood |
+| Associate Lighting Design by | D M Wood |
 | Costume Design | Robert Morgan |
 | Costume Designer | Robert Morgan |
 | Hair Design | Thomas Augustine |
-| Hair and Wig Design by | Thomas Augustine |
+| Hair and Wig Designer | Thomas Augustine |
 | Lighting Design | Pat Collins |
 | Lighting Designer | Pat Collins |
 | Make-Up Design | Angelina Avallone |
@@ -1449,7 +1465,7 @@ No guest appearances recorded.
 | Scenic Design | John Lee Beatty |
 | Scenic Designer | John Lee Beatty |
 | Sound Design | ACME Sound Partners |
-| Sound Designer | ACME Sound Partners, Nevin Steinberg |
+| Sound Designer | ACME Sound Partners |
 | Special Effects Designer | Gregory Meeh |
 | Wig Design | Thomas Augustine |
 | assistant costume designer | Sarah Smith |
@@ -1471,7 +1487,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Audrey Geisel, Joshua Rosenblum |
+| Associate Producer | Audrey Geisel |
 | Executive Producer | James Sanna |
 | Original Producer | The Children's Theatre Company, The Old Globe Theatre |
 | Presenter | Citi |
@@ -1490,13 +1506,14 @@ No guest appearances recorded.
 | 2nd assistant stage manager | Nancy Elizabeth West |
 | Advertising | Running Subway |
 | Assistant Company Manager | Bruce Perry, Erica Ezold |
+| Assistant General Manager | Kathryn Schwarz |
 | Casting | Telsey + Company |
 | Company Manager | Heidi Neven |
 | Dance Captain | Kurt Kelly |
 | General Manager | David Waggett, Running Subway |
 | General Press Representative | Alison Brod Public Relations |
 | Marketing | Running Subway |
-| Marketing & Advertising | Running Subway |
+| Moving Light Programmer | David Arch |
 | Musical Coordinator | Seymour Red Press |
 | Press Representative | Alison Brod, Alison Brod Public Relations, Annabelle Abouab, Jen Roche, Jodi Hassan |
 | Production Stage Manager | Daniel S Rosokoff |

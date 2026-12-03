@@ -362,7 +362,7 @@ people:
       name: "Christopher Curtis"
       person_id: "18052"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Larry Hochman"
       person_id: "64720"
     - department: "music"
@@ -410,9 +410,9 @@ people:
       name: "Andy Madson"
       person_id: "4886"
     - department: "direction"
-      role: "Assistant Director"
-      name: "Andrew Madson"
-      person_id: "ibdbp-andrewmadson"
+      role: "Associate Choreographed by"
+      name: "Tanya Birl"
+      person_id: "103057"
     - department: "design"
       role: "make-up designer"
       name: "Angelina Avallone"
@@ -554,7 +554,7 @@ people:
       name: "Drew Levy"
       person_id: "25825"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
     - department: "design"
@@ -566,23 +566,23 @@ people:
       name: "Jon Driscoll"
       person_id: "59025"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Edward Pierce"
       person_id: "28208"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Nick Francone"
       person_id: "84663"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Amanda Seymour"
       person_id: "pbp-amandaseymour"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "John Demous"
       person_id: "57259"
     - department: "design"
-      role: "Associate Hair and Wig Design"
+      role: "Associate Hair and Wig Design by"
       name: "Giovanna Calabretta"
       person_id: "40659"
     - department: "design"
@@ -590,31 +590,31 @@ people:
       name: "Edward J Wilson"
       person_id: "28014"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Alex Hawthorn"
       person_id: "2495"
     - department: "design"
-      role: "Associate Projection Design"
+      role: "Associate Projection Design by"
       name: "Gemma Carrington"
       person_id: "pbp-gemmacarrington"
     - department: "design"
-      role: "Associate Projection Design"
+      role: "Associate Projection Design by"
       name: "Michael Clark"
       person_id: "78539"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Beth Goldenberg"
       person_id: "ibdbp-bethgoldenberg"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Heather Lockard"
       person_id: "pbp-heatherlockard"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "James Milkey"
       person_id: "51919"
     - department: "design"
-      role: "Assistant Projection Design"
+      role: "Assistant Projection Design by"
       name: "Chris Herman"
       person_id: "17716"
   producers:
@@ -657,18 +657,6 @@ people:
     - role: "Associate Producer"
       name: "Jon Luther"
       person_id: "pbp-jonluther"
-    - role: "Producer"
-      name: "John & Claire Caudwell"
-      person_id: "ibdbp-johnclairecaudwell"
-    - role: "Producer"
-      name: "Viertel Routh Frankel Baruch Group"
-      person_id: "ibdbp-viertelrouthfrankelbaruchgroup"
-    - role: "Producer"
-      name: "Chunsoo Shin/Waxman-Dokton"
-      person_id: "ibdbp-chunsooshinwaxmandokton"
-    - role: "Associate Producer"
-      name: "Richard & Emily Smucker"
-      person_id: "ibdbp-richardemilysmucker"
   crew:
     - role: "dialect coach"
       name: "Beth McGuire"
@@ -757,12 +745,27 @@ people:
     - role: "Marketing Consultant"
       name: "Jeffrey Solis"
       person_id: "54353"
+    - role: "Moving Light Programmer"
+      name: "Timothy F Rogers"
+      person_id: "105052"
     - role: "General Manager"
       name: "Roy Gabay Productions"
       person_id: "96534"
+    - role: "Technical Supervisor"
+      name: "Chris \"Smitty\" Smith"
+      person_id: "ibdbp-chrissmittysmith"
     - role: "Stage Manager"
       name: "Megan J. Schneid"
       person_id: "ibdbp-meganjschneid"
+    - role: "Musical Coordinator"
+      name: "Howard Joines"
+      person_id: "47447"
+    - role: "Vocal Coach"
+      name: "Beth McGuire"
+      person_id: "10317"
+    - role: "Dialect Coach"
+      name: "Beth McGuire"
+      person_id: "10317"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -1399,9 +1402,9 @@ No guest appearances recorded.
 | Composer | Christopher Curtis |
 | Lyricist | Christopher Curtis |
 | Music Director | Bryan Perri |
-| Music orchestrated by | Larry Hochman |
 | Musical Director | Bryan Perri |
 | Orchestrations | Larry Hochman |
+| Orchestrator | Larry Hochman |
 | Vocal Arrangements | Bryan Perri |
 | associate musical director | David Gardos |
 | composer | Christopher Curtis |
@@ -1411,7 +1414,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Director | Andrew Madson, Andy Madson |
+| Assistant Director | Andy Madson |
+| Associate Choreographed by | Tanya Birl |
 | Associate Choreographer | Tanya Birl |
 | Choreographer | Warren Carlyle |
 | Director | Warren Carlyle |
@@ -1423,22 +1427,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Beth Goldenberg, Heather Lockard |
+| Assistant Costume Design by | Beth Goldenberg, Heather Lockard |
 | Assistant Costume Designer | Beth Goldenburg, Heather Lockard |
-| Assistant Lighting Design | James Milkey |
+| Assistant Lighting Design by | James Milkey |
 | Assistant Lighting Designer | James Milkey |
-| Assistant Projection Design | Chris Herman |
+| Assistant Projection Design by | Chris Herman |
 | Assistant to the Costume Designer | Valerie Marcus Ramshur |
-| Associate Costume Design | Amanda Seymour |
+| Associate Costume Design by | Amanda Seymour |
 | Associate Costume Designer | Amanda Seymour |
-| Associate Hair and Wig Design | Giovanna Calabretta |
-| Associate Lighting Design | John Demous |
+| Associate Hair and Wig Design by | Giovanna Calabretta |
+| Associate Lighting Design by | John Demous |
 | Associate Lighting Designer | John Demous |
-| Associate Projection Design | Gemma Carrington, Michael Clark |
+| Associate Projection Design by | Gemma Carrington, Michael Clark |
 | Associate Projection Designer | Gemma Carrington, Michael Clark |
-| Associate Scenic Design | Edward Pierce, Nick Francone |
+| Associate Scenic Design by | Edward Pierce, Nick Francone |
 | Associate Scenic Designer | Edward Pierce, Nick Francone |
-| Associate Sound Design | Alex Hawthorn |
+| Associate Sound Design by | Alex Hawthorn |
 | Associate Sound Designer | Alex Hawthorn |
 | Associate Wig & Hair Designer | Giovanna Calabretta |
 | Associate Wig Design & Supervisor | Edward J Wilson |
@@ -1446,7 +1450,7 @@ No guest appearances recorded.
 | Costume Design | Amy Clark, Martin Pakledinaz |
 | Costume Designer | Amy Clark, Martin Pakledinaz |
 | Hair & Wig Design | Paul Huntley |
-| Hair and Wig Design by | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Ken Billington |
 | Lighting Designer | Ken Billington |
 | Make-up Design | Angelina Avallone |
@@ -1469,8 +1473,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Jon Luther, Richard & Emily Smucker, Richard &amp; Emily Smucker |
-| Producer | Broadway+Across+America, Chunsoo Shin, Chunsoo Shin/Waxman-Dokton, John & Claire Caudwell, John &amp; Claire Caudwell, Rich Entertainment Group, Roy Gabay, The RFBV Group, Viertel Routh Frankel Baruch Group, Waxman-Dokton |
+| Associate Producer | Jon Luther, Richard &amp; Emily Smucker |
+| Producer | Broadway+Across+America, Chunsoo Shin, John &amp; Claire Caudwell, Rich Entertainment Group, Roy Gabay, The RFBV Group, Waxman-Dokton |
 | associate producer | Emily Smucker |
 | producer | Tom Viertel |
 | producer (bob & mindy rich) | Rich Entertainment Group |
@@ -1486,17 +1490,21 @@ No guest appearances recorded.
 | Casting | Patrick Goodwin, Patrick Goodwin C.S.A., Telsey + Company |
 | Company Manager | Bruce Kagel |
 | Dance Captain | Sara Edwards |
+| Dialect Coach | Beth McGuire |
 | General Manager | Roy Gabay, Roy Gabay Productions |
 | General Press Representative | Aperture Public Relations |
 | Marketing | Serino Coyne |
 | Marketing Consultant | Jeffrey Solis |
+| Moving Light Programmer | Timothy F Rogers |
 | Music Copying/Music Preparation | Emily Grishman |
+| Musical Coordinator | Howard Joines |
 | Press Representative | Boneau  Bryan Brown, Chris Boneau, Michael Strassheim, Susanne Tighe |
 | Production Stage Manager | Kim Vernace |
 | Properties Coordinator | Kathy FabianPropstar |
 | Stage Manager | Megan J. Schneid, Megan Schneid |
-| Technical Supervisor | Christopher C Smith, Full Stage Productions, LLC |
+| Technical Supervisor | Chris "Smitty" Smith, Christopher C Smith, Full Stage Productions, LLC |
 | Vocal & Dialect Coach | Beth McGuire |
+| Vocal Coach | Beth McGuire |
 | assistant stage manager | Michael Cohen |
 | casting | Telsey + Company |
 | dialect coach | Beth McGuire |

@@ -493,11 +493,111 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Tom Robinson"
+      performer: "Doron JePaul Mitchell"
+      person_id: "24787"
+      covers: null
+      start: null
+      end: null
+    - character: "Scout Finch, Mayella Ewell"
+      performer: "Scout Backus"
+      person_id: "pbp-scoutbackus"
+      covers: null
+      start: null
+      end: null
+    - character: "Bailiff, Horace Gilmer, Mr. Cunningham"
+      performer: "Ian Bedford"
+      person_id: "47898"
+      covers: null
+      start: null
+      end: null
+    - character: "Calpurnia"
+      performer: "Rosalyn Coleman"
+      person_id: "95998"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Henry Dubose, Miss Stephanie, Dill's Mother"
+      performer: "Anne-Marie Cusson"
+      person_id: "pbp-annemariecusson"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Roscoe, Dr. Reynolds, Mr. Cunningham"
+      performer: "Michael Bryan French"
+      person_id: "78498"
+      covers: null
+      start: null
+      end: null
+    - character: "Bob Ewell, Horace Gilmer, Mr. Cunningham, Bailiff"
+      performer: "Gene Gillette"
+      person_id: "pbp-genegillette"
+      covers: null
+      start: null
+      end: null
+    - character: "Atticus Finch"
+      performer: "Christopher Innvar"
+      person_id: "18093"
+      covers: null
+      start: null
+      end: null
+    - character: "Dill Harris, Jem Finch, Mr. Roscoe, Bailiff, Ensemble"
+      performer: "Steven Lee Johnson"
+      person_id: "pbp-stevenleejohnson"
+      covers: null
+      start: null
+      end: null
+    - character: "Jem Finch, Dill Harris"
+      performer: "Tyler Lea"
+      person_id: "pbp-tylerlea"
+      covers: null
+      start: null
+      end: null
+    - character: "Mayella Ewell, Scout Finch, Miss Stephanie, Dill's Mother"
+      performer: "Mariah Lee"
+      person_id: "pbp-mariahlee"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Henry Dubose"
+      performer: "Amelia McClain"
+      person_id: "4268"
+      covers: null
+      start: null
+      end: null
+    - character: "Bailiff, Mr. Roscoe, Dr. Reynolds, Boo Radley, Mr. Cunningham"
+      performer: "Geoffrey Allen Murphy"
+      person_id: "pbp-geoffreyallenmurphy"
+      covers: null
+      start: null
+      end: null
+    - character: "Horace Gilmer"
+      performer: "Luke Smith"
+      person_id: "70172"
+      covers: null
+      start: null
+      end: null
+    - character: "Tom Robinson"
+      performer: "Yaegel T. Welch"
+      person_id: "pbp-yaegeltwelch"
+      covers: null
+      start: null
+      end: null
+    - character: "Sheriff Heck Tate, Link Deas"
+      performer: "William Youmans"
+      person_id: "111739"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "Music Director"
+      name: "Kimberly Grigsby"
+      person_id: "63848"
+    - department: "music"
+      role: "Musical Director"
       name: "Kimberly Grigsby"
       person_id: "63848"
     - department: "writing"
@@ -508,6 +608,10 @@ people:
       role: "Source Material"
       name: "Harper Lee"
       person_id: "pbp-harperlee"
+    - department: "writing"
+      role: "Writer"
+      name: "Aaron Sorkin"
+      person_id: "503"
     - department: "direction"
       role: "producer (managing director, lincoln center theater)"
       name: "Adam Siegel"
@@ -612,6 +716,46 @@ people:
       role: "Associate Lighting Designer"
       name: "Vivien Leone"
       person_id: "108228"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Miriam Buether"
+      person_id: "80375"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jennifer Tipton"
+      person_id: "54612"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Brian Webb"
+      person_id: "12969"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Caitlin Smith Rapoport"
+      person_id: "pbp-caitlinsmithrapoport"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Charles Coes"
+      person_id: "16096"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Rebecca Freund"
+      person_id: "pbp-rebeccafreund"
   producers:
     - role: "producer"
       name: "Jack Sennott"
@@ -715,6 +859,12 @@ people:
     - role: "Associate Producer"
       name: "Hannah Rosenthal"
       person_id: "pbp-hannahrosenthal"
+    - role: "Producer"
+      name: "The John Gore Organization"
+      person_id: "ibdbp-thejohngoreorganization"
+    - role: "Producer"
+      name: "Barbara H. Freitag"
+      person_id: "ibdbp-barbarahfreitag"
   crew:
     - role: "casting"
       name: "Daniel Swee"
@@ -809,6 +959,18 @@ people:
     - role: "Advertising"
       name: "RPM"
       person_id: "pbp-rpm"
+    - role: "Moving Light Programmer"
+      name: "Grant Wilcoxen"
+      person_id: "pbp-grantwilcoxen"
+    - role: "Casting"
+      name: "Daniel Swee, C.S.A."
+      person_id: "ibdbp-danielsweecsa"
+    - role: "Advertising"
+      name: "BLT Communications, Inc."
+      person_id: "ibdbp-bltcommunicationsinc"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "Pump Organ"
       performer: "Kimberly Grigsby"
@@ -1724,16 +1886,32 @@ Roles are alphabetical; the source does not preserve billing order.
 | Alternate Guitar | James Hershman | Alternate Guitar |
 | Alternate Pump Organ | Jane Cardona | Alternate Pump Organ |
 | Alternate Pump Organ | Jillian Zack | Alternate Pump Organ |
+| Atticus Finch | Christopher Innvar | Understudy/Swing |
 | Atticus Finch; Horace Gilmer | Thomas Michael Hammond | Understudy/Swing |
+| Bailiff, Horace Gilmer, Mr. Cunningham | Ian Bedford | Understudy/Swing |
+| Bailiff, Mr. Roscoe, Dr. Reynolds, Boo Radley, Mr. Cunningham | Geoffrey Allen Murphy | Understudy/Swing |
+| Bob Ewell, Horace Gilmer, Mr. Cunningham, Bailiff | Gene Gillette | Understudy/Swing |
 | Bob Ewell; Mr. Cunningham; Sheriff Heck Tate; Bailiff | Ted Koch | Understudy/Swing |
+| Calpurnia | Rosalyn Coleman | Understudy/Swing |
 | Calpurnia | Shona Tucker | Understudy/Swing |
+| Dill Harris, Jem Finch, Mr. Roscoe, Bailiff, Ensemble | Steven Lee Johnson | Understudy/Swing |
+| Horace Gilmer | Luke Smith | Understudy/Swing |
 | Horace Gilmer; Sheriff Heck Tate; Link Deas | Jeff Still | Understudy/Swing |
+| Jem Finch, Dill Harris | Tyler Lea | Understudy/Swing |
 | Jem Finch; Dill Harris; Mr. Roscoe; Bailiff; Boo Radley | Aubie Merrylees | Understudy/Swing |
 | Judge Taylor; Mr. Cunningham; Mr. Roscoe; Dr. Reynolds | David Manis | Understudy/Swing |
+| Mayella Ewell, Scout Finch, Miss Stephanie, Dill's Mother | Mariah Lee | Understudy/Swing |
 | Mayella Ewell; Mrs. Henry Dubose | Liv Rooth | Understudy/Swing |
+| Mr. Roscoe, Dr. Reynolds, Mr. Cunningham | Michael Bryan French | Understudy/Swing |
+| Mrs. Henry Dubose | Amelia McClain | Understudy/Swing |
+| Mrs. Henry Dubose, Miss Stephanie, Dill's Mother | Anne-Marie Cusson | Understudy/Swing |
 | Mrs. Henry Dubose; Miss Stephanie; Dill's Mother | Rebecca Watson | Understudy/Swing |
+| Scout Finch, Mayella Ewell | Scout Backus | Understudy/Swing |
 | Scout Finch; Mayella Ewell; Miss Stephanie; Dill's Mother | Baize Buzan | Understudy/Swing |
+| Sheriff Heck Tate, Link Deas | William Youmans | Understudy/Swing |
+| Tom Robinson | Doron JePaul Mitchell | Understudy/Swing |
 | Tom Robinson | Doron JéPaul | Understudy/Swing |
+| Tom Robinson | Yaegel T. Welch | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1764,6 +1942,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Music Director | Kimberly Grigsby |
+| Musical Director | Kimberly Grigsby |
 
 ## Direction and Choreography
 
@@ -1780,16 +1959,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design by | Rebecca Freund |
 | Assistant Costume Designer | Martha Bromelmeier, Rebecca Freund |
+| Associate Costume Design by | Matthew Pachtman |
 | Associate Costume Designer | Matthew Pachtman |
+| Associate Lighting Design by | Caitlin Smith Rapoport |
 | Associate Lighting Designer | Caitlin Smith Rapoport, Vivien Leone |
+| Associate Scenic Design by | Brian Webb |
 | Associate Scenic Designer | Brian Webb, Edward Pierce |
+| Associate Sound Design by | Charles Coes |
 | Associate Sound Designer | Charles Coes |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Hair and Wig Design | Campbell Young Associates, Luc Verschueren |
+| Hair and Wig Designer | Campbell Young Associates |
 | Lighting Design | Jennifer Tipton |
+| Lighting Designer | Jennifer Tipton |
 | Scenic Design | Miriam Buether |
+| Scenic Designer | Miriam Buether |
 | Sound Design | Scott Lehrer |
+| Sound Designer | Scott Lehrer |
 | costume designer | Ann Roth |
 | lighting designer | Jennifer Tipton |
 | scenic designer | Miriam Buether |
@@ -1801,22 +1990,23 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Adam Rodner, Hannah Rosenthal, Jillian Robbins |
 | Executive Producer | Joey Parnes, John Johnson, Orin Wolf, Sue Wagner |
-| Producer | Al Nocciolino, Barbara Freitag, Barry Diller, Benjamin Lowy, Bob Boyett, David Mirvish, Eli Bush, Eric Cornell &amp; Jack Sennott, Eric Falkenstein, Heni Koenigsberg, James L Nederlander, Jason Blum, John Gore Organization, Len Blavatnik, Lincoln Center Theater, Patty Baker, Peter May, Roxanne Seeman &amp; Jamie deRoy, Scott Rudin, Stephanie P McClelland, Suzanne Grant, The Shubert Organization, True Love Productions, TulchinBartner Productions, Universal Theatrical Group, Wendy Federman |
+| Producer | Al Nocciolino, Barbara Freitag, Barbara H. Freitag, Barry Diller, Benjamin Lowy, Bob Boyett, David Mirvish, Eli Bush, Eric Cornell &amp; Jack Sennott, Eric Falkenstein, Heni Koenigsberg, James L Nederlander, Jason Blum, John Gore Organization, Len Blavatnik, Lincoln Center Theater, Patty Baker, Peter May, Roxanne Seeman &amp; Jamie deRoy, Scott Rudin, Stephanie P McClelland, Suzanne Grant, The John Gore Organization, The Shubert Organization, True Love Productions, TulchinBartner Productions, Universal Theatrical Group, Wendy Federman |
 | producer | Jack Sennott |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | BLT Communications, RPM, SpotCo |
+| Advertising | BLT Communications, BLT Communications, Inc., RPM, SPOTCo, Inc., SpotCo |
 | Assistant Stage Manager | Danny Maly, Matthew Matulewicz |
 | Associate Company Manager | Kendall Booher, Shira Wolf, Susan Keappock |
-| Casting | Daniel Swee, Telsey + Company |
+| Casting | Daniel Swee, Daniel Swee, C.S.A., Telsey + Company |
 | Company Manager | Elizabeth M Talmadge, Megan Curren |
 | Dialect Coach | Kate Wilson |
 | Fight Captain | Ted Koch |
 | General Manager | Alchemy Production Group LLC, Joey+Parnes+Productions, Wagner Johnson Productions |
 | General Press Representative | DKC/O&amp;M |
+| Moving Light Programmer | Grant Wilcoxen |
 | Press Representative | Caroline Weber, Gerilyn Shur, Marie Bshara, Rick Miramontez |
 | Production Manager | Aurora Productions |
 | Production Photographer | Julieta Cervantes |
@@ -1906,6 +2096,7 @@ Atticus Finch, a lawyer in the Depression-era South, defends a black man against
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [To Kill a Mockingbird (2018 play)](https://en.wikipedia.org/wiki/To_Kill_a_Mockingbird_%282018_play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/to-kill-a-mockingbirdsam-s-shubert-theatre-2018-2019): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/to-kill-a-mockingbird-518644): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

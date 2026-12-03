@@ -464,17 +464,13 @@ people:
       name: "Fred Ebb"
       person_id: "36386"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "William David Brohn"
       person_id: "110475"
     - department: "music"
       role: "Vocal arrangements by"
       name: "David Loud"
       person_id: "22008"
-    - department: "music"
-      role: "Associate Conductor"
-      name: "Sam Davis"
-      person_id: "98068"
     - department: "writing"
       role: "conceiver"
       name: "Peter Stone"
@@ -527,6 +523,10 @@ people:
       role: "Fight Director"
       name: "Rick Sordelet"
       person_id: "93359"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "JoAnn M Hunter"
+      person_id: "55798"
     - department: "design"
       role: "make-up designer"
       name: "Angelina Avallone"
@@ -644,7 +644,7 @@ people:
       name: "Brian Ronan"
       person_id: "12938"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
     - department: "design"
@@ -652,31 +652,31 @@ people:
       name: "Angelina Avallone"
       person_id: "5008"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Michael Carnahan"
       person_id: "78522"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Tom Beall"
       person_id: "105292"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Hilary Manners"
       person_id: "46961"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Zhanna Gurvich"
       person_id: "112587"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Rachel Attridge"
       person_id: "90824"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Joel Silver"
       person_id: "56617"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Mike Farfalla"
       person_id: "79592"
   producers:
@@ -852,6 +852,15 @@ people:
     - role: "Assistant Company Manager"
       name: "Kevin Beebee"
       person_id: "63589"
+    - role: "Moving Light Programmer"
+      name: "Josh Weitzman"
+      person_id: "60331"
+    - role: "Technical Supervisor"
+      name: "Colleen Houlehen"
+      person_id: "ibdbp-colleenhoulehen"
+    - role: "Technical Supervisor"
+      name: "Jackie Prats"
+      person_id: "ibdbp-jackieprats"
     - role: "Production Stage Manager"
       name: "Beverley Randolph"
       person_id: "10917"
@@ -861,6 +870,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
+    - role: "Dialect Coach"
+      name: "Kate Maré"
+      person_id: "62080"
     - role: "Press Associate"
       name: "Jim Byk"
       person_id: "55452"
@@ -2081,14 +2093,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Conductor | Sam Davis |
 | Associate Musical Director | Sam Davis |
 | Composer | John Kander |
 | Conductor | David Loud |
 | Lyricist | Fred Ebb |
-| Music orchestrated by | William David Brohn |
 | Musical Director | David Loud |
 | Orchestrations | William David Brohn |
+| Orchestrator | William David Brohn |
 | Vocal Arrangements | David Loud |
 | Vocal arrangements by | David Loud |
 | composer | John Kander |
@@ -2102,6 +2113,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Dave Solomon |
+| Associate Choreographed by | JoAnn M Hunter |
 | Associate Choreographer | JoAnn M Hunter |
 | Choreographer | Rob Ashford |
 | Director | Scott Ellis |
@@ -2116,23 +2128,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Rachel Attridge |
+| Assistant Costume Design by | Rachel Attridge |
 | Assistant Costume Designer | Rachel Attridge |
-| Assistant Lighting Design | Joel Silver |
+| Assistant Lighting Design by | Joel Silver |
 | Assistant Lighting Designer | Joel Silver |
-| Assistant Scenic Design | Zhanna Gurvich |
-| Assistant Sound Design | Mike Farfalla |
+| Assistant Scenic Design by | Zhanna Gurvich |
+| Assistant Sound Design by | Mike Farfalla |
 | Assistant Sound Designer | Mike Farfalla |
-| Associate Costume Design | Tom Beall |
+| Associate Costume Design by | Tom Beall |
 | Associate Costume Designer | Thomas M Beall |
-| Associate Lighting Design | Hilary Manners |
+| Associate Lighting Design by | Hilary Manners |
 | Associate Lighting Designer | Hilary Manners |
-| Associate Scenic Design | Michael Carnahan |
+| Associate Scenic Design by | Michael Carnahan |
 | Associate Scenic Designer | Michael Carnahan |
 | Costume Design | William Ivey Long |
 | Costume Designer | William Ivey Long |
 | Hair and Wig Design | Paul Huntley |
-| Hair and Wig Design by | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Peter Kaczorowski |
 | Lighting Designer | Peter Kaczorowski |
 | Make-Up Design | Angelina Avallone |
@@ -2179,10 +2191,11 @@ No guest appearances recorded.
 | Casting | Jim Carnahan |
 | Company Manager | Beverly Edwards, Bruce Klinger |
 | Dance Captain | David Eggers |
-| Dialect Coach | Kate Wilson |
+| Dialect Coach | Kate Maré, Kate Wilson |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Aperture Public Relations |
 | Marketing | TMG - The Marketing Group |
+| Moving Light Programmer | Josh Weitzman |
 | Musical Coordinator | John Monaco |
 | Press Associate | Jim Byk, Juliana Hannett, Matt Ross |
 | Press Representative | Boneau  Bryan Brown, Chris Boneau, Jim Byk, Juliana Hannett, Matt Ross |
@@ -2190,7 +2203,7 @@ No guest appearances recorded.
 | Production Stage Manager | Beverley Randolph |
 | Production Supervisor | Beverley Randolph |
 | Stage Manager | Scott Taylor Rollison |
-| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
+| Technical Supervisor | Colleen Houlehen, Jackie Prats, Peter Fulbright, Tech Production Services, Inc. |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Kevin Beebee |
 | assistant dance captain | Ashley Amber |

@@ -229,10 +229,6 @@ people:
       name: "Barry Grove"
       person_id: "8536"
     - department: "direction"
-      role: "Assistant Director"
-      name: "Ann Noling"
-      person_id: "pbp-annnoling"
-    - department: "direction"
       role: "MTC Director of Production"
       name: "Joshua Helman"
       person_id: "60357"
@@ -365,23 +361,23 @@ people:
       name: "Tommy Kurzman"
       person_id: "105742"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Orit Jacoby Carroll"
       person_id: "86143"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Daniel Urlie"
       person_id: "21082"
     - department: "design"
-      role: "Associate Hair Design"
+      role: "Associate Hair Design by"
       name: "Tommy Kurzman"
       person_id: "105742"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Sarah Johnston"
       person_id: "98747"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Patrick LaChance"
       person_id: "87216"
   producers:
@@ -455,6 +451,18 @@ people:
     - role: "Production Photographer"
       name: "Joan Marcus"
       person_id: "55972"
+    - role: "Lighting Programmer"
+      name: "Brad Gray"
+      person_id: "12568"
+    - role: "Associate General Manager"
+      name: "Lindsey Sag"
+      person_id: "67871"
+    - role: "Associate Production Manager"
+      name: "Celeste Lagrotteria"
+      person_id: "pbp-celestelagrotteria"
+    - role: "Assistant Production Manager"
+      name: "Sarah Pier"
+      person_id: "ibdbp-sarahpier"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -906,7 +914,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Artistic Director, Manhattan Theatre Club | Lynne Meadow |
-| Assistant Director | Ann Noling |
 | Assistant Director/SDCF Observer | Ann Noling |
 | Associate Artistic Director, Manhattan Theatre Club | Stephen M Kaus |
 | Director | Daniel Sullivan |
@@ -931,15 +938,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Sarah Johnston |
+| Assistant Lighting Design by | Sarah Johnston |
 | Assistant Lighting Designer | Sarah Johnston |
-| Assistant Sound Design | Patrick LaChance |
+| Assistant Sound Design by | Patrick LaChance |
 | Assistant Sound Designer | Patrick LaChance |
-| Associate Costume Design | Daniel Urlie |
+| Associate Costume Design by | Daniel Urlie |
 | Associate Costume Designer | Daniel Urlie |
-| Associate Hair Design | Tommy Kurzman |
+| Associate Hair Design by | Tommy Kurzman |
 | Associate Hair Designer | Tommy Kurzman |
-| Associate Scenic Design | Orit Jacoby Carroll |
+| Associate Scenic Design by | Orit Jacoby Carroll |
 | Associate Scenic Designer | Orit Jacoby Carroll |
 | Costume Design | Jane Greenwood |
 | Costume Designer | Jane Greenwood |
@@ -980,11 +987,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne |
+| Assistant Production Manager | Sarah Pier |
+| Associate General Manager | Lindsey Sag |
+| Associate Production Manager | Celeste Lagrotteria |
 | Casting | Caparelliotis Casting |
 | Company Manager | Robert Carroll |
 | Dialect Coach | Deborah Hecht |
 | General Manager | Florie Seery |
 | General Press Representative | Aperture Public Relations |
+| Lighting Programmer | Brad Gray |
 | Press Representative | Aaron Meier, Boneau  Bryan Brown, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | Roy Harris |

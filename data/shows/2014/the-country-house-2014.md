@@ -260,19 +260,19 @@ people:
       name: "Jon Gottlieb"
       person_id: "59032"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Kacie Hultgren"
       person_id: "61681"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Sara Ryder"
       person_id: "pbp-sararyder"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Andrew Scharwath"
       person_id: "pbp-andrewscharwath"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Kevin Heard"
       person_id: "pbp-kevinheard"
   producers:
@@ -355,9 +355,15 @@ people:
     - role: "Production Photographer"
       name: "Joan Marcus"
       person_id: "55972"
+    - role: "Lighting Programmer"
+      name: "John Wilson"
+      person_id: "58843"
     - role: "Production Manager"
       name: "Joshua Helman"
       person_id: "60357"
+    - role: "Associate Production Manager"
+      name: "Bethany Weinstein"
+      person_id: "10364"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -556,13 +562,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Sara Ryder |
+| Assistant Costume Design by | Sara Ryder |
 | Assistant Costume Designer | Sara Ryder |
-| Assistant Lighting Design | Andrew Scharwath |
+| Assistant Lighting Design by | Andrew Scharwath |
 | Assistant Lighting Designer | Andrew Scharwath |
-| Assistant Sound Design | Kevin Heard |
+| Assistant Sound Design by | Kevin Heard |
 | Assistant Sound Designer | Kevin Heard |
-| Associate Scenic Design | Kacie Hultgren |
+| Associate Scenic Design by | Kacie Hultgren |
 | Associate Scenic Designer | Kacie Hultgren |
 | Costume Design | Rita Ryack |
 | Costume Designer | Rita Ryack |
@@ -597,9 +603,11 @@ No music credits recorded.
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Production Manager | Steven Dalton |
+| Associate Production Manager | Bethany Weinstein |
 | Casting | Caparelliotis Casting, Kelly Gillespie, Phyllis Schuringa |
 | Company Manager | Erin Moeller |
 | General Press Representative | Aperture Public Relations |
+| Lighting Programmer | John Wilson |
 | MTC Associate General Manager | Lindsey Sag |
 | MTC General Manager | Florie Seery |
 | MTC Production Manager | Joshua Helman |

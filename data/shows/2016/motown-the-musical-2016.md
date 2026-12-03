@@ -389,11 +389,11 @@ people:
       name: "The Legendary Motown Catalog"
       person_id: "ibdbp-thelegendarymotowncatalog"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Ethan Popp"
       person_id: "31920"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Bryan Crook"
       person_id: "13292"
     - department: "music"
@@ -444,6 +444,10 @@ people:
       role: "Choreographer"
       name: "Warren Adams"
       person_id: "pbp-warrenadams"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Brian H Brooks"
+      person_id: "12862"
     - department: "design"
       role: "projection designer"
       name: "Daniel Brodie"
@@ -533,7 +537,7 @@ people:
       name: "Daniel Brodie"
       person_id: "20870"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Charles G LaPointe"
       person_id: "16325"
     - department: "design"
@@ -541,43 +545,43 @@ people:
       name: "J Jared Janas"
       person_id: "49556"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Rod Lemmond"
       person_id: "95261"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Cathy Parrott"
       person_id: "15524"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Sarah Sophia Lidz"
       person_id: "98805"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Aaron Spivey"
       person_id: "504"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Justin Stasiw"
       person_id: "pbp-justinstasiw"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Jesse Stevens"
       person_id: "pbp-jessestevens"
     - department: "design"
-      role: "Associate Projection Design"
+      role: "Associate Projection Design by"
       name: "Olivia Sebesky"
       person_id: "86025"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Amanda Stephens"
       person_id: "pbp-amandastephens"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Rachel Attridge"
       person_id: "90824"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Ken Elliott"
       person_id: "63155"
     - department: "design"
@@ -669,9 +673,21 @@ people:
     - role: "Production Photographer"
       name: "Joan Marcus"
       person_id: "55972"
+    - role: "Moving Light Programmer"
+      name: "Sean Beach"
+      person_id: "99115"
+    - role: "Moving Light Programmer"
+      name: "Thomas Hague"
+      person_id: "pbp-thomashague"
     - role: "General Manager"
       name: "Bespoke Theatricals"
       person_id: "10137"
+    - role: "Associate General Manager"
+      name: "Nathan Gehan"
+      person_id: "83920"
+    - role: "Musical Coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
     - role: "Casting"
       name: "Bethany Knox C.S.A."
       person_id: "10360"
@@ -919,9 +935,9 @@ No guest appearances recorded.
 | Conductor | Darryl Archibald |
 | Lyricist | The Legendary Motown Catalog |
 | Music Supervisor | Ethan Popp |
-| Music orchestrated by | Bryan Crook, Ethan Popp |
 | Musical Director | Darryl Archibald |
 | Musical Supervisor | Ethan Popp |
+| Orchestrator | Bryan Crook, Ethan Popp |
 | arrangements and orchestrations | Ethan Popp |
 | co-orchestrator and arrangements | Bryan Crook |
 | dance arranger | Zane Mark |
@@ -932,6 +948,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Brian H Brooks |
 | Assistant Choreographer | Brian H Brooks |
 | Associate Director | Schele Williams |
 | Choreographer | Patricia Wilcox, Warren Adams |
@@ -943,25 +960,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Rachel Attridge |
+| Assistant Costume Design by | Rachel Attridge |
 | Assistant Costume Designer | Rachel Attridge |
-| Assistant Lighting Design | Ken Elliott |
+| Assistant Lighting Design by | Ken Elliott |
 | Assistant Lighting Designer | Ken Elliott |
-| Assistant Scenic Design | Amanda Stephens |
+| Assistant Scenic Design by | Amanda Stephens |
 | Assistant Scenic Designer | Amanda Stephens |
-| Associate Costume Design | Cathy Parrott, Sarah Sophia Lidz |
+| Associate Costume Design by | Cathy Parrott, Sarah Sophia Lidz |
 | Associate Costume Designer | Cathy Parrott, Sarah Sophia Lidz |
-| Associate Lighting Design | Aaron Spivey |
+| Associate Lighting Design by | Aaron Spivey |
 | Associate Lighting Designer | Aaron Spivey |
-| Associate Projection Design | Olivia Sebesky |
+| Associate Projection Design by | Olivia Sebesky |
 | Associate Projection Designer | Olivia Sebesky |
-| Associate Scenic Design | Rod Lemmond |
+| Associate Scenic Design by | Rod Lemmond |
 | Associate Scenic Designer | Rod Lemmond |
-| Associate Sound Design | Jesse Stevens, Justin Stasiw |
+| Associate Sound Design by | Jesse Stevens, Justin Stasiw |
 | Associate Sound Designer | Jesse Stevens, Justin Stasiw |
 | Costume Designer | ESosa |
 | Hair and Wig Design | Charles G LaPointe |
-| Hair and Wig Design by | Charles G LaPointe |
+| Hair and Wig Designer | Charles G LaPointe |
 | Interactive Projection Progammer | Michael Kohler, Raul Herrera |
 | Lighting Designer | Natasha Katz |
 | Make-up Designer | J Jared Janas |
@@ -993,6 +1010,7 @@ No guest appearances recorded.
 | Advertising and Marketing | SpotCo |
 | Assistant Stage Manager | Matt Schreiber |
 | Associate Company Manager | Jim Harrison |
+| Associate General Manager | Nathan Gehan |
 | Casting | Bethany Knox, Bethany Knox C.S.A., Telsey + Company |
 | Company Manager | Miguel Ortiz |
 | Creative Consultant | Christie Burton |
@@ -1001,6 +1019,8 @@ No guest appearances recorded.
 | General Press Representative | Aperture Public Relations |
 | Marketing | SPOTCo, Inc. |
 | Marketing Outreach | Walk Tall Girl Productions |
+| Moving Light Programmer | Sean Beach, Thomas Hague |
+| Musical Coordinator | Michael Keller |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Joe Perrotta, Michelle Farabaugh |
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | Anna R. Kaltenbach |

@@ -221,19 +221,15 @@ people:
       name: "ACME Sound Partners"
       person_id: "444"
     - department: "design"
-      role: "Sound Designer"
-      name: "Nevin Steinberg"
-      person_id: "84483"
-    - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "David Barber"
       person_id: "21519"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Craig Stelzenmuller"
       person_id: "19997"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Nick Borisjuk"
       person_id: "84646"
   producers:
@@ -279,12 +275,6 @@ people:
     - role: "Associate Producer"
       name: "Tom Smedes"
       person_id: "105618"
-    - role: "Associate Producer"
-      name: "Sara Katz"
-      person_id: "ibdbp-sarakatz"
-    - role: "Associate Producer"
-      name: "LAMS Productions"
-      person_id: "ibdbp-lamsproductions"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -601,11 +591,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Craig Stelzenmuller |
+| Assistant Lighting Design by | Craig Stelzenmuller |
 | Assistant Lighting Designer | Craig Stelzenmuller |
-| Associate Scenic Design | David Barber |
+| Associate Scenic Design by | David Barber |
 | Associate Scenic Designer | David Barber |
-| Associate Sound Design | Nick Borisjuk |
+| Associate Sound Design by | Nick Borisjuk |
 | Associate Sound Designer | Nick Borisjuk |
 | Co-Lighting Design | Jason Kantrowitz, Ken Billington |
 | Costume Design | Chase Tyler |
@@ -614,7 +604,7 @@ No guest appearances recorded.
 | Scenic Design | Neil Patel |
 | Scenic Designer | Neil Patel |
 | Sound Design | ACME Sound Partners |
-| Sound Designer | ACME Sound Partners, Nevin Steinberg |
+| Sound Designer | ACME Sound Partners |
 | assistant lighting designer | Craig Stelzenmuller |
 | associate scenic designer | David Barber |
 | associate sound designer | Nick Borisjuk |
@@ -627,7 +617,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Heather Provost, Jaimie Mayer, LAMS Productions, LAMS Productions, Inc., Rachel Helson, Sara Katz, Sara Mercer, Tom Smedes |
+| Associate Producer | Heather Provost, Jaimie Mayer, LAMS Productions, Inc., Rachel Helson, Sara Mercer, Tom Smedes |
 | Producer | Jeffrey Seller, Kevin McCollum, Kris Stewart, Laura Camien, Roy Miller, Vineyard Theatre |
 | associate producer | Tom Smedes |
 | producer | Vineyard Theatre |

@@ -470,6 +470,18 @@ people:
       role: "Assistant Choreographer"
       name: "Darlene Wilson"
       person_id: "21300"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Tom Kosis"
+      person_id: "105474"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Michael Clowers"
+      person_id: "78542"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Darlene Wilson"
+      person_id: "21300"
     - department: "design"
       role: "lighting designer"
       name: "Brian MacDevitt"
@@ -579,7 +591,35 @@ people:
       name: "Maria Verel"
       person_id: "73166"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Associate Costume Design by"
+      name: "Scott Traugott"
+      person_id: "99074"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Patrick Wiley"
+      person_id: "87278"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Jeffrey Whitsett"
+      person_id: "54368"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "James Vermeulen"
+      person_id: "52245"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "JR Conklin"
+      person_id: "49976"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Doug Houzti"
+      person_id: "pbp-doughouzti"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Atkin Pace"
+      person_id: "7542"
+    - department: "design"
+      role: "Assistant Scenic Design by"
       name: "Tom Sarr"
       person_id: "ibdbp-tomsarr"
   producers:
@@ -692,12 +732,15 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
-    - role: "Press Representative"
-      name: "Bill Evans +Associates"
-      person_id: "11121"
+    - role: "Music Copyist"
+      name: "Emily Grishman"
+      person_id: "30708"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
+    - role: "Production Assistant"
+      name: "Jason Brouillard"
+      person_id: "53109"
     - role: "Production Props"
       name: "Laura Koch"
       person_id: "64949"
@@ -1218,7 +1261,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Darlene Wilson, Michael Clowers |
 | Assistant Choreographer | Darlene Wilson, Michael Clowers |
+| Associate Choreographed by | Tom Kosis |
 | Associate Choreographer | Tom Kosis |
 | Choreographer | Robert Longbottom |
 | Director | Robert Longbottom |
@@ -1230,9 +1275,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Design | James Vermeulen, Jeffrey Whitsett |
-| Assistant Scenic Design | Atkin Pace, Doug Houzti, Thomas Peter Sarr, Tom Sarr |
+| Assistant Lighting Design by | James Vermeulen, Jeffrey Whitsett |
+| Assistant Scenic Design | Atkin Pace, Doug Houzti, Thomas Peter Sarr |
+| Assistant Scenic Design by | Atkin Pace, Doug Houzti, Tom Sarr |
 | Assistant Sound Design | JR Conklin |
+| Assistant Sound Design by | JR Conklin |
 | Associate Costume Design | Patrick Wiley, Scott Traugott |
+| Associate Costume Design by | Patrick Wiley, Scott Traugott |
 | Costume Design | Gregg Barnes |
 | Costume Designer | Gregg Barnes |
 | Lighting Design | Brian MacDevitt |
@@ -1273,8 +1322,9 @@ No guest appearances recorded.
 | Dance Captain | Darlene Wilson |
 | General Manager | Abbie M Strassler, John S Corker |
 | General Press Representative | Bill Evans &amp; Associates |
+| Music Copyist | Emily Grishman |
 | Musical Coordinator | Seymour Red Press |
-| Press Representative | Bill Evans +Associates |
+| Production Assistant | Jason Brouillard |
 | Production Props | Laura Koch |
 | Production Stage Manager | Perry Cline |
 | Stage Manager | Maximo Torres |

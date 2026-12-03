@@ -100,7 +100,25 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Servant to Orestes, Orestes, Pylades, Aegisthus"
+      performer: "Bernard K. Addison"
+      person_id: "ibdbp-bernardkaddison"
+      covers: null
+      start: null
+      end: null
+    - character: "Clytemnestra, Chorus of Mycenae, Chorus"
+      performer: "Lizan Mitchell"
+      person_id: "68164"
+      covers: null
+      start: null
+      end: null
+    - character: "Chorus, Electra"
+      performer: "Pamela Nyberg"
+      person_id: "ibdbp-pamelanyberg"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -300,9 +318,6 @@ people:
     - role: "Casting"
       name: "Bernard Telsey Casting, Inc."
       person_id: "ibdbp-bernardtelseycastinginc"
-    - role: "Press Representative"
-      name: "James LL Morrison & Associates"
-      person_id: "ibdbp-jamesllmorrisonassociates"
     - role: "Advertising"
       name: "Jon Bierman"
       person_id: "59010"
@@ -582,10 +597,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -649,7 +662,11 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Chorus, Electra | Pamela Nyberg | Understudy/Swing |
+| Clytemnestra, Chorus of Mycenae, Chorus | Lizan Mitchell | Understudy/Swing |
+| Servant to Orestes, Orestes, Pylades, Aegisthus | Bernard K. Addison | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -709,7 +726,7 @@ No guest appearances recorded.
 | General Manager | Eric Krebs, Eric Krebs Theatrical Management, Inc., Jonathan Shulman |
 | General Press Representative | James LL Morrison |
 | Marketing | Pro-Marketing |
-| Press Representative | Candi Adams, Faith Wilson, James LL Morrison & Associates, James Morrison, Judith Schell, Tom D'Ambrosio |
+| Press Representative | Candi Adams, Faith Wilson, James Morrison, Judith Schell, Tom D'Ambrosio |
 | Production Stage Manager | Robert I Cohen |
 | Production Supervisor | Larry Morley |
 | Promotions | Pro-Marketing |
@@ -786,12 +803,11 @@ This new version by Frank McGuinness, commissioned by the Donmar Warehouse, open
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

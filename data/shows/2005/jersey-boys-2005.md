@@ -671,7 +671,7 @@ people:
       name: "Bob Crewe"
       person_id: "11966"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Steve Orich"
       person_id: "101563"
     - department: "music"
@@ -786,6 +786,10 @@ people:
       role: "La Jolla Playhouse Managing Director"
       name: "Michael S Rosenberg"
       person_id: "79139"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Kelly Devine"
+      person_id: "63080"
     - department: "design"
       role: "associate costume designer"
       name: "Alejo Vietti"
@@ -939,55 +943,55 @@ people:
       name: "Michael Clark"
       person_id: "78539"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Charles LaPointe"
       person_id: "16608"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Nancy Thun"
       person_id: "83600"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Todd Ivins"
       person_id: "ibdbp-toddivins"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Sonoka Gozelski"
       person_id: "pbp-sonokagozelski"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Matthew Myhrum"
       person_id: "76744"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Alejo Vietti"
       person_id: "2417"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "China Lee"
       person_id: "17620"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Elizabeth Flauto"
       person_id: "pbp-elizabethflauto"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Patricia Nichols"
       person_id: "87071"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Sarah Maines"
       person_id: "98763"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Andrew Keister"
       person_id: "4733"
     - department: "design"
-      role: "Assistant Projection Design"
+      role: "Assistant Projection Design by"
       name: "Jason Thompson"
       person_id: "53202"
     - department: "design"
-      role: "Assistant Projection Design"
+      role: "Assistant Projection Design by"
       name: "Chris Kateff"
       person_id: "pbp-chriskateff"
     - department: "design"
@@ -1263,6 +1267,18 @@ people:
     - role: "Promotions"
       name: "Red Rising Marketing"
       person_id: "pbp-redrisingmarketing"
+    - role: "Automated Lighting Programmer"
+      name: "Hillary Knox"
+      person_id: "47065"
+    - role: "Technical Supervisor"
+      name: "Colleen Houlehen"
+      person_id: "ibdbp-colleenhoulehen"
+    - role: "Technical Supervisor"
+      name: "Lauren A. Duffy"
+      person_id: "ibdbp-laurenaduffy"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "East Coast Casting"
       name: "Tara Rubin Casting"
       person_id: "103089"
@@ -1365,6 +1381,10 @@ people:
     - instrument: "Keyboard 1"
       performer: "Ron Melrose"
       person_id: "95652"
+      chair: null
+    - instrument: "Keyboard 2"
+      performer: "Stephen \"Hoops\" Snyder"
+      person_id: "pbp-stephenhoopssnyder"
       chair: null
     - instrument: "Keyboard 3"
       performer: "Deborah Hurwitz"
@@ -5219,9 +5239,9 @@ No guest appearances recorded.
 | Lyricist | Bob Crewe |
 | Music Director | Andrew Wilder, Ron Melrose |
 | Music Supervisor | Ron Melrose |
-| Music orchestrated by | Steve Orich |
 | Musical Director | Ron Melrose |
 | Orchestrations | Steve Orich |
+| Orchestrator | Steve Orich |
 | Vocal Arrangements | Ron Melrose |
 | Vocal arrangements by | Ron Melrose |
 | composer | Bob Gaudio |
@@ -5233,6 +5253,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Kelly Devine |
 | Assistant Choreographer | Kelly Devine |
 | Assistant Director | Holly Anne Ruggiero, West Hyler |
 | Associate Choreographer | Danny Austin, Kelly Devine |
@@ -5254,26 +5275,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | China Lee, Elizabeth Flauto |
+| Assistant Costume Design by | China Lee, Elizabeth Flauto |
 | Assistant Costume Designer | China Lee, Elizabeth Flauto |
-| Assistant Lighting Design | Sarah Maines |
+| Assistant Lighting Design by | Sarah Maines |
 | Assistant Lighting Designer | Sarah Maines |
-| Assistant Projection Design | Chris Kateff, Jason Thompson |
+| Assistant Projection Design by | Chris Kateff, Jason Thompson |
 | Assistant Projection Designer | Chris Kateff, Jason Thompson |
-| Assistant Scenic Design | Matthew Myhrum, Sonoka Gozelski |
+| Assistant Scenic Design by | Matthew Myhrum, Sonoka Gozelski |
 | Assistant Scenic Designer | Matthew Myhrum, Sonoka Gozelski |
-| Associate Costume Design | Alejo Vietti |
+| Associate Costume Design by | Alejo Vietti |
 | Associate Costume Designer | Alejo Vietti |
-| Associate Lighting Design | Patricia Nichols |
+| Associate Lighting Design by | Patricia Nichols |
 | Associate Lighting Designer | Patricia Nichols |
 | Associate Projection Designer | Jason Thompson |
-| Associate Scenic Design | Nancy Thun, Todd Ivins |
+| Associate Scenic Design by | Nancy Thun, Todd Ivins |
 | Associate Scenic Designer | Nancy Thun, Todd Ivins |
-| Associate Sound Design | Andrew Keister |
+| Associate Sound Design by | Andrew Keister |
 | Associate Sound Designer | Andrew Keister |
 | Costume Design | Jess Goldstein |
 | Costume Designer | Jess Goldstein |
-| Hair and Wig Design by | Charles LaPointe |
+| Hair and Wig Designer | Charles LaPointe |
 | Lighting Design | Howell Binkley |
 | Lighting Designer | Howell Binkley |
 | Projection Design | Michael Clark |
@@ -5324,6 +5345,7 @@ No guest appearances recorded.
 | Associate Company Manager | Tim Sulka |
 | Associate General Manager | Flora Johnstone, Jennifer F Vaughan |
 | Associate Marketing | Jessica Ludwig, Jessica Morris |
+| Automated Lighting Programmer | Hillary Knox |
 | Company Manager | Sandra Carlson |
 | Dance Captain | Christopher Messina, Dominic Nolfi, Jared Bradshaw, Katie O'Toole, Peter Gregus |
 | Dialect Coach | Stephen Gabis |
@@ -5331,6 +5353,7 @@ No guest appearances recorded.
 | Fight Captain | Erik Bates, Jared Bradshaw, Kristofer McNeeley, Peter Gregus |
 | General Press Representative | Aperture Public Relations |
 | Marketing | Dodger Marketing |
+| Musical Coordinator | John Miller |
 | Press Associate | Heath Schwartz |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Heath Schwartz, Susanne Tighe |
 | Production Manager | Jeff Parvin |
@@ -5340,7 +5363,7 @@ No guest appearances recorded.
 | Senior Associate General Manager | Jennifer F Vaughan |
 | Stage Manager | Brendan M. Fay, Chad Lewis, Jason Brouillard, Michael T. Clarkston, Michelle Bosch |
 | Synthesizer Programmer | Deborah Hurwitz, Steve Orich |
-| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
+| Technical Supervisor | Colleen Houlehen, Lauren A. Duffy, Peter Fulbright, Tech Production Services, Inc. |
 | West Coast Casting | Sharon Bialy, Sherry Thomas |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Tim Sulka |
@@ -5368,6 +5391,7 @@ No guest appearances recorded.
 | Electric, Acoustic, 12-string guitars | Joe Payne |
 | Guitars | Joe Payne, Steve Gibb |
 | Keyboard 1 | Ron Melrose |
+| Keyboard 2 | Stephen "Hoops" Snyder |
 | Keyboard 3 | Deborah Hurwitz |
 | Keyboards | Adam Ben David, Deborah Hurwitz, Debra Barsha, Ron Melrose, Stephen "Hoops" Snyder |
 | Reeds | Ben Kono, Matt Hong |

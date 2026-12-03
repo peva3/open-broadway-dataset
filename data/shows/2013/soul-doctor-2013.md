@@ -434,10 +434,6 @@ people:
       role: "Musical Supervisor"
       name: "Brian Koonin"
       person_id: "12891"
-    - department: "music"
-      role: "Associate Conductor"
-      name: "James Morgan"
-      person_id: "51938"
     - department: "writing"
       role: "playwright"
       name: "Daniel S Wise"
@@ -462,6 +458,10 @@ people:
       role: "Book Writer"
       name: "Daniel S Wise"
       person_id: "21056"
+    - department: "writing"
+      role: "Additional material by"
+      name: "Neshama Carlebach"
+      person_id: "84424"
     - department: "direction"
       role: "choreographer"
       name: "Benoit Swan Pouffer"
@@ -506,6 +506,10 @@ people:
       role: "(1924-2012) Artistic Director, Circle in the Square Theatre and Theatre School"
       name: "Theodore Mann"
       person_id: "104166"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Michael Balderrama"
+      person_id: "78437"
     - department: "design"
       role: "hair designer"
       name: "Charles G LaPointe"
@@ -611,31 +615,31 @@ people:
       name: "Charles LaPointe"
       person_id: "16608"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Caleb Levengood"
       person_id: "13994"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Angela M Kahler"
       person_id: "4966"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Joel Shier"
       person_id: "56614"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Stephen Dobay"
       person_id: "pbp-stephendobay"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Amy Pedigo-Otto"
       person_id: "pbp-amypedigootto"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Kenneth Wills"
       person_id: "63482"
     - department: "design"
-      role: "Assistant Hair Design"
+      role: "Assistant Hair Design by"
       name: "Gretchen Androsavich"
       person_id: "42058"
   producers:
@@ -769,6 +773,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Sarah Testerman"
       person_id: "pbp-sarahtesterman"
+    - role: "Moving Light Programmer"
+      name: "Sean Beach"
+      person_id: "99115"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -1039,7 +1046,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Conductor | Francisco Centeno, James Morgan |
+| Associate Conductor | Francisco Centeno |
 | Associate Music Director | James Morgan |
 | Composer | Shlomo Carlebach |
 | Conductor | Seth Farber |
@@ -1061,6 +1068,7 @@ No guest appearances recorded.
 | --- | --- |
 | (1924-2012) Artistic Director, Circle in the Square Theatre and Theatre School | Theodore Mann |
 | Assistant Director | Chris McCoy |
+| Associate Choreographed by | Michael Balderrama |
 | Associate Choreographer | Michael Balderrama |
 | Associate Director | Gina Rattan |
 | Casting Director | Joy Dewing |
@@ -1075,19 +1083,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Amy Pedigo-Otto |
+| Assistant Costume Design by | Amy Pedigo-Otto |
 | Assistant Costume Designer | Amy Pedigo-Otto, Maggie Chan |
-| Assistant Hair Design | Gretchen Androsavich |
+| Assistant Hair Design by | Gretchen Androsavich |
 | Assistant Hair Designer | Gretchen Androsavich |
-| Assistant Lighting Design | Kenneth Wills |
+| Assistant Lighting Design by | Kenneth Wills |
 | Assistant Lighting Designer | Ken Wills |
-| Assistant Scenic Design | Stephen Dobay |
+| Assistant Scenic Design by | Stephen Dobay |
 | Assistant Scenic Designer | Stephen Dobay |
-| Associate Costume Design | Angela M Kahler |
+| Associate Costume Design by | Angela M Kahler |
 | Associate Costume Designer | Angela Kahler |
-| Associate Lighting Design | Joel Shier |
+| Associate Lighting Design by | Joel Shier |
 | Associate Lighting Designer | Joel Shier |
-| Associate Scenic Design | Caleb Levengood |
+| Associate Scenic Design by | Caleb Levengood |
 | Associate Scenic Designer | Caleb Levengood |
 | Associate to the Hair Designer | Glenna Williamson |
 | Costume Design | Maggie Morgan |
@@ -1133,6 +1141,7 @@ No guest appearances recorded.
 | General Manager, Circle in the Square | Susan Frankel |
 | General Press Representative | Richard Kornberg &amp; Associates |
 | Marketing | SPOTCo, Inc. |
+| Moving Light Programmer | Sean Beach |
 | Music Preparation | Chelsea Music Services, Inc., Donald Oliver, Paul Holderbaum |
 | Press Representative | Billy Zavelson, Danielle McGarry, Don Summa, Richard Kornberg |
 | Production Manager | Aurora Productions |

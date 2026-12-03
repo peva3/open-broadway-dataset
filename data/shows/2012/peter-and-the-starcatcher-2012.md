@@ -409,27 +409,27 @@ people:
       name: "Darron L West"
       person_id: "21339"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Michael Carnahan"
       person_id: "78522"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Matthew Pachtman"
       person_id: "76749"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Joel Silver"
       person_id: "56617"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Cory Pattak"
       person_id: "19858"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Andy Fritsch"
       person_id: "pbp-andyfritsch"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Charles Coes"
       person_id: "16096"
   producers:
@@ -523,42 +523,6 @@ people:
     - role: "Producer"
       name: "New York Theatre Workshop"
       person_id: "pbp-newyorktheatreworkshop"
-    - role: "Producer"
-      name: "Suzan & Ken Wirth/DeBartolo Miggs"
-      person_id: "ibdbp-suzankenwirthdebartolomiggs"
-    - role: "Producer"
-      name: "Catherine Schreiber"
-      person_id: "15458"
-    - role: "Producer"
-      name: "Daveed D. Frazier/Mark Thompson"
-      person_id: "ibdbp-daveeddfraziermarkthompson"
-    - role: "Producer"
-      name: "Jack Lane"
-      person_id: "pbp-jacklane"
-    - role: "Producer"
-      name: "Jane Dubin"
-      person_id: "pbp-janedubin"
-    - role: "Producer"
-      name: "Allan S. Gordon/Adam S. Gordon"
-      person_id: "ibdbp-allansgordonadamsgordon"
-    - role: "Producer"
-      name: "Baer & Casserly/Nathan Vernon"
-      person_id: "ibdbp-baercasserlynathanvernon"
-    - role: "Producer"
-      name: "Rich Affannato/Peter Stern"
-      person_id: "ibdbp-richaffannatopeterstern"
-    - role: "Producer"
-      name: "Brunish & Trinchero/Laura Little Productions"
-      person_id: "ibdbp-brunishtrincherolauralittleproductions"
-    - role: "Producer"
-      name: "Larry Hirschhorn/Hummel & Greene"
-      person_id: "ibdbp-larryhirschhornhummelgreene"
-    - role: "Producer"
-      name: "Jamie deRoy & Probo Prods./Radio Mouse Ent."
-      person_id: "ibdbp-jamiederoyproboprodsradiomouseent"
-    - role: "Producer"
-      name: "Hugh Hysell/Freedberg & Dale"
-      person_id: "ibdbp-hughhysellfreedbergdale"
   crew:
     - role: "general manager"
       name: "321 Theatrical Management"
@@ -635,9 +599,6 @@ people:
     - role: "Production Manager"
       name: "Rose Palombo"
       person_id: "96204"
-    - role: "Press Representative"
-      name: "O+M Co"
-      person_id: "85596"
     - role: "Casting"
       name: "Jim Carnahan C.S.A."
       person_id: "55455"
@@ -1203,18 +1164,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Andy Fritsch, Cory Pattak |
+| Assistant Lighting Design by | Andy Fritsch, Cory Pattak |
 | Assistant Lighting Designer | Andy Fritsch, Cory Pattak |
 | Assistant to the Costume Designer | David Mendizábal |
 | Assistant to the Lighting Designer | Grant WS Yeager |
 | Assistant to the Scenic Designer | Stephen Dobay |
-| Associate Costume Design | Matthew Pachtman |
+| Associate Costume Design by | Matthew Pachtman |
 | Associate Costume Designer | Matthew Pachtman |
-| Associate Lighting Design | Joel Silver |
+| Associate Lighting Design by | Joel Silver |
 | Associate Lighting Designer | Joel Silver |
-| Associate Scenic Design | Michael Carnahan |
+| Associate Scenic Design by | Michael Carnahan |
 | Associate Scenic Designer | Michael Carnahan |
-| Associate Sound Design | Charles Coes |
+| Associate Sound Design by | Charles Coes |
 | Associate Sound Designer | Charles Coes |
 | Costume Design | Paloma Young |
 | Costume Designer | Paloma Young |
@@ -1234,7 +1195,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Co-Producer | Adam S. Gordon, Allan S. Gordon, Avram Freedberg/Mary Beth Dale, Baer &amp; Casserly/Nathan Vernon, Brisa Trinchero, Catherine Schreiber, Corey Brunish, Daveed D. Frazier, DeBartolo Miggs, Hugh Hysell, Hummel &amp; Greene, Jack Lane, Jamie deRoy, Jane Dubin, Larry Hirschhorn, Laura Little Productions, Mark Thompson, Peter Stern, Probo Productions, Radio Mouse Entertainment, Rich Affannato, Suzan &amp; Ken Wirth |
-| Producer | Allan S. Gordon/Adam S. Gordon, Baer & Casserly/Nathan Vernon, Brunish & Trinchero/Laura Little Productions, Catherine Schreiber, Daveed D. Frazier/Mark Thompson, Disney Theatrical Productions, Eva Price, Greg Schaffert, Hugh Hysell/Freedberg & Dale, Jack Lane, Jamie deRoy & Probo Prods./Radio Mouse Ent., Jane Dubin, Larry Hirschhorn/Hummel & Greene, Nancy Nagel Gibbs, New York Theatre Workshop, Rich Affannato/Peter Stern, Suzan & Ken Wirth/DeBartolo Miggs, Tom Smedes |
+| Producer | Disney Theatrical Productions, Eva Price, Greg Schaffert, Nancy Nagel Gibbs, New York Theatre Workshop, Tom Smedes |
 | producer | Ken Wirth |
 | producer and president, disney theatrical group | Thomas Schumacher |
 
@@ -1251,7 +1212,7 @@ No guest appearances recorded.
 | General Press Representative | DKC/O&amp;M |
 | Marketing | Leanne Schanzer Promotions, Serino Coyne |
 | Movement Captain/Fight Captain | Teddy Bergman |
-| Press Representative | Chelsea Nachman, Molly Barnett, O+M Co, Rick Miramontez, Ryan Ratelle |
+| Press Representative | Chelsea Nachman, Molly Barnett, Rick Miramontez, Ryan Ratelle |
 | Production Manager | David Benken, Rose Palombo |
 | Production Stage Manager | Clifford Schwartz, Kristen Harris |
 | Production Supervisor | Clifford Schwartz |

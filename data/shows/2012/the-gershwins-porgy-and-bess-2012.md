@@ -362,11 +362,11 @@ people:
       name: "Constantine Kitsopoulos"
       person_id: "19631"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "William David Brohn"
       person_id: "110475"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Christopher Jahnke"
       person_id: "18099"
     - department: "music"
@@ -377,10 +377,6 @@ people:
       role: "Conductor"
       name: "Constantine Kitsopoulos"
       person_id: "19631"
-    - department: "music"
-      role: "Associate Conductor"
-      name: "Paul Masse"
-      person_id: "87818"
     - department: "writing"
       role: "librettist"
       name: "DuBose Heyward"
@@ -406,15 +402,7 @@ people:
       name: "Ronald K Brown"
       person_id: "95774"
     - department: "direction"
-      role: "Associate Director"
-      name: "Nancy Harrington"
-      person_id: "83494"
-    - department: "direction"
-      role: "Assistant Director"
-      name: "Mia Walker"
-      person_id: "78388"
-    - department: "direction"
-      role: "Assistant Choreographer"
+      role: "Assistant Choreographed by"
       name: "Arcell Cabuag"
       person_id: "ibdbp-arcellcabuag"
     - department: "design"
@@ -442,6 +430,10 @@ people:
       name: "Riccardo Hernandez"
       person_id: "92430"
     - department: "design"
+      role: "Scenic Designer"
+      name: "Riccardo Hernandez"
+      person_id: "92430"
+    - department: "design"
       role: "Costume Designer"
       name: "ESosa"
       person_id: "26331"
@@ -454,10 +446,6 @@ people:
       name: "ACME Sound Partners"
       person_id: "444"
     - department: "design"
-      role: "Sound Designer"
-      name: "Nevin Steinberg"
-      person_id: "84483"
-    - department: "design"
       role: "Wig Designer"
       name: "J Jared Janas"
       person_id: "49556"
@@ -482,19 +470,19 @@ people:
       name: "Rob Greene"
       person_id: "ibdbp-robgreene"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Maruti Evans"
       person_id: "pbp-marutievans"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Cathy Parrott"
       person_id: "15524"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Caroline Chao"
       person_id: "14905"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Jason Crystal"
       person_id: "53112"
   producers:
@@ -523,80 +511,8 @@ people:
       name: "Howard Kagan"
       person_id: "pbp-howardkagan"
     - role: "Producer"
-      name: "Cheryl Wiesenfeld/Brunish Trinchero/Lucio Simons TBC"
+      name: "Cheryl Wiesenfeld / Brunish Trinchero / Lucio Simons TBC"
       person_id: "ibdbp-cherylwiesenfeldbrunishtrincheroluciosimonstbc"
-    - role: "Producer"
-      name: "Joseph & Matthew Deitch"
-      person_id: "ibdbp-josephmatthewdeitch"
-    - role: "Producer"
-      name: "Mark S. Golub & David S. Golub"
-      person_id: "ibdbp-marksgolubdavidsgolub"
-    - role: "Producer"
-      name: "Terry Schnuck"
-      person_id: "103583"
-    - role: "Producer"
-      name: "Freitag Productions/Koenigsberg Filerman"
-      person_id: "ibdbp-freitagproductionskoenigsbergfilerman"
-    - role: "Producer"
-      name: "The Leonore S. Gershwin 1987 Trust"
-      person_id: "ibdbp-theleonoresgershwin1987trust"
-    - role: "Producer"
-      name: "Universal Pictures Stage Productions"
-      person_id: "ibdbp-universalpicturesstageproductions"
-    - role: "Producer"
-      name: "Ken Mahoney"
-      person_id: "pbp-kenmahoney"
-    - role: "Producer"
-      name: "Judith Resnick"
-      person_id: "60725"
-    - role: "Producer"
-      name: "Tulchin/Bartner/ATG"
-      person_id: "ibdbp-tulchinbartneratg"
-    - role: "Producer"
-      name: "Paper Boy Productions"
-      person_id: "ibdbp-paperboyproductions"
-    - role: "Producer"
-      name: "Christopher Hart"
-      person_id: "18088"
-    - role: "Producer"
-      name: "Alden Badway"
-      person_id: "ibdbp-aldenbadway"
-    - role: "Producer"
-      name: "Broadway+Across+America"
-      person_id: "13039"
-    - role: "Producer"
-      name: "Irene Gandy"
-      person_id: "48451"
-    - role: "Producer"
-      name: "Will Trice"
-      person_id: "110056"
-    - role: "Assistant Producer"
-      name: "Michael Crea"
-      person_id: "78554"
-    - role: "Associate Producer"
-      name: "Ronald Frankel"
-      person_id: "pbp-ronaldfrankel"
-    - role: "Associate Producer"
-      name: "James Fuld Jr."
-      person_id: "51533"
-    - role: "Associate Producer"
-      name: "Allan S. Gordon"
-      person_id: "pbp-allansgordon"
-    - role: "Associate Producer"
-      name: "INFINITY Stages"
-      person_id: "pbp-infinitystages"
-    - role: "Associate Producer"
-      name: "David & Barbara Stoller"
-      person_id: "ibdbp-davidbarbarastoller"
-    - role: "Associate Producer"
-      name: "Michael & Jean Strunsky"
-      person_id: "ibdbp-michaeljeanstrunsky"
-    - role: "Associate Producer"
-      name: "Theresa Wozunk"
-      person_id: "104274"
-    - role: "Associate Producer"
-      name: "Shorenstein Hays Nederlander"
-      person_id: "99992"
   crew:
     - role: "general manager richards / climan, inc."
       name: "Tamar Climan"
@@ -604,13 +520,22 @@ people:
     - role: "casting"
       name: "Telsey + Company"
       person_id: "103384"
+    - role: "Lighting Programmer"
+      name: "Warren Flynn"
+      person_id: "109503"
     - role: "Company Manager"
       name: "Bruce Klinger"
       person_id: "13200"
     - role: "General Manager"
       name: "RichardsCliman Inc"
       person_id: "93289"
+    - role: "Assistant Company Manager"
+      name: "Caitlin Fahey"
+      person_id: "ibdbp-caitlinfahey"
     - role: "Production Manager"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
+    - role: "Technical Supervisor"
       name: "Hudson Theatrical Associates"
       person_id: "47629"
     - role: "Production Stage Manager"
@@ -622,6 +547,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Sharika Niles"
       person_id: "99509"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Music Preparation"
+      name: "Larry Abel"
+      person_id: "64632"
+    - role: "Dance Captain"
+      name: "Lisa Nicole Wilkerson"
+      person_id: "68036"
+    - role: "Fight Captain"
+      name: "Lisa Nicole Wilkerson"
+      person_id: "68036"
+    - role: "Dialect Coach"
+      name: "Denise L. Woods"
+      person_id: "ibdbp-deniselwoods"
     - role: "Press Representative"
       name: "Jeffrey Richards Associates"
       person_id: "54339"
@@ -647,6 +587,10 @@ people:
       name: "Andy Drachenberg"
       person_id: "pbp-andydrachenberg"
   orchestra:
+    - instrument: "Concert Master"
+      performer: "Belinda Whitney"
+      person_id: "9025"
+      chair: null
     - instrument: "Woodwinds"
       performer: "Katherine Fink"
       person_id: "62253"
@@ -1036,13 +980,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Conductor | Paul Masse |
 | Composer | George Gershwin |
 | Conductor | Constantine Kitsopoulos |
 | Lyricist | Dorothy Heyward, DuBose Heyward, Ira Gershwin |
-| Music orchestrated by | Christopher Jahnke, William David Brohn |
 | Musical Director | Constantine Kitsopoulos |
 | Musical Supervisor | David Loud |
+| Orchestrator | Christopher Jahnke, William David Brohn |
 | associate conductor | Paul Masse |
 | composer | George Gershwin |
 | lyricist (additional) | Ira Gershwin |
@@ -1052,9 +995,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Choreographer | Arcell Cabuag |
-| Assistant Director | Mia Walker |
-| Associate Director | Nancy Harrington |
+| Assistant Choreographed by | Arcell Cabuag |
 | Choreographer | Ronald K Brown |
 | Director | Diane Paulus |
 | choreographer | Ronald K Brown |
@@ -1064,15 +1005,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Costume Design | Cathy Parrott |
-| Associate Lighting Design | Caroline Chao |
-| Associate Scenic Design | Maruti Evans |
-| Associate Sound Design | Jason Crystal |
+| Associate Costume Design by | Cathy Parrott |
+| Associate Lighting Design by | Caroline Chao |
+| Associate Scenic Design by | Maruti Evans |
+| Associate Sound Design by | Jason Crystal |
 | Costume Designer | ESosa |
 | Hair Designer | J Jared Janas, Rob Greene |
 | Lighting Designer | Christopher Akerlind |
 | Make-up Designer | J Jared Janas, Rob Greene |
-| Sound Designer | ACME Sound Partners, Nevin Steinberg |
+| Scenic Designer | Riccardo Hernandez |
+| Sound Designer | ACME Sound Partners |
 | Wig Designer | J Jared Janas, Rob Greene |
 | associate sound designer | Jason Crystal |
 | costume designer | Emilio Sosa |
@@ -1085,9 +1027,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Producer | Michael Crea |
-| Associate Producer | Allan S. Gordon, David & Barbara Stoller, INFINITY Stages, James Fuld Jr., Michael & Jean Strunsky, Ronald Frankel, Shorenstein Hays Nederlander, Theresa Wozunk |
-| Producer | Alden Badway, Broadway+Across+America, Cheryl Wiesenfeld/Brunish Trinchero/Lucio Simons TBC, Christopher Hart, Freitag Productions/Koenigsberg Filerman, Howard Kagan, Irene Gandy, Jeffrey Richards, Jerry Frankel, Joseph & Matthew Deitch, Judith Resnick, Ken Mahoney, Mark S. Golub & David S. Golub, Paper Boy Productions, Rebecca Gold, Terry Schnuck, The Leonore S. Gershwin 1987 Trust, Tulchin/Bartner/ATG, Universal Pictures Stage Productions, Will Trice |
+| Producer | Cheryl Wiesenfeld / Brunish Trinchero / Lucio Simons TBC, Howard Kagan, Jeffrey Richards, Jerry Frankel, Rebecca Gold |
 | assistant producer | Michael Crea |
 | associate producer | Theresa Wozunk |
 | producer | Cheryl Wisenfeld |
@@ -1098,16 +1038,24 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne |
+| Assistant Company Manager | Caitlin Fahey |
 | Assistant Stage Manager | Sharika Niles |
 | Casting | Telsey + Company |
 | Company Manager | Bruce Klinger |
+| Dance Captain | Lisa Nicole Wilkerson |
+| Dialect Coach | Denise L. Woods |
+| Fight Captain | Lisa Nicole Wilkerson |
 | General Manager | RichardsCliman Inc |
 | Interactive Marketing | Andy Drachenberg, Christopher Pineda |
 | Interactive Marketing Service | Broadway's+Best+Shows |
+| Lighting Programmer | Warren Flynn |
+| Music Preparation | Larry Abel |
+| Musical Coordinator | John Miller |
 | Press Representative | Alana Karpoff, Jeffrey Richards Associates |
 | Production Manager | Hudson Theatrical Associates |
 | Production Stage Manager | Nancy Harrington |
 | Stage Manager | Julie Baldauff |
+| Technical Supervisor | Hudson Theatrical Associates |
 | Website Design/Online Marketing | SPOTCo, Inc. |
 | casting | Telsey + Company |
 | general manager richards / climan, inc. | Tamar Climan |
@@ -1119,6 +1067,7 @@ No guest appearances recorded.
 | Bass | Bill Ellison |
 | Bass Trombone/Tuba | Jennifer Wharton |
 | Cellos | Sarah Seiver, Summer Boggess |
+| Concert Master | Belinda Whitney |
 | Drums/Percussion | Charles Descarfino |
 | French Horns | Eric Davis, RJ Kelley |
 | Piano/Celeste | Paul Masse |

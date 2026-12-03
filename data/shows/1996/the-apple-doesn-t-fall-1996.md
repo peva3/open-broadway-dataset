@@ -259,9 +259,6 @@ people:
     - role: "Advertising"
       name: "Nappi / Eliran / Murphy, Ltd."
       person_id: "pbp-nappieliranmurphyltd"
-    - role: "Press Representative"
-      name: "Bill Evans +Associates"
-      person_id: "11121"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -422,7 +419,7 @@ No guest appearances recorded.
 | Company Manager | Steven M Levy |
 | General Manager | Leonard Soloway |
 | General Press Representative | Bill Evans &amp; Associates |
-| Press Representative | Bill Evans +Associates, Jim Randolph, Tom D'Ambrosio |
+| Press Representative | Jim Randolph, Tom D'Ambrosio |
 | Production Stage Manager | K Lee Harvey |
 | Stage Manager | Robert Collins |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

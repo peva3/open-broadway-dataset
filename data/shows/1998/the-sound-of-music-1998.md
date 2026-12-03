@@ -520,7 +520,7 @@ people:
       name: "Oscar Hammerstein II"
       person_id: "86224"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Bruce Coughlin"
       person_id: "13145"
     - department: "music"
@@ -595,6 +595,10 @@ people:
       role: "Assistant to the Choreographer"
       name: "Melissa Rae Mahon"
       person_id: "78112"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Joe Bowerman"
+      person_id: "56246"
     - department: "direction"
       role: "Assistant. to the Choreographer"
       name: "Melissa Rae Mahon"
@@ -688,11 +692,19 @@ people:
       name: "Heidi Ettinger"
       person_id: "44926"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
+      name: "Richard Jaris"
+      person_id: "92854"
+    - department: "design"
+      role: "Associate Scenic Design by"
       name: "Wade Laboissonniere"
       person_id: "108752"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
+      name: "Judy Gailen"
+      person_id: "pbp-judygailen"
+    - department: "design"
+      role: "Assistant Scenic Design by"
       name: "Fabio Toblini"
       person_id: "33355"
     - department: "design"
@@ -704,11 +716,19 @@ people:
       name: "Paul Gallo"
       person_id: "87618"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Philip Rosenberg"
       person_id: "89833"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Associate Lighting Design by"
+      name: "David Weiner"
+      person_id: "22412"
+    - department: "design"
+      role: "Associate Moving Light Designer"
+      name: "Paul J Sonnleitner"
+      person_id: "87715"
+    - department: "design"
+      role: "Assistant Lighting Design by"
       name: "Paul D Miller"
       person_id: "87533"
     - department: "design"
@@ -716,7 +736,11 @@ people:
       name: "Tony Meola"
       person_id: "105935"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Assistant Sound Design by"
+      name: "Kai Harada"
+      person_id: "61692"
+    - department: "design"
+      role: "Hair and Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
   producers:
@@ -871,6 +895,15 @@ people:
     - role: "Promotions"
       name: "Leanne Schanzer Promotions"
       person_id: "65526"
+    - role: "Technical Supervisor"
+      name: "Elliot Bertoni"
+      person_id: "ibdbp-elliotbertoni"
+    - role: "Technical Supervisor"
+      name: "Robert Shuck"
+      person_id: "ibdbp-robertshuck"
+    - role: "Technical Supervisor"
+      name: "Peter Ruen"
+      person_id: "ibdbp-peterruen"
     - role: "Casting"
       name: "Jay Binder"
       person_id: "53242"
@@ -880,9 +913,6 @@ people:
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
-    - role: "Marketing"
-      name: "TMG Marketing & Publicity"
-      person_id: "ibdbp-tmgmarketingpublicity"
   orchestra:
     - instrument: "bass"
       performer: "Bill Ellison"
@@ -1800,8 +1830,8 @@ No guest appearances recorded.
 | Incidental music arranged by | Jeanine Tesori |
 | Lyricist | Oscar Hammerstein II |
 | Music Orchestrator | Bruce Coughlin |
-| Music orchestrated by | Bruce Coughlin |
 | Musical Director | Michael Rafter |
+| Orchestrator | Bruce Coughlin |
 | Original Choral arrangements | Trude Rittman |
 | Original Choral arrangements by | Trude Rittman |
 | Original Orchestrations | Robert Russell Bennett |
@@ -1819,6 +1849,7 @@ No guest appearances recorded.
 | Assistant Director | Terry Berliner |
 | Assistant to the Choreographer | Melissa Rae Mahon |
 | Assistant. to the Choreographer | Melissa Rae Mahon |
+| Associate Choreographed by | Joe Bowerman |
 | Associate Choreographer | Joe Bowerman |
 | Casting Director | Jay Binder |
 | Choreographer | Michael Lichtefeld |
@@ -1834,15 +1865,20 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Fabio Toblini |
-| Assistant Lighting Design | Paul D Miller |
-| Assistant Scenic Design | Fabio Toblini, Judy Gailen |
+| Assistant Lighting Design by | Paul D Miller |
+| Assistant Scenic Design | Judy Gailen |
+| Assistant Scenic Design by | Fabio Toblini, Judy Gailen |
 | Assistant Sound Design | Kai Harada |
-| Associate Lighting Design | David Weiner, Philip Rosenberg, Philip S Rosenberg |
-| Associate Scenic Design | Richard Jaris, Wade Laboissonniere |
+| Assistant Sound Design by | Kai Harada |
+| Associate Lighting Design | David Weiner, Philip S Rosenberg |
+| Associate Lighting Design by | David Weiner, Philip Rosenberg |
+| Associate Moving Light Designer | Paul J Sonnleitner |
+| Associate Scenic Design | Richard Jaris |
+| Associate Scenic Design by | Richard Jaris, Wade Laboissonniere |
 | Costume Design | Catherine Zuber |
 | Costume Designer | Catherine Zuber |
 | Hair and Wig Design | Paul Huntley |
-| Hair and Wig Design by | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Paul Gallo |
 | Lighting Designer | Paul Gallo |
 | Scenic Design | Heidi Ettinger |
@@ -1884,7 +1920,7 @@ No guest appearances recorded.
 | Dialect Coach | Deborah Hecht |
 | General Manager | Laura Green, Richard Frankel Productions |
 | General Press Representative | Cromarty and Company |
-| Marketing | TMG - The Marketing Group, TMG Marketing & Publicity |
+| Marketing | TMG - The Marketing Group |
 | Music Preparation | Miller Music Services |
 | Musical Coordinator | John Miller |
 | Press Associate | Alice C. Herrick |
@@ -1893,7 +1929,7 @@ No guest appearances recorded.
 | Production Supervisor | Beverley Randolph |
 | Promotions | Kathi Iannacone, Leanne Schanzer Promotions, Scott Walton, Scott Walton Communications |
 | Stage Manager | Ira Mont |
-| Technical Supervisor | Tech Production Services, Inc. |
+| Technical Supervisor | Elliot Bertoni, Peter Ruen, Robert Shuck, Tech Production Services, Inc. |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Thom Widmann |
 | company manager | Kathy Lowe |

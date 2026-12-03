@@ -280,7 +280,7 @@ people:
       name: "Santo Loquasto"
       person_id: "98591"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Emily Beck"
       person_id: "30667"
     - department: "design"
@@ -288,7 +288,7 @@ people:
       name: "Ann Roth"
       person_id: "5403"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Michelle Matland"
       person_id: "79433"
     - department: "design"
@@ -296,7 +296,7 @@ people:
       name: "Christopher Akerlind"
       person_id: "18002"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Jeff Brangan"
       person_id: "54146"
     - department: "design"
@@ -407,6 +407,15 @@ people:
     - role: "Marketing/Promotions"
       name: "The Marketing Group"
       person_id: "ibdbp-themarketinggroup"
+    - role: "Marketing/Promotions"
+      name: "Keith Hurd"
+      person_id: "62987"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "Internet Marketing"
+      name: "Theatre.com Inc."
+      person_id: "ibdbp-theatrecominc"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1162,11 +1171,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Michelle Matland |
+| Assistant Costume Design by | Michelle Matland |
 | Assistant Costume Designer | Michelle Matland |
-| Assistant Lighting Design | Jeff Brangan |
+| Assistant Lighting Design by | Jeff Brangan |
 | Assistant Lighting Designer | Jeff Brangan |
-| Assistant Scenic Design | Emily Beck |
+| Assistant Scenic Design by | Emily Beck |
 | Assistant Scenic Designer | Emily Beck |
 | Costume Design | Ann Roth |
 | Costume Designer | Ann Roth |
@@ -1205,8 +1214,10 @@ No music credits recorded.
 | Casting | David Caparelliotis, Nancy Piccione |
 | Company Manager | Sean Free |
 | General Manager | Stuart Thompson Productions |
-| Marketing/Promotions | TMG - The Marketing Group, The Marketing Group |
+| Internet Marketing | Theatre.com Inc. |
+| Marketing/Promotions | Keith Hurd, TMG - The Marketing Group, The Marketing Group |
 | Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | William Joseph Barnes |
 | Stage Manager | Laurie Goldfeder |
 | Technical Supervisor | Gene O'Donovan |

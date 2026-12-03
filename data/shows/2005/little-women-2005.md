@@ -291,10 +291,6 @@ people:
       role: "Vocal arrangements by"
       name: "Lance Horne"
       person_id: "64558"
-    - department: "music"
-      role: "Associate Conductor"
-      name: "Robert Meffe"
-      person_id: "94533"
     - department: "writing"
       role: "bookwriter"
       name: "Allan Knee"
@@ -345,6 +341,10 @@ people:
       person_id: "21254"
     - department: "direction"
       role: "Associate Choreographer"
+      name: "Joe Bowerman"
+      person_id: "56246"
+    - department: "direction"
+      role: "Associate Choreographed by"
       name: "Joe Bowerman"
       person_id: "56246"
     - department: "design"
@@ -464,33 +464,61 @@ people:
       name: "Lazaro Arencibia"
       person_id: "65430"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Michael Todd Potter"
       person_id: "79230"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Shoko Kambara"
       person_id: "99984"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Court Watson"
       person_id: "19887"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Michael Auszura"
       person_id: "pbp-michaelauszura"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Amy Gilbert"
       person_id: "pbp-amygilbert"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Amy Smith"
       person_id: "4437"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "David Newell"
+      person_id: "22100"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Michael Zecker"
+      person_id: "79311"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "T. Michael Hall"
+      person_id: "pbp-tmichaelhall"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Paul Miller"
+      person_id: "87847"
     - department: "design"
       role: "Associate Lighting Design/Programmer"
       name: "Timothy F Rogers"
       person_id: "105052"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Aaron Spivey"
+      person_id: "504"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Chris Akins"
+      person_id: "17668"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Tony Smolenski IV"
+      person_id: "105969"
   producers:
     - role: "producer (in association with)"
       name: "Danita Thomas"
@@ -652,6 +680,15 @@ people:
     - role: "Advertising"
       name: "The Eliran Murphy Group, Ltd."
       person_id: "ibdbp-theeliranmurphygroupltd"
+    - role: "Production Assistant"
+      name: "Pamela Brusoski"
+      person_id: "ibdbp-pamelabrusoski"
+    - role: "Production Assistant"
+      name: "Melanie T Morgan"
+      person_id: "78050"
+    - role: "Production Assistant"
+      name: "James Valletti"
+      person_id: "52241"
     - role: "Press Associate"
       name: "Glenna Freedman"
       person_id: "41009"
@@ -1092,7 +1129,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Conductor | Rob Meffe, Robert Meffe |
+| Associate Conductor | Rob Meffe |
 | Composer | Jason Howland |
 | Conductor | Andrew Wilder |
 | Lyricist | Mindi Dickstein |
@@ -1112,6 +1149,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Joe Bowerman |
 | Associate Choreographer | Joe Bowerman |
 | Associate Director | Darcy Evans |
 | Choreographer | Michael Lichtefeld |
@@ -1125,12 +1163,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | David Newell, Michael Zecker, T. Michael Hall |
+| Assistant Costume Design by | David Newell, Michael Zecker, T. Michael Hall |
 | Assistant Lighting Design | Aaron Spivey, Chris Akins |
-| Assistant Scenic Design | Amy Gilbert, Amy Smith, Court Watson, Michael Auszura, Shoko Kambara |
+| Assistant Lighting Design by | Aaron Spivey, Chris Akins |
+| Assistant Scenic Design by | Amy Gilbert, Amy Smith, Court Watson, Michael Auszura, Shoko Kambara |
 | Assistant Sound Design | Tony Smolenski IV |
+| Assistant Sound Design by | Tony Smolenski IV |
 | Associate Lighting Design | Paul Miller, Timothy F Rogers |
+| Associate Lighting Design by | Paul Miller |
 | Associate Lighting Design/Programmer | Timothy F Rogers |
-| Associate Scenic Design | Michael Todd Potter |
+| Associate Scenic Design by | Michael Todd Potter |
 | Costume Design | Catherine Zuber |
 | Costume Designer | Catherine Zuber |
 | Hair Design | Lazaro Arencibia |
@@ -1178,6 +1220,7 @@ No guest appearances recorded.
 | Musical Coordinator | John Miller |
 | Press Associate | Glenna Freedman |
 | Press Representative | Glenna Freedman, Jeremy Shaffer, Pete Sanders, The Pete Sanders Group |
+| Production Assistant | James Valletti, Melanie T Morgan, Pamela Brusoski |
 | Production Supervisor | Beverley Randolph |
 | Stage Manager | Scott Taylor Rollison |
 | Technical Supervisor | Larry Morley, William J. Craven |

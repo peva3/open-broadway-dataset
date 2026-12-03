@@ -124,10 +124,6 @@ people:
       role: "Assistant Director"
       name: "Hondo Weiss-Richmond"
       person_id: "pbp-hondoweissrichmond"
-    - department: "direction"
-      role: "Associate Fight Director"
-      name: "Thomas Schall"
-      person_id: "104739"
     - department: "design"
       role: "costume design"
       name: "Ann Roth"
@@ -213,7 +209,7 @@ people:
       name: "Scott Lehrer"
       person_id: "99012"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Campbell Young Associates"
       person_id: "14111"
     - department: "design"
@@ -229,23 +225,23 @@ people:
       name: "Luc Verschueren"
       person_id: "69730"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Jisun Kim"
       person_id: "55734"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Sarah Cubbage"
       person_id: "98709"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Matthew Pachtman"
       person_id: "76749"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Robert Denton"
       person_id: "pbp-robertdenton"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Alex Neumann"
       person_id: "2527"
   producers:
@@ -322,14 +318,8 @@ people:
       name: "John Johnson"
       person_id: "57844"
     - role: "Producer"
-      name: "Sonia Friedman Productions/Tulchin Bartner Productions"
+      name: "Sonia Friedman Productions / Tulchin Bartner Productions"
       person_id: "ibdbp-soniafriedmanproductionstulchinbartnerproductions"
-    - role: "Producer"
-      name: "Joan Raffe & Jhett Tolentino"
-      person_id: "ibdbp-joanraffejhetttolentino"
-    - role: "Producer"
-      name: "Catherine & Fred Adler"
-      person_id: "ibdbp-catherinefredadler"
   crew:
     - role: "Production Stage Manager"
       name: "Roy Harris"
@@ -367,6 +357,9 @@ people:
     - role: "Production Photographer"
       name: "Brigitte Lacombe"
       person_id: "13003"
+    - role: "Moving Light Programmer"
+      name: "Michael Hill"
+      person_id: "ibdbp-michaelhill"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -604,7 +597,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Hondo Weiss-Richmond |
-| Associate Fight Director | Thomas Schall |
 | Director | Pam MacKinnon |
 | director | Pam MacKinnon |
 
@@ -612,17 +604,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Costume Design | Matthew Pachtman, Sarah Cubbage |
+| Associate Costume Design by | Matthew Pachtman, Sarah Cubbage |
 | Associate Costume Designer | Matthew Pachtman, Sarah Cubbage |
-| Associate Lighting Design | Robert Denton |
+| Associate Lighting Design by | Robert Denton |
 | Associate Lighting Designer | Robert Denton |
-| Associate Scenic Design | Jisun Kim |
+| Associate Scenic Design by | Jisun Kim |
 | Associate Scenic Designer | Jisun Kim |
-| Associate Sound Design | Alex Neumann |
+| Associate Sound Design by | Alex Neumann |
 | Associate Sound Designer | Alex Neumann |
 | Costume Design | Ann Roth |
 | Costume Designer | Ann Roth |
-| Hair and Wig Design by | Campbell Young Associates |
+| Hair and Wig Designer | Campbell Young Associates |
 | Hair, Wigs & Make-Up Designer | Campbell Young, Luc Verschueren |
 | Hair, Wigs & Makeup Design | Campbell Young Associates |
 | Lighting Design | Brian MacDevitt |
@@ -643,7 +635,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
-| Producer | Catherine & Fred Adler, Catherine &amp; Fred Adler, Daryl Roth, David Merrick Arts Foundation, Eli Bush, Elizabeth I McCann, Heni Koenigsberg, Joan Raffe & Jhett Tolentino, Joan Raffe &amp; Jhett Tolentino, Jon B Platt, Roger Berlind, Roy Furman, Ruth Hendel, Scott M. Delman, Scott Rudin, Sonia Friedman Productions, Sonia Friedman Productions/Tulchin Bartner Productions, Stephanie P McClelland, The Araca Group, The Shubert Organization, TulchinBartner Productions, William Berlind |
+| Producer | Catherine &amp; Fred Adler, Daryl Roth, David Merrick Arts Foundation, Eli Bush, Elizabeth I McCann, Heni Koenigsberg, Joan Raffe &amp; Jhett Tolentino, Jon B Platt, Roger Berlind, Roy Furman, Ruth Hendel, Scott M. Delman, Scott Rudin, Sonia Friedman Productions, Sonia Friedman Productions / Tulchin Bartner Productions, Stephanie P McClelland, The Araca Group, The Shubert Organization, TulchinBartner Productions, William Berlind |
 | executive producer | Sue Wagner |
 | producer | Jhett Tolentino |
 
@@ -658,6 +650,7 @@ No music credits recorded.
 | Company Manager | Penelope Daulton |
 | Dialect Coach | Deborah Hecht |
 | General Press Representative | Philip+Rinaldi+Publicity |
+| Moving Light Programmer | Michael Hill |
 | Press Representative | Amanda Kaus, Philip Rinaldi |
 | Production Manager | Aurora Productions |
 | Production Photographer | Brigitte Lacombe |

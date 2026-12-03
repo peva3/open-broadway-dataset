@@ -436,7 +436,7 @@ people:
       name: "Cole Porter"
       person_id: "19271"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Larry Hochman"
       person_id: "64720"
     - department: "music"
@@ -479,6 +479,10 @@ people:
       role: "Book Writer"
       name: "Bella Spewack"
       person_id: "9052"
+    - department: "writing"
+      role: "Additional Material by"
+      name: "Amanda Green"
+      person_id: "4179"
     - department: "direction"
       role: "producer (executive director, roundabout theatre company)"
       name: "Julia C Levy"
@@ -552,6 +556,10 @@ people:
       name: "Nikki DiLoreto"
       person_id: "pbp-nikkidiloreto"
     - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Jason A. Sparks"
+      person_id: "pbp-jasonasparks"
+    - department: "direction"
       role: "Roundabout Director of Marketing"
       name: "Elizabeth Kandel"
       person_id: "pbp-elizabethkandel"
@@ -567,10 +575,6 @@ people:
       role: "Roundabout Adams Associate Artistic Director"
       name: "Scott Ellis"
       person_id: "98960"
-    - department: "direction"
-      role: "Assistant Fight Director"
-      name: "Anastasia Le Gendre"
-      person_id: "ibdbp-anastasialegendre"
     - department: "design"
       role: "hair and wig design"
       name: "David Brian Brown"
@@ -610,7 +614,7 @@ people:
     - department: "design"
       role: "Assistant Scenic Designer"
       name: "Gaetane Bertol"
-      person_id: "pbp-gaetanebertol"
+      person_id: "ibdbp-gaetanebertol"
     - department: "design"
       role: "Assistant Costume Designer"
       name: "Jennifer A. Jacob"
@@ -644,7 +648,7 @@ people:
       name: "Brian Ronan"
       person_id: "12938"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "David Brian Brown"
       person_id: "21564"
     - department: "design"
@@ -652,31 +656,31 @@ people:
       name: "Christian McCulloch"
       person_id: "pbp-christianmcculloch"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Dick Jaris"
       person_id: "23481"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "TJ Greenway"
       person_id: "pbp-tjgreenway"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Coby Chasman-Beck"
       person_id: "ibdbp-cobychasmanbeck"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Patrick LaChance"
       person_id: "87216"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Gaetane Bertol"
-      person_id: "pbp-gaetanebertol"
+      person_id: "ibdbp-gaetanebertol"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Jennifer Jacob"
       person_id: "ibdbp-jenniferjacob"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Christopher Annas-Lee"
       person_id: "pbp-christopherannaslee"
   producers:
@@ -744,15 +748,21 @@ people:
     - role: "General Manager, Roundabout Theatre Company"
       name: "Sydney Beers"
       person_id: "102516"
+    - role: "Moving Light Programmer"
+      name: "Jay Penfield"
+      person_id: "53334"
+    - role: "Moving Light Programmer"
+      name: "Jeff Englander"
+      person_id: "ibdbp-jeffenglander"
+    - role: "Technical Supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
     - role: "Casting"
       name: "Jim Carnahan C.S.A."
       person_id: "55455"
     - role: "Casting"
       name: "Stephen Kopel C.S.A."
       person_id: "101316"
-    - role: "Press Representative"
-      name: "Polk  Co"
-      person_id: "90270"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
@@ -1441,9 +1451,9 @@ No guest appearances recorded.
 | Conductor | Paul Gemignani |
 | Lyricist | Cole Porter |
 | Music Director | Paul Gemignani |
-| Music orchestrated by | Larry Hochman |
 | Musical Director | Paul Gemignani |
 | Orchestrations | Larry Hochman |
+| Orchestrator | Larry Hochman |
 | composer | Cole Porter |
 | music director | Paul Gemignani |
 | orchestrations | Larry Hochman |
@@ -1455,7 +1465,7 @@ No guest appearances recorded.
 | Adams Associate Artistic Director, Roundabout Theatre Company | Scott Ellis |
 | Artistic Director, Roundabout Theatre Company | Todd Haimes |
 | Assistant Director | Nikki DiLoreto |
-| Assistant Fight Director | Anastasia Le Gendre |
+| Associate Choreographed by | Jason A. Sparks |
 | Associate Choreographer | Jason A. Sparks |
 | Associate Director | Nikki DiLoreto |
 | Choreographer | Warren Carlyle |
@@ -1479,22 +1489,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Jennifer Jacob |
+| Assistant Costume Design by | Jennifer Jacob |
 | Assistant Costume Designer | Jennifer A. Jacob |
-| Assistant Lighting Design | Christopher Annas-Lee |
+| Assistant Lighting Design by | Christopher Annas-Lee |
 | Assistant Lighting Designer | Christopher Annas-Lee |
-| Assistant Scenic Design | Gaetane Bertol |
+| Assistant Scenic Design by | Gaetane Bertol |
 | Assistant Scenic Designer | Gaetane Bertol |
-| Associate Lighting Design | Coby Chasman-Beck |
+| Associate Lighting Design by | Coby Chasman-Beck |
 | Associate Lighting Designer | Jacob Chasman-Beck |
-| Associate Scenic Design | Dick Jaris, TJ Greenway |
+| Associate Scenic Design by | Dick Jaris, TJ Greenway |
 | Associate Scenic Designer | Richard Jaris, TJ Greenway |
-| Associate Sound Design | Patrick LaChance |
+| Associate Sound Design by | Patrick LaChance |
 | Associate Sound Designer | Patrick LaChance |
 | Costume Design | Jeff Mahshie |
 | Costume Designer | Jeff Mahshie |
 | Hair & Wig Design | David Brian Brown |
-| Hair and Wig Design by | David Brian Brown |
+| Hair and Wig Designer | David Brian Brown |
 | Lighting Design | Donald Holder |
 | Lighting Designer | Donald Holder |
 | Make-Up Design | Christian McCulloch |
@@ -1527,10 +1537,12 @@ No guest appearances recorded.
 | Fight Captain | Preston Truman Boyd |
 | General Manager, Roundabout Theatre Company | Sydney Beers |
 | General Press Representative | Polk &amp; Co. |
+| Moving Light Programmer | Jay Penfield, Jeff Englander |
 | Music Copyist | Emily Grishman Music Preparation, Katharine Edmonds |
-| Press Representative | Jeffrey Fauver, Jessica Johnson, Maral Chouljian, Matt Polk, Polk  Co |
+| Press Representative | Jeffrey Fauver, Jessica Johnson, Maral Chouljian, Matt Polk |
 | Production Stage Manager | Jeffrey Rodriguez |
 | Stage Manager | Larry Smiglewski |
+| Technical Supervisor | Steve Beers |
 
 ## Orchestra
 

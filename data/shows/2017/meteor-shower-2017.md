@@ -82,6 +82,10 @@ people:
       role: "Playwright"
       name: "Steve Martin"
       person_id: "101549"
+    - department: "writing"
+      role: "Writer"
+      name: "Steve Martin"
+      person_id: "101549"
     - department: "direction"
       role: "producer (artistic director, old globe theatre)"
       name: "Barry Edelstein"
@@ -182,6 +186,46 @@ people:
       role: "Makeup Design for Ms. Schumer"
       name: "Andréa Tiller"
       person_id: "pbp-andreatiller"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Beowulf Boritt"
+      person_id: "9520"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Fitz Patton"
+      person_id: "33792"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Alexis Distler"
+      person_id: "2804"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Timothy Reed"
+      person_id: "105094"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Shannon Slaton"
+      person_id: "99500"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Sara Pisheh"
+      person_id: "pbp-sarapisheh"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "John Sully"
+      person_id: "pbp-johnsully"
   producers:
     - role: "associate producer"
       name: "Jillian Robbins"
@@ -261,6 +305,9 @@ people:
     - role: "Associate Producer"
       name: "Jillian Robbins"
       person_id: "55428"
+    - role: "Producer"
+      name: "The John Gore Organization"
+      person_id: "ibdbp-thejohngoreorganization"
   crew:
     - role: "casting"
       name: "David Caparelliotis"
@@ -301,6 +348,21 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Moving Light Programmer"
+      name: "Alex Fogel"
+      person_id: "2486"
+    - role: "General Manager"
+      name: "Joey+Parnes+Productions"
+      person_id: "56666"
+    - role: "Assistant Stage Manager"
+      name: "Matthew Matulewicz"
+      person_id: "pbp-matthewmatulewicz"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Marketing"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -594,19 +656,29 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design by | Sara Pisheh |
 | Assistant Scenic Designer | Sara Pisheh |
+| Assistant Sound Design by | John Sully |
 | Assistant Sound Designer | John Sully |
+| Associate Costume Design by | Matthew Pachtman |
 | Associate Costume Designer | Matthew Pachtman |
+| Associate Lighting Design by | Timothy Reed |
 | Associate Lighting Designer | Timothy Reed |
+| Associate Scenic Design by | Alexis Distler |
 | Associate Scenic Designer | Alexis Distler |
+| Associate Sound Design by | Shannon Slaton |
 | Associate Sound Designer | Shannon Slaton |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Hair Design for Ms. Benanti | Campbell Young Associates, Luc Verschueren |
 | Hair Design for Ms. Schumer | Kim Gueldner |
 | Lighting Design | Natasha Katz |
+| Lighting Designer | Natasha Katz |
 | Makeup Design for Ms. Schumer | Andréa Tiller |
 | Scenic Design | Beowulf Boritt |
+| Scenic Designer | Beowulf Boritt |
 | Sound Design | Fitz Patton |
+| Sound Designer | Fitz Patton |
 | costume designer | Ann Roth |
 | lighting designer | Natasha Katz |
 | scenic designer | Beowulf Borritt |
@@ -617,7 +689,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Jillian Robbins |
-| Producer | Barbara Manocherian, Catherine Adler &amp; Marc David Levine, Cricket Hooper Jiranek, Diana DiMenna, Eli Bush, Elm City Productions, Ergo Entertainment, FG Productions, JABS Theatricals, James L Nederlander, Jamie deRoy, Jay Alix &amp; Una Jackman, Jennifer Manocherian, Joey Parnes, John Gore Organization, John Johnson, Sally Horchow, Scott Rudin, Seth A. Goldstein, Sharon Karmazin, Sue Wagner, The Shubert Organization |
+| Producer | Barbara Manocherian, Catherine Adler &amp; Marc David Levine, Cricket Hooper Jiranek, Diana DiMenna, Eli Bush, Elm City Productions, Ergo Entertainment, FG Productions, JABS Theatricals, James L Nederlander, Jamie deRoy, Jay Alix &amp; Una Jackman, Jennifer Manocherian, Joey Parnes, John Gore Organization, John Johnson, Sally Horchow, Scott Rudin, Seth A. Goldstein, Sharon Karmazin, Sue Wagner, The John Gore Organization, The Shubert Organization |
 | associate producer | Jillian Robbins |
 | producer | Sue Wagner |
 | producer (world premiere produced by) | Old Globe Theatre |
@@ -626,11 +698,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Celina Lam |
+| Assistant Stage Manager | Matthew Matulewicz |
 | Casting | Caparelliotis Casting |
 | Company Manager | Jessica Fried |
+| General Manager | Joey+Parnes+Productions |
 | General Press Representative | DKC/O&amp;M |
+| Marketing | SPOTCo, Inc. |
+| Moving Light Programmer | Alex Fogel |
 | Press Representative | Marie Bshara, Matthew Troillett, Rick Miramontez |
 | Production Stage Manager | J. Jason Daunter |
 | Stage Manager | Matthew Matulewicz |
@@ -701,6 +777,7 @@ In 1993, a meteor shower occurs in Ojai, California. Corky and her husband Norm 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Meteor Shower (play)](https://en.wikipedia.org/wiki/Meteor_Shower_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/meteorshoweropening): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/meteor-shower-515445): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -221,11 +221,11 @@ people:
       name: "Heidi Rodewald"
       person_id: "44933"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Stew"
       person_id: "101740"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Heidi Rodewald"
       person_id: "44933"
     - department: "writing"
@@ -270,6 +270,10 @@ people:
       person_id: "101209"
     - department: "direction"
       role: "Assistant Choreographer"
+      name: "William Isaac"
+      person_id: "110898"
+    - department: "direction"
+      role: "Assistant Choreographed by"
       name: "William Isaac"
       person_id: "110898"
     - department: "design"
@@ -357,9 +361,21 @@ people:
       name: "Tom Morse"
       person_id: "105525"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Rod Lemmond"
       person_id: "95261"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Aaron Sporer"
+      person_id: "505"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Chloe Chapin"
+      person_id: "17645"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Kevin Brubaker"
+      person_id: "63601"
   producers:
     - role: "executive producer"
       name: "Joey Parnes"
@@ -461,23 +477,20 @@ people:
       name: "Boyett Ostar Productions"
       person_id: "12551"
     - role: "Producer"
-      name: "Janet Pailet/Steve Klein"
+      name: "Janet Pailet / Steve Klein"
       person_id: "ibdbp-janetpailetsteveklein"
     - role: "Producer"
-      name: "Elie Hirschfeld/Jed Bernstein"
+      name: "Elie Hirschfeld / Jed Bernstein"
       person_id: "ibdbp-eliehirschfeldjedbernstein"
     - role: "Producer"
-      name: "Spring Sirkin/Ruth Hendel"
+      name: "Spring Sirkin / Ruth Hendel"
       person_id: "ibdbp-springsirkinruthhendel"
     - role: "Producer"
-      name: "Vasi Laurence/Pat Flicker Addiss"
+      name: "Vasi Laurence / Pat Flicker Addiss"
       person_id: "ibdbp-vasilaurencepatflickeraddiss"
     - role: "Producer"
-      name: "Wendy Federman/Jackie Barlia Florin"
+      name: "Wendy Federman / Jackie Barlia Florin"
       person_id: "ibdbp-wendyfedermanjackiebarliaflorin"
-    - role: "Associate Producer"
-      name: "SD Wagner"
-      person_id: "97695"
   crew:
     - role: "assistant stage manager"
       name: "Cynthia Cahill"
@@ -590,6 +603,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "John Bantay"
       person_id: "56834"
+    - role: "Music Copyist"
+      name: "Emily Grishman Music Preparation / Katharine Edmonds / Emily Grishman"
+      person_id: "ibdbp-emilygrishmanmusicpreparationkatharineedmondsemilygrishman"
     - role: "Press Representative"
       name: "Sam+Rudy+Media+Relations"
       person_id: "98185"
@@ -1238,9 +1254,9 @@ No guest appearances recorded.
 | Composer | Heidi Rodewald, Stew |
 | Lyricist | Stew |
 | Music Orchestrations | Heidi Rodewald |
-| Music orchestrated by | Heidi Rodewald, Stew |
 | Musical Supervisor | Heidi Rodewald, Stew |
 | Orchestrations | Stew |
+| Orchestrator | Heidi Rodewald, Stew |
 | composer | Heidi Rodewald |
 | musical supervisor | Heidi Rodewald |
 
@@ -1248,6 +1264,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | William Isaac |
 | Assistant Choreographer | William Isaac |
 | Assistant Director | Stephen Brackett |
 | Choreographer | Karole Armitage |
@@ -1262,10 +1279,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Chloe Chapin |
+| Assistant Costume Design by | Chloe Chapin |
 | Assistant Lighting Design | Aaron Sporer |
+| Assistant Lighting Design by | Aaron Sporer |
 | Assistant Sound Design | Kevin Brubaker |
+| Assistant Sound Design by | Kevin Brubaker |
 | Assistant to the Set Designer | Amanda Stephens, Nathan Koch |
-| Associate Scenic Design | Rod Lemmond |
+| Associate Scenic Design by | Rod Lemmond |
 | Costume Design | Elizabeth Hope Clancy |
 | Costume Designer | Elizabeth Hope Clancy |
 | Lighting Design | Kevin Adams |
@@ -1288,9 +1308,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Producer | John Johnson |
-| Associate Producer | SD Wagner, Sue Wagner |
+| Associate Producer | Sue Wagner |
 | Executive Producer | Joey Parnes |
-| Producer | Barbara &amp; Buddy Freitag, Barbara and Buddy Freitag, Berkeley Repertory Theatre, Bill Kenwright, Bob Boyett, Boyett Ostar Productions, Broadway+Across+America, Chase Mishkin, Elie Hirschfeld, Elie Hirschfeld/Jed Bernstein, Elizabeth I McCann, Elizabeth Ireland McCann, Emily Fisher Landau, Emily Landau, Jacki Barlia Florin, Janet Pailet/Steve Klein, Jed Bernstein, Larry Hirschhorn, Ostar Productions, Patricia Flicker Addiss, Peter May, Ruth Hendel, Spring Sirkin, Spring Sirkin/Ruth Hendel, The Public Theater, The Shubert Organization, Vasi Laurence, Vasi Laurence/Pat Flicker Addiss, Wendy Federman, Wendy Federman/Jackie Barlia Florin |
+| Producer | Barbara &amp; Buddy Freitag, Barbara and Buddy Freitag, Berkeley Repertory Theatre, Bill Kenwright, Bob Boyett, Boyett Ostar Productions, Broadway+Across+America, Chase Mishkin, Elie Hirschfeld, Elie Hirschfeld / Jed Bernstein, Elizabeth I McCann, Elizabeth Ireland McCann, Emily Fisher Landau, Emily Landau, Jacki Barlia Florin, Janet Pailet / Steve Klein, Jed Bernstein, Larry Hirschhorn, Ostar Productions, Patricia Flicker Addiss, Peter May, Ruth Hendel, Spring Sirkin, Spring Sirkin / Ruth Hendel, The Public Theater, The Shubert Organization, Vasi Laurence, Vasi Laurence / Pat Flicker Addiss, Wendy Federman, Wendy Federman / Jackie Barlia Florin |
 | assistant producer | John Johnson |
 | associate producer | SD Wagner |
 | executive producer | Joey Parnes |
@@ -1312,7 +1332,7 @@ No guest appearances recorded.
 | General Manager | Joey Parnes |
 | General Press Representative | Sam Rudy |
 | Interactive Marketing and Website Design | Situation Interactive |
-| Music Copyist | Emily Grishman Music Preparation |
+| Music Copyist | Emily Grishman Music Preparation, Emily Grishman Music Preparation / Katharine Edmonds / Emily Grishman |
 | Musical Coordinator | Seymour Red Press |
 | Pre-Production Photographer | Steve Halin |
 | Press Representative | Charles J. Siedenburg, Dale R. Heller, Robert Lasko, Sam Rudy, Sam+Rudy+Media+Relations |

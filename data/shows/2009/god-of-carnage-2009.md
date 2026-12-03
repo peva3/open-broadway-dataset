@@ -141,11 +141,21 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Annette, Veronica"
+      performer: "Orlagh Cassidy"
+      person_id: "86145"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (original music)"
+      name: "Gary Yershon"
+      person_id: "37789"
+    - department: "music"
+      role: "Composer"
       name: "Gary Yershon"
       person_id: "37789"
     - department: "writing"
@@ -154,6 +164,10 @@ people:
       person_id: "112243"
     - department: "writing"
       role: "Playwright"
+      name: "Yasmina Reza"
+      person_id: "112243"
+    - department: "writing"
+      role: "Writer"
       name: "Yasmina Reza"
       person_id: "112243"
     - department: "direction"
@@ -230,6 +244,38 @@ people:
       person_id: "21358"
     - department: "design"
       role: "Associate Lighting Designer"
+      name: "Ted Mather"
+      person_id: "103246"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Mark Thompson"
+      person_id: "74821"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Mark Thompson"
+      person_id: "74821"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Hugh Vanstone"
+      person_id: "47745"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Simon Baker"
+      person_id: "100271"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Chris Cronin"
+      person_id: "17689"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Nancy Thun"
+      person_id: "83600"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Daryl A Stone"
+      person_id: "21358"
+    - department: "design"
+      role: "Associate Lighting Design by"
       name: "Ted Mather"
       person_id: "103246"
   producers:
@@ -339,6 +385,18 @@ people:
     - role: "Company Manager"
       name: "Doug Gaeta"
       person_id: "25579"
+    - role: "Stage Manager"
+      name: "Kenneth McGee"
+      person_id: "ibdbp-kennethmcgee"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Press Associate"
+      name: "Christine Olver"
+      person_id: "17961"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -929,6 +987,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Alan; Michael | Bruce McCarty | Understudy/Swing |
+| Annette, Veronica | Orlagh Cassidy | Understudy/Swing |
 | Annette; Veronica | Charlotte Maier | Understudy/Swing |
 
 ## Cast Replacements
@@ -945,6 +1004,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Gary Yershon |
 | composer (original music) | Gary Yershon |
 
 ## Direction and Choreography
@@ -960,14 +1020,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design by | Daryl A Stone |
 | Associate Costume Designer | Daryl A Stone |
+| Associate Lighting Design by | Ted Mather |
 | Associate Lighting Designer | Ted Mather |
+| Associate Scenic Design by | Nancy Thun |
 | Associate Scenic Designer | Nancy Thun |
 | Costume Design | Mark Thompson |
+| Costume Designer | Mark Thompson |
 | Lighting Design | Hugh Vanstone |
+| Lighting Designer | Hugh Vanstone |
 | Makeup Consultant | Judy Chin |
 | Scenic Design | Mark Thompson |
+| Scenic Designer | Mark Thompson |
 | Sound Design | Christopher Cronin, Simon Baker |
+| Sound Designer | Chris Cronin, Simon Baker |
 | associate costume designer | Daryl A Stone |
 | associate lighting designer | Ted Mather |
 | associate scenic designer | Nancy Thun |
@@ -986,16 +1053,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Casting | Daniel Swee |
 | Company Manager | Chris Morey, Doug Gaeta |
 | General Manager | David Turner, Stuart Thompson Productions |
 | Interactive Marketing | Situation Interactive |
-| Press Representative | Aperture Public Relations, Chris Boneau, Christine Olver, Kelly Guiod, Susanne Tighe |
+| Press Associate | Christine Olver |
+| Press Representative | Aperture Public Relations, Boneau  Bryan Brown, Chris Boneau, Christine Olver, Kelly Guiod, Susanne Tighe |
 | Production Manager | Aurora Productions |
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | Jill Cordle |
-| Stage Manager | Justin Scribner, Kenneth J McGee |
+| Stage Manager | Justin Scribner, Kenneth J McGee, Kenneth McGee |
 | Vocal Coach | Deborah Hecht |
 | advertising | Inc. Serino Coyne |
 | casting | Daniel Swee |
@@ -1074,6 +1142,7 @@ Before the play begins, two 11-year-old children, Ferdinand Reille and Bruno Val
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [God of Carnage](https://en.wikipedia.org/wiki/God_of_Carnage) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/god-of-carnage-482510): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

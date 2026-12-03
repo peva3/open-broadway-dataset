@@ -116,7 +116,7 @@ people:
       name: "Rob Bowman"
       person_id: "93589"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "John Oddo"
       person_id: "58267"
     - department: "music"
@@ -232,27 +232,27 @@ people:
       name: "Peter Fitzgerald"
       person_id: "89144"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Mike Carnahan"
       person_id: "ibdbp-mikecarnahan"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Heather Dunbar"
       person_id: "44852"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Ryan O'Gara"
       person_id: "97551"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Hillary Noxon"
       person_id: "ibdbp-hillarynoxon"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Domonic Sack"
       person_id: "23896"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Aimee B Dombo"
       person_id: "1486"
   producers:
@@ -344,23 +344,17 @@ people:
       name: "Rae Rothfield"
       person_id: "pbp-raerothfield"
     - role: "Producer"
-      name: "Jamie deRoy/Remmel T. Dickinson"
+      name: "Jamie deRoy / Remmel T. Dickinson"
       person_id: "ibdbp-jamiederoyremmeltdickinson"
     - role: "Producer"
-      name: "Richard Winkler/Dan Frishwasser"
+      name: "Richard Winkler / Dan Frishwasser"
       person_id: "ibdbp-richardwinklerdanfrishwasser"
     - role: "Producer"
       name: "Christopher Hart Productions"
       person_id: "ibdbp-christopherhartproductions"
     - role: "Producer"
-      name: "Barry and Carole Kaye/Irv Welzer"
+      name: "Barry and Carole Kaye / Irv Welzer"
       person_id: "ibdbp-barryandcarolekayeirvwelzer"
-    - role: "Producer"
-      name: "Stein & Gunderson Productions"
-      person_id: "ibdbp-steingundersonproductions"
-    - role: "Producer"
-      name: "WenSheJack Productions"
-      person_id: "ibdbp-wenshejackproductions"
   crew:
     - role: "general press representative"
       name: "Jeffrey Richards Associates"
@@ -413,9 +407,18 @@ people:
     - role: "General Manager"
       name: "Stuart Thompson Productions"
       person_id: "101875"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
+    - role: "Technical Supervisor"
+      name: "Neil Mazzella"
+      person_id: "84144"
     - role: "Production Manager"
       name: "Hudson Theatrical Associates"
       person_id: "47629"
+    - role: "Musical Coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
@@ -633,9 +636,9 @@ No guest appearances recorded.
 | --- | --- |
 | Conductor | Rob Bowman |
 | Music Supervisor | Rob Bowman |
-| Music orchestrated by | John Oddo |
 | Musical Supervisor | Rob Bowman |
 | Orchestrations | John Oddo |
+| Orchestrator | John Oddo |
 
 ## Direction and Choreography
 
@@ -650,17 +653,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Aimee B Dombo |
+| Assistant Costume Design by | Aimee B Dombo |
 | Assistant Costume Designer | Aimee B Dombo |
-| Assistant Scenic Design | Hillary Noxon |
+| Assistant Scenic Design by | Hillary Noxon |
 | Assistant Scenic Designer | Hilary Noxon |
-| Assistant Sound Design | Domonic Sack |
+| Assistant Sound Design by | Domonic Sack |
 | Assistant Sound Designer | Domonic Sack |
-| Associate Costume Design | Heather Dunbar |
+| Associate Costume Design by | Heather Dunbar |
 | Associate Costume Designer | Heather Dunbar |
-| Associate Lighting Design | Ryan O'Gara |
+| Associate Lighting Design by | Ryan O'Gara |
 | Associate Lighting Designer | Ryan O'Gara |
-| Associate Scenic Design | Mike Carnahan |
+| Associate Scenic Design by | Mike Carnahan |
 | Associate Scenic Designer | Michael Carnahan |
 | Costume Design | Anna Louizos |
 | Costume Designer | Anna Louizos |
@@ -677,7 +680,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Jeremy Scott Blaustein, Rae Rothfield |
-| Producer | Barry &amp; Carole Kaye, Barry and Carole Kaye/Irv Welzer, CTM Media Group, Cheryl Lachowicz, Chris Yegen, Christopher Hart, Christopher Hart Productions, Dan Frishwasser, Eagle Productions LLC, Irving Welzer, Jacki Barlia Florin, James Gunderson, Jamie deRoy, Jamie deRoy/Remmel T. Dickinson, Jeffrey Richards, Jerry Frankel, Joan Stein, Jon Bierman, Judith Resnick, Mallory Factor, Michael Filerman, Mickey Conlon, Remmel T. Dickinson, Richard Winkler, Richard Winkler/Dan Frishwasser, Sheila Steinberg, Stein & Gunderson Productions, Stewart F. Lane/Bonnie Comley, Terrie J. Lootens, Terry Allen Kramer, WenSheJack Productions, Wendy Federman |
+| Producer | Barry &amp; Carole Kaye, Barry and Carole Kaye / Irv Welzer, CTM Media Group, Cheryl Lachowicz, Chris Yegen, Christopher Hart, Christopher Hart Productions, Dan Frishwasser, Eagle Productions LLC, Irving Welzer, Jacki Barlia Florin, James Gunderson, Jamie deRoy, Jamie deRoy / Remmel T. Dickinson, Jeffrey Richards, Jerry Frankel, Joan Stein, Jon Bierman, Judith Resnick, Mallory Factor, Michael Filerman, Mickey Conlon, Remmel T. Dickinson, Richard Winkler, Richard Winkler / Dan Frishwasser, Sheila Steinberg, Stewart F. Lane/Bonnie Comley, Terrie J. Lootens, Terry Allen Kramer, Wendy Federman |
 | producer | Jeffrey Richards |
 
 ## Stage Crew
@@ -691,12 +694,14 @@ No guest appearances recorded.
 | General Manager | Stuart Thompson Productions |
 | General Press Representative | Alana Karpoff, Irene Gandy, Jeffrey Richards Associates |
 | Interactive Marketing | Situation Interactive |
+| Musical Coordinator | Michael Keller |
 | Press Associate | Elon Rutberg |
 | Press Representative | Diana Rissetto, Elon Rutberg |
 | Production Manager | Hudson Theatrical Associates |
 | Production Stage Manager | James W Gibbs |
 | Properties Coordinator | Kathy FabianPropstar |
 | Stage Manager | Francesca Russell |
+| Technical Supervisor | Hudson Theatrical Associates, Neil Mazzella |
 | general manager | Stuart Thompson |
 | general press representative | Jeffrey Richards Associates |
 | production manager | Neil Mazzella |

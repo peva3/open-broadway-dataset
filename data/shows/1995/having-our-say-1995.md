@@ -71,6 +71,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Miss Sadie Delany"
+      performer: "Delores Mitchell"
+      person_id: "ibdbp-deloresmitchell"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Bessie Delany"
+      performer: "Lizan Mitchell"
+      person_id: "68164"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -80,10 +92,6 @@ people:
       person_id: "8078"
     - department: "music"
       role: "Incidental Music"
-      name: "Baikida Carroll"
-      person_id: "8078"
-    - department: "music"
-      role: "Incidental music by"
       name: "Baikida Carroll"
       person_id: "8078"
     - department: "writing"
@@ -187,11 +195,11 @@ people:
       name: "Paul Vershbow"
       person_id: "88064"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Matthew Bliss"
       person_id: "pbp-matthewbliss"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "David J. Lander"
       person_id: "ibdbp-davidjlander"
   producers:
@@ -262,6 +270,12 @@ people:
     - role: "Production Stage Manager"
       name: "Karen Armstrong"
       person_id: "61756"
+    - role: "Associate Technical Supervisor"
+      name: "Don Gilmore"
+      person_id: "23972"
+    - role: "Associate Technical Supervisor"
+      name: "Laura Brown"
+      person_id: "ibdbp-laurabrown"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -635,8 +649,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Dr. Bessie Delany | Lizan Mitchell | Understudy/Swing |
 | Dr. Bessie Delany | Novella Nelson | Understudy/Swing |
 | Miss Sadie Delany | Frances Foster | Understudy/Swing |
+| Miss Sadie Delany | Delores Mitchell | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -651,7 +667,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Baikida Carroll |
-| Incidental music by | Baikida Carroll |
 | composer (incidental music) | Baikida Carroll |
 
 ## Direction and Choreography
@@ -667,8 +682,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | David J. Lander |
-| Assistant Scenic Design | Matthew Bliss |
+| Assistant Lighting Design by | David J. Lander |
+| Assistant Scenic Design by | Matthew Bliss |
 | Costume Design | Judy Dearing |
 | Costume Designer | Judy Dearing |
 | Hair Designer | Denise O'Brien |
@@ -702,6 +717,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Associate Technical Supervisor | Don Gilmore, Laura Brown |
 | Company Manager | Lisa M Poyer |
 | General Manager | Robert Cole Productions, Inc. |
 | Marketing Manager | Karen Zornow |

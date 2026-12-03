@@ -429,6 +429,10 @@ people:
       name: "JR Conklin"
       person_id: "49976"
     - department: "design"
+      role: "Scenic Designer"
+      name: "Riccardo Hernandez"
+      person_id: "92430"
+    - department: "design"
       role: "Costume Designer"
       name: "Toni Leslie James"
       person_id: "105802"
@@ -440,6 +444,10 @@ people:
       role: "Sound Designer"
       name: "Dan Moses Schreier"
       person_id: "20711"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Edward Pierce"
+      person_id: "28208"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -887,6 +895,7 @@ No guest appearances recorded.
 | Assistant Costume Design | Bonnie McCoy, Kristin Pondy |
 | Assistant Lighting Design | John Lasiter |
 | Assistant Scenic Design | Edward Pierce |
+| Assistant Scenic Design by | Edward Pierce |
 | Assistant Sound Design | JR Conklin |
 | Associate Costume Design | Markas Henry, Veronica Worts |
 | Associate Lighting Design | David Weiner |
@@ -895,6 +904,7 @@ No guest appearances recorded.
 | Lighting Design | Paul Gallo |
 | Lighting Designer | Paul Gallo |
 | Scenic Design | Riccardo Hernandez |
+| Scenic Designer | Riccardo Hernandez |
 | Sound Design | Dan Moses Schreier |
 | Sound Designer | Dan Moses Schreier |
 | costume designer | Toni Leslie James |

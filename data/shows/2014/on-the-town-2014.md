@@ -645,6 +645,14 @@ people:
       role: "Book Writer"
       name: "Adolph Green"
       person_id: "1121"
+    - department: "writing"
+      role: "Additional material by"
+      name: "Robert Cary"
+      person_id: "93860"
+    - department: "writing"
+      role: "Additional material by"
+      name: "Jonathan Tolins"
+      person_id: "59209"
     - department: "direction"
       role: "director"
       name: "John Rando"
@@ -681,6 +689,14 @@ people:
       role: "Original 1944 production of \"On the Town\" was choreographed by"
       name: "Jerome Robbins"
       person_id: "54836"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Greg Graham"
+      person_id: "41883"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Chip Abbott"
+      person_id: "17629"
     - department: "design"
       role: "scenic design"
       name: "Beowulf Boritt"
@@ -794,39 +810,39 @@ people:
       name: "Beowulf Boritt"
       person_id: "9520"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Alexis Distler"
       person_id: "2804"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Jason Lajka"
       person_id: "pbp-jasonlajka"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Grant Wilcoxen"
       person_id: "pbp-grantwilcoxen"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Rory Powers"
       person_id: "95897"
     - department: "design"
-      role: "Associate Projection Design"
+      role: "Associate Projection Design by"
       name: "Caite Hevner Kemp"
       person_id: "ibdbp-caitehevnerkemp"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Rachel Attridge"
       person_id: "90824"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Patrick Bevilacqua"
       person_id: "87147"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Greg Goff"
       person_id: "pbp-greggoff"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Ken Goodwin"
       person_id: "pbp-kengoodwin"
   producers:
@@ -888,7 +904,7 @@ people:
       name: "Neal Rubinstein/Jeremy Handelman"
       person_id: "pbp-nealrubinsteinjeremyhandelman"
     - role: "Producer"
-      name: "Allan S. Gordon/Adam S. Gordon"
+      name: "Allan S. Gordon / Adam S. Gordon"
       person_id: "ibdbp-allansgordonadamsgordon"
     - role: "Producer"
       name: "Lizbeth Bintz"
@@ -911,33 +927,6 @@ people:
     - role: "Associate Producer"
       name: "Daniel Rakowski"
       person_id: "21048"
-    - role: "Producer"
-      name: "Howard & Janet Kagan"
-      person_id: "ibdbp-howardjanetkagan"
-    - role: "Producer"
-      name: "Mahoney/Alden/Badway"
-      person_id: "ibdbp-mahoneyaldenbadway"
-    - role: "Producer"
-      name: "Ambassador Theatre Group"
-      person_id: "ibdbp-ambassadortheatregroup"
-    - role: "Producer"
-      name: "Brunish & Trinchero"
-      person_id: "ibdbp-brunishtrinchero"
-    - role: "Producer"
-      name: "LaRuffa & Hinderliter"
-      person_id: "ibdbp-laruffahinderliter"
-    - role: "Producer"
-      name: "Rubinstein/Handelman"
-      person_id: "ibdbp-rubinsteinhandelman"
-    - role: "Producer"
-      name: "24 Hour Adventure Production"
-      person_id: "ibdbp-24houradventureproduction"
-    - role: "Producer"
-      name: "A & A Gordon"
-      person_id: "ibdbp-aagordon"
-    - role: "Producer"
-      name: "Matt Ross/Ben Feldman/Pamela Cooper"
-      person_id: "ibdbp-mattrossbenfeldmanpamelacooper"
   crew:
     - role: "general manager"
       name: "Foresight Theatrical"
@@ -1023,9 +1012,18 @@ people:
     - role: "Press Representative"
       name: "Stacey Abeles"
       person_id: "pbp-staceyabeles"
+    - role: "Lighting Programmer"
+      name: "Timothy F Rogers"
+      person_id: "105052"
     - role: "General Manager"
       name: "Foresight Theatrical"
       person_id: "34423"
+    - role: "Technical Supervisor"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "Casting"
       name: "Duncan Stewart, C.S.A."
       person_id: "ibdbp-duncanstewartcsa"
@@ -1131,7 +1129,7 @@ people:
       chair: null
     - instrument: "Violin"
       performer: "Ashley Horne"
-      person_id: "pbp-ashleyhorne"
+      person_id: "ibdbp-ashleyhorne"
       chair: null
     - instrument: "Violin"
       performer: "Susan French"
@@ -2008,8 +2006,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Chip Abbott |
 | Assistant Choreographer | Chip Abbott |
 | Assistant Director | Sash Bischoff |
+| Associate Choreographed by | Greg Graham |
 | Associate Choreographer | Greg Graham |
 | Choreographer | Joshua Bergasse |
 | Director | John Rando |
@@ -2022,20 +2022,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Patrick Bevilacqua, Rachel Attridge |
+| Assistant Costume Design by | Patrick Bevilacqua, Rachel Attridge |
 | Assistant Costume Designer | Patrick Bevilacqua, Rachel Attridge |
-| Assistant Lighting Design | Greg Goff |
+| Assistant Lighting Design by | Greg Goff |
 | Assistant Lighting Designer | Greg Goff |
 | Assistant Projection/Video Designer | Christopher Ash |
-| Assistant Sound Design | Ken Goodwin |
+| Assistant Sound Design by | Ken Goodwin |
 | Assistant Sound Designer | Ken Goodwin |
-| Associate Costume Design | Rory Powers |
+| Associate Costume Design by | Rory Powers |
 | Associate Costume Designer | Rory Powers |
-| Associate Lighting Design | Grant Wilcoxen |
+| Associate Lighting Design by | Grant Wilcoxen |
 | Associate Lighting Designer | Grant Wilcoxen |
-| Associate Projection Design | Caite Hevner Kemp |
+| Associate Projection Design by | Caite Hevner Kemp |
 | Associate Projection Designer | Caite Hevner |
-| Associate Scenic Design | Alexis Distler, Jason Lajka |
+| Associate Scenic Design by | Alexis Distler, Jason Lajka |
 | Associate Scenic Designer | Alexis Distler, Jason Lajka |
 | Costume Design | Jess Goldstein |
 | Costume Designer | Jess Goldstein |
@@ -2061,7 +2061,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Daniel Rakowski |
-| Producer | 24 Hour Adventure Production, A & A Gordon, ATG Entertainment, Allan S. Gordon/Adam S. Gordon, Ambassador Theatre Group, Barrington Stage Company, Ben Feldman, Bruce Robert Harris and Jack W. Batman, Brunish & Trinchero, Corey Brunish and Brisa Trinchero, Dennis Grimaldi/Robert Sher/Mary Maggio/Hello Entertainment, Dominick LaRuffa Jr. &amp; Rob Hinderliter, Howard & Janet Kagan, Howard &amp; Janet Kagan, Ken Mahoney/Michael A. Alden/Dale Badway, Kim Schall, LaRuffa & Hinderliter, Lizbeth Bintz, Mahoney/Alden/Badway, Margie and Bryan Weingarten, Matt Ross, Matt Ross/Ben Feldman/Pamela Cooper, Michael J. Moritz, Jr., Michael Rubenstein, Neal Rubinstein/Jeremy Handelman, Nigel Lythgoe, Pamela Cooper, Paula Marie Black, Riki Kane Larimer, Rubinstein/Handelman, Severn Partners Entertainment, Stephanie Rosenberg, Terry/Louise/Chris Lingner |
+| Producer | ATG Entertainment, Allan S. Gordon / Adam S. Gordon, Barrington Stage Company, Ben Feldman, Bruce Robert Harris and Jack W. Batman, Corey Brunish and Brisa Trinchero, Dennis Grimaldi/Robert Sher/Mary Maggio/Hello Entertainment, Dominick LaRuffa Jr. &amp; Rob Hinderliter, Howard &amp; Janet Kagan, Ken Mahoney/Michael A. Alden/Dale Badway, Kim Schall, Lizbeth Bintz, Margie and Bryan Weingarten, Matt Ross, Michael J. Moritz, Jr., Michael Rubenstein, Neal Rubinstein/Jeremy Handelman, Nigel Lythgoe, Pamela Cooper, Paula Marie Black, Riki Kane Larimer, Severn Partners Entertainment, Stephanie Rosenberg, Terry/Louise/Chris Lingner |
 | associate producer | Daniel Rakowski |
 | producer | Bryan Weingarten |
 
@@ -2079,11 +2079,14 @@ No guest appearances recorded.
 | Dance Captain | Chip Abbott, Paloma Garcia Lee |
 | General Manager | Foresight Theatrical |
 | General Press Representative | Print Shop PR |
+| Lighting Programmer | Timothy F Rogers |
 | Marketing | SPOTCo, Inc. |
+| Musical Coordinator | John Miller |
 | Press Representative | Claire Wojciechowski, Matt Ross, Matt Ross Public Relations, Nancy Alligood, Nicole Capatasto, Stacey Abeles |
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | Bonnie L Becker, Matthew Aaron Stern |
 | Stage Manager | Charlene Speyerer, Scott Rowen |
+| Technical Supervisor | Juniper Street Productions |
 | general manager | Foresight Theatrical |
 
 ## Orchestra

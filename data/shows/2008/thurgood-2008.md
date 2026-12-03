@@ -170,6 +170,26 @@ people:
       name: "Elaine McCarthy"
       person_id: "28909"
     - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Warren Karp"
+      person_id: "109519"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Michael Barczys"
+      person_id: "78444"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Christina Bullard"
+      person_id: "17856"
+    - department: "design"
+      role: "Assistant Projection Design by"
+      name: "Shawn E Boyle"
+      person_id: "99586"
+    - department: "design"
       role: "Projection Programmer"
       name: "Randolph S Briggs"
       person_id: "91337"
@@ -229,10 +249,10 @@ people:
       name: "Amy Nederlander"
       person_id: "pbp-amynederlander"
     - role: "Producer"
-      name: "Bill Rollnick/Nancy Ellison Rollnick"
+      name: "Bill Rollnick / Nancy Ellison Rollnick"
       person_id: "ibdbp-billrollnicknancyellisonrollnick"
     - role: "Producer"
-      name: "Daryl Roth/Debra Black"
+      name: "Daryl Roth / Debra Black"
       person_id: "ibdbp-darylrothdebrablack"
   crew:
     - role: "general manager"
@@ -295,6 +315,9 @@ people:
     - role: "Advertising"
       name: "Eliran Murphy Group"
       person_id: "pbp-eliranmurphygroup"
+    - role: "Moving Light Programmer"
+      name: "Drew Scott"
+      person_id: "ibdbp-drewscott"
     - role: "Advertising"
       name: "The Eliran Murphy Group, Ltd."
       person_id: "ibdbp-theeliranmurphygroupltd"
@@ -595,10 +618,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Christina Bullard |
+| Assistant Costume Design by | Christina Bullard |
 | Assistant Projection Design | Shawn E Boyle |
+| Assistant Projection Design by | Shawn E Boyle |
 | Associate Lighting Design | Michael Barczys |
+| Associate Lighting Design by | Michael Barczys |
 | Associate Scenic Design | Warren Karp |
+| Associate Scenic Design by | Warren Karp |
 | Associate Sound Design | Christopher Cronin |
+| Associate Sound Design by | Christopher Cronin |
 | Costume Design | Jane Greenwood |
 | Costume Designer | Jane Greenwood |
 | Lighting Design | Brian Nason |
@@ -625,7 +653,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Amy Nederlander, Bill Rollnick, Bill Rollnick/Nancy Ellison Rollnick, Daryl Roth, Daryl Roth/Debra Black, Debra Black, Eric Falkenstein, JAM Theatricals, James D'Orta, Jamie deRoy, Lawrence Horowitz, Matt Murphy, Max OnStage, Nancy Ellison Rollnick, Roy Furman, The Shubert Organization, Vernon Jordan |
+| Producer | Amy Nederlander, Bill Rollnick, Bill Rollnick / Nancy Ellison Rollnick, Daryl Roth, Daryl Roth / Debra Black, Debra Black, Eric Falkenstein, JAM Theatricals, James D'Orta, Jamie deRoy, Lawrence Horowitz, Matt Murphy, Max OnStage, Nancy Ellison Rollnick, Roy Furman, The Shubert Organization, Vernon Jordan |
 | producer | JAM Theatricals |
 | producer (in association with) | Ostar Productions |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -640,6 +668,7 @@ No music credits recorded.
 | General Manager | Alan Wasser, Allan Williams |
 | General Press Representative | Fifteen Minutes Public Relations |
 | Marketing | Type A Marketing |
+| Moving Light Programmer | Drew Scott |
 | Press Representative | Clifton Guterman, Cory Martin, Fifteen Minutes PR, Pete Sanders |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | Marti McIntosh |

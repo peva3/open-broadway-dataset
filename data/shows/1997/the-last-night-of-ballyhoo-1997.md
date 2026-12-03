@@ -252,10 +252,6 @@ people:
       role: "Assistant Director"
       name: "Christopher C Wigle"
       person_id: "18032"
-    - department: "direction"
-      role: "Assistant Director"
-      name: "Christopher Wigle"
-      person_id: "18176"
     - department: "design"
       role: "associate costume designer"
       name: "Ilona Somogyi"
@@ -337,17 +333,25 @@ people:
       name: "Tony Meola"
       person_id: "105935"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Ilona Somogyi"
       person_id: "48154"
     - department: "design"
-      role: "Assistant Lighting Design"
-      name: "Kenneth L Schutz"
-      person_id: "63381"
-    - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Marie Renee Foucher"
       person_id: "73672"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Shelley Barclay"
+      person_id: "99706"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Rob Odorisio"
+      person_id: "pbp-robodorisio"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Kenneth L Schutz"
+      person_id: "63381"
   producers:
     - role: "producer"
       name: "Liz Oliver"
@@ -1190,7 +1194,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Director | Christopher C Wigle, Christopher Wigle |
+| Assistant Director | Christopher C Wigle |
 | Director | Ron Lagomarsino |
 | assistant director | Christopher Wigle |
 | director | Ron Lagomarsino |
@@ -1199,12 +1203,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Kenneth L Schutz |
+| Assistant Lighting Design by | Kenneth L Schutz |
 | Assistant Lighting Designer | Kenneth L Schutz |
+| Assistant Scenic Design by | Rob Odorisio, Shelley Barclay |
 | Assistant Set Designer | Rob Odorisio, Shelley Barclay |
-| Associate Costume Design | Ilona Somogyi |
+| Associate Costume Design by | Ilona Somogyi |
 | Associate Costume Designer | Ilona Somogyi |
-| Associate Sound Design | Marie Renee Foucher |
+| Associate Sound Design by | Marie Renee Foucher |
 | Associate Sound Designer | Marie Renee Foucher |
 | Costume Design | Jane Greenwood |
 | Costume Designer | Jane Greenwood |

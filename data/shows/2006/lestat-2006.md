@@ -585,47 +585,47 @@ people:
       name: "Angelina Avallone"
       person_id: "5008"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Bryan Johnson"
       person_id: "13302"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Shoko Kambara"
       person_id: "99984"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Michael Auszura"
       person_id: "pbp-michaelauszura"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Raul Abrego"
       person_id: "91442"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Court Watson"
       person_id: "19887"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Philip Rosenberg"
       person_id: "89833"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Patricia Nichols"
       person_id: "87071"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Brian Hsieh"
       person_id: "12875"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Maiko Matsushima"
       person_id: "71700"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Nancy Palmatier"
       person_id: "83559"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Amy Clark"
       person_id: "4349"
     - department: "design"
@@ -766,6 +766,9 @@ people:
     - role: "Production Photographer"
       name: "Paul Kolnik"
       person_id: "87759"
+    - role: "Automated Lights Programmer"
+      name: "David Arch"
+      person_id: "21499"
     - role: "General Manager"
       name: "Alan Wasser Associates"
       person_id: "1954"
@@ -775,6 +778,12 @@ people:
     - role: "Company Manager"
       name: "Mark D Shacket"
       person_id: "74606"
+    - role: "Technical Supervisor"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "Press Representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
@@ -921,6 +930,10 @@ people:
     - instrument: "Violin"
       performer: "Cecilia Hobbs Gardner"
       person_id: "15668"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Dale Stuckenbruck"
+      person_id: "20546"
       chair: null
     - instrument: "Violin"
       performer: "Natalie Cenovia Cummins"
@@ -1226,21 +1239,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Amy Clark |
+| Assistant Costume Design by | Amy Clark |
 | Assistant Costume Designer | Amy Clark |
-| Assistant Lighting Design | Patricia Nichols |
+| Assistant Lighting Design by | Patricia Nichols |
 | Assistant Lighting Designer | Patricia Nichols |
 | Assistant Projections Coordinator | C. Andrew Bauer |
-| Assistant Scenic Design | Court Watson, Michael Auszura, Raul Abrego, Shoko Kambara |
+| Assistant Scenic Design by | Court Watson, Michael Auszura, Raul Abrego, Shoko Kambara |
 | Assistant Scenic Designer | Court Watson, Michael Auszura, Raul Abrego, Shoko Kambara |
-| Assistant Sound Design | Brian Hsieh |
+| Assistant Sound Design by | Brian Hsieh |
 | Assistant Sound Designer | Brian Hsieh |
 | Assistant. Projections Coordinator | Andrew Bauer |
-| Associate Costume Design | Maiko Matsushima, Nancy Palmatier |
+| Associate Costume Design by | Maiko Matsushima, Nancy Palmatier |
 | Associate Costume Designer | Maiko Matsushima, Nancy Palmatier |
-| Associate Lighting Design | Philip Rosenberg |
+| Associate Lighting Design by | Philip Rosenberg |
 | Associate Lighting Designer | Philip S Rosenberg |
-| Associate Scenic Design | Bryan Johnson |
+| Associate Scenic Design by | Bryan Johnson |
 | Associate Scenic Designer | Bryan Johnson |
 | Costume Design | Susan Hilferty |
 | Costume Designer | Susan Hilferty |
@@ -1287,6 +1300,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | Kimberly Russell |
 | Associate Company Manager | Maria Mazza |
 | Associate General Manager | Aaron Lustbader |
+| Automated Lights Programmer | David Arch |
 | Casting | Jay Binder, Mark Brandon |
 | Company Manager | Mark D Shacket, Mark Shacket |
 | Dance Captain | Sarah Solie |
@@ -1295,11 +1309,13 @@ No guest appearances recorded.
 | General Press Representative | Barlow Hartman |
 | Marketing | TMG - The Marketing Group |
 | Music Preparation | Chelsea Music Services, Inc. |
+| Musical Coordinator | John Miller |
 | Press Representative | Andy Snyder, Barlow Hartman Public Relations, John Barlow, Michael Hartman, Wayne Wolfe |
 | Production Photographer | Paul Kolnik |
 | Production Stage Manager | Bonnie L Becker |
 | Stage Manager | J Philip Bassett |
 | Synthesizer Programmer | Guy Babylon |
+| Technical Supervisor | Juniper Street Productions |
 | Website Design/Online Marketing | Damian Bazadona, Ian Bennett, Sara Fitzpatrick, Situation Interactive, Situation Marketing |
 | advertising | Inc. Spotco |
 | assistant stage manager | Kimberly Russell |
@@ -1328,6 +1344,7 @@ No guest appearances recorded.
 | --- | --- |
 | Bass | Brian Hamm |
 | Cello | Chungsun Kim, Stephanie Cummins |
+| Concert Master | Dale Stuckenbruck |
 | Concertmaster | Martin Agee |
 | Drums/Percussion | Dave Ratajczak |
 | Flute/Clarinet | Chuck Wilson |

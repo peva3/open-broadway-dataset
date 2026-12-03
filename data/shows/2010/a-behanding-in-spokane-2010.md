@@ -227,7 +227,7 @@ people:
       name: "Brian MacDevitt"
       person_id: "12901"
     - department: "design"
-      role: "Original Music & Sound Design by"
+      role: "Sound Designer"
       name: "David Van+Tieghem"
       person_id: "22374"
     - department: "design"
@@ -235,23 +235,23 @@ people:
       name: "Angelina Avallone"
       person_id: "5008"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Antje Ellermann"
       person_id: "6288"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Valerie Marcus Ramshur"
       person_id: "106616"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Jennifer Schriever"
       person_id: "54603"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "David Sanderson"
       person_id: "22248"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Lauren Alvarez"
       person_id: "65057"
   producers:
@@ -364,12 +364,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
-    - role: "General Manager"
-      name: "Nina Lannan Associates"
-      person_id: "pbp-ninalannanassociates"
-    - role: "General Manager"
-      name: "Maggie Brohn"
-      person_id: "71617"
+    - role: "Technical Supervisor"
+      name: "Theatersmith, Inc."
+      person_id: "ibdbp-theatersmithinc"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
@@ -660,15 +657,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Scenic Design | Lauren Alvarez |
+| Assistant Scenic Design by | Lauren Alvarez |
 | Assistant Scenic Designer | Lauren Alvarez |
-| Associate Costume Design | Valerie Marcus Ramshur |
+| Associate Costume Design by | Valerie Marcus Ramshur |
 | Associate Costume Designer | Valerie Marcus Ramshur |
-| Associate Lighting Design | Jennifer Schriever |
+| Associate Lighting Design by | Jennifer Schriever |
 | Associate Lighting Designer | Jen Schriever |
-| Associate Scenic Design | Antje Ellermann |
+| Associate Scenic Design by | Antje Ellermann |
 | Associate Scenic Designer | Antje Ellermann |
-| Associate Sound Design | David Sanderson |
+| Associate Sound Design by | David Sanderson |
 | Associate Sound Designer | David Sanderson |
 | Costume Design | Scott Pask |
 | Costume Designer | Scott Pask |
@@ -677,9 +674,9 @@ No music credits recorded.
 | Make-Up Design | Angelina Avallone |
 | Make-up Designer | Angelina Avallone |
 | Original Music & Sound Design | David Van+Tieghem |
-| Original Music & Sound Design by | David Van+Tieghem |
 | Scenic Design | Scott Pask |
 | Scenic Designer | Scott Pask |
+| Sound Designer | David Van+Tieghem |
 | assistant scenic designer | Lauren Alvarez |
 | associate costume designer | Valerie Marcus Ramshur |
 | associate lighting designer | Jennifer Schriever |
@@ -708,13 +705,13 @@ No music credits recorded.
 | Associate Company Manager | Steve Dow |
 | Casting | Jim Carnahan |
 | Company Manager | Beverly Edwards |
-| General Manager | Maggie Brohn, Nina Lannan Associates |
 | General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Press Associate | Christine Olver |
 | Press Representative | Chris Boneau, Christine Olver, Susanne Tighe |
 | Production Stage Manager | Frank Lombardi |
 | Properties Coordinator | Kathy FabianPropstar |
 | Stage Manager | Lisa Buxbaum |
+| Technical Supervisor | Theatersmith, Inc. |
 | Website Design/Online Marketing Strategy | SpotCo |
 | advertising | Inc. Spotco |
 | associate company manager | Steve Dow |

@@ -280,9 +280,9 @@ people:
       name: "Jim Osorno"
       person_id: "55532"
     - department: "direction"
-      role: "Associate Director"
-      name: "Matt August"
-      person_id: "76545"
+      role: "Associate Choreographed by"
+      name: "Jim Osorno"
+      person_id: "55532"
     - department: "design"
       role: "associate sound designer"
       name: "Jason Strangfeld"
@@ -383,6 +383,22 @@ people:
       role: "Sound Designer"
       name: "Jon Weston"
       person_id: "59075"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Kip Marsh"
+      person_id: "63899"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Lara Dubin"
+      person_id: "64611"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Jason Strangfeld"
+      person_id: "53194"
+    - department: "design"
+      role: "Associate Projection Design by"
+      name: "Paul Vershbow"
+      person_id: "88064"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -499,6 +515,12 @@ people:
     - role: "Advertising"
       name: "Rave Advertising"
       person_id: "pbp-raveadvertising"
+    - role: "Technical Supervisor"
+      name: "Theatresmith Inc"
+      person_id: "103998"
+    - role: "Music Preparation"
+      name: "JoAnne Kane Music Preparation"
+      person_id: "ibdbp-joannekanemusicpreparation"
     - role: "Casting"
       name: "Tara Rubin Casting"
       person_id: "103089"
@@ -508,6 +530,9 @@ people:
     - role: "Press Representative"
       name: "The Publicity Office"
       person_id: "103886"
+    - role: "Creative Consultant"
+      name: "Mary Pat Walsh"
+      person_id: "76165"
   orchestra:
     - instrument: "guitar/banjo/ukelele"
       performer: "Brian Koonin"
@@ -782,8 +807,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Jim Osorno |
 | Associate Choreographer | Jim Osorno |
-| Associate Director | Mathew August, Matt August |
+| Associate Director | Mathew August |
 | Choreographer | Jerry Mitchell |
 | Director | Jack O'Brien |
 | associate choreographer | Jim Osorno |
@@ -800,9 +826,13 @@ No guest appearances recorded.
 | Assistant Lighting Design in San Diego | Travis C. Richardson |
 | Assistant Scenic Design in San Diego | Amanda Stephens |
 | Associate Lighting Design | Lara Dubin |
+| Associate Lighting Design by | Lara Dubin |
 | Associate Projection Design | Paul Vershbow |
+| Associate Projection Design by | Paul Vershbow |
 | Associate Scenic Design | Kip Marsh |
+| Associate Scenic Design by | Kip Marsh |
 | Associate Sound Design | Jason Strangfeld |
+| Associate Sound Design by | Jason Strangfeld |
 | Costume Design | Robert Morgan |
 | Costume Designer | Robert Morgan |
 | Lighting Design | Kenneth Posner |
@@ -839,17 +869,18 @@ No guest appearances recorded.
 | Associate General Manager | Maggie Edelman |
 | Casting | Tara Rubin Casting, The TRC Company |
 | Company Manager | LA Glassburn |
+| Creative Consultant | Mary Pat Walsh |
 | Dance Captain | Jim Osorno |
 | General Manager | Nina Lannan Associates |
 | General Press Representative | The Publicity Office |
 | Marketing | The Nancy Richards Group |
-| Music Preparation | JoAnn Kane Music Service |
+| Music Preparation | JoAnn Kane Music Service, JoAnne Kane Music Preparation |
 | Musical Coordinator | Michael Keller |
 | Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski, The Publicity Office |
 | Production Stage Manager | Evan Ensign |
 | Stage Manager | Jim Woolley, Joel Rosen |
 | Synthesizer Programmer | Bruce Samuels |
-| Technical Supervisor | Full Stage Productions, LLC |
+| Technical Supervisor | Full Stage Productions, LLC, Theatresmith Inc |
 | assistant company manager | Benny Burnett |
 | associate general manager | Maggie Edelman |
 | casting | Tara Rubin Casting |

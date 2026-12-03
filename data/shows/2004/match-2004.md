@@ -218,15 +218,15 @@ people:
       name: "Jerry M Yager"
       person_id: "54974"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Vicki Davis"
       person_id: "107096"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Tracy Christensen"
       person_id: "106065"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Charles Pennebaker"
       person_id: "16828"
     - department: "design"
@@ -271,9 +271,6 @@ people:
     - role: "Associate Producer"
       name: "Clint Bond Jr."
       person_id: "19141"
-    - role: "Associate Producer"
-      name: "Edward Nelson"
-      person_id: "28171"
   crew:
     - role: "production stage manager"
       name: "\"Spook\" Andrea Testani"
@@ -353,12 +350,18 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Stage Manager"
+      name: "Andrea \"Spook\" Testani"
+      person_id: "ibdbp-andreaspooktestani"
     - role: "Casting"
       name: "Bernard Telsey Casting, Inc."
       person_id: "ibdbp-bernardtelseycastinginc"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "Assistant to Nicholas Martin"
+      name: "Henry Wishcamper"
+      person_id: "46464"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
@@ -615,14 +618,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Tracy Christensen |
+| Assistant Costume Design by | Tracy Christensen |
 | Assistant Costume Designer | Tracy Christensen |
 | Assistant Lighting Designer | Charles Pennebaker |
-| Assistant Scenic Design | Vicki Davis |
+| Assistant Scenic Design by | Vicki Davis |
 | Assistant Scenic Designer | Vicki Davis |
 | Assistant to the Costume Designer | Stephen Brackett |
 | Assistant to the Lighting Designer | Rachel Eichorn |
-| Associate Lighting Design | Charles Pennebaker |
+| Associate Lighting Design by | Charles Pennebaker |
 | Costume Design | Michael Krass |
 | Costume Designer | Michael Krass |
 | Lighting Design | Brian MacDevitt |
@@ -644,7 +647,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Clint Bond Jr., Edward J Nelson, Edward Nelson |
+| Associate Producer | Clint Bond Jr., Edward J Nelson |
 | Producer | Carol Grose, Chase Mishkin, East of Doheny, Kit Sawyer, Ray Sawyer, The Araca Group |
 | associate producer | Edward Nelson |
 | producer | Chase Mishkin |
@@ -655,6 +658,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
+| Assistant to Nicholas Martin | Henry Wishcamper |
 | Casting | Bernard Telsey, Bernard Telsey Casting, Inc. |
 | Company Manager | Julie Crosby |
 | Fight Captain | Karl Bury |
@@ -662,7 +666,7 @@ No music credits recorded.
 | General Press Representative | Aperture Public Relations |
 | Marketing | The Araca Group |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Jackie Green, Joe Perrotta |
-| Production Stage Manager | Andrea J Testani |
+| Production Stage Manager | Andrea "Spook" Testani, Andrea J Testani |
 | Production Supervisor | Bridget Markov, Kai Brothers |
 | Stage Manager | Stephen M Kaus |
 | Vocal Coach | Normi Noel |

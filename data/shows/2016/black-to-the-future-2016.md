@@ -87,6 +87,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Technical Supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
     - role: "Press Representative"
       name: "Cyberlaff Inc."
       person_id: "ibdbp-cyberlaffinc"
@@ -221,7 +224,7 @@ No design credits recorded.
 | Advertising | Serino Coyne |
 | Press Representative | Cyberlaff Inc., Cyberlaff Inc./Glenn Schwartz, Eve Sadof, Glenn Schwartz |
 | Sound Consultant | SCK Sound Design |
-| Technical Supervisor | Hudson Theatrical Associates |
+| Technical Supervisor | Hudson Theatrical Associates, Neil A Mazzella |
 | sound consultant | SCK Sound Design |
 | technical supervisor | Neil A Mazzella |
 

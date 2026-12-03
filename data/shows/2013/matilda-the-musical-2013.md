@@ -794,7 +794,7 @@ people:
       name: "Tim Minchin"
       person_id: "104972"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Christopher Nightingale"
       person_id: "18125"
     - department: "music"
@@ -950,6 +950,18 @@ people:
       name: "Peter Darling"
       person_id: "89096"
     - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Ellen Kane"
+      person_id: "29951"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Kate Dunn"
+      person_id: "pbp-katedunn"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Leanne Pinder"
+      person_id: "65524"
+    - department: "direction"
       role: "Director of Marketing"
       name: "Jessica Ludwig"
       person_id: "55182"
@@ -1066,7 +1078,7 @@ people:
       name: "Simon Baker"
       person_id: "100271"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Paul Weimer"
       person_id: "88082"
     - department: "design"
@@ -1078,19 +1090,19 @@ people:
       name: "Alex Eales"
       person_id: "2478"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Daryl A Stone"
       person_id: "21358"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Rachel Attridge"
       person_id: "90824"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Christine Meyers"
       person_id: "pbp-christinemeyers"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Joel Shier"
       person_id: "56614"
     - department: "design"
@@ -1098,15 +1110,15 @@ people:
       name: "Tim Lutkin"
       person_id: "104965"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Tony Smolenski IV"
       person_id: "105969"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Evan F Adamson"
       person_id: "32704"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Craig Stelzenmuller"
       person_id: "19997"
   producers:
@@ -1318,6 +1330,21 @@ people:
     - role: "Associate Company Manager"
       name: "Michael Altbaum"
       person_id: "78412"
+    - role: "Automated Lighting Programmer"
+      name: "David Arch"
+      person_id: "21499"
+    - role: "Technical Supervisor"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Production Manager"
+      name: "Jeff Parvin"
+      person_id: "54211"
+    - role: "Musical Coordinator"
+      name: "Howard Joines"
+      person_id: "47447"
+    - role: "New York Music Copyist"
+      name: "Emily Grishman Music Preparation / Emily Grishman, Katharine Edmonds"
+      person_id: "ibdbp-emilygrishmanmusicpreparationemilygrishmankatharineedmonds"
     - role: "Casting"
       name: "Jim Carnahan C.S.A."
       person_id: "55455"
@@ -1333,6 +1360,18 @@ people:
     - role: "Marketing"
       name: "AKA"
       person_id: "pbp-aka"
+    - role: "Assistant/Children's Dance Captain"
+      name: "Celia Mei Rubin"
+      person_id: "15728"
+    - role: "Gym Captain"
+      name: "Clay Thomson"
+      person_id: "18916"
+    - role: "Assistant Vocal Coach"
+      name: "Ellen Lettrich"
+      person_id: "ibdbp-ellenlettrich"
+    - role: "Assistant Vocal Coach"
+      name: "Alithea Phillips"
+      person_id: "3625"
     - role: "Marketing Assistant"
       name: "Tony Lance"
       person_id: "105916"
@@ -1591,6 +1630,10 @@ people:
     - instrument: "Violin"
       performer: "Rachel Golub"
       person_id: "pbp-rachelgolub"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Jonathan Dinklage"
+      person_id: "59119"
       chair: null
     - instrument: "Flute, Clarinet, Alto Sax"
       performer: "Steve Kenyon"
@@ -3560,10 +3603,10 @@ No guest appearances recorded.
 | Composer | Tim Minchin |
 | Conductor | David Holcenberg, Michael Gacetta |
 | Lyricist | Tim Minchin |
-| Music orchestrated by | Christopher Nightingale |
 | Musical Director | David Holcenberg, Michael Gacetta |
 | Musical Supervisor | Christopher Nightingale |
 | Orchestrations | Chris Nightingale |
+| Orchestrator | Christopher Nightingale |
 | assistant conductor | Sue Anschutz |
 | associate conductor | Michael Gacetta |
 | composer | Tim Minchin |
@@ -3575,9 +3618,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Leanne Pinder |
 | Assistant Choreographer | Leanne Pinder |
 | Assistant Director | Ryan Emmons |
 | Assistant Resident Director | Samantha Saltzman |
+| Associate Choreographed by | Ellen Kane, Kate Dunn |
 | Associate Choreographer | Ellen Kane, Kate Dunn |
 | Associate Director | Lotte Wakeham, Luke Sheppard, Thomas Caruso |
 | Casting Director | Jim Carnahan, Nora Brennan |
@@ -3607,16 +3652,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Designer | Rachel Attridge |
-| Assistant Lighting Design | Craig Stelzenmuller |
+| Assistant Lighting Design by | Craig Stelzenmuller |
 | Assistant Lighting Designer | Craig Stelzenmuller |
-| Assistant Scenic Design | Evan F Adamson |
-| Associate Costume Design | Christine Meyers, Daryl A Stone, Rachel Attridge |
+| Assistant Scenic Design by | Evan F Adamson |
+| Associate Costume Design by | Christine Meyers, Daryl A Stone, Rachel Attridge |
 | Associate Costume Designer | Daryl A Stone, Nancy Palmatier |
-| Associate Lighting Design | Joel Shier |
+| Associate Lighting Design by | Joel Shier |
 | Associate Lighting Designer | Joel Shier |
-| Associate Scenic Design | Paul Weimer |
+| Associate Scenic Design by | Paul Weimer |
 | Associate Scenic Designer | Paul Weimer |
-| Associate Sound Design | Tony Smolenski IV |
+| Associate Sound Design by | Tony Smolenski IV |
 | Associate Sound Designer | Tony Smolenski IV |
 | Costume Design Assistant | Christine Meyers |
 | Costume Designer | Rob Howell |
@@ -3661,25 +3706,31 @@ No guest appearances recorded.
 | Assistant Company Manager | Michael Altbaum |
 | Assistant Dance Captain | Ashley Elizabeth Hale, Celia Mei Rubin, Heather Tepe, Scott Difford |
 | Assistant Stage Manager | Amy Marsico, Andrew C. Gottlieb, Carolyn Kelson, Katelynn Cooper, Melissa M Spengler, Michael Krug, Samantha Preiss |
+| Assistant Vocal Coach | Alithea Phillips, Ellen Lettrich |
+| Assistant/Children's Dance Captain | Celia Mei Rubin |
 | Associate Company Manager | Michael Altbaum |
 | Associate Dialect Coach | Ben Furey |
+| Automated Lighting Programmer | David Arch |
 | Casting | Jim Carnahan C.S.A., Nora Brennan C.S.A. |
 | Children's Dance Captain | Celia Mei Rubin, Heather Tepe |
 | Company Manager | Kimberly Kelley, Michael Altbaum, Tim Sulka |
 | Dance Captain | Ashley Elizabeth Hale, Heather Tepe, Nadine Isenegger, Sara Brians |
 | Digital Marketing | AKA |
 | General Manager | Dodger Management Group |
-| Gym Captain | Clay Rice-Thomson, Scott Difford |
+| Gym Captain | Clay Rice-Thomson, Clay Thomson, Scott Difford |
 | London Music Preparation | Laurie Perkins |
 | Marketing | AKA, Dodger Marketing |
 | Marketing Assistant | Tony Lance |
 | Marketing Manager | Jessica Morris |
+| Musical Coordinator | Howard Joines |
 | National Press Representative | Aperture Public Relations |
-| New York Music Copyist | Emily Grishman Music Preparation |
+| New York Music Copyist | Emily Grishman Music Preparation, Emily Grishman Music Preparation / Emily Grishman, Katharine Edmonds |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Jackie Green, Kelly Guiod, Michelle Farabaugh |
+| Production Manager | Jeff Parvin |
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | David Lober, Kelly A Martindale |
 | Stage Manager | Andrew C. Gottlieb, David Lober, Michael Krug |
+| Technical Supervisor | Aurora Productions |
 | assistant company manager | Michael Altbaum |
 | assistant stage manager | Amy Marsico |
 | assistant vocal coach | Alithea Phillips |
@@ -3708,6 +3759,7 @@ No guest appearances recorded.
 | Bass | Mat Fieldes |
 | Cello | Jeanne LeBlanc |
 | Clarinet, Bass Clarinet, Tenor Sax | Eric Weidman, Hideaki Aomori |
+| Concert Master | Jonathan Dinklage |
 | Concertmaster | Elizabeth Lim Dutton, Jonathan Dinklage |
 | Drums/Percussion | Howard Joines |
 | Flute, Clarinet, Alto Sax | Steve Kenyon, Steven Kenyon |

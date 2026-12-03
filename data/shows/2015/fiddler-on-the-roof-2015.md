@@ -304,7 +304,7 @@ people:
       start: null
       end: null
       note: null
-    - character: "Broadway debut Bielke Tevye's daughter"
+    - character: "Broadway debut Bielke (Tevye's daughter)"
       performer: "Hayley Feinstein"
       person_id: "ibdbp-hayleyfeinstein"
       billing: null
@@ -318,7 +318,7 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mendel the Rabbi's son"
+    - character: "Mendel (the Rabbi's son)"
       performer: "Jeffrey Schecter"
       person_id: "54345"
       billing: null
@@ -609,6 +609,10 @@ people:
       name: "BH Barry"
       person_id: "7994"
     - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Christopher Evans"
+      person_id: "pbp-christopherevans"
+    - department: "direction"
       role: "Original Broadway production directed and choreographed by"
       name: "Jerome Robbins"
       person_id: "54836"
@@ -713,7 +717,7 @@ people:
       name: "Scott Lehrer"
       person_id: "99012"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Tom Watson"
       person_id: "105667"
     - department: "design"
@@ -721,51 +725,51 @@ people:
       name: "Tommy Kurzman"
       person_id: "105742"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Mikiko Suzuki MacAdams"
       person_id: "79669"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Ryan Park"
       person_id: "97552"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Caroline Chao"
       person_id: "14905"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Alex Neumann"
       person_id: "2527"
     - department: "design"
-      role: "Associate Hair and Wig Design"
+      role: "Associate Hair and Wig Design by"
       name: "Tommy Kurzman"
       person_id: "105742"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Wilson Chin"
       person_id: "111878"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Libby Stadstad"
       person_id: "pbp-libbystadstad"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Reid Thompson"
       person_id: "pbp-reidthompson"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "G. Warren Stiles"
       person_id: "pbp-gwarrenstiles"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Todd Potter"
       person_id: "105247"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Wilberth Gonzalez"
       person_id: "pbp-wilberthgonzalez"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Brandon Stirling Baker"
       person_id: "ibdbp-brandonstirlingbaker"
   producers:
@@ -808,45 +812,6 @@ people:
     - role: "Producer"
       name: "Stephanie P McClelland"
       person_id: "101159"
-    - role: "Producer"
-      name: "Barbara Freitag & Company/Catherine Schreiber & Company"
-      person_id: "ibdbp-barbarafreitagcompanycatherineschreibercompany"
-    - role: "Producer"
-      name: "Greenleaf Productions"
-      person_id: "pbp-greenleafproductions"
-    - role: "Producer"
-      name: "Orin Wolf"
-      person_id: "86137"
-    - role: "Producer"
-      name: "Patty Baker"
-      person_id: "pbp-pattybaker"
-    - role: "Producer"
-      name: "Caiola Productions"
-      person_id: "pbp-caiolaproductions"
-    - role: "Producer"
-      name: "The Nederlander Organization"
-      person_id: "103852"
-    - role: "Producer"
-      name: "Gabrielle Palitz"
-      person_id: "pbp-gabriellepalitz"
-    - role: "Producer"
-      name: "Kit Seidel"
-      person_id: "pbp-kitseidel"
-    - role: "Producer"
-      name: "Edward M. Kaufmann"
-      person_id: "pbp-edwardmkaufmann"
-    - role: "Producer"
-      name: "Soffer/Namoff Entertainment"
-      person_id: "ibdbp-soffernamoffentertainment"
-    - role: "Producer"
-      name: "Clear Channel Spectacolor"
-      person_id: "pbp-clearchannelspectacolor"
-    - role: "Producer"
-      name: "Jessica Genick"
-      person_id: "pbp-jessicagenick"
-    - role: "Producer"
-      name: "Will Trice"
-      person_id: "110056"
   crew:
     - role: "general manager"
       name: "RichardsCliman Inc"
@@ -941,6 +906,15 @@ people:
     - role: "Assistant Company Manager"
       name: "Kimberly Shaw"
       person_id: "63863"
+    - role: "Moving Light Programmer"
+      name: "Bridget Chervenka"
+      person_id: "ibdbp-bridgetchervenka"
+    - role: "Musical Coordinator"
+      name: "David Lai"
+      person_id: "21949"
+    - role: "Music Preparation"
+      name: "Emily Grishman"
+      person_id: "30708"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
@@ -1839,7 +1813,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Broadway debut Bielke Tevye's daughter | Hayley Feinstein |
+| Broadway debut Bielke (Tevye's daughter) | Hayley Feinstein |
 | Chava | Melanie Moore |
 | Constable | Karl Kenzler |
 | Ensemble | Silvia Vrskova |
@@ -1859,7 +1833,7 @@ No pre-Broadway engagement recorded.
 | Grandma Tzeitel | Lori Wilner |
 | Hodel | Samantha Massell |
 | Lazar Wolf | Adam Dannheisser |
-| Mendel the Rabbi's son | Jeffrey Schecter |
+| Mendel (the Rabbi's son) | Jeffrey Schecter |
 | Mordcha | Michael Bernardi |
 | Motel | Adam Kantor |
 | Nachum | Mitchell Greenberg |
@@ -1971,6 +1945,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Sari Ketter |
+| Associate Choreographed by | Christopher Evans |
 | Associate Choreographer | Christopher Evans |
 | Associate Director | Tyne Rafaeli |
 | Choreographer | Hofesh Shechter |
@@ -1985,25 +1960,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Wilberth Gonzalez |
+| Assistant Costume Design by | Wilberth Gonzalez |
 | Assistant Costume Designer | Wilberth Gonzalez |
-| Assistant Lighting Design | Brandon Stirling Baker |
+| Assistant Lighting Design by | Brandon Stirling Baker |
 | Assistant Lighting Designer | Brandon Baker |
-| Assistant Scenic Design | G. Warren Stiles, Libby Stadstad, Reid Thompson, Todd Potter, Wilson Chin |
+| Assistant Scenic Design by | G. Warren Stiles, Libby Stadstad, Reid Thompson, Todd Potter, Wilson Chin |
 | Assistant Scenic Designer | G. Warren Stiles, Libby Stadstad, Reid Thompson, Todd Potter, Wilson Chin |
-| Associate Costume Design | Ryan Park |
+| Associate Costume Design by | Ryan Park |
 | Associate Costume Designer | Ryan Park |
-| Associate Hair and Wig Design | Tommy Kurzman |
+| Associate Hair and Wig Design by | Tommy Kurzman |
 | Associate Hair and Wig Designer | Tommy Kurzman |
-| Associate Lighting Design | Caroline Chao |
+| Associate Lighting Design by | Caroline Chao |
 | Associate Lighting Designer | Caroline Chao |
-| Associate Scenic Design | Mikiko Suzuki MacAdams |
+| Associate Scenic Design by | Mikiko Suzuki MacAdams |
 | Associate Scenic Designer | Mikiko Suzuki MacAdams |
-| Associate Sound Design | Alex Neumann |
+| Associate Sound Design by | Alex Neumann |
 | Associate Sound Designer | Alex Neumann |
 | Costume Design | Catherine Zuber |
 | Costume Designer | Catherine Zuber |
-| Hair and Wig Design by | Tom Watson |
+| Hair and Wig Designer | Tom Watson |
 | Lighting Design | Donald Holder |
 | Lighting Designer | Donald Holder |
 | Make Up Designer | Tommy Kurzman |
@@ -2022,7 +1997,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | James Forbes Sheehan, John Frost |
-| Producer | Barbara Freitag & Company/Catherine Schreiber & Company, Broadway+Across+America, Caiola Productions, Clear Channel Spectacolor, Edward M. Kaufmann, Gabrielle Palitz, Greenleaf Productions, Healy Theatricals, JAM Theatricals, Jeffrey Richards, Jerry Frankel, Jessica Genick, Kit Seidel, Louise Gund, Orin Wolf, Patty Baker, Rebecca Gold, Soffer/Namoff Entertainment, Stephanie P McClelland, TenTex Partners, The Nederlander Organization, Will Trice |
+| Producer | Broadway+Across+America, Healy Theatricals, JAM Theatricals, Jeffrey Richards, Jerry Frankel, Louise Gund, Rebecca Gold, Stephanie P McClelland, TenTex Partners |
 | associate producer | James Forbes Sheehan |
 | producer | Orin Wolf |
 
@@ -2042,7 +2017,10 @@ No guest appearances recorded.
 | General Manager | RichardsCliman Inc |
 | General Press Representative | Jeffrey Richards Associates |
 | Marketing | AKA |
+| Moving Light Programmer | Bridget Chervenka |
+| Music Preparation | Emily Grishman |
 | Music Preparation Services | Emily Grishman |
+| Musical Coordinator | David Lai |
 | Press Agent | Jeffrey Richards Associates |
 | Press Associate | Bill Coyle |
 | Press Representative | Alana Karpoff, Bill Coyle, Dan Fortune, Hayley Hall, Irene Gandy, Rachael Singer, Thomas Raynor |

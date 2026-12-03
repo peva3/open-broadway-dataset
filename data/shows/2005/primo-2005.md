@@ -134,15 +134,15 @@ people:
       name: "Rich Walsh"
       person_id: "92447"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Jared Sayeg"
       person_id: "53072"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Christopher Cronin"
       person_id: "18047"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Bill Lewis"
       person_id: "11190"
   producers:
@@ -488,9 +488,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Jared Sayeg |
+| Assistant Lighting Design by | Jared Sayeg |
 | Assistant Lighting Designer | Jared Sayeg |
-| Assistant Sound Design | Bill Lewis, Christopher Cronin |
+| Assistant Sound Design by | Bill Lewis, Christopher Cronin |
 | Assistant Sound Designer | Bill Lewis, Christopher Cronin |
 | Costume Design | Hildegard Bechtler |
 | Costume Designer | Hildegard Bechtler |

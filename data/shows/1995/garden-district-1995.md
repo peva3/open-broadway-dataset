@@ -113,6 +113,9 @@ people:
     - role: "Stage Manager"
       name: "Cheryl Zoldowski"
       person_id: "17522"
+    - role: "Dialect Coach"
+      name: "KC Ligon"
+      person_id: "61670"
     - role: "Casting"
       name: "Rosalie Joseph"
       person_id: "95948"
@@ -290,6 +293,7 @@ No guest appearances recorded.
 | --- | --- |
 | Casting | Rosalie Joseph |
 | Company Manager | Don Roe, Gordon G Forbes |
+| Dialect Coach | KC Ligon |
 | General Press Representative | Jeffrey Richards Associates |
 | Production Stage Manager | Linda Harris |
 | Stage Manager | Cheryl Zoldowski |

@@ -246,7 +246,7 @@ people:
       name: "David Brian Brown"
       person_id: "21564"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Joe McFate"
       person_id: "56419"
   producers:
@@ -289,9 +289,6 @@ people:
     - role: "Original Presenter"
       name: "The Royal Shakespeare Company"
       person_id: "pbp-theroyalshakespearecompany"
-    - role: "Producer"
-      name: "Hildy Parks"
-      person_id: "47057"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -362,6 +359,9 @@ people:
     - role: "Press Representative"
       name: "David Rothenberg Associates"
       person_id: "22221"
+    - role: "Production Associate"
+      name: "Jennifer Wollerman"
+      person_id: "54632"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -530,7 +530,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Joe McFate |
+| Assistant Costume Design by | Joe McFate |
 | Associate Costume Designer | Joe McFate |
 | Costume Design | Alvin Colt |
 | Costume Designer | Alvin Colt |
@@ -555,7 +555,7 @@ No guest appearances recorded.
 | Associate Producer | Edward Schor, Nancy Myers |
 | Co-Producer | Hildy Parks |
 | Original Presenter | The Royal Shakespeare Company |
-| Producer | Alexander H Cohen, Anne Strickland Squadron, Chase Mishkin, Duncan C Weldon, Hildy Parks, Max Cooper |
+| Producer | Alexander H Cohen, Anne Strickland Squadron, Chase Mishkin, Duncan C Weldon, Max Cooper |
 | associate producer | Edward Schor |
 | producer | Anne Strickland Squadron |
 | producer (by arrangement with) | Duncan C Weldon |
@@ -573,6 +573,7 @@ No guest appearances recorded.
 | General Press Representative | David P Rothenberg |
 | Marketing | Pro-Marketing |
 | Press Representative | David Gersten, David Rothenberg Associates |
+| Production Associate | Jennifer Wollerman |
 | Production Stage Manager | Alan Hall |
 | Promotions | Leanne Schanzer Promotions |
 | Stage Manager | Ruth E Rinklin |

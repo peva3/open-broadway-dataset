@@ -158,39 +158,43 @@ people:
       name: "Billy Stritch"
       person_id: "11622"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Ralph Burns"
       person_id: "91023"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Ned Ginsburg"
       person_id: "pbp-nedginsburg"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Marvin Hamlisch"
       person_id: "75467"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Sonny Kompanek"
       person_id: "pbp-sonnykompanek"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Don Sebesky"
       person_id: "24103"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Artie Schroek"
       person_id: "pbp-artieschroek"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Billy Stritch"
       person_id: "11622"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Torrie Zito"
       person_id: "106016"
     - department: "writing"
       role: "Additional Material"
+      name: "David Zippel"
+      person_id: "22452"
+    - department: "writing"
+      role: "Additional Material By"
       name: "David Zippel"
       person_id: "22452"
     - department: "direction"
@@ -207,6 +211,10 @@ people:
       person_id: "95643"
     - department: "direction"
       role: "Assistant Choreographer"
+      name: "Tiger Martina"
+      person_id: "pbp-tigermartina"
+    - department: "direction"
+      role: "Assistant Choreographed by"
       name: "Tiger Martina"
       person_id: "pbp-tigermartina"
     - department: "design"
@@ -262,11 +270,11 @@ people:
       name: "Matt Kraus"
       person_id: "76594"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Robert F Wolin"
       person_id: "94082"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Bob Hanlon"
       person_id: "pbp-bobhanlon"
   producers:
@@ -325,9 +333,21 @@ people:
     - role: "General Manager"
       name: "Niko Companies, Ltd."
       person_id: "pbp-nikocompaniesltd"
+    - role: "Technical Supervisor"
+      name: "Fred Gallo"
+      person_id: "pbp-fredgallo"
     - role: "Press Representative"
       name: "Cromarty and Company"
       person_id: "20059"
+    - role: "Marketing Consultant"
+      name: "Marketing Entertainment Group"
+      person_id: "ibdbp-marketingentertainmentgroup"
+    - role: "Marketing Consultant"
+      name: "Keith Hurd"
+      person_id: "62987"
+    - role: "Marketing Consultant"
+      name: "HHC Marketing"
+      person_id: "pbp-hhcmarketing"
   orchestra:
     - instrument: "Drums"
       performer: "Michael Berkowitz"
@@ -567,9 +587,9 @@ No guest appearances recorded.
 | --- | --- |
 | Conductor | Michael Berkowitz |
 | Music Arrangements | Artie Schroek, Billy Stritch, Don Sebesky, Marvin Hamlisch, Ned Ginsburg, Ralph Burns, Sonny Kompanek, Torrie Zito |
-| Music orchestrated by | Artie Schroek, Billy Stritch, Don Sebesky, Marvin Hamlisch, Ned Ginsburg, Ralph Burns, Sonny Kompanek, Torrie Zito |
 | Musical Supervisor | Billy Stritch |
 | Orchestrations | Artie Schroek, Billy Stritch, Don Sebesky, Marvin Hamlisch, Ned Ginsburg, Ralph Burns, Sonny Kompanek, Torrie Zito |
+| Orchestrator | Artie Schroek, Billy Stritch, Don Sebesky, Marvin Hamlisch, Ned Ginsburg, Ralph Burns, Sonny Kompanek, Torrie Zito |
 | Vocal Arrangements | Billy Stritch, Kay Thompson |
 | Vocal arrangements by | Billy Stritch, Kay Thompson |
 
@@ -577,6 +597,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Tiger Martina |
 | Assistant Choreographer | Tiger Martina |
 | Choreographer | Ron Lewis |
 | Director | Ron Lewis |
@@ -586,9 +607,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Scenic Design | Robert F Wolin |
+| Assistant Scenic Design by | Robert F Wolin |
 | Assistant Scenic Designer | Robert F Wolin |
-| Assistant Sound Design | Bob Hanlon |
+| Assistant Sound Design by | Bob Hanlon |
 | Assistant Sound Designer | Bob Hanlon |
 | Lighting Design | Matt Berman |
 | Lighting Designer | Matt Berman |
@@ -621,11 +642,12 @@ No guest appearances recorded.
 | Dance Captain | Tiger Martina |
 | General Manager | Niko Companies, Ltd. |
 | Marketing | HHC Marketing |
+| Marketing Consultant | HHC Marketing, Keith Hurd, Marketing Entertainment Group |
 | Music Contractor | Ross Konikoff |
 | Music Preparation | Chelsea Music Services, Inc. |
 | Press Representative | Alice Cromarty, Cromarty and Company, Peter Cromarty |
 | Production Stage Manager | Matt Berman |
-| Technical Supervisor | Fred Gallo Jr. |
+| Technical Supervisor | Fred Gallo, Fred Gallo Jr. |
 
 ## Orchestra
 

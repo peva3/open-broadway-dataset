@@ -298,17 +298,21 @@ people:
       name: "Douglas W Schmidt"
       person_id: "25760"
     - department: "design"
-      role: "Lighting Designer"
-      name: "Kenneth Posner"
-      person_id: "63422"
-    - department: "design"
       role: "Costume Designer"
       name: "Robert Wojewodski"
       person_id: "95009"
     - department: "design"
+      role: "Lighting Designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
       role: "Sound Designer"
       name: "Jeff Ladman"
       person_id: "54192"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Jeff Croiter"
+      person_id: "54159"
   producers:
     - role: "producer"
       name: "Roger Berlind"
@@ -392,12 +396,27 @@ people:
     - role: "Company Manager"
       name: "Kathleen Lowe"
       person_id: "62509"
-    - role: "Press Representative"
-      name: "Bill Evans +Associates"
-      person_id: "11121"
-    - role: "Advertising"
-      name: "Grey Entertainment & Media"
-      person_id: "42110"
+    - role: "Assistant to Mr. Berlind"
+      name: "Jeffrey Hillock"
+      person_id: "54303"
+    - role: "Assistant to Mr. Sondheim"
+      name: "Steve Clar"
+      person_id: "ibdbp-steveclar"
+    - role: "Casting Associate"
+      name: "Jack Bowdan CSA"
+      person_id: "ibdbp-jackbowdancsa"
+    - role: "Casting Associate"
+      name: "Mark Brandon"
+      person_id: "74591"
+    - role: "Casting Associate"
+      name: "Cindy Rush"
+      person_id: "ibdbp-cindyrush"
+    - role: "Production Assistant"
+      name: "Jenny Dewar"
+      person_id: "54645"
+    - role: "Casting Assistant"
+      name: "Andrew Flatt"
+      person_id: "4698"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -546,6 +565,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Design | Jeff Croiter |
+| Assistant Lighting Design by | Jeff Croiter |
 | Costume Design | Robert Wojewodski |
 | Costume Designer | Robert Wojewodski |
 | Lighting Design | Kenneth Posner |
@@ -573,17 +593,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment & Media, Grey Entertainment, Inc. |
+| Advertising | Grey Entertainment, Inc. |
 | Assistant to Douglas W. Schmidt | Benjamin Jason Edelberg |
 | Assistant to Kenneth Posner | Philip S Rosenberg |
+| Assistant to Mr. Berlind | Jeffrey Hillock |
+| Assistant to Mr. Sondheim | Steve Clar |
 | Associate Company Manager | LA Glassburn |
 | Casting | Jay Binder |
+| Casting Assistant | Andrew Flatt |
+| Casting Associate | Cindy Rush, Jack Bowdan CSA, Mark Brandon |
 | Company Manager | Kathleen Lowe, Kathy Lowe |
 | Fight Captain | Michelle Hurd |
 | General Manager | Marvin A Krauss |
 | General Press Representative | Bill Evans &amp; Associates |
 | Marketing | Leanne Schanzer Promotions |
-| Press Representative | Bill Evans +Associates, Jim Randolph, Tom D'Ambrosio |
+| Press Representative | Jim Randolph, Tom D'Ambrosio |
+| Production Assistant | Jenny Dewar |
 | Production Stage Manager | Jeff Lee |
 | Stage Manager | Julie Baldauff |
 | advertising | Grey Entertainment & Media |

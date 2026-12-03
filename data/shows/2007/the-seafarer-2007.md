@@ -203,11 +203,11 @@ people:
       name: "Matthew Smethurst Evans"
       person_id: "76776"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Barry Doss"
       person_id: "8525"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Aaron Spivey"
       person_id: "504"
   producers:
@@ -726,9 +726,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Barry Doss |
+| Assistant Costume Design by | Barry Doss |
 | Assistant Costume Designer | Barry Doss |
-| Associate Lighting Design | Aaron Spivey |
+| Associate Lighting Design by | Aaron Spivey |
 | Associate Lighting Designer | Aaron Spivey |
 | Costume Design | Rae Smith |
 | Costume Designer | Rae Smith |

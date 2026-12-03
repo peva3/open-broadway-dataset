@@ -58,6 +58,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Broadway debut Daughter Alternate"
+      performer: "Phoenix J. Fuentes"
+      person_id: "ibdbp-phoenixjfuentes"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Broadway debut Daughter Alternate"
+      performer: "Emma Lyles"
+      person_id: "ibdbp-emmalyles"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Broadway debut Daughter Alternate"
+      performer: "Kayden Medina"
+      person_id: "ibdbp-kaydenmedina"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Jerry; Robert"
       performer: "Eddie Arnold"
@@ -185,15 +206,15 @@ people:
       name: "Max Ringham"
       person_id: "77391"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Mike Carnahan"
       person_id: "ibdbp-mikecarnahan"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Gina Scherr"
       person_id: "40603"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Josh Samuels"
       person_id: "60325"
   producers:
@@ -275,9 +296,6 @@ people:
     - role: "Producer"
       name: "Stephanie P McClelland"
       person_id: "101159"
-    - role: "Producer"
-      name: "Richard Winkler/Alan Shorr"
-      person_id: "pbp-richardwinkleralanshorr"
     - role: "Executive Producer"
       name: "Ambassador Theatre Group"
       person_id: "ibdbp-ambassadortheatregroup"
@@ -336,6 +354,12 @@ people:
     - role: "House Manager"
       name: "Heidi Giovine"
       person_id: "ibdbp-heidigiovine"
+    - role: "Moving Light Programmer"
+      name: "George Kielty"
+      person_id: "ibdbp-georgekielty"
+    - role: "Associate General Manager"
+      name: "Edward Nelson"
+      person_id: "28171"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -348,9 +372,6 @@ people:
     - role: "Casting"
       name: "Alexandre Bleau, CSA"
       person_id: "ibdbp-alexandrebleaucsa"
-    - role: "Press Representative"
-      name: "DKC/O&M"
-      person_id: "ibdbp-dkcom"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -621,6 +642,9 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Broadway debut Daughter Alternate | Emma Lyles |
+| Broadway debut Daughter Alternate | Kayden Medina |
+| Broadway debut Daughter Alternate | Phoenix J. Fuentes |
 | Emma | Zawe Ashton |
 | Jerry | Charlie Cox |
 | Robert | Tom Hiddleston |
@@ -660,10 +684,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Sound Design | Josh Samuels |
-| Associate Lighting Design | Gina Scherr |
+| Assistant Sound Design by | Josh Samuels |
+| Associate Lighting Design by | Gina Scherr |
 | Associate Lighting Designer | Gina Scherr |
-| Associate Scenic Design | Mike Carnahan |
+| Associate Scenic Design by | Mike Carnahan |
 | Associate Scenic Designer | Michael Carnahan |
 | Associate Sound Designer | Josh Samuels |
 | Costume Design | Soutra Gilmour |
@@ -688,20 +712,21 @@ No music credits recorded.
 | --- | --- |
 | Co-Producer | Annapurna Theatre, Antonio Marion, Burnt Umber Productions, Dominick LaRuffa, Jr., Eilene Davidson Productions, Hunter Arnold, KFF Productions, Rashad V. Chambers, Richard Winkler/Alan Shorr, Smith &amp; Brant Theatricals, Stephanie P McClelland |
 | Executive Producer | ATG Entertainment, Ambassador Theatre Group |
-| Producer | Ambassador Theatre Group, Annapurna Theatre, Antonio Marion, Benjamin Lowy Productions, Burnt Umber Productions, Dominick LaRuffa, Jr., Eilene Davidson Productions, Gavin Kalin Productions, Glass Half Full Productions, Hunter Arnold, KFF Productions, Rashad V. Chambers, Richard Winkler/Alan Shorr, Stephanie P McClelland, The Jamie Lloyd Company |
+| Producer | Ambassador Theatre Group, Annapurna Theatre, Antonio Marion, Benjamin Lowy Productions, Burnt Umber Productions, Dominick LaRuffa, Jr., Eilene Davidson Productions, Gavin Kalin Productions, Glass Half Full Productions, Hunter Arnold, KFF Productions, Rashad V. Chambers, Stephanie P McClelland, The Jamie Lloyd Company |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Advertising | AKA |
-| Associate General Manager | Edward J Nelson |
+| Associate General Manager | Edward J Nelson, Edward Nelson |
 | Casting | Alexandre Bleau, Alexandre Bleau, CSA, Jim Carnahan, Jim Carnahan C.S.A., Stuart Burt, Stuart Burt, CDG |
 | Company Manager | Bruce Klinger |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | DKC/O&amp;M |
 | House Manager | Heidi Giovine |
-| Press Representative | DKC/O&M, Kendall Edwards, Michael Jorgensen, Rick Miramontez |
+| Moving Light Programmer | George Kielty |
+| Press Representative | Kendall Edwards, Michael Jorgensen, Rick Miramontez |
 | Production Manager | Aurora Productions |
 | Production Photographer | Marc Brenner |
 | Production Stage Manager | Frank Lombardi |

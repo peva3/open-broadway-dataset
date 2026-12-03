@@ -352,9 +352,33 @@ people:
       name: "Peter J Fitzgerald"
       person_id: "89241"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Eric Renschler"
+      person_id: "31232"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Thomas Beall"
+      person_id: "ibdbp-thomasbeall"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Amy Solomon"
+      person_id: "4438"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Philip Rosenberg"
+      person_id: "89833"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Brian K. Mear"
+      person_id: "ibdbp-briankmear"
+    - department: "design"
+      role: "Assistant Wig Design by"
+      name: "Miriam Crowe"
+      person_id: "80386"
   producers:
     - role: "associate producer"
       name: "Ginger Montel"
@@ -444,9 +468,6 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
-    - role: "Press Representative"
-      name: "Bill Evans +Associates"
-      person_id: "11121"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
@@ -670,13 +691,18 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Brian K. Mear |
+| Assistant Costume Design by | Brian K. Mear |
 | Assistant Effects Designer | Miriam Crowe |
+| Assistant Wig Design by | Miriam Crowe |
 | Associate Costume Design | Thomas M Beall |
+| Associate Costume Design by | Amy Solomon, Thomas Beall |
 | Associate Lighting Design | Philip S Rosenberg |
+| Associate Lighting Design by | Philip Rosenberg |
+| Associate Scenic Design by | Eric Renschler |
 | Costume Design | William Ivey Long |
 | Costume Designer | William Ivey Long |
 | Hair Design | Paul Huntley |
-| Hair and Wig Design by | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Paul Gallo |
 | Lighting Designer | Paul Gallo |
 | Scenic Design | John Lee Beatty |
@@ -709,7 +735,7 @@ No music credits recorded.
 | Company Manager | Edward J Nelson |
 | General Manager | Abbie M Strassler |
 | General Press Representative | Bill Evans &amp; Associates |
-| Press Representative | Bill Evans +Associates, Jim Randolph, Terry M. Lilly |
+| Press Representative | Jim Randolph, Terry M. Lilly |
 | Production Supervisor | Steven Beckler |
 | Stage Manager | J Philip Bassett |
 | Technical Supervisor | Brian Lynch, Neil A Mazzella |

@@ -680,15 +680,15 @@ people:
       covers: null
       start: null
       end: null
-    - character: "Tony"
-      performer: "Tyler Eisenreich"
-      person_id: "106342"
+    - character: "Understudy/Swing"
+      performer: "Paul Morland"
+      person_id: "ibdbp-paulmorland"
       covers: null
       start: null
       end: null
-    - character: "Bernardo"
-      performer: "Carlos Gonzalez"
-      person_id: "14510"
+    - character: "Tony"
+      performer: "Tyler Eisenreich"
+      person_id: "106342"
       covers: null
       start: null
       end: null
@@ -752,9 +752,21 @@ people:
       name: "Stephen Sondheim"
       person_id: "101404"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Jonathan Tunick"
       person_id: "59210"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Leonard Bernstein"
+      person_id: "66345"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Sid Ramin"
+      person_id: "100038"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Irwin Kostal"
+      person_id: "48834"
     - department: "music"
       role: "Musical Director"
       name: "Alexander Gemignani"
@@ -823,6 +835,10 @@ people:
       role: "Intimacy Director"
       name: "Claire Warden"
       person_id: "18422"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Clinton Stringer"
+      person_id: "pbp-clintonstringer"
     - department: "direction"
       role: "Entire Original Production Directed and Choreographed by"
       name: "Jerome Robbins"
@@ -931,6 +947,58 @@ people:
       role: "Sound Designer"
       name: "Tom Gibbons"
       person_id: "105402"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Mia M Neal"
+      person_id: "78377"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Frank J. Oliva"
+      person_id: "pbp-frankjoliva"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Tricia Barsamian"
+      person_id: "106162"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Gina Scherr"
+      person_id: "40603"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Colle Bustin"
+      person_id: "pbp-collebustin"
+    - department: "design"
+      role: "Tattoo Designer"
+      name: "Michael Clifton"
+      person_id: "pbp-michaelclifton"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Blake Palmer"
+      person_id: "pbp-blakepalmer"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Rachel Townsend"
+      person_id: "pbp-racheltownsend"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Nina Vartanian"
+      person_id: "pbp-ninavartanian"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Jake Poser"
+      person_id: "pbp-jakeposer"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Amy Sutton"
+      person_id: "pbp-amysutton"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Ethan Steimel"
+      person_id: "pbp-ethansteimel"
+    - department: "design"
+      role: "Assistant Hair Design by"
+      name: "Cidney Lewis"
+      person_id: "pbp-cidneylewis"
   producers:
     - role: "Video Producer"
       name: "Taylor Shung"
@@ -1047,12 +1115,36 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Moving Light Programmer"
+      name: "Alex Fogel"
+      person_id: "2486"
     - role: "General Manager"
-      name: "Joey+Parnes+Productions"
-      person_id: "56666"
-    - role: "Press Representative"
-      name: "DKC/O&M"
-      person_id: "ibdbp-dkcom"
+      name: "Wagner Johnson Productions"
+      person_id: "pbp-wagnerjohnsonproductions"
+    - role: "Assistant Company Manager"
+      name: "Ali Zinman"
+      person_id: "pbp-alizinman"
+    - role: "Production Manager"
+      name: "Full Stage Productions"
+      person_id: "ibdbp-fullstageproductions"
+    - role: "Musical Coordinator"
+      name: "Seymour Red Press"
+      person_id: "99389"
+    - role: "Associate Musical Coordinator"
+      name: "Kimberlee Wertz"
+      person_id: "63836"
+    - role: "Music Copyist"
+      name: "Katharine Edmonds / Emily Grishman Music Preparation"
+      person_id: "ibdbp-katharineedmondsemilygrishmanmusicpreparation"
+    - role: "Advertising"
+      name: "BLT Communications, Inc."
+      person_id: "ibdbp-bltcommunicationsinc"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Fight Captain"
+      name: "Paul Morland"
+      person_id: "ibdbp-paulmorland"
   orchestra:
     - instrument: "Piano/Celesta/Keyboard"
       performer: "Meghann Zervoulis"
@@ -1153,6 +1245,26 @@ people:
     - instrument: "Drums/Percussion"
       performer: "Matt Smallcomb"
       person_id: "pbp-mattsmallcomb"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Cenovia Cummins"
+      person_id: "15747"
+      chair: null
+    - instrument: "Violin"
+      performer: "Rachel Handman"
+      person_id: "ibdbp-rachelhandman"
+      chair: null
+    - instrument: "Clarinet/Bass Clarinet/E♭ Clarinet/Flute"
+      performer: "Lino Gomez"
+      person_id: "67887"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Steve Sherts"
+      person_id: "ibdbp-stevesherts"
+      chair: null
+    - instrument: "Piano/Celeste/Keyboard"
+      performer: "Meghann Zervoulis"
+      person_id: "pbp-meghannzervoulis"
       chair: null
   replacements: []
   guest_appearances: []
@@ -1509,7 +1621,6 @@ Roles are alphabetical; the source does not preserve billing order.
 | Anybodys | Jennifer Gruener | Understudy/Swing |
 | Anybodys | Ui-Seng François | Understudy/Swing |
 | Bernardo | Carlos E Gonzalez | Understudy/Swing |
-| Bernardo | Carlos Gonzalez | Understudy/Swing |
 | Bernardo | Ricky Ubeda | Understudy/Swing |
 | Chino | Israel Del Rosario | Understudy/Swing |
 | Doc; Lt. Schrank; Krupke; Glad Hand | Tony Ward | Understudy/Swing |
@@ -1531,6 +1642,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Tony | Tyler Eisenreich | Understudy/Swing |
 | Tony | Tyler James Eisenreich | Understudy/Swing |
 | Tony; Krupke; Glad Hand | Jordan Dobson | Understudy/Swing |
+| Understudy/Swing | Paul Morland | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1551,10 +1663,10 @@ No guest appearances recorded.
 | Lyricist | Stephen Sondheim |
 | Music Director | Alexander Gemignani |
 | Music Supervisor | Alexander Gemignani |
-| Music orchestrated by | Jonathan Tunick |
 | Musical Director | Alexander Gemignani |
 | Musical Supervisor | Alexander Gemignani |
 | Orchestrations | Irwin Kostal, Jonathan Tunick, Leonard Bernstein, Sid Ramin |
+| Orchestrator | Irwin Kostal, Jonathan Tunick, Leonard Bernstein, Sid Ramin |
 | composer | Leonard Bernstein |
 | lyricist | Stephen Sondheim |
 | music supervisor | Alex Gemignani |
@@ -1565,6 +1677,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Director | Osheen Jones |
 | Assistant Fight Director | Seth Bridges |
+| Associate Choreographed by | Clinton Stringer |
 | Associate Choreographer | Clinton Stringer, Paul McGill |
 | Associate Director | Daniel Raggett |
 | Choreographer | Anne Teresa De Keersmaeker |
@@ -1580,19 +1693,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design by | Amy Sutton, Jake Poser, Nina Vartanian, Rachel Townsend |
 | Assistant Costume Designer | Amy Sutton, Jake Poser, Nina Vartanian, Rachel Townsend |
+| Assistant Hair Design by | Cidney Lewis |
 | Assistant Hair Designer | Cidney Lewis |
+| Assistant Lighting Design by | Ethan Steimel |
 | Assistant Lighting Designer | Ethan Steimel |
+| Assistant Scenic Design by | Blake Palmer |
 | Assistant Set Designer | Blake Palmer |
+| Associate Costume Design by | Tricia Barsamian |
 | Associate Costume Designer | Tricia Barsamian |
+| Associate Lighting Design by | Gina Scherr |
 | Associate Lighting Designer | Gina Scherr |
 | Associate Makeup & Tattoo Designer | Michael Clifton |
+| Associate Scenic Design by | Frank J. Oliva |
 | Associate Set Designer | Frank J. Oliva |
+| Associate Sound Design by | Colle Bustin |
 | Associate Sound Designer | Colle Bustin |
 | Associate Video Designer | Brad Peterson |
 | Costume Design | An D'Huys |
 | Costume Designer | An D'Huys |
 | Hair & Wig Design | Mia Neal |
+| Hair and Wig Designer | Mia M Neal |
 | Lighting Design | Jan Versweyveld |
 | Lighting Designer | Jan Versweyveld |
 | Makeup & Tattoo Design | Andrew Sotomayor |
@@ -1600,6 +1722,7 @@ No guest appearances recorded.
 | Scenic Designer | Jan Versweyveld |
 | Sound Design | Tom Gibbons |
 | Sound Designer | Tom Gibbons |
+| Tattoo Designer | Michael Clifton |
 | costume design | An D'Huys |
 | scenic design | Jan Versweyveld |
 | sound design | Tom Gibbons |
@@ -1617,21 +1740,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | BLT Communications, SpotCo |
+| Advertising | BLT Communications, BLT Communications, Inc., SPOTCo, Inc., SpotCo |
+| Assistant Company Manager | Ali Zinman |
 | Assistant Stage Manager | Alice M. Pollitt, Trisha Henson |
 | Assistnat Company Manager | Ali Zinman |
 | Associate Company Manager | Dylan Glen |
+| Associate Musical Coordinator | Kimberlee Wertz |
 | Casting | Bernard Telsey, Telsey + Company |
 | Company Manager | Jessica Fried |
 | Dance Captain | Bridget Whitman, Roman Cruz |
 | Dance Press Consultant | Billy Zavelson |
 | Dialect Coach | Kate Wilson |
-| Fight Captain | Corey John Snide, Nando Morland |
-| General Manager | Joey+Parnes+Productions |
+| Fight Captain | Corey John Snide, Nando Morland, Paul Morland |
+| General Manager | Wagner Johnson Productions |
 | General Press Representative | DKC/O&amp;M |
-| Music Copyist | Emily Grishman Music Preparation, Katharine Edmonds |
-| Press Representative | Caroline Weber, DKC/O&M, Gerilyn Shur, Marie Bshara, Rick Miramontez |
-| Production Manager | Full Stage Productions, LLC |
+| Moving Light Programmer | Alex Fogel |
+| Music Copyist | Emily Grishman Music Preparation, Katharine Edmonds, Katharine Edmonds / Emily Grishman Music Preparation |
+| Musical Coordinator | Seymour Red Press |
+| Press Representative | Caroline Weber, Gerilyn Shur, Marie Bshara, Rick Miramontez |
+| Production Manager | Full Stage Productions, Full Stage Productions, LLC |
 | Production Props Supervisor | Ray Wetmore |
 | Production Stage Manager | Kevin Bertolacci |
 | Stage Manager | Matthew Leiner |
@@ -1646,16 +1773,19 @@ No guest appearances recorded.
 | Bassoon/Baritone Sax/Clarinet/Bass Clarinet | Jacqueline Henderson |
 | Cello | Emily Brausa, Sarah Hewitt Roth |
 | Clarinet/Bass Clarinet/E-flat Clarinet/Flute | Lino Gomez |
+| Clarinet/Bass Clarinet/E♭ Clarinet/Flute | Lino Gomez |
+| Concert Master | Cenovia Cummins |
 | Concertmaster | Cenovia Cummins |
 | Drums/Percussion | Matt Smallcomb |
 | Flute/Piccolo/Alto Flute/Clarinet | James Ercole |
-| French Horn | Steven Sherts, Zohar Schondorf |
+| French Horn | Steve Sherts, Steven Sherts, Zohar Schondorf |
 | Oboe/English Horn/Clarinet/Tenor Sax | Rick Heckman |
 | Percussion | Andrew Blanco, Janna Graham |
 | Piano/Celesta/Keyboard | Meghann Zervoulis |
+| Piano/Celeste/Keyboard | Meghann Zervoulis |
 | Trombone | James Burton III, Jennifer Wharton |
 | Trumpet | Dominic Derasse, Frank Greene, Hugo Moreno |
-| Violin | Belinda Whitney, Bryan Hernandez-Luch, Martin Agee, Rachel Handman Robison, Yuko Naito-Gotay |
+| Violin | Belinda Whitney, Bryan Hernandez-Luch, Martin Agee, Rachel Handman, Rachel Handman Robison, Yuko Naito-Gotay |
 
 ## Other Credits
 

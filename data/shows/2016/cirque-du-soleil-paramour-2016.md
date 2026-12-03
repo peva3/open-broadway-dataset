@@ -509,10 +509,6 @@ people:
       name: "Martin Laniel"
       person_id: "pbp-martinlaniel"
     - department: "music"
-      role: "Composer"
-      name: "Bob & Bill"
-      person_id: "ibdbp-bobbill"
-    - department: "music"
       role: "Co-Composer"
       name: "Andreas Carlsson"
       person_id: "4608"
@@ -524,10 +520,6 @@ people:
       role: "Musical Director"
       name: "Seth Stachowski"
       person_id: "pbp-sethstachowski"
-    - department: "music"
-      role: "Associate Conductor"
-      name: "James Lutz"
-      person_id: "pbp-jameslutz"
     - department: "writing"
       role: "Director and Conceiver"
       name: "Philippe Decoufle"
@@ -597,19 +589,27 @@ people:
       name: "Scott Zeiger"
       person_id: "99091"
     - department: "direction"
-      role: "Associate Creative Director"
-      name: "West Hyler"
-      person_id: "109769"
-    - department: "direction"
-      role: "Associate Creative Director"
-      name: "Shana Carroll"
-      person_id: "99469"
+      role: "Director"
+      name: "Philippe Decoufle"
+      person_id: "89887"
     - department: "direction"
       role: "Scene Director and Story"
       name: "West Hyler"
       person_id: "109769"
     - department: "direction"
       role: "Choreographer"
+      name: "Shana Carroll"
+      person_id: "99469"
+    - department: "direction"
+      role: "Creative Director"
+      name: "Jean Francois Bouchard"
+      person_id: "53823"
+    - department: "direction"
+      role: "Associate Creative Director"
+      name: "West Hyler"
+      person_id: "109769"
+    - department: "direction"
+      role: "Associate Creative Director"
       name: "Shana Carroll"
       person_id: "99469"
     - department: "direction"
@@ -737,10 +737,6 @@ people:
       name: "Matthew Wilson"
       person_id: "pbp-matthewwilson"
     - department: "design"
-      role: "Acrobatic Designer"
-      name: "Shana Carroll"
-      person_id: "99469"
-    - department: "design"
       role: "Scenic Designer"
       name: "Jean Rabasse"
       person_id: "53713"
@@ -753,41 +749,49 @@ people:
       name: "Howell Binkley"
       person_id: "47577"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Make-up Designer"
+      name: "Nathalie Gagne"
+      person_id: "83898"
+    - department: "design"
+      role: "Associate Scenic Design by"
       name: "Christine Peters"
       person_id: "17964"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Rachel Attridge"
       person_id: "90824"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Daniel L. Walker"
       person_id: "pbp-daniellwalker"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Ryan O'Gara"
       person_id: "97551"
     - department: "design"
-      role: "Associate Projection Design"
+      role: "Associate Projection Design by"
       name: "C. Andrew Bauer"
       person_id: "pbp-candrewbauer"
     - department: "design"
-      role: "Associate Make-Up Design"
+      role: "Associate Make-Up Design by"
       name: "Fiona Mifsud"
       person_id: "pbp-fionamifsud"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Angela M Kahler"
       person_id: "4966"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Kristina Kloss"
       person_id: "64173"
     - department: "design"
       role: "Projection Programmer"
       name: "Nicholas Pfeiffer"
       person_id: "ibdbp-nicholaspfeiffer"
+    - department: "design"
+      role: "Acrobatic Designer"
+      name: "Shana Carroll"
+      person_id: "99469"
   producers:
     - role: "producer"
       name: "Cirque Du Soleil Theatrical"
@@ -883,18 +887,36 @@ people:
     - role: "Marketing"
       name: "Kristina Heney"
       person_id: "pbp-kristinaheney"
+    - role: "Props Design by"
+      name: "Anne-Séguin Poirier"
+      person_id: "pbp-anneseguinpoirier"
+    - role: "Moving Light Programmer"
+      name: "Bridget Chervenka"
+      person_id: "ibdbp-bridgetchervenka"
+    - role: "Moving Light Programmer"
+      name: "Timothy F Rogers"
+      person_id: "105052"
     - role: "General Manager"
       name: "Amy Jacobs"
       person_id: "4379"
+    - role: "Associate General Manager"
+      name: "Nathan Gehan"
+      person_id: "83920"
     - role: "Company Manager"
       name: "Michelle H Tamagawa"
       person_id: "79422"
+    - role: "Assistant Company Manager"
+      name: "Deirdre Murphy"
+      person_id: "pbp-deirdremurphy"
     - role: "Production Manager"
       name: "David Benken"
       person_id: "21536"
     - role: "Production Manager"
       name: "Rose Palombo"
       person_id: "96204"
+    - role: "Musical Coordinator"
+      name: "Howard Joines"
+      person_id: "47447"
     - role: "Casting New York"
       name: "Telsey + Company"
       person_id: "103384"
@@ -904,7 +926,7 @@ people:
     - role: "General Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
-    - role: "Advertising & Marketing"
+    - role: "Marketing"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
   orchestra:
@@ -1382,9 +1404,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Composer | Martin Laniel |
-| Associate Conductor | James Lutz |
 | Co-Composer | Andreas Carlsson |
-| Composer | Bob & Bill, Bob &amp; Bill, Guy Dubuc, Marc Lessard |
+| Composer | Bob &amp; Bill, Guy Dubuc, Marc Lessard |
 | Lyricist | Andreas Carlsson |
 | Lyricist and Co-Composer | Andreas Carlsson |
 | Music Director / Band Leader | Seth Stachowski |
@@ -1402,7 +1423,9 @@ No guest appearances recorded.
 | Associate Creative Director and Acrobatic Designer & Choreographer | Shana Carroll |
 | Associate Creative Director, Scene Director & Story | West Hyler |
 | Choreographer | Daphne Mauger, Shana Carroll |
+| Creative Director | Jean Francois Bouchard |
 | Creative Guide and Creative Director | Jean Francois Bouchard |
+| Director | Philippe Decoufle |
 | Flying Machine Design & Choreography | Raffaello D'andrea, Verity Studios |
 | Flying Machine Design and Choreography | Raffaello D'andrea, Verity Studios |
 | President and Managing Director, Cirque du Soleil Theatrical | Scott Zeiger |
@@ -1420,25 +1443,26 @@ No guest appearances recorded.
 | --- | --- |
 | Acrobatic Designer | Shana Carroll |
 | Acrobatic Performance Designer | Boris Verkhovsky |
-| Assistant Costume Design | Angela M Kahler |
-| Assistant Lighting Design | Kristina Kloss |
+| Assistant Costume Design by | Angela M Kahler |
+| Assistant Lighting Design by | Kristina Kloss |
 | Assistant Lighting Designer | Kristina Kloss |
 | Associate Acrobatic Designer | Raphael Cruz |
-| Associate Costume Design | Rachel Attridge |
+| Associate Costume Design by | Rachel Attridge |
 | Associate Costume Designer | Angela Kahler |
-| Associate Lighting Design | Daniel L. Walker, Ryan O'Gara |
+| Associate Lighting Design by | Daniel L. Walker, Ryan O'Gara |
 | Associate Lighting Designer | Daniel L. Walker, Ryan O'Gara |
-| Associate Make-Up Design | Fiona Mifsud |
+| Associate Make-Up Design by | Fiona Mifsud |
 | Associate Make-up Designer | Fiona Mifsud |
-| Associate Projection Design | C. Andrew Bauer |
+| Associate Projection Design by | C. Andrew Bauer |
 | Associate Projection Designer | C. Andrew Bauer |
-| Associate Scenic Design | Christine Peters |
+| Associate Scenic Design by | Christine Peters |
 | Associate Scenic Designer | Christine Peters |
 | Costume Designer | Philippe Guillotel |
 | Hair Designer | Josh Marquette |
 | Hair Designer/Hair Supervisor | Matthew Wilson |
 | Lighting Design | Howell Binkley, Patrice Besombes |
 | Lighting Designer | Howell Binkley, Patrice Besombes |
+| Make-up Designer | Nathalie Gagne |
 | Makeup Designer | Nathalie Gagne |
 | Projection Designer | Christophe Waksmann, Olivier Simola |
 | Projection Programmer | Nicholas Pfeiffer |
@@ -1471,19 +1495,24 @@ No guest appearances recorded.
 | --- | --- |
 | Acrobatic Casting | Cirque du Soleil Casting |
 | Acrobatic Coach | Alexey Karuline, Itzel Viruega, Mikhail Galkin, Véronique Thibeault |
-| Advertising & Marketing | SPOTCo, Inc., SpotCo |
+| Advertising & Marketing | SpotCo |
+| Assistant Company Manager | Deirdre Murphy |
 | Assistant Stage Manager | Cody Renard Richard, Rachel Sterner |
+| Associate General Manager | Nathan Gehan |
 | Casting New York | Cesar A. Rocha, CSA, Telsey + Company |
 | Casting, New York | Cesar A. Rocha, Telsey + Company |
 | Company Manager | Michelle H Tamagawa |
 | Dance Captain | Bruce Weber |
 | General Manager | Amy Jacobs, Bespoke Theatricals |
 | General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
-| Marketing | Kristina Heney |
+| Marketing | Kristina Heney, SPOTCo, Inc. |
+| Moving Light Programmer | Bridget Chervenka, Timothy F Rogers |
+| Musical Coordinator | Howard Joines |
 | Press Representative | Aaron Meier, Amy Kass, Chris Boneau |
 | Production Manager | David Benken, Rose Palombo |
 | Production Props Supervisor | Ray Wetmore |
 | Production Stage Manager | Claudette Waddle |
+| Props Design by | Anne-Séguin Poirier |
 | Stage Manager | Timothy R Semon |
 | Technical Supervisor | David Benken |
 | Vocal Coach | Chris York |

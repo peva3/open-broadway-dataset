@@ -81,12 +81,20 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "Daniel Kluger"
+      person_id: "20970"
     - department: "writing"
       role: "playwright"
       name: "Adam Rapp"
       person_id: "817"
     - department: "writing"
       role: "Playwright"
+      name: "Adam Rapp"
+      person_id: "817"
+    - department: "writing"
+      role: "Writer"
       name: "Adam Rapp"
       person_id: "817"
     - department: "direction"
@@ -177,6 +185,58 @@ people:
       role: "Assistant Sound Designer"
       name: "Nevada Lozano"
       person_id: "pbp-nevadalozano"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Alexander Woodward"
+      person_id: "2724"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David Hyman"
+      person_id: "21873"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Heather Gilbert"
+      person_id: "44856"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Daniel Kluger"
+      person_id: "20970"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Aaron Rhyne"
+      person_id: "497"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Gabriel Firestone"
+      person_id: "pbp-gabrielfirestone"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Ashley Rose Horton"
+      person_id: "pbp-ashleyrosehorton"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Valerie Insardi"
+      person_id: "pbp-valerieinsardi"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Lee Kinney"
+      person_id: "pbp-leekinney"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Beth Lake"
+      person_id: "pbp-bethlake"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Josh Liebert"
+      person_id: "60312"
+    - department: "design"
+      role: "Associate Projection Design by"
+      name: "Nick Graci"
+      person_id: "pbp-nickgraci"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Nevada Lozano"
+      person_id: "pbp-nevadalozano"
   producers:
     - role: "Producer"
       name: "Jeffrey Richards"
@@ -250,6 +310,21 @@ people:
     - role: "Producer"
       name: "Sonia Mudbhatkal"
       person_id: "pbp-soniamudbhatkal"
+    - role: "Producer"
+      name: "Salman Vienn Al-Rashid"
+      person_id: "ibdbp-salmanviennalrashid"
+    - role: "Producer"
+      name: "Spencer Ross"
+      person_id: "ibdbp-spencerross"
+    - role: "Producer"
+      name: "Mark S. Golub and David S. Golub"
+      person_id: "ibdbp-marksgolubanddavidsgolub"
+    - role: "Producer"
+      name: "Brian Moreland"
+      person_id: "ibdbp-brianmoreland"
+    - role: "Producer"
+      name: "Williamstown Theatre Festival (Mandy Greenfield, Artistic Director)"
+      person_id: "ibdbp-williamstowntheatrefestivalmandygreenfieldartisticdirector"
   crew:
     - role: "Casting"
       name: "Telsey + Company"
@@ -299,6 +374,30 @@ people:
     - role: "Production Photographer"
       name: "Jeremy Daniel"
       person_id: "pbp-jeremydaniel"
+    - role: "House Manager"
+      name: "LaConya Robinson"
+      person_id: "64466"
+    - role: "Associate House Manager"
+      name: "Jack Watanachaiyot"
+      person_id: "ibdbp-jackwatanachaiyot"
+    - role: "Assistant House Manager"
+      name: "Andrew Mizer Helton"
+      person_id: "ibdbp-andrewmizerhelton"
+    - role: "Moving Light Programmer"
+      name: "Jeff Englander"
+      person_id: "ibdbp-jeffenglander"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
+    - role: "Casting"
+      name: "William Cantler CSA"
+      person_id: "110357"
+    - role: "Casting"
+      name: "Karyn Casl, CSA"
+      person_id: "ibdbp-karyncaslcsa"
+    - role: "Creative Content and Integrated Marketing"
+      name: "Super Awesome Friends"
+      person_id: "pbp-superawesomefriends"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -614,7 +713,9 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | Daniel Kluger |
 
 ## Direction and Choreography
 
@@ -629,17 +730,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Sound Design by | Nevada Lozano |
 | Assistant Sound Designer | Nevada Lozano |
+| Associate Costume Design by | Ashley Rose Horton |
 | Associate Costume Designer | Ashley Rose Horton |
+| Associate Lighting Design by | Valerie Insardi |
 | Associate Lighting Designer | Valerie Insardi |
+| Associate Projection Design by | Nick Graci |
 | Associate Projection Designer | Nick Graci |
+| Associate Scenic Design by | Gabriel Firestone |
 | Associate Scenic Designer | Gabriel Firestone |
+| Associate Sound Design by | Beth Lake, Josh Liebert, Lee Kinney |
 | Associate Sound Designer | Beth Lake, Josh Liebert, Lee Kinney |
 | Costume Design | David Hyman |
+| Costume Designer | David Hyman |
 | Lighting Design | Heather Gilbert |
+| Lighting Designer | Heather Gilbert |
 | Music and Sound Design | Daniel Kluger |
 | Projection Design | Aaron Rhyne |
+| Projection Designer | Aaron Rhyne |
 | Scenic Design | Alexander Woodward |
+| Scenic Designer | Alexander Woodward |
+| Sound Designer | Daniel Kluger |
 | costume designer | David Hyman |
 | lighting designer | Heather Gilbert |
 | projection designer | Aaron Rhyne |
@@ -651,7 +763,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Haley McIntosh |
-| Producer | Brian Anthony Moreland, Caiola Productions, Czekaj Productions, Eric Falkenstein, Evamere Entertainment, Filmnation Entertainment/Faliro House, Gemini Theatrical Investors LLC, Iris Smith, Jacob Soroken Porter, Jane Bergère, Jayne Baron Sherman, Jeffrey Richards, Ken Greiner, Kristin Foster, Lincoln Center Theater, Mark S. Golub &amp; David S. Golub, Rebecca Gold, Salman and Vienn Al-Rashid, Scott H. Mauro, Sonia Mudbhatkal, Spencer B. Ross, The Williamstown Theatre Festival, Wendy Morgan-Hunter |
+| Producer | Brian Anthony Moreland, Brian Moreland, Caiola Productions, Czekaj Productions, Eric Falkenstein, Evamere Entertainment, Filmnation Entertainment/Faliro House, Gemini Theatrical Investors LLC, Iris Smith, Jacob Soroken Porter, Jane Bergère, Jayne Baron Sherman, Jeffrey Richards, Ken Greiner, Kristin Foster, Lincoln Center Theater, Mark S. Golub &amp; David S. Golub, Mark S. Golub and David S. Golub, Rebecca Gold, Salman Vienn Al-Rashid, Salman and Vienn Al-Rashid, Scott H. Mauro, Sonia Mudbhatkal, Spencer B. Ross, Spencer Ross, The Williamstown Theatre Festival, Wendy Morgan-Hunter, Williamstown Theatre Festival (Mandy Greenfield, Artistic Director) |
 
 ## Stage Crew
 
@@ -659,16 +771,22 @@ No music credits recorded.
 | --- | --- |
 | Advertising | AKA |
 | Assistant Company Manager | Ashlyn Smith |
+| Assistant House Manager | Andrew Mizer Helton |
 | Assistant Production Manager | Michael Gurdo |
-| Casting | Karyn Casl, Telsey + Company, William Cantler |
+| Associate House Manager | Jack Watanachaiyot |
+| Casting | Karyn Casl, Karyn Casl, CSA, Telsey + Company, William Cantler, William Cantler CSA |
 | Company Manager | Bobby Driggers |
+| Creative Content and Integrated Marketing | Super Awesome Friends |
 | General Manager | RCI Theatricals |
 | General Press Representative | Polk &amp; Co. |
+| House Manager | LaConya Robinson |
+| Moving Light Programmer | Jeff Englander |
 | Press Representative | Jessica Johnson, Matt Polk, Molly Wyatt |
 | Production Manager | James E. Cleveland |
 | Production Photographer | Jeremy Daniel |
 | Production Stage Manager | Richard A. Hodge |
 | Stage Manager | Ashley-Rose Galligan |
+| Technical Supervisor | Hudson Theatrical Associates |
 
 ## Orchestra
 
@@ -735,6 +853,7 @@ Not everything is as it seems behind the ivy-covered walls of Yale, where an unl
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Sound Inside (play)](https://en.wikipedia.org/wiki/The_Sound_Inside_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-sound-insidestudio-54-2019-2020): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-sound-inside-522762): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

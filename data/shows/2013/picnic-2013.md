@@ -180,12 +180,20 @@ people:
       role: "Music Supervisor"
       name: "Randall Poster"
       person_id: "pbp-randallposter"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Randall Poster"
+      person_id: "pbp-randallposter"
     - department: "writing"
       role: "playwright"
       name: "Gretchen Damrosch"
       person_id: "42064"
     - department: "writing"
       role: "Playwright"
+      name: "William Inge"
+      person_id: "110894"
+    - department: "writing"
+      role: "Writer"
       name: "William Inge"
       person_id: "110894"
     - department: "direction"
@@ -272,6 +280,10 @@ people:
       role: "Roundabout Founding Director"
       name: "Gene Feist"
       person_id: "37932"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Chase Brock"
+      person_id: "17428"
     - department: "design"
       role: "sets designer"
       name: "Andrew Lieberman"
@@ -332,6 +344,42 @@ people:
       role: "Assistant to the Lighting Designer"
       name: "Alex Mannix"
       person_id: "pbp-alexmannix"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Andrew Lieberman"
+      person_id: "4748"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David Zinn"
+      person_id: "22451"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jane Cox"
+      person_id: "52524"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jill Bc Du Boff"
+      person_id: "55367"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Jacob A Climer"
+      person_id: "50861"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Bradley King"
+      person_id: "12615"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "David Sanderson"
+      person_id: "22248"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Christopher Morris"
+      person_id: "pbp-christophermorris"
   producers:
     - role: "producer (in association with)"
       name: "Martin Massman"
@@ -406,6 +454,30 @@ people:
     - role: "Press Representative"
       name: "Steven Pipps"
       person_id: "pbp-stevenpipps"
+    - role: "\"Picnic\" General Manager"
+      name: "Denise Cooper"
+      person_id: "22954"
+    - role: "Company Manager"
+      name: "Carly DiFulvio"
+      person_id: "14574"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Musical Coordinator"
+      name: "Meghan Currier"
+      person_id: "ibdbp-meghancurrier"
+    - role: "Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "Casting"
+      name: "Carrie Gardner C.S.A."
+      person_id: "15108"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -594,6 +666,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Music Supervisor | Randall Poster |
+| Musical Supervisor | Randall Poster |
 
 ## Direction and Choreography
 
@@ -601,6 +674,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Director | Osheen Jones |
 | Assistant to the Choreographer | Marlo Hunter |
+| Choreographer | Chase Brock |
 | Choreography | Chase Brock |
 | Director | Sam Gold |
 | Fight Director | Christian Kelly Sordelet, Rick Sordelet |
@@ -624,17 +698,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design by | Christopher Morris |
 | Assistant Scenic Designer | Christopher Morris |
 | Assistant to the Costume Designer | Sarah Laux |
 | Assistant to the Lighting Designer | Alex Mannix |
+| Associate Costume Design by | Jacob A Climer |
 | Associate Costume Designer | Jacob A Climer |
+| Associate Lighting Design by | Bradley King |
 | Associate Lighting Designer | Bradley King |
+| Associate Sound Design by | David Sanderson |
 | Associate Sound Designer | David Sanderson |
 | Costume Design | David Zinn |
+| Costume Designer | David Zinn |
 | Hair & Wig Design | Tom Watson |
+| Hair and Wig Designer | Tom Watson |
 | Lighting Design | Jane Cox |
+| Lighting Designer | Jane Cox |
 | Make-Up Designer | Ashley Ryan |
+| Scenic Designer | Andrew Lieberman |
 | Sound Design | Jill Bc Du Boff |
+| Sound Designer | Jill Bc Du Boff |
 | costumes designer | David Zinn |
 | lighting designer | Jane Cox |
 | sets designer | Andrew Lieberman |
@@ -652,14 +735,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| "Picnic" General Manager | Denise Cooper |
 | <i>Picnic</i> General Manager | Denise Cooper |
-| Advertising | SpotCo |
-| Casting | Carrie Gardner, Jim Carnahan |
-| Company Manager | Carly DiFulvio Allen |
+| Advertising | SPOTCo, Inc., SpotCo |
+| Casting | Carrie Gardner, Carrie Gardner C.S.A., Jim Carnahan, Jim Carnahan C.S.A. |
+| Company Manager | Carly DiFulvio, Carly DiFulvio Allen |
 | Dialect Coach | Kate Wilson |
 | General Press Representative | Aperture Public Relations, Polk &amp; Co. |
 | Interactive Marketing | Situation Interactive |
-| Press Representative | Adrian Bryan Brown, Amy Kass, Jessica Johnson, Layne McNish, Matt Polk, Steven Pipps |
+| Musical Coordinator | Meghan Currier |
+| Press Representative | Adrian Bryan Brown, Amy Kass, Boneau  Bryan Brown, Jessica Johnson, Layne McNish, Matt Polk, Steven Pipps |
+| Production Manager | Aurora Productions |
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | Jill Cordle |
 | Properties Supervisor | Matthew Hodges |
@@ -722,4 +808,5 @@ A sexy drifter shakes up a Kansas town, particularly its female inhabitants, inc
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Picnic (play)](https://en.wikipedia.org/wiki/Picnic_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/picnic-american-airlines-theatre-vault-0000013879): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/picnic-493612): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

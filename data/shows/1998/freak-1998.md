@@ -195,9 +195,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
-    - role: "Press Representative"
-      name: "Bill Evans +Associates"
-      person_id: "11121"
+    - role: "Project Programmer"
+      name: "Paul Vershbow"
+      person_id: "88064"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
@@ -538,8 +538,9 @@ No music credits recorded.
 | General Manager | Robert Cole |
 | Marketing | FourFront, Inc. |
 | Personal Publicity for Mr. Leguizamo | Ina Treciokas, Kelly Bush |
-| Press Representative | Bill Evans &amp; Associates, Bill Evans +Associates, Jim Randolph, Jonathan Schwartz |
+| Press Representative | Bill Evans &amp; Associates, Jim Randolph, Jonathan Schwartz |
 | Production Stage Manager | Pat Sosnow |
+| Project Programmer | Paul Vershbow |
 | Technical Supervisor | Gene O'Donovan |
 | advertising | Inc. Spotco |
 | assistant stage manager | Maximo Torres |

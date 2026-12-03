@@ -405,27 +405,27 @@ people:
       name: "Paul Huntley"
       person_id: "87708"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Dustin O'Neill"
       person_id: "25955"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Jenny B Sawyers"
       person_id: "54639"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Rachel Attridge"
       person_id: "90824"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Hilary Manners"
       person_id: "46961"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Christopher Cronin"
       person_id: "18047"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Ryan Rumery"
       person_id: "97556"
   producers:
@@ -899,13 +899,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Scenic Design | Dustin O'Neill, Jenny B Sawyers |
+| Assistant Scenic Design by | Dustin O'Neill, Jenny B Sawyers |
 | Assistant Set Designer | Dustin O'Neill, Jenny Sawyers |
-| Assistant Sound Design | Christopher Cronin, Ryan Rumery |
+| Assistant Sound Design by | Christopher Cronin, Ryan Rumery |
 | Assistant Sound Designer | Christopher Cronin, Ryan Rumery |
-| Associate Costume Design | Rachel Attridge |
+| Associate Costume Design by | Rachel Attridge |
 | Associate Costume Designer | Rachel Attridge |
-| Associate Lighting Design | Hilary Manners |
+| Associate Lighting Design by | Hilary Manners |
 | Associate Lighting Designer | Hilary Manners |
 | Costume Design | William Ivey Long |
 | Costume Designer | William Ivey Long |

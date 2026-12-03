@@ -162,6 +162,10 @@ people:
       role: "Playwright"
       name: "Peter Nichols"
       person_id: "89357"
+    - department: "writing"
+      role: "Writer"
+      name: "Peter Nichols"
+      person_id: "89357"
     - department: "direction"
       role: "roundabout director of marketing"
       name: "David B Steffen"
@@ -222,6 +226,10 @@ people:
       role: "Roundabout Founding Director"
       name: "Gene Feist"
       person_id: "37932"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development / Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
     - department: "design"
       role: "lighting designer"
       name: "Adam Silverman"
@@ -294,6 +302,42 @@ people:
       role: "Assistant Lighting Designer"
       name: "Brian Haynsworth"
       person_id: "12868"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Es Devlin"
+      person_id: "31696"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Es Devlin"
+      person_id: "31696"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Adam Silverman"
+      person_id: "828"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Fergus O'Hare"
+      person_id: "33675"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Chad W Owens"
+      person_id: "15780"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Tracy Christensen"
+      person_id: "106065"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Brian Haynsworth"
+      person_id: "12868"
   producers:
     - role: "producer"
       name: "Roundabout Theatre Company"
@@ -307,6 +351,9 @@ people:
     - role: "Producer of West End Production in 2001-2002"
       name: "Sonia Friedman Productions"
       person_id: "100523"
+    - role: "Producer"
+      name: "The Roundabout Theatre Company"
+      person_id: "ibdbp-theroundabouttheatrecompany"
   crew:
     - role: "production photographer"
       name: "Anita Shevett"
@@ -380,6 +427,15 @@ people:
     - role: "Stage Manager"
       name: "Richard Costabile"
       person_id: "92620"
+    - role: "Roundabout General Manager"
+      name: "Sydney Davolos"
+      person_id: "102532"
+    - role: "Advertising"
+      name: "The Eliran Murphy Group, Ltd."
+      person_id: "ibdbp-theeliranmurphygroupltd"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -746,6 +802,7 @@ No music credits recorded.
 | Roundabout Artistic Director | Todd Haimes |
 | Roundabout Associate Artistic Director | Scott Ellis |
 | Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Artistic Development / Casting | Jim Carnahan |
 | Roundabout Director of Casting | Jim Carnahan |
 | Roundabout Director of Development | Jeffory Lawson |
 | Roundabout Director of Marketing | David B Steffen |
@@ -761,15 +818,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design by | Brian Haynsworth |
 | Assistant Lighting Designer | Brian Haynsworth |
+| Associate Costume Design by | Tracy Christensen |
 | Associate Costume Designer | Tracy Christensen |
+| Associate Scenic Design by | Chad W Owens |
 | Associate Set Designer | Chad Owens |
 | Costume Design | Es Devlin |
+| Costume Designer | Es Devlin |
 | Hair Design | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Adam Silverman |
+| Lighting Designer | Adam Silverman |
 | Make-Up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
 | Scenic Design | Es Devlin |
+| Scenic Designer | Es Devlin |
 | Sound Design | Fergus O'Hare |
+| Sound Designer | Fergus O'Hare |
 | Wig Design | Paul Huntley |
 | assistant lighting designer | Brian Haynsworth |
 | associate costume designer | Tracy Christensen |
@@ -784,7 +850,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Roundabout Theatre Company |
+| Producer | Roundabout Theatre Company, The Roundabout Theatre Company |
 | Producer of West End Production in 2001-2002 | Sonia Friedman Productions |
 | producer | Roundabout Theatre Company |
 | producer (in association with) | Sonia Friedman Productions |
@@ -793,15 +859,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
+| Advertising | Eliran Murphy Group, The Eliran Murphy Group, Ltd. |
 | Assistant Stage Manager | Leslie C Lyter |
 | Company Manager | Jean Haring |
 | Dialect Coach | Stephen Gabis |
 | General Manager | Don Scott Cooper, Greg Backstrom |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Dennis Crowley, Kara Greenberg, Matt Polk |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Dennis Crowley, Kara Greenberg, Matt Polk |
 | Production Stage Manager | Peter Hanson |
-| Roundabout General Manager | Sydney Beers |
+| Roundabout General Manager | Sydney Beers, Sydney Davolos |
 | Roundabout Technical Supervisor | Steve Beers |
 | Stage Manager | Richard Costabile |
 | assistant stage manager | Leslie C Lyter |
@@ -883,6 +949,7 @@ The play centres on a British couple, Bri and Sheila, who are struggling to save
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Day in the Death of Joe Egg](https://en.wikipedia.org/wiki/A_Day_in_the_Death_of_Joe_Egg) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/a-day-in-the-death-of-joe-egg-american-airlines-theatre-vault-0000010386): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-day-in-the-death-of-joe-egg-13455): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

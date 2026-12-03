@@ -438,6 +438,10 @@ people:
       name: "Alvin Hough Jr."
       person_id: "4097"
     - department: "music"
+      role: "Assistant Vocal arrangements by"
+      name: "Haley Bennett"
+      person_id: "pbp-haleybennett"
+    - department: "music"
       role: "Musical Supervisor"
       name: "Chris Fenwick"
       person_id: "17703"
@@ -490,13 +494,13 @@ people:
       name: "Catherine Foster"
       person_id: "15369"
     - department: "direction"
-      role: "Associate Director"
-      name: "David Perlow"
-      person_id: "ibdbp-davidperlow"
-    - department: "direction"
-      role: "Associate Choreographer"
+      role: "Associate Choreographed by"
       name: "Rickey Tripp"
       person_id: "93371"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Catherine Foster"
+      person_id: "15369"
     - department: "design"
       role: "vocal designer"
       name: "Ann Marie Milazzo"
@@ -594,27 +598,27 @@ people:
       name: "Cookie Jordan"
       person_id: "19665"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Tim McMath"
       person_id: "pbp-timmcmath"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Christopher Vergara"
       person_id: "18167"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Greg Solomon"
       person_id: "pbp-gregsolomon"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Justin Stasiw"
       person_id: "pbp-justinstasiw"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Jungah Han"
       person_id: "pbp-jungahhan"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Aaron Tacy"
       person_id: "pbp-aarontacy"
   producers:
@@ -700,10 +704,10 @@ people:
       name: "Valerie Novakoff"
       person_id: "106619"
     - role: "Producer"
-      name: "The Harbert Family/Reilly Hickey"
+      name: "The Harbert Family / Reilly Hickey"
       person_id: "ibdbp-theharbertfamilyreillyhickey"
     - role: "Producer"
-      name: "Keith Cromwell/Red Mountain Theatre Company"
+      name: "Keith Cromwell / Red Mountain Theatre Company"
       person_id: "ibdbp-keithcromwellredmountaintheatrecompany"
   crew:
     - role: "casting agent"
@@ -787,6 +791,15 @@ people:
     - role: "Associate Company Manager"
       name: "Weiyi Liang"
       person_id: "pbp-weiyiliang"
+    - role: "Moving Light Programmer"
+      name: "Matt Hudson"
+      person_id: "ibdbp-matthudson"
+    - role: "Assistant Company Manager"
+      name: "Frank Wright II"
+      person_id: "36108"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "Casting"
       name: "Craig Burns CSA"
       person_id: "19956"
@@ -1828,6 +1841,7 @@ No guest appearances recorded.
 | Additional Orchestrations | Haley Bennett, Javier Diaz |
 | Assistant Conductor | Ted Arthur |
 | Assistant Vocal Arranger | Haley Bennett |
+| Assistant Vocal arrangements by | Haley Bennett |
 | Associate Conductor | Javier Diaz |
 | Composer | Stephen Flaherty |
 | Conductor | Alvin Hough Jr. |
@@ -1847,11 +1861,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Catherine Foster |
 | Assistant Choreographer | Catherine Foster |
 | Assistant Director | Nikki M James |
-| Associate Choreographer | Rickey Tripp |
+| Associate Choreographed by | Rickey Tripp |
 | Associate Choreography | Rickey Tripp |
-| Associate Director | David Nathan Perlow, David Perlow |
+| Associate Director | David Nathan Perlow |
 | Choreographer | Camille A Brown |
 | Director | Michael Arden |
 | assistant director | Nikki M James |
@@ -1863,17 +1878,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Aaron Tacy |
+| Assistant Lighting Design by | Aaron Tacy |
 | Assistant Lighting Designer | Aaron Tacy |
-| Assistant Scenic Design | Jungah Han |
+| Assistant Scenic Design by | Jungah Han |
 | Assistant Scenic Designer | Jungah Han |
-| Associate Costume Design | Christopher Vergara |
+| Associate Costume Design by | Christopher Vergara |
 | Associate Costume Designer | Christopher Vergara |
-| Associate Lighting Design | Greg Solomon |
+| Associate Lighting Design by | Greg Solomon |
 | Associate Lighting Designer | Greg Solomon |
-| Associate Scenic Design | Tim McMath |
+| Associate Scenic Design by | Tim McMath |
 | Associate Scenic Designer | Tim McMath |
-| Associate Sound Design | Justin Stasiw |
+| Associate Sound Design by | Justin Stasiw |
 | Associate Sound Designer | Justin Stasiw |
 | Co-Lighting Design | Jules Fisher, Peggy Eisenhauer |
 | Costume Design | Clint Ramos |
@@ -1897,7 +1912,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Kayla Greenspan, Valerie Novakoff |
-| Producer | 42nd.Club/The Yonnone Family/Island Productions, Brian Cromwell Smith, Broadway Strategic Return Fund, Caiola Productions, Carl Daikeler, Conor Bagley/Brendan C. Tetro/Invisible Wall Productions, Deitric Johnson/Steven Mulligan/Reilly Hickey, Diego Kolankowsky, H. Richard Hopper, Hunter Arnold, Jay Alix/Una Jackman/Jeff Wise, Judith Manocherian/Kevin Lyle, Keith Cromwell/Red Mountain Theatre Company, Ken Davenport, Mark Ferris/Michelle RIley/Marie Stevenson, Rob Kolson, Ron Kastner, Roy Putrino, Sandi Moran, Silva Theatrical Group/Jesse McKendry/Dr. Mojgan Fajiram, Silverwalport Productions/Tyler Mount/Ushkowitzlatimer Productions, The Harbert Family/Keith Cromwell/Red Mountain Theatre Company, The Harbert Family/Reilly Hickey, Witzend Productions/Jeff Grove/Wishnie-Strasberg |
+| Producer | 42nd.Club/The Yonnone Family/Island Productions, Brian Cromwell Smith, Broadway Strategic Return Fund, Caiola Productions, Carl Daikeler, Conor Bagley/Brendan C. Tetro/Invisible Wall Productions, Deitric Johnson/Steven Mulligan/Reilly Hickey, Diego Kolankowsky, H. Richard Hopper, Hunter Arnold, Jay Alix/Una Jackman/Jeff Wise, Judith Manocherian/Kevin Lyle, Keith Cromwell / Red Mountain Theatre Company, Ken Davenport, Mark Ferris/Michelle RIley/Marie Stevenson, Rob Kolson, Ron Kastner, Roy Putrino, Sandi Moran, Silva Theatrical Group/Jesse McKendry/Dr. Mojgan Fajiram, Silverwalport Productions/Tyler Mount/Ushkowitzlatimer Productions, The Harbert Family / Reilly Hickey, The Harbert Family/Keith Cromwell/Red Mountain Theatre Company, Witzend Productions/Jeff Grove/Wishnie-Strasberg |
 | associate producer | Kayla Greenspan, Valerie Novakoff |
 | producer | Jeff Wise |
 
@@ -1908,6 +1923,7 @@ No guest appearances recorded.
 | Additional Marketing | DTE Agency |
 | Advertising | AKA |
 | Advertising/Marketing | AKA |
+| Assistant Company Manager | Frank Wright II |
 | Assistant Stage Manager | Angela F. Kiessel, Anne McPherson, Sarah G. Harris |
 | Associate Company Manager | Frank Wright II, Weiyi Liang |
 | Associate General Manager | Robert E. Schneider |
@@ -1918,6 +1934,8 @@ No guest appearances recorded.
 | General Manager | DTE Management, Ryan Conway |
 | General Press Representative | Aperture Public Relations |
 | Marketing | AKA, Walker International Communications Group |
+| Moving Light Programmer | Matt Hudson |
+| Musical Coordinator | John Miller |
 | Press Agent | Boneau  Bryan Brown |
 | Press Representative | Adrian Bryan Brown, Imani Punch, Jackie Green |
 | Production Manager | Juniper Street Productions |

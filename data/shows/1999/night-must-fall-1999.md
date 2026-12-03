@@ -357,6 +357,9 @@ people:
     - role: "General Manager"
       name: "Erich Hamner"
       person_id: "31318"
+    - role: "Technical Supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "General Press Representative"
       name: "SpringerChicoine Public Relations"
       person_id: "100714"
@@ -693,7 +696,7 @@ No guest appearances recorded.
 | Production Manager | Anita Ross |
 | Production Stage Manager | Anne Keefe |
 | Stage Manager | Cynthia Bauer Espinosa |
-| Technical Supervisor | Theatrical Services, Inc. |
+| Technical Supervisor | Arthur Siccardi, Theatrical Services, Inc. |
 | advertising | Wilner Advertising |
 | assistant stage manager | David Dartley |
 | casting | Deborah Brown |

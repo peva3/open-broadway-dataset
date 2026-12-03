@@ -613,7 +613,7 @@ people:
       name: "Lynn Ahrens"
       person_id: "70400"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Doug Besterman"
       person_id: "25574"
     - department: "music"
@@ -624,6 +624,10 @@ people:
       role: "Musical Director"
       name: "Thomas Murray"
       person_id: "104674"
+    - department: "music"
+      role: "Associate Musical Director"
+      name: "Steven Malone"
+      person_id: "101684"
     - department: "music"
       role: "Musical Supervisor"
       name: "Thomas Murray"
@@ -680,6 +684,10 @@ people:
       role: "Marketing Director"
       name: "RichardsCliman Inc"
       person_id: "93289"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Adam Cates"
+      person_id: "763"
     - department: "design"
       role: "projection designer"
       name: "Aaron Rhyne"
@@ -805,7 +813,7 @@ people:
       name: "Aaron Rhyne"
       person_id: "497"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Charles G LaPointe"
       person_id: "16325"
     - department: "design"
@@ -813,51 +821,51 @@ people:
       name: "Joe Dulude II"
       person_id: "56306"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Colin McGurk"
       person_id: "19331"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Ricky Lurie"
       person_id: "pbp-rickylurie"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Vivien Leone"
       person_id: "108228"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Justin Stasiw"
       person_id: "pbp-justinstasiw"
     - department: "design"
-      role: "Associate Projection Design"
+      role: "Associate Projection Design by"
       name: "Bart Cortright"
       person_id: "8613"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Jenna Carino"
       person_id: "pbp-jennacarino"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Stephen Carmody"
       person_id: "pbp-stephencarmody"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Kina Park"
       person_id: "pbp-kinapark"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Brynn Almli"
       person_id: "pbp-brynnalmli"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Margaret Peebles"
       person_id: "pbp-margaretpeebles"
     - department: "design"
-      role: "Assistant Projection Design"
+      role: "Assistant Projection Design by"
       name: "Nick Graci"
       person_id: "pbp-nickgraci"
     - department: "design"
-      role: "Assistant Hair and Wig Design"
+      role: "Assistant Hair and Wig Design by"
       name: "Rachael Geier"
       person_id: "pbp-rachaelgeier"
   producers:
@@ -951,18 +959,6 @@ people:
     - role: "Producer"
       name: "50 Church Street Productions"
       person_id: "ibdbp-50churchstreetproductions"
-    - role: "Producer"
-      name: "Elizabeth Dewberry & Ali Ahmet Kocabiyik"
-      person_id: "ibdbp-elizabethdewberryaliahmetkocabiyik"
-    - role: "Producer"
-      name: "Warner/Chappell Music"
-      person_id: "ibdbp-warnerchappellmusic"
-    - role: "Producer"
-      name: "Mark Lee & Ed Filipowski"
-      person_id: "ibdbp-markleeedfilipowski"
-    - role: "Producer"
-      name: "Jay Alix & Una Jackman/BlumeGreenspan"
-      person_id: "ibdbp-jayalixunajackmanblumegreenspan"
   crew:
     - role: "production manager"
       name: "Aurora Productions"
@@ -1066,18 +1062,33 @@ people:
     - role: "General Press Representative"
       name: "Maral Chouljian"
       person_id: "pbp-maralchouljian"
+    - role: "Moving Light Programmer"
+      name: "Scott Tusing"
+      person_id: "ibdbp-scotttusing"
     - role: "General Manager"
       name: "RichardsCliman Inc"
       person_id: "93289"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
+    - role: "Musical Coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
+    - role: "Musical Coordinator"
+      name: "Michael Aarons"
+      person_id: "78404"
+    - role: "Music Preparation"
+      name: "JoAnne Kane Music"
+      person_id: "ibdbp-joannekanemusic"
+    - role: "Music Preparation"
+      name: "Russ Bartmus"
+      person_id: "ibdbp-russbartmus"
     - role: "Casting"
       name: "Craig Burns CSA"
       person_id: "19956"
-    - role: "Press Representative"
-      name: "Polk  Co"
-      person_id: "90270"
+    - role: "Text Coach"
+      name: "Claudia Hill Sparks"
+      person_id: "18844"
   orchestra:
     - instrument: "Keyboard 1"
       performer: "Steven Malone"
@@ -2442,14 +2453,15 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Conductor | Steven Malone |
 | Associate Music Director | Steven Malone |
+| Associate Musical Director | Steven Malone |
 | Composer | Stephen Flaherty |
 | Conductor | Thomas Murray, Tom Murray |
 | Lyricist | Lynn Ahrens |
 | Music Director | Tom Murray |
-| Music orchestrated by | Doug Besterman |
 | Musical Director | Thomas Murray |
 | Musical Supervisor | Thomas Murray, Tom Murray |
 | Orchestrations | Doug Besterman |
+| Orchestrator | Doug Besterman |
 | Vocal Arrangements | Stephen Flaherty |
 | Vocal arrangements by | Stephen Flaherty |
 | composer | Stephen Flaherty |
@@ -2462,6 +2474,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Adam Cates |
 | Associate Choreographer | Adam Cates |
 | Associate Director | Sarah Hartmann |
 | Choreographer | Peggy Hickey |
@@ -2477,29 +2490,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Brynn Almli |
+| Assistant Costume Design by | Brynn Almli |
 | Assistant Costume Designer | Brynn Almli |
-| Assistant Hair and Wig Design | Rachael Geier |
+| Assistant Hair and Wig Design by | Rachael Geier |
 | Assistant Hair/Wig Designer | Rachael Geier |
-| Assistant Lighting Design | Margaret Peebles |
+| Assistant Lighting Design by | Margaret Peebles |
 | Assistant Lighting Designer | Margaret Peebles |
-| Assistant Projection Design | Nick Graci |
+| Assistant Projection Design by | Nick Graci |
 | Assistant Projection Designer | Nick Graci |
-| Assistant Scenic Design | Jenna Carino, Kina Park, Stephen Carmody |
+| Assistant Scenic Design by | Jenna Carino, Kina Park, Stephen Carmody |
 | Assistant Scenic Designer | Jenna Carino, Kina Park, Stephen Carmody |
-| Associate Costume Design | Ricky Lurie |
+| Associate Costume Design by | Ricky Lurie |
 | Associate Costume Designer | Ricky Lurie |
-| Associate Lighting Design | Vivien Leone |
+| Associate Lighting Design by | Vivien Leone |
 | Associate Lighting Designer | Vivien Leone |
-| Associate Projection Design | Bart Cortright |
+| Associate Projection Design by | Bart Cortright |
 | Associate Projection Designer | Bart Cortright |
-| Associate Scenic Design | Colin McGurk |
+| Associate Scenic Design by | Colin McGurk |
 | Associate Scenic Designer | Colin McGurk |
-| Associate Sound Design | Justin Stasiw |
+| Associate Sound Design by | Justin Stasiw |
 | Associate Sound Designer | Justin Stasiw |
 | Costume Design | Linda Cho |
 | Costume Designer | Linda Cho |
-| Hair and Wig Design by | Charles G LaPointe |
+| Hair and Wig Designer | Charles G LaPointe |
 | Hair/Wig Design | Charles G LaPointe |
 | Lighting Design | Donald Holder |
 | Lighting Designer | Donald Holder |
@@ -2524,7 +2537,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Eric Cornell |
-| Producer | 42nd.Club/Phil Kenny, 50 Church Street Productions, Bill Taylor, Broadway Asia/Umeda Arts Theater, Carl Daikeler, Carolyn and Marc Seriff/Bruno Wang, David Mirvish, Elizabeth Dewberry & Ali Ahmet Kocabiyik, Elizabeth Dewberry &amp; Ali Ahmet Kocabiyik, Fifty Church Street Productions, Harriet Newman Leve, Hunter Arnold, Jay Alix & Una Jackman/BlumeGreenspan, Jay Alix &amp; Una Jackman/BlumeGreenspan, Judith Ann Abrams Productions, LD Entertainment/Sally Cade Holmes, Mark Lee & Ed Filipowski, Mark Lee &amp; Ed Filipowski, Michael Stotts, Peter May, Sandi Moran, Sara Beth Zivitz, Seoul Broadcasting System, Silva Theatrical Group/Adam Zell, Stage Entertainment, The Shubert Organization, Tom Kirdahy, Van Dean/Stephanie Rosenberg, Warner / Chappell Music, Inc., Warner/Chappell Music |
+| Producer | 42nd.Club/Phil Kenny, 50 Church Street Productions, Bill Taylor, Broadway Asia/Umeda Arts Theater, Carl Daikeler, Carolyn and Marc Seriff/Bruno Wang, David Mirvish, Elizabeth Dewberry &amp; Ali Ahmet Kocabiyik, Fifty Church Street Productions, Harriet Newman Leve, Hunter Arnold, Jay Alix &amp; Una Jackman/BlumeGreenspan, Judith Ann Abrams Productions, LD Entertainment/Sally Cade Holmes, Mark Lee &amp; Ed Filipowski, Michael Stotts, Peter May, Sandi Moran, Sara Beth Zivitz, Seoul Broadcasting System, Silva Theatrical Group/Adam Zell, Stage Entertainment, The Shubert Organization, Tom Kirdahy, Van Dean/Stephanie Rosenberg, Warner / Chappell Music, Inc. |
 | co-producer | Bruno Wang |
 | executive producer | Eric Cornell |
 | producer | Bill Taylor |
@@ -2543,12 +2556,14 @@ No guest appearances recorded.
 | General Manager | RichardsCliman Inc |
 | General Press Representative | Jessica Johnson, Juliana Hannett, Lauren Murphy, Maral Chouljian, Matt Polk, Polk &amp; Co. |
 | Interactive Marketing | Situation Interactive |
-| Music Preparation | JoAnn Kane Music Service, Russell Bartmus |
-| Press Representative | Polk  Co |
+| Moving Light Programmer | Scott Tusing |
+| Music Preparation | JoAnn Kane Music Service, JoAnne Kane Music, Russ Bartmus, Russell Bartmus |
+| Musical Coordinator | Michael Aarons, Michael Keller |
 | Production Manager | Aurora Productions |
 | Production Photographer | Matthew Murphy |
 | Production Stage Manager | Bonnie Panson |
 | Stage Manager | Trey Johnson |
+| Text Coach | Claudia Hill Sparks |
 | Vocal & Text Coach | Claudia Hill Sparks |
 | assistant stage manager | Lee Micklin |
 | casting | Telsey + Company |

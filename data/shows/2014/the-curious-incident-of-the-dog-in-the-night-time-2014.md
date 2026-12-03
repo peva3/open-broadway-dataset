@@ -351,6 +351,10 @@ people:
       role: "UK Associate Director"
       name: "Katy Rudd"
       person_id: "pbp-katyrudd"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Lorin Latarro"
+      person_id: "68668"
     - department: "design"
       role: "designer"
       name: "Bunny Christie"
@@ -432,11 +436,11 @@ people:
       name: "Autograph"
       person_id: "pbp-autograph"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "David Brian Brown"
       person_id: "21564"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Paul Weimer"
       person_id: "88082"
     - department: "design"
@@ -456,7 +460,7 @@ people:
       name: "Rob Casey"
       person_id: "pbp-robcasey"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Joanna Lynne Staub"
       person_id: "56090"
   producers:
@@ -538,9 +542,6 @@ people:
     - role: "Producer"
       name: "Warner Bros. Theatre Ventures"
       person_id: "ibdbp-warnerbrostheatreventures"
-    - role: "Producer"
-      name: "Nick Starr & Chris Harper"
-      person_id: "ibdbp-nickstarrchrisharper"
   crew:
     - role: "general manager"
       name: "Bespoke Theatricals"
@@ -605,6 +606,12 @@ people:
     - role: "Press Representative"
       name: "Kelly Guiod"
       person_id: "pbp-kellyguiod"
+    - role: "Moving Light Programmer"
+      name: "Zach Peletz"
+      person_id: "ibdbp-zachpeletz"
+    - role: "Associate General Manager"
+      name: "David Roth"
+      person_id: "ibdbp-davidroth"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -629,6 +636,12 @@ people:
     - role: "Press Associate"
       name: "Christine Olver"
       person_id: "17961"
+    - role: "Vocal Coach"
+      name: "Ben Furey"
+      person_id: "9184"
+    - role: "Fight Captain"
+      name: "Tom Patrick Stephens"
+      person_id: "105552"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -637,6 +650,54 @@ people:
     - instrument: "producer (president, the shubert organization)"
       performer: "Robert E Wankel"
       person_id: "94036"
+      chair: null
+    - instrument: "Chris Harper"
+      performer: "NT Productions"
+      person_id: "pbp-ntproductions"
+      chair: null
+    - instrument: "Chris Harper"
+      performer: "Bob Boyett"
+      person_id: "11941"
+      chair: null
+    - instrument: "Chris Harper"
+      performer: "Roger Berlind"
+      person_id: "95353"
+      chair: null
+    - instrument: "Chris Harper"
+      performer: "Scott M. Delman"
+      person_id: "pbp-scottmdelman"
+      chair: null
+    - instrument: "Chris Harper"
+      performer: "Roy Furman"
+      person_id: "96532"
+      chair: null
+    - instrument: "Chris Harper"
+      performer: "Glass Half Full Productions"
+      person_id: "pbp-glasshalffullproductions"
+      chair: null
+    - instrument: "Chris Harper"
+      performer: "Ruth Hendel"
+      person_id: "97217"
+      chair: null
+    - instrument: "Chris Harper"
+      performer: "Jon B Platt"
+      person_id: "59009"
+      chair: null
+    - instrument: "Chris Harper"
+      performer: "Prime Number Group"
+      person_id: "pbp-primenumbergroup"
+      chair: null
+    - instrument: "Chris Harper"
+      performer: "Scott Rudin"
+      person_id: "99051"
+      chair: null
+    - instrument: "Chris Harper"
+      performer: "Triple Play Broadway"
+      person_id: "pbp-tripleplaybroadway"
+      chair: null
+    - instrument: "Chris Harper"
+      performer: "The Shubert Organization"
+      person_id: "103908"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1705,6 +1766,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Hannah Ryan |
+| Associate Choreographed by | Lorin Latarro |
 | Associate Choreographer | Lorin Latarro, Yasmine Lee |
 | Associate Director (UK) | Katy Rudd |
 | Associate Director (US) | Benjamin Endsley Klein |
@@ -1720,14 +1782,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Scenic Design | Paul Weimer |
+| Associate Scenic Design by | Paul Weimer |
 | Associate Set Designer | Paul Weimer |
-| Associate Sound Design | Joanna Lynne Staub |
+| Associate Sound Design by | Joanna Lynne Staub |
 | Associate Sound Designer | Joanna Lynne Staub |
 | Associate Video Designer | Shawn Duan |
 | Costume Designer | Bunny Christie |
 | Hair and Wig Design | David Brian Brown |
-| Hair and Wig Design by | David Brian Brown |
+| Hair and Wig Designer | David Brian Brown |
 | Lighting Design | Paule Constable |
 | Lighting Designer | Paule Constable |
 | Scenic Designer | Bunny Christie |
@@ -1751,7 +1813,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Franki De La Vega, Kevin Emrick |
-| Producer | Bob Boyett, Chris Harper, Glass Half Full Productions, Jon B Platt, Just+For+Laughs+Theatricals, NT America, NT Productions, Nick Starr, Nick Starr & Chris Harper, Prime Number Group, Roger Berlind, Roy Furman, Ruth Hendel, Scott M. Delman, Scott Rudin, Stuart Thompson, The Shubert Organization, Tim Levy, Triple Play Broadway, Warner Bros. Theatre Ventures, Warner Brothers Theatre Ventures |
+| Producer | Bob Boyett, Chris Harper, Glass Half Full Productions, Jon B Platt, Just+For+Laughs+Theatricals, NT America, NT Productions, Nick Starr, Prime Number Group, Roger Berlind, Roy Furman, Ruth Hendel, Scott M. Delman, Scott Rudin, Stuart Thompson, The Shubert Organization, Tim Levy, Triple Play Broadway, Warner Bros. Theatre Ventures, Warner Brothers Theatre Ventures |
 | Producer (2) | Prime Number Group |
 | associate producer | Franki De La Vega |
 | producer | Stuart Thompson |
@@ -1764,18 +1826,21 @@ No guest appearances recorded.
 | Advertising | SPOTCo, Inc. |
 | Advertising & Marketing | SpotCo |
 | Assistant Stage Manager | Emily Hayes, Glynn David Turner, Luke Anderson |
+| Associate General Manager | David Roth |
 | Casting | Cindy Tolan, Cindy Tolan, C.S.A., Daniel Swee, Daniel Swee, C.S.A. |
 | Company Manager | Elizabeth M Talmadge, Lisa Jaeger, Lizbeth Cone |
 | Dance Captain | Tim Wright |
-| Fight Captain | Tom Stephens |
+| Fight Captain | Tom Patrick Stephens, Tom Stephens |
 | General Manager | Bespoke Theatricals |
 | General Press Representative | Aperture Public Relations |
 | Marketing | SPOTCo, Inc. |
+| Moving Light Programmer | Zach Peletz |
 | Press Associate | Christine Olver |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Christine Olver, Kelly Guiod, Susanne Tighe |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Kristen Harris |
 | Stage Manager | Glynn David Turner |
+| Vocal Coach | Ben Furey |
 | Voice and Dialect Coach | Ben Furey |
 | casting | Cindy Tolan |
 | general manager | Bespoke Theatricals |
@@ -1784,6 +1849,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Chris Harper | Bob Boyett, Glass Half Full Productions, Jon B Platt, NT Productions, Prime Number Group, Roger Berlind, Roy Furman, Ruth Hendel, Scott M. Delman, Scott Rudin, The Shubert Organization, Triple Play Broadway |
 | producer (chairman, the shubert organization) | Philip J Smith |
 | producer (president, the shubert organization) | Robert E Wankel |
 

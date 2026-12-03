@@ -444,11 +444,11 @@ people:
       name: "John McDaniel"
       person_id: "58107"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Marc Shaiman"
       person_id: "72057"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Larry Blank"
       person_id: "64649"
     - department: "writing"
@@ -515,6 +515,14 @@ people:
       role: "5th Avenue Theatre Producing Director"
       name: "Bill Berry"
       person_id: "11042"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Joey Pizzi"
+      person_id: "56667"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Nick Kenkel"
+      person_id: "84677"
     - department: "design"
       role: "associate lighting designer"
       name: "Aaron Spivey"
@@ -644,59 +652,59 @@ people:
       name: "Steve Canyon Kennedy"
       person_id: "101493"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Michael Todd Potter"
       person_id: "79230"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Martha Bromelmeier"
       person_id: "75048"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Aaron Spivey"
       person_id: "504"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Andrew Keister"
       person_id: "4733"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Walter Trarbach"
       person_id: "109339"
     - department: "design"
-      role: "Associate Hair and Wig Design"
+      role: "Associate Hair and Wig Design by"
       name: "Giovanna Calabretta"
       person_id: "40659"
     - department: "design"
-      role: "Associate Hair and Wig Design"
+      role: "Associate Hair and Wig Design by"
       name: "Edward J Wilson"
       person_id: "28014"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Ann Bartok"
       person_id: "ibdbp-annbartok"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Charles Corcoran"
       person_id: "16117"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Todd Edward Ivins"
       person_id: "105222"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Dick Jaris"
       person_id: "23481"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Rachel Attridge"
       person_id: "90824"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Kathleen Dobbins"
       person_id: "62466"
   producers:
@@ -787,18 +795,6 @@ people:
     - role: "Producer"
       name: "Barbara and Buddy Freitag"
       person_id: "ibdbp-barbaraandbuddyfreitag"
-    - role: "Producer"
-      name: "Jay & Cindy Gutterman/Pittsburgh CLO"
-      person_id: "ibdbp-jaycindyguttermanpittsburghclo"
-    - role: "Producer"
-      name: "Johnny Roscoe Productions/Van Dean"
-      person_id: "ibdbp-johnnyroscoeproductionsvandean"
-    - role: "Producer"
-      name: "Fakston Productions/Solshay Productions"
-      person_id: "ibdbp-fakstonproductionssolshayproductions"
-    - role: "Producer"
-      name: "Patty Baker/Richard Winkler"
-      person_id: "ibdbp-pattybakerrichardwinkler"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -881,9 +877,30 @@ people:
     - role: "Online Marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "Moving Light Programmer"
+      name: "Paul J Sonnleitner"
+      person_id: "87715"
+    - role: "Associate General Manager"
+      name: "Seth Marquette"
+      person_id: "99343"
+    - role: "Assistant General Manager"
+      name: "Regina Mancha"
+      person_id: "ibdbp-reginamancha"
+    - role: "Technical Supervisor"
+      name: "Chris \"Smitty\" Smith"
+      person_id: "ibdbp-chrissmittysmith"
     - role: "Stage Manager"
       name: "Andrea O Saraffian"
       person_id: "4598"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Synthesizer Programmer"
+      name: "Synthlink LLC"
+      person_id: "pbp-synthlinkllc"
+    - role: "Synthesizer Programmer"
+      name: "Jim Harp"
+      person_id: "ibdbp-jimharp"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
@@ -1667,9 +1684,9 @@ No guest appearances recorded.
 | Conductor | John McDaniel |
 | Lyricist | Marc Shaiman, Scott Wittman |
 | Music Director | John McDaniel |
-| Music orchestrated by | Larry Blank, Marc Shaiman |
 | Musical Director | John McDaniel |
 | Orchestrations | Larry Blank, Marc Shaiman |
+| Orchestrator | Larry Blank, Marc Shaiman |
 | conductor | John McDaniel |
 | lyricist | Scott Wittman |
 | orchestrator | Marc Shaiman |
@@ -1681,6 +1698,7 @@ No guest appearances recorded.
 | 5th Avenue Theatre Executive Producer and Artistic Director | David Armstrong |
 | 5th Avenue Theatre Managing Director | Bernadine Griffin |
 | 5th Avenue Theatre Producing Director | Bill Berry |
+| Associate Choreographed by | Joey Pizzi, Nick Kenkel |
 | Associate Choreographer | Joey Pizzi, Nick Kenkel |
 | Associate Director | Matt Lenz |
 | Choreographer | Jerry Mitchell |
@@ -1694,25 +1712,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Rachel Attridge |
+| Assistant Costume Design by | Rachel Attridge |
 | Assistant Costume Designer | Rachel Attridge |
-| Assistant Lighting Design | Kathleen Dobbins |
+| Assistant Lighting Design by | Kathleen Dobbins |
 | Assistant Lighting Designer | Kathleen Dobbins |
-| Assistant Scenic Design | Ann Bartok, Charles Corcoran, Dick Jaris, Todd Edward Ivins |
+| Assistant Scenic Design by | Ann Bartok, Charles Corcoran, Dick Jaris, Todd Edward Ivins |
 | Assistant Set Designer | Ann Bartek, Charles Corcoran, Richard Jaris, Todd Ivins |
-| Associate Costume Design | Martha Bromelmeier |
+| Associate Costume Design by | Martha Bromelmeier |
 | Associate Costume Designer | Martha Bromelmeier |
 | Associate Hair & Wig Designer | Edward J Wilson, Giovanna Calabretta |
-| Associate Hair and Wig Design | Edward J Wilson, Giovanna Calabretta |
-| Associate Lighting Design | Aaron Spivey |
+| Associate Hair and Wig Design by | Edward J Wilson, Giovanna Calabretta |
+| Associate Lighting Design by | Aaron Spivey |
 | Associate Lighting Designer | Aaron Spivey |
-| Associate Scenic Design | Michael Todd Potter |
+| Associate Scenic Design by | Michael Todd Potter |
 | Associate Set Designer | Todd Potter |
-| Associate Sound Design | Andrew Keister, Walter Trarbach |
+| Associate Sound Design by | Andrew Keister, Walter Trarbach |
 | Associate Sound Designer | Andrew Keister, Walter Trarbach |
 | Costume Design | William Ivey Long |
 | Costume Designer | William Ivey Long |
-| Hair and Wig Design by | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Kenneth Posner |
 | Lighting Designer | Kenneth Posner |
 | Scenic Design | David Rockwell |
@@ -1736,7 +1754,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Brian Smith, T. Rick Hayashi |
-| Producer | Barbara &amp; Buddy Freitag, Barbara and Buddy Freitag, Elizabeth Williams, Fakston Productions, Fakston Productions/Solshay Productions, Hal Luftig, Jay & Cindy Gutterman/Pittsburgh CLO, Jay and Cindy Gutterman, Johnny Roscoe Productions, Johnny Roscoe Productions/Van Dean, Margo Lion, Michael Watt, Nederlander Presentations Inc, Patty Baker, Patty Baker/Richard Winkler, Pittsburgh CLO, Richard Winkler, Scott and Brian Zeilinger, Solshay Productions, Stacey Mindich, The Araca Group, The Rialto Group, Van Dean, Warren Trepp, Yasuhiro Kawana, Zeilinger Productions |
+| Producer | Barbara &amp; Buddy Freitag, Barbara and Buddy Freitag, Elizabeth Williams, Fakston Productions, Hal Luftig, Jay and Cindy Gutterman, Johnny Roscoe Productions, Margo Lion, Michael Watt, Nederlander Presentations Inc, Patty Baker, Pittsburgh CLO, Richard Winkler, Scott and Brian Zeilinger, Solshay Productions, Stacey Mindich, The Araca Group, The Rialto Group, Van Dean, Warren Trepp, Yasuhiro Kawana, Zeilinger Productions |
 | Producer, The Rialto Group | Carl Moellenberg |
 | associate producer | Brian Smith |
 | producer | Brian Zeilinger |
@@ -1749,19 +1767,24 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Katrina Elliott |
+| Assistant General Manager | Regina Mancha |
 | Assistant Stage Manager | Lisa Ann Chernoff |
+| Associate General Manager | Seth Marquette |
 | Casting | Telsey + Company |
 | Company Manager | James Lawson |
 | Dance Captain | Nick Kenkel |
 | General Manager | The Charlotte Wilcox Company |
 | General Press Representative | The Hartman Group |
 | Marketing | SPOTCo, Inc., SpotCo |
+| Moving Light Programmer | Paul J Sonnleitner |
 | Music Preparation Services | JoAnn Kane Music Service |
+| Musical Coordinator | John Miller |
 | Online Marketing | Situation Interactive |
 | Press Representative | Alyssa Hart, Leslie Papa, Michael Hartman, The Hartman Group |
 | Production Stage Manager | Rolt Smith |
 | Stage Manager | Andrea O Saraffian, Andrea Saraffian |
-| Technical Supervisor | Christopher C Smith |
+| Synthesizer Programmer | Jim Harp, Synthlink LLC |
+| Technical Supervisor | Chris "Smitty" Smith, Christopher C Smith |
 | advertising | Inc. Spotco |
 | casting | Telsey + Company |
 | company manager | James Lawson |

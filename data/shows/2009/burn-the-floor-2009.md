@@ -559,19 +559,19 @@ people:
       name: "Raise The Roof One"
       person_id: "ibdbp-raisetheroofone"
     - role: "Producer"
-      name: "Toppall/Stevens/Mills"
+      name: "Toppall / Stevens / Mills"
       person_id: "ibdbp-toppallstevensmills"
     - role: "Producer"
-      name: "Benigno/Klein"
+      name: "Benigno / Klein"
       person_id: "ibdbp-benignoklein"
     - role: "Producer"
-      name: "Caldwell/Allen"
+      name: "Caldwell / Allen"
       person_id: "ibdbp-caldwellallen"
     - role: "Producer"
-      name: "Carrpailet/Danzansky"
+      name: "Carrpailet / Danzansky"
       person_id: "ibdbp-carrpailetdanzansky"
     - role: "Producer"
-      name: "Schaffert/Schnuck"
+      name: "Schaffert / Schnuck"
       person_id: "ibdbp-schaffertschnuck"
   crew:
     - role: "promotions"
@@ -664,12 +664,18 @@ people:
     - role: "Production Stage Manager"
       name: "Bruce Bolton"
       person_id: "13130"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "General Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
+    - role: "Promotions"
+      name: "Allied Live"
+      person_id: "3854"
   orchestra:
     - instrument: "saxophone"
       performer: "David Mann"
@@ -1096,7 +1102,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Brad Bauner, Dan Frishwasser, Nic Notley, Peta Roby |
-| Producer | Benigno/Klein, Bud Martin, Caldwell/Allen, Carrie Ann Inaba, Carrpailet/Danzansky, Chris Allen, Danzansky Partners, David W. Caldwell, Greg Schaffert, Harley Medcalf, Janet Pailet, Joe Watson, Lauren Stevens, Lawrence S Toppall, Marc Routh, Marianne Mills, Raise The Roof One, Raise the Roof, Richard Frankel, Richard Levi, Schaffert/Schnuck, Sharon A. Carr, Sharon Klein, Steven Baruch, Terry Schnuck, The Production Studio, Thomas Viertel, Tom Viertel, Tom and Angie Benigno, Toppall/Stevens/Mills |
+| Producer | Benigno / Klein, Bud Martin, Caldwell / Allen, Carrie Ann Inaba, Carrpailet / Danzansky, Chris Allen, Danzansky Partners, David W. Caldwell, Greg Schaffert, Harley Medcalf, Janet Pailet, Joe Watson, Lauren Stevens, Lawrence S Toppall, Marc Routh, Marianne Mills, Raise The Roof One, Raise the Roof, Richard Frankel, Richard Levi, Schaffert / Schnuck, Sharon A. Carr, Sharon Klein, Steven Baruch, Terry Schnuck, The Production Studio, Thomas Viertel, Tom Viertel, Tom and Angie Benigno, Toppall / Stevens / Mills |
 | associate producer | Peta Roby |
 | producer | Joe Watson |
 | producer (by special arrangement with) | Dance Partner Inc |
@@ -1112,10 +1118,12 @@ No guest appearances recorded.
 | General Manager | Frankel Green Theatrical Management, Joe Watson |
 | General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Marketing | Leanne Schanzer Promotions |
+| Musical Coordinator | John Miller |
 | Online Advertising, Marketing & Design | Art Meets Commerce |
 | Press Representative | Chris Boneau, Jackie Green, Kelly Guiod |
 | Production Manager | Colleen Houlehen, Kate Baker, Peter Fulbright, Tech Production Services, Inc. |
 | Production Stage Manager | Bruce Bolton, Bruce Fossey Bolton |
+| Promotions | Allied Live |
 | Specialty Press Representative | Act-e Marketing Solutions |
 | advertising | Inc. Serino Coyne |
 | company manager | Sammy Ledbetter |

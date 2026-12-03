@@ -202,11 +202,11 @@ people:
       name: "Darron L West"
       person_id: "21339"
     - department: "design"
-      role: "Hair & Wig Design by"
+      role: "Wig Designer"
       name: "Luc Verschueren"
       person_id: "69730"
     - department: "design"
-      role: "Hair & Wig Design by"
+      role: "Wig Designer"
       name: "Campbell Young Associates"
       person_id: "14111"
     - department: "design"
@@ -218,23 +218,23 @@ people:
       name: "Campbell Young Associates"
       person_id: "14111"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Rod Lemmond"
       person_id: "95261"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Matthew Pachtman"
       person_id: "76749"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Vivien Leone"
       person_id: "108228"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Charles Coes"
       person_id: "16096"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Amanda Stephens"
       person_id: "pbp-amandastephens"
   producers:
@@ -332,6 +332,9 @@ people:
     - role: "Production Photographer"
       name: "Joan Marcus"
       person_id: "55972"
+    - role: "Moving Light Programmer"
+      name: "Victor Seastone"
+      person_id: "107234"
     - role: "Production Stage Manager"
       name: "Jane Grey"
       person_id: "52593"
@@ -344,9 +347,6 @@ people:
     - role: "Casting"
       name: "William Cantler CSA"
       person_id: "110357"
-    - role: "Press Representative"
-      name: "Polk  Co"
-      person_id: "90270"
     - role: "Marketing"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
@@ -628,19 +628,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Scenic Design | Amanda Stephens |
+| Assistant Scenic Design by | Amanda Stephens |
 | Assistant Scenic Designer | Amanda Stephens |
-| Associate Costume Design | Matthew Pachtman |
+| Associate Costume Design by | Matthew Pachtman |
 | Associate Costume Designer | Matthew Pachtman |
-| Associate Lighting Design | Vivien Leone |
+| Associate Lighting Design by | Vivien Leone |
 | Associate Lighting Designer | Vivien Leone |
-| Associate Scenic Design | Rod Lemmond |
+| Associate Scenic Design by | Rod Lemmond |
 | Associate Scenic Designer | Rod Lemmond |
-| Associate Sound Design | Charles Coes |
+| Associate Sound Design by | Charles Coes |
 | Associate Sound Designer | Charles Coes |
 | Costume Design | Ann Roth |
 | Costume Designer | Ann Roth |
-| Hair & Wig Design by | Campbell Young Associates, Luc Verschueren |
 | Hair, Wigs and Make-Up | Campbell Young Associates, Luc Verschueren |
 | Lighting Design | David Weiner |
 | Lighting Designer | David Weiner |
@@ -649,6 +648,7 @@ No music credits recorded.
 | Scenic Designer | David Korins |
 | Sound Design | Darron L West |
 | Sound Designer | Darron L West |
+| Wig Designer | Campbell Young Associates, Luc Verschueren |
 | costume designer | Ann Roth |
 | hair and makeup designer | Campbell Young Associates |
 | lighting designer | David Weiner |
@@ -678,7 +678,8 @@ No music credits recorded.
 | General Manager | Foresight Theatrical, Mark Shacket |
 | General Press Representative | Polk &amp; Co. |
 | Marketing | Serino Coyne |
-| Press Representative | Colgan McNeil, Matt Polk, Polk  Co, Wayne Wolfe |
+| Moving Light Programmer | Victor Seastone |
+| Press Representative | Colgan McNeil, Matt Polk, Wayne Wolfe |
 | Production Manager | David Benken, Rose Palombo |
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | Jane Grey, Jane Grey-Jones |

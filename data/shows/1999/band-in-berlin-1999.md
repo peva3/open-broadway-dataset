@@ -229,11 +229,7 @@ people:
       name: "Patricia Birch"
       person_id: "86926"
     - department: "direction"
-      role: "Assistant Director"
-      name: "Jonathan Stuart Cerullo"
-      person_id: "59206"
-    - department: "direction"
-      role: "Assistant Choreographer"
+      role: "Assistant Choreographed by"
       name: "Jonathan Stuart Cerullo"
       person_id: "59206"
     - department: "design"
@@ -433,9 +429,6 @@ people:
     - role: "General Manager"
       name: "Robert V. Straus Productions"
       person_id: "ibdbp-robertvstrausproductions"
-    - role: "Press Representative"
-      name: "James LL Morrison & Associates"
-      person_id: "ibdbp-jamesllmorrisonassociates"
     - role: "Advertising"
       name: "Jon Bierman"
       person_id: "59010"
@@ -597,8 +590,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Choreographer | Jonathan Stuart Cerullo |
-| Assistant Director | Jonathan Cerullo, Jonathan Stuart Cerullo |
+| Assistant Choreographed by | Jonathan Stuart Cerullo |
+| Assistant Director | Jonathan Cerullo |
 | Choreographer | Jonathan Cerullo, Patricia Birch |
 | Co-Director | Patricia Birch, Susan Feldman |
 | Director | Patricia Birch, Susan Feldman |
@@ -650,7 +643,7 @@ No guest appearances recorded.
 | General Press Representative | James LL Morrison |
 | Marketing | Pro-Marketing |
 | Music Preparation | Wayne Hankin |
-| Press Representative | Candi Adams, James LL Morrison & Associates, James Morrison |
+| Press Representative | Candi Adams, James Morrison |
 | Production Stage Manager | Robert Mark Kalfin |
 | Production Supervisor | Harris Production Services |
 | Stage Manager | Debora F Porazzi |

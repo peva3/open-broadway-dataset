@@ -229,6 +229,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Bruce"
+      performer: "Ken Barnett"
+      person_id: "63136"
+      covers: null
+      start: null
+      end: null
     - character: "Small Alison, John, Christian"
       performer: "Alessandra Baldacchino"
       person_id: "2437"
@@ -401,35 +407,35 @@ people:
       name: "Kai Harada"
       person_id: "61692"
     - department: "design"
-      role: "Hair & Wig Design by"
+      role: "Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Tim McMath"
       person_id: "pbp-timmcmath"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Abigail Hahn"
       person_id: "ibdbp-abigailhahn"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Ken Elliott"
       person_id: "63155"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "David Sexton"
       person_id: "22266"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Stephanie Celustka"
       person_id: "101123"
     - department: "design"
-      role: "Associate Wig Design"
+      role: "Associate Wig Design by"
       name: "Giovanna Calabretta"
       person_id: "40659"
     - department: "design"
-      role: "Associate Hair Design"
+      role: "Associate Hair Design by"
       name: "Rick Caroto"
       person_id: "pbp-rickcaroto"
   producers:
@@ -487,9 +493,6 @@ people:
     - role: "Producer"
       name: "Mint Theatricals"
       person_id: "ibdbp-minttheatricals"
-    - role: "Producer"
-      name: "Kristin Caskey & Mike Isaacson"
-      person_id: "ibdbp-kristincaskeymikeisaacson"
   crew:
     - role: "general manager"
       name: "321 Theatrical Management"
@@ -557,6 +560,9 @@ people:
     - role: "Assistant Company Manager"
       name: "Tyler Siems"
       person_id: "pbp-tylersiems"
+    - role: "Moving Light Programmer"
+      name: "Alex Fogel"
+      person_id: "2486"
     - role: "General Manager"
       name: "321 Theatrical Management"
       person_id: "88"
@@ -575,18 +581,18 @@ people:
     - role: "Original Casting"
       name: "Heidi Griffiths, C.S.A."
       person_id: "ibdbp-heidigriffithscsa"
-    - role: "Press Representative"
-      name: "O+M Co"
-      person_id: "85596"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
     - role: "Marketing"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
-    - role: "Website & Interactive Marketing"
+    - role: "Interactive Marketing"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
+    - role: "Dance Captain"
+      name: "Joel Perez"
+      person_id: "56599"
   orchestra:
     - instrument: "Keyboards"
       performer: "Chris Fenwick"
@@ -1674,6 +1680,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Alison, Helen | Garrett Long | Understudy/Swing |
 | Bruce | Jim Stanek | Understudy/Swing |
+| Bruce | Ken Barnett | Understudy/Swing |
 | Helen; Alison | Nicole Van Giesen | Understudy/Swing |
 | Medium Alison, Joan, Medium Alison, Joan, Medium Alison, Joan | Kally Duling | Understudy/Swing |
 | Medium Alison; Joan | Lauren Patten | Understudy/Swing |
@@ -1726,27 +1733,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Costume Design | Abigail Hahn |
+| Associate Costume Design by | Abigail Hahn |
 | Associate Costume Designer | Abby Hahn |
-| Associate Hair Design | Rick Caroto |
+| Associate Hair Design by | Rick Caroto |
 | Associate Hair Designer | Rick Caroto |
-| Associate Lighting Design | David Sexton, Ken Elliott |
+| Associate Lighting Design by | David Sexton, Ken Elliott |
 | Associate Lighting Designer | David Sexton, Ken Elliott |
-| Associate Scenic Design | Tim McMath |
+| Associate Scenic Design by | Tim McMath |
 | Associate Scenic Designer | Tim McMath |
-| Associate Sound Design | Stephanie Celustka |
+| Associate Sound Design by | Stephanie Celustka |
 | Associate Sound Designer | Stephanie Celustka |
-| Associate Wig Design | Giovanna Calabretta |
+| Associate Wig Design by | Giovanna Calabretta |
 | Associate Wig Designer | Giovanna Calabretta |
 | Costume Designer | David Zinn |
 | Hair & Wig Design | Paul Huntley |
-| Hair & Wig Design by | Paul Huntley |
 | Lighting Design | Ben Stanton |
 | Lighting Designer | Ben Stanton |
 | Scenic & Costume Design | David Zinn |
 | Scenic Designer | David Zinn |
 | Sound Design | Kai Harada |
 | Sound Designer | Kai Harada |
+| Wig Designer | Paul Huntley |
 | lighting design | Ben Stanton |
 | set and costume designer | David Zinn |
 | sound design | Kai Harada |
@@ -1756,7 +1763,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Original Producer | The Public Theater |
-| Producer | Barbara Whitman, Carole Shorenstein Hays, Delman Whitney, Elizabeth Armstrong, Fox Theatricals, JAM Theatricals, Kristin Caskey, Kristin Caskey & Mike Isaacson, Latitude Link, Mike Isaacson, Mint Theatrical, Mint Theatricals, Nathan Vernon, Paula Marie Black, Terry Schnuck/Jack Lane, The Forstalls, Tom Casserly |
+| Producer | Barbara Whitman, Carole Shorenstein Hays, Delman Whitney, Elizabeth Armstrong, Fox Theatricals, JAM Theatricals, Kristin Caskey, Latitude Link, Mike Isaacson, Mint Theatrical, Mint Theatricals, Nathan Vernon, Paula Marie Black, Terry Schnuck/Jack Lane, The Forstalls, Tom Casserly |
 | producer | Delman Whitney |
 
 ## Stage Crew
@@ -1769,18 +1776,20 @@ No guest appearances recorded.
 | Assistant Stage Manager | Kelly Stillwell, Lisa Buxbaum |
 | Broadway Casting | Jillian Cimini, Jillian Cimini, C.S.A., Jim Carnahan, Jim Carnahan C.S.A. |
 | Company Manager | Tracy Geltman |
+| Dance Captain | Joel Perez |
 | General Manager | 321 Theatrical Management |
 | General Manager, Circle in the Square | Susan Frankel |
 | General Press Representative | DKC/O&amp;M |
+| Interactive Marketing | SPOTCo, Inc. |
 | Marketing | SPOTCo, Inc. |
+| Moving Light Programmer | Alex Fogel |
 | Original Casting | Heidi Griffiths, Heidi Griffiths, C.S.A., Jordan Thaler, Jordan Thaler, C.S.A. |
-| Press Representative | Alexandra Kirshner, Chelsea Nachman, Molly Barnett, O+M Co, Rick Miramontez |
+| Press Representative | Alexandra Kirshner, Chelsea Nachman, Molly Barnett, Rick Miramontez |
 | Production Manager | Juniper Street Productions |
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | Lisa Dawn Cave |
 | Props and Set Dressing | Faye Armon-Troncoso |
 | Stage Manager | Kevin Bertolacci |
-| Website & Interactive Marketing | SPOTCo, Inc. |
 | general manager | 321 Theatrical Management |
 
 ## Orchestra

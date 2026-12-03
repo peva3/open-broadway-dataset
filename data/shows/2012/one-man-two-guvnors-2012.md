@@ -348,10 +348,6 @@ people:
       role: "NT Executive Director"
       name: "Nick Starr"
       person_id: "84719"
-    - department: "direction"
-      role: "Associate Director"
-      name: "Adam Penford"
-      person_id: "pbp-adampenford"
     - department: "design"
       role: "lighting designer"
       name: "Mark Henderson"
@@ -417,11 +413,11 @@ people:
       name: "Paul Arditti"
       person_id: "87427"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Peter Eastman"
       person_id: "89124"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Daryl Stone"
       person_id: "21369"
     - department: "design"
@@ -437,7 +433,7 @@ people:
       name: "John Owens"
       person_id: "58275"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "US Associate Sound Design"
       name: "Drew Levy"
       person_id: "25825"
   producers:
@@ -559,6 +555,9 @@ people:
     - role: "Advertising & Marketing"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Moving Light Programmer"
+      name: "Marc Polimeni"
+      person_id: "72042"
     - role: "Production Manager"
       name: "David Benken"
       person_id: "21536"
@@ -1093,7 +1092,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Director | Adam Penford |
 | Associate Director/Choreographer | Adam Penford |
 | Director | Nicholas Hytner |
 | NT Director | Nicholas Hytner |
@@ -1106,11 +1104,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Costume Design | Daryl Stone |
+| Associate Costume Design by | Daryl Stone |
 | Associate Costume Designer | Daryl A Stone |
-| Associate Scenic Design | Peter Eastman |
+| Associate Scenic Design by | Peter Eastman |
 | Associate Scenic Designer | Peter Eastman |
-| Associate Sound Design | Drew Levy |
 | Costume Design | Mark Thompson |
 | Costume Designer | Mark Thompson |
 | Lighting Design | Mark Henderson |
@@ -1124,6 +1121,7 @@ No guest appearances recorded.
 | UK Associate Sound Designer | John Owens |
 | US Associate Lighting Design | Michael Jones |
 | US Associate Lighting Designer | Michael Jones |
+| US Associate Sound Design | Drew Levy |
 | US Associate Sound Designer | Drew Levy |
 | lighting designer | Mark Henderson |
 | set designer | Mark Thompson |
@@ -1150,6 +1148,7 @@ No guest appearances recorded.
 | Dance Captain/Fight Captain | David Ryan Smith |
 | General Manager | James Triner |
 | Marketing | SPOTCo, Inc. |
+| Moving Light Programmer | Marc Polimeni |
 | Original U.K. Casting | Alastair Coomer+CDG |
 | Original UK Casting | Alastair Coomer+CDG |
 | Press Associate | Christine Olver |

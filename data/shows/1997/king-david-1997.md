@@ -558,7 +558,7 @@ people:
       name: "Michael Kosarin"
       person_id: "78859"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Douglas Besterman"
       person_id: "25634"
     - department: "music"
@@ -573,6 +573,10 @@ people:
       role: "Additional orchestrations by"
       name: "Danny Troob"
       person_id: "21214"
+    - department: "music"
+      role: "Associate Musical Director"
+      name: "Patrick Brady"
+      person_id: "87151"
     - department: "writing"
       role: "bookwriter"
       name: "Tim Rice"
@@ -589,10 +593,6 @@ people:
       role: "Director"
       name: "Mike Ockrent"
       person_id: "79629"
-    - department: "direction"
-      role: "Assistant Director"
-      name: "Michael Unger"
-      person_id: "79246"
     - department: "design"
       role: "lighting designer"
       name: "David Agress"
@@ -654,27 +654,27 @@ people:
       name: "David Brian Brown"
       person_id: "21564"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Rick Petit"
       person_id: "ibdbp-rickpetit"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Daniel Kuchar"
       person_id: "20973"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Ann Keehbauch"
       person_id: "pbp-annkeehbauch"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Mariah Hale"
       person_id: "73172"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Michael P Jones"
       person_id: "79038"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Jack Jacobs"
       person_id: "ibdbp-jackjacobs"
   producers:
@@ -742,10 +742,235 @@ people:
     - role: "General Press Representative"
       name: "Aperture Public Relations"
       person_id: "pbp-aperturepublicrelations"
+    - role: "Moving Light Programmer"
+      name: "Paul Turner"
+      person_id: "ibdbp-paulturner"
+    - role: "Music Preparation"
+      name: "Miller Music Services"
+      person_id: "79963"
+    - role: "Synthesizer Programmer"
+      name: "Andrew Wilder"
+      person_id: "4822"
     - role: "General Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
-  orchestra: []
+  orchestra:
+    - instrument: "Concert Master"
+      performer: "Belinda Whitney Barratt"
+      person_id: "9026"
+      chair: null
+    - instrument: "Violin"
+      performer: "Karl Kawahara"
+      person_id: "61900"
+      chair: null
+    - instrument: "Violin"
+      performer: "Robert Zubrycki"
+      person_id: "95031"
+      chair: null
+    - instrument: "Violin"
+      performer: "Mary Whitaker"
+      person_id: "76333"
+      chair: null
+    - instrument: "Violin"
+      performer: "James Tsao"
+      person_id: "52234"
+      chair: null
+    - instrument: "Violin"
+      performer: "Lorra Baylis"
+      person_id: "ibdbp-lorrabaylis"
+      chair: null
+    - instrument: "Violin"
+      performer: "Susan Lorentsen"
+      person_id: "ibdbp-susanlorentsen"
+      chair: null
+    - instrument: "Violin"
+      performer: "Eric DeGioia"
+      person_id: "31140"
+      chair: null
+    - instrument: "Violin"
+      performer: "Ashley Horne"
+      person_id: "ibdbp-ashleyhorne"
+      chair: null
+    - instrument: "Violin"
+      performer: "Britt Swenson"
+      person_id: "13017"
+      chair: null
+    - instrument: "Violin"
+      performer: "Qing Guo"
+      person_id: "ibdbp-qingguo"
+      chair: null
+    - instrument: "Violin"
+      performer: "Lisa Matricardi"
+      person_id: "pbp-lisamatricardi"
+      chair: null
+    - instrument: "Viola"
+      performer: "Crystal Garner"
+      person_id: "20077"
+      chair: null
+    - instrument: "Viola"
+      performer: "Liuh Wen Ting"
+      person_id: "68115"
+      chair: null
+    - instrument: "Viola"
+      performer: "Alfred Brown"
+      person_id: "2883"
+      chair: null
+    - instrument: "Viola"
+      performer: "Richard Spencer"
+      person_id: "93164"
+      chair: null
+    - instrument: "Viola"
+      performer: "Louis Day"
+      person_id: "69036"
+      chair: null
+    - instrument: "Viola"
+      performer: "Susan Dubois"
+      person_id: "ibdbp-susandubois"
+      chair: null
+    - instrument: "Cello"
+      performer: "Caryl Paisner"
+      person_id: "15221"
+      chair: null
+    - instrument: "Cello"
+      performer: "Eileen Folson"
+      person_id: "28750"
+      chair: null
+    - instrument: "Cello"
+      performer: "Chungsun Kim"
+      person_id: "18241"
+      chair: null
+    - instrument: "Cello"
+      performer: "Deborah Assael"
+      person_id: "22662"
+      chair: null
+    - instrument: "Cello"
+      performer: "Maureen McDermott"
+      person_id: "ibdbp-maureenmcdermott"
+      chair: null
+    - instrument: "Bass"
+      performer: "William Sloat"
+      person_id: "111512"
+      chair: null
+    - instrument: "Bass"
+      performer: "Jacqui Danilow"
+      person_id: "ibdbp-jacquidanilow"
+      chair: null
+    - instrument: "Bass"
+      performer: "Anthony Morris"
+      person_id: "pbp-anthonymorris"
+      chair: null
+    - instrument: "Flute"
+      performer: "Helen Campo"
+      person_id: "45049"
+      chair: null
+    - instrument: "Oboe"
+      performer: "Vicki Bodner"
+      person_id: "107091"
+      chair: null
+    - instrument: "Bassoon"
+      performer: "Kim Laskowski"
+      person_id: "63802"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Edward Joffe"
+      person_id: "28024"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Daniel Wieloszynski"
+      person_id: "ibdbp-danielwieloszynski"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Alva Hunt"
+      person_id: "4071"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Ken Hitchcock"
+      person_id: "63166"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Frank Santagata"
+      person_id: "35932"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Byron Stripling"
+      person_id: "13658"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Joe Mosello"
+      person_id: "56437"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Alex Holton"
+      person_id: "2497"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Jim Pugh"
+      person_id: "55539"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Larry Farrell"
+      person_id: "64691"
+      chair: null
+    - instrument: "Bass Bone"
+      performer: "Paul Faulise"
+      person_id: "87599"
+      chair: null
+    - instrument: "Horns"
+      performer: "Jeff Lang"
+      person_id: "ibdbp-jefflang"
+      chair: null
+    - instrument: "Horns"
+      performer: "Larry DiBello"
+      person_id: "64681"
+      chair: null
+    - instrument: "Horns"
+      performer: "Kate Dennis"
+      person_id: "pbp-katedennis"
+      chair: null
+    - instrument: "Horns"
+      performer: "Peter Gordon"
+      person_id: "89180"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Benjamin Herman"
+      person_id: "9405"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Daniel Haskins"
+      person_id: "20943"
+      chair: null
+    - instrument: "Percussion"
+      performer: "James Musto"
+      person_id: "ibdbp-jamesmusto"
+      chair: null
+    - instrument: "Drums"
+      performer: "Tommy Igoe"
+      person_id: "105734"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Ted Baker"
+      person_id: "103173"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Brian Besterman"
+      person_id: "12804"
+      chair: null
+    - instrument: "Electric Bass"
+      performer: "Vincent Fay"
+      person_id: "107420"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Jack Cavari"
+      person_id: "50133"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Scott Kuney"
+      person_id: "99009"
+      chair: null
+    - instrument: "Harp"
+      performer: "Stacey Shames"
+      person_id: "100748"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -792,7 +1017,6 @@ adaptations: []
 recordings: []
 flags: []
 gaps:
-  - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -936,14 +1160,15 @@ No guest appearances recorded.
 | --- | --- |
 | Additional Orchestrations | Danny Troob, Larry Hochman, Michael Starobin |
 | Additional orchestrations by | Danny Troob, Larry Hochman, Michael Starobin |
+| Associate Musical Director | Patrick Brady |
 | Composer | Alan Menken |
 | Conductor | Michael Kosarin |
 | Incidental Music Arrangements | Michael Kosarin |
 | Incidental music arranged by | Michael Kosarin |
 | Lyricist | Tim Rice |
-| Music orchestrated by | Douglas Besterman |
 | Musical Director | Michael Kosarin |
 | Orchestrations | Doug Besterman |
+| Orchestrator | Douglas Besterman |
 | Vocal Arrangements | Michael Kosarin |
 | Vocal arrangements by | Michael Kosarin |
 | composer | Alan Menken |
@@ -955,7 +1180,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Director | Michael Unger |
 | Director | Mike Ockrent |
 | director | Mike Ockrent |
 
@@ -963,10 +1187,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Mariah Hale |
-| Assistant Lighting Design | Jack Jacobs, Michael P Jones |
-| Assistant Scenic Design | Ann Keehbauch, Daniel Kuchar |
-| Associate Lighting Design | Rick Petit |
+| Assistant Costume Design by | Mariah Hale |
+| Assistant Lighting Design by | Jack Jacobs, Michael P Jones |
+| Assistant Scenic Design by | Ann Keehbauch, Daniel Kuchar |
+| Associate Lighting Design by | Rick Petit |
 | Costume Design | William Ivey Long |
 | Costume Designer | William Ivey Long |
 | Hair Design | David Brian Brown |
@@ -1002,9 +1226,12 @@ No guest appearances recorded.
 | Casting | Jay Binder |
 | Company Manager | Ken Silverman |
 | General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
+| Moving Light Programmer | Paul Turner |
+| Music Preparation | Miller Music Services |
 | Musical Coordinator | John Miller |
 | Production Stage Manager | Alan Hall |
 | Stage Manager | Jim Woolley, Karen Potosnak |
+| Synthesizer Programmer | Andrew Wilder |
 | casting | Jay Binder |
 | company manager | Ken Silverman |
 | general press representative | Boneau  Bryan Brown |
@@ -1014,7 +1241,27 @@ No guest appearances recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Anthony Morris, Jacqui Danilow, William Sloat |
+| Bass Bone | Paul Faulise |
+| Bassoon | Kim Laskowski |
+| Cello | Caryl Paisner, Chungsun Kim, Deborah Assael, Eileen Folson, Maureen McDermott |
+| Concert Master | Belinda Whitney Barratt |
+| Drums | Tommy Igoe |
+| Electric Bass | Vincent Fay |
+| Flute | Helen Campo |
+| Guitar | Jack Cavari, Scott Kuney |
+| Harp | Stacey Shames |
+| Horns | Jeff Lang, Kate Dennis, Larry DiBello, Peter Gordon |
+| Keyboards | Brian Besterman, Ted Baker |
+| Oboe | Vicki Bodner |
+| Percussion | Benjamin Herman, Daniel Haskins, James Musto |
+| Trombone | Jim Pugh, Larry Farrell |
+| Trumpet | Alex Holton, Byron Stripling, Joe Mosello |
+| Viola | Alfred Brown, Crystal Garner, Liuh Wen Ting, Louis Day, Richard Spencer, Susan Dubois |
+| Violin | Ashley Horne, Britt Swenson, Eric DeGioia, James Tsao, Karl Kawahara, Lisa Matricardi, Lorra Baylis, Mary Whitaker, Qing Guo, Robert Zubrycki, Susan Lorentsen |
+| Woodwinds | Alva Hunt, Daniel Wieloszynski, Edward Joffe, Frank Santagata, Ken Hitchcock |
 
 ## Other Credits
 
@@ -1056,7 +1303,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

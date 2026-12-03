@@ -76,15 +76,15 @@ people:
       name: "Chris Hajian"
       person_id: "pbp-chrishajian"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Jeremy Roberts"
       person_id: "54750"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Kim Scharnberg"
       person_id: "63818"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Chris Hajian"
       person_id: "pbp-chrishajian"
     - department: "direction"
@@ -108,7 +108,7 @@ people:
       name: "Ben Stanton"
       person_id: "9304"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Ben Stanton"
       person_id: "9304"
   producers:
@@ -349,9 +349,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Music orchestrated by | Chris Hajian, Jeremy Roberts, Kim Scharnberg |
 | Musical Director | Jeremy Roberts |
 | Orchestrations | Chris Hajian, Jeremy Roberts, Kim Scharnberg |
+| Orchestrator | Chris Hajian, Jeremy Roberts, Kim Scharnberg |
 | orchestrator | Kim Scharnberg |
 
 ## Direction and Choreography
@@ -364,7 +364,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Ben Stanton |
+| Assistant Lighting Design by | Ben Stanton |
 | Assistant Lighting Designer | Ben Stanton |
 | Lighting Designer | Chris Lee |
 | assistant lighting designer | Ben Stanton |

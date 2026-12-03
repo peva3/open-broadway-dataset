@@ -229,6 +229,10 @@ people:
       role: "Book Writer"
       name: "Daniel Goldfarb"
       person_id: "pbp-danielgoldfarb"
+    - department: "writing"
+      role: "Additional Material by"
+      name: "Alan Zweibel"
+      person_id: "1972"
     - department: "direction"
       role: "assistant choreographer"
       name: "Bethany Pettigrew"
@@ -262,7 +266,7 @@ people:
       name: "Bethany Samuelson Pettigrew"
       person_id: "pbp-bethanysamuelsonpettigrew"
     - department: "direction"
-      role: "Assistant Choreographer"
+      role: "Assistant Choreographed by"
       name: "Bethany Pettigrew"
       person_id: "10362"
     - department: "design"
@@ -386,13 +390,29 @@ people:
       name: "Charles G LaPointe"
       person_id: "16325"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Orit Carroll"
       person_id: "ibdbp-oritcarroll"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Lauren Alvarez"
+      person_id: "65057"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "China Lee"
+      person_id: "17620"
     - department: "design"
       role: "Make-up Designer"
       name: "Angelina Avallone"
       person_id: "5008"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Jason Jeunnette"
+      person_id: "53141"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "T J McEvoy"
+      person_id: "102803"
   producers:
     - role: "associate producer"
       name: "Brown Pinto Productions"
@@ -524,9 +544,15 @@ people:
     - role: "Production Photographer"
       name: "Paul Kolnik"
       person_id: "87759"
+    - role: "Automated Lighting Programmer"
+      name: "Richard Tyndall"
+      person_id: "93215"
     - role: "General Manager"
       name: "Alan Wasser"
       person_id: "1953"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "Press Representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
@@ -988,7 +1014,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Choreographer | Bethany Pettigrew, Bethany Samuelson Pettigrew |
+| Assistant Choreographed by | Bethany Pettigrew |
+| Assistant Choreographer | Bethany Samuelson Pettigrew |
 | Associate Director | Paul Dobie |
 | Choreographer | Christopher Gattelli |
 | Director | Scott Wittman |
@@ -1003,10 +1030,15 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Lighting Design | Joel Shier |
 | Assistant Scenic Design | Lauren Alvarez |
+| Assistant Scenic Design by | Lauren Alvarez |
 | Associate Costume Design | China Lee |
+| Associate Costume Design by | China Lee |
 | Associate Lighting Design | Jason Jeunnette |
-| Associate Scenic Design | Orit Carroll, Orit Jacoby Carroll |
+| Associate Lighting Design by | Jason Jeunnette |
+| Associate Scenic Design | Orit Jacoby Carroll |
+| Associate Scenic Design by | Orit Carroll |
 | Associate Sound Design | T J McEvoy |
+| Associate Sound Design by | T J McEvoy |
 | Costume Design | Jess Goldstein |
 | Costume Designer | Jess Goldstein |
 | Lighting Design | Chris Lee |
@@ -1051,12 +1083,14 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Stage Manager | Brent Peterson |
+| Automated Lighting Programmer | Richard Tyndall |
 | Casting | Telsey + Company |
 | Company Manager | Penelope Daulton |
 | General Manager | Alan Wasser, Alan Wasser Associates, Allan Williams |
 | General Press Representative | Barlow Hartman, Dennis Crowley, John Barlow, Michael Hartman, Ryan Ratelle |
 | Marketing | TMG - The Marketing Group |
 | Music Preparation | Chelsea Music Services, Inc. |
+| Musical Coordinator | John Miller |
 | Press Representative | Barlow Hartman Public Relations, Dennis Crowley, Ryan Ratelle |
 | Production Manager | Juniper Street Productions |
 | Production Photographer | Paul Kolnik |

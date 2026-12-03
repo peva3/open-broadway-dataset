@@ -193,6 +193,30 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Peter Van Daan"
+      performer: "Sam Gold"
+      person_id: "98086"
+      covers: null
+      start: null
+      end: null
+    - character: "Edith Frank, Mrs. Van Daan"
+      performer: "Lauren Klein"
+      person_id: "65077"
+      covers: null
+      start: null
+      end: null
+    - character: "Margot Frank, Miep Gies"
+      performer: "Megan McGinnis"
+      person_id: "77965"
+      covers: null
+      start: null
+      end: null
+    - character: "Anne Frank"
+      performer: "Erin Rakow"
+      person_id: "pbp-erinrakow"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -236,6 +260,10 @@ people:
       role: "Associate Director"
       name: "Jean Wagner"
       person_id: "pbp-jeanwagner"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Gareth Hendee"
+      person_id: "37593"
     - department: "design"
       role: "scenic designer"
       name: "Adrianne Lobel"
@@ -329,9 +357,37 @@ people:
       name: "Dan Moses Schreier"
       person_id: "20711"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Kathy Pomerantz"
+      person_id: "62729"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Nancy Thun"
+      person_id: "83600"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "James C. Feng"
+      person_id: "pbp-jamescfeng"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Robin L McGee"
+      person_id: "95148"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Jean Paul Szczepanski"
+      person_id: "53841"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Alexandra Pontone"
+      person_id: "2762"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Michael Creason"
+      person_id: "78555"
   producers:
     - role: "producer (in association with)"
       name: "James D Stern"
@@ -448,9 +504,6 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
-    - role: "General Manager"
-      name: "Stuart Thompson"
-      person_id: "101874"
     - role: "Stage Manager"
       name: "Greg Schanuel"
       person_id: "41908"
@@ -460,9 +513,15 @@ people:
     - role: "Press Representative"
       name: "The Publicity Office"
       person_id: "103886"
+    - role: "Dialect/Vocal Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
+    - role: "Dance Coach"
+      name: "Greg Schanuel"
+      person_id: "41908"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -864,12 +923,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Anne Frank | Erin Rakow | Understudy/Swing |
 | Anne Frank; Margot Frank; Miep Gies | Kieren van den Blink | Understudy/Swing |
+| Edith Frank, Mrs. Van Daan | Lauren Klein | Understudy/Swing |
 | Edith Frank; Mrs. Van Daan | Lori Wilner | Understudy/Swing |
+| Margot Frank, Miep Gies | Megan McGinnis | Understudy/Swing |
 | Mr. Dussel | Philip Goodwin | Understudy/Swing |
 | Mr. Kraler | James Hallett | Understudy/Swing |
 | Mr. Van Daan; Otto Frank | Peter Kybart | Understudy/Swing |
 | Peter Van Daan | Eddie Kaye Thomas | Understudy/Swing |
+| Peter Van Daan | Sam Gold | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -891,6 +954,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Gareth Hendee |
 | Associate Director | Jean Wagner |
 | Director | James Lapine |
 | director | James Lapine |
@@ -899,17 +963,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design by | Robin L McGee |
 | Assistant Costume Designer | Robin L McGee |
+| Assistant Lighting Design by | Alexandra Pontone, Jean Paul Szczepanski |
 | Assistant Lighting Designer | Alexandra Pontone, Jean Paul Szczepanski |
+| Assistant Scenic Design by | James C. Feng, Nancy Thun |
 | Assistant Set Designer | James C. Feng, Nancy Thun |
+| Assistant Sound Design by | Michael Creason |
 | Assistant Sound Designer | Michael Creason |
 | Costume Design | Martin Pakledinaz |
 | Costume Designer | Martin Pakledinaz |
 | Hair Design | Paul Huntley |
-| Hair and Wig Design by | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Brian MacDevitt |
 | Lighting Designer | Brian MacDevitt |
 | Make-up Design | Kathy Pomerantz |
+| Make-up Designer | Kathy Pomerantz |
 | Scenic Design | Adrianne Lobel |
 | Scenic Designer | Adrianne Lobel |
 | Sound Design | Dan Moses Schreier |
@@ -939,9 +1008,10 @@ No music credits recorded.
 | Advertising | SPOTCo, Inc., SpotCo |
 | Casting | Ilene Starger, Ilene Starger C.S.A. |
 | Company Manager | Marcia Goldberg |
-| Dance Coach | Gregory Schanuel |
+| Dance Coach | Greg Schanuel, Gregory Schanuel |
 | Dialect Coach | Deborah Hecht |
-| General Manager | Stuart Thompson, Stuart Thompson Productions |
+| Dialect/Vocal Coach | Deborah Hecht |
+| General Manager | Stuart Thompson Productions |
 | General Press Representative | The Publicity Office |
 | Marketing | FourFront, Inc. |
 | Press Representative | Bob Fennell, Marc Thibodeau, Michael S Borowski, The Publicity Office |

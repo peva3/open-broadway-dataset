@@ -346,23 +346,23 @@ people:
       name: "Naomi Donne"
       person_id: "83666"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "John Viesta"
       person_id: "58736"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Colleen Kesterson"
       person_id: "19359"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "David Sanderson"
       person_id: "22248"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Michael Jones"
       person_id: "78820"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Caroline Chao"
       person_id: "14905"
     - department: "design"
@@ -467,6 +467,12 @@ people:
     - role: "Advertising & Marketing"
       name: "AKA"
       person_id: "pbp-aka"
+    - role: "Technical Supervisor"
+      name: "Colleen Houlehen"
+      person_id: "ibdbp-colleenhoulehen"
+    - role: "Technical Supervisor"
+      name: "Kaitlyn Anderson"
+      person_id: "ibdbp-kaitlynanderson"
     - role: "General Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -794,13 +800,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Caroline Chao, Michael Jones |
+| Assistant Lighting Design by | Caroline Chao, Michael Jones |
 | Assistant Lighting Designer | Caroline Chao, Michael Jones |
-| Associate Costume Design | Colleen Kesterson |
+| Associate Costume Design by | Colleen Kesterson |
 | Associate Costume Designer | Colleen Kesterson |
-| Associate Lighting Design | John Viesta |
+| Associate Lighting Design by | John Viesta |
 | Associate Lighting Designer | John Viesta |
-| Associate Sound Design | David Sanderson |
+| Associate Sound Design by | David Sanderson |
 | Associate Sound Designer | David Sanderson |
 | Costume Design | Gregory Gale |
 | Costume Designer | Gregory Gale |
@@ -846,7 +852,7 @@ No guest appearances recorded.
 | Press Representative | Aaron Meier, Adrian Bryan Brown, Emily Meagher |
 | Production Stage Manager | Ira Mont |
 | Stage Manager | Matthew Lacey |
-| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
+| Technical Supervisor | Colleen Houlehen, Kaitlyn Anderson, Peter Fulbright, Tech Production Services, Inc. |
 | casting | Jim Carnahan C.S.A. |
 | general manager (us) | Ltd. 101 Productions |
 | general press representative | Boneau  Bryan Brown |

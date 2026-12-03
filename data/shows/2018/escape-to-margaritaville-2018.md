@@ -360,6 +360,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Brick, J.D."
+      performer: "Ian Michael Stuart"
+      person_id: "47947"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -399,12 +405,40 @@ people:
       role: "Dance Music Arrangements"
       name: "Gary Adler"
       person_id: "37668"
+    - department: "music"
+      role: "Composer"
+      name: "Jimmy Buffett"
+      person_id: "55646"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jimmy Buffett"
+      person_id: "55646"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Michael Utley"
+      person_id: "79249"
+    - department: "music"
+      role: "Incidental Music Arranger"
+      name: "Christopher Jahnke"
+      person_id: "18099"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Christopher Jahnke"
+      person_id: "18099"
     - department: "writing"
       role: "co-book writer"
       name: "Greg Garcia"
       person_id: "41879"
     - department: "writing"
       role: "co-book writer"
+      name: "Mike O'Malley"
+      person_id: "79628"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Greg Garcia"
+      person_id: "41879"
+    - department: "writing"
+      role: "Book Writer"
       name: "Mike O'Malley"
       person_id: "79628"
     - department: "direction"
@@ -433,6 +467,10 @@ people:
       person_id: "pbp-amyanderscorcoran"
     - department: "direction"
       role: "Associate Choreographer"
+      name: "Andrew Turteltaub"
+      person_id: "pbp-andrewturteltaub"
+    - department: "direction"
+      role: "Associate Choreographed by"
       name: "Andrew Turteltaub"
       person_id: "pbp-andrewturteltaub"
     - department: "design"
@@ -511,6 +549,78 @@ people:
       role: "Assistant Hair/Makeup Designer"
       name: "Dana Ferger"
       person_id: "pbp-danaferger"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Walt Spangler"
+      person_id: "108898"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Paul Tazewell"
+      person_id: "88040"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Leah J Loukas"
+      person_id: "65498"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Leah J Loukas"
+      person_id: "65498"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Stephen Carmody"
+      person_id: "pbp-stephencarmody"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Christine Meyers"
+      person_id: "pbp-christinemeyers"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Sky Switser"
+      person_id: "100399"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Amanda Zieve"
+      person_id: "4210"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Harry Platt"
+      person_id: "pbp-harryplatt"
+    - department: "design"
+      role: "Associate Hair Design by"
+      name: "Kaitie Adams"
+      person_id: "pbp-kaitieadams"
+    - department: "design"
+      role: "Associate Makeup Design"
+      name: "Kaitie Adams"
+      person_id: "pbp-kaitieadams"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Erick Sundquist"
+      person_id: "pbp-ericksundquist"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Jess Creager"
+      person_id: "ibdbp-jesscreager"
+    - department: "design"
+      role: "Assistant Hair Design by"
+      name: "Dana Ferger"
+      person_id: "pbp-danaferger"
+    - department: "design"
+      role: "Assistant Makeup Design"
+      name: "Dana Ferger"
+      person_id: "pbp-danaferger"
+    - department: "design"
+      role: "Special Effects Designer"
+      name: "Markus Maurette"
+      person_id: "pbp-markusmaurette"
   producers:
     - role: "producer"
       name: "Beth Williams"
@@ -669,6 +779,24 @@ people:
     - role: "Stage Manager"
       name: "Martha Donaldson"
       person_id: "75062"
+    - role: "Moving Light Programmer"
+      name: "Colin Scott"
+      person_id: "ibdbp-colinscott"
+    - role: "Musical Coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
+    - role: "Musical Coordinator"
+      name: "Michael Aarons"
+      person_id: "78404"
+    - role: "Music Preparation"
+      name: "Anixter+Rice+Music+Service"
+      person_id: "5172"
+    - role: "Casting"
+      name: "Rachel Hoffman CSA"
+      person_id: "90847"
+    - role: "Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -725,6 +853,14 @@ people:
     - instrument: "Associate Keyboard Programmer"
       performer: "Taylor Williams"
       person_id: "103146"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Larry Saltzman"
+      person_id: "64790"
+      chair: null
+    - instrument: "Saxophone"
+      performer: "Alex Hamlin"
+      person_id: "pbp-alexhamlin"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -979,6 +1115,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Brick | Mike Millan | Understudy/Swing |
+| Brick, J.D. | Ian Michael Stuart | Understudy/Swing |
 | Brick; J.D. | Ian Stuart | Understudy/Swing |
 | J.D. | Matt Allen | Understudy/Swing |
 | Jamal; Ted | Albert Guerzon | Understudy/Swing |
@@ -1009,9 +1146,14 @@ No guest appearances recorded.
 | --- | --- |
 | Additional Orchestrations | Christopher Jahnke |
 | Associate Conductor | Lon Hoyt |
+| Composer | Jimmy Buffett |
 | Conductor | Christopher Jahnke |
 | Dance Music Arrangements | Gary Adler |
+| Incidental Music Arranger | Christopher Jahnke |
+| Lyricist | Jimmy Buffett |
+| Musical Supervisor | Christopher Jahnke |
 | Orchestrations | Michael Utley |
+| Orchestrator | Michael Utley |
 | Vocal & Incidental Music Arrangements | Christopher Jahnke |
 | dance music arranger | Gary Adler |
 | music supervisor | Christopher Jahnke |
@@ -1021,6 +1163,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Andrew Turteltaub |
 | Associate Choreographer | Andrew Turteltaub |
 | Associate Director | Amy Anders Corcoran |
 | Choreographer | Kelly Devine |
@@ -1033,18 +1176,35 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design by | Erick Sundquist |
 | Assistant Costume Designer | Erick Sundquist |
+| Assistant Hair Design by | Dana Ferger |
 | Assistant Hair/Makeup Designer | Dana Ferger |
+| Assistant Lighting Design by | Jess Creager |
 | Assistant Lighting Designer | Jessica Creager |
+| Assistant Makeup Design | Dana Ferger |
+| Associate Costume Design by | Christine Meyers, Sky Switser |
 | Associate Costume Designer | Christine Meyers, Sky Switser |
+| Associate Hair Design by | Kaitie Adams |
 | Associate Hair/Makeup Designer | Kaitie Adams |
+| Associate Lighting Design by | Amanda Zieve |
 | Associate Lighting Designer | Amanda Zieve |
+| Associate Makeup Design | Kaitie Adams |
+| Associate Scenic Design by | Stephen Carmody |
 | Associate Scenic Designer | Stephen Carmody |
+| Associate Sound Design by | Harry Platt |
 | Associate Sound Designer | Harry Platt |
 | Costume Design | Paul Tazewell |
+| Costume Designer | Paul Tazewell |
+| Hair and Wig Designer | Leah J Loukas |
 | Lighting Design | Howell Binkley |
+| Lighting Designer | Howell Binkley |
+| Make-up Designer | Leah J Loukas |
 | Scenic Design | Walt Spangler |
+| Scenic Designer | Walt Spangler |
 | Sound Design | Brian Ronan |
+| Sound Designer | Brian Ronan |
+| Special Effects Designer | Markus Maurette |
 | Wigs, Hair & Makeup Design | Leah J Loukas |
 | costume designer | Paul Tazewell |
 | lighting designer | Howell Binkley |
@@ -1068,15 +1228,18 @@ No guest appearances recorded.
 | Assistant Company Manager | Andrew Joy |
 | Assistant Dance Captain | Justin Keats |
 | Assistant Stage Manager | Janet Takami |
-| Casting | Rachel Hoffman, Telsey + Company |
+| Casting | Rachel Hoffman, Rachel Hoffman CSA, Telsey + Company |
 | Company Manager | Katie Pope |
 | Dance Captain | Marjorie Failoni |
 | Fight Captain | Justin Keats |
 | General Manager | Allan Williams, Foresight Theatrical, Lane Marsh |
 | General Press Representative | DKC/O&amp;M |
 | Kemper Programmer | Doug Breidenbach, Scott Minchk |
+| Marketing | Serino Coyne |
 | Marketing Direction | Bond Theatrical Group |
-| Music Preparation | Anixter Rice Music Services |
+| Moving Light Programmer | Colin Scott |
+| Music Preparation | Anixter Rice Music Services, Anixter+Rice+Music+Service |
+| Musical Coordinator | Michael Aarons, Michael Keller |
 | Press Representative | Aaron Meier, Michael Jorgensen, Rick Miramontez, Sammy Wolfin |
 | Production Manager | Juniper Street Productions |
 | Production Photographer | Matthew Murphy |
@@ -1091,10 +1254,11 @@ No guest appearances recorded.
 | Associate Keyboard Programmer | Jeremy King, Taylor Williams |
 | Bass | Michael Visceglia |
 | Drums | Frank Pagano |
-| Guitar | John Putnam, Larry Salzman |
+| Guitar | John Putnam, Larry Saltzman, Larry Salzman |
 | Keyboard | Christopher Jahnke |
 | Keyboard Programmer | Randy Cohen |
 | Percussion | Grant Braddock, Russ Henry |
+| Saxophone | Alex Hamlin |
 | Saxophones | Alex Hamlin |
 | Trumpet | Brian Pareschi |
 | producer (chairman, the shubert organization) | Philip J Smith |
@@ -1169,5 +1333,6 @@ Tully decides to tell Rachel how he feels, but she and Tammy leave before he can
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Escape to Margaritaville](https://en.wikipedia.org/wiki/Escape_to_Margaritaville) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/escape-to-margaritaville-marquis-theatre-2017-2018): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/escape-to-margaritaville-515030): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

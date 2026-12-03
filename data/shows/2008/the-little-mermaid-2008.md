@@ -665,10 +665,6 @@ people:
       name: "Glenn Slater"
       person_id: "40998"
     - department: "music"
-      role: "Music orchestrated by"
-      name: "Danny Troob"
-      person_id: "21214"
-    - department: "music"
       role: "Incidental music by"
       name: "Michael Kosarin"
       person_id: "78859"
@@ -677,6 +673,10 @@ people:
       name: "Michael Kosarin"
       person_id: "78859"
     - department: "music"
+      role: "Associate Musical Director"
+      name: "Greg Anthony"
+      person_id: "41872"
+    - department: "music"
       role: "Additional Orchestrations by"
       name: "Larry Hochman"
       person_id: "64720"
@@ -684,10 +684,6 @@ people:
       role: "Additional Orchestrations by"
       name: "Michael Starobin"
       person_id: "79203"
-    - department: "music"
-      role: "Associate Conductor"
-      name: "Greg Anthony"
-      person_id: "41872"
     - department: "writing"
       role: "source material (based on story)"
       name: "Hans Christian Andersen"
@@ -748,6 +744,18 @@ people:
       role: "Technical Director"
       name: "David Benken"
       person_id: "21536"
+    - department: "direction"
+      role: "Director"
+      name: "John Musker"
+      person_id: "pbp-johnmusker"
+    - department: "direction"
+      role: "Director"
+      name: "Ron Clements"
+      person_id: "pbp-ronclements"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Tara Young"
+      person_id: "103093"
     - department: "design"
       role: "assistant costume designer"
       name: "Amy Clark"
@@ -883,7 +891,7 @@ people:
     - department: "design"
       role: "Scenic Design Assistant"
       name: "Gaetane Bertol"
-      person_id: "pbp-gaetanebertol"
+      person_id: "ibdbp-gaetanebertol"
     - department: "design"
       role: "Scenic Design Assistant"
       name: "Larry Brown"
@@ -961,10 +969,6 @@ people:
       name: "Joe Eddie Fairchild"
       person_id: "56311"
     - department: "design"
-      role: "Aerial Designer"
-      name: "Pichón Baldinu"
-      person_id: "90137"
-    - department: "design"
       role: "Scenic Designer"
       name: "George Tsypin"
       person_id: "39505"
@@ -989,81 +993,85 @@ people:
       name: "John Shivers"
       person_id: "58553"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Peter Eastman"
       person_id: "89124"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Gaetane Bertol"
-      person_id: "pbp-gaetanebertol"
+      person_id: "ibdbp-gaetanebertol"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Larry Brown"
       person_id: "64655"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Kelly Hanson"
       person_id: "63086"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Niki Hernandez-Adams"
       person_id: "pbp-nikihernandezadams"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Nathan Heverin"
       person_id: "pbp-nathanheverin"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Rachel Short Janocko"
       person_id: "pbp-rachelshortjanocko"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Jee an Jung"
       person_id: "pbp-jeeanjung"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Mimi Lien"
       person_id: "80182"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Frank McCullough"
       person_id: "35747"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Arnulfo Maldonado"
       person_id: "6763"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Tracy Christensen"
       person_id: "106065"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Brian J Bustos"
       person_id: "12878"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Amy Clark"
       person_id: "4349"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Yael Lubetzky"
       person_id: "112207"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "David Patridge"
       person_id: "22123"
     - department: "design"
-      role: "Associate Hair Design"
+      role: "Associate Hair Design by"
       name: "Jonathan Carter"
       person_id: "59111"
     - department: "design"
-      role: "Assistant Hair Design"
+      role: "Assistant Hair Design by"
       name: "Thomas Augustine"
       person_id: "104342"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Craig Stelzenmuller"
       person_id: "19997"
+    - department: "design"
+      role: "Aerial Designer"
+      name: "Pichón Baldinu"
+      person_id: "90137"
   producers:
     - role: "producer and president, disney theatrical group"
       name: "Thomas Schumacher"
@@ -1222,9 +1230,15 @@ people:
     - role: "Company Manager"
       name: "Eduardo Castro"
       person_id: "27618"
+    - role: "Automated Lighting Programmer"
+      name: "Aland Henderson"
+      person_id: "1974"
     - role: "Assistant Stage Manager"
       name: "Kenneth McGee"
       person_id: "ibdbp-kennethmcgee"
+    - role: "Music Preparation"
+      name: "Anixter+Rice+Music+Service"
+      person_id: "5172"
     - role: "Casting"
       name: "Tara Rubin Casting"
       person_id: "103089"
@@ -1234,6 +1248,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
+    - role: "Production Associate"
+      name: "Jane Abramson"
+      person_id: "52447"
+    - role: "Vocal Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "Interactive Marketing"
       name: "Situation Marketing"
       person_id: "100363"
@@ -2239,15 +2259,14 @@ No guest appearances recorded.
 | Additional Orchestrations | Larry Hochman, Michael Starobin |
 | Additional Orchestrations by | Larry Hochman, Michael Starobin |
 | Assistant Conductor | Brent-Alan Huffman |
-| Associate Conductor | Greg Anthony, Greg Anthony Rassen |
-| Associate Musical Director | Greg Anthony Rassen |
+| Associate Conductor | Greg Anthony Rassen |
+| Associate Musical Director | Greg Anthony, Greg Anthony Rassen |
 | Composer | Alan Menken |
 | Conductor | Michael Kosarin |
 | Dance Music Arrangements | David Chase |
 | Incidental Music Arrangements | Michael Kosarin |
 | Incidental music by | Michael Kosarin |
 | Lyricist | Glenn Slater, Howard Ashman |
-| Music orchestrated by | Danny Troob |
 | Musical Director | Michael Kosarin |
 | Orchestrator | Danny Troob |
 | Vocal Arrangements | Michael Kosarin |
@@ -2264,10 +2283,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Tara Young |
 | Associate Choreographer | Tara Young |
 | Associate Director | Brian Hill |
 | Choreographer | Stephen Mear |
-| Director | Francesca Zambello |
+| Director | Francesca Zambello, John Musker, Ron Clements |
 | Fight Director | Rick Sordelet |
 | Technical Director | David Benken |
 | associate choreographer | Tara Young |
@@ -2282,23 +2302,23 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Aerial Designer | Pichón Baldinu |
-| Assistant Costume Design | Amy Clark, Brian J Bustos |
+| Assistant Costume Design by | Amy Clark, Brian J Bustos |
 | Assistant Costume Designer | Amy Clark, Brian J Bustos |
-| Assistant Hair Design | Thomas Augustine |
+| Assistant Hair Design by | Thomas Augustine |
 | Assistant Hair Designer | Thomas Augustine |
-| Assistant Lighting Design | Craig Stelzenmuller |
-| Assistant Scenic Design | Arnulfo Maldonado, Frank McCullough, Gaetane Bertol, Jee an Jung, Kelly Hanson, Larry Brown, Mimi Lien, Nathan Heverin, Niki Hernandez-Adams, Rachel Short Janocko |
+| Assistant Lighting Design by | Craig Stelzenmuller |
+| Assistant Scenic Design by | Arnulfo Maldonado, Frank McCullough, Gaetane Bertol, Jee an Jung, Kelly Hanson, Larry Brown, Mimi Lien, Nathan Heverin, Niki Hernandez-Adams, Rachel Short Janocko |
 | Assistant to the Lighting Designer | Richard Swan |
 | Associate Aerial Designer | Angela Phillips |
-| Associate Costume Design | Tracy Christensen |
+| Associate Costume Design by | Tracy Christensen |
 | Associate Costume Designer | Tracy Christensen |
-| Associate Hair Design | Jonathan Carter |
+| Associate Hair Design by | Jonathan Carter |
 | Associate Hair Designer | Jon Carter |
-| Associate Lighting Design | Yael Lubetzky |
+| Associate Lighting Design by | Yael Lubetzky |
 | Associate Lighting Designer | Yael Lubetzky |
-| Associate Scenic Design | Peter Eastman |
+| Associate Scenic Design by | Peter Eastman |
 | Associate Scenic Designer | Peter Eastman |
-| Associate Sound Design | David Patridge |
+| Associate Sound Design by | David Patridge |
 | Associate Sound Designer | David Patridge |
 | Costume Design | Tatiana Noginova |
 | Costume Designer | Tatiana Noginova |
@@ -2356,6 +2376,7 @@ No guest appearances recorded.
 | Assistant Company Manager | Margie Freeswick |
 | Assistant Dance Captain | James Brown III |
 | Assistant Stage Manager | Alexis Shorter, Kenneth J McGee, Kenneth McGee, Matthew Aaron Stern, Robert M Armitage, Sarah Tschirpke |
+| Automated Lighting Programmer | Aland Henderson |
 | Casting | Tara Rubin Casting, The TRC Company |
 | Children's Vocal Coach | Marianne Challis |
 | Company Manager | Eduardo Castro, Randy Meyer |
@@ -2364,13 +2385,15 @@ No guest appearances recorded.
 | Fight Captain | James Brown III |
 | General Manager | Disney Theatrical Productions |
 | Interactive Marketing | Situation Marketing |
-| Music Preparation | Anixter Rice Music Services |
+| Music Preparation | Anixter Rice Music Services, Anixter+Rice+Music+Service |
 | Musical Coordinator | Michael Keller |
 | Press Representative | Adriana Douzos, Aperture Public Relations, Boneau  Bryan Brown, Chris Boneau, Danielle Crinnion, Juliana Hannett, Matt Polk |
+| Production Associate | Jane Abramson |
 | Production Manager | Jane Abramson |
 | Production Stage Manager | Clifford Schwartz |
 | Production Supervisor | Clifford Schwartz |
 | Stage Manager | Theresa Bailey |
+| Vocal Coach | Deborah Hecht |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Margie Freeswick |
 | assistant stage manager | Sarah Tschirpke |

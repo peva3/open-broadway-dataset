@@ -141,15 +141,15 @@ people:
       name: "André Pluess"
       person_id: "4826"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Shoko Kambara"
       person_id: "99984"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Ted Sullivan"
       person_id: "103288"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Josh Bender Dubiel"
       person_id: "60286"
   producers:
@@ -238,12 +238,15 @@ people:
     - role: "General Manager"
       name: "Niko Associates, Inc. (Manny Kladitis, Founder and President)"
       person_id: "ibdbp-nikoassociatesincmannykladitisfounderandpresident"
+    - role: "Production Stage Manager"
+      name: "Andrea \"Spook\" Testani"
+      person_id: "ibdbp-andreaspooktestani"
+    - role: "Production Supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "Assistant Stage Manager"
       name: "Thea Bradshaw Gillies"
       person_id: "103964"
-    - role: "Press Representative"
-      name: "Richard Kornberg +Associates"
-      person_id: "92888"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
@@ -882,11 +885,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Ted Sullivan |
+| Assistant Lighting Design by | Ted Sullivan |
 | Assistant Lighting Designer | Ted Sullivan |
-| Assistant Scenic Design | Shoko Kambara |
+| Assistant Scenic Design by | Shoko Kambara |
 | Assistant Scenic Designer | Shoko Kambara |
-| Associate Sound Design | Josh Bender Dubiel |
+| Associate Sound Design by | Josh Bender Dubiel |
 | Associate Sound Designer | Josh Bender Dubiel |
 | Costume Design | Janice Pytel |
 | Costume Designer | Janice Pytel |
@@ -921,8 +924,9 @@ No music credits recorded.
 | Company Manager | James Lawson |
 | General Manager | Niko Associates, Inc. (Manny Kladitis, Founder and President), Niko Companies, Ltd. |
 | General Press Representative | Richard Kornberg &amp; Associates |
-| Press Representative | Carrie Friedman, Don Summa, Richard Kornberg, Richard Kornberg +Associates, Rick Miramontez, Tom D'Ambrosio |
-| Production Stage Manager | Andrea J Testani, Nancy Harrington |
+| Press Representative | Carrie Friedman, Don Summa, Richard Kornberg, Rick Miramontez, Tom D'Ambrosio |
+| Production Stage Manager | Andrea "Spook" Testani, Andrea J Testani, Nancy Harrington |
+| Production Supervisor | Arthur Siccardi |
 | Technical Supervisor | Arthur P Siccardi |
 | advertising | Inc. Spotco |
 | assistant stage manager | Thea Bradshaw Gillies |

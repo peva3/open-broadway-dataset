@@ -506,7 +506,7 @@ people:
       name: "Oscar Hammerstein II"
       person_id: "86224"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Bruce Pomahac"
       person_id: "13234"
     - department: "music"
@@ -557,14 +557,6 @@ people:
       role: "Assistant to the Choreographer"
       name: "Kelli Barclay"
       person_id: "63053"
-    - department: "direction"
-      role: "Director"
-      name: "James Hammerstein"
-      person_id: "51616"
-    - department: "direction"
-      role: "Director"
-      name: "Randy Skinner"
-      person_id: "91391"
     - department: "direction"
       role: "Assistant. to the Choreographer"
       name: "Kelli Barclay"
@@ -707,15 +699,15 @@ people:
     - role: "Original Producer"
       name: "The Theatre Guild"
       person_id: "pbp-thetheatreguild"
+    - role: "Executive Producer"
+      name: "Thomas Viertel"
+      person_id: "104792"
     - role: "Pre-Broadway National Tour associate producer"
       name: "David Young"
       person_id: "22448"
     - role: "Pre-Broadway National Tour associate producer"
       name: "Norma Langworthy"
       person_id: "pbp-normalangworthy"
-    - role: "Executive Producer"
-      name: "Thomas Viertel"
-      person_id: "104792"
   crew:
     - role: "stage manager"
       name: "Anita Ross"
@@ -1298,8 +1290,8 @@ No guest appearances recorded.
 | Conductor | Kay Cameron |
 | Lyricist | Oscar Hammerstein II |
 | Music Orchestrations | Bruce Pomahac |
-| Music orchestrated by | Bruce Pomahac |
 | Musical Director | Kay Cameron |
+| Orchestrator | Bruce Pomahac |
 | Vocal Arrangements | Kay Cameron |
 | Vocal arrangements by | Kay Cameron |
 | associate conductor | Rob Berman |
@@ -1318,7 +1310,6 @@ No guest appearances recorded.
 | Assistant. to the Choreographer | Kelli Barclay |
 | Choreographer | Randy Skinner |
 | Co-Director | James Hammerstein, Randy Skinner |
-| Director | James Hammerstein, Randy Skinner |
 | choreographer | Randy Skinner |
 
 ## Design

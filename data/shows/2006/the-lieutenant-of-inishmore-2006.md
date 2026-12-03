@@ -276,23 +276,23 @@ people:
       name: "Obadiah Eaves"
       person_id: "85640"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Nancy Thun"
       person_id: "83600"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Lauren Alvarez"
       person_id: "65057"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Renee Mariotti"
       person_id: "92211"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Dale Knoth"
       person_id: "20528"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Ryan Powers"
       person_id: "97555"
   producers:
@@ -809,13 +809,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Renee Mariotti |
+| Assistant Costume Design by | Renee Mariotti |
 | Assistant Costume Designer | Renee Mariotti |
-| Assistant Lighting Design | Dale Knoth |
+| Assistant Lighting Design by | Dale Knoth |
 | Assistant Lighting Designer | Dale Knoth |
-| Assistant Scenic Design | Lauren Alvarez, Nancy Thun |
+| Assistant Scenic Design by | Lauren Alvarez, Nancy Thun |
 | Assistant Set Designer | Lauren Alvarez, Nancy Thun |
-| Assistant Sound Design | Ryan Powers |
+| Assistant Sound Design by | Ryan Powers |
 | Assistant Sound Designer | Ryan Powers |
 | Costume Design | Theresa Squire |
 | Costume Designer | Theresa Squire |

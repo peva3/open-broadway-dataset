@@ -287,6 +287,30 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Josh Rhodes"
+      person_id: "60323"
+      covers: null
+      start: null
+      end: null
+    - character: "J.J. Hunsecker"
+      performer: "Eric Michael Gillett"
+      person_id: "31208"
+      covers: null
+      start: null
+      end: null
+    - character: "Rita"
+      performer: "Michelle Kittrell"
+      person_id: "79426"
+      covers: null
+      start: null
+      end: null
+    - character: "Sidney"
+      performer: "Michael Paternostro"
+      person_id: "79051"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -339,7 +363,7 @@ people:
       name: "Craig Carnelia"
       person_id: "19958"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "William David Brohn"
       person_id: "110475"
     - department: "writing"
@@ -402,6 +426,10 @@ people:
       role: "Fight Director"
       name: "Mark Deklin"
       person_id: "74612"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Jodi Moccia"
+      person_id: "56192"
     - department: "design"
       role: "scenic designer"
       name: "Bob Crowley"
@@ -567,67 +595,67 @@ people:
       name: "Naomi Donne"
       person_id: "83666"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Larry Gruber"
       person_id: "64710"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Scott Traugott"
       person_id: "99074"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Jeffrey Whitsett"
       person_id: "54368"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Kai Harada"
       person_id: "61692"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Rosalind Coombes"
       person_id: "95974"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Antje Ellermann"
       person_id: "6288"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Zhanna Gurvich"
       person_id: "112587"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Sarah Lambert"
       person_id: "pbp-sarahlambert"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Edmund A. Lefevre Jr."
       person_id: "27272"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Rachael Nemec"
       person_id: "ibdbp-rachaelnemec"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Rachael Short"
       person_id: "ibdbp-rachaelshort"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Paul Weimer"
       person_id: "88082"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Nancy Winters"
       person_id: "83625"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Robert J Martin"
       person_id: "94291"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Brian Russman"
       person_id: "12943"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Daniel Walker"
       person_id: "pbp-danielwalker"
   producers:
@@ -791,6 +819,12 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "General Manager Associate"
+      name: "Thom Mitchell"
+      person_id: "104311"
+    - role: "General Manager Associate"
+      name: "Mark Andrews"
+      person_id: "74564"
     - role: "Press Representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
@@ -1502,15 +1536,19 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Dallas | Eric Sciotto | Understudy/Swing |
+| J.J. Hunsecker | Eric Michael Gillett | Understudy/Swing |
 | J.J. Hunsecker | Allen Fitzpatrick | Understudy/Swing |
 | Rita | Jill Nicklaus | Understudy/Swing |
+| Rita | Michelle Kittrell | Understudy/Swing |
 | Sidney | Frank Vlastnik | Understudy/Swing |
+| Sidney | Michael Paternostro | Understudy/Swing |
 | Susan | Elena L Shaddow | Understudy/Swing |
 | Susan | Elena Shaddow | Understudy/Swing |
 | Swing | Drew Taylor | Understudy/Swing |
 | Swing | Laura Griffith | Understudy/Swing |
 | Swing | Lisa Gajda | Understudy/Swing |
 | Swing | Mark Arvin | Understudy/Swing |
+| Understudy/Swing | Josh Rhodes | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1531,9 +1569,9 @@ No guest appearances recorded.
 | Composer | Marvin Hamlisch |
 | Conductor | Jeffrey Huard |
 | Lyricist | Craig Carnelia |
-| Music orchestrated by | William David Brohn |
 | Musical Director | Jeffrey Huard |
 | Orchestrations | William David Brohn |
+| Orchestrator | William David Brohn |
 | associate conductor | Ron Melrose |
 | composer | Marvin Hamlisch |
 | conductor | Jeffrey Huard |
@@ -1545,6 +1583,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Drew Barr |
+| Associate Choreographed by | Jodi Moccia |
 | Associate Choreographer | Jodi Moccia |
 | Choreographer | Christopher Wheeldon |
 | Director | Nicholas Hytner |
@@ -1559,19 +1598,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Brian Russman, Robert J Martin |
+| Assistant Costume Design by | Brian Russman, Robert J Martin |
 | Assistant Costume Designer | Brian Russman, Robert J Martin |
-| Assistant Lighting Design | Daniel Walker |
+| Assistant Lighting Design by | Daniel Walker |
 | Assistant Lighting Designer | Daniel L. Walker |
-| Assistant Scenic Design | Antje Ellermann, Edmund A. Lefevre Jr., Nancy Winters, Paul Weimer, Rachael Nemec, Rachael Short, Rosalind Coombes, Sarah Lambert, Zhanna Gurvich |
+| Assistant Scenic Design by | Antje Ellermann, Edmund A. Lefevre Jr., Nancy Winters, Paul Weimer, Rachael Nemec, Rachael Short, Rosalind Coombes, Sarah Lambert, Zhanna Gurvich |
 | Assistant Scenic Designer | Antje Ellermann, Nancy Winters, Paul Weimer, Rachel Nemec, Rachel Short Janocko, Rosalind Coombes, Sarah Lambert, Ted LeFevre, Zhanna Gurvich |
-| Associate Costume Design | Scott Traugott |
+| Associate Costume Design by | Scott Traugott |
 | Associate Costume Designer | Scott Traugott |
-| Associate Lighting Design | Jeffrey Whitsett |
+| Associate Lighting Design by | Jeffrey Whitsett |
 | Associate Lighting Designer | Jeffrey Whitsett |
-| Associate Scenic Design | Larry Gruber |
+| Associate Scenic Design by | Larry Gruber |
 | Associate Scenic Designer | Larry Gruber |
-| Associate Sound Design | Kai Harada |
+| Associate Sound Design by | Kai Harada |
 | Associate Sound Designer | Kai Harada |
 | Costume Design | Bob Crowley |
 | Costume Designer | Bob Crowley |
@@ -1622,6 +1661,7 @@ No guest appearances recorded.
 | Dance Captain | Jamie Chandler Torns |
 | Fight Captain | Mark Arvin |
 | General Manager | Alan Wasser Associates, Allan Williams |
+| General Manager Associate | Mark Andrews, Thom Mitchell |
 | Marketing | Keith Hurd, TMG - The Marketing Group |
 | Musical Coordinator | Michael Keller |
 | Press Representative | Barlow Hartman, Barlow Hartman Public Relations, John Barlow, Michael Hartman, Wayne Wolfe |

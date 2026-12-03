@@ -173,11 +173,11 @@ people:
       name: "Paul Arditti"
       person_id: "87427"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Marilyn Rennagel"
       person_id: "73870"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Peter R Feuchtwanger"
       person_id: "89389"
   producers:
@@ -582,9 +582,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Scenic Design | Peter R Feuchtwanger |
+| Assistant Scenic Design by | Peter R Feuchtwanger |
 | Assistant Set Designer | Peter R Feuchtwanger |
-| Associate Lighting Design | Marilyn Rennagel |
+| Associate Lighting Design by | Marilyn Rennagel |
 | Associate Lighting Designer | Marilyn Rennagel |
 | Costume Design | Francis O'Connor |
 | Costume Designer | Francis O'Connor |

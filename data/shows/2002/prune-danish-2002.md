@@ -102,11 +102,11 @@ people:
       name: "Christopher Cronin"
       person_id: "18047"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Michael Patterson"
       person_id: "79053"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Douglas Graves"
       person_id: "25679"
   producers:
@@ -159,6 +159,12 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Executive Assistant to Jackie Mason"
+      name: "Karen Maman"
+      person_id: "ibdbp-karenmaman"
+    - role: "Personal Assistant to Jackie Mason and Jyll Rosenfeld"
+      name: "Melissa Flores"
+      person_id: "ibdbp-melissaflores"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
@@ -318,9 +324,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Lighting Design | Michael Patterson |
+| Associate Lighting Design by | Michael Patterson |
 | Associate Lighting Designer | Michael Patterson |
-| Associate Sound Design | Douglas Graves |
+| Associate Sound Design by | Douglas Graves |
 | Associate Sound Designer | Douglas Graves |
 | Lighting Design | Traci Klainer |
 | Lighting Designer | Traci Klainer |
@@ -345,8 +351,10 @@ No music credits recorded.
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
 | Company Manager | Laura Janik Cronin |
+| Executive Assistant to Jackie Mason | Karen Maman |
 | General Manager | Joseph Harris |
 | General Press Representative | Larry Weinberg |
+| Personal Assistant to Jackie Mason and Jyll Rosenfeld | Melissa Flores |
 | Production Stage Manager | Don Myers |
 | Production Supervisor | Juniper Street Productions |
 | advertising | Inc. Spotco |

@@ -225,9 +225,6 @@ people:
     - role: "Original Presenter"
       name: "Minerva Theatre"
       person_id: "pbp-minervatheatre"
-    - role: "Producer"
-      name: "Hildy Parks"
-      person_id: "47057"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -292,9 +289,6 @@ people:
     - role: "Press Representative"
       name: "David Rothenberg Associates"
       person_id: "22221"
-    - role: "Advertising"
-      name: "Grey Entertainment & Media"
-      person_id: "42110"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -562,7 +556,7 @@ No music credits recorded.
 | --- | --- |
 | Co-Producer | Hildy Parks |
 | Original Presenter | Minerva Theatre |
-| Producer | Alexander H Cohen, Duncan C Weldon, Hildy Parks, Max Cooper |
+| Producer | Alexander H Cohen, Duncan C Weldon, Max Cooper |
 | producer | Duncan C Weldon |
 | producer (co-producer) | Hildy Parks |
 
@@ -570,7 +564,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment & Media, Grey Entertainment, Inc., Jon Bierman |
+| Advertising | Grey Entertainment, Inc., Jon Bierman |
 | Casting | Janet Foster, Meg Simon |
 | Dialect Coach | Deborah Hecht |
 | General Manager | Marvin A. Krauss Associates, Marvin A. Krauss Associates, Inc. |

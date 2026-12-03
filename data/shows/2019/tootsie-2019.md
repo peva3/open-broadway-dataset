@@ -366,7 +366,7 @@ people:
       name: "David Yazbek"
       person_id: "22440"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Simon Hale"
       person_id: "100284"
     - department: "music"
@@ -377,6 +377,10 @@ people:
       role: "Musical Director"
       name: "Andrea Grody"
       person_id: "4582"
+    - department: "music"
+      role: "Associate Musical Director"
+      name: "Andy Peterson"
+      person_id: "pbp-andypeterson"
     - department: "music"
       role: "Musical Supervisor"
       name: "Andrea Grody"
@@ -419,6 +423,10 @@ people:
       person_id: "21449"
     - department: "direction"
       role: "Associate Choreographer"
+      name: "Barry Busby"
+      person_id: "8515"
+    - department: "direction"
+      role: "Associate Choreographed by"
       name: "Barry Busby"
       person_id: "8515"
     - department: "design"
@@ -492,7 +500,7 @@ people:
     - department: "design"
       role: "Assistant Scenic Designer"
       name: "Gaetane Bertol"
-      person_id: "pbp-gaetanebertol"
+      person_id: "ibdbp-gaetanebertol"
     - department: "design"
       role: "Associate Costume Designer"
       name: "Cathy Parrott"
@@ -542,7 +550,7 @@ people:
       name: "Brian Ronan"
       person_id: "12938"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
     - department: "design"
@@ -550,59 +558,59 @@ people:
       name: "Angelina Avallone"
       person_id: "5008"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Richard Jaris"
       person_id: "92854"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "TJ Greenway"
       person_id: "pbp-tjgreenway"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Cathy Parrott"
       person_id: "15524"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Vivien Leone"
       person_id: "108228"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Cody Spencer"
       person_id: "19254"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Gaetane Bertol"
-      person_id: "pbp-gaetanebertol"
+      person_id: "ibdbp-gaetanebertol"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Yu-Hsuan Chen"
       person_id: "pbp-yuhsuanchen"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Charles Corcoran"
       person_id: "16117"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Sara Pisheh"
       person_id: "pbp-sarapisheh"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Becky Bodurtha"
       person_id: "pbp-beckybodurtha"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Kathryn Bailey"
       person_id: "pbp-kathrynbailey"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Rebecca Freund"
       person_id: "pbp-rebeccafreund"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Lindsay McWilliams"
       person_id: "pbp-lindsaymcwilliams"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Coby Chasman-Beck"
       person_id: "ibdbp-cobychasmanbeck"
   producers:
@@ -805,19 +813,25 @@ people:
     - role: "Fight Captain"
       name: "Jeff Kready"
       person_id: "54191"
+    - role: "Moving Light Programmer"
+      name: "Colin Scott"
+      person_id: "ibdbp-colinscott"
     - role: "General Manager"
       name: "Bespoke Theatricals"
       person_id: "10137"
+    - role: "Assistant General Manager"
+      name: "Lisa Jaeger"
+      person_id: "pbp-lisajaeger"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
+    - role: "Musical Coordinator"
+      name: "Dean Sharenow"
+      person_id: "22593"
     - role: "Casting"
       name: "Jim Carnahan C.S.A."
       person_id: "55455"
-    - role: "Press Representative"
-      name: "Polk  Co"
-      person_id: "90270"
-    - role: "Advertising & Marketing"
+    - role: "Marketing"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
   orchestra:
@@ -1862,13 +1876,14 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Conductor | Andy Peterson |
 | Associate Music Director | Andy Peterson |
+| Associate Musical Director | Andy Peterson |
 | Composer | David Yazbek |
 | Conductor | Andrea Grody |
 | Lyricist | David Yazbek |
-| Music orchestrated by | Simon Hale |
 | Musical Director | Andrea Grody |
 | Musical Supervisor | Andrea Grody, Dean Sharenow |
 | Orchestrations | Simon Hale |
+| Orchestrator | Simon Hale |
 | Vocal arrangements by | Andrea Grody |
 | composer & lyricist | David Yazbek |
 | music director | Andrea Grody |
@@ -1878,6 +1893,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Barry Busby |
 | Associate Choreographer | Barry Busby |
 | Associate Director | Dave Solomon |
 | Choreographer | Denis Jones |
@@ -1889,24 +1905,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Becky Bodurtha, Kathryn Bailey, Lindsay McWilliams, Rebecca Freund |
+| Assistant Costume Design by | Becky Bodurtha, Kathryn Bailey, Lindsay McWilliams, Rebecca Freund |
 | Assistant Costume Designer | Becky Bodurtha, Kathryn Bailey, Lindsay McWilliams, Rebecca Freund |
-| Assistant Lighting Design | Coby Chasman-Beck |
+| Assistant Lighting Design by | Coby Chasman-Beck |
 | Assistant Lighting Designer | Jacob Chasman-Beck |
-| Assistant Scenic Design | Charles Corcoran, Gaetane Bertol, Sara Pisheh, Yu-Hsuan Chen |
+| Assistant Scenic Design by | Charles Corcoran, Gaetane Bertol, Sara Pisheh, Yu-Hsuan Chen |
 | Assistant Scenic Designer | Charles Corcoran, Gaetane Bertol, Sara Pisheh, Yu-Hsuan Chen |
-| Associate Costume Design | Cathy Parrott |
+| Associate Costume Design by | Cathy Parrott |
 | Associate Costume Designer | Cathy Parrott |
-| Associate Lighting Design | Vivien Leone |
+| Associate Lighting Design by | Vivien Leone |
 | Associate Lighting Designer | Vivien Leone |
-| Associate Scenic Design | Richard Jaris, TJ Greenway |
+| Associate Scenic Design by | Richard Jaris, TJ Greenway |
 | Associate Scenic Designer | Richard Jaris, TJ Greenway |
-| Associate Sound Design | Cody Spencer |
+| Associate Sound Design by | Cody Spencer |
 | Associate Sound Designer | Cody Spencer |
 | Costume Design | William Ivey Long |
 | Costume Designer | William Ivey Long |
 | Hair and Wig Design | Paul Huntley |
-| Hair and Wig Design by | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Donald Holder |
 | Lighting Designer | Donald Holder |
 | Make-up Design | Angelina Avallone |
@@ -1933,9 +1949,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | SPOTCo, Inc. |
 | Advertising and Marketing | SpotCo |
 | Assistant Dance Captain | Leslie Donna Flesner |
+| Assistant General Manager | Lisa Jaeger |
 | Assistant Stage Manager | Samantha Fremer |
 | Associate Company Manager | Todd Piskin |
 | Casting | Jim Carnahan, Jim Carnahan C.S.A. |
@@ -1944,8 +1960,11 @@ No guest appearances recorded.
 | Fight Captain | Jeff Kready |
 | General Manager | Bespoke Theatricals |
 | General Press Representative | Polk &amp; Co. |
+| Marketing | SPOTCo, Inc. |
 | Marketing Supervision | Michele Groner |
-| Press Representative | Alex Seeley, Lauren Murphy, Matt Polk, Polk  Co, Tom D'Ambrosio |
+| Moving Light Programmer | Colin Scott |
+| Musical Coordinator | Dean Sharenow |
+| Press Representative | Alex Seeley, Lauren Murphy, Matt Polk, Tom D'Ambrosio |
 | Production Manager | Aurora Productions |
 | Production Photographer | Matthew Murphy |
 | Production Stage Manager | Scott Taylor Rollison |

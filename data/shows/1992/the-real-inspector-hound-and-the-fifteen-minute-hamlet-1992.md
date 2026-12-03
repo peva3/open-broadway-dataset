@@ -162,7 +162,7 @@ people:
       name: "Robin Day"
       person_id: "ibdbp-robinday"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Maggie Morgan"
       person_id: "71649"
   producers:
@@ -173,12 +173,21 @@ people:
     - role: "Roundabout General Manager"
       name: "Ellen Richard"
       person_id: "29995"
+    - role: "Assistant General Manager"
+      name: "Gigi Foster"
+      person_id: "ibdbp-gigifoster"
     - role: "Production Stage Manager"
       name: "Kathy J Faul"
       person_id: "62721"
+    - role: "Production Supervisor"
+      name: "Jay Adler"
+      person_id: "53230"
     - role: "Stage Manager"
       name: "Matthew T Mundinger"
       person_id: "76783"
+    - role: "Technical Supervisor"
+      name: "Sam Gossard"
+      person_id: "98090"
     - role: "Casting"
       name: "McCorkleCole Casting"
       person_id: "77910"
@@ -363,7 +372,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Maggie Morgan |
+| Assistant Costume Design by | Maggie Morgan |
 | Costume Designer | Jess Goldstein |
 | Hair Designer | Robin Day |
 | Lighting Designer | Pat Collins |
@@ -382,11 +391,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Nappi / Eliran Advertising, Ltd. |
+| Assistant General Manager | Gigi Foster |
 | Casting | McCorkleCole Casting |
 | General Press Representative | Boneau  Bryan Brown |
 | Production Stage Manager | Kathy J Faul |
+| Production Supervisor | Jay Adler |
 | Roundabout General Manager | Ellen Richard |
 | Stage Manager | Matthew T Mundinger |
+| Technical Supervisor | Sam Gossard |
 
 ## Orchestra
 

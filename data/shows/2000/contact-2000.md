@@ -568,6 +568,10 @@ people:
       name: "Andre Bishop"
       person_id: "4519"
     - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Chris Peterson"
+      person_id: "17758"
+    - department: "direction"
       role: "Assistant Director/Choreographer"
       name: "Tara Young"
       person_id: "103093"
@@ -644,9 +648,21 @@ people:
       name: "Scott Stauffer"
       person_id: "99066"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Robert Kaplowitz"
+      person_id: "94328"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Jennifer Arnold"
+      person_id: "pbp-jenniferarnold"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Michele Disco"
+      person_id: "79377"
   producers:
     - role: "lct associate producer, musical theatre"
       name: "Ira Weitzman"
@@ -754,6 +770,9 @@ people:
     - role: "Casting"
       name: "Tara Rubin"
       person_id: "103088"
+    - role: "Dialect and Vocal Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -2027,6 +2046,7 @@ No music credits recorded.
 | --- | --- |
 | Assistant Director | Tara Young |
 | Assistant Director/Choreographer | Tara Young |
+| Associate Choreographed by | Chris Peterson |
 | Associate Choreographer | Chris Peterson |
 | Choreographer | Susan Stroman, Tara Young |
 | Director | Susan Stroman |
@@ -2046,11 +2066,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Jennifer Arnold |
+| Assistant Costume Design by | Jennifer Arnold |
 | Assistant Lighting Design | Michele Disco |
+| Assistant Lighting Design by | Michele Disco |
 | Associate Sound Design | Robert Kaplowitz |
+| Associate Sound Design by | Robert Kaplowitz |
 | Costume Design | William Ivey Long |
 | Costume Designer | William Ivey Long |
-| Hair and Wig Design by | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Peter Kaczorowski |
 | Lighting Designer | Peter Kaczorowski |
 | Scenic Design | Thomas Lynch |
@@ -2087,6 +2110,7 @@ No music credits recorded.
 | Company Manager | Adam Siegel, Gillian Roth |
 | Dance Captain | Angelique Ilo, Scott Taylor |
 | Dialect Coach | Deborah Hecht |
+| Dialect and Vocal Coach | Deborah Hecht |
 | LCT General Manager | Steven C Callahan |
 | LCT General Press Representative | Philip Rinaldi |
 | LCT Production Manager | Jeff Hamlin |

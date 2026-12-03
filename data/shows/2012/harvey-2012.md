@@ -297,7 +297,7 @@ people:
       name: "Obadiah Eaves"
       person_id: "85640"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Tom Watson"
       person_id: "105667"
     - department: "design"
@@ -305,19 +305,19 @@ people:
       name: "Angelina Avallone"
       person_id: "5008"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Dick Jaris"
       person_id: "23481"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Daniel Urlie"
       person_id: "21082"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Nick Solyom"
       person_id: "84715"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Alex Hawthorn"
       person_id: "2495"
   producers:
@@ -357,7 +357,7 @@ people:
       person_id: "102516"
     - role: "General Manager"
       name: "Maggie Cantrick"
-      person_id: "pbp-maggiecantrick"
+      person_id: "ibdbp-maggiecantrick"
     - role: "Company Manager"
       name: "James Lawson"
       person_id: "51792"
@@ -385,6 +385,12 @@ people:
     - role: "Production Photographer"
       name: "Joan Marcus"
       person_id: "55972"
+    - role: "Moving Light Programmer"
+      name: "Alex Fogel"
+      person_id: "2486"
+    - role: "Technical Supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
@@ -604,18 +610,18 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to the Scenic Designer | Charles Corcoran, TJ Greenway |
-| Associate Costume Design | Daniel Urlie |
+| Associate Costume Design by | Daniel Urlie |
 | Associate Costume Designer | Daniel Urlie |
-| Associate Lighting Design | Nick Solyom |
+| Associate Lighting Design by | Nick Solyom |
 | Associate Lighting Designer | Nick Solyom |
-| Associate Scenic Design | Dick Jaris |
+| Associate Scenic Design by | Dick Jaris |
 | Associate Scenic Designer | Richard Jaris |
-| Associate Sound Design | Alex Hawthorn |
+| Associate Sound Design by | Alex Hawthorn |
 | Associate Sound Designer | Alex Hawthorn |
 | Costume Design | Jane Greenwood |
 | Costume Designer | Jane Greenwood |
 | Hair & Wig Design | Tom Watson |
-| Hair and Wig Design by | Tom Watson |
+| Hair and Wig Designer | Tom Watson |
 | Lighting Design | Kenneth Posner |
 | Lighting Designer | Kenneth Posner |
 | Make-up Design | Angelina Avallone |
@@ -647,11 +653,13 @@ No music credits recorded.
 | General Manager | Maggie Cantrick, Sydney Beers |
 | General Press Representative | Aperture Public Relations |
 | Interactive Marketing | Situation Interactive |
+| Moving Light Programmer | Alex Fogel |
 | Press Representative | Adrian Bryan Brown, Amy Kass, Boneau  Bryan Brown, Jessica Johnson, Matt Polk |
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | Arthur Gaffin |
 | Roundabout Technical Supervisor | Steve Beers |
 | Stage Manager | Jamie Greathouse |
+| Technical Supervisor | Steve Beers |
 | production stage manager | Arthur Gaffin |
 | technical supervisor | Steve Beers |
 

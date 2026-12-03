@@ -384,11 +384,11 @@ people:
       name: "Kristen Blodgette"
       person_id: "64130"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "David Cullen"
       person_id: "21650"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Andrew Lloyd+Webber"
       person_id: "4750"
     - department: "music"
@@ -407,10 +407,6 @@ people:
       role: "Conductor"
       name: "Kristen Blodgette"
       person_id: "64130"
-    - department: "music"
-      role: "Assistant Conductor"
-      name: "Dale Rieling"
-      person_id: "20539"
     - department: "writing"
       role: "source material (based on film)"
       name: "Billy Wilder"
@@ -457,6 +453,10 @@ people:
       person_id: "pbp-dannygorman"
     - department: "direction"
       role: "Assistant Choreographer"
+      name: "Brian Collier"
+      person_id: "12818"
+    - department: "direction"
+      role: "Assistant Choreographed by"
       name: "Brian Collier"
       person_id: "12818"
     - department: "design"
@@ -564,11 +564,11 @@ people:
       name: "Charlotte Hayward"
       person_id: "ibdbp-charlottehayward"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Dave Bova"
       person_id: "21389"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "J Jared Janas"
       person_id: "49556"
     - department: "design"
@@ -580,27 +580,27 @@ people:
       name: "J Jared Janas"
       person_id: "49556"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Abby Hahn"
       person_id: "pbp-abbyhahn"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Travis McHale"
       person_id: "pbp-travismchale"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Adam Fisher"
       person_id: "pbp-adamfisher"
     - department: "design"
-      role: "Associate Wig Design"
+      role: "Associate Wig Design by"
       name: "Brittany Hartman"
       person_id: "13025"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Vicki Davis"
       person_id: "107096"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Mike Kaukl"
       person_id: "pbp-mikekaukl"
   producers:
@@ -667,15 +667,6 @@ people:
     - role: "Executive Producer"
       name: "Johnny Hon"
       person_id: "58938"
-    - role: "Producer"
-      name: "Paul Blake & Mike Bosner"
-      person_id: "ibdbp-paulblakemikebosner"
-    - role: "Producer"
-      name: "Stewart Lane/Bonnie Comley"
-      person_id: "ibdbp-stewartlanebonniecomley"
-    - role: "Producer"
-      name: "AC Orange Entertainment LTD"
-      person_id: "ibdbp-acorangeentertainmentltd"
     - role: "The producer gratefully acknowledges the contributions in lyric development of"
       name: "Amy Powers"
       person_id: "4417"
@@ -743,12 +734,21 @@ people:
     - role: "Production Photographer"
       name: "Joan Marcus"
       person_id: "55972"
+    - role: "Production Video/Video Programmer"
+      name: "Christopher Kurtz"
+      person_id: "ibdbp-christopherkurtz"
+    - role: "Moving Light Programmer"
+      name: "Bridget Chervenka"
+      person_id: "ibdbp-bridgetchervenka"
     - role: "Company Manager"
       name: "Penny Daulton"
       person_id: "88773"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
+    - role: "Musical Coordinator"
+      name: "David Lai"
+      person_id: "21949"
     - role: "Casting"
       name: "David Grindrod CDG"
       person_id: "ibdbp-davidgrindrodcdg"
@@ -758,9 +758,6 @@ people:
     - role: "Casting"
       name: "Eric Woodall, CSA"
       person_id: "ibdbp-ericwoodallcsa"
-    - role: "Press Representative"
-      name: "DKC/O&M"
-      person_id: "ibdbp-dkcom"
   orchestra:
     - instrument: "Keyboard 2"
       performer: "Dale Rieling"
@@ -945,6 +942,10 @@ people:
     - instrument: "Second Violin"
       performer: "Martin Agee"
       person_id: "75206"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Kelly Hall-Tompkins"
+      person_id: "pbp-kellyhalltompkins"
       chair: null
     - instrument: "First Violin"
       performer: "Victoria Paterson"
@@ -1296,16 +1297,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Conductor | Dale Rieling, Michael Patrick Walker |
+| Assistant Conductor | Michael Patrick Walker |
 | Associate Conductor | Dale Rieling |
 | Associate Music Director | Dale Rieling |
 | Composer | Andrew Lloyd+Webber |
 | Conductor | Kristen Allen Blodgette, Kristen Blodgette |
 | Lyricist | Christopher Hampton, Don Black |
-| Music orchestrated by | Andrew Lloyd+Webber, David Cullen |
 | Musical Director | Kristen Blodgette |
 | Musical Supervisor | Kristen Blodgette |
 | Orchestrations, Vocal and Incidental Music Arrangements | Andrew Lloyd+Webber, David Cullen |
+| Orchestrator | Andrew Lloyd+Webber, David Cullen |
 | Vocal and Incidental Music Arrangements | Andrew Lloyd+Webber, David Cullen |
 | composer | Andrew Lloyd+Webber |
 | lyricist | Christopher Hampton |
@@ -1315,6 +1316,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Brian Collier |
 | Assistant Choreographer | Brian Collier |
 | Assistant Director | Danny Gorman |
 | Associate Director | Matt Cowart |
@@ -1329,24 +1331,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Mike Kaukl |
+| Assistant Costume Design by | Mike Kaukl |
 | Assistant Costume Designer | Mike Kaukl |
-| Assistant Scenic Design | Vicki Davis |
+| Assistant Scenic Design by | Vicki Davis |
 | Assistant Set Designer | Vicki Davis |
-| Associate Costume Design | Abby Hahn |
+| Associate Costume Design by | Abby Hahn |
 | Associate Costume Designer | Abby Hahn |
-| Associate Lighting Design | Travis McHale |
+| Associate Lighting Design by | Travis McHale |
 | Associate Lighting Designer | Travis McHale |
-| Associate Sound Design | Adam Fisher |
+| Associate Sound Design by | Adam Fisher |
 | Associate Sound Designer | Adam Fisher |
-| Associate Wig Design | Brittany Hartman |
+| Associate Wig Design by | Brittany Hartman |
 | Associate Wig Designer | Brittany Hartman |
 | Costume Design | Tracy Christensen |
 | Costume Designer | Tracy Christensen |
 | Glenn Close Costume Designs | Anthony Powell |
 | Glenn Close Wig Design | Andrew Simonin |
 | Glenn Close's Makeup Design | Charlotte Hayward |
-| Hair and Wig Design by | Dave Bova, J Jared Janas |
+| Hair and Wig Designer | Dave Bova, J Jared Janas |
 | Lighting Design | Mark Henderson |
 | Lighting Designer | Mark Henderson |
 | Make-up Designer | Dave Bova, J Jared Janas |
@@ -1368,7 +1370,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Johnny Hon |
-| Producer | 42nd.Club/Marc Levine, A.C. Orange International, AC Orange Entertainment LTD, Daryl Roth, Gate Ventures PLC, James L Nederlander, Jeffrey A. Sine, Len Blavatnik, Matthew C. Blank, Michael Grade, Michael Linnit, Paul Blake & Mike Bosner, Paul Blake &amp; Mike Bosner, Richard A Smith, Shorenstein Hays Nederlander, Stewart F. Lane/Bonnie Comley, Stewart Lane/Bonnie Comley, Terry Schnuck, Tim Hogue / Walter Schmidt |
+| Producer | 42nd.Club/Marc Levine, A.C. Orange International, Daryl Roth, Gate Ventures PLC, James L Nederlander, Jeffrey A. Sine, Len Blavatnik, Matthew C. Blank, Michael Grade, Michael Linnit, Paul Blake &amp; Mike Bosner, Richard A Smith, Shorenstein Hays Nederlander, Stewart F. Lane/Bonnie Comley, Terry Schnuck, Tim Hogue / Walter Schmidt |
 | The producer gratefully acknowledges the contributions in lyric development of | Amy Powers |
 | executive producer | Johnny Hon |
 | producer | Richard A Smith |
@@ -1387,11 +1389,14 @@ No guest appearances recorded.
 | Dance Captain | Barry Busby |
 | General Manager | Matthew W Krawiec, The Charlotte Wilcox Company |
 | General Press Representative | DKC/O&amp;M |
+| Moving Light Programmer | Bridget Chervenka |
 | Music Preparation Services | Emily Grishman Music Preparation |
-| Press Representative | Brendan Charles, DKC/O&M, Rick Miramontez, Ryan Ratelle |
+| Musical Coordinator | David Lai |
+| Press Representative | Brendan Charles, Rick Miramontez, Ryan Ratelle |
 | Production Manager | Juniper Street Productions |
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | Timothy R Semon |
+| Production Video/Video Programmer | Christopher Kurtz |
 | Stage Manager | Matthew Lacey |
 | Synthesizer Programmer | Stuart Andrews |
 | company manager | Penny Daulton |
@@ -1410,6 +1415,7 @@ No guest appearances recorded.
 | Cello | Emily Brausa, Mairi Dorman Phaneuf, Robert Burkhart |
 | Clarinet | Todd Palmer |
 | Clarinet 2/Tenor Saxophone | John Winder, Rob Jacoby |
+| Concert Master | Kelly Hall-Tompkins |
 | Drums | Michael Croiter |
 | First Violin | Karl Kawahara, Katherine Livolsi-Landau, Sebu Sirinian, Svetlana Tsoneva, Victoria Paterson, Victoria Patterson |
 | First Violin (Concertmaster) | Kelly Hall-Tompkins |

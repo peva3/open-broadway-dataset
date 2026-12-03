@@ -608,7 +608,7 @@ people:
       name: "Stephen Sondheim"
       person_id: "101404"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Jonathan Tunick"
       person_id: "59210"
     - department: "music"
@@ -720,6 +720,10 @@ people:
       name: "Gene Feist"
       person_id: "37932"
     - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Joey Pizzi"
+      person_id: "56667"
+    - department: "direction"
       role: "Roundabout Director of Casting and Artistic Development"
       name: "Jim Carnahan"
       person_id: "55454"
@@ -812,7 +816,7 @@ people:
       name: "Mark Thompson"
       person_id: "74821"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Nancy Thun"
       person_id: "83600"
     - department: "design"
@@ -820,7 +824,7 @@ people:
       name: "Theoni V Aldredge"
       person_id: "104224"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Wallace G. Lane, Jr."
       person_id: "pbp-wallaceglanejr"
     - department: "design"
@@ -828,7 +832,7 @@ people:
       name: "Hugh Vanstone"
       person_id: "47745"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Vivien Leone"
       person_id: "108228"
     - department: "design"
@@ -836,7 +840,7 @@ people:
       name: "Jonathan Deans"
       person_id: "59116"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Peter Hylenski"
       person_id: "89234"
     - department: "design"
@@ -844,7 +848,7 @@ people:
       name: "Paul Huntley"
       person_id: "87708"
     - department: "design"
-      role: "Associate Projection Design"
+      role: "Projections Associate"
       name: "Brian K. Mear"
       person_id: "ibdbp-briankmear"
     - department: "design"
@@ -953,6 +957,9 @@ people:
     - role: "Roundabout General Manager"
       name: "Sydney Davolos"
       person_id: "102532"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "Press Representative"
       name: "The Publicity Office"
       person_id: "103886"
@@ -1055,6 +1062,10 @@ people:
     - instrument: "Woodwinds"
       performer: "John Campo"
       person_id: "57068"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Martin Agee"
+      person_id: "75206"
       chair: null
     - instrument: "Woodwind"
       performer: "Les Scott"
@@ -1575,9 +1586,9 @@ No guest appearances recorded.
 | Lyricist | Stephen Sondheim |
 | Music Director | Eric Stern |
 | Music Supervisor | Eric Stern |
-| Music orchestrated by | Jonathan Tunick |
 | Musical Director | Eric Stern |
 | Orchestrations | Jonathan Tunick |
+| Orchestrator | Jonathan Tunick |
 | Original Dance Music Arrangements | John Berkman |
 | Original dance music arranged by | John Berkman |
 | associate conductor | Les Scott |
@@ -1588,6 +1599,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Joey Pizzi |
 | Associate Choreographer | Joey Pizzi |
 | Associate Director | Thomas Caruso |
 | Choreographer | Kathleen Marshall |
@@ -1616,14 +1628,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Costume Design | Wallace G. Lane, Jr. |
+| Associate Costume Design by | Wallace G. Lane, Jr. |
 | Associate Costume Designer | Wallace G. Lane, Jr. |
-| Associate Lighting Design | Vivien Leone |
+| Associate Lighting Design by | Vivien Leone |
 | Associate Lighting Designer | Vivien Leone |
-| Associate Projection Design | Brian K. Mear |
-| Associate Scenic Design | Nancy Thun |
+| Associate Scenic Design by | Nancy Thun |
 | Associate Set Designer | Nancy Thun |
-| Associate Sound Design | Peter Hylenski |
+| Associate Sound Design by | Peter Hylenski |
 | Associate Sound Designer | Peter Hylenski |
 | Costume Design | Theoni V Aldredge |
 | Costume Designer | Theoni V Aldredge |
@@ -1634,6 +1645,7 @@ No guest appearances recorded.
 | Make-Up Design | Randy Houston Mercer |
 | Make-up Designer | Randy Houston Mercer |
 | Projection Sequence by | Edward Pierce |
+| Projections Associate | Brian K. Mear |
 | Projections Programming | Paul Vershbow |
 | Projections Sequence | Edward Pierce |
 | Scenic Designer | Mark Thompson |
@@ -1669,6 +1681,7 @@ No guest appearances recorded.
 | Company Manager | Denys Baker |
 | Dance Captain | Rod McCune |
 | General Press Representative | The Publicity Office |
+| Musical Coordinator | John Miller |
 | Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski, The Publicity Office |
 | Production Stage Manager | Peter Hanson |
 | Roundabout General Manager | Sydney Beers, Sydney Davolos |
@@ -1692,6 +1705,7 @@ No guest appearances recorded.
 | --- | --- |
 | Bass | Brian Cassier |
 | Cello | Roger Shell |
+| Concert Master | Martin Agee |
 | Concertmaster | Martin Agee |
 | Harp | Beth Robinson |
 | Percussion | Billy Miller |

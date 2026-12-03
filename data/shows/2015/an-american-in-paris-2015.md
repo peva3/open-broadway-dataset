@@ -618,17 +618,13 @@ people:
       name: "Brad Haak"
       person_id: "12570"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Christopher Austin"
       person_id: "18006"
     - department: "music"
       role: "Musical Supervisor"
       name: "Todd Ellison"
       person_id: "105223"
-    - department: "music"
-      role: "Associate Conductor"
-      name: "Greg Anthony Rassen"
-      person_id: "41873"
     - department: "writing"
       role: "Book Writer"
       name: "Craig Lucas"
@@ -681,6 +677,10 @@ people:
       role: "Associate Choreographer"
       name: "Sean Maurice Kelly"
       person_id: "pbp-seanmauricekelly"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Dontee Kiehn"
+      person_id: "24509"
     - department: "design"
       role: "projection design"
       name: "59+Productions"
@@ -782,11 +782,11 @@ people:
       name: "Ashley Ryan"
       person_id: "7489"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Frank McCullough"
       person_id: "35747"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Lynette Mauro"
       person_id: "70399"
     - department: "design"
@@ -794,23 +794,23 @@ people:
       name: "Lisa Zinni"
       person_id: "68067"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Anthony Pearson"
       person_id: "6235"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Josh Millican"
       person_id: "pbp-joshmillican"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Jeffrey Hinchee"
       person_id: "54304"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Jaimie Todd"
       person_id: "pbp-jaimietodd"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Jon Goldman"
       person_id: "59031"
     - department: "design"
@@ -818,7 +818,7 @@ people:
       name: "Akhila Krishnan"
       person_id: "ibdbp-akhilakrishnan"
     - department: "design"
-      role: "Assistant Projection Design"
+      role: "Assistant Projection Design by"
       name: "Betsy Dodd"
       person_id: "pbp-betsydodd"
   producers:
@@ -1036,9 +1036,15 @@ people:
     - role: "Press Representative"
       name: "Melissa Cohen"
       person_id: "pbp-melissacohen"
+    - role: "Moving Light Programmer"
+      name: "Benny Kirkham"
+      person_id: "ibdbp-bennykirkham"
     - role: "Assistant Stage Manager"
       name: "Christopher R Munnell"
       person_id: "18137"
+    - role: "Musical Coordinator"
+      name: "Seymour Red Press"
+      person_id: "99389"
     - role: "Casting"
       name: "Rachel Hoffman CSA"
       person_id: "90847"
@@ -1136,6 +1142,10 @@ people:
     - instrument: "French Horn"
       performer: "Russ Rizner"
       person_id: "96907"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Martin Agee"
+      person_id: "75206"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -2505,17 +2515,16 @@ No guest appearances recorded.
 | --- | --- |
 | Additional Orchestrations | Bill Elliott, Don Sebesky |
 | Assistant Conductor | Andrew Blanco |
-| Associate Conductor | Greg Anthony Rassen |
 | Associate Music Director | Andrew Blanco, Greg Anthony Rassen, Joey Chancey |
 | Composer | George Gershwin |
 | Conductor | Brad Haak, Todd Ellison |
 | Lyricist | Ira Gershwin |
 | Music Director | Brad Haak |
 | Music Supervisor | Todd Ellison |
-| Music orchestrated by | Christopher Austin |
 | Musical Director | Brad Haak |
 | Musical Supervisor | Todd Ellison |
 | Orchestrations | Christopher Austin |
+| Orchestrator | Christopher Austin |
 | additional orchestrations | Don Sebesky |
 | associate musical director | Greg Anthony Rassen |
 | dance arranger | Sam Davis |
@@ -2527,6 +2536,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Dontee Kiehn |
 | Associate Choreographer | Dontee Kiehn, Sean Maurice Kelly |
 | Associate Director | Dontee Kiehn, Jacquelin Barrett |
 | Choreographer | Christopher Wheeldon |
@@ -2543,20 +2553,20 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Designer | Amanda Jenks |
-| Assistant Lighting Design | Jon Goldman |
+| Assistant Lighting Design by | Jon Goldman |
 | Assistant Lighting Designer | Jon Goldman |
-| Assistant Projection Design | Betsy Dodd |
+| Assistant Projection Design by | Betsy Dodd |
 | Assistant Projection Designer | Betsy Dodd |
-| Assistant Scenic Design | Jaimie Todd, Jeffrey Hinchee |
+| Assistant Scenic Design by | Jaimie Todd, Jeffrey Hinchee |
 | Assistant Scenic Designer | Jaimie Todd, Jeffrey Hinchee |
-| Associate Costume Design | Lynette Mauro |
+| Associate Costume Design by | Lynette Mauro |
 | Associate Costume Designer | Lisa Zinni, Lynette Mauro |
 | Associate Costume Designer (U.S.) | Lisa Zinni |
-| Associate Lighting Design | Anthony Pearson |
+| Associate Lighting Design by | Anthony Pearson |
 | Associate Lighting Designer | Anthony Pearson |
-| Associate Scenic Design | Frank McCullough |
+| Associate Scenic Design by | Frank McCullough |
 | Associate Scenic Designer | Frank McCullough |
-| Associate Sound Design | Josh Millican |
+| Associate Sound Design by | Josh Millican |
 | Associate Sound Designer | Josh Millican |
 | Costume Designer | Bob Crowley |
 | Lighting Design | Natasha Katz |
@@ -2603,7 +2613,9 @@ No guest appearances recorded.
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Aperture Public Relations |
 | Marketing and Insights | Serino Coyne |
+| Moving Light Programmer | Benny Kirkham |
 | Music Preparation | Emily Grishman, Katharine Edmonds |
+| Musical Coordinator | Seymour Red Press |
 | Press Representative | Boneau  Bryan Brown, Chris Boneau, Emily Meagher, Jennie Mamary, Melissa Cohen, Susanne Tighe |
 | Production Props Supervisor | Kathy FabianPropstar |
 | Production Stage Manager | Rick Steiger |
@@ -2625,6 +2637,7 @@ No guest appearances recorded.
 | Accordion | William Schimmel |
 | Bass | Mark Vanderpoel |
 | Cello | Alisa Horn, Stephanie Cummins |
+| Concert Master | Martin Agee |
 | Drums | Warren Odze |
 | Flute | Kathleen Nester |
 | French Horn | Russ Rizner, Russell Rizner |

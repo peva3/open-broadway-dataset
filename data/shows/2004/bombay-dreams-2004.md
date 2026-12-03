@@ -681,6 +681,10 @@ people:
       name: "James Abbott"
       person_id: "51145"
     - department: "music"
+      role: "Original Additional Music Arrangements"
+      name: "Christopher Nightingale"
+      person_id: "18125"
+    - department: "music"
       role: "Orchestrator"
       name: "Paul Bogaev"
       person_id: "87468"
@@ -760,6 +764,14 @@ people:
       role: "Fight Director"
       name: "J Steven White"
       person_id: "49773"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Lisa Stevens"
+      person_id: "68058"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Nichola Treherne"
+      person_id: "84528"
     - department: "design"
       role: "make-up designer"
       name: "Bruce Dean"
@@ -901,33 +913,41 @@ people:
       name: "Angelina Avallone"
       person_id: "5008"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Nancy Thun"
       person_id: "83600"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Irene Bohan"
       person_id: "48397"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Nancy Palmatier"
       person_id: "83559"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Philip Rosenberg"
       person_id: "89833"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "John Gibson"
       person_id: "57550"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Rachel Nemec"
       person_id: "90860"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Luke Cantarella"
       person_id: "70161"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "John Viesta"
+      person_id: "58736"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Jeremy Lee"
+      person_id: "54741"
     - department: "design"
       role: "Assistant to the Costume Designer"
       name: "Jennifer Halpern"
@@ -936,14 +956,6 @@ people:
       role: "Assistant to the Costume Designer"
       name: "Trent Armstrong"
       person_id: "ibdbp-trentarmstrong"
-    - department: "design"
-      role: "Assistant Lighting Design"
-      name: "John Viesta"
-      person_id: "58736"
-    - department: "design"
-      role: "Assistant Sound Design"
-      name: "Jeremy Lee"
-      person_id: "54741"
   producers:
     - role: "producer (original producer)"
       name: "Andrew Lloyd+Webber"
@@ -987,9 +999,6 @@ people:
     - role: "Original London Production Producer"
       name: "LW Entertainment"
       person_id: "pbp-lwentertainment"
-    - role: "Producer"
-      name: "TGA Entertainment, Ltd."
-      person_id: "ibdbp-tgaentertainmentltd"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -1111,6 +1120,24 @@ people:
     - role: "Associate Company Manager"
       name: "Adam J Miller"
       person_id: "788"
+    - role: "Moving Light Programmer"
+      name: "Andrew Voller"
+      person_id: "4816"
+    - role: "Technical Supervisor"
+      name: "Colleen Houlehen"
+      person_id: "ibdbp-colleenhoulehen"
+    - role: "Technical Supervisor"
+      name: "John Kontogiannis"
+      person_id: "ibdbp-johnkontogiannis"
+    - role: "Technical Supervisor"
+      name: "Jacob Cook"
+      person_id: "ibdbp-jacobcook"
+    - role: "Synthesizer Programmer"
+      name: "Phil Adams"
+      person_id: "ibdbp-philadams"
+    - role: "Assistant to Farah Khan"
+      name: "Geeta Kapur"
+      person_id: "37871"
     - role: "Press Representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
@@ -1120,6 +1147,15 @@ people:
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
+    - role: "Diction Coach"
+      name: "Ariane Brandt"
+      person_id: "pbp-arianebrandt"
+    - role: "Production Assistant"
+      name: "Chad Lewis"
+      person_id: "pbp-chadlewis"
+    - role: "Production Assistant"
+      name: "Kelly Stillwell"
+      person_id: "63109"
   orchestra:
     - instrument: "flute"
       performer: "Anders Bostrom"
@@ -1228,6 +1264,10 @@ people:
     - instrument: "Violin"
       performer: "Ming Yeh"
       person_id: "80253"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Sylvia D'Avanzo"
+      person_id: "102628"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1877,7 +1917,7 @@ No guest appearances recorded.
 | Musical Director | James Abbott, Jim Abbott |
 | Musical Supervisor | Paul Bogaev |
 | Orchestrator | Paul Bogaev |
-| Original Additional Music Arrangements | Chris Nightingale |
+| Original Additional Music Arrangements | Chris Nightingale, Christopher Nightingale |
 | Vocal and Incidental Music Arrangements | Paul Bogaev |
 | Vocal and Incidental Music Arrangements by | Paul Bogaev |
 | assistant conductor | Adam Ben David |
@@ -1891,6 +1931,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Choreographer | Geeta Kapur |
+| Associate Choreographed by | Lisa Stevens, Nichola Treherne |
 | Associate Choreographer | Lisa Stevens, Nichola Treherne |
 | Associate Director | Lucy Skilbeck, Thomas Caruso |
 | Choreographer | Anthony Van+Laast, Farah Khan |
@@ -1905,20 +1946,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | John Viesta |
+| Assistant Lighting Design by | John Viesta |
 | Assistant Lighting Designer | John Viesta |
-| Assistant Scenic Design | Luke Cantarella, Rachel Nemec |
+| Assistant Scenic Design by | Luke Cantarella, Rachel Nemec |
 | Assistant Scenic Designer | Luke Cantarella, Rachel Nemec |
-| Assistant Sound Design | Jeremy Lee |
+| Assistant Sound Design by | Jeremy Lee |
 | Assistant Sound Designer | Jeremy Lee |
 | Assistant to the Costume Designer | Jennifer Halpern, Trent Armstrong |
-| Associate Costume Design | Irene Bohan, Nancy Palmatier |
+| Associate Costume Design by | Irene Bohan, Nancy Palmatier |
 | Associate Costume Designer | Irene Bohan, Nancy Palmatier |
-| Associate Lighting Design | Philip Rosenberg |
+| Associate Lighting Design by | Philip Rosenberg |
 | Associate Lighting Designer | Philip S Rosenberg |
-| Associate Scenic Design | Nancy Thun |
+| Associate Scenic Design by | Nancy Thun |
 | Associate Scenic Designer | Nancy Thun |
-| Associate Sound Design | John Gibson |
+| Associate Sound Design by | John Gibson |
 | Associate Sound Designer | John Gibson |
 | Costume Design | Mark Thompson |
 | Costume Designer | Mark Thompson |
@@ -1953,7 +1994,7 @@ No guest appearances recorded.
 | Executive Producer | WaxWill Theatrical Division |
 | Original London Production Producer | LW Entertainment |
 | Original Producer | Andrew Lloyd+Webber |
-| Producer | TGA Entertainment, TGA Entertainment, Ltd., Waxman Williams Entertainment |
+| Producer | TGA Entertainment, Waxman Williams Entertainment |
 | associate producer | Sudhir Vaishnav |
 | executive producer | WaxWill Theatrical Division |
 | producer | Ltd. Tga Entertainment |
@@ -1965,23 +2006,27 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
+| Assistant to Farah Khan | Geeta Kapur |
 | Associate Company Manager | Adam J Miller, Ellen Szorady |
 | Casting | Tara Rubin Casting, The TRC Company |
 | Company Manager | Susan Bell |
 | Dance Captain | Lisa Stevens |
 | Dialect Coach | Ariane Brandt |
+| Diction Coach | Ariane Brandt |
 | Fight Captain | Rommy Sandhu |
 | First Assistant Stage Manager | J Philip Bassett |
 | General Manager | The Charlotte Wilcox Company |
 | General Press Representative | Barlow Hartman |
 | Marketing | Margery Singer Company |
+| Moving Light Programmer | Andrew Voller |
 | Musical Coordinator | Michael Keller |
 | Press Representative | Barlow Hartman Public Relations, Jeremy Shaffer, John Barlow, Michael Hartman |
+| Production Assistant | Chad Lewis, Kelly Stillwell |
 | Production Manager | Peter Fulbright |
 | Production Stage Manager | Bonnie L Becker |
 | Second Assistant Stage Manager | Charles Underhill |
-| Synthesizer Programmer | Andrew Barrett, Phij Adams |
-| Technical Supervisor | Tech Production Services, Inc. |
+| Synthesizer Programmer | Andrew Barrett, Phij Adams, Phil Adams |
+| Technical Supervisor | Colleen Houlehen, Jacob Cook, John Kontogiannis, Tech Production Services, Inc. |
 | advertising | Inc. Spotco |
 | assistant to farah khan | Geeta Kapur |
 | associate company manager | Ellen Szorady |
@@ -2007,6 +2052,7 @@ No guest appearances recorded.
 | --- | --- |
 | Bass | Randy Landau |
 | Cello | Roger Shell, Ted Mook |
+| Concert Master | Sylvia D'Avanzo |
 | Concertmaster | Sylvia D'Avanzo |
 | Drums | Raymond Grappone |
 | Flute | Anders Bostrom |

@@ -275,7 +275,7 @@ people:
       name: "Gene Feist"
       person_id: "37932"
     - department: "direction"
-      role: "Assistant Musical Staging"
+      role: "Assistant Musical Staging by"
       name: "DJ Gray"
       person_id: "20404"
     - department: "design"
@@ -411,7 +411,7 @@ people:
       name: "Dan Moses Schreier"
       person_id: "20711"
     - department: "design"
-      role: "Video & Projection Design by"
+      role: "Projection Designer"
       name: "Peter Flaherty"
       person_id: "89145"
     - department: "design"
@@ -423,31 +423,31 @@ people:
       name: "John Barrett"
       person_id: "56848"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Jo Winiarski"
       person_id: "55792"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Tricia Barsamian"
       person_id: "106162"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "John Demous"
       person_id: "57259"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "David Bullard"
       person_id: "21571"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Jason Lajka"
       person_id: "pbp-jasonlajka"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Maiko Chii"
       person_id: "pbp-maikochii"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Jeremy Cunningham"
       person_id: "54722"
   producers:
@@ -542,6 +542,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "Casting"
       name: "Jim Carnahan C.S.A."
       person_id: "55455"
@@ -979,7 +982,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Sarna Lapine |
-| Assistant Musical Staging | DJ Gray |
+| Assistant Musical Staging by | DJ Gray |
 | Director | James Lapine |
 | Musical Staging | Dan Knechtges |
 | Roundabout Artistic Director | Todd Haimes |
@@ -1001,18 +1004,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Jeremy Cunningham |
+| Assistant Lighting Design by | Jeremy Cunningham |
 | Assistant Lighting Designer | Jeremy Cunningham |
-| Assistant Scenic Design | Jason Lajka, Maiko Chii |
+| Assistant Scenic Design by | Jason Lajka, Maiko Chii |
 | Assistant Set Designer | Jason Lajka, Maiko Chii |
 | Assistant Video Designer | Daniel Brodie |
-| Associate Costume Design | Tricia Barsamian |
+| Associate Costume Design by | Tricia Barsamian |
 | Associate Costume Designer | Tricia Barsamian |
-| Associate Lighting Design | John Demous |
+| Associate Lighting Design by | John Demous |
 | Associate Lighting Designer | John Demous |
-| Associate Scenic Design | Jo Winiarski |
+| Associate Scenic Design by | Jo Winiarski |
 | Associate Set Designer | Jo Winiarski |
-| Associate Sound Design | David Bullard |
+| Associate Sound Design by | David Bullard |
 | Associate Sound Designer | David Bullard |
 | Associate Video Designer/Programmer | Austin Switser |
 | Costume Design | Susan Hilferty |
@@ -1021,11 +1024,11 @@ No guest appearances recorded.
 | Hair Designer | John Barrett |
 | Lighting Design | Ken Billington |
 | Lighting Designer | Ken Billington |
+| Projection Designer | Peter Flaherty |
 | Scenic Designer | Beowulf Boritt |
 | Sound Design | Dan Moses Schreier |
 | Sound Designer | Dan Moses Schreier |
 | Video & Projection Design | Peter Flaherty |
-| Video & Projection Design by | Peter Flaherty |
 | Wig Design | Tom Watson |
 | Wig Designer | Tom Watson |
 | assistant lighting designer | Jeremy Cunningham |
@@ -1061,6 +1064,7 @@ No guest appearances recorded.
 | Company Manager | Denise Cooper |
 | General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Interactive Marketing | Situation Interactive |
+| Musical Coordinator | John Miller |
 | Press Representative | Adrian Bryan Brown, Amy Kass, Jessica Johnson, Matt Polk |
 | Production Stage Manager | Peter Hanson |
 | Roundabout General Manager | Sydney Beers |

@@ -219,19 +219,19 @@ people:
       name: "David McSeveney"
       person_id: "22054"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Daryl Stone"
       person_id: "21369"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "David Arsenault"
       person_id: "ibdbp-davidarsenault"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Aaron Porter"
       person_id: "pbp-aaronporter"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Joanna Lynne Staub"
       person_id: "56090"
   producers:
@@ -314,12 +314,18 @@ people:
     - role: "Press Representative"
       name: "Michelle Farabaugh"
       person_id: "pbp-michellefarabaugh"
+    - role: "Lighting Programmer"
+      name: "Victor Seastone"
+      person_id: "107234"
     - role: "MTC General Manager"
       name: "Florie Seery"
       person_id: "34349"
     - role: "MTC Associate General Manager"
       name: "Lindsey Sag"
       person_id: "67871"
+    - role: "Associate Production Manager"
+      name: "Bethany Weinstein"
+      person_id: "10364"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -618,13 +624,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Aaron Porter |
+| Assistant Lighting Design by | Aaron Porter |
 | Assistant Lighting Designer | Aaron Porter |
-| Assistant Scenic Design | David Arsenault |
+| Assistant Scenic Design by | David Arsenault |
 | Assistant Scenic Designer | David L. Arsenault |
-| Assistant Sound Design | Joanna Lynne Staub |
+| Assistant Sound Design by | Joanna Lynne Staub |
 | Assistant Sound Designer | Joanna Lynne Staub |
-| Associate Costume Design | Daryl Stone |
+| Associate Costume Design by | Daryl Stone |
 | Associate Costume Designer | Daryl A Stone |
 | Costume Designer | Tom Scutt |
 | Lighting Design | Lee Curran |
@@ -657,11 +663,12 @@ No music credits recorded.
 | Advertising | SPOTCo, Inc. |
 | Assistant Production Manager | Steven Dalton |
 | Assistant Properties Supervisor | Lily Fairbanks |
-| Associate Production Manager | Bethany Weinstein Stewert |
+| Associate Production Manager | Bethany Weinstein, Bethany Weinstein Stewert |
 | Casting | Jim Carnahan, Nancy Piccione |
 | Company Manager | Erin Moeller |
 | General Manager | Florie Seery |
 | General Press Representative | Aperture Public Relations |
+| Lighting Programmer | Victor Seastone |
 | MTC Associate General Manager | Lindsey Sag |
 | MTC General Manager | Florie Seery |
 | MTC Marketing Manager | Tony Lance |

@@ -381,6 +381,10 @@ people:
       role: "Associate Choreographer"
       name: "Scott Taylor"
       person_id: "99071"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Scott Taylor"
+      person_id: "99071"
     - department: "design"
       role: "make-up designer"
       name: "Angelina Avallone"
@@ -502,11 +506,11 @@ people:
       name: "Angelina Avallone"
       person_id: "5008"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Vivien Leone"
       person_id: "108228"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "David Bullard"
       person_id: "21571"
   producers:
@@ -604,8 +608,26 @@ people:
       name: "Thomas Viertel"
       person_id: "104792"
     - role: "Producer"
-      name: "The Menier Chocolate Factory (David Babani, Artistic Director)"
-      person_id: "ibdbp-themenierchocolatefactorydavidbabaniartisticdirector"
+      name: "Jane Bergère / Daryl Roth"
+      person_id: "ibdbp-janebergeredarylroth"
+    - role: "Producer"
+      name: "Harvey Weinstein / Raise the Roof 3"
+      person_id: "ibdbp-harveyweinsteinraisetheroof3"
+    - role: "Producer"
+      name: "Beverly Bartner / Dancap Productions"
+      person_id: "ibdbp-beverlybartnerdancapproductions"
+    - role: "Producer"
+      name: "Nica BurnsMax Weitzenhoffer"
+      person_id: "84526"
+    - role: "Producer"
+      name: "Eric Falkenstein / Anna Czekaj"
+      person_id: "ibdbp-ericfalkensteinannaczekaj"
+    - role: "Producer"
+      name: "Jerry Frankel / Ronald Frankel"
+      person_id: "ibdbp-jerryfrankelronaldfrankel"
+    - role: "Producer"
+      name: "James D. Stern / Douglas L. Meyer"
+      person_id: "ibdbp-jamesdsterndouglaslmeyer"
   crew:
     - role: "online advertising, marketing & design"
       name: "Art Meets Commerce"
@@ -715,6 +737,15 @@ people:
     - role: "General Manager"
       name: "Frankel Green Theatrical Management"
       person_id: "36121"
+    - role: "Technical Supervisor"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Music Preparation"
+      name: "Katharine Edmonds"
+      person_id: "62160"
+    - role: "Music Preparation"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
     - role: "Casting"
       name: "Tara Rubin Casting"
       person_id: "103089"
@@ -1507,6 +1538,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Scott Taylor |
 | Associate Choreographer | Scott Taylor |
 | Associate Director | Seth Sklar Heyn |
 | Choreographer | Lynne Page |
@@ -1524,9 +1556,9 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Lighting Designer | Ben Hagen |
 | Assistant to the Wig Designer | Giovanna Calabretta |
-| Associate Lighting Design | Vivien Leone |
+| Associate Lighting Design by | Vivien Leone |
 | Associate Lighting Designer | Vivien Leone |
-| Associate Sound Design | David Bullard |
+| Associate Sound Design by | David Bullard |
 | Associate Sound Designer | David Bullard |
 | Costume Design | David Farley |
 | Costume Designer | David Farley |
@@ -1558,7 +1590,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Broadway+Across+America, Dan Frishwasser, JAM Theatricals, Richard Winkler |
-| Producer | Andrew Fell, Anna Czekaj, Dancap Productions, Inc., Daryl Roth, David Babani, Douglas L. Meyer, Eric Falkenstein, Harvey Weinstein, James D Stern, Jane Bergère, Jerry Frankel, M. Beverly Bartner, Marc Routh, Max Weitzenhoffer, Nica Burns, Raise the Roof 3, Richard Frankel, Roger Berlind, Ronald Frankel, Sonia Friedman Productions, Steven Baruch, The Menier Chocolate Factory, The Menier Chocolate Factory (David Babani, Artistic Director), Thomas Viertel, Tom Viertel, Weinstein Live Entertainment |
+| Producer | Andrew Fell, Anna Czekaj, Beverly Bartner / Dancap Productions, Dancap Productions, Inc., Daryl Roth, David Babani, Douglas L. Meyer, Eric Falkenstein, Eric Falkenstein / Anna Czekaj, Harvey Weinstein, Harvey Weinstein / Raise the Roof 3, James D Stern, James D. Stern / Douglas L. Meyer, Jane Bergère, Jane Bergère / Daryl Roth, Jerry Frankel, Jerry Frankel / Ronald Frankel, M. Beverly Bartner, Marc Routh, Max Weitzenhoffer, Nica Burns, Nica BurnsMax Weitzenhoffer, Raise the Roof 3, Richard Frankel, Roger Berlind, Ronald Frankel, Sonia Friedman Productions, Steven Baruch, The Menier Chocolate Factory, Thomas Viertel, Tom Viertel, Weinstein Live Entertainment |
 | associate producer | Richard Winkler |
 | producer | Nica BurnsMax Weitzenhoffer |
 
@@ -1576,11 +1608,13 @@ No guest appearances recorded.
 | Dialect Coach | Deborah Hecht |
 | General Manager | Frankel Green Theatrical Management |
 | General Press Representative | Aperture Public Relations |
+| Music Preparation | Emily Grishman Music Preparation, Katharine Edmonds |
 | Online Advertising, Marketing & Design | Art Meets Commerce |
 | Press Representative | Boneau  Bryan Brown, Chris Boneau, Heath Schwartz, Michael Strassheim |
 | Production Stage Manager | Ira Mont, Julia P Jones |
 | Stage Manager | Joseph Sheridan, Julia P Jones |
 | Synthesizer Programmer | Bruce Samuels |
+| Technical Supervisor | Aurora Productions |
 | US Music Preparation | Emily Grishman |
 | advertising | Inc. Serino Coyne |
 | associate company manager | Grant A Rice |

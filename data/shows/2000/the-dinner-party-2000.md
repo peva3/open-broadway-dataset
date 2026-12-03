@@ -322,15 +322,15 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Technical Supervisor"
+      name: "Unitech Productions, Inc."
+      person_id: "ibdbp-unitechproductionsinc"
     - role: "Production Stage Manager"
       name: "David O'Brien"
       person_id: "22110"
     - role: "Stage Manager"
       name: "Lisa J Snodgrass"
       person_id: "68000"
-    - role: "Press Representative"
-      name: "Bill Evans +Associates"
-      person_id: "11121"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
@@ -758,11 +758,12 @@ No music credits recorded.
 | General Manager | Abbie M Strassler |
 | General Press Representative | Bill Evans &amp; Associates |
 | Marketing | The Nancy Richards Group |
-| Press Representative | Bill Evans +Associates, Jim Randolph |
+| Press Representative | Jim Randolph |
 | Production Properties | Laura Koch |
 | Production Stage Manager | David O'Brien, Lisa J Snodgrass |
 | Production Supervisor | David O'Brien |
 | Stage Manager | Jenny Dewar, Lisa J Snodgrass |
+| Technical Supervisor | Unitech Productions, Inc. |
 | advertising | Inc. Serino Coyne |
 | casting | Amy Lieberman |
 | company manager | Edward J Nelson |

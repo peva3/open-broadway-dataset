@@ -289,23 +289,23 @@ people:
       name: "Jill Bc Du Boff"
       person_id: "55367"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Kacie Hultgren"
       person_id: "61681"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Gordon Olson"
       person_id: "41332"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Jacob A Climer"
       person_id: "50861"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Nick Kostner"
       person_id: "84678"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Dave Sanderson"
       person_id: "21446"
     - department: "design"
@@ -799,14 +799,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Jacob A Climer |
+| Assistant Costume Design by | Jacob A Climer |
 | Assistant Costume Designer | Jacob A Climer |
-| Assistant Scenic Design | Nick Kostner |
+| Assistant Scenic Design by | Nick Kostner |
 | Assistant Scenic Designer | Nick Kostner |
-| Assistant Sound Design | Dave Sanderson |
-| Associate Lighting Design | Gordon Olson |
+| Assistant Sound Design by | Dave Sanderson |
+| Associate Lighting Design by | Gordon Olson |
 | Associate Lighting Designer | Gordon Olson |
-| Associate Scenic Design | Kacie Hultgren |
+| Associate Scenic Design by | Kacie Hultgren |
 | Associate Scenic Designer | Kacie Hultgren |
 | Associate Sound Designer | David Sanderson |
 | Costume Design | David Zinn |

@@ -552,7 +552,7 @@ people:
       name: "Jill Santoriello"
       person_id: "55405"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Edward B. Kessel"
       person_id: "pbp-edwardbkessel"
     - department: "writing"
@@ -611,6 +611,10 @@ people:
       role: "Marketing Director"
       name: "Sharon A Fordham"
       person_id: "99513"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Parker Esse"
+      person_id: "86734"
     - department: "design"
       role: "assistant costume designer"
       name: "Amelia Dombrowski"
@@ -768,39 +772,39 @@ people:
       name: "Jon Carter"
       person_id: "59015"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Heather Wolensky"
       person_id: "44892"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Jacob A Climer"
       person_id: "50861"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Michael Gottlieb"
       person_id: "78717"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Wallace Flores"
       person_id: "108824"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Amelia Dombrowski"
       person_id: "4252"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Kathleen Dobbins"
       person_id: "62466"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Graham Kindred"
       person_id: "pbp-grahamkindred"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Jay Scott"
       person_id: "53350"
     - department: "design"
-      role: "Assistant Hair Design"
+      role: "Assistant Hair Design by"
       name: "Ashley Ryan"
       person_id: "7489"
   producers:
@@ -880,7 +884,7 @@ people:
       name: "Asolo Repertory Theatre"
       person_id: "pbp-asolorepertorytheatre"
     - role: "Producer"
-      name: "Theater Associates-David Sonnenberg/Rami Evar"
+      name: "Theater Associates-David Sonnenberg / Rami Evar"
       person_id: "ibdbp-theaterassociatesdavidsonnenbergramievar"
   crew:
     - role: "general manager"
@@ -1024,6 +1028,9 @@ people:
     - role: "Press Representative"
       name: "The Jacksina Company"
       person_id: "103802"
+    - role: "Vocal Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
@@ -1496,9 +1503,9 @@ No guest appearances recorded.
 | Lyricist | Jill Santoriello |
 | Music Arrangements | Edward B. Kessel |
 | Music Orchestrations | Edward B. Kessel |
-| Music orchestrated by | Edward B. Kessel |
 | Musical Director | Kevin Stites |
 | Musical Supervisor | Kevin Stites |
+| Orchestrator | Edward B. Kessel |
 | associate conductor | Paul Raiman |
 | lyricist | Jill Santoriello |
 | music arranger (additional arrangements) | Kevin Stites |
@@ -1509,6 +1516,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Michael Arden |
+| Associate Choreographed by | Parker Esse |
 | Associate Choreographer | Parker Esse |
 | Choreographer | Warren Carlyle |
 | Director | Warren Carlyle |
@@ -1524,20 +1532,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Amelia Dombrowski |
+| Assistant Costume Design by | Amelia Dombrowski |
 | Assistant Costume Designer | Amelia Dombrowski |
-| Assistant Hair Design | Ashley Ryan |
+| Assistant Hair Design by | Ashley Ryan |
 | Assistant Hair Designer | Ashley Ryan |
-| Assistant Lighting Design | Graham Kindred, Jay Scott, Kathleen Dobbins |
+| Assistant Lighting Design by | Graham Kindred, Jay Scott, Kathleen Dobbins |
 | Assistant Lighting Designer | Graham Kindred, Jay Scott, Kathleen Dobbins |
 | Assistant to the Costume Designer | Caitlin Hunt |
-| Associate Costume Design | Jacob A Climer |
+| Associate Costume Design by | Jacob A Climer |
 | Associate Costume Designer | Jacob A Climer |
-| Associate Lighting Design | Michael Gottlieb |
+| Associate Lighting Design by | Michael Gottlieb |
 | Associate Lighting Designer | Michael Gottlieb |
-| Associate Scenic Design | Heather Wolensky |
+| Associate Scenic Design by | Heather Wolensky |
 | Associate Set Designer | Heather Wolensky |
-| Associate Sound Design | Wallace Flores |
+| Associate Sound Design by | Wallace Flores |
 | Associate Sound Designer | Wallace Flores |
 | Costume Design | David Zinn |
 | Costume Designer | David Zinn |
@@ -1573,7 +1581,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | David Bryant, Harry Casey, Spencer S. Brody |
 | Executive Producer | Barbra Russell, Ron Sharpe |
-| Producer | Alex Santoriello, Barbra Russell, Bernard Brogan, Fanok Entertainment, Gasperino Entertainment, Jim Barry, Joseph J. Grano, Mary Laminack, Nancy Audet, Paul Audet, Ron Sharpe, Sharon A Fordham, The Monagle Group, Theater Associates, Theater Associates-David Sonnenberg/Rami Evar, Vincent Russell, William Broderick |
+| Producer | Alex Santoriello, Barbra Russell, Bernard Brogan, Fanok Entertainment, Gasperino Entertainment, Jim Barry, Joseph J. Grano, Mary Laminack, Nancy Audet, Paul Audet, Ron Sharpe, Sharon A Fordham, The Monagle Group, Theater Associates, Theater Associates-David Sonnenberg / Rami Evar, Vincent Russell, William Broderick |
 | World Premiere Producer | Asolo Repertory Theatre |
 | assistant to lead producer | Jordan Scott Gilbert |
 | producer | Ron Sharpe |
@@ -1604,6 +1612,7 @@ No guest appearances recorded.
 | Stage Manager | Paul J Smith |
 | Synthesizer Programmer | David Rosenthal |
 | Technical Supervisor | Smitty/Theatersmith, Inc. |
+| Vocal Coach | Deborah Hecht |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Austin Nathaniel |
 | assistant stage manager | Megan Schneid |

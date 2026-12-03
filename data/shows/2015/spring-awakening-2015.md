@@ -441,6 +441,10 @@ people:
       role: "Founding Artistic Director, Deaf West Theatre"
       name: "Ed Waterstreet"
       person_id: "pbp-edwaterstreet"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Alexandria Wailes"
+      person_id: "2785"
     - department: "design"
       role: "lighting designer"
       name: "Ben Stanton"
@@ -538,23 +542,27 @@ people:
       name: "Lucy Mackinnon"
       person_id: "70034"
     - department: "design"
-      role: "Hair & Wig Design by"
+      role: "Wig Designer"
       name: "Carol F Doran"
       person_id: "14715"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Tim McMath"
       person_id: "pbp-timmcmath"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Costume Design by"
+      name: "Ásta Bennie Hostetter"
+      person_id: "pbp-astabenniehostetter"
+    - department: "design"
+      role: "Associate Lighting Design by"
       name: "Ken Elliott"
       person_id: "63155"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Russell Godwin"
       person_id: "pbp-russellgodwin"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Rose Malone"
       person_id: "pbp-rosemalone"
     - department: "design"
@@ -562,11 +570,11 @@ people:
       name: "Annie Wiegand"
       person_id: "pbp-anniewiegand"
     - department: "design"
-      role: "Assistant Hair Design"
+      role: "Assistant Hair Designer"
       name: "Emilia Martin"
       person_id: "pbp-emiliamartin"
     - department: "design"
-      role: "Assistant Projection Design"
+      role: "Assistant Projection Designer"
       name: "Darwin (Trey) Gimore"
       person_id: "ibdbp-darwintreygimore"
   producers:
@@ -633,9 +641,6 @@ people:
     - role: "Producer"
       name: "MarKolTop Productions"
       person_id: "ibdbp-markoltopproductions"
-    - role: "Producer"
-      name: "RD Theatricals"
-      person_id: "90612"
   crew:
     - role: "Music Contractor"
       name: "Christian Hebel"
@@ -694,6 +699,12 @@ people:
     - role: "Fight Captain"
       name: "Daniel Marmion"
       person_id: "20999"
+    - role: "Moving Light Programmer"
+      name: "David Arch"
+      person_id: "21499"
+    - role: "Video Programmer"
+      name: "Matthew Houstle"
+      person_id: "ibdbp-matthewhoustle"
     - role: "New York Casting"
       name: "Craig Burns CSA"
       person_id: "19956"
@@ -706,7 +717,7 @@ people:
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
-    - role: "Digital Marketing & Website"
+    - role: "Marketing"
       name: "AKA"
       person_id: "pbp-aka"
   orchestra:
@@ -1543,6 +1554,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Srda Vasiljevic |
+| Associate Choreographed by | Alexandria Wailes |
 | Associate Choreographer | Alexandria Wailes |
 | Associate Director | Blake Silver |
 | Choreographer | Spencer Liff |
@@ -1556,21 +1568,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Hair Design | Emilia Martin |
-| Assistant Lighting Design | Rose Malone |
+| Assistant Hair Designer | Emilia Martin |
+| Assistant Lighting Design by | Rose Malone |
 | Assistant Lighting Designer | Rose Malone |
-| Assistant Projection Design | Darwin (Trey) Gimore |
-| Assistant Projection Designer | Darwin |
+| Assistant Projection Designer | Darwin, Darwin (Trey) Gimore |
 | Assistant Sound Designer | Russell Godwin |
+| Associate Costume Design by | Ásta Bennie Hostetter |
 | Associate Costume Designer | Ásta Bennie Hostetter |
-| Associate Lighting Design | Ken Elliott |
+| Associate Lighting Design by | Ken Elliott |
 | Associate Lighting Designer | Ken Elliott |
-| Associate Scenic Design | Tim McMath |
+| Associate Scenic Design by | Tim McMath |
 | Associate Scenic Designer | Tim McMath |
-| Associate Sound Design | Russell Godwin |
+| Associate Sound Design by | Russell Godwin |
 | Costume Designer | Dane Laffrey |
 | Hair & Wig Design | Carol F Doran |
-| Hair & Wig Design by | Carol F Doran |
 | Lighting Design | Ben Stanton |
 | Lighting Designer | Ben Stanton |
 | Makeup Designer, Assistant Hair Designer | Emilia Martin |
@@ -1583,6 +1594,7 @@ No guest appearances recorded.
 | Sound Design | Gareth Owen |
 | Sound Designer | Gareth Owen |
 | Vocal Designer | AnnMarie Milazzo |
+| Wig Designer | Carol F Doran |
 | hair and wig designer | Carol F Doran |
 | lighting designer | Ben Stanton |
 | projection designer | Lucy Mackinnon |
@@ -1594,7 +1606,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Alice Rix, Kayla Greenspan |
-| Producer | Brian Cromwell Smith, Caiola Productions, Carl Daikeler, Chockstone Pictures, Cody Lassen, David J. Kurs, Deaf West Theatre, H. Richard Hopper, Hunter Arnold, Invisible Wall Productions, Ken Davenport, Learytodd Productions, MarKolTop Productions, Marguerite Hoffman, Monica Horan Rosenthal, R&amp;D Theatricals, RD Theatricals, Sandi Moran |
+| Producer | Brian Cromwell Smith, Caiola Productions, Carl Daikeler, Chockstone Pictures, Cody Lassen, David J. Kurs, Deaf West Theatre, H. Richard Hopper, Hunter Arnold, Invisible Wall Productions, Ken Davenport, Learytodd Productions, MarKolTop Productions, Marguerite Hoffman, Monica Horan Rosenthal, R&amp;D Theatricals, Sandi Moran |
 | associate producer | Alice Rix |
 | producer | RD Theatricals |
 
@@ -1608,9 +1620,10 @@ No guest appearances recorded.
 | Assistant Stage Manager | Jennifer Wheeler Kahn |
 | Company Manager | Kristin Stewart |
 | Dance Captain | Kathryn Gallagher |
-| Digital Marketing & Website | AKA |
 | Fight Captain | Daniel Marmion |
 | General Press Representative | Aperture Public Relations |
+| Marketing | AKA |
+| Moving Light Programmer | David Arch |
 | Music Contractor | Christian Hebel |
 | New York Casting | Craig Burns, Craig Burns CSA, Telsey + Company |
 | Original Casting | Beth Lipari, Beth Lipari, CSA, Bruce H Newberg, Bruce Newberg, CSA |
@@ -1618,6 +1631,7 @@ No guest appearances recorded.
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | T.J. Kearney |
 | Stage Manager | David Sugarman |
+| Video Programmer | Matthew Houstle |
 
 ## Orchestra
 

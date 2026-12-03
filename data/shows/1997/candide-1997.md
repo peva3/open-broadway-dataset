@@ -542,11 +542,11 @@ people:
       name: "Richard Wilbur"
       person_id: "93263"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Leonard Bernstein"
       person_id: "66345"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Hershy Kay"
       person_id: "46901"
     - department: "music"
@@ -784,9 +784,15 @@ people:
     - role: "Casting"
       name: "Arnold Mungioli"
       person_id: "ibdbp-arnoldmungioli"
-    - role: "Advertising"
-      name: "LeDonne, Wilner, & Weiner, Inc."
-      person_id: "ibdbp-ledonnewilnerweinerinc"
+    - role: "Production Assistant"
+      name: "Joshua Halperin"
+      person_id: "60355"
+    - role: "Production Assistant"
+      name: "Erica Schwartz"
+      person_id: "31308"
+    - role: "Production Assistant"
+      name: "Jason Brouillard"
+      person_id: "53109"
   orchestra:
     - instrument: "flute"
       performer: "Brian Miller"
@@ -955,6 +961,10 @@ people:
     - instrument: "Violin"
       performer: "John Connelly"
       person_id: "pbp-johnconnelly"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Erica Kiesewetter"
+      person_id: "31300"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1380,10 +1390,10 @@ No guest appearances recorded.
 | Lyricist | Richard Wilbur |
 | Music Continuity and Additional Orchestrations | John Mauceri |
 | Music continuity and additional orchestrations by | John Mauceri |
-| Music orchestrated by | Hershy Kay, Leonard Bernstein |
 | Musical Director | Eric Stern |
 | Musical Supervisor | Eric Stern |
 | Orchestrations | Hershy Kay, Leonard Bernstein |
+| Orchestrator | Hershy Kay, Leonard Bernstein |
 | associate conductor | Paul Hostetter |
 | composer | Leonard Bernstein |
 | conductor | Eric Stern |
@@ -1443,7 +1453,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
 | Assistant Stage Manager | Matthew Aibel, Robbie Young |
 | Assistant to Mr. Prince | Arthur Masella |
 | Associate Company Manager | Ken Davenport |
@@ -1454,6 +1464,7 @@ No guest appearances recorded.
 | General Manager | Frank P Scardino, Frank Scardino |
 | General Press Representative | Mary Bryant |
 | Musical Coordinator | John Miller |
+| Production Assistant | Erica Schwartz, Jason Brouillard, Joshua Halperin |
 | Production Supervisor | Clayton Phillips |
 | Stage Manager | Andrew Fenton, Bonnie Panson |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1476,6 +1487,7 @@ No guest appearances recorded.
 | Bassoon | Jeffrey Marchand |
 | Cello | Adam Grabois, Roger Shell |
 | Clarinet | Meryl Abt, Steven Hartman |
+| Concert Master | Erica Kiesewetter |
 | Concertmaster | Erica Kiesewetter |
 | Flute | Brian Miller, Laura Conwesser |
 | French Horn | Chris Komer, Leise Anschuetz Paer |

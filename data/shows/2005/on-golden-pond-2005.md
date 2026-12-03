@@ -254,9 +254,29 @@ people:
       name: "Brian Nason"
       person_id: "12919"
     - department: "design"
-      role: "Original Music and Sound Design"
+      role: "Sound Designer"
       name: "Dan Moses Schreier"
       person_id: "20711"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Randall Parsons"
+      person_id: "91301"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "MaryAnn D Smith"
+      person_id: "76366"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "John Burkland"
+      person_id: "56997"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Jeremy J Lee"
+      person_id: "54734"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Phillip Peglow"
+      person_id: "89928"
   producers:
     - role: "associate producer"
       name: "Andy Sawyer"
@@ -355,9 +375,15 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Assistant to Stuart Thompson"
+      name: "Caroline Prugh"
+      person_id: "14952"
     - role: "Press Representative"
       name: "The Publicity Office"
       person_id: "103886"
+    - role: "Dialect Coach"
+      name: "Kate Maré"
+      person_id: "62080"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
@@ -623,17 +649,21 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | MaryAnn D Smith |
+| Assistant Costume Design by | MaryAnn D Smith |
 | Assistant Lighting Design | John Burkland |
+| Assistant Lighting Design by | John Burkland |
 | Assistant Scenic Design | Randall Parsons |
+| Assistant Scenic Design by | Randall Parsons |
 | Assistant Sound Design | Jeremy Lee, Phillip Peglow |
+| Assistant Sound Design by | Jeremy J Lee, Phillip Peglow |
 | Costume Design | Jane Greenwood |
 | Costume Designer | Jane Greenwood |
 | Lighting Design | Brian Nason |
 | Lighting Designer | Brian Nason |
-| Original Music and Sound Design | Dan Moses Schreier |
 | Scenic Design | Ray Klausen |
 | Scenic Designer | Ray Klausen |
 | Sound Design | Dan Moses Schreier |
+| Sound Designer | Dan Moses Schreier |
 | assistant costume designer | MaryAnn D Smith |
 | assistant lighting designer | John Burkland |
 | assistant scenic designer | Randall Parsons |
@@ -657,9 +687,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
+| Assistant to Stuart Thompson | Caroline Prugh |
 | Casting | Amy Schecter, Paul Hardt, Stuart Howard |
 | Company Manager | Julie Crosby |
-| Dialect Coach | Kate Wilson |
+| Dialect Coach | Kate Maré, Kate Wilson |
 | General Manager | James Triner, Stuart Thompson Productions |
 | General Press Representative | The Publicity Office |
 | Marketing | TMG - The Marketing Group |

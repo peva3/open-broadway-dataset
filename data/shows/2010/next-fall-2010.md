@@ -240,23 +240,23 @@ people:
       name: "John Gromada"
       person_id: "57599"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Mikiko Suzuki MacAdams"
       person_id: "79669"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "China Lee"
       person_id: "17620"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Grant WS Yeager"
       person_id: "41834"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Christopher Cronin"
       person_id: "18047"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Alex Neumann"
       person_id: "2527"
   producers:
@@ -318,13 +318,13 @@ people:
       name: "Susan Mindell"
       person_id: "102149"
     - role: "Producer"
-      name: "Carole L. Haber/Chase Mishkin"
+      name: "Carole L. Haber / Chase Mishkin"
       person_id: "ibdbp-carolelhaberchasemishkin"
     - role: "Producer"
       name: "Ostar"
       person_id: "ibdbp-ostar"
     - role: "Producer"
-      name: "James Spry/Catherine Schreiber"
+      name: "James Spry / Catherine Schreiber"
       person_id: "ibdbp-jamessprycatherineschreiber"
   crew:
     - role: "marketing, promotional and digital services"
@@ -756,15 +756,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Sound Design | Alex Neumann |
+| Assistant Sound Design by | Alex Neumann |
 | Assistant Sound Designer | Alex Neumann |
-| Associate Costume Design | China Lee |
+| Associate Costume Design by | China Lee |
 | Associate Costume Designer | China Lee |
-| Associate Lighting Design | Grant WS Yeager |
+| Associate Lighting Design by | Grant WS Yeager |
 | Associate Lighting Designer | Grant WS Yeager |
-| Associate Scenic Design | Mikiko Suzuki MacAdams |
+| Associate Scenic Design by | Mikiko Suzuki MacAdams |
 | Associate Scenic Designer | Mikiko Suzuki MacAdams |
-| Associate Sound Design | Christopher Cronin |
+| Associate Sound Design by | Christopher Cronin |
 | Associate Sound Designer | Christopher Cronin |
 | Costume Design | Jess Goldstein |
 | Costume Designer | Jess Goldstein |
@@ -788,7 +788,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Susan Mindell |
-| Producer | Anthony Barrile, Barbara Manocherian, Bob Boyett, Carole L. Haber, Carole L. Haber/Chase Mishkin, Catherine Schreiber, Chase Mishkin, David Furnish, Elton John, James Spry, James Spry/Catherine Schreiber, Michael Palitz, Ostar, Ostar Productions, Probo Productions, Richard Willis, Roy Furman, Tom Smedes |
+| Producer | Anthony Barrile, Barbara Manocherian, Bob Boyett, Carole L. Haber, Carole L. Haber / Chase Mishkin, Catherine Schreiber, Chase Mishkin, David Furnish, Elton John, James Spry, James Spry / Catherine Schreiber, Michael Palitz, Ostar, Ostar Productions, Probo Productions, Richard Willis, Roy Furman, Tom Smedes |
 | executive producer | Susan Mindell |
 | producer | Richard Willis |
 | producer (in association with) | Naked Angels |

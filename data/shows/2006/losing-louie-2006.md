@@ -295,19 +295,19 @@ people:
       name: "Dan Moses Schreier"
       person_id: "20711"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Yoshi Tanokura"
       person_id: "ibdbp-yoshitanokura"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Jennifer Robin Arnold"
       person_id: "54592"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "John Viesta"
       person_id: "58736"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Ryan Rumery"
       person_id: "97556"
   producers:
@@ -617,13 +617,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Scenic Design | Yoshi Tanokura |
+| Assistant Scenic Design by | Yoshi Tanokura |
 | Assistant Scenic Designer | Yoshinori Tanokura |
-| Assistant Sound Design | Ryan Rumery |
+| Assistant Sound Design by | Ryan Rumery |
 | Assistant Sound Designer | Ryan Rumery |
-| Associate Costume Design | Jennifer Robin Arnold |
+| Associate Costume Design by | Jennifer Robin Arnold |
 | Associate Costume Designer | Jennifer Arnold |
-| Associate Lighting Design | John Viesta |
+| Associate Lighting Design by | John Viesta |
 | Associate Lighting Designer | John Viesta |
 | Costume Design | William Ivey Long |
 | Costume Designer | William Ivey Long |

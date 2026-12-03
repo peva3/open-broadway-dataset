@@ -291,23 +291,23 @@ people:
       name: "Stefan Gregory"
       person_id: "101016"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Jerome Martin"
       person_id: "54823"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "China Lee"
       person_id: "17620"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Gina Scherr"
       person_id: "40603"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Tony Smolenski"
       person_id: "ibdbp-tonysmolenski"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Drew Levy"
       person_id: "25825"
   producers:
@@ -356,9 +356,6 @@ people:
     - role: "Executive Producer"
       name: "Patrick McIntyre"
       person_id: "87230"
-    - role: "Producer"
-      name: "Sydney Theater Company"
-      person_id: "ibdbp-sydneytheatercompany"
   crew:
     - role: "company manager"
       name: "Susan Brumley"
@@ -408,6 +405,9 @@ people:
     - role: "Production Photographer"
       name: "Joan Marcus"
       person_id: "55972"
+    - role: "Moving Light Programmer"
+      name: "Michael Hill"
+      person_id: "ibdbp-michaelhill"
     - role: "General Manager"
       name: "Thompson Turner Productions"
       person_id: "104838"
@@ -432,6 +432,12 @@ people:
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
+    - role: "Production Photographer"
+      name: "Steven Chee"
+      person_id: "ibdbp-stevenchee"
+    - role: "Production Photographer"
+      name: "Lisa Tomasetti"
+      person_id: "ibdbp-lisatomasetti"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -684,13 +690,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Costume Design | China Lee |
+| Associate Costume Design by | China Lee |
 | Associate Costume Designer | China Lee |
-| Associate Lighting Design | Gina Scherr |
+| Associate Lighting Design by | Gina Scherr |
 | Associate Lighting Designer | Gina Scherr |
-| Associate Scenic Design | Jerome Martin |
+| Associate Scenic Design by | Jerome Martin |
 | Associate Scenic Designer | Jerome Martin |
-| Associate Sound Design | Drew Levy, Tony Smolenski |
+| Associate Sound Design by | Drew Levy, Tony Smolenski |
 | Associate Sound Designer | Drew Levy, Tony Smolenski IV |
 | Costume Designer | Alice Babidge |
 | Lighting Design | Nick Schlieper |
@@ -707,7 +713,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Kevin Emrick |
 | Executive Producer | Patrick McIntyre, Rachael Azzopardi |
-| Producer | Jimter Productions LLC, John Gore, Jon B Platt, Robert G Bartner, Ruth Hendel, Scott M. Delman, Stuart Thompson, Sydney Theater Company, Sydney Theatre Company, The Shubert Organization |
+| Producer | Jimter Productions LLC, John Gore, Jon B Platt, Robert G Bartner, Ruth Hendel, Scott M. Delman, Stuart Thompson, Sydney Theatre Company, The Shubert Organization |
 | associate producer | Kevin Emrick |
 | executive producer | Patrick McIntyre |
 | producer | Stuart Thompson |
@@ -723,9 +729,10 @@ No guest appearances recorded.
 | Fight Captain | Daniel Frith |
 | General Manager | David Turner, Thompson Turner Productions, Toni Marie Davis |
 | General Press Representative | Aperture Public Relations |
+| Moving Light Programmer | Michael Hill |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Kelly Guiod, Susanne Tighe |
 | Production Manager | Aurora Productions |
-| Production Photographer | Joan Marcus |
+| Production Photographer | Joan Marcus, Lisa Tomasetti, Steven Chee |
 | Production Stage Manager | Kristen Harris |
 | Stage Manager | Glynn David Turner |
 | U.S. Casting | Daniel Swee |

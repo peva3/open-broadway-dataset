@@ -168,10 +168,6 @@ people:
       role: "Lyricist"
       name: "Clark Gesner"
       person_id: "18710"
-    - department: "music"
-      role: "Music orchestrated by"
-      name: "Michael Gibson"
-      person_id: "78695"
     - department: "writing"
       role: "source material (based on characters)"
       name: "Charles M Schulz"
@@ -285,7 +281,7 @@ people:
       name: "David Gallo"
       person_id: "21753"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Rob Bissinger"
       person_id: "93588"
     - department: "design"
@@ -293,9 +289,25 @@ people:
       name: "Michael Krass"
       person_id: "78863"
     - department: "design"
+      role: "Associate Costume Design by"
+      name: "Marion Williams"
+      person_id: "74245"
+    - department: "design"
       role: "Lighting Designer"
       name: "Kenneth Posner"
       person_id: "63422"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Alexandra Pontone"
+      person_id: "2762"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Nathan Powell"
+      person_id: "83942"
     - department: "design"
       role: "Assistant to the Lighting Designer"
       name: "Philip Rosenberg"
@@ -304,10 +316,6 @@ people:
       role: "Assistant to the Lighting Designer"
       name: "Daniel Ordower"
       person_id: "21028"
-    - department: "design"
-      role: "Sound Designer"
-      name: "Brian Ronan"
-      person_id: "12938"
   producers:
     - role: "producer"
       name: "Arthur Whitelaw"
@@ -330,12 +338,6 @@ people:
     - role: "Producer"
       name: "Gene Persson"
       person_id: "38016"
-    - role: "Associate Producer"
-      name: "Kristin Caskey"
-      person_id: "64151"
-    - role: "Associate Producer"
-      name: "Mike Isaacson"
-      person_id: "79602"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -427,18 +429,18 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
-    - role: "General Manager"
-      name: "Nina Lannan Associates"
-      person_id: "pbp-ninalannanassociates"
+    - role: "Moving Lights Programmer"
+      name: "Doug Gentile"
+      person_id: "25580"
     - role: "Company Manager"
       name: "Amy Beth Jacobs"
       person_id: "4337"
     - role: "Production Manager"
       name: "Arthur Siccardi"
       person_id: "7303"
-    - role: "Press Representative"
-      name: "Richard Kornberg +Associates"
-      person_id: "92888"
+    - role: "Assistant Production Manager"
+      name: "Christopher C Smith"
+      person_id: "18031"
     - role: "Marketing"
       name: "The Richards Group"
       person_id: "103895"
@@ -451,6 +453,9 @@ people:
     - role: "Press Associate"
       name: "Rick Miramontez"
       person_id: "93343"
+    - role: "Assistant to Mr. Ronan"
+      name: "Joan Curcio"
+      person_id: "55878"
   orchestra:
     - instrument: "reeds"
       performer: "Christine MacDonnell"
@@ -937,7 +942,6 @@ No guest appearances recorded.
 | Conductor | Kimberly Grigsby |
 | Lyricist | Clark Gesner |
 | Music Arrangements | Andrew Lippa |
-| Music orchestrated by | Michael Gibson |
 | Musical Director | Kimberly Grigsby |
 | Musical Supervisor | Andrew Lippa |
 | Orchestrator | Michael Gibson |
@@ -963,10 +967,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Sound Design | Nathan Powell |
+| Assistant Sound Design by | Nathan Powell |
 | Assistant to the Lighting Designer | Daniel Ordower, Philip Rosenberg |
 | Associate Costume Design | Marion Williams |
+| Associate Costume Design by | Marion Williams |
 | Associate Lighting Design | Alexandra Pontone |
-| Associate Scenic Design | Rob Bissinger, Robert Bissinger |
+| Associate Lighting Design by | Alexandra Pontone |
+| Associate Scenic Design | Robert Bissinger |
+| Associate Scenic Design by | Rob Bissinger |
 | Costume Design | Michael Krass |
 | Costume Designer | Michael Krass |
 | Lighting Design | Kenneth Posner |
@@ -989,7 +997,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Kristin Caskey, Mike Isaacson |
 | Producer | Arthur Whitelaw, Fox Theatricals, Gene Persson, Jerry Frankel, Michael Leavitt |
 | producer | Arthur Whitelaw |
 | producer (in association with) | Larry Payton |
@@ -999,17 +1006,20 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne |
+| Assistant Production Manager | Christopher C Smith |
 | Assistant Stage Manager | Doan MacKenzie |
+| Assistant to Mr. Ronan | Joan Curcio |
 | Casting | Jay Binder |
 | Company Manager | Amy Beth Jacobs, Amy Jacobs |
 | Dance Captain | Mark Price |
-| General Manager | Nina Lannan, Nina Lannan Associates |
+| General Manager | Nina Lannan |
 | General Press Representative | Richard Kornberg &amp; Associates |
 | Marketing | The Nancy Richards Group, The Richards Group |
+| Moving Lights Programmer | Doug Gentile |
 | Music Contractor | Michael Keller |
 | Music Preparation | Emily Grishman |
 | Press Associate | Don Summa, Jim Byk, Rick Miramontez |
-| Press Representative | Don Summa, Jim Byk, Richard Kornberg, Richard Kornberg +Associates, Rick Miramontez |
+| Press Representative | Don Summa, Jim Byk, Richard Kornberg, Rick Miramontez |
 | Production Manager | Arthur P Siccardi, Arthur Siccardi |
 | Production Stage Manager | James Harker |
 | Promotions | The Nancy Richards Group |

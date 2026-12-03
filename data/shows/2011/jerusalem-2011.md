@@ -366,15 +366,15 @@ people:
       name: "Autograph"
       person_id: "pbp-autograph"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Josh Zangen"
       person_id: "60336"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Ryan Trupp"
       person_id: "pbp-ryantrupp"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Katie Irish"
       person_id: "62761"
     - department: "design"
@@ -461,19 +461,19 @@ people:
       name: "Royal Court Theatre Productions"
       person_id: "ibdbp-royalcourttheatreproductions"
     - role: "Producer"
-      name: "Beverly Bartner/Alice Tulchin"
+      name: "Beverly Bartner / Alice Tulchin"
       person_id: "ibdbp-beverlybartneralicetulchin"
     - role: "Producer"
-      name: "Dede Harris/Rupert Gavin"
+      name: "Dede Harris / Rupert Gavin"
       person_id: "ibdbp-dedeharrisrupertgavin"
     - role: "Producer"
-      name: "1001 Nights/Stephanie P. McClelland"
+      name: "1001 Nights / Stephanie P. McClelland"
       person_id: "ibdbp-1001nightsstephaniepmcclelland"
     - role: "Producer"
-      name: "Carole L. Haber/Richard Willis"
+      name: "Carole L. Haber / Richard Willis"
       person_id: "ibdbp-carolelhaberrichardwillis"
     - role: "Producer"
-      name: "Jacki Florin/Adam Blanshay"
+      name: "Jacki Florin / Adam Blanshay"
       person_id: "ibdbp-jackiflorinadamblanshay"
   crew:
     - role: "casting (uk)"
@@ -563,6 +563,9 @@ people:
     - role: "Stage Manager"
       name: "Kenneth McGee"
       person_id: "ibdbp-kennethmcgee"
+    - role: "Dialect Coach"
+      name: "Charmian Hoare"
+      person_id: "17413"
     - role: "Casting"
       name: "Jim Carnahan C.S.A."
       person_id: "55455"
@@ -1000,10 +1003,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Designer | Gordon Olson |
-| Associate Costume Design | Katie Irish |
+| Associate Costume Design by | Katie Irish |
 | Associate Costume Designer | Katie Irish |
 | Associate Lighting Designer | D M Wood |
-| Associate Scenic Design | Josh Zangen, Ryan Trupp |
+| Associate Scenic Design by | Josh Zangen, Ryan Trupp |
 | Associate Scenic Designer | Josh Zangen, Ryan Trupp |
 | Associate Sound Designer | Joanna Lynne Staub |
 | Costume Design | Ultz |
@@ -1031,7 +1034,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Original Producer | The Royal Court Theatre |
-| Producer | 1001 Nights Productions, 1001 Nights/Stephanie P. McClelland, Adam Blanshay, Alice Tulchin, Beverly Bartner/Alice Tulchin, Broadway+Across+America, Carole L. Haber, Carole L. Haber/Richard Willis, Dede Harris, Dede Harris/Rupert Gavin, Incidental Colman Tod, Jacki Barlia Florin, Jacki Florin/Adam Blanshay, Jon B Platt, M. Beverly Bartner, Richard Willis, Roger Berlind, Royal Court Theatre Productions, Rupert Gavin, Scott Rudin, Sonia Friedman Productions, Stephanie P McClelland, Stuart Thompson, The Royal Court Theatre |
+| Producer | 1001 Nights / Stephanie P. McClelland, 1001 Nights Productions, Adam Blanshay, Alice Tulchin, Beverly Bartner / Alice Tulchin, Broadway+Across+America, Carole L. Haber, Carole L. Haber / Richard Willis, Dede Harris, Dede Harris / Rupert Gavin, Incidental Colman Tod, Jacki Barlia Florin, Jacki Florin / Adam Blanshay, Jon B Platt, M. Beverly Bartner, Richard Willis, Roger Berlind, Royal Court Theatre Productions, Rupert Gavin, Scott Rudin, Sonia Friedman Productions, Stephanie P McClelland, Stuart Thompson, The Royal Court Theatre |
 | producer | Stuart Thompson |
 | producer (2009 original presenter) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -1042,6 +1045,7 @@ No guest appearances recorded.
 | Advertising | AKA |
 | Casting | Jim Carnahan, Jim Carnahan C.S.A. |
 | Company Manager | Christopher D'Angelo |
+| Dialect Coach | Charmian Hoare |
 | Digital & Interactive Marketing | AKA |
 | General Manager | David Turner, Stuart Thompson Productions |
 | Marketing | AKA |

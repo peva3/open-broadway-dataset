@@ -243,7 +243,7 @@ people:
       name: "Rocco DiSanti"
       person_id: "95225"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Charles G LaPointe"
       person_id: "16325"
     - department: "design"
@@ -251,23 +251,23 @@ people:
       name: "Barry Berger"
       person_id: "pbp-barryberger"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Kacie Hultgren"
       person_id: "61681"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Chloe Chapin"
       person_id: "17645"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Nick Solyom"
       person_id: "84715"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Alex Neumann"
       person_id: "2527"
     - department: "design"
-      role: "Assistant Projection Design"
+      role: "Assistant Projection Design by"
       name: "Ido Levran"
       person_id: "pbp-idolevran"
   producers:
@@ -353,6 +353,12 @@ people:
     - role: "Production Stage Manager"
       name: "Jane Grey"
       person_id: "52593"
+    - role: "Associate Production Manager"
+      name: "Bethany Weinstein"
+      person_id: "10364"
+    - role: "Assistant Production Manager"
+      name: "Kevin Service"
+      person_id: "ibdbp-kevinservice"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -609,20 +615,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Chloe Chapin |
+| Assistant Costume Design by | Chloe Chapin |
 | Assistant Costume Designer | Chloe Chapin |
-| Assistant Lighting Design | Nick Solyom |
+| Assistant Lighting Design by | Nick Solyom |
 | Assistant Lighting Designer | Nick Solyom |
-| Assistant Projection Design | Ido Levran |
+| Assistant Projection Design by | Ido Levran |
 | Assistant Projection Designer | Ido Levran |
-| Assistant Scenic Design | Kacie Hultgren |
+| Assistant Scenic Design by | Kacie Hultgren |
 | Assistant Set Designer | Kacie Hultgren |
-| Assistant Sound Design | Alex Neumann |
+| Assistant Sound Design by | Alex Neumann |
 | Assistant Sound Designer | Alex Neumann |
 | Costume Design | Jess Goldstein |
 | Costume Designer | Jess Goldstein |
 | Hair and Wig Design | Charles G LaPointe |
-| Hair and Wig Design by | Charles G LaPointe |
+| Hair and Wig Designer | Charles G LaPointe |
 | Lighting Design | Kenneth Posner |
 | Lighting Designer | Kenneth Posner |
 | Make-Up Design | Barry Berger |
@@ -649,6 +655,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
+| Assistant Production Manager | Kevin Service |
+| Associate Production Manager | Bethany Weinstein |
 | Casting | David Caparelliotis, Melcap Casting |
 | Company Manager | Erin Moeller |
 | Dialect Coach | Charlotte Fleck |

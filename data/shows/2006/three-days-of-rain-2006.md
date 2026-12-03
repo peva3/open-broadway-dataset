@@ -219,23 +219,23 @@ people:
       name: "Lyndell Quiyou"
       person_id: "70385"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Jenny B Sawyers"
       person_id: "54639"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Wilson Chin"
       person_id: "111878"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Matthew Pachtman"
       person_id: "76749"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Paul Miller"
       person_id: "87847"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Jill Bc Du Boff"
       person_id: "55367"
   producers:
@@ -565,15 +565,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Matthew Pachtman |
+| Assistant Costume Design by | Matthew Pachtman |
 | Assistant Costume Designer | Matthew Pachtman |
-| Assistant Scenic Design | Wilson Chin |
+| Assistant Scenic Design by | Wilson Chin |
 | Assistant Set Designer | Wilson Chin |
-| Associate Lighting Design | Paul Miller |
+| Associate Lighting Design by | Paul Miller |
 | Associate Lighting Designer | Paul Miller |
-| Associate Scenic Design | Jenny B Sawyers |
+| Associate Scenic Design by | Jenny B Sawyers |
 | Associate Set Designer | Jenny Sawyers |
-| Associate Sound Design | Jill Bc Du Boff |
+| Associate Sound Design by | Jill Bc Du Boff |
 | Associate Sound Designer | Jill Bc Du Boff |
 | Costume Design | Santo Loquasto |
 | Costume Designer | Santo Loquasto |

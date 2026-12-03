@@ -265,23 +265,23 @@ people:
       name: "John Gromada"
       person_id: "57599"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Eric Renschler"
       person_id: "31232"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Yoshi Tanokura"
       person_id: "ibdbp-yoshitanokura"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Suzanne Chesney"
       person_id: "102317"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Michael J Spadaro"
       person_id: "78801"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Ryan Rumery"
       person_id: "97556"
   producers:
@@ -732,15 +732,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Suzanne Chesney |
+| Assistant Costume Design by | Suzanne Chesney |
 | Assistant Costume Designer | Suzanne Chesney |
-| Assistant Lighting Design | Michael J Spadaro |
+| Assistant Lighting Design by | Michael J Spadaro |
 | Assistant Lighting Designer | Michael Spadaro |
-| Assistant Scenic Design | Yoshi Tanokura |
+| Assistant Scenic Design by | Yoshi Tanokura |
 | Assistant Scenic Designer | Yoshinori Tanokura |
-| Assistant Sound Design | Ryan Rumery |
+| Assistant Sound Design by | Ryan Rumery |
 | Assistant Sound Designer | Ryan Rumery |
-| Associate Scenic Design | Eric Renschler |
+| Associate Scenic Design by | Eric Renschler |
 | Associate Scenic Designer | Eric Renschler |
 | Costume Design | Jennifer Von+Mayrhauser |
 | Costume Designer | Jennifer Von+Mayrhauser |

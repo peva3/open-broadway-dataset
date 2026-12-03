@@ -848,6 +848,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Marguerite St. Just, Marie"
+      performer: "Debra Wiseman"
+      person_id: "22751"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -912,13 +918,13 @@ people:
       name: "Nan Knighton"
       person_id: "83363"
     - department: "music"
-      role: "Music orchestrated by"
-      name: "Kim Scharnberg"
-      person_id: "63818"
-    - department: "music"
       role: "Vocal arrangements by"
       name: "Ron Melrose"
       person_id: "95652"
+    - department: "music"
+      role: "Associate Musical Director"
+      name: "Wendy Bobbitt Cavett"
+      person_id: "109685"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Baroness Orczy"
@@ -1060,13 +1066,41 @@ people:
       name: "Paul Huntley"
       person_id: "87708"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
+      name: "Anna Louizos"
+      person_id: "5609"
+    - department: "design"
+      role: "Associate Scenic Design by"
       name: "Nancy Thun"
       person_id: "83600"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Scenic Design by"
+      name: "Michael Simms"
+      person_id: "79181"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "MaryAnn D Smith"
+      person_id: "76366"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Ted Mather"
+      person_id: "103246"
+    - department: "design"
+      role: "Assistant Lighting Design by"
       name: "Traci Klainer McDonnell"
       person_id: "106053"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Cynthia J Hawkins"
+      person_id: "20209"
   producers:
     - role: "producer"
       name: "Kathleen Raitt"
@@ -1192,6 +1226,12 @@ people:
     - role: "Stage Manager"
       name: "Bonnie L Becker"
       person_id: "12426"
+    - role: "Technical Supervisor"
+      name: "Elliot Bertoni"
+      person_id: "ibdbp-elliotbertoni"
+    - role: "Technical Supervisor"
+      name: "Robert Shuck"
+      person_id: "ibdbp-robertshuck"
     - role: "Casting"
       name: "Hughes / Moss Casting"
       person_id: "pbp-hughesmosscasting"
@@ -1275,7 +1315,7 @@ people:
       chair: null
     - instrument: "Violins"
       performer: "Ashley Horne"
-      person_id: "pbp-ashleyhorne"
+      person_id: "ibdbp-ashleyhorne"
       chair: null
     - instrument: "Violins"
       performer: "Joan Kwuon"
@@ -2049,6 +2089,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Marguerite St. Just | Elizabeth Ward Land | Understudy/Swing |
 | Marguerite St. Just | Lauri Landry | Understudy/Swing |
 | Marguerite St. Just | Elizabeth Ward | Understudy/Swing |
+| Marguerite St. Just, Marie | Debra Wiseman | Understudy/Swing |
 | Marguerite St. Just, Marie | Jessica Phillips | Understudy/Swing |
 | Marguerite St. Just, Marie | Mary Illes | Understudy/Swing |
 | Marie | Terry Richmond | Understudy/Swing |
@@ -2123,10 +2164,10 @@ No guest appearances recorded.
 | Assistant Conductor | Andrew Wilder |
 | Assistant Musical Director | Wendy Bobbitt Cavett |
 | Associate Conductor | Wendy Bobbitt Cavett |
+| Associate Musical Director | Wendy Bobbitt Cavett |
 | Composer | Frank Wildhorn |
 | Conductor | Ron Melrose |
 | Lyricist | Nan Knighton |
-| Music orchestrated by | Kim Scharnberg |
 | Musical Director | Ron Melrose |
 | Musical Supervisor | Jason Howland |
 | Orchestrator | Kim Scharnberg |
@@ -2155,12 +2196,19 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | MaryAnn D Smith |
-| Assistant Lighting Design | Traci Klainer, Traci Klainer McDonnell |
+| Assistant Costume Design by | MaryAnn D Smith |
+| Assistant Lighting Design | Traci Klainer |
+| Assistant Lighting Design by | Traci Klainer McDonnell |
 | Assistant Scenic Design | Michael Simms |
+| Assistant Scenic Design by | Michael Simms |
 | Associate Costume Design | Angelina Avallone |
+| Associate Costume Design by | Angelina Avallone |
 | Associate Lighting Design | Ted Mather |
-| Associate Scenic Design | Anna Louizos, Nancy Thun |
+| Associate Lighting Design by | Ted Mather |
+| Associate Scenic Design | Anna Louizos |
+| Associate Scenic Design by | Anna Louizos, Nancy Thun |
 | Associate Sound Design | Cynthia J Hawkins, Peter Hylenski |
+| Associate Sound Design by | Cynthia J Hawkins, Peter Hylenski |
 | Costume Design | Jane Greenwood |
 | Costume Designer | Jane Greenwood |
 | Hair Designer | Paul Huntley |
@@ -2208,7 +2256,7 @@ No guest appearances recorded.
 | Production Stage Manager | Bonnie L Becker, Steven Beckler |
 | Production Supervisor | Steven Beckler |
 | Stage Manager | Bonnie L Becker, Jack Gianino, Kenneth J Davis |
-| Technical Supervisor | Tech Production Services, Inc. |
+| Technical Supervisor | Elliot Bertoni, Robert Shuck, Tech Production Services, Inc. |
 
 ## Orchestra
 

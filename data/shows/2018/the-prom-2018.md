@@ -459,7 +459,7 @@ people:
       name: "Chad Beguelin"
       person_id: "15762"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Larry Hochman"
       person_id: "64720"
     - department: "music"
@@ -504,6 +504,10 @@ people:
       person_id: "15237"
     - department: "direction"
       role: "Associate Choreographer"
+      name: "John MacInnis"
+      person_id: "58035"
+    - department: "direction"
+      role: "Associate Choreographed by"
       name: "John MacInnis"
       person_id: "58035"
     - department: "design"
@@ -623,39 +627,39 @@ people:
       name: "Milagros Medina Cerdeira"
       person_id: "79680"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Orit Jacoby Carroll"
       person_id: "86143"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Jon Goldman"
       person_id: "59031"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Harry Platt"
       person_id: "pbp-harryplatt"
     - department: "design"
-      role: "Associate Hair Design"
+      role: "Associate Hair Design by"
       name: "Sarah Levine"
       person_id: "pbp-sarahlevine"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Gabriel Firestone"
       person_id: "pbp-gabrielfirestone"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Jerome Martin"
       person_id: "54823"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Brooke Henderson"
       person_id: "pbp-brookehenderson"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Caroline Spitzer"
       person_id: "pbp-carolinespitzer"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Kristina Kloss"
       person_id: "64173"
   producers:
@@ -767,36 +771,6 @@ people:
     - role: "Producer"
       name: "Elizabeth Armstrong"
       person_id: "pbp-elizabetharmstrong"
-    - role: "Producer"
-      name: "James & Catherine Berges"
-      person_id: "ibdbp-jamescatherineberges"
-    - role: "Producer"
-      name: "Nelda Sue Yaw"
-      person_id: "84191"
-    - role: "Producer"
-      name: "Don & Nancy Ross"
-      person_id: "ibdbp-donnancyross"
-    - role: "Producer"
-      name: "Pamela Hurst-Della Pietra & Stephen Della Pietra"
-      person_id: "ibdbp-pamelahurstdellapietrastephendellapietra"
-    - role: "Producer"
-      name: "Three Belles & A Bob"
-      person_id: "ibdbp-threebellesabob"
-    - role: "Producer"
-      name: "Arment-Tackel"
-      person_id: "ibdbp-armenttackel"
-    - role: "Producer"
-      name: "Nancy & Ken Kranzberg/David Lyons"
-      person_id: "ibdbp-nancykenkranzbergdavidlyons"
-    - role: "Producer"
-      name: "Larry & Elizabeth Lenke/Elizabeth L. Green"
-      person_id: "ibdbp-larryelizabethlenkeelizabethlgreen"
-    - role: "Producer"
-      name: "Iris Smith/InStone Productions"
-      person_id: "ibdbp-irissmithinstoneproductions"
-    - role: "Producer"
-      name: "The John Gore Organization"
-      person_id: "ibdbp-thejohngoreorganization"
   crew:
     - role: "casting"
       name: "Bethany Knox"
@@ -885,15 +859,18 @@ people:
     - role: "Press Representative"
       name: "Lauren Duffy"
       person_id: "pbp-laurenduffy"
+    - role: "Moving Light Programmer"
+      name: "Sean Beach"
+      person_id: "99115"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
+    - role: "Musical Coordinator"
+      name: "Howard Joines"
+      person_id: "47447"
     - role: "Casting"
       name: "Bethany Knox C.S.A."
       person_id: "10360"
-    - role: "Press Representative"
-      name: "Polk  Co"
-      person_id: "90270"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -935,9 +912,13 @@ people:
       performer: "Mason Ingram"
       person_id: "pbp-masoningram"
       chair: null
-    - instrument: "Guitars & Banjo"
+    - instrument: "Banjo"
       performer: "Eric Davis"
       person_id: "31139"
+      chair: null
+    - instrument: "Electric Basses"
+      performer: "Brian Hamm"
+      person_id: "12865"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1699,10 +1680,10 @@ No guest appearances recorded.
 | Music Arrangements | Glen Kelly |
 | Music Director | Meg Zervoulis |
 | Music Supervisor | Mary Mitchell Campbell |
-| Music orchestrated by | Larry Hochman |
 | Musical Director | Meg Zervoulis |
 | Musical Supervisor | Mary Mitchell Campbell |
 | Orchestrations | Larry Hochman |
+| Orchestrator | Larry Hochman |
 | Vocal Arrangements | Mary Mitchell Campbell, Matthew Sklar |
 | Vocal arrangements by | Mary Mitchell Campbell, Matthew Sklar |
 | orchestrations | Larry Hochman |
@@ -1711,6 +1692,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | John MacInnis |
 | Associate Choreographer | John MacInnis |
 | Associate Director | Casey Hushion |
 | Choreographer | Casey Nicholaw |
@@ -1721,19 +1703,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Brooke Henderson, Caroline Spitzer |
+| Assistant Costume Design by | Brooke Henderson, Caroline Spitzer |
 | Assistant Costume Designer | Brooke Henderson, Caroline Spitzer |
-| Assistant Lighting Design | Kristina Kloss |
+| Assistant Lighting Design by | Kristina Kloss |
 | Assistant Lighting Designer | Kristina Kloss |
-| Assistant Scenic Design | Gabriel Firestone, Jerome Martin |
+| Assistant Scenic Design by | Gabriel Firestone, Jerome Martin |
 | Assistant Scenic Designer | Gabriel Firestone, Jerome Martin |
-| Associate Hair Design | Sarah Levine |
+| Associate Hair Design by | Sarah Levine |
 | Associate Hair Designer | Sarah Levine |
-| Associate Lighting Design | Jon Goldman |
+| Associate Lighting Design by | Jon Goldman |
 | Associate Lighting Designer | Jon Goldman |
-| Associate Scenic Design | Orit Jacoby Carroll |
+| Associate Scenic Design by | Orit Jacoby Carroll |
 | Associate Scenic Designer | Orit Jacoby Carroll |
-| Associate Sound Design | Harry Platt |
+| Associate Sound Design by | Harry Platt |
 | Associate Sound Designer | Harry Platt |
 | Costume Design | Ann Roth, Matthew Pachtman |
 | Costume Designer | Ann Roth, Matthew Pachtman |
@@ -1759,7 +1741,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Originating Producer | Alliance Theatre |
-| Producer | Arment-Tackel, Armstrong-Manocherian, Bill Damaschke, Cliff Hopkins, Don & Nancy Ross, Don &amp; Nancy Ross, Dori Berinstein, Elizabeth Armstrong, Fahs Productions, Fakler-Silver, Fox Theatricals-Mosbacher-Lonow, InStone Productions/Arment-Tackel, Iris Smith/InStone Productions, Jack Lane, James & Catherine Berges, James &amp; Catherine Berges, Jane Dubin, Joe Grandy, John Gore Organization, Kimberlee Garris, Kuhlman-Ketner/Wallace-ATxRandomProductions, Larry & Elizabeth Lenke/Elizabeth L. Green, Larry &amp; Elizabeth Lenke/Elizabeth L. Green, Lisa Morris, Masie Productions, Mike Kriak, Nancy & Ken Kranzberg/David Lyons, Nancy &amp; Ken Kranzberg/David Lyons, Natasha Davison, Nelda Sue Yaw, Nelda Yaw Buckman, Palitz-Stern-Smedes, Pamela Hurst-Della Pietra & Stephen Della Pietra, Pamela Hurst-Della Pietra &amp; Stephen Della Pietra, Rosalind Productions, Inc., Seth A. Goldstein, Stephen &amp; Heidi Disante, Terry Schnuck, The John Gore Organization, The Shubert Organization, Three Belles & A Bob, Three Belles &amp; a Bob, Vivek Shah |
+| Producer | Armstrong-Manocherian, Bill Damaschke, Cliff Hopkins, Don &amp; Nancy Ross, Dori Berinstein, Elizabeth Armstrong, Fahs Productions, Fakler-Silver, Fox Theatricals-Mosbacher-Lonow, InStone Productions/Arment-Tackel, Jack Lane, James &amp; Catherine Berges, Jane Dubin, Joe Grandy, John Gore Organization, Kimberlee Garris, Kuhlman-Ketner/Wallace-ATxRandomProductions, Larry &amp; Elizabeth Lenke/Elizabeth L. Green, Lisa Morris, Masie Productions, Mike Kriak, Nancy &amp; Ken Kranzberg/David Lyons, Natasha Davison, Nelda Yaw Buckman, Palitz-Stern-Smedes, Pamela Hurst-Della Pietra &amp; Stephen Della Pietra, Rosalind Productions, Inc., Seth A. Goldstein, Stephen &amp; Heidi Disante, Terry Schnuck, The Shubert Organization, Three Belles &amp; a Bob, Vivek Shah |
 | producer | Nelda Sue Yaw |
 | producer (in association with) | Reagan Silber |
 
@@ -1781,7 +1763,9 @@ No guest appearances recorded.
 | General Press Representative | Polk &amp; Co. |
 | Marketing Direction | On the Rialto |
 | Marketing Partnerships | Rose Polidoro |
-| Press Representative | Colgan McNeil, Kelly Stotmeister, Lauren Duffy, Levi Jacobson, Matt Polk, Polk  Co |
+| Moving Light Programmer | Sean Beach |
+| Musical Coordinator | Howard Joines |
+| Press Representative | Colgan McNeil, Kelly Stotmeister, Lauren Duffy, Levi Jacobson, Matt Polk |
 | Production Manager | Juniper Street Productions |
 | Production Photographer | Deen Van+Meer |
 | Production Stage Manager | Glynn David Turner |
@@ -1795,8 +1779,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Acoustic & Electric Basses | Brian Hamm |
+| Banjo | Eric Davis |
 | Drums | Jared Schonig, Mason Ingram |
-| Guitars & Banjo | Eric B Davis, Eric Davis |
+| Electric Basses | Brian Hamm |
+| Guitars & Banjo | Eric B Davis |
 | Keyboard 1 | Meg Zervoulis |
 | Keyboard 2 | Ted Arthur |
 | Lead Trumpet | Brian Pareschi |

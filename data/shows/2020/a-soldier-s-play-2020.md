@@ -216,6 +216,10 @@ people:
       role: "Writer"
       name: "Charles Fuller"
       person_id: "pbp-charlesfuller"
+    - department: "writing"
+      role: "Historian and Cultural Dramaturg"
+      name: "Dr. Indira Etwaroo"
+      person_id: "ibdbp-drindiraetwaroo"
     - department: "direction"
       role: "director"
       name: "Kenny Leon"
@@ -349,27 +353,27 @@ people:
       name: "Dan Moses Schreier"
       person_id: "20711"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Erica Hemminger"
       person_id: "31299"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Joshua Benghiat"
       person_id: "pbp-joshuabenghiat"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Tye Fitzgerald"
       person_id: "ibdbp-tyefitzgerald"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Jeremy Smith"
       person_id: "pbp-jeremysmith"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Liam Mitchell"
       person_id: "pbp-liammitchell"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Heather Stanley"
       person_id: "pbp-heatherstanley"
   producers:
@@ -428,24 +432,24 @@ people:
     - role: "General Manager, Roundabout Theatre Company"
       name: "Sydney Beers"
       person_id: "102516"
-    - role: "'A Soldier's Play' General Manager"
-      name: "Denise Cooper"
-      person_id: "22954"
     - role: "House Manager"
       name: "Bobby Wolf"
       person_id: "ibdbp-bobbywolf"
     - role: "Associate House Manager"
       name: "Zipporah Aguasvivas"
       person_id: "ibdbp-zipporahaguasvivas"
+    - role: "'A Soldier's Play' General Manager"
+      name: "Denise Cooper"
+      person_id: "22954"
     - role: "Casting"
       name: "Jim Carnahan C.S.A."
       person_id: "55455"
-    - role: "Press Representative"
-      name: "Polk  Co"
-      person_id: "90270"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
+    - role: "Interactive Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -862,15 +866,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Heather Stanley |
+| Assistant Costume Design by | Heather Stanley |
 | Assistant Costume Designer | Heather Stanley |
-| Assistant Scenic Design | Jeremy Smith, Liam Mitchell |
+| Assistant Scenic Design by | Jeremy Smith, Liam Mitchell |
 | Assistant Set Designer | Jeremy Smith, Liam Mitchell |
-| Associate Lighting Design | Joshua Benghiat |
+| Associate Lighting Design by | Joshua Benghiat |
 | Associate Lighting Designer | Joshua Benghiat |
-| Associate Scenic Design | Erica Hemminger |
+| Associate Scenic Design by | Erica Hemminger |
 | Associate Scenic Designer | Erica Hemminger |
-| Associate Sound Design | Tye Fitzgerald |
+| Associate Sound Design by | Tye Fitzgerald |
 | Associate Sound Designer | Tye Hunt Fitzgerald |
 | Costume Design | Dede Ayite |
 | Costume Designer | Dede Ayite |
@@ -907,7 +911,8 @@ No music credits recorded.
 | General Manager, Roundabout Theatre Company | Sydney Beers |
 | General Press Representative | Polk &amp; Co. |
 | House Manager | Bobby Wolf |
-| Press Representative | Jeffrey Fauver, Jessica Johnson, Maral Chouljian, Matt Polk, Polk  Co |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Jeffrey Fauver, Jessica Johnson, Maral Chouljian, Matt Polk |
 | Production Photographer | Joan Marcus |
 | Production Properties Supervisor | Matthew Frew |
 | Production Stage Manager | lark hackshaw |

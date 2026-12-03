@@ -211,6 +211,10 @@ people:
       role: "Assistant Choreographer"
       name: "Emily Morgan"
       person_id: "pbp-emilymorgan"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Emily Morgan"
+      person_id: "pbp-emilymorgan"
     - department: "design"
       role: "scenic design"
       name: "Anna Louizos"
@@ -304,35 +308,39 @@ people:
       name: "Scott Lehrer"
       person_id: "99012"
     - department: "design"
-      role: "Hair & Wig Design by"
+      role: "Wig Designer"
       name: "Tom Watson"
       person_id: "105667"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Adam Karavatakis"
       person_id: "pbp-adamkaravatakis"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Claire Aquila"
       person_id: "pbp-claireaquila"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Michael P Jones"
       person_id: "79038"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Will Pickens"
       person_id: "110030"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Associate Sound Design by"
+      name: "Walter Trarbach"
+      person_id: "109339"
+    - department: "design"
+      role: "Assistant Scenic Design by"
       name: "Todd Potter"
       person_id: "105247"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Joseph S. Blaha"
       person_id: "pbp-josephsblaha"
     - department: "design"
-      role: "Assistant Hair Design"
+      role: "Assistant Hair Design by"
       name: "Tommy Kurzman"
       person_id: "105742"
     - department: "design"
@@ -364,21 +372,6 @@ people:
     - role: "Producer"
       name: "Douglas &amp; Steven Maine/Chris &amp; Dawn Ellis"
       person_id: "pbp-douglasampstevenmainechrisampdawnellis"
-    - role: "Producer"
-      name: "Infinity Theatre Company-Anna Roberts Ostroff & Alan Ostroff"
-      person_id: "ibdbp-infinitytheatrecompanyannarobertsostroffalanostroff"
-    - role: "Producer"
-      name: "Martin Platt & David Elliott"
-      person_id: "ibdbp-martinplattdavidelliott"
-    - role: "Producer"
-      name: "Patricia M. Roberts & Bert C. Roberts"
-      person_id: "ibdbp-patriciamrobertsbertcroberts"
-    - role: "Producer"
-      name: "Julie Boardman/Sarahbeth Grossman"
-      person_id: "ibdbp-julieboardmansarahbethgrossman"
-    - role: "Producer"
-      name: "Douglas & Steven Maine/Chris & Dawn Ellis"
-      person_id: "ibdbp-douglasstevenmainechrisdawnellis"
   crew:
     - role: "general manager"
       name: "RichardsCliman Inc"
@@ -434,6 +427,9 @@ people:
     - role: "Production Photographer"
       name: "Jeremy Daniel"
       person_id: "pbp-jeremydaniel"
+    - role: "Lighting Programmer"
+      name: "Timothy F Rogers"
+      person_id: "105052"
     - role: "Stage Manager"
       name: "Jennifer Rogers"
       person_id: "ibdbp-jenniferrogers"
@@ -443,9 +439,6 @@ people:
     - role: "Casting"
       name: "Jason Styres, CSA"
       person_id: "ibdbp-jasonstyrescsa"
-    - role: "Press Representative"
-      name: "Polk  Co"
-      person_id: "90270"
     - role: "Marketing"
       name: "AKA"
       person_id: "pbp-aka"
@@ -929,6 +922,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Emily Morgan |
 | Assistant Choreographer | Emily Morgan |
 | Assistant Director | Emily Morgan |
 | Choreographer | Randy Skinner |
@@ -939,24 +933,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Joseph S. Blaha |
+| Assistant Costume Design by | Joseph S. Blaha |
 | Assistant Costume Designer | Joseph S. Blaha |
-| Assistant Hair Design | Tommy Kurzman |
+| Assistant Hair Design by | Tommy Kurzman |
 | Assistant Hair Designer | Tommy Kurzman |
-| Assistant Scenic Design | Todd Potter |
+| Assistant Scenic Design by | Todd Potter |
 | Assistant Scenic Designer | Todd Potter |
-| Associate Costume Design | Claire Aquila |
+| Associate Costume Design by | Claire Aquila |
 | Associate Costume Designer | Claire Aquila |
-| Associate Lighting Design | Michael P Jones |
+| Associate Lighting Design by | Michael P Jones |
 | Associate Lighting Designer | Michael Jones |
-| Associate Scenic Design | Adam Karavatakis |
+| Associate Scenic Design by | Adam Karavatakis |
 | Associate Scenic Designer | Adam Karavatakis |
-| Associate Sound Design | Walter Trarbach, Will Pickens |
+| Associate Sound Design | Walter Trarbach |
+| Associate Sound Design by | Walter Trarbach, Will Pickens |
 | Associate Sound Designer | Will Pickens |
 | Costume Design | David C Woolard |
 | Costume Designer | David C Woolard |
 | Hair & Wig Design | Tom Watson |
-| Hair & Wig Design by | Tom Watson |
 | Lighting Design | Jason Kantrowitz, Ken Billington |
 | Lighting Designer | Jason Kantrowitz, Ken Billington |
 | Projections Programmer | Andy Lang |
@@ -964,6 +958,7 @@ No guest appearances recorded.
 | Scenic Designer | Anna Louizos |
 | Sound Design | Scott Lehrer |
 | Sound Designer | Scott Lehrer |
+| Wig Designer | Tom Watson |
 | costume design | David C Wollard |
 | lighting design | Ken Billington |
 | scenic design | Anna Louizos |
@@ -973,7 +968,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Carl Berg, Douglas & Steven Maine/Chris & Dawn Ellis, Douglas &amp; Steven Maine/Chris &amp; Dawn Ellis, Infinity Theatre Company, Infinity Theatre Company-Anna Roberts Ostroff & Alan Ostroff, Julie Boardman/Sarabeth Grossman/Minerva Productions LLC, Julie Boardman/Sarahbeth Grossman, Louise H. Beard, Martin Platt & David Elliott, Martin Platt &amp; David Elliott, Patricia M. Roberts & Bert C. Roberts, Patricia M. Roberts &amp; Bert C. Roberts |
+| Producer | Carl Berg, Douglas &amp; Steven Maine/Chris &amp; Dawn Ellis, Infinity Theatre Company, Julie Boardman/Sarabeth Grossman/Minerva Productions LLC, Louise H. Beard, Martin Platt &amp; David Elliott, Patricia M. Roberts &amp; Bert C. Roberts |
 | producer | Bert Roberts |
 
 ## Stage Crew
@@ -988,8 +983,9 @@ No guest appearances recorded.
 | Dance Captain | Kevin Worley |
 | General Manager | RichardsCliman Inc |
 | General Press Representative | Polk &amp; Co. |
+| Lighting Programmer | Timothy F Rogers |
 | Marketing | AKA |
-| Press Representative | Kelly Stotmeister, Matt Polk, Polk  Co, Wayne Wolfe |
+| Press Representative | Kelly Stotmeister, Matt Polk, Wayne Wolfe |
 | Production Manager | Jeff Wild |
 | Production Photographer | Jeremy Daniel |
 | Production Stage Manager | Ira Mont |

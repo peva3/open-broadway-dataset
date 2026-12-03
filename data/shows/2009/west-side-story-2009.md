@@ -652,6 +652,204 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Anita, Consuela, Fernanda"
+      performer: "Yanira Marin"
+      person_id: "112226"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Deanna Aguinaga"
+      person_id: "pbp-deannaaguinaga"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Karolina Blonski"
+      person_id: "pbp-karolinablonski"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "JR Bruno"
+      person_id: "ibdbp-jrbruno"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Shawn Burgess"
+      person_id: "pbp-shawnburgess"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Natalie Cortez"
+      person_id: "83797"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Desireé Davar"
+      person_id: "pbp-desireedavar"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Karla Puno Garcia"
+      person_id: "61943"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Tim Hausmann"
+      person_id: "pbp-timhausmann"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Michael D Jablonski"
+      person_id: "78575"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Renee Marino"
+      person_id: "92210"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Matthew Marks"
+      person_id: "pbp-matthewmarks"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Lauralyn Mcclelland"
+      person_id: "65044"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Joseph Medeiros"
+      person_id: "59844"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Mark Myars"
+      person_id: "74743"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Janice Niggeling"
+      person_id: "ibdbp-janiceniggeling"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Colt Prattes"
+      person_id: "19388"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Alex Ringler"
+      person_id: "pbp-alexringler"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Samantha Shafer"
+      person_id: "98255"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Brendon Stimson"
+      person_id: "12746"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Alex Michael Stoll"
+      person_id: "2522"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "CJ Tyson"
+      person_id: "13952"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Michael Williams"
+      person_id: "79294"
+      covers: null
+      start: null
+      end: null
+    - character: "Anita"
+      performer: "Alena Watters"
+      person_id: "2434"
+      covers: null
+      start: null
+      end: null
+    - character: "Bernardo"
+      performer: "Gabriel Canett"
+      person_id: "pbp-gabrielcanett"
+      covers: null
+      start: null
+      end: null
+    - character: "Riff"
+      performer: "Wes Hart"
+      person_id: "109734"
+      covers: null
+      start: null
+      end: null
+    - character: "Graziella"
+      performer: "Skye Mattox"
+      person_id: "100401"
+      covers: null
+      start: null
+      end: null
+    - character: "Chino"
+      performer: "Patrick Ortiz"
+      person_id: "pbp-patrickortiz"
+      covers: null
+      start: null
+      end: null
+    - character: "Gladhand"
+      performer: "Ron Piretti"
+      person_id: "95673"
+      covers: null
+      start: null
+      end: null
+    - character: "Bernardo"
+      performer: "Waldemar Quinones-Villanueva"
+      person_id: "pbp-waldemarquinonesvillanueva"
+      covers: null
+      start: null
+      end: null
+    - character: "Anita"
+      performer: "Jennifer Sanchez"
+      person_id: "54600"
+      covers: null
+      start: null
+      end: null
+    - character: "Gladhand, Doc, Krupke, Lt. Schrank"
+      performer: "Lee Sellars"
+      person_id: "65727"
+      covers: null
+      start: null
+      end: null
+    - character: "Chino, Bernardo"
+      performer: "Phillip Spaeth"
+      person_id: "89935"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -703,6 +901,26 @@ people:
       role: "Musical Supervisor"
       name: "Patrick Vaccariello"
       person_id: "87266"
+    - department: "music"
+      role: "Composer"
+      name: "Leonard Bernstein"
+      person_id: "66345"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Leonard Bernstein"
+      person_id: "66345"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Sid Ramin"
+      person_id: "100038"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Irwin Kostal"
+      person_id: "48834"
     - department: "writing"
       role: "bookwriter"
       name: "Arthur Laurents"
@@ -719,6 +937,10 @@ people:
       role: "Original Conceiver"
       name: "Jerome Robbins"
       person_id: "54836"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Arthur Laurents"
+      person_id: "7134"
     - department: "direction"
       role: "director"
       name: "Arthur Laurents"
@@ -783,6 +1005,22 @@ people:
       role: "Fight Director"
       name: "Ron Piretti"
       person_id: "95673"
+    - department: "direction"
+      role: "Choreography Reproduced by"
+      name: "Joey McKneely"
+      person_id: "56662"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Lori Werner"
+      person_id: "68658"
+    - department: "direction"
+      role: "Entire Original Production Directed and Choreographed by"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "direction"
+      role: "Original Broadway Production Co-Choreographed by"
+      name: "Peter Gennaro"
+      person_id: "89167"
     - department: "design"
       role: "make-up designer"
       name: "Angelina Avallone"
@@ -887,6 +1125,58 @@ people:
       role: "Assistant to Makeup Designer"
       name: "Lazaro Arencibia"
       person_id: "65430"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Youmans"
+      person_id: "52319"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David C Woolard"
+      person_id: "21586"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Mark Adam Rampmeyer"
+      person_id: "74553"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Jerome Martin"
+      person_id: "54823"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Ryan O'Gara"
+      person_id: "97551"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "David Bullard"
+      person_id: "21571"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Robert J Martin"
+      person_id: "94291"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Daryl A Stone"
+      person_id: "21358"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Maria Zamansky"
+      person_id: "73169"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Carrie J Wood"
+      person_id: "15117"
   producers:
     - role: "producer"
       name: "Jeffrey Seller"
@@ -939,6 +1229,15 @@ people:
     - role: "Associate Producer"
       name: "LAMS Productions, Inc."
       person_id: "pbp-lamsproductionsinc"
+    - role: "Producer"
+      name: "Roy Furman / Jill Furman Willis"
+      person_id: "ibdbp-royfurmanjillfurmanwillis"
+    - role: "Producer"
+      name: "Robyn Goodman / Walt Grossman"
+      person_id: "ibdbp-robyngoodmanwaltgrossman"
+    - role: "Producer"
+      name: "The Weinstein Company"
+      person_id: "103957"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -1063,6 +1362,21 @@ people:
     - role: "Press Representative"
       name: "Alyssa Hart"
       person_id: "pbp-alyssahart"
+    - role: "Moving Light Programmer"
+      name: "David Arch"
+      person_id: "21499"
+    - role: "Musical Coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
+    - role: "Casting"
+      name: "Howard/Schecter/Hardt"
+      person_id: "ibdbp-howardschecterhardt"
+    - role: "Press Representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "bass"
       performer: "Bill Sloat"
@@ -1223,6 +1537,14 @@ people:
     - instrument: "Assistant Keyboard Programmer"
       performer: "Jim Mironchik"
       person_id: "pbp-jimmironchik"
+      chair: null
+    - instrument: "Bass"
+      performer: "Bill Sloat"
+      person_id: "11278"
+      chair: null
+    - instrument: "Bass Trombone"
+      performer: "Jeff Nelson"
+      person_id: "54210"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -2251,18 +2573,29 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | A-Rab; Baby John; Big Deal | Sam Rogers | Understudy/Swing |
 | Action | Eric Hatch | Understudy/Swing |
+| Anita | Alena Watters | Understudy/Swing |
+| Anita | Jennifer Sanchez | Understudy/Swing |
+| Anita, Consuela, Fernanda | Yanira Marin | Understudy/Swing |
 | Anita; Consuela; Fernanda | Yani Marin | Understudy/Swing |
 | Anita; Maria; Rosalia | Kat Nejat | Understudy/Swing |
 | Anybodys | Kaitlin Mesh | Understudy/Swing |
 | Anybodys | Pamela Otterson | Understudy/Swing |
 | Bernardo | Manuel Herrera | Understudy/Swing |
+| Bernardo | Gabriel Canett | Understudy/Swing |
+| Bernardo | Waldemar Quinones-Villanueva | Understudy/Swing |
 | Bernardo; Chino | Manuel Santos | Understudy/Swing |
 | Big Deal | Joshua Buscher | Understudy/Swing |
 | Chino | Michael Rosen | Understudy/Swing |
+| Chino | Patrick Ortiz | Understudy/Swing |
+| Chino, Bernardo | Phillip Spaeth | Understudy/Swing |
 | Consuela | Tanairi Sade Vazquez | Understudy/Swing |
 | Doc; Glad Hand; Krupke; Lt. Schrank | Mark Zimmerman | Understudy/Swing |
+| Gladhand | Ron Piretti | Understudy/Swing |
+| Gladhand, Doc, Krupke, Lt. Schrank | Lee Sellars | Understudy/Swing |
+| Graziella | Skye Mattox | Understudy/Swing |
 | Graziella | Amy Ryerson | Understudy/Swing |
 | Graziella | Lindsay Dunn | Understudy/Swing |
+| Riff | Wes Hart | Understudy/Swing |
 | Riff; Tony | Mike Cannon | Understudy/Swing |
 | Swing | Christian Elán Ortiz | Understudy/Swing |
 | Swing | Angelina Mullins | Understudy/Swing |
@@ -2273,6 +2606,28 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Diesel; Glad Hand; Snowboy | Michaeljon Slinger | Understudy/Swing |
 | Swing; Fernanda; Maria; Rosalia | Haley Carlucci | Understudy/Swing |
 | Tony | Matthew Hydzik | Understudy/Swing |
+| Understudy/Swing | Brendon Stimson | Understudy/Swing |
+| Understudy/Swing | CJ Tyson | Understudy/Swing |
+| Understudy/Swing | Colt Prattes | Understudy/Swing |
+| Understudy/Swing | Alex Michael Stoll | Understudy/Swing |
+| Understudy/Swing | Joseph Medeiros | Understudy/Swing |
+| Understudy/Swing | Karla Puno Garcia | Understudy/Swing |
+| Understudy/Swing | Lauralyn Mcclelland | Understudy/Swing |
+| Understudy/Swing | Mark Myars | Understudy/Swing |
+| Understudy/Swing | Michael D Jablonski | Understudy/Swing |
+| Understudy/Swing | Michael Williams | Understudy/Swing |
+| Understudy/Swing | Natalie Cortez | Understudy/Swing |
+| Understudy/Swing | Renee Marino | Understudy/Swing |
+| Understudy/Swing | Samantha Shafer | Understudy/Swing |
+| Understudy/Swing | Janice Niggeling | Understudy/Swing |
+| Understudy/Swing | JR Bruno | Understudy/Swing |
+| Understudy/Swing | Alex Ringler | Understudy/Swing |
+| Understudy/Swing | Deanna Aguinaga | Understudy/Swing |
+| Understudy/Swing | Desireé Davar | Understudy/Swing |
+| Understudy/Swing | Karolina Blonski | Understudy/Swing |
+| Understudy/Swing | Matthew Marks | Understudy/Swing |
+| Understudy/Swing | Shawn Burgess | Understudy/Swing |
+| Understudy/Swing | Tim Hausmann | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -2332,11 +2687,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Maggie Torre |
+| Composer | Leonard Bernstein |
 | Conductor | Patrick Vaccariello |
+| Lyricist | Stephen Sondheim |
 | Music Orchestrations | Sid Ramin |
 | Musical Director | Patrick Vaccariello |
 | Musical Supervisor | Patrick Vaccariello |
 | Orchestrations | Irwin Kostal, Leonard Bernstein |
+| Orchestrator | Irwin Kostal, Leonard Bernstein, Sid Ramin |
 | associate conductor | Maggie Torre |
 | composer | Leonard Bernstein |
 | lyricist | Stephen Sondheim |
@@ -2348,10 +2706,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to the Director | Isaac Klein |
+| Associate Choreographed by | Lori Werner |
 | Associate Choreographer | Lori Werner |
 | Associate Director | David Saint |
+| Choreography Reproduced by | Joey McKneely |
 | Director | Arthur Laurents |
+| Entire Original Production Directed and Choreographed by | Jerome Robbins |
 | Fight Director | Ron Piretti |
+| Original Broadway Production Co-Choreographed by | Peter Gennaro |
 | Original Production Choreographer | Jerome Robbins |
 | Original Production Co-Choreographer | Peter Gennaro |
 | Original Production Director | Jerome Robbins |
@@ -2368,19 +2730,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design by | Daryl A Stone, Maria Zamansky, Robert J Martin |
 | Assistant Costume Designer | Daryl A Stone, Maria Zamansky, Robert J Martin |
+| Assistant Lighting Design by | Carrie J Wood |
 | Assistant Lighting Designer | Carrie J Wood |
 | Assistant to Makeup Designer | Lazaro Arencibia |
 | Assistant to the Costume Designer | Angela Harner |
+| Associate Lighting Design by | Ryan O'Gara |
 | Associate Lighting Designer | Ryan O'Gara |
+| Associate Scenic Design by | Jerome Martin |
 | Associate Scenic Designer | Jerome Martin |
+| Associate Sound Design by | David Bullard |
 | Associate Sound Designer | David Bullard |
 | Costume Design | David C Woolard |
+| Costume Designer | David C Woolard |
 | Hair and Wig Design | Mark Adam Rampmeyer |
+| Hair and Wig Designer | Mark Adam Rampmeyer |
 | Lighting Design | Howell Binkley |
+| Lighting Designer | Howell Binkley |
 | Make-Up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
 | Scenic Design | James Youmans |
+| Scenic Designer | James Youmans |
 | Sound Design | Dan Moses Schreier |
+| Sound Designer | Dan Moses Schreier |
 | assistant costume designer | Maria Zamansky |
 | assistant lighting designer | Carrie J Wood |
 | associate lighting designer | Ryan O'Gara |
@@ -2398,7 +2771,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | LAMS Productions, Inc. |
-| Producer | Broadway+Across+America, Freddy De Mann, Hal Luftig, James L Nederlander, Jeffrey Seller, Jill Furman, Kevin McCollum, Robyn Goodman, Roy Furman, Roy Miller, Sander Jacobs, Terry Allen Kramer, Walter Grossman, Weinstein Live Entertainment |
+| Producer | Broadway+Across+America, Freddy De Mann, Hal Luftig, James L Nederlander, Jeffrey Seller, Jill Furman, Kevin McCollum, Robyn Goodman, Robyn Goodman / Walt Grossman, Roy Furman, Roy Furman / Jill Furman Willis, Roy Miller, Sander Jacobs, Terry Allen Kramer, The Weinstein Company, Walter Grossman, Weinstein Live Entertainment |
 | associate producer | LAMS Entertainment |
 | producer | Jeffrey Seller |
 
@@ -2406,17 +2779,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SPOTCo, Inc. |
 | Advertising/Website Design | SpotCo |
 | Assistant Company Manager | Erica Ezold |
 | Assistant Dance Captain | Michaeljon Slinger |
 | Assistant Stage Manager | Jason Brouillard |
-| Casting | Amy Schecter, Paul Hardt, Stuart Howard |
+| Casting | Amy Schecter, Howard/Schecter/Hardt, Paul Hardt, Stuart Howard |
 | Company Manager | James Lawson |
 | Dance Captain | Marina Lazzaretto |
 | Fight Captain | Joshua Buscher, Wes Hart |
 | General Manager | The Charlotte Wilcox Company |
 | Marketing | Scott A Moore |
-| Press Representative | Alyssa Hart, Barlow Hartman, John Barlow, Matt Shea, Michael Hartman, Wayne Wolfe |
+| Moving Light Programmer | David Arch |
+| Musical Coordinator | Michael Keller |
+| Press Representative | Alyssa Hart, Barlow Hartman, Barlow Hartman Public Relations, John Barlow, Matt Shea, Michael Hartman, Wayne Wolfe |
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | Joshua Halperin |
 | Stage Manager | Lisa Dawn Cave |
@@ -2445,8 +2821,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Keyboard Programmer | Bryan Cook, Jim Mironchik |
-| Bass | William Sloat |
-| Bass Trombone | Jeffrey Nelson |
+| Bass | Bill Sloat, William Sloat |
+| Bass Trombone | Jeff Nelson, Jeffrey Nelson |
 | Cello | Diane Barere, Jennifer Lang, Peter Prosser, Vivian Israel |
 | Concertmaster | Martin Agee |
 | Drums | Eric Poland |
@@ -2558,6 +2934,7 @@ The next day, Maria is in a very happy mood at the bridal shop, as she anticipat
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [West Side Story](https://en.wikipedia.org/wiki/West_Side_Story) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/west-side-story-palace-theatre-vault-0000009137): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/west-side-story-481437): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

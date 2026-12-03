@@ -383,9 +383,13 @@ people:
       name: "Lorenz Hart"
       person_id: "68556"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Don Sebesky"
       person_id: "24103"
+    - department: "music"
+      role: "Associate Musical Director"
+      name: "Annbritt duChateau"
+      person_id: "5767"
     - department: "writing"
       role: "bookwriter (new book)"
       name: "Richard Greenberg"
@@ -447,9 +451,9 @@ people:
       name: "Gene Feist"
       person_id: "37932"
     - department: "direction"
-      role: "Associate Director"
-      name: "David Solomon"
-      person_id: "22299"
+      role: "Associate Choreographed by"
+      name: "Madeleine Kelly"
+      person_id: "71258"
     - department: "design"
       role: "lighting designer"
       name: "Jules Fisher"
@@ -551,7 +555,7 @@ people:
       name: "Tony Meola"
       person_id: "105935"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
     - department: "design"
@@ -559,43 +563,43 @@ people:
       name: "Angelina Avallone"
       person_id: "5008"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Orit Carroll"
       person_id: "ibdbp-oritcarroll"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Frank McCullough"
       person_id: "35747"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Lauren Alvarez"
       person_id: "65057"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Jeffrey Hinchee"
       person_id: "54304"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Tom Beall"
       person_id: "105292"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Paul Toben"
       person_id: "88046"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Sarah Jakubasz"
       person_id: "pbp-sarahjakubasz"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Joel Silver"
       person_id: "56617"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Zach Williamson"
       person_id: "112465"
     - department: "design"
-      role: "Associate Hair and Wig Design"
+      role: "Associate Hair and Wig Design by"
       name: "Giovanna Calabretta"
       person_id: "40659"
   producers:
@@ -681,6 +685,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "John Bantay"
       person_id: "56834"
+    - role: "Music Preparation"
+      name: "Katharine Edmonds"
+      person_id: "62160"
     - role: "Casting"
       name: "Jim Carnahan C.S.A."
       person_id: "55455"
@@ -1165,12 +1172,13 @@ No guest appearances recorded.
 | Assistant Conductor | Larry Lelli |
 | Associate Conductor | Annbritt duChateau, Larry Lelli |
 | Associate Music Director | Annbritt duChateau |
+| Associate Musical Director | Annbritt duChateau |
 | Composer | Richard Rodgers |
 | Conductor | Paul Gemignani |
 | Lyricist | Lorenz Hart |
-| Music orchestrated by | Don Sebesky |
 | Musical Director | Paul Gemignani |
 | Orchestrations | Don Sebesky |
+| Orchestrator | Don Sebesky |
 | dance music arranger | Eric Stern |
 | musical director | Paul Gemignani |
 | orchestrator | Don Sebesky |
@@ -1179,8 +1187,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Madeleine Kelly |
 | Associate Choreographer | Madeleine Kelly |
-| Associate Director | Dave Solomon, David Solomon |
+| Associate Director | Dave Solomon |
 | Choreographer | Graciela Daniele |
 | Director | Joe Mantello |
 | Roundabout Artistic Director | Todd Haimes |
@@ -1198,25 +1207,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Joel Silver, Sarah Jakubasz |
+| Assistant Lighting Design by | Joel Silver, Sarah Jakubasz |
 | Assistant Lighting Designer | Joel Silver, Sarah Jakubasz |
-| Assistant Scenic Design | Jeffrey Hinchee, Lauren Alvarez |
+| Assistant Scenic Design by | Jeffrey Hinchee, Lauren Alvarez |
 | Assistant Set Designer | Jeffrey Hinchee, Lauren Alvarez |
 | Assistant to the Costume Designer | Donald Sanders |
-| Associate Costume Design | Tom Beall |
+| Associate Costume Design by | Tom Beall |
 | Associate Costume Designer | Thomas M Beall |
-| Associate Hair and Wig Design | Giovanna Calabretta |
-| Associate Lighting Design | Paul Toben |
+| Associate Hair and Wig Design by | Giovanna Calabretta |
+| Associate Lighting Design by | Paul Toben |
 | Associate Lighting Designer | Paul Toben |
-| Associate Scenic Design | Frank McCullough, Orit Carroll |
+| Associate Scenic Design by | Frank McCullough, Orit Carroll |
 | Associate Set Designer | Frank McCullough, Orit Jacoby Carroll |
-| Associate Sound Design | Zach Williamson |
+| Associate Sound Design by | Zach Williamson |
 | Associate Sound Designer | Zach Williamson |
 | Associate Wig and Hair Designer | Giovanna Calabretta |
 | Costume Design | William Ivey Long |
 | Costume Designer | William Ivey Long |
 | Hair and Wig Design | Paul Huntley |
-| Hair and Wig Design by | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Paul Gallo |
 | Lighting Designer | Paul Gallo |
 | Make-Up Design | Angelina Avallone |
@@ -1251,7 +1260,7 @@ No guest appearances recorded.
 | Company Manager | Denise Cooper |
 | Dance Captain | Brian Barry |
 | Interactive Marketing | Situation Interactive |
-| Music Preparation | Emily Grishman Music Preparation |
+| Music Preparation | Emily Grishman Music Preparation, Katharine Edmonds |
 | Press Representative | Adrian Bryan Brown, Amy Kass, Aperture Public Relations, Boneau  Bryan Brown, Jessica Johnson, Matt Polk |
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | Tripp Phillips |

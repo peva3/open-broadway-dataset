@@ -338,7 +338,7 @@ people:
       name: "Julie McBride"
       person_id: "61218"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Tom Kitt"
       person_id: "105470"
     - department: "music"
@@ -389,6 +389,10 @@ people:
       role: "Director"
       name: "Tina Landau"
       person_id: "105133"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Lou Castro"
+      person_id: "68872"
     - department: "direction"
       role: "'When the Going Gets Tough' Assistant Choreographer"
       name: "Jon Rua"
@@ -518,51 +522,51 @@ people:
       name: "Joe Dulude II"
       person_id: "56306"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Meredith Ries"
       person_id: "ibdbp-meredithries"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Sarah Laux"
       person_id: "98756"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Jake DeGroot"
       person_id: "51086"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Drew Levy"
       person_id: "25825"
     - department: "design"
-      role: "Associate Projection Design"
+      role: "Associate Projection Design by"
       name: "David Bengali"
       person_id: "pbp-davidbengali"
     - department: "design"
-      role: "Associate Projection Design"
+      role: "Associate Projection Design by"
       name: "Ted Boyce-Smith"
       person_id: "pbp-tedboycesmith"
     - department: "design"
-      role: "Associate Hair Design"
+      role: "Associate Hair Design by"
       name: "Samantha Figueroa"
       person_id: "pbp-samanthafigueroa"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Tim McMath"
       person_id: "pbp-timmcmath"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Patrick Johnson"
       person_id: "ibdbp-patrickjohnson"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Ken Elliott"
       person_id: "63155"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Barbara Samuels"
       person_id: "pbp-barbarasamuels"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Tracy Cowit"
       person_id: "pbp-tracycowit"
     - department: "design"
@@ -685,6 +689,9 @@ people:
     - role: "Press Representative"
       name: "Adriana Douzos"
       person_id: "pbp-adrianadouzos"
+    - role: "Light Programmer"
+      name: "Benny Kirkham"
+      person_id: "ibdbp-bennykirkham"
     - role: "General Manager"
       name: "321 Theatrical Management"
       person_id: "88"
@@ -694,12 +701,21 @@ people:
     - role: "Production Stage Manager"
       name: "Julia Jones"
       person_id: "ibdbp-juliajones"
+    - role: "Musical Coordinator"
+      name: "Michael Aarons"
+      person_id: "78404"
+    - role: "Musical Coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
     - role: "Casting"
       name: "Patrick Goodwin C.S.A."
       person_id: "87185"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "Vocal Coach to Ethan Slater"
+      name: "Liz Caplan"
+      person_id: "68129"
   orchestra:
     - instrument: "Musician"
       performer: "Christina Sajous"
@@ -796,6 +812,10 @@ people:
     - instrument: "Guitar"
       performer: "Sean Driscoll"
       person_id: "pbp-seandriscoll"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Sylvia D'Avanzo"
+      person_id: "102628"
       chair: null
     - instrument: "Violin"
       performer: "Matt Lehmann"
@@ -2192,10 +2212,10 @@ No guest appearances recorded.
 | Associate Conductor | Marco Paguia |
 | Conductor | Julie McBride |
 | Music Director | Julie McBride |
-| Music orchestrated by | Tom Kitt |
 | Musical Director | Julie McBride |
 | Musical Supervisor | Tom Kitt |
 | Orchestrations | Tom Kitt |
+| Orchestrator | Tom Kitt |
 
 ## Direction and Choreography
 
@@ -2203,6 +2223,7 @@ No guest appearances recorded.
 | --- | --- |
 | "When the Going Gets Tough" Assistant Choreographer | Jon Rua |
 | 'When the Going Gets Tough' Assistant Choreographer | Jon Rua |
+| Associate Choreographed by | Lou Castro |
 | Associate Choreographer | Lou Castro |
 | Associate Director | Kenneth Ferrone |
 | Choreographer | Christopher Gattelli |
@@ -2215,27 +2236,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Patrick Johnson |
+| Assistant Costume Design by | Patrick Johnson |
 | Assistant Costume Designer | Patrick M. Johnson |
-| Assistant Lighting Design | Barbara Samuels, Ken Elliott |
+| Assistant Lighting Design by | Barbara Samuels, Ken Elliott |
 | Assistant Lighting Designer | Barbara Samuels, Ken Elliott |
 | Assistant Makeup Design by | Valeria Kole |
 | Assistant Makeup Designer | Valeria Kole |
-| Assistant Scenic Design | Tim McMath |
+| Assistant Scenic Design by | Tim McMath |
 | Assistant Scenic Designer | Tim McMath |
-| Assistant Sound Design | Tracy Cowit |
+| Assistant Sound Design by | Tracy Cowit |
 | Assistant Sound Designer | Tracy Cowit |
-| Associate Costume Design | Sarah Laux |
+| Associate Costume Design by | Sarah Laux |
 | Associate Costume Designer | Sarah Laux |
-| Associate Hair Design | Samantha Figueroa |
+| Associate Hair Design by | Samantha Figueroa |
 | Associate Hair Designer | Samantha Figueroa |
-| Associate Lighting Design | Jake DeGroot |
+| Associate Lighting Design by | Jake DeGroot |
 | Associate Lighting Designer | Jake DeGroot |
-| Associate Projection Design | David Bengali, Ted Boyce-Smith |
+| Associate Projection Design by | David Bengali, Ted Boyce-Smith |
 | Associate Projection Designer | David Bengali, Ted Boyce-Smith |
-| Associate Scenic Design | Meredith Ries |
+| Associate Scenic Design by | Meredith Ries |
 | Associate Scenic Designer | Meredith B. Ries |
-| Associate Sound Design | Drew Levy |
+| Associate Sound Design by | Drew Levy |
 | Associate Sound Designer | Drew Levy |
 | Costume Designer | David Zinn |
 | Hair & Wig Design | Charles G LaPointe |
@@ -2280,8 +2301,10 @@ No guest appearances recorded.
 | General Manager | 321 Theatrical Management |
 | General Press Representative | Aperture Public Relations |
 | Initial Development Casting | Calleri Casting |
+| Light Programmer | Benny Kirkham |
 | Marketing | On the Rialto |
 | Music Preparation | Emily Grishman Music Preparation |
+| Musical Coordinator | Michael Aarons, Michael Keller |
 | Press Representative | Adriana Douzos, Amy Kass, Boneau  Bryan Brown, Chris Boneau, Melissa Cohen |
 | Production Manager | Juniper Street Productions |
 | Production Photographer | Joan Marcus |
@@ -2289,6 +2312,7 @@ No guest appearances recorded.
 | Production Stage Manager | Julia Jones, Julia P Jones |
 | Stage Manager | Lizzy Lee, Mary Macleod, Matthew Lacey |
 | Stunt Captain | Kyle Matthew Hamilton |
+| Vocal Coach to Ethan Slater | Liz Caplan |
 | casting | Patrick Goodwin |
 | general manager | 321 Theatrical Management |
 
@@ -2300,6 +2324,7 @@ No guest appearances recorded.
 | Associate Keyboard Programmer | Taylor Williams |
 | Bass | Randy Landau |
 | Cello | Emily Brausa |
+| Concert Master | Sylvia D'Avanzo |
 | Concertmaster | Sylvia D'Avanzo |
 | Drums | Damien Bassman |
 | Foley Artist/Percussion | Mike Dobson |

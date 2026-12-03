@@ -93,6 +93,10 @@ people:
       role: "LCT Artistic Director"
       name: "Andre Bishop"
       person_id: "4519"
+    - department: "direction"
+      role: "LCT Director of Marketing"
+      name: "Thomas Cott"
+      person_id: "104409"
     - department: "design"
       role: "scenic designer"
       name: "Ian MacNeil"
@@ -121,6 +125,26 @@ people:
       role: "Associate Sound Designer"
       name: "Scott T Anderson"
       person_id: "99069"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ian MacNeil"
+      person_id: "47936"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ian MacNeil"
+      person_id: "47936"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Rick Fisher"
+      person_id: "93320"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Paul Arditti"
+      person_id: "87427"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Scott Anderson"
+      person_id: "ibdbp-scottanderson"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -177,6 +201,12 @@ people:
     - role: "Advertising"
       name: "Berenter Greenhouse &amp; Webster"
       person_id: "pbp-berentergreenhouseampwebster"
+    - role: "Assistant Company Manager"
+      name: "M. Asher Richelli"
+      person_id: "pbp-masherrichelli"
+    - role: "LCT General Press Representative"
+      name: "Philip Rinaldi"
+      person_id: "89826"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -411,6 +441,7 @@ No music credits recorded.
 | Director | Stephen Daldry |
 | LCT Artistic Director | Andre Bishop |
 | LCT Director of Development | Hattie K Jutagir |
+| LCT Director of Marketing | Thomas Cott |
 | LCT Director of Marketing & Special Projects | Thomas Cott |
 | director | Stephen Daldry |
 | lct director of development | Hattie K Jutagir |
@@ -420,10 +451,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Sound Design by | Scott Anderson |
 | Associate Sound Designer | Scott T Anderson |
+| Costume Designer | Ian MacNeil |
 | Lighting Design | Rick Fisher |
+| Lighting Designer | Rick Fisher |
 | Scenic Design | Ian MacNeil |
+| Scenic Designer | Ian MacNeil |
 | Sound Design | Paul Arditti |
+| Sound Designer | Paul Arditti |
 | lighting designer | Rick Fisher |
 | scenic designer | Ian MacNeil |
 | sound designer | Paul Arditti |
@@ -442,11 +478,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Berenter Greenhouse &amp; Webster |
+| Assistant Company Manager | M. Asher Richelli |
 | Assistant Stage Manager | Donna A Drake |
 | Casting | Daniel Swee |
 | Company Manager | Adam Siegel |
 | LCT General Manager | Steven C Callahan |
 | LCT General Press Agent | Philip Rinaldi |
+| LCT General Press Representative | Philip Rinaldi |
 | LCT Production Manager | Jeff Hamlin |
 | Stage Manager | Karen Armstrong |
 | company manager | Adam Siegel |
@@ -517,5 +555,6 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/via-dolorosa-7296): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

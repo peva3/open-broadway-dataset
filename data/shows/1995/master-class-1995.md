@@ -140,6 +140,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Sharon"
+      performer: "Helen Goldsby"
+      person_id: "pbp-helengoldsby"
+      covers: null
+      start: null
+      end: null
+    - character: "Manny"
+      performer: "Darren Motise"
+      person_id: "ibdbp-darrenmotise"
+      covers: null
+      start: null
+      end: null
+    - character: "Sharon"
+      performer: "Alaine Rodin-Lo"
+      person_id: "pbp-alainerodinlo"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -255,6 +273,18 @@ people:
       role: "Projection Designer"
       name: "Eriksson Design, Inc"
       person_id: "pbp-erikssondesigninc"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Aaron Kung"
+      person_id: "pbp-aaronkung"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Jean Paul Szczepanski"
+      person_id: "53841"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Marc Salzberg"
+      person_id: "72053"
   producers:
     - role: "producer"
       name: "Robert Whitehead"
@@ -329,12 +359,6 @@ people:
     - role: "Production Photographer"
       name: "Joan Marcus"
       person_id: "55972"
-    - role: "Press Representative"
-      name: "Bill Evans +Associates"
-      person_id: "11121"
-    - role: "Advertising"
-      name: "LeDonne, Wilner, & Weiner, Inc."
-      person_id: "ibdbp-ledonnewilnerweinerinc"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1039,6 +1063,9 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Manny | Gary Green | Understudy/Swing |
+| Manny | Darren Motise | Understudy/Swing |
+| Sharon | Alaine Rodin-Lo | Understudy/Swing |
+| Sharon | Helen Goldsby | Understudy/Swing |
 | Sharon; Sophie | Lorraine Goodman | Understudy/Swing |
 | Stagehand; Tony | Matthew Walley | Understudy/Swing |
 
@@ -1071,8 +1098,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Aaron Kung |
+| Assistant Costume Design by | Aaron Kung |
 | Assistant Lighting Design | Jean Paul Szczepanski |
+| Assistant Lighting Design by | Jean Paul Szczepanski |
 | Assistant Sound Design | Marc Salzberg |
+| Assistant Sound Design by | Marc Salzberg |
 | Costume Design | Jane Greenwood |
 | Costume Designer | Jane Greenwood |
 | Hair Design | Paul Huntley |
@@ -1103,14 +1133,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
 | Assistant Stage Manager | Linda Barnes |
 | Casting | Alan Filderman |
 | Casting Associate | Cindi Rush |
 | Company Manager | Bruce Klinger |
 | General Manager | Stuart Thompson Productions |
 | General Press Representative | Bill Evans |
-| Press Representative | Bill Evans +Associates, Jim Randolph, Terry M. Lilly, Tom D'Ambrosio |
+| Press Representative | Jim Randolph, Terry M. Lilly, Tom D'Ambrosio |
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | Dianne Trulock |
 | Technical Supervisor | Aurora Productions |

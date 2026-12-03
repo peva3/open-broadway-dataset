@@ -215,6 +215,10 @@ people:
       role: "Roundabout Director of Development / Public Affairs"
       name: "Julia C Levy"
       person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Director of Casting and Artistic Associate"
+      name: "Jim Carnahan"
+      person_id: "55454"
     - department: "design"
       role: "costume designer"
       name: "Jane Greenwood"
@@ -332,9 +336,6 @@ people:
     - role: "General Manager"
       name: "Ellen Richard"
       person_id: "29995"
-    - role: "Roundabout Direcotr of Casting and Artistic Associate"
-      name: "Jim Carnahan"
-      person_id: "55454"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -534,6 +535,7 @@ No music credits recorded.
 | Director | Mark Lamos |
 | Roundabout Artistic Director | Todd Haimes |
 | Roundabout Director of Casting | Jim Carnahan |
+| Roundabout Director of Casting and Artistic Associate | Jim Carnahan |
 | Roundabout Director of Development / Public Affairs | Julia C Levy |
 | Roundabout Director of Development and Public Affairs | Julia C Levy |
 | Roundabout Director of Marketing | David B Steffen |
@@ -581,7 +583,6 @@ No music credits recorded.
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Erin Dunn |
 | Production Manager | Glenn Merwede |
 | Production Stage Manager | Jay Adler |
-| Roundabout Direcotr of Casting and Artistic Associate | Jim Carnahan |
 | Roundabout General Manager | Ellen Richard |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Peilin Choy |

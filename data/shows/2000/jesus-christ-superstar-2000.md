@@ -486,6 +486,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Jessica Phillips"
+      person_id: "55196"
+      covers: null
+      start: null
+      end: null
     - character: "Jesus of Nazareth, Judas Iscariot"
       performer: "Danny Rockett"
       person_id: "ibdbp-dannyrockett"
@@ -550,13 +556,9 @@ people:
       name: "Andrew Lloyd+Webber"
       person_id: "4750"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Andrew Lloyd+Webber"
       person_id: "4750"
-    - department: "music"
-      role: "Associate Conductor"
-      name: "Jim Laev"
-      person_id: "55503"
     - department: "music"
       role: "Associate Musical Supervisor"
       name: "Kristen Allen Blodgette"
@@ -591,6 +593,10 @@ people:
       person_id: "63683"
     - department: "direction"
       role: "Assistant Choreographer"
+      name: "Denny Berry"
+      person_id: "23091"
+    - department: "direction"
+      role: "Assistant Choreographed by"
       name: "Denny Berry"
       person_id: "23091"
     - department: "design"
@@ -670,13 +676,21 @@ people:
       name: "Richard Ryan"
       person_id: "93106"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Larry Gruber"
       person_id: "64710"
     - department: "design"
       role: "Costume Design Associate"
       name: "Nancy Palmatier"
       person_id: "83559"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Jeff Brangan"
+      person_id: "54146"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "John Gibson"
+      person_id: "57550"
   producers:
     - role: "producer"
       name: "Really Useful Superstar+Company"
@@ -805,18 +819,21 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "Assistant Stage Manager"
       name: "Kenneth McGee"
       person_id: "ibdbp-kennethmcgee"
+    - role: "Music Preparation"
+      name: "Peter R Miller"
+      person_id: "89390"
     - role: "Casting"
       name: "Tara Rubin"
       person_id: "103088"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
-    - role: "Press Representative for A. Lloyd Webber & The Really Useful Group"
-      name: "Brown Lloyd James"
-      person_id: "ibdbp-brownlloydjames"
     - role: "Press Associate"
       name: "Amy Jacobs"
       person_id: "4379"
@@ -1309,6 +1326,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Bernard Dotson | Understudy/Swing |
 | Swing; Annas; King Herod | Adam Simmons | Understudy/Swing |
 | Understudy/Swing | Sloan Just | Understudy/Swing |
+| Understudy/Swing | Jessica Phillips | Understudy/Swing |
 | Understudy/Swing | Joe Paparella | Understudy/Swing |
 
 ## Cast Replacements
@@ -1328,15 +1346,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Conductor | Jim Laev |
 | Associate Musical Supervisor | Kristen Allen Blodgette |
 | Composer | Andrew Lloyd+Webber |
 | Conductor | Patrick Vaccariello |
 | Lyricist | Tim Rice |
-| Music orchestrated by | Andrew Lloyd+Webber |
 | Musical Director | Patrick Vaccariello |
 | Musical Supervisor | Simon Lee |
 | Orchestrations | Andrew Lloyd+Webber |
+| Orchestrator | Andrew Lloyd+Webber |
 | associate conductor | Jim Laev |
 | composer | Andrew Lloyd+Webber |
 | lyricist | Tim Rice |
@@ -1348,6 +1365,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Denny Berry |
 | Assistant Choreographer | Denny Berry |
 | Assistant Director | Kevin Moriarty |
 | Choreographer | Anthony Van+Laast |
@@ -1361,9 +1379,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Design | Jeff Brangan |
+| Assistant Lighting Design by | Jeff Brangan |
 | Associate Costume Design | Nancy Palmatier |
-| Associate Scenic Design | Larry Gruber |
+| Associate Scenic Design by | Larry Gruber |
 | Associate Sound Design | John Gibson |
+| Associate Sound Design by | John Gibson |
 | Costume Design | Roger Kirk |
 | Costume Design Associate | Nancy Palmatier |
 | Costume Designer | Roger Kirk |
@@ -1405,16 +1425,15 @@ No guest appearances recorded.
 | General Press Representative | Aperture Public Relations |
 | Marketing | The Karpel Group |
 | Moving Light Programmer | Stuart Porter |
-| Music Preparation | Miller Music Services |
+| Music Preparation | Miller Music Services, Peter R Miller |
 | Music Preparation Supervisor | Peter Miller |
 | Musical Coordinator | David Lai |
 | Press Associate | Amy Jacobs, Matt Polk |
 | Press Representative | Adrian Bryan Brown, Amy Jacobs, Boneau  Bryan Brown, Matt Polk |
-| Press Representative for A. Lloyd Webber & The Really Useful Group | Brown Lloyd James |
 | Press Representative for Andrew Lloyd Webber and The Really Useful Group | Brown Lloyd James - Peter Brown |
 | Production Manager | Elisa Cardone |
 | Production Stage Manager | Bonnie Panson |
-| Production Supervisor | Arthur P Siccardi |
+| Production Supervisor | Arthur P Siccardi, Arthur Siccardi |
 | Stage Manager | Ira Mont |
 | Synthesizer Programmer | Stuart Andrews |
 | assistant stage manager | Kenneth J McGee |

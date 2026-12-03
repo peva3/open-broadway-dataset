@@ -301,7 +301,7 @@ people:
       name: "Stan Pressner"
       person_id: "100804"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Caroline Chao"
       person_id: "14905"
   producers:
@@ -363,11 +363,17 @@ people:
       name: "Shakespeare's+Globe"
       person_id: "99461"
     - role: "Producer"
-      name: "Glass Half Full Productions/Just For Laughs Theatricals"
+      name: "Glass Half Full Productions / Just For Laughs Theatricals"
       person_id: "ibdbp-glasshalffullproductionsjustforlaughstheatricals"
     - role: "Producer"
       name: "TulchinBartner Productions"
       person_id: "106307"
+    - role: "Producer"
+      name: "Tanya Link Productions"
+      person_id: "ibdbp-tanyalinkproductions"
+    - role: "Producer"
+      name: "Shakespeare Road"
+      person_id: "ibdbp-shakespeareroad"
   crew:
     - role: "production stage manager"
       name: "Arthur Gaffin"
@@ -925,7 +931,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Caroline Chao |
+| Assistant Lighting Design by | Caroline Chao |
 | Assistant Lighting Designer | Caroline Chao |
 | Designer | Jenny Tiramani |
 | Lighting Design | Stan Pressner |
@@ -939,7 +945,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Originating Producer | Shakespeare's+Globe |
-| Producer | 1001 Nights Productions, Glass Half Full Productions, Glass Half Full Productions/Just For Laughs Theatricals, Jane Bergère, Just+For+Laughs+Theatricals, Max Cooper, Norman Tulchin, Paula Marie Black, Robert G Bartner, Roger Berlind, Rupert Gavin, Scott Landis, Shakespeare Globe Centre USA, Shakespeare Road Productions, Sonia Friedman Productions, Stephanie P McClelland, Tanya Link, TulchinBartner Productions |
+| Producer | 1001 Nights Productions, Glass Half Full Productions, Glass Half Full Productions / Just For Laughs Theatricals, Jane Bergère, Just+For+Laughs+Theatricals, Max Cooper, Norman Tulchin, Paula Marie Black, Robert G Bartner, Roger Berlind, Rupert Gavin, Scott Landis, Shakespeare Globe Centre USA, Shakespeare Road, Shakespeare Road Productions, Sonia Friedman Productions, Stephanie P McClelland, Tanya Link, Tanya Link Productions, TulchinBartner Productions |
 | producer | TulchinBartner Productions |
 | producer (original) | Shakespeare's+Globe |
 

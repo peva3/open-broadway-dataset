@@ -142,6 +142,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Trike"
+      performer: "Dimitry Pyanov"
+      person_id: "ibdbp-dimitrypyanov"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Olga"
+      performer: "Irina Romishevskaya"
+      person_id: "ibdbp-irinaromishevskaya"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Alternate Conductor"
       performer: "Anatoly Gus"
@@ -248,7 +262,83 @@ people:
     - role: "General Press Representative"
       name: "Jason Scott"
       person_id: "pbp-jasonscott"
-  orchestra: []
+  orchestra:
+    - instrument: "1st Violin"
+      performer: "A. Balashov"
+      person_id: "ibdbp-abalashov"
+      chair: null
+    - instrument: "1st Violin"
+      performer: "R. Kislik"
+      person_id: "ibdbp-rkislik"
+      chair: null
+    - instrument: "1st Violin"
+      performer: "A. Sinkina"
+      person_id: "ibdbp-asinkina"
+      chair: null
+    - instrument: "1st Violin"
+      performer: "M. Bronina"
+      person_id: "ibdbp-mbronina"
+      chair: null
+    - instrument: "1st Violin"
+      performer: "V. Joukov"
+      person_id: "ibdbp-vjoukov"
+      chair: null
+    - instrument: "1st Violin"
+      performer: "E. Krokounova"
+      person_id: "ibdbp-ekrokounova"
+      chair: null
+    - instrument: "1st Violin"
+      performer: "V. Kouznetsova"
+      person_id: "ibdbp-vkouznetsova"
+      chair: null
+    - instrument: "1st Violin"
+      performer: "K. Prokofieva"
+      person_id: "ibdbp-kprokofieva"
+      chair: null
+    - instrument: "1st Violin"
+      performer: "V. Sergeev"
+      person_id: "ibdbp-vsergeev"
+      chair: null
+    - instrument: "1st Violin"
+      performer: "T. Serebrennikova"
+      person_id: "ibdbp-tserebrennikova"
+      chair: null
+    - instrument: "2nd Violin"
+      performer: "E. Starik"
+      person_id: "ibdbp-estarik"
+      chair: null
+    - instrument: "2nd Violin"
+      performer: "L. Sergeeva"
+      person_id: "ibdbp-lsergeeva"
+      chair: null
+    - instrument: "2nd Violin"
+      performer: "L. Zotkova"
+      person_id: "ibdbp-lzotkova"
+      chair: null
+    - instrument: "2nd Violin"
+      performer: "T. Oseinchuk"
+      person_id: "ibdbp-toseinchuk"
+      chair: null
+    - instrument: "2nd Violin"
+      performer: "O. Abramova"
+      person_id: "ibdbp-oabramova"
+      chair: null
+    - instrument: "2nd Violin"
+      performer: "I. Veresova"
+      person_id: "ibdbp-iveresova"
+      chair: null
+    - instrument: "2nd Violin"
+      performer: "L. Krol"
+      person_id: "ibdbp-lkrol"
+      chair: null
+    - instrument: "2nd Violin"
+      performer: "T. Solenova"
+      person_id: "ibdbp-tsolenova"
+      chair: null
+    - instrument: "2nd Violin"
+      performer: "O. Horeva"
+      person_id: "ibdbp-ohoreva"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -292,7 +382,6 @@ flags:
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -343,6 +432,7 @@ No pre-Broadway engagement recorded.
 | Lensky | Marat Gareyev |
 | Lensky [Alternate] | Sergey Drobishevsky |
 | Nanny | Emma Sarkisyan |
+| Olga | Irina Romishevskaya |
 | Olga | Rina Romishevskaya |
 | Olga [Alternate] | Nadejda Serduk |
 | Onegin | Mikhail Dyakov |
@@ -350,6 +440,7 @@ No pre-Broadway engagement recorded.
 | Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Tatyana | Ekaterina Kichigina |
 | Tatyana [Alternate] | Lidiya Tokarskaya |
+| Trike | Dimitry Pyanov |
 | Trike | Dmitry Pyanov |
 | Zaretskiy | Andrey Fetisov |
 
@@ -413,7 +504,10 @@ No guest appearances recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| 1st Violin | A. Balashov, A. Sinkina, E. Krokounova, K. Prokofieva, M. Bronina, R. Kislik, T. Serebrennikova, V. Joukov, V. Kouznetsova, V. Sergeev |
+| 2nd Violin | E. Starik, I. Veresova, L. Krol, L. Sergeeva, L. Zotkova, O. Abramova, O. Horeva, T. Oseinchuk, T. Solenova |
 
 ## Other Credits
 
@@ -455,7 +549,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

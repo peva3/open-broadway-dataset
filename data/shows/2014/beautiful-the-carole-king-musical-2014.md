@@ -383,6 +383,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Genie Klein"
+      performer: "Nancy Opel"
+      person_id: "83558"
+      covers: null
+      start: null
+      end: null
     - character: "Cynthia Weil"
       performer: "Chelsea Packard"
       person_id: "pbp-chelseapackard"
@@ -493,7 +499,7 @@ people:
       name: "Cynthia Weil"
       person_id: "20241"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Steve Sidwell"
       person_id: "101594"
     - department: "music"
@@ -560,6 +566,10 @@ people:
       role: "Associate Choreographer"
       name: "Joyce Chittick"
       person_id: "60497"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Alison Solomon"
+      person_id: "3610"
     - department: "design"
       role: "costume designer"
       name: "Alejo Vietti"
@@ -701,7 +711,7 @@ people:
       name: "Brian Ronan"
       person_id: "12938"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Charles G LaPointe"
       person_id: "16325"
     - department: "design"
@@ -709,39 +719,39 @@ people:
       name: "Joe Dulude II"
       person_id: "56306"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Erica Hemminger"
       person_id: "31299"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Rory Powers"
       person_id: "95897"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "John Viesta"
       person_id: "58736"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Cody Spencer"
       person_id: "19254"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Shoko Kambara"
       person_id: "99984"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Aimee Dombo"
       person_id: "ibdbp-aimeedombo"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Leon Dobkowski"
       person_id: "66196"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Gina Scherr"
       person_id: "40603"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Keri Thibodeau"
       person_id: "63548"
   producers:
@@ -845,13 +855,13 @@ people:
       name: "Christine Russell"
       person_id: "17972"
     - role: "Producer"
-      name: "Harriet N. Leve/Elaine Krauss"
+      name: "Harriet N. Leve / Elaine Krauss"
       person_id: "ibdbp-harrietnleveelainekrauss"
     - role: "Producer"
       name: "Patty Baker/Good Productions"
       person_id: "pbp-pattybakergoodproductions"
     - role: "Producer"
-      name: "Fakston Productions/Mary Solomon"
+      name: "Fakston Productions / Mary Solomon"
       person_id: "ibdbp-fakstonproductionsmarysolomon"
     - role: "Producer"
       name: "William Court Cohen"
@@ -859,9 +869,6 @@ people:
     - role: "Producer"
       name: "BarLor Productions"
       person_id: "ibdbp-barlorproductions"
-    - role: "Producer"
-      name: "Brunish & Trinchero"
-      person_id: "ibdbp-brunishtrinchero"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -1007,12 +1014,24 @@ people:
     - role: "Press Representative"
       name: "Pete Sanders"
       person_id: "88982"
+    - role: "Moving Light Programmer"
+      name: "Josh Weitzman"
+      person_id: "60331"
+    - role: "Assistant Company Manager"
+      name: "Claire Trempe"
+      person_id: "18418"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Music Preparation"
+      name: "JoAnn Kane Music Service"
+      person_id: "pbp-joannkanemusicservice"
+    - role: "Assistant Synthesizer Programmer"
+      name: "Hiro Iida"
+      person_id: "pbp-hiroiida"
     - role: "Casting"
       name: "Stephen Kopel C.S.A."
       person_id: "101316"
-    - role: "Press Representative"
-      name: "O+M Co"
-      person_id: "85596"
     - role: "Interactive Marketing"
       name: "Situation Interactive"
       person_id: "100362"
@@ -1217,6 +1236,10 @@ people:
       performer: "Kevin Ramessar"
       person_id: "pbp-kevinramessar"
       chair: null
+    - instrument: "Keyboard Programmer"
+      performer: "Billy Jay Stein"
+      person_id: "11545"
+      chair: null
     - instrument: "Guitar"
       performer: "John Benthal"
       person_id: "56892"
@@ -1224,10 +1247,6 @@ people:
     - instrument: "Guitar"
       performer: "Dillon Kondor"
       person_id: "23582"
-      chair: null
-    - instrument: "Keyboard Programmer"
-      performer: "Billy Jay Stein"
-      person_id: "11545"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -3419,6 +3438,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Cynthia Weil | Sara King | Understudy/Swing |
 | Cynthia Weil | Chelsea Packard | Understudy/Swing |
 | Genie Klein | Suzanne Grodner | Understudy/Swing |
+| Genie Klein | Nancy Opel | Understudy/Swing |
 | Gerry Goffin | Josh Davis | Understudy/Swing |
 | Gerry Goffin | Doug Carpenter | Understudy/Swing |
 | Gerry Goffin | Adam Dietlein | Understudy/Swing |
@@ -3514,9 +3534,9 @@ No guest appearances recorded.
 | Composer | Barry Mann, Carole King, Cynthia Weil, Gerry Goffin |
 | Conductor | Jason Howland |
 | Lyricist | Barry Mann, Carole King, Cynthia Weil, Gerry Goffin |
-| Music orchestrated by | Steve Sidwell |
 | Musical Supervisor | Jason Howland |
 | Orchestrations | Steve Sidwell |
+| Orchestrator | Steve Sidwell |
 | Vocal and Music Arrangements | Steve Sidwell |
 | Vocal arrangements by | Steve Sidwell |
 | composer (additional music) | Gerald Wexler |
@@ -3529,6 +3549,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Alison Solomon |
 | Associate Choreographer | Alison Solomon, Joyce Chittick |
 | Associate Director | David Ruttura, Mark Schneider, Ross Evans, Shelley Butler |
 | Choreographer | Josh Prince |
@@ -3542,25 +3563,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Leon Dobkowski |
+| Assistant Costume Design by | Leon Dobkowski |
 | Assistant Costume Designer | Leon Dobkowski |
-| Assistant Lighting Design | Gina Scherr, Keri Thibodeau |
+| Assistant Lighting Design by | Gina Scherr, Keri Thibodeau |
 | Assistant Lighting Designer | Gina Scherr, Keri Thibodeau |
-| Assistant Scenic Design | Aimee Dombo, Shoko Kambara |
+| Assistant Scenic Design by | Aimee Dombo, Shoko Kambara |
 | Assistant Scenic Designer | Aimee B Dombo, Shoko Kambara |
 | Assistant to the Costume Designer | Jayoung Yoon |
-| Associate Costume Design | Rory Powers |
+| Associate Costume Design by | Rory Powers |
 | Associate Costume Designer | Rory Powers |
-| Associate Lighting Design | John Viesta |
+| Associate Lighting Design by | John Viesta |
 | Associate Lighting Designer | John Viesta |
-| Associate Scenic Design | Erica Hemminger |
+| Associate Scenic Design by | Erica Hemminger |
 | Associate Scenic Designer | Erica Hemminger |
-| Associate Sound Design | Cody Spencer |
+| Associate Sound Design by | Cody Spencer |
 | Associate Sound Designer | Cody Spencer |
 | Associate Wig & Hair Designer | Ashley Rae Callahan, Liz Printz |
 | Costume Design | Alejo Vietti |
 | Costume Designer | Alejo Vietti |
-| Hair and Wig Design by | Charles G LaPointe |
+| Hair and Wig Designer | Charles G LaPointe |
 | Lighting Design | Peter Kaczorowski |
 | Lighting Designer | Peter Kaczorowski |
 | Make-Up Design | Joe Dulude II |
@@ -3589,7 +3610,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Christine Russell, Sherry Kondor |
-| Producer | BarLor Productions, Barbara Freitag, Brisa Trinchero, Brunish & Trinchero, Corey Brunish, Elaine Krauss, Fakston Productions, Fakston Productions/Mary Solomon, Harriet N. Leve/Elaine Krauss, Harriet Newman Leve, Jeffrey A. Sine, Jeremiah J Harris, Joel Hyatt, John Gore, Kit Seidel, Larry Magid, Lawrence S Toppall, Loraine Alterman Boyle, Marianne Mills, Mary Solomon, Matthew C. Blank, Michael J. Moritz, Jr., Mike Bosner, Orin Wolf, Patty Baker, Patty Baker/Good Productions, Paul Blake, Richard A Smith, Roger Faxon, SonyATV+Music+Publishing, StylesFour Productions, Terry Schnuck, Tim Hogue, William C. Cohen, William Court Cohen |
+| Producer | BarLor Productions, Barbara Freitag, Brisa Trinchero, Corey Brunish, Elaine Krauss, Fakston Productions, Fakston Productions / Mary Solomon, Harriet N. Leve / Elaine Krauss, Harriet Newman Leve, Jeffrey A. Sine, Jeremiah J Harris, Joel Hyatt, John Gore, Kit Seidel, Larry Magid, Lawrence S Toppall, Loraine Alterman Boyle, Marianne Mills, Mary Solomon, Matthew C. Blank, Michael J. Moritz, Jr., Mike Bosner, Orin Wolf, Patty Baker, Patty Baker/Good Productions, Paul Blake, Richard A Smith, Roger Faxon, SonyATV+Music+Publishing, StylesFour Productions, Terry Schnuck, Tim Hogue, William C. Cohen, William Court Cohen |
 | executive producer | Christine Russell |
 | producer | Orin Wolf |
 
@@ -3598,8 +3619,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne |
-| Assistant Company Manager | Allison Dufford, Todd Piskin |
+| Assistant Company Manager | Allison Dufford, Claire Trempe, Todd Piskin |
 | Assistant Stage Manager | Lisa Buxbaum, Stacey Zaloga |
+| Assistant Synthesizer Programmer | Hiro Iida |
 | Assistant to John Miller | Jennifer Coolbaugh |
 | Associate Company Manager | Andrew Lieberman, Claire Trempe, Heather Losey, Todd Piskin |
 | Casting | Stephen Kopel, Stephen Kopel C.S.A. |
@@ -3609,8 +3631,11 @@ No guest appearances recorded.
 | General Press Representative | DKC/O&amp;M |
 | Interactive Marketing | Situation Interactive |
 | Marketing | Serino Coyne |
+| Moving Light Programmer | Josh Weitzman |
+| Music Preparation | JoAnn Kane Music Service |
 | Music Preparation Services | JoAnn Kane Music Service |
-| Press Representative | Aaron Meier, Chelsea Nachman, Molly Barnett, O+M Co, Pete Sanders, Rick Miramontez, Sammy Wolfin |
+| Musical Coordinator | John Miller |
+| Press Representative | Aaron Meier, Chelsea Nachman, Molly Barnett, Pete Sanders, Rick Miramontez, Sammy Wolfin |
 | Production Manager | Juniper Street Productions |
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | Jon Krause, Peter Hanson |

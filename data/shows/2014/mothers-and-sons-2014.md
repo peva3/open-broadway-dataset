@@ -202,23 +202,23 @@ people:
       name: "Nevin Steinberg"
       person_id: "84483"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Kacie Hultgren"
       person_id: "61681"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "China Lee"
       person_id: "17620"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Rob Ross"
       person_id: "93623"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Jason Crystal"
       person_id: "53112"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Palmer Hefferan"
       person_id: "86579"
   producers:
@@ -282,27 +282,6 @@ people:
     - role: "Producer"
       name: "Susan Dietz"
       person_id: "pbp-susandietz"
-    - role: "Producer"
-      name: "Paula Wagner & Debbie Bisno"
-      person_id: "ibdbp-paulawagnerdebbiebisno"
-    - role: "Producer"
-      name: "Barbara Freitag & Loraine Alterman Boyle"
-      person_id: "ibdbp-barbarafreitaglorainealtermanboyle"
-    - role: "Producer"
-      name: "LAMS Productions"
-      person_id: "ibdbp-lamsproductions"
-    - role: "Producer"
-      name: "Mark Lee & Ed Filipowski"
-      person_id: "ibdbp-markleeedfilipowski"
-    - role: "Producer"
-      name: "Roberta Pereira/Brunish-Trinchero"
-      person_id: "ibdbp-robertapereirabrunishtrinchero"
-    - role: "Producer"
-      name: "Tom Smedes and Peter Stern"
-      person_id: "ibdbp-tomsmedesandpeterstern"
-    - role: "Producer"
-      name: "Jack Thomas/Susan Dietz"
-      person_id: "ibdbp-jackthomassusandietz"
   crew:
     - role: "press representative"
       name: "OM Co"
@@ -355,12 +334,12 @@ people:
     - role: "Production Photographer"
       name: "Joan Marcus"
       person_id: "55972"
+    - role: "Moving Light Programmer"
+      name: "Alex Fogel"
+      person_id: "2486"
     - role: "Company Manager"
       name: "Edward Nelson"
       person_id: "28171"
-    - role: "Press Representative"
-      name: "O+M Co"
-      person_id: "85596"
     - role: "Casting"
       name: "Tara Rubin Casting"
       person_id: "103089"
@@ -676,15 +655,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Sound Design | Palmer Hefferan |
+| Assistant Sound Design by | Palmer Hefferan |
 | Assistant Sound Designer | Palmer Hefferan |
-| Associate Costume Design | China Lee |
+| Associate Costume Design by | China Lee |
 | Associate Costume Designer | China Lee |
-| Associate Lighting Design | Rob Ross |
+| Associate Lighting Design by | Rob Ross |
 | Associate Lighting Designer | Rob Ross |
-| Associate Scenic Design | Kacie Hultgren |
+| Associate Scenic Design by | Kacie Hultgren |
 | Associate Scenic Designer | Kacie Hultgren |
-| Associate Sound Design | Jason Crystal |
+| Associate Sound Design by | Jason Crystal |
 | Associate Sound Designer | Jason Crystal |
 | Costume Design | Jess Goldstein |
 | Costume Designer | Jess Goldstein |
@@ -703,7 +682,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Barbara Freitag, Barbara Freitag & Loraine Alterman Boyle, Brisa Trinchero, Corey Brunish, Debbie Bisno, Hunter Arnold, Jack Thomas, Jack Thomas/Susan Dietz, Ken Davenport, LAMS Productions, LAMS Productions, Inc., Loraine Alterman Boyle, Mark Lee & Ed Filipowski, Mark Lee &amp; Ed Filipowski, Paul Boskind, Paula Wagner, Paula Wagner & Debbie Bisno, Peter Stern, Roberta Pereira, Roberta Pereira/Brunish-Trinchero, Roy Furman, Sanford Robertson, Susan Dietz, Tom Kirdahy, Tom Smedes, Tom Smedes and Peter Stern |
+| Producer | Barbara Freitag, Brisa Trinchero, Corey Brunish, Debbie Bisno, Hunter Arnold, Jack Thomas, Ken Davenport, LAMS Productions, Inc., Loraine Alterman Boyle, Mark Lee &amp; Ed Filipowski, Paul Boskind, Paula Wagner, Peter Stern, Roberta Pereira, Roy Furman, Sanford Robertson, Susan Dietz, Tom Kirdahy, Tom Smedes |
 | producer | Paula Wagner |
 
 ## Stage Crew
@@ -718,7 +697,8 @@ No music credits recorded.
 | General Press Representative | DKC/O&amp;M |
 | Interactive Marketing | SPOTCo, Inc. |
 | Marketing | DTE Agency, SPOTCo, Inc. |
-| Press Representative | Andy Snyder, Michael Jorgensen, O+M Co, Rick Miramontez, Scott Braun |
+| Moving Light Programmer | Alex Fogel |
+| Press Representative | Andy Snyder, Michael Jorgensen, Rick Miramontez, Scott Braun |
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | James Harker |
 | Stage Manager | Bethany Russell |

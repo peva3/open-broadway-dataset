@@ -241,7 +241,7 @@ people:
     - department: "design"
       role: "Associate Set Designer"
       name: "David Swayze"
-      person_id: "pbp-davidswayze"
+      person_id: "ibdbp-davidswayze"
     - department: "design"
       role: "Associate Costume Designer"
       name: "Mitchell Bloom"
@@ -262,6 +262,54 @@ people:
       role: "Assistant Sound Designer"
       name: "Catherine D Mardis"
       person_id: "15353"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Robert Charles Vallance"
+      person_id: "95034"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Emily Beck"
+      person_id: "30667"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "David Swayze"
+      person_id: "ibdbp-davidswayze"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Mitchell Bloom"
+      person_id: "81186"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Michael P Jones"
+      person_id: "79038"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Simon Matthews"
+      person_id: "100289"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "David Bullard"
+      person_id: "21571"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Catherine Mardis"
+      person_id: "ibdbp-catherinemardis"
   producers:
     - role: "producer"
       name: "USA OSTAR Theatricals"
@@ -351,6 +399,21 @@ people:
     - role: "Company Manager"
       name: "Sean Free"
       person_id: "99131"
+    - role: "Casting"
+      name: "Ilene Starger C.S.A."
+      person_id: "48134"
+    - role: "Press Representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "Advertising"
+      name: "rave!"
+      person_id: "ibdbp-rave"
+    - role: "Press Associate"
+      name: "Bill Coyle"
+      person_id: "ibdbp-billcoyle"
+    - role: "Press Associate"
+      name: "Joe Perrotta"
+      person_id: "56464"
   orchestra:
     - instrument: "Shubert Organization Creative Projects Director"
       performer: "D.S. Moynihan"
@@ -638,15 +701,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design by | Michael P Jones |
 | Assistant Lighting Designer | Michael Jones |
+| Assistant Sound Design by | Catherine Mardis, David Bullard, Simon Matthews |
 | Assistant Sound Designer | Catherine D Mardis, David Bullard, Simon Matthews |
+| Associate Costume Design by | Mitchell Bloom |
 | Associate Costume Designer | Mitchell Bloom |
+| Associate Scenic Design by | David Swayze, Emily Beck |
 | Associate Set Designer | David Swayze, Emily Beck |
 | Costume Design | Santo Loquasto |
+| Costume Designer | Santo Loquasto |
 | Hair Design | Robert Charles Vallance |
+| Hair and Wig Designer | Robert Charles Vallance |
 | Lighting Design | Natasha Katz |
+| Lighting Designer | Natasha Katz |
 | Scenic Design | Santo Loquasto |
+| Scenic Designer | Santo Loquasto |
 | Sound Design | Dan Moses Schreier |
+| Sound Designer | Dan Moses Schreier |
 | Wig Design | Robert Charles Vallance |
 | assistant lighting designer | Michael Jones |
 | assistant sound designer | Simon Matthews |
@@ -668,13 +740,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Rave Advertising |
-| Casting | Ilene Starger |
+| Advertising | Rave Advertising, rave! |
+| Casting | Ilene Starger, Ilene Starger C.S.A. |
 | Company Manager | Lane Marsh, Sean Free |
 | General Manager | Stuart Thompson |
 | General Press Representative | Barlow Hartman |
 | Marketing | The Nancy Richards Group |
-| Press Representative | Bill Coyle, John Barlow, Michael Hartman |
+| Press Associate | Bill Coyle, Joe Perrotta |
+| Press Representative | Barlow Hartman Public Relations, Bill Coyle, John Barlow, Michael Hartman |
 | Production Manager | O'Donovan &amp; Bradford |
 | Production Stage Manager | Arthur Gaffin |
 | Promotions | The Nancy Richards Group |
@@ -756,6 +829,7 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/dance-of-death-12939): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

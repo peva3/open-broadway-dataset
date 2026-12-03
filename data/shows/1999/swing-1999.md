@@ -360,6 +360,54 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Mark Arvin"
+      person_id: "74568"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Stacia Fernandez"
+      person_id: "100755"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Rachel Lafer"
+      person_id: "pbp-rachellafer"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Lorin Latarro"
+      person_id: "68668"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Holly Raye"
+      person_id: "pbp-hollyraye"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jermaine R Rembert"
+      person_id: "54771"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jonathan Stahl"
+      person_id: "pbp-jonathanstahl"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Derrick Williams"
+      person_id: "23160"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -443,6 +491,10 @@ people:
       role: "Music Arrangements"
       name: "Jon C. Cowherd"
       person_id: "pbp-jonccowherd"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Harold Wheeler"
+      person_id: "43476"
     - department: "writing"
       role: "conceiver"
       name: "\"i\" Paul Kelly"
@@ -499,6 +551,18 @@ people:
       role: "West Coast Casting Director"
       name: "Pamela Cooper"
       person_id: "86623"
+    - department: "direction"
+      role: "Associate Choreographer and Lindy Specialist"
+      name: "Ryan Francois"
+      person_id: "97532"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Scott Fowler"
+      person_id: "98974"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Rod McCune"
+      person_id: "95264"
     - department: "design"
       role: "associate costume designer"
       name: "Christine Field"
@@ -595,6 +659,54 @@ people:
       role: "Assistant Lighting Designer"
       name: "Michael Jones"
       person_id: "78820"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Thomas Lynch"
+      person_id: "104615"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Jeff Nellis"
+      person_id: "54208"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Michael Jones"
+      person_id: "78820"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Jennifer Arnold"
+      person_id: "pbp-jenniferarnold"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Christine Field"
+      person_id: "17921"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Robert J Martin"
+      person_id: "94291"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Melissa Schlachtmeyer"
+      person_id: "78115"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Janet Smith"
+      person_id: "52948"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Martin Vreeland"
+      person_id: "75385"
   producers:
     - role: "producer (in association with)"
       name: "James D Stern"
@@ -641,6 +753,9 @@ people:
     - role: "Associate Producer"
       name: "Judith Marinoff"
       person_id: "pbp-judithmarinoff"
+    - role: "Producer"
+      name: "Thomas Viertel"
+      person_id: "104792"
   crew:
     - role: "technical supervisor"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -810,6 +925,24 @@ people:
     - role: "Promotions"
       name: "Keith Hurd"
       person_id: "62987"
+    - role: "Technical Supervisor"
+      name: "Elliot Bertoni"
+      person_id: "ibdbp-elliotbertoni"
+    - role: "Technical Supervisor"
+      name: "Eric Hansen"
+      person_id: "ibdbp-erichansen"
+    - role: "Casting Consultant"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "Press Representative"
+      name: "Helene Davis Publicity"
+      person_id: "45777"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Publicity and"
+      name: "The Walton Group"
+      person_id: "103955"
   orchestra:
     - instrument: "bass"
       performer: "Conrad Korsch"
@@ -1577,6 +1710,14 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Kevin Michael Gaudin | Understudy/Swing |
 | Swing | Kristine Bendul | Understudy/Swing |
 | Swing | Rod McCune | Understudy/Swing |
+| Understudy/Swing | Stacia Fernandez | Understudy/Swing |
+| Understudy/Swing | Derrick Williams | Understudy/Swing |
+| Understudy/Swing | Jermaine R Rembert | Understudy/Swing |
+| Understudy/Swing | Lorin Latarro | Understudy/Swing |
+| Understudy/Swing | Mark Arvin | Understudy/Swing |
+| Understudy/Swing | Holly Raye | Understudy/Swing |
+| Understudy/Swing | Jonathan Stahl | Understudy/Swing |
+| Understudy/Swing | Rachel Lafer | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1605,6 +1746,7 @@ No guest appearances recorded.
 | Musical Director | Jonathan Smith |
 | Musical Supervisor | Michael Rafter |
 | Orchestrations | Harold Wheeler |
+| Orchestrator | Harold Wheeler |
 | associate conductor | Doug Oberhamer |
 | composer/lyricist | Bob Wills |
 | lyricist (additional) | Lynne Taylor Corbett |
@@ -1619,7 +1761,9 @@ No guest appearances recorded.
 | "Boogie Woogie Country" Choreographer | Laureen Baldovi, Robert Royston |
 | "Jumpin' at the Woodside" and "Shout and Feel It" Choreographer | Jenny Thomas |
 | "Jumpin' at the Woodside" and "Shout and Feel It" Choreographer / Lindy Specialist | Ryan Francois |
+| Associate Choreographed by | Rod McCune, Scott Fowler |
 | Associate Choreographer | Rod McCune, Ryan Francois, Scott Fowler |
+| Associate Choreographer and Lindy Specialist | Ryan Francois |
 | Choreographer | Lynne Taylor Corbett |
 | Director | Lynne Taylor Corbett |
 | West Coast Casting Director | Pamela Cooper |
@@ -1632,16 +1776,25 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Laura Oppenheimer, Melissa Schlachtmeyer, Robert J Martin |
+| Assistant Costume Design by | Melissa Schlachtmeyer, Robert J Martin |
+| Assistant Lighting Design by | Jeff Nellis, Michael Jones |
 | Assistant Lighting Designer | Jeff Nellis, Michael Jones |
 | Associate Costume Design | Christine Field, Jennifer Arnold |
+| Associate Costume Design by | Christine Field, Jennifer Arnold |
+| Associate Lighting Design by | Martin Vreeland |
 | Associate Lighting Designer | Martin Vreeland |
 | Associate Sound Design | Janet Smith |
+| Associate Sound Design by | Janet Smith |
 | Costume Design | William Ivey Long |
+| Costume Designer | William Ivey Long |
 | Hair Stylist | Wendy Evans |
 | Lighting Design | Kenneth Posner |
+| Lighting Designer | Kenneth Posner |
 | Make-Up Design | Wendy Evans |
 | Scenic Design | Thomas Lynch |
+| Scenic Designer | Thomas Lynch |
 | Sound Design | Peter Fitzgerald |
+| Sound Designer | Peter Fitzgerald |
 | assistant costume designer | Melissa Schlachtmeyer |
 | assistant lighting designer | Jeff Nellis |
 | associate costume designer | Christine Field |
@@ -1657,7 +1810,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Hankyu Group, Judith Marinoff, Mars Theatrical Productions, TV Asahi |
-| Producer | Jujamcyn Theaters, Lorie Cowen Levy, Marc Routh, Richard Frankel, Stanley Shopkorn, Steven Baruch, Tom Viertel |
+| Producer | Jujamcyn Theaters, Lorie Cowen Levy, Marc Routh, Richard Frankel, Stanley Shopkorn, Steven Baruch, Thomas Viertel, Tom Viertel |
 | associate producer | Mars Theatrical Productions |
 | producer | Thomas Viertel |
 | producer (in association with) | James D Stern, PACE Theatrical Group |
@@ -1666,13 +1819,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Adriana Sanchez |
 | Assistant Dance Captain | Beverly Durand |
 | Assistant Stage Manager | Adam John Hunter, Donna A Drake |
 | Assistant to Mr. Lynch | Bryan Johnson, David Blankenship, Jim Feng, Matthew Bliss |
 | Assistant to Ms. Taylor-Corbett | Rod McCune |
 | Casting | Carol Hanzel |
+| Casting Consultant | Johnson Liff Associates |
 | Casting Consultants | Johnson Liff Associates |
 | Company Manager | Kim Sellon |
 | Dance Captain | Rod McCune |
@@ -1681,16 +1835,17 @@ No guest appearances recorded.
 | Marketing | TMG - The Marketing Group, The Walton Group |
 | Music Preparation | Emily Grishman Music Preparation |
 | Musical Coordinator | John Miller |
-| Press Representative | Ash Curtis, Helene Davis |
+| Press Representative | Ash Curtis, Helene Davis, Helene Davis Publicity |
 | Production Manager | Peter Fulbright |
 | Production Stage Manager | Karen Armstrong |
 | Production Supervisor | Jerry Zaks |
 | Promotions | Keith Hurd, Leanne Schanzer Promotions |
+| Publicity and | The Walton Group |
 | Rehearsal Assistant to Mr. Zaks | Marc Bruni |
 | Rehearsal Assistant to Ms. Taylor-Corbett | Lynn R. Camilo |
 | Stage Manager | Tripp Phillips |
 | Synthesizer Programmer | Andrea Pejrolo, Richard Sussman |
-| Technical Supervisor | Tech Production Services, Inc. |
+| Technical Supervisor | Elliot Bertoni, Eric Hansen, Tech Production Services, Inc. |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Donna A Drake |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1837,6 +1992,7 @@ Some of the songs have new lyrics, but most are well-known swing-era hits, inclu
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Swing!](https://en.wikipedia.org/wiki/Swing%21) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/swing-st-james-theatre-vault-0000004171): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/swing-10705): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

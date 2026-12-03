@@ -214,12 +214,20 @@ people:
       role: "Music Supervisor"
       name: "Alex Weston"
       person_id: "pbp-alexweston"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Alex Weston"
+      person_id: "pbp-alexweston"
     - department: "writing"
       role: "playwright"
       name: "William Shakespeare"
       person_id: "111483"
     - department: "writing"
       role: "Playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Writer"
       name: "William Shakespeare"
       person_id: "111483"
     - department: "direction"
@@ -306,6 +314,54 @@ people:
       role: "Associate Sound Designer"
       name: "Alex Neumann"
       person_id: "2527"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Miriam Buether"
+      person_id: "80375"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jane Cox"
+      person_id: "52524"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Jerome Martin"
+      person_id: "54823"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Nick Solyom"
+      person_id: "84715"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Alex Neumann"
+      person_id: "2527"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Brian Webb"
+      person_id: "12969"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Tess James"
+      person_id: "pbp-tessjames"
   producers:
     - role: "producer"
       name: "Candy Spelling"
@@ -379,6 +435,12 @@ people:
     - role: "Associate Producer"
       name: "Jillian Robbins"
       person_id: "55428"
+    - role: "Producer"
+      name: "No Guarantees"
+      person_id: "ibdbp-noguarantees"
+    - role: "Producer"
+      name: "The John Gore Organization"
+      person_id: "ibdbp-thejohngoreorganization"
   crew:
     - role: "Music Preparation and Copying"
       name: "Cory Davis"
@@ -434,6 +496,30 @@ people:
     - role: "Production Photographer"
       name: "Brigitte Lacombe"
       person_id: "13003"
+    - role: "Moving Light Programmer"
+      name: "Jonah Camiel"
+      person_id: "ibdbp-jonahcamiel"
+    - role: "General Manager"
+      name: "Joey+Parnes+Productions"
+      person_id: "56666"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Musical Coordinator"
+      name: "Seymour Red Press"
+      person_id: "99389"
+    - role: "Casting"
+      name: "Caparelliotis Casting"
+      person_id: "14156"
+    - role: "Advertising"
+      name: "BLT Communications, Inc."
+      person_id: "ibdbp-bltcommunicationsinc"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Assistant Vocal Coach"
+      name: "Julie Congress"
+      person_id: "pbp-juliecongress"
   orchestra:
     - instrument: "Violin"
       performer: "Cenovia Cummins"
@@ -450,6 +536,10 @@ people:
     - instrument: "Cello"
       performer: "Stephanie Cummins"
       person_id: "101128"
+      chair: null
+    - instrument: "Viola"
+      performer: "Chris Cardona"
+      person_id: "ibdbp-chriscardona"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -748,6 +838,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Music Supervisor | Alex Weston |
+| Musical Supervisor | Alex Weston |
 
 ## Direction and Choreography
 
@@ -763,17 +854,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design by | Tess James |
 | Assistant Lighting Designer | Tess James |
+| Assistant Scenic Design by | Brian Webb |
 | Assistant Scenic Designer | Brian Webb |
+| Associate Costume Design by | Matthew Pachtman |
 | Associate Costume Designer | Matthew Pachtman |
+| Associate Lighting Design by | Nick Solyom |
 | Associate Lighting Designer | Nick Solyom |
+| Associate Scenic Design by | Jerome Martin |
 | Associate Scenic Designer | Jerome Martin |
+| Associate Sound Design by | Alex Neumann |
 | Associate Sound Designer | Alex Neumann |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
+| Hair Designer | Campbell Young Associates |
 | Hair and Makeup Design | Campbell Young Associates, Luc Verschueren |
 | Lighting Design | Jane Cox |
+| Lighting Designer | Jane Cox |
+| Make-up Designer | Campbell Young Associates |
 | Scenic Design | Miriam Buether |
+| Scenic Designer | Miriam Buether |
 | Sound Design | Scott Lehrer |
+| Sound Designer | Scott Lehrer |
 | costume designer | Ann Roth |
 | lighting designer | Jane Cox |
 | scenic designer | Miriam Buether |
@@ -785,7 +888,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Jillian Robbins |
 | Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
-| Producer | Adam Rodner, Al Nocciolino, Barbara Manocherian, Candy Spelling, Eli Bush, James L Nederlander, Jamie deRoy, Jay Alix &amp; Una Jackman, John Gore Organization, Len Blavatnik, No Guarantees Productions, Rosalind Productions, Inc., Scott Rudin, Stephanie P McClelland, The Shubert Organization, True Love Productions, Universal Theatrical Group, Wendy Federman |
+| Producer | Adam Rodner, Al Nocciolino, Barbara Manocherian, Candy Spelling, Eli Bush, James L Nederlander, Jamie deRoy, Jay Alix &amp; Una Jackman, John Gore Organization, Len Blavatnik, No Guarantees, No Guarantees Productions, Rosalind Productions, Inc., Scott Rudin, Stephanie P McClelland, The John Gore Organization, The Shubert Organization, True Love Productions, Universal Theatrical Group, Wendy Federman |
 | associate producer | Jillian Robbins |
 | producer | Candy Spelling |
 
@@ -793,14 +896,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | BLT Communications, SpotCo |
+| Advertising | BLT Communications, BLT Communications, Inc., SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Dylan Glen |
 | Assistant Stage Manager | Mariah P. Mackenzie |
+| Assistant Vocal Coach | Julie Congress |
+| Casting | Caparelliotis Casting |
 | Company Manager | Lizbeth Cone |
 | Digital Marketing Consultant | Ian Tarbert, Tyler Fowler |
 | Fight Captain | Ian Lassiter |
+| General Manager | Joey+Parnes+Productions |
+| Moving Light Programmer | Jonah Camiel |
 | Music Preparation and Copying | Cory Davis |
+| Musical Coordinator | Seymour Red Press |
 | Press Representative | DKC/O&amp;M, Marie Bshara, Rick Miramontez |
+| Production Manager | Aurora Productions |
 | Production Photographer | Brigitte Lacombe |
 | Production Props Supervisor | Claire Rufiange, Ray Wetmore |
 | Production Stage Manager | Kevin Bertolacci |
@@ -812,7 +921,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Cello | Stephanie Cummins |
-| Viola | Christopher Cardona |
+| Viola | Chris Cardona, Christopher Cardona |
 | Violin | Cenovia Cummins, Martin Agee |
 
 ## Other Credits
@@ -882,6 +991,7 @@ Regan declares she will marry Edmund, not knowing she has been poisoned by Goner
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [King Lear](https://en.wikipedia.org/wiki/King_Lear) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/king-learcort-theatre-2018-2019): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/king-lear-519767): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

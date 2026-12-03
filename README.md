@@ -13,7 +13,7 @@ that the 2020 cut-off had marked never-opened. 3,561 have a matched Wikipedia
 article (2,314 with a plot section), a further 652 carry a Playbill
 synopsis, 1,674 have a weekly box-office series (1948–1961 supplied by
 Variety's printed reports), 2,191 have structured award records (Tony and other
-New York award bodies), and 7,078 carry cast credits (2,501 with understudies or
+New York award bodies), and 7,080 carry cast credits (2,505 with understudies or
 swings).
 The front end comes after the dataset is populated.
 

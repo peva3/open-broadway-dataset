@@ -308,6 +308,10 @@ people:
       role: "Roundabout Founding Director"
       name: "Gene Feist"
       person_id: "37932"
+    - department: "direction"
+      role: "Roundabout Adams Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
     - department: "design"
       role: "lighting designer"
       name: "Christopher Akerlind"
@@ -393,7 +397,7 @@ people:
       name: "Matt Hubbs"
       person_id: "76591"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Leah J Loukas"
       person_id: "65498"
     - department: "design"
@@ -401,31 +405,31 @@ people:
       name: "Leah J Loukas"
       person_id: "65498"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Amy Price"
       person_id: "pbp-amyprice"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Brandon Stirling Baker"
       person_id: "ibdbp-brandonstirlingbaker"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Stephen Dee"
       person_id: "pbp-stephendee"
     - department: "design"
-      role: "Associate Hair Design"
+      role: "Associate Hair Design by"
       name: "Kaitlyn Adams"
       person_id: "pbp-kaitlynadams"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Caleb Levengood"
       person_id: "13994"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Cate McCrea"
       person_id: "ibdbp-catemccrea"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Jacob Chasman-Beck"
       person_id: "pbp-jacobchasmanbeck"
   producers:
@@ -496,6 +500,9 @@ people:
     - role: "General Manager, Roundabout Theatre Company"
       name: "Sydney Beers"
       person_id: "102516"
+    - role: "Moving Light Programmer"
+      name: "Kevin Wilson"
+      person_id: "63728"
     - role: "\"Time and the Conways\" General Manager"
       name: "Denise Cooper"
       person_id: "22954"
@@ -508,15 +515,15 @@ people:
     - role: "Casting"
       name: "Jillian Cimini, C.S.A."
       person_id: "ibdbp-jillianciminicsa"
-    - role: "Press Representative"
-      name: "Polk  Co"
-      person_id: "90270"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
     - role: "Interactive Marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -741,6 +748,7 @@ No music credits recorded.
 | Executive Director, Roundabout Theatre Company | Julia C Levy |
 | Fight Director | Thomas Schall |
 | Founding Director, Roundabout Theatre Company | Gene Feist |
+| Roundabout Adams Associate Artistic Director | Scott Ellis |
 | Roundabout Director of Development | Christopher Nave, CFRE |
 | Roundabout Director of Marketing | Elizabeth Kandel |
 | Roundabout Founding Director | Gene Feist |
@@ -753,22 +761,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Jacob Chasman-Beck |
+| Assistant Lighting Design by | Jacob Chasman-Beck |
 | Assistant Lighting Designer | Jacob Chasman-Beck |
-| Assistant Scenic Design | Caleb Levengood, Cate McCrea |
+| Assistant Scenic Design by | Caleb Levengood, Cate McCrea |
 | Assistant Set Designer | Caleb Levengood, Catherine A. McCrea |
-| Associate Costume Design | Amy Price |
+| Associate Costume Design by | Amy Price |
 | Associate Costume Designer | Amy Price |
-| Associate Hair Design | Kaitlyn Adams |
+| Associate Hair Design by | Kaitlyn Adams |
 | Associate Hair Designer | Kaitlyn Adams |
-| Associate Lighting Design | Brandon Stirling Baker |
+| Associate Lighting Design by | Brandon Stirling Baker |
 | Associate Lighting Designer | Brandon Baker |
-| Associate Sound Design | Stephen Dee |
+| Associate Sound Design by | Stephen Dee |
 | Associate Sound Designer | Stephen Dee |
 | Costume Design | Paloma Young |
 | Costume Designer | Paloma Young |
 | Hair and Wig Design | Leah J Loukas |
-| Hair and Wig Design by | Leah J Loukas |
+| Hair and Wig Designer | Leah J Loukas |
 | Lighting Design | Christopher Akerlind |
 | Lighting Designer | Christopher Akerlind |
 | Make-up Designer | Leah J Loukas |
@@ -800,11 +808,13 @@ No music credits recorded.
 | Assistant Stage Manager | Stephen Milosevich |
 | Casting | Jillian Cimini, Jillian Cimini, C.S.A., Jim Carnahan, Jim Carnahan C.S.A. |
 | Company Manager | Lee Poulin |
+| Dialect Coach | Deborah Hecht |
 | General Manager | Denise Cooper |
 | General Manager, Roundabout Theatre Company | Sydney Beers |
 | General Press Representative | Polk &amp; Co. |
 | Interactive Marketing | Situation Interactive |
-| Press Representative | Jeffrey Fauver, Jessica Johnson, Maral Chouljian, Matt Polk, Polk  Co |
+| Moving Light Programmer | Kevin Wilson |
+| Press Representative | Jeffrey Fauver, Jessica Johnson, Maral Chouljian, Matt Polk |
 | Production Manager | Aurora Productions |
 | Production Photographer | Joan Marcus |
 | Production Properties Supervisor | Kathy FabianPropstar |

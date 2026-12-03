@@ -305,23 +305,23 @@ people:
       name: "Paul Huntley"
       person_id: "87708"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Warren Karp"
       person_id: "109519"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Tracy Christensen"
       person_id: "106065"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Driscoll Otto"
       person_id: "25845"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Jill Bc Du Boff"
       person_id: "55367"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Sam Doerr"
       person_id: "98071"
   producers:
@@ -413,6 +413,9 @@ people:
     - role: "Roundabout General Manager"
       name: "Sydney Beers"
       person_id: "102516"
+    - role: "Associate General Manager"
+      name: "Maggie Cantrick"
+      person_id: "ibdbp-maggiecantrick"
     - role: "Company Manager"
       name: "Carly DiFulvio"
       person_id: "14574"
@@ -635,15 +638,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Sound Design | Sam Doerr |
+| Assistant Sound Design by | Sam Doerr |
 | Assistant Sound Designer | Sam Doerr |
-| Associate Costume Design | Tracy Christensen |
+| Associate Costume Design by | Tracy Christensen |
 | Associate Costume Designer | Tracy Christensen |
-| Associate Lighting Design | Driscoll Otto |
+| Associate Lighting Design by | Driscoll Otto |
 | Associate Lighting Designer | Driscoll Otto |
-| Associate Scenic Design | Warren Karp |
+| Associate Scenic Design by | Warren Karp |
 | Associate Scenic Designer | Warren Karp |
-| Associate Sound Design | Jill Bc Du Boff |
+| Associate Sound Design by | Jill Bc Du Boff |
 | Associate Sound Designer | Jill Bc Du Boff |
 | Costume Design | Michael Krass |
 | Costume Designer | Michael Krass |
@@ -682,6 +685,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
+| Associate General Manager | Maggie Cantrick |
 | Casting | Jim Carnahan C.S.A. |
 | Company Manager | Carly DiFulvio, Carly DiFulvio Allen |
 | Dialect Coach | Deborah Hecht |

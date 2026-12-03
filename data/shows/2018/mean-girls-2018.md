@@ -478,62 +478,20 @@ people:
       start: null
       end: null
     - character: "Understudy/Swing"
-      performer: "Aaron Alcarez"
-      person_id: "ibdbp-aaronalcarez"
+      performer: "Aaron Alcaraz"
+      person_id: "pbp-aaronalcaraz"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Darius Barnes"
+      person_id: "21275"
       covers: null
       start: null
       end: null
     - character: "Understudy/Swing"
       performer: "Maria Briggs"
       person_id: "pbp-mariabriggs"
-      covers: null
-      start: null
-      end: null
-    - character: "Understudy/Swing"
-      performer: "Patrick Garr"
-      person_id: "pbp-patrickgarr"
-      covers: null
-      start: null
-      end: null
-    - character: "Regina George, Gretchen Wieners"
-      performer: "Cailen Fu"
-      person_id: "pbp-cailenfu"
-      covers: null
-      start: null
-      end: null
-    - character: "Ms. Norbury, Cady Heron, Mrs. George, Janis Sarkisian, Mrs. Heron"
-      performer: "Olivia Kaufmann"
-      person_id: "pbp-oliviakaufmann"
-      covers: null
-      start: null
-      end: null
-    - character: "Damian Hubbard"
-      performer: "Darius Barnes"
-      person_id: "21275"
-      covers: null
-      start: null
-      end: null
-    - character: "Damian Hubbard"
-      performer: "Drew Redington"
-      person_id: "25832"
-      covers: null
-      start: null
-      end: null
-    - character: "Aaron Samuels"
-      performer: "Jake Swain"
-      person_id: "pbp-jakeswain"
-      covers: null
-      start: null
-      end: null
-    - character: "Kevin Gnapoor"
-      performer: "Daryl Tofa"
-      person_id: "pbp-daryltofa"
-      covers: null
-      start: null
-      end: null
-    - character: "Ms. Duvall"
-      performer: "Bria Jené Williams"
-      person_id: "pbp-briajenewilliams"
       covers: null
       start: null
       end: null
@@ -546,6 +504,12 @@ people:
     - character: "Understudy/Swing"
       performer: "Ixchel Cuellar"
       person_id: "pbp-ixchelcuellar"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Patrick Garr"
+      person_id: "pbp-patrickgarr"
       covers: null
       start: null
       end: null
@@ -573,9 +537,51 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Regina George, Gretchen Wieners"
+      performer: "Cailen Fu"
+      person_id: "pbp-cailenfu"
+      covers: null
+      start: null
+      end: null
+    - character: "Ms. Norbury, Cady Heron, Mrs. George, Janis Sarkisian, Mrs. Heron"
+      performer: "Olivia Kaufmann"
+      person_id: "pbp-oliviakaufmann"
+      covers: null
+      start: null
+      end: null
     - character: "Cady Heron, Mrs. Heron / Ms. Norbury / Mrs. George, Janis Sarkisian"
       performer: "Danielle Wade"
       person_id: "pbp-daniellewade"
+      covers: null
+      start: null
+      end: null
+    - character: "Janis Sarkisian"
+      performer: "Lily Kaufmann"
+      person_id: "pbp-lilykaufmann"
+      covers: null
+      start: null
+      end: null
+    - character: "Damian Hubbard"
+      performer: "Drew Redington"
+      person_id: "25832"
+      covers: null
+      start: null
+      end: null
+    - character: "Aaron Samuels"
+      performer: "Jake Swain"
+      person_id: "pbp-jakeswain"
+      covers: null
+      start: null
+      end: null
+    - character: "Kevin Gnapoor"
+      performer: "Daryl Tofa"
+      person_id: "pbp-daryltofa"
+      covers: null
+      start: null
+      end: null
+    - character: "Ms. Duvall"
+      performer: "Bria Jené Williams"
+      person_id: "pbp-briajenewilliams"
       covers: null
       start: null
       end: null
@@ -643,7 +649,7 @@ people:
       name: "Nell Benjamin"
       person_id: "84197"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "John Clancy"
       person_id: "57126"
     - department: "music"
@@ -698,6 +704,10 @@ people:
       role: "Fight Director"
       name: "Thomas Schall"
       person_id: "104739"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "John MacInnis"
+      person_id: "58035"
     - department: "direction"
       role: "Marketing Director"
       name: "Micah Frank"
@@ -819,39 +829,39 @@ people:
       name: "Milagros Medina Cerdeira"
       person_id: "79680"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Orit Jacoby Carroll"
       person_id: "86143"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Tricia Barsamian"
       person_id: "106162"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Joel Shier"
       person_id: "56614"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Cody Spencer"
       person_id: "19254"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Gabriel Firestone"
       person_id: "pbp-gabrielfirestone"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Stephen Davan"
       person_id: "101239"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "AC Gottlieb"
       person_id: "pbp-acgottlieb"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Jon Goldman"
       person_id: "59031"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Mike Tracey"
       person_id: "pbp-miketracey"
   producers:
@@ -1030,6 +1040,9 @@ people:
     - role: "Associate Company Manager"
       name: "Alexa Bishop"
       person_id: "pbp-alexabishop"
+    - role: "Lighting Programmer"
+      name: "David John Arch"
+      person_id: "ibdbp-davidjohnarch"
     - role: "General Manager"
       name: "Thompson Turner Productions"
       person_id: "104838"
@@ -1045,6 +1058,12 @@ people:
     - role: "Production Stage Manager"
       name: "Holly Coombs"
       person_id: "47140"
+    - role: "Musical Coordinator"
+      name: "Howard Joines"
+      person_id: "47447"
+    - role: "Ableton Live/Max Systems Music Programmer"
+      name: "Christopher D. Petti"
+      person_id: "pbp-christopherdpetti"
     - role: "Casting"
       name: "Bethany Knox C.S.A."
       person_id: "10360"
@@ -2515,13 +2534,13 @@ Roles are alphabetical; the source does not preserve billing order.
 | Aaron Samuels | Jake Swain | Understudy/Swing |
 | Cady Heron, Mrs. Heron / Ms. Norbury / Mrs. George, Janis Sarkisian | Danielle Wade | Understudy/Swing |
 | Cady Heron; Regina George; Karen Smith | Jonalyn Saxer | Understudy/Swing |
-| Damian Hubbard | Darius Barnes | Understudy/Swing |
 | Damian Hubbard | Drew Redington | Understudy/Swing |
 | Damian Hubbard | DeMarius R. Copes | Understudy/Swing |
 | Damian Hubbard; Mr. Duvall | Brendon Stimson | Understudy/Swing |
 | Gretchen Wieners; Karen Smith | Zurin Villanueva | Understudy/Swing |
 | Janis Sarkisian | Gianna Yanelli | Understudy/Swing |
 | Janis Sarkisian | Riza Takahashi | Understudy/Swing |
+| Janis Sarkisian | Lily Kaufmann | Understudy/Swing |
 | Janis Sarkisian; Cady Heron; Mrs. Heron; Ms. Norbury; Mrs. George; Gretchen Wieners | Tee Boyich | Understudy/Swing |
 | Kevin Gnapoor | Daryl Tofa | Understudy/Swing |
 | Kevin Gnapoor | Nikhil Saboo | Understudy/Swing |
@@ -2536,7 +2555,8 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Cady Heron | Becca Petersen | Understudy/Swing |
 | Swing; Kevin Gnapoor | Chris Medlin | Understudy/Swing |
 | Understudy/Swing | Talya Groves | Understudy/Swing |
-| Understudy/Swing | Aaron Alcarez | Understudy/Swing |
+| Understudy/Swing | Darius Barnes | Understudy/Swing |
+| Understudy/Swing | Aaron Alcaraz | Understudy/Swing |
 | Understudy/Swing | Daniel Switzer | Understudy/Swing |
 | Understudy/Swing | Ixchel Cuellar | Understudy/Swing |
 | Understudy/Swing | Maria Briggs | Understudy/Swing |
@@ -2590,9 +2610,9 @@ No guest appearances recorded.
 | Dance and Incidental Music Arrangements | Glen Kelly |
 | Incidental music arrangements by | Glen Kelly |
 | Lyricist | Nell Benjamin |
-| Music orchestrated by | John Clancy |
 | Musical Director | Mary Mitchell Campbell |
 | Orchestrations | John Clancy |
+| Orchestrator | John Clancy |
 | Vocal Arrangements | Jeff Richmond, Mary Mitchell Campbell, Natalie Tenenbaum |
 | Vocal arrangements by | Jeff Richmond, Mary Mitchell Campbell, Natalie Tenenbaum |
 | additional music arrangements | Jeff Richmond |
@@ -2605,6 +2625,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | John MacInnis |
 | Associate Choreographer | John MacInnis |
 | Associate Director | Casey Hushion |
 | Choreographer | Casey Nicholaw |
@@ -2617,21 +2638,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | AC Gottlieb |
+| Assistant Costume Design by | AC Gottlieb |
 | Assistant Costume Designer | AC Gottlieb |
-| Assistant Lighting Design | Jon Goldman |
+| Assistant Lighting Design by | Jon Goldman |
 | Assistant Lighting Designer | Jon Goldman |
-| Assistant Scenic Design | Gabriel Firestone, Stephen Davan |
+| Assistant Scenic Design by | Gabriel Firestone, Stephen Davan |
 | Assistant Scenic Designer | Gabriel Firestone, Stephen Davan |
-| Assistant Sound Design | Mike Tracey |
+| Assistant Sound Design by | Mike Tracey |
 | Assistant Sound Designer | Mike Tracey |
-| Associate Costume Design | Tricia Barsamian |
+| Associate Costume Design by | Tricia Barsamian |
 | Associate Costume Designer | Tricia Barsamian |
-| Associate Lighting Design | Joel Shier |
+| Associate Lighting Design by | Joel Shier |
 | Associate Lighting Designer | Joel Shier |
-| Associate Scenic Design | Orit Jacoby Carroll |
+| Associate Scenic Design by | Orit Jacoby Carroll |
 | Associate Scenic Designer | Orit Jacoby Carroll |
-| Associate Sound Design | Cody Spencer |
+| Associate Sound Design by | Cody Spencer |
 | Associate Sound Designer | Cody Spencer |
 | Associate Video Designer | Ash J Woodward |
 | Costume Design | Gregg Barnes |
@@ -2670,6 +2691,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Abelton Live/Max Systems Programmer | Christopher D. Petti |
+| Ableton Live/Max Systems Music Programmer | Christopher D. Petti |
 | Advertising | SPOTCo, Inc. |
 | Advertising & Marketing | SpotCo |
 | Assistant Dance Captain | Becca Petersen, Iain Young |
@@ -2682,7 +2704,9 @@ No guest appearances recorded.
 | Fight Captain | Chris Medlin, Iain Young |
 | General Manager | Adam J Miller, Rebecca Habel, Thompson Turner Productions |
 | General Press Representative | Aperture Public Relations |
+| Lighting Programmer | David John Arch |
 | Marketing | SPOTCo, Inc. |
+| Musical Coordinator | Howard Joines |
 | Press Representative | Boneau  Bryan Brown, Chris Boneau, Heath Schwartz, Michelle Farabaugh |
 | Production Manager | Aurora Productions |
 | Production Photographer | Joan Marcus, Mary Ellen Matthews |

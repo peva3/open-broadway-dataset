@@ -285,15 +285,15 @@ people:
       name: "Martin Hodgson"
       person_id: "75276"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Zach Murphy"
       person_id: "112462"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Gabriella Ingram"
       person_id: "37452"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Asa Wember"
       person_id: "7450"
   producers:
@@ -324,15 +324,6 @@ people:
     - role: "Original Co-Producer"
       name: "National Theatre"
       person_id: "pbp-nationaltheatre"
-    - role: "Producer"
-      name: "Live Theatre"
-      person_id: "ibdbp-livetheatre"
-    - role: "Producer"
-      name: "Newcastle Theatre"
-      person_id: "84490"
-    - role: "Producer"
-      name: "The National Theatre of Great Britain"
-      person_id: "ibdbp-thenationaltheatreofgreatbritain"
   crew:
     - role: "general press representative"
       name: "Boneau  Bryan Brown"
@@ -397,12 +388,12 @@ people:
     - role: "Production Manager"
       name: "Kurt Gardner"
       person_id: "64216"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
-    - role: "General Press Representative"
-      name: "Boneau  Bryan Brown"
-      person_id: "12374"
     - role: "Press Associate"
       name: "Christine Olver"
       person_id: "17961"
@@ -620,11 +611,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Gabriella Ingram |
+| Assistant Costume Design by | Gabriella Ingram |
 | Assistant Costume Designer | Gabriella Ingram |
-| Assistant Sound Design | Asa Wember |
+| Assistant Sound Design by | Asa Wember |
 | Assistant Sound Designer | Asa Wember |
-| Associate Lighting Design | Zach Murphy |
+| Associate Lighting Design by | Zach Murphy |
 | Associate Lighting Designer | Zach Murphy |
 | Costume Design | Gary McCann |
 | Costume Designer | Gary McCann |
@@ -648,7 +639,7 @@ No music credits recorded.
 | MTC Artistic Line Producer | Lisa McNulty |
 | MTC Executive Producer | Barry Grove |
 | Original Co-Producer | Live Theatre, Newcastle, National Theatre |
-| Producer | Live Theatre, Manhattan+Theatre+Club, Newcastle Theatre, The National Theatre of Great Britain |
+| Producer | Manhattan+Theatre+Club |
 | mtc artistic line producer | Lisa McNulty |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by special arrangement with) | Bob Boyett |
@@ -660,12 +651,12 @@ No music credits recorded.
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
 | Company Manager | Seth Shepsle |
-| General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
+| General Press Representative | Aperture Public Relations |
 | MTC Associate General Manager | Lindsey Sag |
 | MTC General Manager | Florie Seery |
 | MTC Production Manager | Kurt Gardner |
 | Press Associate | Christine Olver |
-| Press Representative | Aaron Meier, Chris Boneau, Christine Olver, Emily Meagher |
+| Press Representative | Aaron Meier, Boneau  Bryan Brown, Chris Boneau, Christine Olver, Emily Meagher |
 | Production Manager | Kurt Gardner |
 | Production Stage Manager | Charles Means |
 | Stage Manager | Elizabeth Moloney |

@@ -232,17 +232,33 @@ people:
       name: "John Gromada"
       person_id: "57599"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Nick Francone"
       person_id: "84663"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Edward Pierce"
       person_id: "28208"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Associate Costume Design by"
+      name: "Anne Kenney"
+      person_id: "5848"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Aaron Spivey"
+      person_id: "504"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Assistant Scenic Design by"
       name: "Tristan Jeffers"
       person_id: "106197"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Bridget O'Connor"
+      person_id: "12989"
   producers:
     - role: "assistant producer"
       name: "Ben West"
@@ -308,14 +324,11 @@ people:
       name: "Terry E Schnuck"
       person_id: "103533"
     - role: "Producer"
-      name: "Michael Filerman/Lynne Peyser"
+      name: "Michael Filerman / Lynne Peyser"
       person_id: "ibdbp-michaelfilermanlynnepeyser"
     - role: "Producer"
-      name: "Ronald Frankel/David Jaroslawicz"
+      name: "Ronald Frankel / David Jaroslawicz"
       person_id: "ibdbp-ronaldfrankeldavidjaroslawicz"
-    - role: "Assistant Producer"
-      name: "Ben West"
-      person_id: "9337"
   crew:
     - role: "special promotions"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -413,12 +426,21 @@ people:
     - role: "Special Promotions"
       name: "TMG - The Marketing Group"
       person_id: "pbp-tmgthemarketinggroup"
+    - role: "Associate Technical Supervisor"
+      name: "Sam Ellis"
+      person_id: "98076"
     - role: "General Manager Assistant"
       name: "Cesar Hawas"
       person_id: "15749"
+    - role: "Dialect Coach"
+      name: "Liz Smith"
+      person_id: "68145"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
+    - role: "Production Assistant"
+      name: "Sean M Thorne"
+      person_id: "99146"
     - role: "Press Associate"
       name: "Judith Hansen"
       person_id: "pbp-judithhansen"
@@ -841,12 +863,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Scenic Design | Tristan Jeffers |
+| Assistant Scenic Design by | Tristan Jeffers |
 | Assistant Sound Design | Bridget O'Connor |
+| Assistant Sound Design by | Bridget O'Connor |
 | Associate Costume Design | Anne Kenney |
+| Associate Costume Design by | Anne Kenney |
 | Associate Lighting Design | Aaron Spivey |
-| Associate Scenic Design | Edward Pierce, Nick Francone |
+| Associate Lighting Design by | Aaron Spivey |
+| Associate Scenic Design by | Edward Pierce, Nick Francone |
 | Associate Sound Design | Christopher Cronin |
+| Associate Sound Design by | Christopher Cronin |
 | Costume Design | Jess Goldstein |
 | Costume Designer | Jess Goldstein |
 | Lighting Design | Kenneth Posner |
@@ -869,8 +895,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Producer | Ben West, Mark Barber |
-| Producer | Barbara Freitag, Barbara and Buddy Freitag, Buddy Freitag, David Jaroslawicz, Ergo Entertainment, Harold Thau, Herbert Goldsmith, Herbert Goldsmith Productions, Inc., JAM Theatricals, Jeffrey Richards, Jerry Frankel, Lynne Peyser, Michael Filerman, Michael Filerman/Lynne Peyser, Michael Gardner, Ronald Frankel, Ronald Frankel/David Jaroslawicz, Terry E Schnuck, Terry Schnuck |
+| Assistant Producer | Mark Barber |
+| Producer | Barbara Freitag, Barbara and Buddy Freitag, Buddy Freitag, David Jaroslawicz, Ergo Entertainment, Harold Thau, Herbert Goldsmith, Herbert Goldsmith Productions, Inc., JAM Theatricals, Jeffrey Richards, Jerry Frankel, Lynne Peyser, Michael Filerman, Michael Filerman / Lynne Peyser, Michael Gardner, Ronald Frankel, Ronald Frankel / David Jaroslawicz, Terry E Schnuck, Terry Schnuck |
 | assistant producer | Ben West |
 | producer | JAM Theatricals |
 | producer (in association with) | Joseph Piacentile |
@@ -880,14 +906,16 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Associate Technical Supervisor | Sam Ellis |
 | Casting | Telsey + Company |
 | Company Manager | Daniel Kuney |
-| Dialect Coach | Elizabeth Smith |
+| Dialect Coach | Elizabeth Smith, Liz Smith |
 | General Manager | Albert Poland |
 | General Manager Assistant | Cesar Hawas |
 | Marketing | HHC Marketing |
 | Press Associate | Elon Rutberg, Judith Hansen |
 | Press Representative | Elon Rutberg, Irene Gandy, Jeffrey Richards Associates, Judith Hansen, Noah Himmelstein, Rachel Murch |
+| Production Assistant | Sean M Thorne |
 | Production Stage Manager | Roy Harris |
 | Properties Coordinator | Kathy FabianPropstar |
 | Special Promotions | TMG - The Marketing Group |

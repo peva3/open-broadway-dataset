@@ -430,12 +430,6 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
-    - role: "General Manager"
-      name: "Nina Lannan Associates"
-      person_id: "pbp-ninalannanassociates"
-    - role: "General Manager"
-      name: "Devin M Keudell"
-      person_id: "23203"
     - role: "Production Stage Manager"
       name: "Roberto Antier"
       person_id: "95092"
@@ -743,7 +737,6 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne |
 | Associate General Manager | Amy Jacobs |
-| General Manager | Devin M Keudell, Nina Lannan Associates |
 | General Press Representative | Aperture Public Relations |
 | Marketing and Promotions | Bravo Group, The Walton Group |
 | Press Representative | Boneau  Bryan Brown, Brian Rubin, Chris Boneau, James Sapp, Jen Kellener |

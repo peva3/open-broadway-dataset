@@ -200,13 +200,21 @@ people:
       name: "Edward Kleban"
       person_id: "28043"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Larry Hochman"
       person_id: "64720"
     - department: "music"
       role: "Incidental music by"
       name: "Todd Ellison"
       person_id: "105223"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Douglas Besterman"
+      person_id: "25634"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Martin Erskine"
+      person_id: "ibdbp-martinerskine"
     - department: "writing"
       role: "bookwriter"
       name: "Lonny Price"
@@ -259,6 +267,10 @@ people:
       role: "Technical Director"
       name: "David Benken"
       person_id: "21536"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Jennifer Hamilton"
+      person_id: "pbp-jenniferhamilton"
     - department: "direction"
       role: "Assistant to the Director"
       name: "Ben Rimalower"
@@ -336,21 +348,37 @@ people:
       name: "James Noone"
       person_id: "51977"
     - department: "design"
-      role: "Assistant Scenic Design"
-      name: "William Moser"
-      person_id: "111210"
-    - department: "design"
-      role: "Assistant Scenic Design"
-      name: "Jane Epperson"
-      person_id: "52558"
-    - department: "design"
-      role: "Assistant Scenic Design"
-      name: "Gary May"
-      person_id: "pbp-garymay"
-    - department: "design"
       role: "Costume Designer"
       name: "Carrie Robbins"
       person_id: "15138"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kevin Adams"
+      person_id: "63579"
+    - department: "design"
+      role: "Sound Designer"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Geoff Zink"
+      person_id: "38177"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "William Moser"
+      person_id: "111210"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Jane Epperson"
+      person_id: "52558"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Gary May"
+      person_id: "pbp-garymay"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Ben Stanton"
+      person_id: "9304"
     - department: "design"
       role: "Assistant to the Costume Designer"
       name: "Charlene Alexis Gross"
@@ -359,26 +387,6 @@ people:
       role: "Assistant to the Costume Designer"
       name: "Harry Nadal"
       person_id: "44265"
-    - department: "design"
-      role: "Lighting Designer"
-      name: "Kevin Adams"
-      person_id: "63579"
-    - department: "design"
-      role: "Assistant Lighting Design"
-      name: "Ben Stanton"
-      person_id: "9304"
-    - department: "design"
-      role: "Sound Designer"
-      name: "ACME Sound Partners"
-      person_id: "444"
-    - department: "design"
-      role: "Sound Designer"
-      name: "Nevin Steinberg"
-      person_id: "84483"
-    - department: "design"
-      role: "Associate Sound Design"
-      name: "Geoff Zink"
-      person_id: "38177"
   producers:
     - role: "executive producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -495,9 +503,9 @@ people:
     - role: "General Manager"
       name: "Donald Frantz"
       person_id: "24244"
-    - role: "Press Representative"
-      name: "Richard Kornberg +Associates"
-      person_id: "92888"
+    - role: "Music Copyist Supervision"
+      name: "Paul Holderbaum"
+      person_id: "pbp-paulholderbaum"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
@@ -946,6 +954,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Douglas Besterman, Martin Erskine |
 | Associate Conductor | Dan Riddle |
 | Composer | Edward Kleban |
 | Conductor | David Loud |
@@ -953,8 +962,8 @@ No guest appearances recorded.
 | Incidental music by | Todd Ellison |
 | Lyricist | Edward Kleban |
 | Music Orchestrations | Larry Hochman |
-| Music orchestrated by | Larry Hochman |
 | Musical Director | David Loud |
+| Orchestrator | Larry Hochman |
 | composer (incidental music) | Todd Ellison |
 | conductor | David Loud |
 | lyricist | Edward Kleban |
@@ -964,6 +973,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Jennifer Hamilton |
 | Assistant Choreographer | Jennifer Hamilton |
 | Assistant to the Director | Ben Rimalower |
 | Associate Director | Stafford Arima |
@@ -980,12 +990,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Ben Stanton |
+| Assistant Lighting Design by | Ben Stanton |
 | Assistant Lighting Designer | Ben Stanton |
-| Assistant Scenic Design | Gary May, Jane Epperson, William Moser |
+| Assistant Scenic Design by | Gary May, Jane Epperson, William Moser |
 | Assistant Set Designer | Gary May, Jane Epperson, William Moser |
 | Assistant to the Costume Designer | Charlene Alexis Gross, Harry Nadal |
-| Associate Sound Design | Geoff Zink |
+| Associate Sound Design by | Geoff Zink |
 | Associate Sound Designer | Geoff Zink |
 | Costume Design | Carrie F Robbins |
 | Costume Designer | Carrie Robbins |
@@ -994,7 +1004,7 @@ No guest appearances recorded.
 | Scenic Design | James Noone |
 | Scenic Designer | James Noone |
 | Sound Design | ACME Sound Partners |
-| Sound Designer | ACME Sound Partners, Nevin Steinberg |
+| Sound Designer | ACME Sound Partners |
 | assistant lighting designer | Ben Stanton |
 | assistant scenic designer | William Moser |
 | assistant to the costume designer | Harry Nadal |
@@ -1028,9 +1038,10 @@ No guest appearances recorded.
 | General Manager | Donald B. Frantz, Donald Frantz |
 | General Press Representative | Richard Kornberg &amp; Associates |
 | Marketing | TMG - The Marketing Group, The Marketing Group |
+| Music Copyist Supervision | Paul Holderbaum |
 | Music Copyist Supervisor | Paul Holderbaum |
 | Musical Coordinator | John Miller |
-| Press Representative | Don Summa, Richard Kornberg, Richard Kornberg +Associates, Tom D'Ambrosio |
+| Press Representative | Don Summa, Richard Kornberg, Tom D'Ambrosio |
 | Production Stage Manager | Jeffrey M Markowitz |
 | Stage Manager | Heather Fields |
 | advertising | Inc. Spotco |

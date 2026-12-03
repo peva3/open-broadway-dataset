@@ -175,6 +175,10 @@ people:
       role: "Assistant Choreographer"
       name: "Rachel Bress"
       person_id: "90831"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Rachel Bress"
+      person_id: "90831"
     - department: "design"
       role: "assistant scenic designer"
       name: "Antje Ellermann"
@@ -268,19 +272,19 @@ people:
       name: "Tom Watson"
       person_id: "105667"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Antje Ellermann"
       person_id: "6288"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Linda Ross"
       person_id: "67818"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Brenda Dolan"
       person_id: "12711"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Catherine D Mardis"
       person_id: "15353"
   producers:
@@ -375,6 +379,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Stage Manager"
+      name: "Anthony Detrano"
+      person_id: "pbp-anthonydetrano"
     - role: "Additional casting by"
       name: "Ilene Starger C.S.A."
       person_id: "48134"
@@ -916,6 +923,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Rachel Bress |
 | Assistant Choreographer | Rachel Bress |
 | Associate Director | Gareth Hendee |
 | Director | James Lapine |
@@ -929,13 +937,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Linda Ross |
+| Assistant Costume Design by | Linda Ross |
 | Assistant Costume Designer | Linda Ross |
-| Assistant Lighting Design | Brenda Dolan |
+| Assistant Lighting Design by | Brenda Dolan |
 | Assistant Lighting Designer | Brenda Dolan |
-| Assistant Scenic Design | Antje Ellermann |
+| Assistant Scenic Design by | Antje Ellermann |
 | Assistant Set Designer | Antje Ellermann |
-| Assistant Sound Design | Catherine D Mardis |
+| Assistant Sound Design by | Catherine D Mardis |
 | Assistant Sound Designer | Catherine D Mardis |
 | Costume Design | Susan Hilferty |
 | Costume Designer | Susan Hilferty |
@@ -978,6 +986,7 @@ No guest appearances recorded.
 | Marketing | Ari David Ackerman, Nancy Richards |
 | Press Representative | Don Summa, Jim Byk, John Wimbs, Richard Kornberg, Tom D'Ambrosio |
 | Production Stage Manager | Leila Knox |
+| Stage Manager | Anthony Detrano |
 | Technical Supervisor | Gene O'Donovan |
 | Vocal Coach | Deborah Hecht |
 | advertising | Inc. Spotco |

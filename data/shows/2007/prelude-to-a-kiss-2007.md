@@ -372,21 +372,37 @@ people:
       name: "Donald Holder"
       person_id: "24273"
     - department: "design"
-      role: "Original Music & Sound Design"
+      role: "Sound Designer"
       name: "John Gromada"
       person_id: "57599"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Tom Watson"
       person_id: "105667"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Jenny B Sawyers"
       person_id: "54639"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Tobin Ost"
       person_id: "105186"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Camille Assaf"
+      person_id: "pbp-camilleassaf"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Amela Baksic"
+      person_id: "4243"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Caroline Chao"
+      person_id: "14905"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Ryan Rumery"
+      person_id: "97556"
   producers:
     - role: "producer"
       name: "Roundabout Theatre Company"
@@ -706,19 +722,23 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Amela Baksic, Camille Assaf |
+| Assistant Costume Design by | Amela Baksic, Camille Assaf |
 | Assistant Lighting Design | Caroline Chao |
-| Assistant Scenic Design | Tobin Ost |
+| Assistant Lighting Design by | Caroline Chao |
+| Assistant Scenic Design by | Tobin Ost |
 | Assistant Sound Design | Ryan Rumery |
-| Associate Scenic Design | Jenny B Sawyers, Jenny Sawyers |
+| Assistant Sound Design by | Ryan Rumery |
+| Associate Scenic Design | Jenny Sawyers |
+| Associate Scenic Design by | Jenny B Sawyers |
 | Costume Design | Jane Greenwood |
 | Costume Designer | Jane Greenwood |
 | Hair Design | Tom Watson |
-| Hair and Wig Design by | Tom Watson |
+| Hair and Wig Designer | Tom Watson |
 | Lighting Design | Donald Holder |
 | Lighting Designer | Donald Holder |
-| Original Music & Sound Design | John Gromada |
 | Scenic Designer | Santo Loquasto |
 | Sound Design | John Gromada |
+| Sound Designer | John Gromada |
 | Wig Design | Tom Watson |
 | assistant costume designer | Amela Baksic |
 | assistant lighting designer | Caroline Chao |

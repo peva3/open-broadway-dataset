@@ -372,27 +372,27 @@ people:
       name: "Timothy R Mackabee"
       person_id: "105092"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Charles G LaPointe"
       person_id: "16325"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Libby Stadstad"
       person_id: "pbp-libbystadstad"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Claire Aquila"
       person_id: "pbp-claireaquila"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Joel Shier"
       person_id: "56614"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Charles Coes"
       person_id: "16096"
     - department: "design"
-      role: "Associate Hair and Wig Design"
+      role: "Associate Hair and Wig Design by"
       name: "Liz Printz"
       person_id: "pbp-lizprintz"
   producers:
@@ -468,9 +468,6 @@ people:
     - role: "Producer"
       name: "WLE MSG, LLC."
       person_id: "ibdbp-wlemsgllc"
-    - role: "Producer"
-      name: "Scott & Brian Zeilinger"
-      person_id: "ibdbp-scottbrianzeilinger"
   crew:
     - role: "Production Stage Manager"
       name: "Davin De Santis"
@@ -514,12 +511,21 @@ people:
     - role: "Casting"
       name: "Calleri Casting"
       person_id: "14007"
+    - role: "Moving Light and Video Programmer"
+      name: "Alex Fogel"
+      person_id: "2486"
     - role: "General Manager"
       name: "101 Productions, Ltd."
       person_id: "pbp-101productionsltd"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
+    - role: "Vocal Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
@@ -990,20 +996,20 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to the Set Designer | Kyu Shin |
-| Associate Costume Design | Claire Aquila |
+| Associate Costume Design by | Claire Aquila |
 | Associate Costume Designer | Claire Aquila |
-| Associate Hair and Wig Design | Liz Printz |
+| Associate Hair and Wig Design by | Liz Printz |
 | Associate Hair and Wig Designer | Liz Printz |
-| Associate Lighting Design | Joel Shier |
+| Associate Lighting Design by | Joel Shier |
 | Associate Lighting Designer | Joel Shier |
-| Associate Scenic Design | Libby Stadstad |
+| Associate Scenic Design by | Libby Stadstad |
 | Associate Scenic Designer | Deborah Wheatley, Libby Stadstad |
-| Associate Sound Design | Charles Coes |
+| Associate Sound Design by | Charles Coes |
 | Associate Sound Designer | Charles Coes |
 | Costume Design | Clint Ramos |
 | Costume Designer | Clint Ramos |
 | Hair & Wig Design | Charles G LaPointe |
-| Hair and Wig Design by | Charles G LaPointe |
+| Hair and Wig Designer | Charles G LaPointe |
 | Lighting Design | Philip S Rosenberg |
 | Lighting Designer | Philip S Rosenberg |
 | Make-Up Designer | Ashley Ryan |
@@ -1022,7 +1028,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Arielle Tepper, Arielle Tepper Madover, Caiola Productions, Catherine Adler, Douglas Smith, Edward M. Kaufmann, Hal Luftig, James L Nederlander, Jeffrey Finn Productions, Jonathan M Tisch, Larry Hirschhorn, MSG WLE, LLC, Patrick Catullo, Peter May, Roger Berlind, Roy Furman, Scott & Brian Zeilinger, Stephanie P McClelland, Terry Allen Kramer, The Shubert Organization, The Williamstown Theatre Festival, Van Kaplan, WLE MSG, LLC., Zeilinger Productions |
+| Producer | Arielle Tepper, Arielle Tepper Madover, Caiola Productions, Catherine Adler, Douglas Smith, Edward M. Kaufmann, Hal Luftig, James L Nederlander, Jeffrey Finn Productions, Jonathan M Tisch, Larry Hirschhorn, MSG WLE, LLC, Patrick Catullo, Peter May, Roger Berlind, Roy Furman, Stephanie P McClelland, Terry Allen Kramer, The Shubert Organization, The Williamstown Theatre Festival, Van Kaplan, WLE MSG, LLC., Zeilinger Productions |
 | producer | Scott Zeilinger |
 
 ## Stage Crew
@@ -1033,16 +1039,19 @@ No guest appearances recorded.
 | Assistant Company Manager | Andrew J. White |
 | Casting | Calleri Casting |
 | Company Manager | Bobby Driggers |
+| Dialect Coach | Kate Wilson |
 | Dialect/Vocal Coach | Kate Wilson |
 | Digital Marketing | SPOTCo, Inc. |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Aperture Public Relations |
+| Moving Light and Video Programmer | Alex Fogel |
 | Press Associate | Christine Olver, Heath Schwartz |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Christine Olver, Heath Schwartz |
 | Production Manager | Aurora Productions |
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | Davin De Santis, Diane DiVita |
 | Stage Manager | Diane DiVita, Stephen Ravet |
+| Vocal Coach | Kate Wilson |
 
 ## Orchestra
 

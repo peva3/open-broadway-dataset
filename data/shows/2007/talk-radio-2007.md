@@ -337,19 +337,19 @@ people:
       name: "Richard Woodbury"
       person_id: "93270"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Bobby Tilley"
       person_id: "12345"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Jeremy Lee"
       person_id: "54741"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Rachel Nemec"
       person_id: "90860"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Ben Krall"
       person_id: "9236"
   producers:
@@ -417,14 +417,8 @@ people:
       name: "Portland Center for Visual Arts"
       person_id: "pbp-portlandcenterforvisualarts"
     - role: "Producer"
-      name: "Mary Lu Roffe/Mort Swinsky"
+      name: "Mary Lu Roffe / Mort Swinsky"
       person_id: "ibdbp-maryluroffemortswinsky"
-    - role: "Producer"
-      name: "Terri & Timothy Childs/StyleFour Productions"
-      person_id: "ibdbp-territimothychildsstylefourproductions"
-    - role: "Producer"
-      name: "Irving Welzer/Herb Blodgett"
-      person_id: "ibdbp-irvingwelzerherbblodgett"
   crew:
     - role: "general manager"
       name: "Albert Poland"
@@ -519,9 +513,15 @@ people:
     - role: "Production Stage Manager"
       name: "Jane Grey"
       person_id: "52593"
+    - role: "Dialect Coach"
+      name: "Kate Maré"
+      person_id: "62080"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
+    - role: "Production Assistant"
+      name: "Ben West"
+      person_id: "9337"
     - role: "Website Design/Marketing"
       name: "Situation Marketing"
       person_id: "100363"
@@ -914,13 +914,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Ben Krall |
+| Assistant Lighting Design by | Ben Krall |
 | Assistant Lighting Designer | Ben Krall |
-| Assistant Scenic Design | Rachel Nemec |
+| Assistant Scenic Design by | Rachel Nemec |
 | Assistant Set Designer | Rachel Nemec |
-| Associate Costume Design | Bobby Tilley |
+| Associate Costume Design by | Bobby Tilley |
 | Associate Costume Designer | Bobby Tilley |
-| Associate Sound Design | Jeremy Lee |
+| Associate Sound Design by | Jeremy Lee |
 | Associate Sound Designer | Jeremy Lee |
 | Costume Design | Laura Bauer |
 | Costume Designer | Laura Bauer |
@@ -944,7 +944,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Original Producer | Portland Center for Visual Arts |
-| Producer | Francis Finlay, Herb Blodgett, Irving Welzer, Irving Welzer/Herb Blodgett, JAM Theatricals, James Fuld Jr., James Riley, Jeffrey Richards, Jerry Frankel, Judith Hansen, Mary Lu Roffe, Mary Lu Roffe/Mort Swinsky, Morton Swinsky, Patty Ann Lacerte, Ronald Frankel, Sheldon Stein, Steve Green, StylesFour Productions, Terri & Timothy Childs/StyleFour Productions, Terri B. Childs, Timothy Childs |
+| Producer | Francis Finlay, Herb Blodgett, Irving Welzer, JAM Theatricals, James Fuld Jr., James Riley, Jeffrey Richards, Jerry Frankel, Judith Hansen, Mary Lu Roffe, Mary Lu Roffe / Mort Swinsky, Morton Swinsky, Patty Ann Lacerte, Ronald Frankel, Sheldon Stein, Steve Green, StylesFour Productions, Terri B. Childs, Timothy Childs |
 | producer | Irving Welzer |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -956,10 +956,11 @@ No music credits recorded.
 | Associate Technical Supervisor | Sam Ellis |
 | Casting | Telsey + Company |
 | Company Manager | Daniel Kuney |
-| Dialect Coach | Kate Wilson |
+| Dialect Coach | Kate Maré, Kate Wilson |
 | General Manager | Albert Poland |
 | General Press Representative | Elon Rutberg, Irene Gandy, Jeffrey Richards Associates, Mark Barber, Matt Greenstein, Nicole Lee |
 | Press Associate | Elon Rutberg, Mark Barber, Matt Greenstein, Nicole Lee |
+| Production Assistant | Ben West |
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | Jane Grey, Jane Grey-Jones |
 | Properties Coordinator | Kathy FabianPropstar |

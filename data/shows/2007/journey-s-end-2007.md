@@ -368,6 +368,9 @@ people:
     - role: "General Manager"
       name: "Alan Wasser"
       person_id: "1953"
+    - role: "UK Technical Supervisor"
+      name: "The Production Desk, Ltd."
+      person_id: "pbp-theproductiondeskltd"
     - role: "Press Representative"
       name: "The Pete Sanders Group"
       person_id: "pbp-thepetesandersgroup"
@@ -890,6 +893,7 @@ No music credits recorded.
 | Stage Manager | David Sugarman |
 | Technical Supervisor | Larry Morley |
 | U.K. Technical Supervisor | The Production Desk, Ltd. |
+| UK Technical Supervisor | The Production Desk, Ltd. |
 | company manager | Penelope Daulton |
 | dialect coach | Majella Hurley |
 | fight captain | John Behlmann |

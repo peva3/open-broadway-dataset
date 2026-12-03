@@ -537,7 +537,7 @@ people:
       name: "Amy Powers"
       person_id: "4417"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Danny Troob"
       person_id: "21214"
     - department: "music"
@@ -604,6 +604,10 @@ people:
       role: "Associate Fight Director"
       name: "Shad Ramsey"
       person_id: "99452"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Matthew Steffens"
+      person_id: "76779"
     - department: "design"
       role: "lighting design"
       name: "Howell Binkley"
@@ -733,19 +737,7 @@ people:
       name: "SCK Sound Design"
       person_id: "97722"
     - department: "design"
-      role: "Sound Designer"
-      name: "Walter Trarbach"
-      person_id: "109339"
-    - department: "design"
-      role: "Sound Designer"
-      name: "Andrew Keister"
-      person_id: "4733"
-    - department: "design"
-      role: "Projection & Video Design by"
-      name: "Sean Nieuwenhuis"
-      person_id: "99160"
-    - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Charles G LaPointe"
       person_id: "16325"
     - department: "design"
@@ -753,51 +745,51 @@ people:
       name: "Joe Dulude II"
       person_id: "56306"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Brett J Banakis"
       person_id: "12777"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "China Lee"
       person_id: "17620"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Ryan J. O'Gara"
       person_id: "ibdbp-ryanjogara"
     - department: "design"
-      role: "Associate Hair Design"
+      role: "Associate Hair Design by"
       name: "Liz Printz"
       person_id: "pbp-lizprintz"
     - department: "design"
-      role: "Associate Make-Up Design"
+      role: "Associate Makeup Design"
       name: "Brandalyn Fulton"
       person_id: "pbp-brandalynfulton"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Robert Sweetnam"
       person_id: "pbp-robertsweetnam"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Jason Ardizzone-West"
       person_id: "pbp-jasonardizzonewest"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Amanda Seymour"
       person_id: "pbp-amandaseymour"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Angela Kahler"
       person_id: "pbp-angelakahler"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Joe Doran"
       person_id: "pbp-joedoran"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Amanda Zieve"
       person_id: "4210"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Stephanie Celustka"
       person_id: "101123"
   producers:
@@ -945,21 +937,6 @@ people:
     - role: "Producer"
       name: "Andy Tavel/Shelley-Quagline"
       person_id: "pbp-andytavelshelleyquagline"
-    - role: "Producer"
-      name: "Margo & Roger Coleman"
-      person_id: "ibdbp-margorogercoleman"
-    - role: "Producer"
-      name: "Pelican Group"
-      person_id: "ibdbp-pelicangroup"
-    - role: "Producer"
-      name: "Conrad Prebys & Debbie Turner"
-      person_id: "ibdbp-conradprebysdebbieturner"
-    - role: "Producer"
-      name: "Lisa & Bill Glenn"
-      person_id: "ibdbp-lisabillglenn"
-    - role: "Producer"
-      name: "Carl-Henric Louise & Johan Svanberg"
-      person_id: "ibdbp-carlhenriclouisejohansvanberg"
   crew:
     - role: "general manager"
       name: "Abbie M Strassler"
@@ -1033,24 +1010,30 @@ people:
     - role: "Production Photographer"
       name: "Matthew Murphy"
       person_id: "pbp-matthewmurphy"
+    - role: "Moving Light Programmer"
+      name: "Christopher Herman"
+      person_id: "ibdbp-christopherherman"
     - role: "General Manager"
       name: "Alchemy Production Group"
       person_id: "2346"
-    - role: "General Manager"
-      name: "Carl Pasbjerg & Abbie M. Strassler"
-      person_id: "ibdbp-carlpasbjergabbiemstrassler"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "Casting"
       name: "Tara Rubin Casting"
       person_id: "103089"
-    - role: "Press Representative"
-      name: "Polk  Co"
-      person_id: "90270"
+    - role: "Marketing"
+      name: "87AM"
+      person_id: "pbp-87am"
     - role: "Marketing"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Vocal Coach"
+      name: "Katie Agresta Studios"
+      person_id: "ibdbp-katieagrestastudios"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -1155,6 +1138,14 @@ people:
     - instrument: "French Horn"
       performer: "Michael P. Atkinson"
       person_id: "ibdbp-michaelpatkinson"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Bryan Hernandez-Luch"
+      person_id: "pbp-bryanhernandezluch"
+      chair: null
+    - instrument: "Violin"
+      performer: "Rachel Handman"
+      person_id: "ibdbp-rachelhandman"
       chair: null
     - instrument: "Bass"
       performer: "Ray Kilday"
@@ -1417,11 +1408,11 @@ No guest appearances recorded.
 | Music Arrangements | Eric Stern |
 | Music Director | Ron Melrose |
 | Music Supervisor | Ron Melrose |
-| Music orchestrated by | Danny Troob |
 | Musical Director | Ron Melrose |
 | Musical Supervisor | Ron Melrose |
 | Orchestrations | Danny Troob |
 | Orchestrations for "Ashes and Tears" and "Nowhere to Hide" by | Steve Margoshes |
+| Orchestrator | Danny Troob |
 | associate conductor | Matt Gallagher |
 | composer | Lucy Simon |
 | music arrangements | Eric Stern |
@@ -1432,6 +1423,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Hannah Ryan |
+| Associate Choreographed by | Matthew Steffens |
 | Associate Choreographer | Matthew Steffens |
 | Associate Fight Director | Shad Ramsey |
 | Choreographer | Kelly Devine |
@@ -1444,41 +1436,40 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Amanda Seymour, Angela Kahler |
+| Assistant Costume Design by | Amanda Seymour, Angela Kahler |
 | Assistant Costume Designer | Amanda Seymour, Angela Kahler |
-| Assistant Lighting Design | Amanda Zieve, Joe Doran |
+| Assistant Lighting Design by | Amanda Zieve, Joe Doran |
 | Assistant Lighting Designer | Amanda Zieve, Joe Doran |
-| Assistant Scenic Design | Jason Ardizzone-West, Robert Sweetnam |
+| Assistant Scenic Design by | Jason Ardizzone-West, Robert Sweetnam |
 | Assistant Scenic Designer | Jason Ardizzone-West, Robert Sweetnam |
-| Assistant Sound Design | Stephanie Celustka |
+| Assistant Sound Design by | Stephanie Celustka |
 | Assistant Sound Designer | Stephanie Celustka |
 | Assistant Special Effects Designer | Lillis Meeh |
-| Associate Costume Design | China Lee |
+| Associate Costume Design by | China Lee |
 | Associate Costume Designer | China Lee |
-| Associate Hair Design | Liz Printz |
+| Associate Hair Design by | Liz Printz |
 | Associate Hair Designer | Liz Printz |
-| Associate Lighting Design | Ryan J. O'Gara |
+| Associate Lighting Design by | Ryan J. O'Gara |
 | Associate Lighting Designer | Ryan O'Gara |
-| Associate Make-Up Design | Brandalyn Fulton |
+| Associate Makeup Design | Brandalyn Fulton |
 | Associate Makeup Designer | Brandalyn Fulton |
-| Associate Scenic Design | Brett J Banakis |
+| Associate Scenic Design by | Brett J Banakis |
 | Associate Scenic Designer | Brett J Banakis |
 | Associate Video Designer | Christian DeAngelis |
 | Co-Sound Designer | Andrew Keister, Walter Trarbach |
 | Costume Design | Paul Tazewell |
 | Costume Designer | Paul Tazewell |
 | Hair & Wig Design | Charles G LaPointe |
-| Hair and Wig Design by | Charles G LaPointe |
+| Hair and Wig Designer | Charles G LaPointe |
 | Lighting Design | Howell Binkley |
 | Lighting Designer | Howell Binkley |
 | Make-Up Design | Joe Dulude II |
 | Make-up Designer | Joe Dulude II |
 | Projection & Video Design | Sean Nieuwenhuis |
-| Projection & Video Design by | Sean Nieuwenhuis |
 | Scenic Design | Michael Scott Mitchell |
 | Scenic Designer | Michael Scott Mitchell |
 | Sound Design | SCK Sound Design |
-| Sound Designer | Andrew Keister, SCK Sound Design, Walter Trarbach |
+| Sound Designer | SCK Sound Design |
 | costume design | Paul Tazewell |
 | lighting design | Howell Binkley |
 | projection design | Sean Nieuwenhuis |
@@ -1491,7 +1482,7 @@ No guest appearances recorded.
 | --- | --- |
 | Co-Producer | Broadway+Across+America, Dark Style Agency, David T. Loudermilk/Cheryl Lachowicz, Denise Rich, Grove Entertainment, Halloran Entertainment/Lyubov' Productions, Itai Shoffman &amp; Sar Inbar, Jim &amp; Judy Harpel, Joan &amp; Irwin Jacobs, John &amp; Bonnie Hegeman, John Frost, Kelvingrove Ventures, Lois Weiner &amp; Dr. Robert Weiner/Carl Pate, Rao Makineni/Jessica Green, Robert &amp; Debra Gottlieb/Sharon Azrieli, Stage Entertainment, Stephanie Torreno/Eugenie &amp; Keith Goggin, Susan Polis Schutz, The Revolution Group/Samajaca Productions, The Shubert Organization, The Stanford Group, Tilted Windmills, Tom McInerney |
 | Executive Producer | Junkyard+Dog+Productions |
-| Producer | Adam Silberman, Ahmos Hassan, Andy Tavel/Shelley-Quagline, Anita Waxman, Bruce D. Long, Carl-Henric Louise & Johan Svanberg, Carl-Henric, Louise &amp; Johan Svanberg, Chase Mishkin, Chunsoo Shin, Conrad Prebys & Debbie Turner, Conrad Prebys &amp; Debbie Turner, Corcoran Productions, Federman Ryan/Samajaca Productions, J. Todd Harris, LaJolla Playhouse, Latitude Link, Lisa & Bill Glenn, Margo & Roger Coleman, Margo &amp; Roger Coleman, Parrothead Productions, Pelican Group, Ted Hartley/RKO Stage, The Goldiner Group/Caroline Lieberman, The Pelican Group, Tom Dokton, Wasserman Shaw |
+| Producer | Adam Silberman, Ahmos Hassan, Andy Tavel/Shelley-Quagline, Anita Waxman, Bruce D. Long, Carl-Henric, Louise &amp; Johan Svanberg, Chase Mishkin, Chunsoo Shin, Conrad Prebys &amp; Debbie Turner, Corcoran Productions, Federman Ryan/Samajaca Productions, J. Todd Harris, LaJolla Playhouse, Latitude Link, Margo &amp; Roger Coleman, Parrothead Productions, Ted Hartley/RKO Stage, The Goldiner Group/Caroline Lieberman, The Pelican Group, Tom Dokton, Wasserman Shaw |
 | executive producer | Junkyard+Dog+Productions |
 | producer | Anita Waxman |
 | producer (in association with) | Robert Weiner |
@@ -1510,17 +1501,19 @@ No guest appearances recorded.
 | Digital Advertising & Marketing | 87AM |
 | Etiquette Coach | Charlie Oates |
 | Fight Captain | Denis Lambert, Jacob Smith |
-| General Manager | Alchemy Production Group, Carl Pasbjerg & Abbie M. Strassler |
+| General Manager | Alchemy Production Group |
 | General Press Representative | Polk &amp; Co. |
-| Marketing | Serino Coyne |
+| Marketing | 87AM, Serino Coyne |
+| Moving Light Programmer | Christopher Herman |
 | Music Contractor | John Miller |
-| Press Representative | Colgan McNeil, Matt Polk, Polk  Co, Wayne Wolfe |
+| Musical Coordinator | John Miller |
+| Press Representative | Colgan McNeil, Matt Polk, Wayne Wolfe |
 | Production Manager | Juniper Street Productions |
 | Production Photographer | Matthew Murphy |
 | Production Stage Manager | James Harker |
 | Stage Manager | Gary Mickelson, Kelly A Martindale |
 | Strategic Marketing | On the Rialto |
-| Vocal Coach | Katie Agresta |
+| Vocal Coach | Katie Agresta, Katie Agresta Studios |
 | general manager | Abbie M Strassler |
 
 ## Orchestra
@@ -1532,6 +1525,7 @@ No guest appearances recorded.
 | Bb Clarinet/ Eb Clarinet/ Clarinet in A/Bass Clarinet | Liam Burke |
 | Bb Clarinet/Eb Clarinet/Clarinet in A/Bass Clarinet | Liam Burke |
 | Cello | Anja Wood, Deborah Assael Migliore |
+| Concert Master | Bryan Hernandez-Luch |
 | Flute/Piccolo/Alto Flute | Brian Miller |
 | French Horn | Michael Atkinson, Michael P. Atkinson |
 | Harp | Stacey Shames |
@@ -1543,7 +1537,7 @@ No guest appearances recorded.
 | Percussion/Drums | Ron Tierno |
 | Trombone/Bass Trombone | Nathan Mayland |
 | Trumpet/Flugelhorn/Piccolo Trumpet | Matt Gasiorowski |
-| Violin | Héctor O. Falcón, Rachel Handman Robison, Thomas Kim Carney |
+| Violin | Héctor O. Falcón, Rachel Handman, Rachel Handman Robison, Thomas Kim Carney |
 | Violin (Concert Master) | Bryan Hernandez-Luch |
 | producer (chairman, the shubert organization) | Philip J Smith |
 | producer (president, the shubert organization) | Robert E Wankel |

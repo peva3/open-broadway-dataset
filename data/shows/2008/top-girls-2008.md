@@ -141,6 +141,10 @@ people:
       role: "Playwright"
       name: "Caryl Churchill"
       person_id: "15214"
+    - department: "writing"
+      role: "Writer"
+      name: "Caryl Churchill"
+      person_id: "15214"
     - department: "direction"
       role: "mtc director of marketing"
       name: "Debra A Waxman"
@@ -195,6 +199,14 @@ people:
       person_id: "21069"
     - department: "direction"
       role: "Associate Artistic Director/Production"
+      name: "Mandy Greenfield"
+      person_id: "71853"
+    - department: "direction"
+      role: "MTC Director of Marketing"
+      name: "Debra A Waxman"
+      person_id: "22722"
+    - department: "direction"
+      role: "MTC Assoc. Artistic Director/Production"
       name: "Mandy Greenfield"
       person_id: "71853"
     - department: "design"
@@ -275,6 +287,46 @@ people:
       person_id: "76708"
     - department: "design"
       role: "Assistant Sound Designer"
+      name: "Bray Poor"
+      person_id: "12692"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tom Pye"
+      person_id: "105571"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Laura Bauer"
+      person_id: "64853"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Christopher Akerlind"
+      person_id: "18002"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Darron L West"
+      person_id: "21339"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Frank McCullough"
+      person_id: "35747"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Bobby Tilley"
+      person_id: "12345"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Ben Krall"
+      person_id: "9236"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Matthew Hubbs"
+      person_id: "76708"
+    - department: "design"
+      role: "Assistant Sound Design by"
       name: "Bray Poor"
       person_id: "12692"
   producers:
@@ -363,6 +415,18 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Press Associate"
+      name: "Heath Schwartz"
+      person_id: "44842"
+    - role: "Press Associate"
+      name: "Christine Olver"
+      person_id: "17961"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -589,9 +653,10 @@ No guest appearances recorded.
 | Director | James Macdonald |
 | MTC Acting Artistic Director 2007-2008 Season | Daniel Sullivan |
 | MTC Artistic Director | Lynne Meadow |
+| MTC Assoc. Artistic Director/Production | Mandy Greenfield |
 | MTC Director of Casting | Nancy Piccione |
 | MTC Director of Development | Jill Turner Lloyd |
-| MTC Director of Marketing | Debra Waxman Pilla |
+| MTC Director of Marketing | Debra A Waxman, Debra Waxman Pilla |
 | assistant director | Gaye Taylor Upchurch |
 | mtc associate artistic director/production | Mandy Greenfield |
 | mtc director of artistic development | Paige Evans |
@@ -603,16 +668,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Sound Design by | Bray Poor |
 | Assistant Sound Designer | Bray Poor |
+| Associate Costume Design by | Bobby Tilley |
 | Associate Costume Designer | Bobby Tilley |
+| Associate Lighting Design by | Ben Krall |
 | Associate Lighting Designer | Ben Krall |
+| Associate Scenic Design by | Frank McCullough |
 | Associate Scenic Designer | Frank McCullough |
+| Associate Sound Design by | Matthew Hubbs |
 | Associate Sound Designer | Matthew Hubbs |
 | Costume Design | Laura Bauer |
+| Costume Designer | Laura Bauer |
 | Hair Design | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Christopher Akerlind |
+| Lighting Designer | Christopher Akerlind |
 | Scenic Design | Tom Pye |
+| Scenic Designer | Tom Pye |
 | Sound Design | Darron L West |
+| Sound Designer | Darron L West |
 | Wig Design | Paul Huntley |
 | assistant sound designer | Bray Poor |
 | associate costume designer | Bobby Tilley |
@@ -637,14 +712,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Production Manager | Kelsey Martinez |
 | Associate General Manager | Lindsey Sag |
 | Associate Production Manager | Philip Naudé |
 | Company Manager | Seth Shepsle |
 | General Press Representative | Aperture Public Relations |
 | MTC General Manager | Florie Seery |
-| Press Representative | Aaron Meier, Chris Boneau, Christine Olver, Heath Schwartz |
+| Press Associate | Christine Olver, Heath Schwartz |
+| Press Representative | Aaron Meier, Boneau  Bryan Brown, Chris Boneau, Christine Olver, Heath Schwartz |
 | Production Manager | Kurt Gardner |
 | Production Stage Manager | Martha Donaldson |
 | Stage Manager | Amy McCraney |
@@ -724,6 +800,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Top Girls](https://en.wikipedia.org/wiki/Top_Girls) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/top-girls-460191): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

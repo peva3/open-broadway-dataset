@@ -29,7 +29,7 @@ gitignored; `data/cache/` holds enrichment caches and is also gitignored.
 box office since 2021, and 25 later runs merged back into their seed
 records. 3,561 have a matched Wikipedia article, 2,314 of those a plot section plus 652 Playbill synopses (2,966 with plot text),
 1,674 have a weekly box-office series, 2,191 have structured award records,
-and 7,078 carry cast credits (2,501 with understudies or swings). 7,208 have a
+and 7,080 carry cast credits (2,505 with understudies or swings). 7,208 have a
 verified New York house; the rest are held in `venues.pre_broadway` or still lack
 a venue. 45 have no opening date (never-opened projects and one discovered run).
 

@@ -335,27 +335,27 @@ people:
       name: "Matthew B. Armentrout"
       person_id: "pbp-matthewbarmentrout"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Alexis Distler"
       person_id: "2804"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Michael Magaraci"
       person_id: "pbp-michaelmagaraci"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Nick Solyom"
       person_id: "84715"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Brad Ward"
       person_id: "pbp-bradward"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Sun Hee Kil"
       person_id: "pbp-sunheekil"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Jared Rutherford"
       person_id: "pbp-jaredrutherford"
   producers:
@@ -420,6 +420,9 @@ people:
     - role: "General Manager, Roundabout Theatre Company"
       name: "Sydney Beers"
       person_id: "102516"
+    - role: "Moving Light Programmer"
+      name: "Jay Penfield"
+      person_id: "53334"
     - role: "\"Bernhardt/Hamlet\" General Manager"
       name: "Denise Cooper"
       person_id: "22954"
@@ -429,9 +432,6 @@ people:
     - role: "Casting"
       name: "Carrie Gardner C.S.A."
       person_id: "15108"
-    - role: "Press Representative"
-      name: "Polk  Co"
-      person_id: "90270"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
@@ -730,15 +730,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Scenic Design | Jared Rutherford |
+| Assistant Scenic Design by | Jared Rutherford |
 | Assistant Set Designer | Jared Rutherford |
-| Associate Costume Design | Michael Magaraci |
+| Associate Costume Design by | Michael Magaraci |
 | Associate Costume Designer | Michael Magaraci |
-| Associate Lighting Design | Nick Solyom |
+| Associate Lighting Design by | Nick Solyom |
 | Associate Lighting Designer | Nick Solyom |
-| Associate Scenic Design | Alexis Distler |
+| Associate Scenic Design by | Alexis Distler |
 | Associate Set Designer | Alexis Distler |
-| Associate Sound Design | Brad Ward, Sun Hee Kil |
+| Associate Sound Design by | Brad Ward, Sun Hee Kil |
 | Associate Sound Designer | Brad Ward, Sun Hee Kil |
 | Costume Design | Toni Leslie James |
 | Costume Designer | Toni Leslie James |
@@ -776,7 +776,8 @@ No music credits recorded.
 | General Manager, Roundabout Theatre Company | Sydney Beers |
 | General Press Representative | Polk &amp; Co. |
 | Interactive Marketing | Situation Interactive |
-| Press Representative | Jeffrey Fauver, Jessica Johnson, Maral Chouljian, Matt Polk, Polk  Co |
+| Moving Light Programmer | Jay Penfield |
+| Press Representative | Jeffrey Fauver, Jessica Johnson, Maral Chouljian, Matt Polk |
 | Production Manager | Aurora Productions |
 | Production Photographer | Joan Marcus |
 | Production Properties Supervisor | Kathy FabianPropstar |

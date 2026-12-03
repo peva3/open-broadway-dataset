@@ -255,9 +255,21 @@ people:
       name: "Bobby H Grayson"
       person_id: "12285"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Donyale Werle"
       person_id: "24510"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Leslie Fuhs Allen"
+      person_id: "66687"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Aaron Copp"
+      person_id: "464"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Shannon Slaton"
+      person_id: "99500"
   producers:
     - role: "producer"
       name: "Elsa Daspin Suisman"
@@ -307,9 +319,6 @@ people:
     - role: "Associate Producer"
       name: "William P. Goodman"
       person_id: "pbp-williampgoodman"
-    - role: "Associate Producer"
-      name: "Bill Goodman"
-      person_id: "ibdbp-billgoodman"
   crew:
     - role: "casting"
       name: "Inc. Bernard Telsey Casting"
@@ -377,9 +386,6 @@ people:
     - role: "Production Manager"
       name: "Showman Fabricators"
       person_id: "100000"
-    - role: "Props Coordinator"
-      name: "Kathy Fabian"
-      person_id: "62715"
     - role: "Casting"
       name: "Bernard Telsey Casting, Inc."
       person_id: "ibdbp-bernardtelseycastinginc"
@@ -392,6 +398,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
+    - role: "Props Coordinator"
+      name: "Kathy Fabian"
+      person_id: "62715"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -648,10 +657,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Leslie Fuhs Allen |
+| Assistant Costume Design by | Leslie Fuhs Allen |
 | Assistant Sound Design | Shannon Slaton |
+| Assistant Sound Design by | Shannon Slaton |
 | Assistant Wig Design | Inga Thrasher |
 | Associate Lighting Design | Aaron Copp |
-| Associate Scenic Design | Donyale Werle |
+| Associate Lighting Design by | Aaron Copp |
+| Associate Scenic Design by | Donyale Werle |
 | Costume Design | David Murin |
 | Costume Designer | David Murin |
 | Hair Design & Supervision | Bobby H Grayson |
@@ -676,7 +688,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Bill Goodman, Stephen Kocis, William P. Goodman |
+| Associate Producer | Stephen Kocis, William P. Goodman |
 | Producer | Billy Huddleston, Danzansky Partners, Elsa Daspin Suisman, Ergo Entertainment, Ina Lea Meibach, Martha R. Gasparian, Michael Galvis, Robyn Goodman, Roy Gabay, Ruth Hendel, Sharon Karmazin, Susan Dietz |
 | associate producer | Stephen Kocis |
 | producer | Elsa Daspin Suisman |

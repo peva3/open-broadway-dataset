@@ -444,11 +444,11 @@ people:
       name: "Doug Besterman"
       person_id: "25574"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Ralph Burns"
       person_id: "91023"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Douglas Besterman"
       person_id: "25634"
     - department: "music"
@@ -544,17 +544,17 @@ people:
       name: "Bob Fosse"
       person_id: "11992"
     - department: "direction"
-      role: "Director"
-      name: "Ann Reinking"
-      person_id: "5393"
-    - department: "direction"
-      role: "Choreographer"
+      role: "Co-Choreographed by"
       name: "Ann Reinking"
       person_id: "5393"
     - department: "direction"
       role: "Choreography recreated by"
       name: "Chet Walker"
       person_id: "17577"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Debra McWaters"
+      person_id: "22739"
     - department: "direction"
       role: "Livent Artistic Director"
       name: "Todd Haimes"
@@ -659,6 +659,42 @@ people:
       role: "Sound Designer"
       name: "Jonathan Deans"
       person_id: "59116"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Peter Eastman"
+      person_id: "89124"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Mitchell Bloom"
+      person_id: "81186"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Vivien Leone"
+      person_id: "108228"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Emily Beck"
+      person_id: "30667"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Hyun Joo Kim"
+      person_id: "47849"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Melanie Huston"
+      person_id: "78043"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Nancy Granfield"
+      person_id: "pbp-nancygranfield"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Eric Chenault"
+      person_id: "pbp-ericchenault"
   producers:
     - role: "executive producer"
       name: "Beth Williams"
@@ -799,9 +835,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Mary Harwell"
       person_id: "pbp-maryharwell"
+    - role: "Music Preparation Supervisor"
+      name: "Holly Carroll"
+      person_id: "ibdbp-hollycarroll"
     - role: "Casting"
       name: "Arnold Mungioli"
       person_id: "ibdbp-arnoldmungioli"
+    - role: "Promotions"
+      name: "Keith Hurd"
+      person_id: "62987"
   orchestra:
     - instrument: "Bass"
       performer: "Mike Hall"
@@ -2273,10 +2315,10 @@ No guest appearances recorded.
 | Associate Conductor | Ethyl Will |
 | Conductor | Patrick Brady, Patrick S Brady |
 | Music Arrangements | Gordon Lowry Harrell |
-| Music orchestrated by | Douglas Besterman, Ralph Burns |
 | Musical Director | Patrick Brady, Patrick S Brady |
 | Musical Supervisor | Gordon Lowry Harrell |
 | Orchestrations | Doug Besterman, Ralph Burns |
+| Orchestrator | Douglas Besterman, Ralph Burns |
 | associate conductor | Ethyl Will |
 | composer | Richard A Whiting |
 | lyricist | Jerry Jeff Walker |
@@ -2288,15 +2330,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Debra McWaters |
 | Assistant Choreographer | Debra McWaters |
 | Assistant to the Director | Kurt Stamm |
 | Associate Technical Director | Guy Kwan |
-| Choreographer | Ann Reinking |
 | Choreography Re-creations | Chet Walker |
 | Choreography recreated by | Chet Walker |
+| Co-Choreographed by | Ann Reinking |
 | Co-Choreographer | Ann Reinking |
 | Co-Director | Ann Reinking |
-| Director | Ann Reinking, Richard Maltby Jr. |
+| Director | Richard Maltby Jr. |
 | Livent (U.S.) Artistic Director | Todd Haimes |
 | Livent Artistic Director | Todd Haimes |
 | Original Choreographer | Bob Fosse |
@@ -2314,12 +2357,19 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Melanie Huston, Nancy Granfield |
+| Assistant Costume Design by | Melanie Huston, Nancy Granfield |
 | Assistant Lighting Design | Eric Chenault |
+| Assistant Lighting Design by | Eric Chenault |
 | Assistant Scenic Design | Emily Beck, Hyun Joo Kim |
+| Assistant Scenic Design by | Emily Beck, Hyun Joo Kim |
 | Associate Costume Design | Mitchell Bloom |
+| Associate Costume Design by | Mitchell Bloom |
 | Associate Lighting Design | Vivien Leone |
+| Associate Lighting Design by | Vivien Leone |
 | Associate Scenic Design | Peter Eastman |
+| Associate Scenic Design by | Peter Eastman |
 | Associate Sound Design | Peter Hylenski |
+| Associate Sound Design by | Peter Hylenski |
 | Costume Design | Santo Loquasto |
 | Costume Designer | Santo Loquasto |
 | Lighting Design | Andrew Bridge |
@@ -2360,10 +2410,12 @@ No guest appearances recorded.
 | Dance Captain | Angel Creeks, Bill Burns, Brad Musgrove, Lainie Sakakura |
 | General Manager | Frank P Scardino, Frank Scardino |
 | Marketing | FourFront, Inc. |
+| Music Preparation Supervisor | Holly Carroll |
 | Musical Coordinator | John Miller |
 | Press Representative | Mary Bryant, Wayne Wolfe |
 | Production Photographer | Catherine Ashmore, Joan Marcus |
 | Production Stage Manager | Mary Porter Hall, Marybeth Abel |
+| Promotions | Keith Hurd |
 | Stage Manager | Lori Lundquist, Mary Harwell |
 | Vice President, Casting and Creative Development, Livent | Arnold J. Mungioli |
 | assistant stage manager | Andrew Neal |

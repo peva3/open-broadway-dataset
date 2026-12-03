@@ -153,6 +153,12 @@ people:
     - role: "Company Manager"
       name: "Mark D Shacket"
       person_id: "74606"
+    - role: "Production Supervisor"
+      name: "Elliot Bertoni"
+      person_id: "ibdbp-elliotbertoni"
+    - role: "Production Supervisor"
+      name: "Jarid Sumner"
+      person_id: "ibdbp-jaridsumner"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
@@ -349,7 +355,7 @@ No music credits recorded.
 | Marketing | Dodger Marketing |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Karalee Dawn, Susanne Tighe |
 | Production Stage Manager | Frank Hartenstein |
-| Production Supervisor | Tech Production Services, Inc. |
+| Production Supervisor | Elliot Bertoni, Jarid Sumner, Tech Production Services, Inc. |
 | advertising | Inc. Serino Coyne |
 | company manager | Mark D Shacket |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

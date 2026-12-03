@@ -232,19 +232,19 @@ people:
       name: "Rob Milburn"
       person_id: "93612"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Matthew E. Maraffi"
       person_id: "ibdbp-matthewemaraffi"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Sarah Holden"
       person_id: "ibdbp-sarahholden"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Shannon McKinney"
       person_id: "pbp-shannonmckinney"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Valerie Spradling"
       person_id: "106627"
   producers:
@@ -351,12 +351,27 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Technical Supervisor"
+      name: "Unitech Productions, Inc."
+      person_id: "ibdbp-unitechproductionsinc"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
+    - role: "Promotions"
+      name: "Boneau / Bryan-Brown Promotions"
+      person_id: "ibdbp-boneaubryanbrownpromotions"
+    - role: "Promotions"
+      name: "Scott Walton"
+      person_id: "99078"
+    - role: "Promotions"
+      name: "Paula Mallino"
+      person_id: "ibdbp-paulamallino"
+    - role: "Promotions"
+      name: "Meredith Westgate Moore"
+      person_id: "78242"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -660,13 +675,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Sarah Holden |
+| Assistant Costume Design by | Sarah Holden |
 | Assistant Costume Designer | Sarah J Holden |
-| Assistant Lighting Design | Shannon McKinney |
+| Assistant Lighting Design by | Shannon McKinney |
 | Assistant Lighting Designer | Shannon McKinney |
-| Assistant Scenic Design | Matthew E. Maraffi |
+| Assistant Scenic Design by | Matthew E. Maraffi |
 | Assistant Scenic Designer | Matt Maraffi |
-| Assistant Sound Design | Valerie Spradling |
+| Assistant Sound Design by | Valerie Spradling |
 | Assistant Sound Designer | Valerie Spradling |
 | Costume Design | Allison Reeds |
 | Costume Designer | Allison Reeds |
@@ -700,9 +715,9 @@ No music credits recorded.
 | General Manager | Robert Cole |
 | Press Representative | Andy Shearer, Aperture Public Relations, Boneau  Bryan Brown, Chris Boneau, Clint Bond Jr., Erin Dunn, Jackie Green |
 | Production Stage Manager | Laura Koch |
-| Promotions | Aperture Public Relations |
+| Promotions | Aperture Public Relations, Boneau / Bryan-Brown Promotions, Meredith Westgate Moore, Paula Mallino, Scott Walton |
 | Stage Manager | Franklin Keysar |
-| Technical Supervisor | Unitech II, Corp |
+| Technical Supervisor | Unitech II, Corp, Unitech Productions, Inc. |
 | advertising | Inc. Serino Coyne |
 | casting consultant | Pat McCorkle |
 | company manager | Rob Wallner |

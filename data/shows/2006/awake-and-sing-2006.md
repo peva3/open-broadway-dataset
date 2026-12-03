@@ -331,19 +331,19 @@ people:
       name: "Marc Salzberg"
       person_id: "72053"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Mikiko Suzuki"
       person_id: "79668"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "David Newell"
       person_id: "22100"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Michael Zecker"
       person_id: "79311"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Ben Krall"
       person_id: "9236"
     - department: "design"
@@ -421,6 +421,15 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Moving Light Programmer"
+      name: "Steve Garner"
+      person_id: "101514"
+    - role: "Technical Supervisor"
+      name: "Walter Murphy"
+      person_id: "109218"
+    - role: "Technical Supervisor"
+      name: "Patrick Merryman"
+      person_id: "pbp-patrickmerryman"
     - role: "General Press Agent"
       name: "Philip Rinaldi"
       person_id: "89826"
@@ -938,11 +947,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | David Newell, Michael Zecker |
+| Assistant Costume Design by | David Newell, Michael Zecker |
 | Assistant Costume Designer | David Newell, Michael Zecker |
-| Assistant Lighting Design | Ben Krall |
+| Assistant Lighting Design by | Ben Krall |
 | Assistant Lighting Designer | Ben Krall |
-| Assistant Scenic Design | Mikiko Suzuki |
+| Assistant Scenic Design by | Mikiko Suzuki |
 | Assistant Set Designer | Mikiko Suzuki MacAdams |
 | Costume Design | Catherine Zuber |
 | Costume Designer | Catherine Zuber |
@@ -987,7 +996,9 @@ No music credits recorded.
 | LCT General Press Agent | Philip Rinaldi |
 | LCT Press Associate | Barbara Carroll |
 | LCT Production Manager | Jeff Hamlin |
+| Moving Light Programmer | Steve Garner |
 | Stage Manager | Robert Bennett |
+| Technical Supervisor | Patrick Merryman, Walter Murphy |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Denise Yaney |
 | company manager | Matthew Markoff |

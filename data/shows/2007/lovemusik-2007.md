@@ -333,6 +333,10 @@ people:
       name: "Mandy Greenfield"
       person_id: "71853"
     - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Deanna Dys"
+      person_id: "22616"
+    - department: "direction"
       role: "MTC Director of Marketing"
       name: "Debra A Waxman"
       person_id: "22722"
@@ -461,9 +465,37 @@ people:
       name: "Angelina Avallone"
       person_id: "5008"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Associate Scenic Design by"
+      name: "Jo Winiarski"
+      person_id: "55792"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Ryan O'Gara"
+      person_id: "97551"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Camille Connolly"
+      person_id: "pbp-camilleconnolly"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Jessie Moore"
+      person_id: "55281"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Jason Lajka"
+      person_id: "pbp-jasonlajka"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Rebecca Lustig"
+      person_id: "91882"
+    - department: "design"
+      role: "Assistant Lighting Design by"
       name: "Brad King"
       person_id: "ibdbp-bradking"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Nathaniel Hare"
+      person_id: "83967"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -610,6 +642,9 @@ people:
     - role: "Production Photographer"
       name: "Carol Rosegg"
       person_id: "14815"
+    - role: "Moving Light Programmer"
+      name: "Hillary Knox"
+      person_id: "47065"
     - role: "MTC Production Manager"
       name: "Ryan McMahon"
       person_id: "97548"
@@ -1233,6 +1268,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Artistic Director | Lynne Meadow |
+| Assistant Choreographed by | Deanna Dys |
 | Assistant Choreographer | Deanna Dys |
 | Director | Harold Prince |
 | Director of Marketing | Debra Waxman Pilla |
@@ -1254,11 +1290,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Rebecca Lustig |
-| Assistant Lighting Design | Brad King, Bradley King |
+| Assistant Costume Design by | Rebecca Lustig |
+| Assistant Lighting Design | Bradley King |
+| Assistant Lighting Design by | Brad King |
 | Assistant Scenic Design | Camille Connolly, Jason Lajka, Jessie Moore |
+| Assistant Scenic Design by | Camille Connolly, Jason Lajka, Jessie Moore |
 | Assistant Sound Design | Nathaniel Hare |
+| Assistant Sound Design by | Nathaniel Hare |
 | Associate Lighting Design | Ryan O'Gara |
+| Associate Lighting Design by | Ryan O'Gara |
 | Associate Scenic Design | Jo Winiarski |
+| Associate Scenic Design by | Jo Winiarski |
 | Costume Design | Judith Dolan |
 | Costume Designer | Judith Dolan |
 | Lighting Design | Howell Binkley |
@@ -1307,6 +1349,7 @@ No guest appearances recorded.
 | General Press Representative | Aaron Meier, Aperture Public Relations, Chris Boneau, Christine Olver, Heath Schwartz, Jim Byk |
 | MTC General Manager | Florie Seery |
 | MTC Production Manager | Ryan McMahon |
+| Moving Light Programmer | Hillary Knox |
 | Musical Coordinator | Seymour Red Press |
 | Press Associate | Aaron Meier, Christine Olver, Heath Schwartz, Jim Byk |
 | Press Representative | Boneau  Bryan Brown |

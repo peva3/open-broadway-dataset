@@ -259,27 +259,27 @@ people:
       name: "Rachel Padula Shufelt"
       person_id: "90862"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Carolyn Wong"
       person_id: "15072"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Danny Erdberg"
       person_id: "21166"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Bryan Johnson"
       person_id: "13302"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Mary Hurd"
       person_id: "75891"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Jason Choquette"
       person_id: "pbp-jasonchoquette"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Charles Coes"
       person_id: "16096"
   producers:
@@ -373,9 +373,6 @@ people:
     - role: "Producer"
       name: "Charles E. Stone"
       person_id: "ibdbp-charlesestone"
-    - role: "Associate Producer"
-      name: "Golden + Gold"
-      person_id: "ibdbp-goldengold"
   crew:
     - role: "general press representative"
       name: "Alana Karpoff"
@@ -977,15 +974,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Mary Hurd |
+| Assistant Costume Design by | Mary Hurd |
 | Assistant Costume Designer | Mary Hurd |
-| Assistant Scenic Design | Bryan Johnson |
+| Assistant Scenic Design by | Bryan Johnson |
 | Assistant Scenic Designer | Bryan Johnson |
-| Assistant Sound Design | Charles Coes, Jason Choquette |
+| Assistant Sound Design by | Charles Coes, Jason Choquette |
 | Assistant Sound Designer | Charles Coes, Jason Choquette |
-| Associate Lighting Design | Carolyn Wong |
+| Associate Lighting Design by | Carolyn Wong |
 | Associate Lighting Designer | Carolyn Wong |
-| Associate Sound Design | Danny Erdberg |
+| Associate Sound Design by | Danny Erdberg |
 | Associate Sound Designer | Danny Erdberg |
 | Costume Designer | Bob Crowley |
 | Hair Design | Rachel Padula Shufelt |
@@ -1010,7 +1007,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Candy Kosow Gold, Charles Reetz, Golden + Gold, Greenleaf Productions, Maximilian Traber, Michael Crea, PJ Miller, Peg McFeeley Golden, Yohei Darius Suyama |
+| Associate Producer | Candy Kosow Gold, Charles Reetz, Greenleaf Productions, Maximilian Traber, Michael Crea, PJ Miller, Peg McFeeley Golden, Yohei Darius Suyama |
 | Producer | Charles E. Stone, Charlie Stone, Deborah Barrera, GFOUR Productions, INFINITY Stages, JAM Theatricals, Jeffrey Richards, Jerry Frankel, John N. Hart Jr., Lou Spisto / Lucky VIII, Louis G. Spisto, Lucky VIII, MaryBeth O'Connor, Mauro Taylor, Michael Palitz, Rebecca Gold, Scott H. Mauro, Scott M. Delman, Will Trice |
 | associate producer | Maximilian Traber |
 | producer | Lucky VIII |

@@ -938,7 +938,7 @@ people:
       name: "Fred Ebb"
       person_id: "36386"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Michael Gibson"
       person_id: "78695"
     - department: "music"
@@ -1054,13 +1054,17 @@ people:
       name: "Gene Feist"
       person_id: "37932"
     - department: "direction"
-      role: "Roundabout Administrative Director"
-      name: "Sydney Davolos"
-      person_id: "102532"
+      role: "Associate Choreographed by"
+      name: "Cynthia Onrubia"
+      person_id: "20226"
     - department: "direction"
       role: "Roundabout Director of Casting and Artistic Associate"
       name: "Jim Carnahan"
       person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Administrative Director"
+      name: "Sydney Davolos"
+      person_id: "102532"
     - department: "design"
       role: "sound designer"
       name: "Brian Ronan"
@@ -1198,9 +1202,41 @@ people:
       name: "Paul Huntley"
       person_id: "87708"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Costume Design by"
+      name: "Susan O'Donnell"
+      person_id: "102153"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Martha Bromelmeier"
+      person_id: "75048"
+    - department: "design"
+      role: "Associate Lighting Design by"
       name: "David J. Lander"
       person_id: "ibdbp-davidjlander"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Jane Epperson"
+      person_id: "52558"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Zhanna Gurvich"
+      person_id: "112587"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Akiko Kosaka"
+      person_id: "pbp-akikokosaka"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Pi-te Pan"
+      person_id: "pbp-pitepan"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Kris Stone"
+      person_id: "64119"
   producers:
     - role: "producer (in association with)"
       name: "Elizabeth Williams"
@@ -1431,6 +1467,14 @@ people:
     - instrument: "Kit Kat Band - Bass"
       performer: "Bill Sloat"
       person_id: "11278"
+      chair: null
+    - instrument: "Tenor Sax / Flute"
+      performer: "Brian Duguay"
+      person_id: "12842"
+      chair: null
+    - instrument: "Tenor Sax / Flute"
+      performer: "Erin Hill"
+      person_id: "31379"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -3889,9 +3933,9 @@ No guest appearances recorded.
 | Dance and Incidental Music Arrangements | David Krane |
 | Dance and Incidental Music arranged by | David Krane |
 | Lyricist | Fred Ebb |
-| Music orchestrated by | Michael Gibson |
 | Musical Director | Patrick Vaccariello |
 | Orchestrations | Michael Gibson |
+| Orchestrator | Michael Gibson |
 | Original Dance Music Arrangements | David Baker |
 | Original Dance Music arranged by | David Baker |
 | assistant musical director | Fred Lassen |
@@ -3907,6 +3951,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Cynthia Onrubia |
 | Associate Choreographer | Cynthia Onrubia |
 | Associate Director | BT McNicholl, Jennifer Uphoff Gray |
 | Choreographer | Rob Marshall |
@@ -3935,10 +3980,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Martha Bromelmeier |
+| Assistant Costume Design by | Martha Bromelmeier |
 | Assistant Scenic Design | Akiko Kosaka, Jane Epperson, Kris Stone, Pi-te Pan, Zhanna Gurvich |
+| Assistant Scenic Design by | Akiko Kosaka, Jane Epperson, Kris Stone, Pi-te Pan, Zhanna Gurvich |
 | Associate Costume Design | Susan O'Donnell |
-| Associate Lighting Design | David J. Lander, David Lander |
+| Associate Costume Design by | Susan O'Donnell |
+| Associate Lighting Design | David Lander |
+| Associate Lighting Design by | David J. Lander |
 | Associate Scenic Design | Scott Pask |
+| Associate Scenic Design by | Scott Pask |
 | Costume Design | William Ivey Long |
 | Costume Designer | William Ivey Long |
 | Hair Design | Randy Houston Mercer |
@@ -4027,6 +4077,7 @@ No guest appearances recorded.
 | Kit Kat Band - Trombone | Bill Szobody |
 | Kit Kat Band - Trumpet | Christina Pawl, Linda Romoff, Rich Raffio |
 | Kit Kat Band - Violin | Leenya Rideout |
+| Tenor Sax / Flute | Brian Duguay, Erin Hill |
 
 ## Other Credits
 

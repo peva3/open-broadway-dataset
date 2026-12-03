@@ -411,6 +411,10 @@ people:
       role: "Director of Marketing"
       name: "Scott A Moore"
       person_id: "98924"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Shanna VanDerwerker"
+      person_id: "99482"
     - department: "design"
       role: "sound designer"
       name: "ACME Sound Partners"
@@ -560,55 +564,55 @@ people:
       name: "Charles G LaPointe"
       person_id: "16325"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Donyale Werle"
       person_id: "24510"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Todd Potter"
       person_id: "105247"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Heather Dunbar"
       person_id: "44852"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "John Demous"
       person_id: "57259"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Sten Severson"
       person_id: "101103"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Eric Lewis Beauzay"
       person_id: "pbp-ericlewisbeauzay"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Court Watson"
       person_id: "19887"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Amanda Bujak"
       person_id: "4169"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Amelia Dombrowski"
       person_id: "4252"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Chris Rumery"
       person_id: "pbp-chrisrumery"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Lisa Zinni"
       person_id: "68067"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Anthony Pearson"
       person_id: "6235"
     - department: "design"
-      role: "Assistant Wig Design"
+      role: "Assistant Wig Design by"
       name: "Leah Loukas"
       person_id: "65503"
   producers:
@@ -745,6 +749,9 @@ people:
     - role: "Production Photographer"
       name: "Joan Marcus"
       person_id: "55972"
+    - role: "Moving Light Programmer"
+      name: "David Arch"
+      person_id: "21499"
     - role: "Stage Manager"
       name: "Thomas Gates"
       person_id: "104480"
@@ -1041,6 +1048,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Shanna VanDerwerker |
 | Assistant Choreographer | Shanna VanDerwerker |
 | Associate Director | Marc Bruni |
 | Choreographer | Christopher Gattelli |
@@ -1055,21 +1063,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Amanda Bujak, Amelia Dombrowski, Chris Rumery, Lisa Zinni |
+| Assistant Costume Design by | Amanda Bujak, Amelia Dombrowski, Chris Rumery, Lisa Zinni |
 | Assistant Costume Designer | Amanda Bujak, Amelia Dombrowski, Chris Rumery, Lisa Zinni |
-| Assistant Lighting Design | Anthony Pearson |
+| Assistant Lighting Design by | Anthony Pearson |
 | Assistant Lighting Designer | Anthony Pearson |
-| Assistant Scenic Design | Court Watson, Eric Lewis Beauzay |
+| Assistant Scenic Design by | Court Watson, Eric Lewis Beauzay |
 | Assistant Scenic Designer | Court Watson, Eric Lewis Beauzay |
-| Assistant Sound Design | Sten Severson |
+| Assistant Sound Design by | Sten Severson |
 | Assistant Sound Designer | Sten Severson |
-| Assistant Wig Design | Leah Loukas |
+| Assistant Wig Design by | Leah Loukas |
 | Assistant Wig Designer | Leah J Loukas |
-| Associate Costume Design | Heather Dunbar |
+| Associate Costume Design by | Heather Dunbar |
 | Associate Costume Designer | Heather Dunbar |
-| Associate Lighting Design | John Demous |
+| Associate Lighting Design by | John Demous |
 | Associate Lighting Designer | John Demous |
-| Associate Scenic Design | Donyale Werle, Todd Potter |
+| Associate Scenic Design by | Donyale Werle, Todd Potter |
 | Associate Scenic Designer | Donyale Werle, Todd Potter |
 | Costume Design | Theresa Squire |
 | Costume Designer | Theresa Squire |
@@ -1120,6 +1128,7 @@ No guest appearances recorded.
 | General Manager | John S Corker |
 | General Press Representative | Dale R. Heller, Robert Lasko, Sam+Rudy+Media+Relations |
 | Marketing | Scott A Moore |
+| Moving Light Programmer | David Arch |
 | Musical Coordinator | Michael Keller |
 | Press Representative | Sam+Rudy+Media+Relations |
 | Production Photographer | Joan Marcus |

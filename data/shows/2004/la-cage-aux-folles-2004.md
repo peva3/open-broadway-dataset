@@ -381,6 +381,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Hanna"
+      performer: "Josh Walden"
+      person_id: "60329"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -432,6 +438,26 @@ people:
       role: "Vocal Arrangements"
       name: "Donald Pippin"
       person_id: "24351"
+    - department: "music"
+      role: "Composer"
+      name: "Jerry Herman"
+      person_id: "54944"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jerry Herman"
+      person_id: "54944"
+    - department: "music"
+      role: "Original Orchestrations by"
+      name: "Jim Tyler"
+      person_id: "55579"
+    - department: "music"
+      role: "Additional Orchestrations by"
+      name: "Larry Blank"
+      person_id: "64649"
+    - department: "music"
+      role: "Dance Music Arrangements by"
+      name: "David Krane"
+      person_id: "21932"
     - department: "writing"
       role: "bookwriter"
       name: "Harvey Fierstein"
@@ -444,6 +470,10 @@ people:
       role: "Source Material"
       name: "Jean Poiret"
       person_id: "53708"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Harvey Fierstein"
+      person_id: "44564"
     - department: "direction"
       role: "choreographer"
       name: "Jerry Mitchell"
@@ -474,6 +504,10 @@ people:
       person_id: "71986"
     - department: "direction"
       role: "Assistant Choreographer"
+      name: "Robert Tatad"
+      person_id: "94880"
+    - department: "direction"
+      role: "Assistant Choreographed by"
       name: "Robert Tatad"
       person_id: "94880"
     - department: "design"
@@ -616,6 +650,86 @@ people:
       role: "Assistant Sound Design"
       name: "Janet Smith"
       person_id: "52948"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Orit Carroll"
+      person_id: "ibdbp-oritcarroll"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Tobin Ost"
+      person_id: "105186"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Brian Russman"
+      person_id: "12943"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Erik Flatmo"
+      person_id: "pbp-erikflatmo"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Lauren Alvarez"
+      person_id: "65057"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Leiko Fuseya"
+      person_id: "65829"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Tal Goldin"
+      person_id: "pbp-talgoldin"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Tom Beall"
+      person_id: "105292"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Martha Bromelmeier"
+      person_id: "75048"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Karen Spahn"
+      person_id: "61836"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Hilary Manners"
+      person_id: "46961"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Mike Berelson"
+      person_id: "79568"
+    - department: "design"
+      role: "Associate Lighting Designer / Automated Lights"
+      name: "Warren Flynn"
+      person_id: "109503"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Janet Smith"
+      person_id: "52948"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Melissa Silver"
+      person_id: "78117"
   producers:
     - role: "associate producer"
       name: "Leni Sender"
@@ -771,6 +885,36 @@ people:
     - role: "Second Assistant Stage Manager"
       name: "Andrew Neal"
       person_id: "4769"
+    - role: "Production Manager"
+      name: "Arthur Siccardi"
+      person_id: "7303"
+    - role: "Press Representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "Production Assistant"
+      name: "Emma Casale-Katzman"
+      person_id: "ibdbp-emmacasalekatzman"
+    - role: "Production Assistant"
+      name: "Chad Lewis"
+      person_id: "pbp-chadlewis"
+    - role: "Production Assistant"
+      name: "Alex Libby"
+      person_id: "2510"
+    - role: "Production Assistant"
+      name: "Chris McGriff"
+      person_id: "17737"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Website Design/Online Marketing"
+      name: "Situation Marketing"
+      person_id: "100363"
+    - role: "Website Design/Online Marketing"
+      name: "Damian Bazadona"
+      person_id: "ibdbp-damianbazadona"
+    - role: "Website Design/Online Marketing"
+      name: "Ian Bennett"
+      person_id: "ibdbp-ianbennett"
   orchestra:
     - instrument: "bass"
       performer: "Bill Sloat"
@@ -899,6 +1043,42 @@ people:
     - instrument: "Violin"
       performer: "Dana Ianculovici"
       person_id: "20790"
+      chair: null
+    - instrument: "Lead Trumpet"
+      performer: "Jeffrey Kievit"
+      person_id: "54311"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Michael Seltzer"
+      person_id: "79159"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Randy Andos"
+      person_id: "91347"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Ben Kono"
+      person_id: "9234"
+      chair: null
+    - instrument: "Reeds"
+      performer: "David Young"
+      person_id: "22448"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Ronald Jannelli"
+      person_id: "95771"
+      chair: null
+    - instrument: "Bass"
+      performer: "Bill Sloat"
+      person_id: "11278"
+      chair: null
+    - instrument: "Keyboard 1/Accordion"
+      performer: "Jim Laev"
+      person_id: "55503"
+      chair: null
+    - instrument: "Guitar/Banjo"
+      performer: "JJ McGeehan"
+      person_id: "49935"
       chair: null
   replacements: []
   guest_appearances: []
@@ -1377,6 +1557,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Edouard Dindon | Merwin Foard | Understudy/Swing |
 | Edouard Dindon; Francis; Georges | John Hillner | Understudy/Swing |
 | Francis; Jacob | Adrian Bailey | Understudy/Swing |
+| Hanna | Josh Walden | Understudy/Swing |
 | Jacob | T+Oliver Reid | Understudy/Swing |
 | Jacqueline; Mme. Dindon | Dorothy Stanley | Understudy/Swing |
 | Jacqueline; Mme. Dindon | Patty Goble | Understudy/Swing |
@@ -1400,11 +1581,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestrations | Larry Blank |
+| Additional Orchestrations by | Larry Blank |
 | Associate Conductor | Jim Laev |
+| Composer | Jerry Herman |
 | Conductor | Patrick Vaccariello |
 | Dance Music Arrangements | David Krane |
+| Dance Music Arrangements by | David Krane |
+| Lyricist | Jerry Herman |
 | Musical Director | Patrick Vaccariello |
 | Orchestrations | Jim Tyler |
+| Original Orchestrations by | Jim Tyler |
 | Vocal Arrangements | Donald Pippin |
 | associate conductor | Jim Laev |
 | conductor | Patrick Vaccariello |
@@ -1416,6 +1602,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Robert Tatad |
 | Assistant Choreographer | Robert Tatad |
 | Associate Director | Marc Bruni |
 | Choreographer | Jerry Mitchell |
@@ -1430,17 +1617,30 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Design | Hilary Manners, Mike Berelson |
+| Assistant Lighting Design by | Hilary Manners, Mike Berelson |
+| Assistant Scenic Design by | Brian Russman, Erik Flatmo, Lauren Alvarez, Leiko Fuseya, Tal Goldin, Tobin Ost |
 | Assistant Scenic Designer | Brian Russman, Erik Flatmo, Lauren Alvarez, Leiko Fuseya, Tal Goldin, Tobin Ost |
 | Assistant Sound Design | Janet Smith |
+| Assistant Sound Design by | Janet Smith |
 | Associate Costume Design | Martha Bromelmeier, Thomas M Beall |
+| Associate Costume Design by | Martha Bromelmeier, Tom Beall |
 | Associate Lighting Design | Karen Spahn, Warren Flynn |
+| Associate Lighting Design by | Karen Spahn |
+| Associate Lighting Designer / Automated Lights | Warren Flynn |
 | Associate Scenic Design | Orit Jacoby Carroll |
+| Associate Scenic Design by | Orit Carroll |
 | Costume Design | William Ivey Long |
+| Costume Designer | William Ivey Long |
 | First Assistant Scenic Designer | Emily Beck |
 | Hair Design | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Donald Holder |
+| Lighting Designer | Donald Holder |
 | Make-Up Design | Melissa Silver |
+| Make-up Designer | Melissa Silver |
+| Scenic Designer | Scott Pask |
 | Sound Design | Peter Fitzgerald |
+| Sound Designer | Peter Fitzgerald |
 | Special Makeup Design | Mykel Renner |
 | Wig Design | Paul Huntley |
 | assistant lighting designer | Hilary Manners |
@@ -1470,7 +1670,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Stage Manager | Travis Milliken |
 | Associate Company Manager | Janice Jacobson |
 | Casting | Jim Carnahan |
@@ -1480,14 +1680,15 @@ No guest appearances recorded.
 | General Press Representative | Barlow Hartman |
 | Marketing | Clear Channel Entertainment |
 | Musical Coordinator | Michael Keller |
-| Press Representative | Andy Snyder, John Barlow, Michael Hartman, Wayne Wolfe |
-| Production Manager | Arthur P Siccardi, Patrick Sullivan |
+| Press Representative | Andy Snyder, Barlow Hartman Public Relations, John Barlow, Michael Hartman, Wayne Wolfe |
+| Production Assistant | Alex Libby, Chad Lewis, Chris McGriff, Emma Casale-Katzman |
+| Production Manager | Arthur P Siccardi, Arthur Siccardi, Patrick Sullivan |
 | Production Stage Manager | David Hyslop, Steven Beckler |
 | Production Supervisor | Steven Beckler |
 | Second Assistant Stage Manager | Andrew Neal |
 | Stage Manager | Michael Pule |
 | Synthesizer Programmer | Bruce Samuels |
-| Website Design/Online Marketing | Situation Interactive |
+| Website Design/Online Marketing | Damian Bazadona, Ian Bennett, Situation Interactive, Situation Marketing |
 | advertising | Inc. Spotco |
 | assistant stage manager | Travis Milliken |
 | associate company manager | Janice Jacobson |
@@ -1510,16 +1711,20 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Accordion | Jim Laev |
-| Bass | William Sloat |
+| Bass | Bill Sloat, William Sloat |
 | Cello | Peter Prosser, Vivian Israel |
 | Concert Master | Paul Woodiel |
 | Drums | Ron Tierno |
 | French Horn | Roger Wendt |
 | Guitar/ Banjo | JJ McGeehan |
+| Guitar/Banjo | JJ McGeehan |
 | Keyboard 1 | Jim Laev |
+| Keyboard 1/Accordion | Jim Laev |
 | Keyboard 2 | Maggie Torre |
+| Lead Trumpet | Jeffrey Kievit |
 | Percussion | Dan McMillan |
-| Reeds | Ted Nash |
+| Reeds | Ben Kono, David Young, Ronald Jannelli, Ted Nash |
+| Trombone | Michael Seltzer, Randy Andos |
 | Trombones | Michael Seltzer, Randall Andos |
 | Trumpet | Earl Gardner, Jeffrey Kievit, Trevor Neumann |
 | Violin | Dana Ianculovici, Mary Whitaker, Victor Heifets |
@@ -1612,6 +1817,7 @@ Back at the apartment, the Dindons plead with their daughter to abandon her …
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [La Cage aux Folles (musical)](https://en.wikipedia.org/wiki/La_Cage_aux_Folles_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/la-cage-aux-folles-marquis-theatre-vault-0000008182): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/la-cage-aux-folles-383058): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

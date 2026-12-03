@@ -621,11 +621,11 @@ people:
       name: "Stephen Sondheim"
       person_id: "101404"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Sid Ramin"
       person_id: "100038"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Robert Ginzler"
       person_id: "94155"
     - department: "writing"
@@ -688,6 +688,10 @@ people:
       role: "Mr. Robbins's choreography reproduced by"
       name: "Bonnie Walker"
       person_id: "12453"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Roger Preston Smith"
+      person_id: "95447"
     - department: "design"
       role: "assistant scenic designer"
       name: "Adrienne Kapalko"
@@ -817,7 +821,7 @@ people:
       name: "Dan Moses Schreier"
       person_id: "20711"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
     - department: "design"
@@ -825,35 +829,35 @@ people:
       name: "Angelina Avallone"
       person_id: "5008"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Jerome Martin"
       person_id: "54823"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Adrienne Kapalko"
       person_id: "1228"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Martha Bromelmeier"
       person_id: "75048"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Ryan O'Gara"
       person_id: "97551"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Amanda Zieve"
       person_id: "4210"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "David Bullard"
       person_id: "21571"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "David Stollings"
       person_id: "22320"
     - department: "design"
-      role: "Associate Wig Design"
+      role: "Associate Wig Design by"
       name: "Giovanna Calabretta"
       person_id: "40659"
   producers:
@@ -1008,9 +1012,15 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Moving Light Programmer"
+      name: "Timothy F Rogers"
+      person_id: "105052"
     - role: "First Assistant Stage Manager"
       name: "Tom Capps"
       person_id: "105321"
+    - role: "Music Preparation"
+      name: "Anixter+Rice+Music+Service"
+      person_id: "5172"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
@@ -1020,6 +1030,9 @@ people:
     - role: "General Press Representative"
       name: "Ryan Ratelle"
       person_id: "pbp-ryanratelle"
+    - role: "Production Assistant"
+      name: "Alissa Zulvergold"
+      person_id: "3618"
   orchestra:
     - instrument: "bass"
       performer: "Brian Cassier"
@@ -1965,9 +1978,9 @@ No guest appearances recorded.
 | Conductor | Patrick Vaccariello |
 | Lyricist | Stephen Sondheim |
 | Music Arrangements | Patrick Vaccariello |
-| Music orchestrated by | Robert Ginzler, Sid Ramin |
 | Musical Director | Patrick Vaccariello |
 | Orchestrations | Robert Ginzler, Sid Ramin |
+| Orchestrator | Robert Ginzler, Sid Ramin |
 | associate conductor | Jeffrey Harris |
 | composer | Jule Styne |
 | conductor | Patrick Vaccariello |
@@ -1979,6 +1992,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Roger Preston Smith |
 | Assistant Choreographer | Roger Preston Smith |
 | Assistant Director | Isaac Klein |
 | Choreographer | Jerome Robbins |
@@ -1996,25 +2010,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Amanda Zieve |
+| Assistant Lighting Design by | Amanda Zieve |
 | Assistant Lighting Designer | Amanda Zieve |
-| Assistant Scenic Design | Adrienne Kapalko |
+| Assistant Scenic Design by | Adrienne Kapalko |
 | Assistant Scenic Designer | Adrienne Kapalko |
-| Assistant Sound Design | David Stollings |
+| Assistant Sound Design by | David Stollings |
 | Assistant Sound Designer | David Stollings |
-| Associate Costume Design | Martha Bromelmeier |
+| Associate Costume Design by | Martha Bromelmeier |
 | Associate Costume Designer | Martha Bromelmeier |
-| Associate Lighting Design | Ryan O'Gara |
+| Associate Lighting Design by | Ryan O'Gara |
 | Associate Lighting Designer | Ryan O'Gara |
-| Associate Scenic Design | Jerome Martin |
+| Associate Scenic Design by | Jerome Martin |
 | Associate Scenic Designer | Jerome Martin |
-| Associate Sound Design | David Bullard |
+| Associate Sound Design by | David Bullard |
 | Associate Sound Designer | David Bullard |
-| Associate Wig Design | Giovanna Calabretta |
+| Associate Wig Design by | Giovanna Calabretta |
 | Associate Wig Designer | Giovanna Calabretta |
 | Costume Design | Martin Pakledinaz |
 | Costume Designer | Martin Pakledinaz |
-| Hair and Wig Design by | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Howell Binkley |
 | Lighting Designer | Howell Binkley |
 | Make-Up Design | Angelina Avallone |
@@ -2061,9 +2075,12 @@ No guest appearances recorded.
 | First Assistant Stage Manager | Tom Capps |
 | General Manager | Laura Green, Richard Frankel Productions |
 | General Press Representative | Barlow Hartman, Barlow Hartman Public Relations, Ryan Ratelle |
+| Moving Light Programmer | Timothy F Rogers |
+| Music Preparation | Anixter+Rice+Music+Service |
 | Music Preparation/Music Copying | Anixter Rice Music Services |
 | Musical Coordinator | Seymour Red Press |
 | Press Representative | John Barlow, Melissa Bixler, Michael Hartman, Ryan Ratelle |
+| Production Assistant | Alissa Zulvergold |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | Craig Jacobs |
 | Promotions/Marketing | Broadway Print And+Mail |

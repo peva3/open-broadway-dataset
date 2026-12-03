@@ -497,6 +497,9 @@ people:
     - role: "Company Manager"
       name: "David Richards"
       person_id: "ibdbp-davidrichards"
+    - role: "Production Supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "General Press Representative"
       name: "Springer Associates, Inc."
       person_id: "ibdbp-springerassociatesinc"
@@ -749,7 +752,7 @@ No guest appearances recorded.
 | General Press Representative | Springer Associates PR, Springer Associates, Inc. |
 | Press Representative | Ann Guzzi, Candi Adams, John Springer |
 | Production Stage Manager | Maureen F Gibson |
-| Production Supervisor | Arthur P Siccardi |
+| Production Supervisor | Arthur P Siccardi, Arthur Siccardi |
 | Stage Manager | Richard Costabile |
 | company manager | David R Richards |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

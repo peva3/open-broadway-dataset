@@ -531,6 +531,84 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Fred Odgaard"
+      person_id: "36580"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Ixchel Cuellar"
+      person_id: "pbp-ixchelcuellar"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Francesca Granell"
+      person_id: "34907"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Erica Mansfield"
+      person_id: "31305"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Nick McGough"
+      person_id: "pbp-nickmcgough"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Heather Parcells"
+      person_id: "44884"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Alison Solomon"
+      person_id: "3610"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Matthew Tiberi"
+      person_id: "pbp-matthewtiberi"
+      covers: null
+      start: null
+      end: null
+    - character: "J.M. Barrie"
+      performer: "Cameron Bond"
+      person_id: "14036"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. du Maurier"
+      performer: "Kristy Cates"
+      person_id: "64191"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Barrie"
+      performer: "Crystal Kellogg"
+      person_id: "pbp-crystalkellogg"
+      covers: null
+      start: null
+      end: null
+    - character: "Charles Frohman, Captain James Hook"
+      performer: "Lance Roberts"
+      person_id: "64562"
+      covers: null
+      start: null
+      end: null
+    - character: "Charles Frohman, Captain James Hook"
+      performer: "Matt Wolpe"
+      person_id: "pbp-mattwolpe"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -574,6 +652,42 @@ people:
       role: "Orchestrations"
       name: "Simon Hale"
       person_id: "100284"
+    - department: "music"
+      role: "Composer"
+      name: "Gary Barlow"
+      person_id: "pbp-garybarlow"
+    - department: "music"
+      role: "Composer"
+      name: "Eliot Kennedy"
+      person_id: "29375"
+    - department: "music"
+      role: "Lyricist"
+      name: "Gary Barlow"
+      person_id: "pbp-garybarlow"
+    - department: "music"
+      role: "Lyricist"
+      name: "Eliot Kennedy"
+      person_id: "29375"
+    - department: "music"
+      role: "Dance and incidental music arrangements by"
+      name: "David Chase"
+      person_id: "21615"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Simon Hale"
+      person_id: "100284"
+    - department: "music"
+      role: "Musical Director"
+      name: "Mary Mitchell Campbell"
+      person_id: "76121"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "David Chase"
+      person_id: "21615"
+    - department: "writing"
+      role: "Book Writer"
+      name: "James Graham"
+      person_id: "51575"
     - department: "direction"
       role: "director"
       name: "Diane Paulus"
@@ -616,6 +730,14 @@ people:
       person_id: "63728"
     - department: "direction"
       role: "Assistant Choreographer"
+      name: "Jaime Verazin"
+      person_id: "51081"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Kevin Wilson"
+      person_id: "63728"
+    - department: "direction"
+      role: "Assistant Choreographed by"
       name: "Jaime Verazin"
       person_id: "51081"
     - department: "design"
@@ -706,6 +828,66 @@ people:
       role: "Vocal Designer"
       name: "AnnMarie Milazzo"
       person_id: "5475"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Suttirat Anne Larlarb"
+      person_id: "ibdbp-suttiratannelarlarb"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jonathan Deans"
+      person_id: "59116"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Richard Mawbey"
+      person_id: "92966"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Jon Driscoll"
+      person_id: "59025"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Orit Jacoby Carroll"
+      person_id: "86143"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Mary Hamrick"
+      person_id: "75835"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Martin Schnellinger"
+      person_id: "pbp-martinschnellinger"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Joel Shier"
+      person_id: "56614"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Brian Hsieh"
+      person_id: "12875"
+    - department: "design"
+      role: "Associate Projection Design by"
+      name: "Gemma Carrington"
+      person_id: "pbp-gemmacarrington"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Seth Bodie"
+      person_id: "pbp-sethbodie"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Lizzie Donelan"
+      person_id: "pbp-lizziedonelan"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Nick Solyom"
+      person_id: "84715"
   producers:
     - role: "executive producer"
       name: "Fran Weissler"
@@ -749,6 +931,12 @@ people:
     - role: "Associate Producer"
       name: "Julie Oh"
       person_id: "61226"
+    - role: "Producer"
+      name: "The Madison Square Garden Company"
+      person_id: "ibdbp-themadisonsquaregardencompany"
+    - role: "Previous Production Executive Producer"
+      name: "Robert Ahrens"
+      person_id: "93677"
   crew:
     - role: "general manager"
       name: "BJ Holt"
@@ -867,6 +1055,27 @@ people:
     - role: "Company Manager"
       name: "Dave Harris"
       person_id: "21407"
+    - role: "Moving Lights Programmer"
+      name: "David Arch"
+      person_id: "21499"
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Musical Coordinator"
+      name: "Howard Joines"
+      person_id: "47447"
+    - role: "Electronic Music Programmer"
+      name: "Jeff Marder"
+      person_id: "54201"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Casting"
+      name: "Patrick Goodwin C.S.A."
+      person_id: "87185"
+    - role: "Assistant Dance Captain"
+      name: "Julius Anthony Rubio"
+      person_id: "61325"
   orchestra:
     - instrument: "Keyboard"
       performer: "Mary Mitchell Campbell"
@@ -1657,10 +1866,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Charles Frohman, Captain James Hook | Lance Roberts | Understudy/Swing |
+| Charles Frohman, Captain James Hook | Matt Wolpe | Understudy/Swing |
 | Charles Frohman; Captain James Hook | Paul Slade Smith | Understudy/Swing |
 | Charles Frohman; Captain James Hook | Rory Donovan | Understudy/Swing |
 | J.M. Barrie | Tyley Ross | Understudy/Swing |
+| J.M. Barrie | Cameron Bond | Understudy/Swing |
+| Mary Barrie | Crystal Kellogg | Understudy/Swing |
 | Mrs. du Maurier | Jessica Vosk | Understudy/Swing |
+| Mrs. du Maurier | Kristy Cates | Understudy/Swing |
 | Porthos | Jill | Understudy/Swing |
 | Swing | Jackson Demott Hill | Understudy/Swing |
 | Swing | Jaime Verazin | Understudy/Swing |
@@ -1668,6 +1882,14 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; J.M. Barrie | Kevin Kern | Understudy/Swing |
 | Sylvia Llewelyn Davies; Mary Barrie | Dana Costello | Understudy/Swing |
 | Sylvia Llewelyn Davies; Mrs. du Maurier; Mary Barrie | Courtney Balan | Understudy/Swing |
+| Understudy/Swing | Erica Mansfield | Understudy/Swing |
+| Understudy/Swing | Francesca Granell | Understudy/Swing |
+| Understudy/Swing | Alison Solomon | Understudy/Swing |
+| Understudy/Swing | Fred Odgaard | Understudy/Swing |
+| Understudy/Swing | Heather Parcells | Understudy/Swing |
+| Understudy/Swing | Ixchel Cuellar | Understudy/Swing |
+| Understudy/Swing | Matthew Tiberi | Understudy/Swing |
+| Understudy/Swing | Nick McGough | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1698,10 +1920,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | David Gardos |
+| Composer | Eliot Kennedy, Gary Barlow |
 | Conductor | Fred Lassen, Mary Mitchell Campbell |
 | Dance and Incidental Music Arrangements | David Chase |
+| Dance and incidental music arrangements by | David Chase |
+| Lyricist | Eliot Kennedy, Gary Barlow |
 | Music Director | Fred Lassen, Mary Mitchell Campbell |
+| Musical Director | Mary Mitchell Campbell |
+| Musical Supervisor | David Chase |
 | Orchestrations | Simon Hale |
+| Orchestrator | Simon Hale |
 | music director | Mary Mitchell Campbell |
 | music supervision/dance and incidental music arrangements | David Chase |
 | orchestrator | Simon Hale |
@@ -1710,6 +1938,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Jaime Verazin, Kevin Wilson |
 | Assistant Choreographer | Jaime Verazin, Kevin Wilson |
 | Assistant Director | Mia Walker |
 | Associate Director | Nancy Harrington |
@@ -1725,19 +1954,32 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design by | Lizzie Donelan, Seth Bodie |
 | Assistant Costume Designer | Lizzie Donelan, Seth Bodie |
+| Assistant Lighting Design by | Nick Solyom |
 | Assistant Lighting Designer | Nick Solyom |
+| Associate Costume Design by | Martin Schnellinger |
 | Associate Costume Designer | Martin Schnellinger |
+| Associate Lighting Design by | Joel Shier |
 | Associate Lighting Designer | Joel Shier |
+| Associate Projection Design by | Gemma Carrington |
 | Associate Projection Designer | Gemma Carrington |
+| Associate Scenic Design by | Mary Hamrick, Orit Jacoby Carroll |
 | Associate Scenic Designer | Mary Hamrick, Orit Jacoby Carroll |
+| Associate Sound Design by | Brian Hsieh |
 | Associate Sound Designer | Brian Hsieh |
 | Costume Design | Suttirat Larlarb |
+| Costume Designer | Suttirat Anne Larlarb |
 | Hair & Make Up Design | Richard Mawbey |
 | Lighting Design | Kenneth Posner |
+| Lighting Designer | Kenneth Posner |
+| Make-up Designer | Richard Mawbey |
 | Projection Design | Jon Driscoll |
+| Projection Designer | Jon Driscoll |
 | Scenic Design | Scott Pask |
+| Scenic Designer | Scott Pask |
 | Sound Design | Jonathan Deans |
+| Sound Designer | Jonathan Deans |
 | Vocal Designer | AnnMarie Milazzo |
 | costume design | Suttirat Larlarb |
 | hair and makeup design | Richard Mawbey |
@@ -1753,7 +1995,8 @@ No guest appearances recorded.
 | Associate Producer | Julie Oh |
 | Executive Producer, National Artists Management Company | Alecia Parker, Barry &amp; Fran Weissler |
 | Executive Producer, Weinstein Live Entertainment | Victoria Parker |
-| Producer | Bryan Cranston, Harvey Weinstein, Len Blavatnik, Madison Square Garden Company, Radenko Milakovic, Ron Burkle, Weinstein Live Entertainment |
+| Previous Production Executive Producer | Robert Ahrens |
+| Producer | Bryan Cranston, Harvey Weinstein, Len Blavatnik, Madison Square Garden Company, Radenko Milakovic, Ron Burkle, The Madison Square Garden Company, Weinstein Live Entertainment |
 | associate producer | Julie Oh |
 | executive producer | Fran Weissler |
 | producer | Sh. Mohammed Y. El Khereiji |
@@ -1762,20 +2005,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Tyler Forrest |
-| Assistant Dance Captain | Alison Solomon, Ryan Worsing |
+| Assistant Dance Captain | Alison Solomon, Julius Anthony Rubio, Ryan Worsing |
 | Assistant Props | Christopher DeLuise |
 | Assistant Stage Manager | Genevieve Kersh, Jason Hindelang, Michael Wilhoite, Sharika Niles |
 | Associate General Manager | Amanda Murray |
-| Casting | Patrick Goodwin, Telsey + Company |
+| Casting | Patrick Goodwin, Patrick Goodwin C.S.A., Telsey + Company |
 | Company Manager | Bill Schaeffer, Daniel Hoyos, Dave Harris, Marion Taylor |
 | Dance Captain | Jaime Verazin, Julius Anthony Rubio, Ryan Worsing |
 | Dialect Coach | Dawn-Elin Fraser |
+| Electronic Music Programmer | Jeff Marder |
 | General Manager | BJ Holt |
 | Head Props | Lonnie Goertz |
 | Interactive Marketing | Situation Interactive |
+| Moving Lights Programmer | David Arch |
+| Musical Coordinator | Howard Joines |
 | Press Representative | Billy Zavelson |
+| Production Manager | Juniper Street Productions |
 | Production Photographer | Carol Rosegg |
 | Production Stage Manager | C Randall White, Kathleen E Purvis, Linda Marvel, Tripp Phillips |
 | Stage Manager | Kathleen E Purvis, Matthew Aaron Stern, Matthew Leiner, Michael Wilhoite |
@@ -1884,5 +2131,6 @@ The following synopsis is based on the Broadway version of the show.
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Finding Neverland (musical)](https://en.wikipedia.org/wiki/Finding_Neverland_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/finding-neverland-lunt-fontanne-theatre-vault-0000014084): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/finding-neverland-498337): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

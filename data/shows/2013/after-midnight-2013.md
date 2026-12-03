@@ -396,6 +396,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Jay Staten"
+      person_id: "pbp-jaystaten"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Bryonha Marie Parham"
+      person_id: "13343"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -419,6 +431,14 @@ people:
       role: "Associate Conductor"
       name: "James Burton III"
       person_id: "51271"
+    - department: "music"
+      role: "Additional Arranger"
+      name: "Daryl Waters"
+      person_id: "21371"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Daryl Waters"
+      person_id: "21371"
     - department: "writing"
       role: "conceiver"
       name: "Jack Viertel"
@@ -463,6 +483,10 @@ people:
       role: "\"Tap Mathematician\" Choreography"
       name: "Jared Grimes"
       person_id: "53066"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Jason Sparks"
+      person_id: "53191"
     - department: "design"
       role: "assistant costume designer"
       name: "Aileen Abercrombie"
@@ -579,6 +603,66 @@ people:
       role: "Assistant to the Hair/Wig Designer"
       name: "Gretchen Androsavich"
       person_id: "42058"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Isabel Toledo"
+      person_id: "48944"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Cookie Jordan"
+      person_id: "19665"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Gretchen Androsavich"
+      person_id: "42058"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Kacie Hultgren"
+      person_id: "61681"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Cathy Parrott"
+      person_id: "15524"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Ryan O'Gara"
+      person_id: "97551"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Keith Caggiano"
+      person_id: "62966"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Jessie Stevens"
+      person_id: "55302"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Aileen Abercrombie"
+      person_id: "1445"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Brandon Baker"
+      person_id: "12644"
+    - department: "design"
+      role: "Assistant Hair and Wig Design by"
+      name: "Elizabeth Printz"
+      person_id: "29718"
   producers:
     - role: "presenter (based on production)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -652,6 +736,12 @@ people:
     - role: "Producer"
       name: "Carol R Fineman"
       person_id: "14804"
+    - role: "Producer"
+      name: "Scott Sanders Productions"
+      person_id: "ibdbp-scottsandersproductions"
+    - role: "Producer"
+      name: "Allan S. Gordon / Adam S. Gordon"
+      person_id: "ibdbp-allansgordonadamsgordon"
   crew:
     - role: "assistant dance captain"
       name: "Bahiyah Hibah"
@@ -730,7 +820,7 @@ people:
       person_id: "8076"
     - role: "Associate General Manager"
       name: "David Roth"
-      person_id: "pbp-davidroth"
+      person_id: "ibdbp-davidroth"
     - role: "Company Manager"
       name: "Doug Gaeta"
       person_id: "25579"
@@ -764,6 +854,30 @@ people:
     - role: "Press Representative"
       name: "Jaron Caldwell"
       person_id: "pbp-jaroncaldwell"
+    - role: "General Manager"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
+    - role: "Production Manager"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
+    - role: "Stage Manager"
+      name: "Megan J. Schneid"
+      person_id: "ibdbp-meganjschneid"
+    - role: "Music Contractor"
+      name: "Seymour Red Press"
+      person_id: "99389"
+    - role: "Casting"
+      name: "Laura Stanczyk C.S.A."
+      person_id: "65014"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Marketing"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Press Outreach"
+      name: "Linda Stewart"
+      person_id: "67825"
   orchestra:
     - instrument: "piano"
       performer: "Adam Birnbaum"
@@ -864,6 +978,22 @@ people:
     - instrument: "Woodwinds"
       performer: "Bill Easley"
       person_id: "pbp-billeasley"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Daniel Block"
+      person_id: "ibdbp-danielblock"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Gregory L. Gisbert"
+      person_id: "ibdbp-gregorylgisbert"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Alfonso Horne"
+      person_id: "ibdbp-alfonsohorne"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Art Baron"
+      person_id: "6775"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1580,6 +1710,8 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; For Dulé Hill; For Kenny "Babyface" Edmonds | David Jennings | Understudy/Swing |
 | Swing; For Fantasia Barrino; For Toni Braxton; For Vanessa Williams; For k.d. lang; For Adriane Lenox; For Patti LaBelle; For “Creole Love Call | Danielle Herbert | Understudy/Swing |
 | Swing; For Julius "iGlide" Chisolm; For Virgil "Lil' O" Gadson; For “The Mooche Soloist | Justin Prescott | Understudy/Swing |
+| Understudy/Swing | Bryonha Marie Parham | Understudy/Swing |
+| Understudy/Swing | Jay Staten | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1598,8 +1730,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Arranger | Daryl Waters |
 | Associate Conductor | James Burton III |
 | Conductor | Daryl Waters |
+| Musical Supervisor | Daryl Waters |
 | composer (additional music) | Harry A White |
 | conductor | Daryl Waters |
 | music director | Jazz+At+Lincoln+Center+All Stars |
@@ -1610,6 +1744,7 @@ No guest appearances recorded.
 | --- | --- |
 | "Tap Mathematician" Choreography | Jared Grimes |
 | Artistic Director, Jazz at Lincoln Center All-Stars | Wynton Marsalis |
+| Assistant Choreographed by | Jason Sparks |
 | Assistant Choreographer | Jason A. Sparks |
 | Choreographer | Warren Carlyle |
 | Director | Warren Carlyle |
@@ -1622,20 +1757,34 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design by | Aileen Abercrombie |
 | Assistant Costume Designer | Aileen Abercrombie |
+| Assistant Hair and Wig Design by | Elizabeth Printz |
 | Assistant Hair/Wig Designer | Liz Printz |
+| Assistant Lighting Design by | Brandon Baker |
 | Assistant Lighting Designer | Brandon Baker |
 | Assistant to the Hair/Wig Designer | Gretchen Androsavich |
+| Associate Costume Design by | Cathy Parrott |
 | Associate Costume Designer | Cathy Parrott |
+| Associate Lighting Design by | Ryan O'Gara |
 | Associate Lighting Designer | Ryan O'Gara |
+| Associate Scenic Design by | Kacie Hultgren |
 | Associate Scenic Designer | Kacie Hultgren |
+| Associate Sound Design by | Jessie Stevens, Keith Caggiano |
 | Associate Sound Designer | Jesse Stevens, Keith Caggiano |
 | Costume Design | Isabel Toledo |
+| Costume Designer | Isabel Toledo |
 | Hair & Wig Design | Charles G LaPointe |
+| Hair Designer | Charles G LaPointe |
 | Lighting Design | Howell Binkley |
+| Lighting Designer | Howell Binkley |
 | Make-up Design | Cookie Jordan |
+| Make-up Designer | Cookie Jordan |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Peter Hylenski |
+| Sound Designer | Peter Hylenski |
+| Wig Designer | Gretchen Androsavich |
 | assistant costume designer | Aileen Abercrombie |
 | assistant hair and wig designer | Elizabeth Printz |
 | assistant lighting designer | Brandon Baker |
@@ -1655,7 +1804,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Adam S. Gordon, Allan S. Gordon, Candy Spelling, Carol R Fineman, Catherine Adler, Frederick R. Adler, Hal Newman, James Fantaci, James L Nederlander, Jeffrey Bolton, Robert Appel, Robert K. Kraft, Roy Furman, Sandy Block, Scott M. Delman, Scott Sanders, Starry Night Entertainment, Stephanie P McClelland, Ted Liebowitz, Wynton Marsalis |
+| Producer | Adam S. Gordon, Allan S. Gordon, Allan S. Gordon / Adam S. Gordon, Candy Spelling, Carol R Fineman, Catherine Adler, Frederick R. Adler, Hal Newman, James Fantaci, James L Nederlander, Jeffrey Bolton, Robert Appel, Robert K. Kraft, Roy Furman, Sandy Block, Scott M. Delman, Scott Sanders, Scott Sanders Productions, Starry Night Entertainment, Stephanie P McClelland, Ted Liebowitz, Wynton Marsalis |
 | presenter (based on production) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Candy Spelling |
 | producer (in association with) | Ruth Hendel, Thomas Kirdahy |
@@ -1664,20 +1813,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SPOTCo, Inc. |
 | Advertising & Marketing | SpotCo |
 | Assistant Company Manager | Reeve Pierson |
 | Assistant Dance Captain | Bahiyah Hibah |
 | Assistant Stage Manager | Cody Renard Richard |
 | Associate General Manager | David Roth |
-| Casting | Laura Stanczyk |
+| Casting | Laura Stanczyk, Laura Stanczyk C.S.A. |
 | Company Manager | Doug Gaeta |
 | Dance Captain | Justin Prescott |
+| General Manager | Bespoke Theatricals |
 | General Press Representative | DKC/O&amp;M |
+| Marketing | SPOTCo, Inc. |
 | Marketing & Press Outreach | Linda J. Stewart |
+| Music Contractor | Seymour Red Press |
+| Press Outreach | Linda Stewart |
 | Press Representative | Andrew Esposito, Jaron Caldwell, Michael Jorgensen, Rick Miramontez, Ryan Ratelle |
+| Production Manager | Hudson Theatrical Associates |
 | Production Photographer | Matthew Murphy |
 | Production Stage Manager | Kim Vernace |
-| Stage Manager | Megan Schneid |
+| Stage Manager | Megan J. Schneid, Megan Schneid |
 | Technical Supervisor | Hudson Theatrical Associates, Neil A Mazzella |
 | advertising | Inc. Spotco |
 | assistant company manager | Reeve Pierson |
@@ -1705,10 +1860,10 @@ No guest appearances recorded.
 | Drums | Alvester Garnett |
 | Guitar | James Chirillo |
 | Piano | Adam Birnbaum |
-| Trombone | Arthur Baron, James Burton III |
+| Trombone | Art Baron, Arthur Baron, James Burton III |
 | Trombone/Tuba | Wayne Goodman |
-| Trumpet | Alphonso Horne, Bruce Harris, Gregory Gisbert, James Zollar |
-| Woodwinds | Andrew Farber, Bill Easley, Dan Block, Godwin Louis, Kurt Bacher, Mark Gross |
+| Trumpet | Alfonso Horne, Alphonso Horne, Bruce Harris, Gregory Gisbert, Gregory L. Gisbert, James Zollar |
+| Woodwinds | Andrew Farber, Bill Easley, Dan Block, Daniel Block, Godwin Louis, Kurt Bacher, Mark Gross |
 | bass | Jennifer Vincent |
 | drums | Alvester Garnett |
 | guitar | James Chirillo |
@@ -1804,6 +1959,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [After Midnight (musical)](https://en.wikipedia.org/wiki/After_Midnight_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/after-midnight-494959): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

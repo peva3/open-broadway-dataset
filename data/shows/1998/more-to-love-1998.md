@@ -273,6 +273,9 @@ people:
     - role: "Advertising"
       name: "Russek Advertising"
       person_id: "96911"
+    - role: "Production Supervisor"
+      name: "Chris Smith"
+      person_id: "17774"
     - role: "Press Representative"
       name: "Cromarty and Company"
       person_id: "20059"
@@ -449,7 +452,7 @@ No music credits recorded.
 | General Press Representative | Peter Cromarty |
 | Press Representative | Alice Cromarty, Cromarty and Company, Peter Cromarty, Philip Thurston |
 | Production Stage Manager | Robert Mark Kalfin |
-| Production Supervisor | Christopher C Smith |
+| Production Supervisor | Chris Smith, Christopher C Smith |
 | Stage Manager | Dana Williams |
 | casting | Jay Binder |
 | company manager | Nick Kaledin |

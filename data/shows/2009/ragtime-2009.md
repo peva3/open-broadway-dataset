@@ -609,6 +609,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "The Little Boy"
+      performer: "Benjamin Cook"
+      person_id: "9384"
+      covers: null
+      start: null
+      end: null
+    - character: "Emma Goldman"
+      performer: "Tracy Lynn Olivera"
+      person_id: "106079"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -652,12 +664,32 @@ people:
       role: "Orchestrations"
       name: "William David Brohn"
       person_id: "110475"
+    - department: "music"
+      role: "Composer"
+      name: "Stephen Flaherty"
+      person_id: "101263"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lynn Ahrens"
+      person_id: "70400"
+    - department: "music"
+      role: "Musical Director"
+      name: "James Moore"
+      person_id: "51931"
+    - department: "music"
+      role: "Orchestrator"
+      name: "William David Brohn"
+      person_id: "110475"
     - department: "writing"
       role: "source material (based on novel)"
       name: "E L Doctorow"
       person_id: "26148"
     - department: "writing"
       role: "bookwriter"
+      name: "Terrence McNally"
+      person_id: "103493"
+    - department: "writing"
+      role: "Book Writer"
       name: "Terrence McNally"
       person_id: "103493"
     - department: "direction"
@@ -684,6 +716,10 @@ people:
       role: "Director of Marketing"
       name: "Scott A Moore"
       person_id: "98924"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Josh Walden"
+      person_id: "60329"
     - department: "design"
       role: "sound designer"
       name: "ACME Sound Partners"
@@ -780,6 +816,78 @@ people:
       role: "Assistant Hair & Wig Designer"
       name: "Susan Corrado"
       person_id: "pbp-susancorrado"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Designer"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Edward J Wilson"
+      person_id: "28014"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Shoko Kambara"
+      person_id: "99984"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Original Broadway Associate Costume Design by"
+      name: "Mitchell Bloom"
+      person_id: "81186"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Caroline Chao"
+      person_id: "14905"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Jeanne Koenig"
+      person_id: "53990"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Alexander Ritter"
+      person_id: "pbp-alexanderritter"
+    - department: "design"
+      role: "Associate Hair and Wig Design by"
+      name: "Giovanna Calabretta"
+      person_id: "40659"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Erica Hemminger"
+      person_id: "31299"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Brett Banakis"
+      person_id: "ibdbp-brettbanakis"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Sophia Lidz"
+      person_id: "ibdbp-sophialidz"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Michael Jones"
+      person_id: "78820"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Karen Spahn"
+      person_id: "61836"
+    - department: "design"
+      role: "Assistant Hair and Wig Design by"
+      name: "Susan Corrado"
+      person_id: "pbp-susancorrado"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -847,6 +955,24 @@ people:
     - role: "Producer"
       name: "Emanuel Azenberg"
       person_id: "30525"
+    - role: "Producer"
+      name: "Scott Delman"
+      person_id: "98955"
+    - role: "Producer"
+      name: "Tom Kirdahy / Devlin Elliott"
+      person_id: "ibdbp-tomkirdahydevlinelliott"
+    - role: "Producer"
+      name: "Jeffrey Sine"
+      person_id: "54351"
+    - role: "Producer"
+      name: "Stephanie McClelland"
+      person_id: "ibdbp-stephaniemcclelland"
+    - role: "Producer"
+      name: "LAMS Productions"
+      person_id: "ibdbp-lamsproductions"
+    - role: "Producer"
+      name: "Morris Berchard / Eric Falkenstein"
+      person_id: "ibdbp-morrisberchardericfalkenstein"
   crew:
     - role: "Dance Captain"
       name: "Josh Walden"
@@ -908,6 +1034,18 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Marketing"
+      name: "Scott Moore"
+      person_id: "99028"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "woodwinds"
       performer: "Jonathan Levine"
@@ -995,7 +1133,7 @@ people:
       chair: null
     - instrument: "Violin"
       performer: "Ashley Horne"
-      person_id: "pbp-ashleyhorne"
+      person_id: "ibdbp-ashleyhorne"
       chair: null
     - instrument: "Violin"
       performer: "Una Tone"
@@ -1024,6 +1162,58 @@ people:
     - instrument: "Woodwinds"
       performer: "Katherine Fink"
       person_id: "62253"
+      chair: null
+    - instrument: "Violins"
+      performer: "Elizabeth Lim Dutton"
+      person_id: "29655"
+      chair: null
+    - instrument: "Violins"
+      performer: "Cenovia Cummins"
+      person_id: "15747"
+      chair: null
+    - instrument: "Violins"
+      performer: "Ashley Horn"
+      person_id: "ibdbp-ashleyhorn"
+      chair: null
+    - instrument: "Violins"
+      performer: "Una Tone"
+      person_id: "pbp-unatone"
+      chair: null
+    - instrument: "Violins"
+      performer: "Kiku Enomoto"
+      person_id: "pbp-kikuenomoto"
+      chair: null
+    - instrument: "Violas"
+      performer: "Maxine Roach"
+      person_id: "77505"
+      chair: null
+    - instrument: "Violas"
+      performer: "Debra Shufelt Dine"
+      person_id: "22746"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Timothy Schadt"
+      person_id: "105097"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Daniel Urness"
+      person_id: "21083"
+      chair: null
+    - instrument: "French Horns"
+      performer: "Patrick Pridemore"
+      person_id: "87247"
+      chair: null
+    - instrument: "French Horns"
+      performer: "William De Vos"
+      person_id: "110484"
+      chair: null
+    - instrument: "Trombones"
+      performer: "Alan Ferber"
+      person_id: "1811"
+      chair: null
+    - instrument: "Trombones"
+      performer: "Dan Levine"
+      person_id: "20684"
       chair: null
   replacements: []
   guest_appearances: []
@@ -1526,6 +1716,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Coalhouse Walker Jr. | Terence Archie | Understudy/Swing |
 | Coalhouse Walker Jr. | Wallace Smith | Understudy/Swing |
 | Coalhouse Walker Jr. | Eric Jordan Young | Understudy/Swing |
+| Emma Goldman | Tracy Lynn Olivera | Understudy/Swing |
 | Father; Tateh | Mike McGowan | Understudy/Swing |
 | Mother | Catherine Walker | Understudy/Swing |
 | Mother | Mamie Parris | Understudy/Swing |
@@ -1539,6 +1730,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Father | James Moye | Understudy/Swing |
 | Tateh | Jonathan Hammond | Understudy/Swing |
 | The Little Boy | Ben Cook | Understudy/Swing |
+| The Little Boy | Benjamin Cook | Understudy/Swing |
 | The Little Girl | Kaylie Rubinaccio | Understudy/Swing |
 
 ## Cast Replacements
@@ -1555,9 +1747,13 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Conductor | Sue Anschutz |
 | Associate Conductor | Jamie Schmidt |
+| Composer | Stephen Flaherty |
 | Conductor | James Moore |
+| Lyricist | Lynn Ahrens |
 | Music Director | James Moore |
+| Musical Director | James Moore |
 | Orchestrations | William David Brohn |
+| Orchestrator | William David Brohn |
 | Vocal Arrangements | Stephen Flaherty |
 | composer | Stephen Flaherty |
 | lyricist | Lynn Ahrens |
@@ -1568,6 +1764,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Josh Walden |
 | Associate Choreographer | Josh Walden |
 | Associate Director | Josh Walden |
 | Choreographer | Marcia Milgrom Dodge |
@@ -1579,21 +1776,36 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design by | Sophia Lidz |
 | Assistant Costume Designer | Sarah Sophia Lidz |
 | Assistant Hair & Wig Designer | Susan Corrado |
+| Assistant Hair and Wig Design by | Susan Corrado |
+| Assistant Lighting Design by | Karen Spahn, Michael Jones |
 | Assistant Lighting Designer | Karen Spahn, Michael Jones |
+| Assistant Scenic Design by | Brett Banakis, Erica Hemminger |
 | Assistant Scenic Designer | Brett J Banakis, Erica Hemminger |
+| Associate Costume Design by | Matthew Pachtman |
 | Associate Costume Designer | Matthew Pachtman |
 | Associate Hair & Wig Designer | Giovanna Calabretta |
+| Associate Hair and Wig Design by | Giovanna Calabretta |
+| Associate Lighting Design by | Caroline Chao, Jeanne Koenig |
 | Associate Lighting Designer | Caroline Chao, Jeanne Koenig |
+| Associate Scenic Design by | Shoko Kambara |
 | Associate Scenic Designer | Shoko Kambara |
+| Associate Sound Design by | Alexander Ritter |
 | Associate Sound Designer | Alexander Ritter |
 | Costume Design | Santo Loquasto |
+| Costume Designer | Santo Loquasto |
 | Hair and Wig Design | Edward J Wilson |
+| Hair and Wig Designer | Edward J Wilson |
 | Lighting Design | Donald Holder |
+| Lighting Designer | Donald Holder |
+| Original Broadway Associate Costume Design by | Mitchell Bloom |
 | Original Broadway Associate Costume Designer | Mitchell Bloom |
 | Scenic Design | Derek McLane |
+| Scenic Designer | Derek McLane |
 | Sound Design | ACME Sound Partners |
+| Sound Designer | ACME Sound Partners |
 | assistant scenic designer | Brett J Banakis |
 | costume designer | Santo Loquasto |
 | hair and wig designer | Edward Wilson |
@@ -1605,7 +1817,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Devlin Elliott, Emanuel Azenberg, Eric Falkenstein, HRH Foundation, Held-Haffner Productions, Independent Presenters Network, Jana Robbins, Jeffrey A. Sine, Kevin McCollum, LAMS Productions, Inc., Max Cooper, Morris Berchard, RialtoGals Productions, Roger Berlind, Roy Furman, Roy Miller, Scott M. Delman, Sharon Karmazin, Stephanie P McClelland, Tom Kirdahy |
+| Producer | Devlin Elliott, Emanuel Azenberg, Eric Falkenstein, HRH Foundation, Held-Haffner Productions, Independent Presenters Network, Jana Robbins, Jeffrey A. Sine, Jeffrey Sine, Kevin McCollum, LAMS Productions, LAMS Productions, Inc., Max Cooper, Morris Berchard, Morris Berchard / Eric Falkenstein, RialtoGals Productions, Roger Berlind, Roy Furman, Roy Miller, Scott Delman, Scott M. Delman, Sharon Karmazin, Stephanie McClelland, Stephanie P McClelland, Tom Kirdahy, Tom Kirdahy / Devlin Elliott |
 | producer | Lauren Stevens |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -1613,7 +1825,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Michael Bolgar |
 | Assistant Dance Captain | Jim Weaver |
 | Assistant Stage Manager | Jim Woolley |
@@ -1625,7 +1837,9 @@ No guest appearances recorded.
 | Fight Captain | Aaron Galligan Stierle |
 | General Manager | John S Corker, Lizbeth Cone |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Chris Boneau, Joe Perrotta, Michael Strassheim |
+| Marketing | Scott Moore |
+| Musical Coordinator | John Miller |
+| Press Representative | Boneau  Bryan Brown, Chris Boneau, Joe Perrotta, Michael Strassheim |
 | Production Supervisor | Peter Lawrence |
 | Stage Manager | Karen Moore |
 | Technical Supervisor | Brian Lynch |
@@ -1640,15 +1854,20 @@ No guest appearances recorded.
 | Concert Master | Rick Dolan |
 | Drums | Rich Rosenzweig |
 | French Horn | Patrick Pridemore, William De Vos |
+| French Horns | Patrick Pridemore, William De Vos |
 | Guitar | Greg Utzig |
 | Harp | Barbara Biggers |
 | Keyboards | Jamie Schmidt, Sue Anschutz |
 | Percussion | Charles Descarfino |
 | Trombone | Alan Ferber, Dan Levine |
+| Trombones | Alan Ferber, Dan Levine |
 | Trumpet | Daniel Urness, Timothy Schadt |
+| Trumpets | Daniel Urness, Timothy Schadt |
 | Tuba | Marcus Rojas |
 | Viola | Debra Shufelt Dine, Maxine Roach |
+| Violas | Debra Shufelt Dine, Maxine Roach |
 | Violin | Ashley Horne, Cenovia Cummins, Elizabeth Lim Dutton, Kiku Enomoto, Una Tone |
+| Violins | Ashley Horn, Cenovia Cummins, Elizabeth Lim Dutton, Kiku Enomoto, Una Tone |
 | Woodwinds | Jonathan Levine, Katherine Fink, Lynne Cohen, Todd Groves |
 | woodwinds | Jonathan Levine |
 
@@ -1734,6 +1953,7 @@ At a worker's hall, Younger Brother hears Emma speak passionately about a textil
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Ragtime (musical)](https://en.wikipedia.org/wiki/Ragtime_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/ragtime-neil-simon-theatre-vault-0000000843): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/ragtime-484345): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -176,6 +176,10 @@ people:
       name: "Greg Backstrom"
       person_id: "41875"
     - department: "direction"
+      role: "Associate Managing Director"
+      name: "Greg Backstrom"
+      person_id: "41875"
+    - department: "direction"
       role: "Adams Associate Artistic Director"
       name: "Scott Ellis"
       person_id: "98960"
@@ -256,23 +260,23 @@ people:
       name: "David Van+Tieghem"
       person_id: "22374"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Kacie Hultgren"
       person_id: "61681"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Cathy Parrott"
       person_id: "15524"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "John Demous"
       person_id: "57259"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Dave Sanderson"
       person_id: "21446"
   producers:
@@ -340,9 +344,6 @@ people:
     - role: "Stage Manager"
       name: "Davin De Santis"
       person_id: "pbp-davindesantis"
-    - role: "General Manager, American Airlines Theatre"
-      name: "Denise Cooper"
-      person_id: "22954"
     - role: "Company Manager"
       name: "Carly DiFulvio"
       person_id: "14574"
@@ -621,6 +622,7 @@ No music credits recorded.
 | --- | --- |
 | Adams Associate Artistic Director | Scott Ellis |
 | Assistant Director | Jessica Creane |
+| Associate Managing Director | Greg Backstrom |
 | Director | John Tillinger |
 | Fight Director | Thomas Schall |
 | Roundabout Adams Associate Artistic Director | Scott Ellis |
@@ -639,18 +641,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Costume Design | Cathy Parrott |
+| Associate Costume Design by | Cathy Parrott |
 | Associate Costume Designer | Cathy Parrott |
-| Associate Lighting Design | John Demous |
+| Associate Lighting Design by | John Demous |
 | Associate Lighting Designer | John Demous |
-| Associate Scenic Design | Kacie Hultgren |
+| Associate Scenic Design by | Kacie Hultgren |
 | Associate Scenic Designer | Kacie Hultgren |
-| Associate Sound Design | Dave Sanderson |
+| Associate Sound Design by | Dave Sanderson |
 | Associate Sound Designer | David Sanderson |
 | Costume Design | William Ivey Long |
 | Costume Designer | William Ivey Long |
 | Hair and Wig Design | Paul Huntley |
-| Hair and Wig Design by | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Ken Billington |
 | Lighting Designer | Ken Billington |
 | Make-Up Design | Angelina Avallone |
@@ -678,7 +680,6 @@ No music credits recorded.
 | Casting | Carrie Gardner, Carrie Gardner C.S.A., Jim Carnahan, Jim Carnahan C.S.A., Laura Stanczyk, Laura Stanczyk C.S.A., Stephen Kopel |
 | Company Manager | Carly DiFulvio, Carly DiFulvio Allen |
 | General Manager | Denise Cooper |
-| General Manager, American Airlines Theatre | Denise Cooper |
 | General Press Representative | Aperture Public Relations |
 | Interactive Marketing | Situation Interactive |
 | Press Representative | Adrian Bryan Brown, Amy Kass, Boneau  Bryan Brown, Jessica Johnson, Matt Polk |

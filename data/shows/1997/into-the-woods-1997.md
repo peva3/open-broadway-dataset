@@ -217,7 +217,7 @@ people:
       name: "Stephen Sondheim"
       person_id: "101404"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Jonathan Tunick"
       person_id: "59210"
     - department: "writing"
@@ -502,9 +502,9 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Stephen Sondheim |
 | Lyricist | Stephen Sondheim |
-| Music orchestrated by | Jonathan Tunick |
 | Musical Director | Paul Gemignani |
 | Orchestrations | Jonathan Tunick |
+| Orchestrator | Jonathan Tunick |
 | composer | Stephen Sondheim |
 | musical director | Paul Gemignani |
 | orchestrator | Jonathan Tunick |

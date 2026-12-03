@@ -258,6 +258,10 @@ people:
       role: "Dramaturg"
       name: "Michele Volansky"
       person_id: "79400"
+    - department: "writing"
+      role: "Writer"
+      name: "Dale Wasserman"
+      person_id: "20547"
     - department: "direction"
       role: "fight director"
       name: "Robin H McFarquhar"
@@ -325,7 +329,7 @@ people:
     - department: "design"
       role: "Assistant Scenic Design"
       name: "Matthew Anderson"
-      person_id: "pbp-matthewanderson"
+      person_id: "ibdbp-matthewanderson"
     - department: "design"
       role: "Assistant Costume Design"
       name: "Margaret Morettini"
@@ -354,6 +358,34 @@ people:
       role: "Assistant Projection Design"
       name: "Michael Clark"
       person_id: "78539"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Brill"
+      person_id: "93798"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Laura Bauer"
+      person_id: "64853"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kevin Rigdon"
+      person_id: "63705"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Rob Milburn"
+      person_id: "93612"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Michael Bodeen"
+      person_id: "pbp-michaelbodeen"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Sage Marie Carter"
+      person_id: "97810"
+    - department: "design"
+      role: "Projection Programmer"
+      name: "Paul Vershbow"
+      person_id: "88064"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -473,6 +505,15 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "General Manager"
+      name: "Robert Cole Productions, Inc."
+      person_id: "pbp-robertcoleproductionsinc"
+    - role: "General Manager"
+      name: "Jennifer F Vaughan"
+      person_id: "54520"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -817,9 +858,15 @@ No music credits recorded.
 | Assistant Scenic Design | Matthew Anderson |
 | Assistant Sound Design | Erich Bechtel, Ken Travis |
 | Costume Design | Laura Bauer |
+| Costume Designer | Laura Bauer |
 | Lighting Design | Kevin Rigdon |
+| Lighting Designer | Kevin Rigdon |
 | Projection Design | Sage Marie Carter |
+| Projection Designer | Sage Marie Carter |
+| Projection Programmer | Paul Vershbow |
+| Scenic Designer | Robert Brill |
 | Sound Design | Michael Bodeen, Rob Milburn |
+| Sound Designer | Michael Bodeen, Rob Milburn |
 | costume designer | Laura Bauer |
 | lighting designer | Kevin Rigdon |
 | projection designer | Sage Marie Carter |
@@ -845,10 +892,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Casting | Pat McCorkle, Phyllis Schuringa |
 | Company Manager | Lisa M Poyer |
-| General Manager | Robert Cole |
+| General Manager | Jennifer F Vaughan, Robert Cole, Robert Cole Productions, Inc. |
 | General Press Representative | Richard Kornberg &amp; Associates |
 | Marketing | The Walton Group |
 | Press Representative | Don Summa, Richard Kornberg, Tom D'Ambrosio |
@@ -933,6 +980,7 @@ Mental hospital patient Randle McMurphy leads a revolt against cold Nurse Ratche
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [One Flew Over the Cuckoo's Nest](https://en.wikipedia.org/wiki/One_Flew_Over_the_Cuckoo%27s_Nest) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/one-flew-over-the-cuckoos-nest-royale-theatre-vault-0000010186): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/one-flew-over-the-cuckoos-nest-12825): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

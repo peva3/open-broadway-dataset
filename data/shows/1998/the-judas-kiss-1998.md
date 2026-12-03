@@ -199,7 +199,7 @@ people:
       name: "John A Leonard"
       person_id: "56723"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Mike Baldassari"
       person_id: "79566"
   producers:
@@ -523,7 +523,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Lighting Design | Mike Baldassari |
+| Associate Lighting Design by | Mike Baldassari |
 | Associate Lighting Designer | Mike Baldassari |
 | Costume Design | Bob Crowley |
 | Costume Designer | Bob Crowley |

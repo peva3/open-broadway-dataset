@@ -389,6 +389,10 @@ people:
       role: "LCT Dramaturg"
       name: "Anne Cattaneo"
       person_id: "5791"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Anne Cattaneo"
+      person_id: "5791"
     - department: "direction"
       role: "lct casting director"
       name: "Daniel Swee"
@@ -582,27 +586,31 @@ people:
       name: "Angelina Avallone"
       person_id: "5008"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "China Lee"
       person_id: "17620"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Michael O'Connor"
       person_id: "79019"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Associate Sound Design by"
+      name: "Drew Levy"
+      person_id: "25825"
+    - department: "design"
+      role: "Assistant Scenic Design by"
       name: "Timothy R Mackabee"
       person_id: "105092"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Mikiko Suzuki"
       person_id: "79668"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Matthew Hemesath"
       person_id: "76704"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Jennifer Schriever"
       person_id: "54603"
   producers:
@@ -685,9 +693,15 @@ people:
     - role: "Associate General Manager"
       name: "Jessica Niebanck"
       person_id: "55188"
+    - role: "Associate Production Manager"
+      name: "Paul Smithyman"
+      person_id: "87999"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
+    - role: "Fight Captain"
+      name: "Jeffery M Bender"
+      person_id: "54261"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -925,17 +939,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Matthew Hemesath |
+| Assistant Costume Design by | Matthew Hemesath |
 | Assistant Costume Designer | Matthew Hemesath |
-| Assistant Lighting Design | Jennifer Schriever |
+| Assistant Lighting Design by | Jennifer Schriever |
 | Assistant Lighting Designer | Jen Schriever |
-| Assistant Scenic Design | Mikiko Suzuki, Timothy R Mackabee |
+| Assistant Scenic Design by | Mikiko Suzuki, Timothy R Mackabee |
 | Assistant Set Designer | Mikiko Suzuki MacAdams, Timothy R Mackabee |
-| Associate Costume Design | China Lee |
+| Associate Costume Design by | China Lee |
 | Associate Costume Designer | China Lee |
-| Associate Lighting Design | Michael O'Connor |
+| Associate Lighting Design by | Michael O'Connor |
 | Associate Lighting Designer | Michael O'Connor |
 | Associate Sound Design | Drew Levy |
+| Associate Sound Design by | Drew Levy |
 | Costume Design | Jess Goldstein |
 | Costume Designer | Jess Goldstein |
 | Hair Design | Charles G LaPointe |
@@ -977,8 +992,9 @@ No guest appearances recorded.
 | Assistant Company Manager | Jessica Perlmeter Cochrane |
 | Assistant Stage Manager | Elizabeth Miller |
 | Associate General Manager | Jessica Niebanck |
+| Associate Production Manager | Paul Smithyman |
 | Company Manager | Matthew Markoff |
-| Fight Captain | Jeffrey M. Bender, Michael Rossmy |
+| Fight Captain | Jeffery M Bender, Jeffrey M. Bender, Michael Rossmy |
 | LCT Associate General Manager | Jessica Niebanck |
 | LCT General Manager | Adam Siegel |
 | LCT General Press Agent | Philip Rinaldi |

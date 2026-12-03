@@ -332,7 +332,7 @@ people:
       name: "David Yazbek"
       person_id: "22440"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Jamshied Sharifi"
       person_id: "52377"
     - department: "music"
@@ -383,6 +383,10 @@ people:
       role: "Choreographer"
       name: "Patrick McCollum"
       person_id: "87226"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Jesse Kovarsky"
+      person_id: "55112"
     - department: "design"
       role: "hair designer"
       name: "Charles LaPointe"
@@ -484,39 +488,39 @@ people:
       name: "Maya Ciarrocchi"
       person_id: "77827"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Charles LaPointe"
       person_id: "16608"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Jerome Martin"
       person_id: "54823"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Orit Carroll"
       person_id: "ibdbp-oritcarroll"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Michelle Ridley"
       person_id: "79447"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Kirk Fitzgerald"
       person_id: "pbp-kirkfitzgerald"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Josh Millican"
       person_id: "pbp-joshmillican"
     - department: "design"
-      role: "Associate Projection Design"
+      role: "Associate Projection Design by"
       name: "Katherine Freer"
       person_id: "pbp-katherinefreer"
     - department: "design"
-      role: "Associate Hair Design"
+      role: "Associate Hair Design by"
       name: "Rachael Geier"
       person_id: "pbp-rachaelgeier"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Ken Wills"
       person_id: "pbp-kenwills"
   producers:
@@ -628,6 +632,21 @@ people:
     - role: "Associate Producer"
       name: "Steven Chaikelson"
       person_id: "101637"
+    - role: "Producer"
+      name: "Thomas Steven Perakos"
+      person_id: "ibdbp-thomasstevenperakos"
+    - role: "Producer"
+      name: "The Baruch / Routh / Frankel / Viertel Group"
+      person_id: "ibdbp-thebaruchrouthfrankelviertelgroup"
+    - role: "Producer"
+      name: "IPN"
+      person_id: "ibdbp-ipn"
+    - role: "Producer"
+      name: "The John Gore Organization"
+      person_id: "ibdbp-thejohngoreorganization"
+    - role: "Producer"
+      name: "Susan Rose"
+      person_id: "ibdbp-susanrose"
   crew:
     - role: "general manager"
       name: "Foresight Theatrical"
@@ -704,24 +723,33 @@ people:
     - role: "Marketing Direction"
       name: "The GROner Group"
       person_id: "pbp-thegronergroup"
+    - role: "Moving Light Programmer"
+      name: "Jay Penfield"
+      person_id: "53334"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
     - role: "Production Stage Manager"
       name: "Richard Hodge"
       person_id: "ibdbp-richardhodge"
+    - role: "Musical Coordinator"
+      name: "Dean Sharenow"
+      person_id: "22593"
     - role: "Casting"
       name: "Tara Rubin Casting"
       person_id: "103089"
-    - role: "Press Representative"
-      name: "Polk  Co"
-      person_id: "90270"
     - role: "Advertising"
       name: "AKA"
       person_id: "pbp-aka"
     - role: "Marketing"
       name: "AKA"
       person_id: "pbp-aka"
+    - role: "Dialect Coach"
+      name: "Mouna R'miki"
+      person_id: "pbp-mounarmiki"
+    - role: "Dialect Coach"
+      name: "Zohar Tirosh-Polk"
+      person_id: "pbp-zohartiroshpolk"
   orchestra:
     - instrument: "bass"
       performer: "Alexandra Eckhardt"
@@ -770,6 +798,10 @@ people:
     - instrument: "Cello"
       performer: "Garo Yellin"
       person_id: "37622"
+      chair: null
+    - instrument: "Acoustic Bass"
+      performer: "Alexandra Eckhardt"
+      person_id: "2745"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1636,10 +1668,10 @@ No guest appearances recorded.
 | Conductor | Andrea Grody, Jeff Theiss |
 | Lyricist | David Yazbek |
 | Music Director | Andrea Grody, Jeff Theiss |
-| Music orchestrated by | Jamshied Sharifi |
 | Musical Director | Andrea Grody |
 | Musical Supervisor | Andrea Grody, Dean Sharenow |
 | Orchestrations | Jamshied Sharifi |
+| Orchestrator | Jamshied Sharifi |
 | co-music supervisor | Dean Sharenow |
 | musical director/co-music supervisor | Andrea Grody |
 | orchestrations | Jamshied Sharifi |
@@ -1648,6 +1680,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Jesse Kovarsky |
 | Associate Choreographer | Jesse Kovarsky |
 | Associate Director | Seth Sikes |
 | Choreographer | Patrick McCollum |
@@ -1660,24 +1693,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Ken Wills |
+| Assistant Lighting Design by | Ken Wills |
 | Assistant Lighting Designer | Ken Wills |
-| Associate Costume Design | Michelle Ridley |
+| Associate Costume Design by | Michelle Ridley |
 | Associate Costume Designer | Michelle Ridley |
-| Associate Hair Design | Rachael Geier |
+| Associate Hair Design by | Rachael Geier |
 | Associate Hair Designer | Rachael Geier |
-| Associate Lighting Design | Kirk Fitzgerald |
+| Associate Lighting Design by | Kirk Fitzgerald |
 | Associate Lighting Designer | Kirk Fitzgerald |
-| Associate Projection Design | Katherine Freer |
+| Associate Projection Design by | Katherine Freer |
 | Associate Projection Designer | Katherine Freer |
-| Associate Scenic Design | Jerome Martin, Orit Carroll |
+| Associate Scenic Design by | Jerome Martin, Orit Carroll |
 | Associate Scenic Designer | Jerome Martin, Orit Jacoby Carroll |
-| Associate Sound Design | Josh Millican |
+| Associate Sound Design by | Josh Millican |
 | Associate Sound Designer | Josh Millican |
 | Costume Design | Sarah Laux |
 | Costume Designer | Sarah Laux |
 | Hair & Wig Design | Charles G LaPointe |
-| Hair and Wig Design by | Charles LaPointe |
+| Hair and Wig Designer | Charles LaPointe |
 | Lighting Design | Tyler Micoleau |
 | Lighting Designer | Tyler Micoleau |
 | Projection Design | Maya Ciarrocchi |
@@ -1699,7 +1732,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Steven Chaikelson |
 | Executive Producer | Allan Williams |
-| Producer | Al Nocciolino, Atlantic Theater Company, Barbara Broccoli, David F. Schwartz, David Mirvish, Evamere Entertainment, FVSL Theatricals, Federman-Moellenberg, FilmNation Entertainment, Frederick Zollo, Grove • Reg, Hendel-Karmazin, HoriPro, Inc., Independent Presenters Network, JAM Theatricals, James L Nederlander, John Gore Organization, Koenigsberg-Krauss, Lassen Blume Baldwin, Marc Platt, Once Upon a Time Productions, Orin Wolf, Paul Shiverick, Robert Cole, Roy Furman, StylesFour Productions, Susan R. Rose, The RFBV Group, The Shubert Organization, Thomas S. Perakos, deRoy-Carr-Klausner |
+| Producer | Al Nocciolino, Atlantic Theater Company, Barbara Broccoli, David F. Schwartz, David Mirvish, Evamere Entertainment, FVSL Theatricals, Federman-Moellenberg, FilmNation Entertainment, Frederick Zollo, Grove • Reg, Hendel-Karmazin, HoriPro, Inc., IPN, Independent Presenters Network, JAM Theatricals, James L Nederlander, John Gore Organization, Koenigsberg-Krauss, Lassen Blume Baldwin, Marc Platt, Once Upon a Time Productions, Orin Wolf, Paul Shiverick, Robert Cole, Roy Furman, StylesFour Productions, Susan R. Rose, Susan Rose, The Baruch / Routh / Frankel / Viertel Group, The John Gore Organization, The RFBV Group, The Shubert Organization, Thomas S. Perakos, Thomas Steven Perakos, deRoy-Carr-Klausner |
 | associate producer | Steven Chaikelson |
 | executive producer | Allan Williams |
 | producer | Frederick Zollo |
@@ -1717,14 +1750,17 @@ No guest appearances recorded.
 | Casting | Tara Rubin Casting, The TRC Company |
 | Company Manager | Tracy Geltman |
 | Dance Captain | Sharone Sayegh |
+| Dialect Coach | Mouna R'miki, Zohar Tirosh-Polk |
 | Digital Marketing | Situation Interactive |
 | Fight Captain | Bill Army |
 | General Manager | Foresight Theatrical |
 | General Press Representative | Polk &amp; Co. |
 | Marketing | AKA |
 | Marketing Direction | The GROner Group |
+| Moving Light Programmer | Jay Penfield |
 | Music Preparation | Peter Foley |
-| Press Representative | Jeffrey Fauver, Matt Polk, Molly Wyatt, Polk  Co, Wayne Wolfe |
+| Musical Coordinator | Dean Sharenow |
+| Press Representative | Jeffrey Fauver, Matt Polk, Molly Wyatt, Wayne Wolfe |
 | Production Manager | Juniper Street Productions |
 | Production Photographer | Matthew Murphy |
 | Production Stage Manager | Richard A. Hodge, Richard Hodge |
@@ -1736,6 +1772,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Acoustic Bass | Alexandra Eckhardt |
 | Cello | Garo Yellin |
 | Clarinet/Saxophone/Flute | Sam Sadigursky |
 | Drums/Arabic Percussion | Philip Mayer |

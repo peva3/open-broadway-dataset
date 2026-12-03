@@ -305,27 +305,27 @@ people:
       name: "Brian Ronan"
       person_id: "12938"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Jesse Poleshuck"
       person_id: "55127"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Pamela Kupper"
       person_id: "86657"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "T J McEvoy"
       person_id: "102803"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "MaryAnn D Smith"
       person_id: "76366"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Junghyun Georgia Lee"
       person_id: "61530"
   producers:
@@ -438,9 +438,15 @@ people:
     - role: "Promotions"
       name: "The Big Frog Inc"
       person_id: "pbp-thebigfroginc"
+    - role: "Technical Supervisor"
+      name: "Unitech"
+      person_id: "106378"
     - role: "Production Stage Manager"
       name: "Jane Grey"
       person_id: "52593"
+    - role: "Casting"
+      name: "Howard/Schecter/Meltzer"
+      person_id: "ibdbp-howardschectermeltzer"
     - role: "Press Representative"
       name: "The Publicity Office"
       person_id: "103886"
@@ -839,18 +845,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Pamela Kupper |
+| Assistant Lighting Design by | Pamela Kupper |
 | Assistant Lighting Designer | Pamela Kupper |
-| Assistant Scenic Design | Jesse Poleshuck |
+| Assistant Scenic Design by | Jesse Poleshuck |
 | Assistant Scenic Designer | Jesse Poleshuck |
-| Assistant Sound Design | T J McEvoy |
+| Assistant Sound Design by | T J McEvoy |
 | Assistant Sound Designer | T J McEvoy |
-| Associate Costume Design | Junghyun Georgia Lee, MaryAnn D Smith |
+| Associate Costume Design by | Junghyun Georgia Lee, MaryAnn D Smith |
 | Associate Costume Designer | Junghyun Georgia Lee, MaryAnn D Smith |
 | Costume Design | Jane Greenwood |
 | Costume Designer | Jane Greenwood |
 | Hair and Wig Design | Paul Huntley |
-| Hair and Wig Design by | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Brian Nason |
 | Lighting Designer | Brian Nason |
 | Scenic Design | John Arnone |
@@ -881,7 +887,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Rave Advertising, rave! |
-| Casting | Amy Schecter, Howard Meltzer, Stuart Howard |
+| Casting | Amy Schecter, Howard Meltzer, Howard/Schecter/Meltzer, Stuart Howard |
 | Company Manager | Chris Morey |
 | General Manager | Peter Bogyo |
 | General Press Representative | The Publicity Office |
@@ -889,7 +895,7 @@ No guest appearances recorded.
 | Production Stage Manager | Jane Grey, Jane Grey-Jones |
 | Promotions | The Big Frog Inc |
 | Stage Manager | Robert Kellogg |
-| Technical Supervisor | Unitech II, Corp |
+| Technical Supervisor | Unitech, Unitech II, Corp |
 | casting | Amy Schecter |
 | company manager | Chris Morey |
 | general manager | Peter Bogyo |

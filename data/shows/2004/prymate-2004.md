@@ -159,6 +159,10 @@ people:
       role: "Technical Director"
       name: "Arthur Siccardi"
       person_id: "7303"
+    - department: "direction"
+      role: "\"Graham's Boogie\" choreographed by"
+      name: "Andre De Shields"
+      person_id: "4528"
     - department: "design"
       role: "assistant costume designer"
       name: "Andrea Varga"
@@ -224,15 +228,15 @@ people:
       name: "Michael Smith"
       person_id: "79188"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Michael V Sims"
       person_id: "79251"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Andrea Varga"
       person_id: "4603"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Stephen Boulmetis"
       person_id: "101207"
   producers:
@@ -482,6 +486,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | "Graham's Boogie" Choreography | Andre De Shields |
+| "Graham's Boogie" choreographed by | Andre De Shields |
 | Director | Edwin Sherin |
 | Fight Director | Paul Steger |
 | Technical Director | Arthur P Siccardi, Arthur Siccardi, Patrick Sullivan |
@@ -493,11 +498,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Andrea Varga |
+| Assistant Costume Design by | Andrea Varga |
 | Assistant Costume Designer | Andrea Varga |
-| Assistant Lighting Design | Stephen Boulmetis |
+| Assistant Lighting Design by | Stephen Boulmetis |
 | Assistant Lighting Designer | Stephen Boulmetis |
-| Assistant Scenic Design | Michael V Sims |
+| Assistant Scenic Design by | Michael V Sims |
 | Assistant Scenic Designer | Michael V Sims |
 | Costume Design | Colleen Muscha |
 | Costume Designer | Colleen Muscha |

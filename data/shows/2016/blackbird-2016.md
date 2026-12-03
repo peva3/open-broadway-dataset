@@ -122,10 +122,6 @@ people:
       role: "Fight Director"
       name: "Thomas Schall"
       person_id: "104739"
-    - department: "direction"
-      role: "Associate Director"
-      name: "David Perlow"
-      person_id: "ibdbp-davidperlow"
     - department: "design"
       role: "costume designer"
       name: "Ann Roth"
@@ -195,23 +191,23 @@ people:
       name: "Fitz Patton"
       person_id: "33792"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Orit Jacoby Carroll"
       person_id: "86143"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Evan Adamson"
       person_id: "pbp-evanadamson"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Matthew Pachtman"
       person_id: "76749"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Rob Denton"
       person_id: "ibdbp-robdenton"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Patrick LaChance"
       person_id: "87216"
   producers:
@@ -269,9 +265,6 @@ people:
     - role: "Executive Producer"
       name: "John Johnson"
       person_id: "57844"
-    - role: "Producer"
-      name: "Jay Alix & Una Jackman"
-      person_id: "ibdbp-jayalixunajackman"
   crew:
     - role: "Production Manager"
       name: "Aurora Productions"
@@ -339,6 +332,9 @@ people:
     - role: "Press Representative"
       name: "Rick Miramontez"
       person_id: "93343"
+    - role: "Moving Light Programmer"
+      name: "Michael Hill"
+      person_id: "ibdbp-michaelhill"
     - role: "General Manager"
       name: "Joey+Parnes+Productions"
       person_id: "56666"
@@ -664,7 +660,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Director | David Nathan Perlow, David Perlow |
+| Associate Director | David Nathan Perlow |
 | Director | Joe Mantello |
 | Fight Director | Thomas Schall |
 | director | Joe Mantello |
@@ -673,12 +669,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Sound Design | Patrick LaChance |
-| Associate Costume Design | Matthew Pachtman |
+| Assistant Sound Design by | Patrick LaChance |
+| Associate Costume Design by | Matthew Pachtman |
 | Associate Costume Designer | Matthew Pachtman |
-| Associate Lighting Design | Rob Denton |
+| Associate Lighting Design by | Rob Denton |
 | Associate Lighting Designer | Robert Denton |
-| Associate Scenic Design | Evan Adamson, Orit Jacoby Carroll |
+| Associate Scenic Design by | Evan Adamson, Orit Jacoby Carroll |
 | Associate Scenic Designer | Evan Adamson, Orit Jacoby Carroll |
 | Associate Sound Designer | Patrick LaChance |
 | Costume Design | Ann Roth |
@@ -699,7 +695,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
-| Producer | Eli Bush, Heni Koenigsberg, Jay Alix & Una Jackman, Jay Alix &amp; Una Jackman, Jon B Platt, Len Blavatnik, Peter May, Roger Berlind, Scott M. Delman, Scott Rudin, Stacey Mindich, TulchinBartner Productions, Wendy Federman, William Berlind |
+| Producer | Eli Bush, Heni Koenigsberg, Jay Alix &amp; Una Jackman, Jon B Platt, Len Blavatnik, Peter May, Roger Berlind, Scott M. Delman, Scott Rudin, Stacey Mindich, TulchinBartner Productions, Wendy Federman, William Berlind |
 | executive producer | Sue Wagner |
 | producer | Scott Rudin |
 
@@ -713,6 +709,7 @@ No music credits recorded.
 | Company Manager | Megan Curren |
 | General Manager | Joey+Parnes+Productions |
 | General Press Representative | DKC/O&amp;M, Philip+Rinaldi+Publicity |
+| Moving Light Programmer | Michael Hill |
 | Press Representative | Amanda Kaus, Andy Snyder, Ashley Downey, Chris Pineda, Christopher Pineda, Jim Byk, Juliana Hannett, Maddy Ransom, Meghan Keating, Philip Rinaldi, Philip+Rinaldi+Publicity, Rick Miramontez, Scott Braun, Thomas Raynor |
 | Production Manager | Aurora Productions |
 | Production Photographer | Brigitte Lacombe |

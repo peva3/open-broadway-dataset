@@ -334,7 +334,7 @@ people:
       name: "Jason Robert Brown"
       person_id: "53182"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Jason Robert Brown"
       person_id: "53182"
     - department: "music"
@@ -454,7 +454,7 @@ people:
       name: "Jon Weston"
       person_id: "59075"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "David Brian Brown"
       person_id: "21564"
     - department: "design"
@@ -462,27 +462,27 @@ people:
       name: "Ashley Ryan"
       person_id: "7489"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Mikiko Suzuki MacAdams"
       person_id: "79669"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Mike Jones"
       person_id: "ibdbp-mikejones"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Jason Strangfeld"
       person_id: "53194"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Ryan Park"
       person_id: "97552"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Vivien Leone"
       person_id: "108228"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Josh Millican"
       person_id: "pbp-joshmillican"
   producers:
@@ -583,14 +583,8 @@ people:
       name: "Gutterman Chernoff"
       person_id: "ibdbp-guttermanchernoff"
     - role: "Producer"
-      name: "Libby Adler Mages/Mari Glick Stuart"
+      name: "Libby Adler Mages / Mari Glick Stuart"
       person_id: "ibdbp-libbyadlermagesmariglickstuart"
-    - role: "Producer"
-      name: "Mark S. Golub & David S. Golub"
-      person_id: "ibdbp-marksgolubdavidsgolub"
-    - role: "Producer"
-      name: "Warner Bros. Theatre Ventures Inc."
-      person_id: "109457"
   crew:
     - role: "general manager"
       name: "Ltd. 101 Productions"
@@ -658,15 +652,24 @@ people:
     - role: "Production Photographer"
       name: "Joan Marcus"
       person_id: "55972"
-    - role: "Props by"
-      name: "Kathy Fabian"
-      person_id: "62715"
+    - role: "Automated Lighting Programmer"
+      name: "Marc Polimeni"
+      person_id: "72042"
+    - role: "Musical Coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
+    - role: "Music Preparation"
+      name: "Blane Music Preparation"
+      person_id: "ibdbp-blanemusicpreparation"
     - role: "Casting"
       name: "Abbie Brady-Dalton, CSA"
       person_id: "ibdbp-abbiebradydaltoncsa"
     - role: "Interactive Marketing Services"
       name: "Andy Drachenberg"
       person_id: "pbp-andydrachenberg"
+    - role: "Props by"
+      name: "Kathy Fabian"
+      person_id: "62715"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -715,6 +718,10 @@ people:
     - instrument: "Violin/Viola"
       performer: "Kiku Enomoto"
       person_id: "pbp-kikuenomoto"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Paul Woodiel"
+      person_id: "88100"
       chair: null
   replacements: []
   guest_appearances: []
@@ -1205,9 +1212,9 @@ No guest appearances recorded.
 | Conductor | Tom Murray |
 | Lyricist | Jason Robert Brown |
 | Music Director | Tom Murray |
-| Music orchestrated by | Jason Robert Brown |
 | Musical Director | Tom Murray |
 | Orchestrations | Jason Robert Brown |
+| Orchestrator | Jason Robert Brown |
 | composer | Jason Robert Brown |
 
 ## Direction and Choreography
@@ -1223,23 +1230,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Ryan Park |
+| Assistant Costume Design by | Ryan Park |
 | Assistant Costume Designer | Ryan Park |
 | Assistant Hair Designer | Troy Beard |
-| Assistant Lighting Design | Vivien Leone |
+| Assistant Lighting Design by | Vivien Leone |
 | Assistant Lighting Designer | Carolyn Wong, Vivien Leone |
-| Assistant Sound Design | Josh Millican |
+| Assistant Sound Design by | Josh Millican |
 | Assistant Sound Designer | Josh Millican |
-| Associate Lighting Design | Mike Jones |
+| Associate Lighting Design by | Mike Jones |
 | Associate Lighting Designer | Michael Jones |
-| Associate Scenic Design | Mikiko Suzuki MacAdams |
+| Associate Scenic Design by | Mikiko Suzuki MacAdams |
 | Associate Scenic Designer | Mikiko Suzuki MacAdams |
-| Associate Sound Design | Jason Strangfeld |
+| Associate Sound Design by | Jason Strangfeld |
 | Associate Sound Designer | Jason Strangfeld |
 | Costume Design | Catherine Zuber |
 | Costume Designer | Catherine Zuber |
 | Hair & Wig Design | David Brian Brown |
-| Hair and Wig Design by | David Brian Brown |
+| Hair and Wig Designer | David Brian Brown |
 | Lighting Design | Donald Holder |
 | Lighting Designer | Donald Holder |
 | Make-up Design | Ashley Ryan |
@@ -1258,7 +1265,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Michael Crea, PJ Miller, Steven Strauss |
-| Producer | Aaron Priest, Bellanca Smigel Rutter, Caiola Productions, Carl Daikeler, Cathy Chernoff, David Lancaster, Gutterman Chernoff, Hunter Arnold, Independent Presenters Network, Jay and Cindy Gutterman, Jeffrey Richards, Jerry Frankel, Ken Davenport, Ken Greiner, Libby Adler Mages, Libby Adler Mages/Mari Glick Stuart, Mari Glick Stuart, Mark S. Golub & David S. Golub, Mark S. Golub &amp; David S. Golub, Michael Desantis, Red Mountain Theatre Company, Remmel T. Dickinson, Scott M. Delman, Stacey Mindich, The Shubert Organization, Warner Bros. Theatre Ventures Inc., Warner Brothers Theatre Ventures, Will Trice |
+| Producer | Aaron Priest, Bellanca Smigel Rutter, Caiola Productions, Carl Daikeler, Cathy Chernoff, David Lancaster, Gutterman Chernoff, Hunter Arnold, Independent Presenters Network, Jay and Cindy Gutterman, Jeffrey Richards, Jerry Frankel, Ken Davenport, Ken Greiner, Libby Adler Mages, Libby Adler Mages / Mari Glick Stuart, Mari Glick Stuart, Mark S. Golub &amp; David S. Golub, Michael Desantis, Red Mountain Theatre Company, Remmel T. Dickinson, Scott M. Delman, Stacey Mindich, The Shubert Organization, Warner Brothers Theatre Ventures, Will Trice |
 | associate producer | Steven Strauss |
 | producer | Will Trice |
 | producer (in association with) | Williamstown Theatre Festival |
@@ -1271,6 +1278,7 @@ No guest appearances recorded.
 | Advertising | Serino Coyne |
 | Assistant Company Manager | Mike McLinden |
 | Assistant Stage Manager | B. Bales Karlin |
+| Automated Lighting Programmer | Marc Polimeni |
 | Casting | Abbie Brady-Dalton, Abbie Brady-Dalton, CSA, Telsey + Company |
 | Company Manager | Katrina Elliott |
 | Dance Captain | Tim Wright |
@@ -1279,6 +1287,8 @@ No guest appearances recorded.
 | General Press Representative | Jeffrey Richards Associates |
 | Interactive Marketing Services | Andy Drachenberg, Broadway's+Best+Shows |
 | Marketing | Serino Coyne |
+| Music Preparation | Blane Music Preparation |
+| Musical Coordinator | Michael Keller |
 | Press Representative | Alana Karpoff, Christopher Pineda, Irene Gandy, Thomas Raynor |
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | Jennifer Rae Moore |
@@ -1294,6 +1304,7 @@ No guest appearances recorded.
 | --- | --- |
 | Bass | Randy Landau |
 | Cello | Mairi Dorman Phaneuf |
+| Concert Master | Paul Woodiel |
 | Concertmaster | Paul Woodiel |
 | Drums/Percussion | Benny Koonyevsky |
 | Guitars | Gary Sieger, Justin Goldner |

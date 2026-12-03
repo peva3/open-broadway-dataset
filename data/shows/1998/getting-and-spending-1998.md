@@ -277,6 +277,9 @@ people:
     - role: "Advertising"
       name: "LeDonne, Wilner &amp; Weiner, Inc."
       person_id: "pbp-ledonnewilnerampweinerinc"
+    - role: "Production Supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - role: "Press Representative"
       name: "The Pete Sanders Group"
       person_id: "pbp-thepetesandersgroup"
@@ -286,9 +289,6 @@ people:
     - role: "Marketing"
       name: "The Richards Group"
       person_id: "103895"
-    - role: "Advertising"
-      name: "LeDonne, Wilner, & Weiner, Inc."
-      person_id: "ibdbp-ledonnewilnerweinerinc"
     - role: "Press Associate"
       name: "Glenna Freedman"
       person_id: "41009"
@@ -484,7 +484,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
 | Casting | Elissa Myers, Paul Fouquet |
 | Company Manager | Chris Morey |
 | General Manager | Brent Peek Productions |
@@ -493,7 +493,7 @@ No music credits recorded.
 | Press Associate | Glenna Freedman |
 | Press Representative | Ash Curtis, Glenna Freedman, Pete Sanders, The Pete Sanders Group |
 | Production Stage Manager | Kelley Kirkpatrick |
-| Production Supervisor | Aurora Productions |
+| Production Supervisor | Aurora Productions, Gene O'Donovan |
 | Stage Manager | Kirsten Mooney |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Elissa Myers |

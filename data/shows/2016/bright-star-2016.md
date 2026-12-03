@@ -348,6 +348,42 @@ people:
       role: "Orchestrations"
       name: "August Eriksmoen"
       person_id: "7666"
+    - department: "music"
+      role: "Composer"
+      name: "Steve Martin"
+      person_id: "101549"
+    - department: "music"
+      role: "Composer"
+      name: "Edie Brickell"
+      person_id: "26975"
+    - department: "music"
+      role: "Lyricist"
+      name: "Edie Brickell"
+      person_id: "26975"
+    - department: "music"
+      role: "Musical Director"
+      name: "Rob Berman"
+      person_id: "93584"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Rob Berman"
+      person_id: "93584"
+    - department: "music"
+      role: "Orchestrator"
+      name: "August Eriksmoen"
+      person_id: "7666"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Peter Asher"
+      person_id: "89002"
+    - department: "music"
+      role: "Conductor"
+      name: "Rob Berman"
+      person_id: "93584"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Steve Martin"
+      person_id: "101549"
     - department: "direction"
       role: "associate director"
       name: "Andrew Britt"
@@ -384,6 +420,14 @@ people:
       role: "Fight Director"
       name: "Christian Kelly Sordelet"
       person_id: "17828"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Josh Rhodes"
+      person_id: "60323"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Lee Wilkins"
+      person_id: "65766"
     - department: "design"
       role: "scenic design supervision"
       name: "Edward Pierce"
@@ -484,6 +528,78 @@ people:
       role: "Assistant Sound Designer"
       name: "Elize Simon"
       person_id: "pbp-elizesimon"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Eugene Lee"
+      person_id: "32381"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Japhy Weideman"
+      person_id: "53051"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Nevin Steinberg"
+      person_id: "84483"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Tommy Kurzman"
+      person_id: "105742"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Edward Pierce"
+      person_id: "28208"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Daniel Urlie"
+      person_id: "21082"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Justin Partier"
+      person_id: "61588"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Jason Crystal"
+      person_id: "53112"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Stephen Davan"
+      person_id: "101239"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Armond Francome"
+      person_id: "ibdbp-armondfrancome"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Jennifer Price"
+      person_id: "ibdbp-jenniferprice"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "China Lee"
+      person_id: "17620"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Kate Bashore"
+      person_id: "pbp-katebashore"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Amanda Zieve"
+      person_id: "4210"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Elize Simon"
+      person_id: "pbp-elizesimon"
+    - department: "design"
+      role: "Assistant Hair and Wig Design by"
+      name: "Tommy Kurzman"
+      person_id: "105742"
   producers:
     - role: "producer"
       name: "Sue Wagner"
@@ -597,6 +713,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Michael Ulreich"
       person_id: "pbp-michaelulreich"
+    - role: "Moving Lights Programmer"
+      name: "Colin Scott"
+      person_id: "ibdbp-colinscott"
+    - role: "General Manager"
+      name: "Joey+Parnes+Productions"
+      person_id: "56666"
+    - role: "Musical Coordinator"
+      name: "Seymour Red Press"
+      person_id: "99389"
+    - role: "Casting"
+      name: "Howie Cherpakov C.S.A."
+      person_id: "47580"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Marketing/Interactive"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -657,6 +791,10 @@ people:
     - instrument: "Assistant Keyboard Programmer"
       performer: "Jeremy King"
       person_id: "pbp-jeremyking"
+      chair: null
+    - instrument: "Piano/Accordion"
+      performer: "Rob Berman"
+      person_id: "93584"
       chair: null
   replacements: []
   guest_appearances: []
@@ -964,7 +1102,7 @@ awards:
     result: "nominated"
     recipient: "Patrick Cummings"
     recipient_type: "person"
-    person_id: "87164"
+    person_id: "87165"
     productions:
       - "Bright Star"
     production_ids:
@@ -1369,10 +1507,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Music Director | Anthony De Angelis |
-| Conductor | Robert Berman |
+| Composer | Edie Brickell, Steve Martin |
+| Conductor | Rob Berman, Robert Berman |
+| Lyricist | Edie Brickell |
 | Music Director | Robert Berman |
+| Musical Director | Rob Berman |
+| Musical Supervisor | Peter Asher |
 | Orchestrations | August Eriksmoen |
+| Orchestrator | August Eriksmoen |
 | Vocal Arranger | Robert Berman |
+| Vocal arrangements by | Rob Berman |
 | musical director and vocal arranger | Rob Berman |
 | musical supervisor | Peter Asher |
 | orchestrator | August Eriksmoen |
@@ -1381,8 +1525,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Lee Wilkins |
 | Associate Choreographer | Lee A Wilkins |
 | Associate Director | Andrew Britt |
+| Choreographer | Josh Rhodes |
 | Choreography | Josh Rhodes |
 | Director | Walter Bobbie |
 | Fight Director | Christian Kelly Sordelet |
@@ -1395,22 +1541,37 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design by | China Lee |
 | Assistant Costume Designer | China Lee |
+| Assistant Hair and Wig Design by | Tommy Kurzman |
 | Assistant Hair and Wig Designer | Tommy Kurzman |
+| Assistant Lighting Design by | Amanda Zieve, Kate Bashore |
 | Assistant Lighting Designer | Amanda Zieve, Kate Bashore |
+| Assistant Scenic Design by | Armond Francome, Jennifer Price, Stephen Davan |
 | Assistant Scenic Designer | Armond Francone, Jennifer Price Fick, Stephen Davan |
+| Assistant Sound Design by | Elize Simon |
 | Assistant Sound Designer | Elize Simon |
+| Associate Costume Design by | Daniel Urlie |
 | Associate Costume Designer | Daniel Urlie |
+| Associate Lighting Design by | Justin Partier |
 | Associate Lighting Designer | Justin Partier |
 | Associate Scenic Design | Edward Pierce |
+| Associate Scenic Design by | Edward Pierce |
+| Associate Sound Design by | Jason Crystal |
 | Associate Sound Designer | Jason Crystal |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Hair & Wig Design | Tom Watson |
+| Hair and Wig Designer | Tom Watson |
 | Lighting Design | Japhy Weideman |
+| Lighting Designer | Japhy Weideman |
+| Make-up Designer | Tommy Kurzman |
 | Makeup Designer | Tommy Kurzman |
 | Scenic Design | Eugene Lee |
 | Scenic Design Supervision | Edward Pierce |
+| Scenic Designer | Eugene Lee |
 | Sound Design | Nevin Steinberg |
+| Sound Designer | Nevin Steinberg |
 | costume designer | Jane Greenwood |
 | hair and wig designer | Tom Watson |
 | lighting designer | Japhy Weideman |
@@ -1429,17 +1590,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Kendall Booher |
 | Assistant Stage Manager | Michael Ulreich, Michelle Bosch |
 | Associate Company Manager | Tegan Meyer |
-| Casting | Howie Cherpakov |
+| Casting | Howie Cherpakov, Howie Cherpakov C.S.A. |
 | Company Manager | Cathy Kwon |
 | Dance Captain | Richard Gatta |
 | Dialect Coach | Kate Wilson |
 | Fight Captain | Richard Gatta |
+| General Manager | Joey+Parnes+Productions |
 | General Press Representative | DKC/O&amp;M |
+| Marketing/Interactive | SPOTCo, Inc. |
+| Moving Lights Programmer | Colin Scott |
 | Music Preparation | Ryan Driscoll, Zach Redler |
+| Musical Coordinator | Seymour Red Press |
 | Press Representative | Andy Snyder, Matthew Troillett, Michael Jorgensen, Rick Miramontez |
 | Production Stage Manager | Michael J Passaro |
 | Stage Manager | Anjee Nero |
@@ -1465,7 +1630,7 @@ No guest appearances recorded.
 | Keyboard Programmer | Randy Cohen |
 | Keyboard/Accordion/Autoharp | Anthony De Angelis |
 | Mandolin/Guitar | Bobby Baxmeyer |
-| Piano/Accordion | Robert Berman |
+| Piano/Accordion | Rob Berman, Robert Berman |
 | Viola/Violin | David Creswell |
 | producer (chairman, the shubert organization) | Philip J Smith |
 | producer (president, the shubert organization) | Robert E Wankel |
@@ -1572,6 +1737,7 @@ In Raleigh, Alice requests permission to look through adoption papers drafted du
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Bright Star (musical)](https://en.wikipedia.org/wiki/Bright_Star_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/bright-star-cort-theatre-vault-0000014147): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/bright-star-503623): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

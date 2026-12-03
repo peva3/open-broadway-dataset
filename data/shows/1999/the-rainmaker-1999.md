@@ -193,6 +193,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Jeff Monteith"
+      person_id: "ibdbp-jeffmonteith"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -365,7 +371,7 @@ people:
       name: "Brian Ronan"
       person_id: "12938"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "David Brian Brown"
       person_id: "21564"
   producers:
@@ -448,6 +454,9 @@ people:
     - role: "Advertising"
       name: "Nappi / Eliran / Murphy, Ltd."
       person_id: "pbp-nappieliranmurphyltd"
+    - role: "Technical Supervisor"
+      name: "Unitech II, Corp"
+      person_id: "pbp-unitechiicorp"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -650,6 +659,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Lizzie Curry | Angela Reed | Understudy/Swing |
 | Noah Curry | David Harbour | Understudy/Swing |
 | Noah Curry; File; Sheriff Thomas | Mark Zimmerman | Understudy/Swing |
+| Understudy/Swing | Jeff Monteith | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -699,7 +709,7 @@ No guest appearances recorded.
 | Costume Design | Jess Goldstein |
 | Costume Designer | Jess Goldstein |
 | Hair and Wig Design | David Brian Brown |
-| Hair and Wig Design by | David Brian Brown |
+| Hair and Wig Designer | David Brian Brown |
 | Lighting Design | Peter Kaczorowski |
 | Lighting Designer | Peter Kaczorowski |
 | Scenic Designer | James Noone |
@@ -734,6 +744,7 @@ No guest appearances recorded.
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Erin Dunn, Johnny Woodnal |
 | Production Stage Manager | Lori M Doyle |
 | Stage Manager | Michael Sisolak |
+| Technical Supervisor | Unitech II, Corp |
 | Vocal Coach | Kate Wilson |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Amy Christopher |

@@ -267,27 +267,31 @@ people:
       name: "Aural Fixation"
       person_id: "7757"
     - department: "design"
-      role: "Assistant Scenic Design"
-      name: "Mikiko Suzuki"
-      person_id: "79668"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
     - department: "design"
-      role: "Assistant Costume Design"
-      name: "David Newell"
-      person_id: "22100"
-    - department: "design"
-      role: "Assistant Costume Design"
-      name: "Michael Zecker"
-      person_id: "79311"
-    - department: "design"
-      role: "Assistant Lighting Design"
-      name: "Hilary Manners"
-      person_id: "46961"
-    - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Tony Smolenski IV"
       person_id: "105969"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Scenic Design by"
+      name: "Mikiko Suzuki"
+      person_id: "79668"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "David Newell"
+      person_id: "22100"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Michael Zecker"
+      person_id: "79311"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Hilary Manners"
+      person_id: "46961"
+    - department: "design"
+      role: "Assistant Sound Design by"
       name: "Julie Pittman"
       person_id: "61231"
   producers:
@@ -352,12 +356,21 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Technical Supervisor"
+      name: "Walter Murphy"
+      person_id: "109218"
+    - role: "Technical Supervisor"
+      name: "Patrick Merryman"
+      person_id: "pbp-patrickmerryman"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
-    - role: "General Press Representative"
+    - role: "General Press Agent"
       name: "Philip Rinaldi"
       person_id: "89826"
+    - role: "Assistant to Mr. Albee"
+      name: "Jakob Holder"
+      person_id: "51114"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -589,21 +602,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | David Newell, Michael Zecker |
+| Assistant Costume Design by | David Newell, Michael Zecker |
 | Assistant Costume Designer | David Newell, Michael Zecker |
-| Assistant Lighting Design | Hilary Manners |
+| Assistant Lighting Design by | Hilary Manners |
 | Assistant Lighting Designer | Hilary Manners |
-| Assistant Scenic Design | Mikiko Suzuki |
+| Assistant Scenic Design by | Mikiko Suzuki |
 | Assistant Set Designer | Mikiko Suzuki MacAdams |
-| Assistant Sound Design | Julie Pittman |
+| Assistant Sound Design by | Julie Pittman |
 | Assistant Sound Designer | Julie Pittman |
-| Associate Sound Design | Tony Smolenski IV |
+| Associate Sound Design by | Tony Smolenski IV |
 | Associate Sound Designer | Tony Smolenski IV |
 | Costume Design | Catherine Zuber |
 | Costume Designer | Catherine Zuber |
 | Lighting Design | Peter Kaczorowski |
 | Lighting Designer | Peter Kaczorowski |
 | Make-Up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
 | Scenic Designer | Michael Yeargan |
 | Sound Design | Aural Fixation |
 | Sound Designer | Aural Fixation |
@@ -630,14 +644,16 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Elizabeth Miller |
+| Assistant to Mr. Albee | Jakob Holder |
 | Company Manager | Brig Berney |
 | Fight Captain | Michael McGoff |
-| General Press Representative | Philip Rinaldi |
+| General Press Agent | Philip Rinaldi |
 | LCT General Manager | Adam Siegel |
 | LCT General Press Agent | Philip Rinaldi |
 | LCT Press Associate | Barbara Carroll |
 | LCT Production Manager | Jeff Hamlin |
 | Stage Manager | Michael McGoff |
+| Technical Supervisor | Patrick Merryman, Walter Murphy |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Elizabeth Miller |
 | company manager | Brig Berney |

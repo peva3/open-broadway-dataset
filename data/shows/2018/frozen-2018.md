@@ -534,13 +534,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Broadway debut Ensemble"
-      performer: "Cajai Fellows Johnson"
-      person_id: "ibdbp-cajaifellowsjohnson"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies:
     - character: "Elsa"
       performer: "Alyssa Fox"
@@ -657,8 +650,26 @@ people:
       start: null
       end: null
     - character: "Understudy/Swing"
+      performer: "Joe Beauregard"
+      person_id: "pbp-joebeauregard"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Maria Briggs"
+      person_id: "pbp-mariabriggs"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
       performer: "Robin Masella"
       person_id: "95157"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Tony Neidenbach"
+      person_id: "pbp-tonyneidenbach"
       covers: null
       start: null
       end: null
@@ -668,13 +679,19 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Bronwyn Tarboton"
+      person_id: "pbp-bronwyntarboton"
+      covers: null
+      start: null
+      end: null
     - character: "Bulda"
       performer: "Keely Beirne"
       person_id: "pbp-keelybeirne"
       covers: null
       start: null
       end: null
-    - character: "Weselton, Olaf"
+    - character: "Weselton, Olaf, Weselton, Olaf"
       performer: "Ben Bogen"
       person_id: "pbp-benbogen"
       covers: null
@@ -686,21 +703,39 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Olaf, Weselton"
+      performer: "Michael Fatica"
+      person_id: "78651"
+      covers: null
+      start: null
+      end: null
     - character: "Elsa"
       performer: "Charissa Hogeland"
       person_id: "pbp-charissahogeland"
       covers: null
       start: null
       end: null
-    - character: "King Agnarr"
+    - character: "Pabbie, King Agnarr"
       performer: "Donald Jones Jr."
       person_id: "24286"
       covers: null
       start: null
       end: null
-    - character: "Queen Iduna"
+    - character: "Queen Iduna, Bulda"
       performer: "Nina Lafarga"
       person_id: "84945"
+      covers: null
+      start: null
+      end: null
+    - character: "Anna"
+      performer: "Ellen Marlow"
+      person_id: "29968"
+      covers: null
+      start: null
+      end: null
+    - character: "King Agnarr"
+      performer: "Julius Anthony Rubio"
+      person_id: "61325"
       covers: null
       start: null
       end: null
@@ -722,27 +757,9 @@ people:
       covers: null
       start: null
       end: null
-    - character: "Understudy/Swing"
-      performer: "Joe Beauregard"
-      person_id: "pbp-joebeauregard"
-      covers: null
-      start: null
-      end: null
-    - character: "Understudy/Swing"
-      performer: "Maria Briggs"
-      person_id: "pbp-mariabriggs"
-      covers: null
-      start: null
-      end: null
-    - character: "Understudy/Swing"
-      performer: "Bronwyn Tarboton"
-      person_id: "pbp-bronwyntarboton"
-      covers: null
-      start: null
-      end: null
-    - character: "King Agnarr"
-      performer: "Julius Anthony Rubio"
-      person_id: "61325"
+    - character: "Kristoff, Pabbie"
+      performer: "Harris M Turner"
+      person_id: "43653"
       covers: null
       start: null
       end: null
@@ -818,13 +835,17 @@ people:
       name: "Robert Lopez"
       person_id: "94444"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Dave Metzger"
       person_id: "21429"
     - department: "music"
       role: "Musical Director"
       name: "Brian Usifer"
       person_id: "12968"
+    - department: "music"
+      role: "Associate Musical Director"
+      name: "Annbritt duChateau"
+      person_id: "5767"
     - department: "music"
       role: "Musical Supervisor"
       name: "Stephen Oremus"
@@ -877,6 +898,14 @@ people:
       role: "Associate Choreographer"
       name: "Sarah O’Gleby"
       person_id: "98781"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Sarah O’Gleby"
+      person_id: "98781"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Charlie Williams"
+      person_id: "17246"
     - department: "direction"
       role: "Resident Director"
       name: "Tim Koch"
@@ -998,43 +1027,43 @@ people:
       name: "Anne Ford Coates"
       person_id: "5818"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Tim Mackabee"
       person_id: "ibdbp-timmackabee"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Frank McCullough"
       person_id: "35747"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "David Kaley"
       person_id: "21897"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Amanda Seymour"
       person_id: "pbp-amandaseymour"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Anthony Pearson"
       person_id: "6235"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Justin Stasiw"
       person_id: "pbp-justinstasiw"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Stephanie Levin"
       person_id: "pbp-stephanielevin"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Heather Neil"
       person_id: "pbp-heatherneil"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Timothy Reed"
       person_id: "105094"
     - department: "design"
-      role: "Assistant Hair Design"
+      role: "Assistant Hair Design by"
       name: "Michael Ferguson"
       person_id: "pbp-michaelferguson"
   producers:
@@ -1059,9 +1088,6 @@ people:
     - role: "Producer"
       name: "Disney Theatrical Productions (under the direction of Thomas Schumacher)"
       person_id: "ibdbp-disneytheatricalproductionsunderthedirectionofthomasschumach"
-    - role: "Producer"
-      name: "Anne Quart"
-      person_id: "5897"
   crew:
     - role: "general manager"
       name: "Randy Meyer"
@@ -1162,6 +1188,27 @@ people:
     - role: "Fight Captain"
       name: "Matthew Kurtis Lutz"
       person_id: "pbp-matthewkurtislutz"
+    - role: "Moving Light Programmer"
+      name: "Sean Beach"
+      person_id: "99115"
+    - role: "Video Programmer"
+      name: "Jonathon Lyle"
+      person_id: "ibdbp-jonathonlyle"
+    - role: "Video Programmer"
+      name: "Zach Peletz"
+      person_id: "ibdbp-zachpeletz"
+    - role: "Technical Supervisor"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Musical Coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
+    - role: "Musical Coordinator"
+      name: "Michael Aarons"
+      person_id: "78404"
+    - role: "Music Preparation"
+      name: "Anixter+Rice+Music+Service"
+      person_id: "5172"
     - role: "Casting"
       name: "Rachel Hoffman CSA"
       person_id: "90847"
@@ -2063,7 +2110,7 @@ awards:
     result: "won"
     recipient: "Michael Curry"
     recipient_type: "person"
-    person_id: "78569"
+    person_id: "78568"
     productions:
       - "Frozen"
     production_ids:
@@ -2319,7 +2366,6 @@ No pre-Broadway engagement recorded.
 | Anna | Aisha Jackson |
 | Anna | Patti Murin |
 | Bishop; Ensemble | Jacob Smith |
-| Broadway debut Ensemble | Cajai Fellows Johnson |
 | Bulda; Ensemble | Olivia Phillip |
 | Duke of Weselton | Robert Creighton |
 | Elsa | Caissie Levy |
@@ -2397,6 +2443,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Anna | Aisha Jackson | Understudy/Swing |
+| Anna | Ellen Marlow | Understudy/Swing |
 | Anna | Lauren Nicole Chapman | Understudy/Swing |
 | Bulda | Tracee Beazer | Understudy/Swing |
 | Bulda | Keely Beirne | Understudy/Swing |
@@ -2407,16 +2454,18 @@ Roles are alphabetical; the source does not preserve billing order.
 | Hans | Ross Lekites | Understudy/Swing |
 | Hans | Jake David Smith | Understudy/Swing |
 | Hans; Pabbie | Zach Hess | Understudy/Swing |
-| King Agnarr | Donald Jones Jr. | Understudy/Swing |
 | King Agnarr | Julius Anthony Rubio | Understudy/Swing |
 | King Agnarr | Nicholas Ward | Understudy/Swing |
 | Kristoff | Jacob Smith | Understudy/Swing |
 | Kristoff | Noah J Ricketts | Understudy/Swing |
+| Kristoff, Pabbie | Harris M Turner | Understudy/Swing |
 | Kristoff, Pabbie | Nicholas Edwards | Understudy/Swing |
+| Olaf, Weselton | Michael Fatica | Understudy/Swing |
 | Olaf; Weselton | Jeremy Davis | Understudy/Swing |
 | Olaf; Weselton | Austin Lesch | Understudy/Swing |
+| Pabbie, King Agnarr | Donald Jones Jr. | Understudy/Swing |
 | Queen Iduna | Wendi Bergamini | Understudy/Swing |
-| Queen Iduna | Nina Lafarga | Understudy/Swing |
+| Queen Iduna, Bulda | Nina Lafarga | Understudy/Swing |
 | Swing | Spencer Clark | Understudy/Swing |
 | Swing; Bulda; Queen Iduna; Head Handmaiden | Alicia L. Albright | Understudy/Swing |
 | Swing; Head Handmaiden | Ashley Elizabeth Hale | Understudy/Swing |
@@ -2428,7 +2477,8 @@ Roles are alphabetical; the source does not preserve billing order.
 | Understudy/Swing | Bronwyn Tarboton | Understudy/Swing |
 | Understudy/Swing | Joe Beauregard | Understudy/Swing |
 | Understudy/Swing | Maria Briggs | Understudy/Swing |
-| Weselton, Olaf | Ben Bogen | Understudy/Swing |
+| Understudy/Swing | Tony Neidenbach | Understudy/Swing |
+| Weselton, Olaf, Weselton, Olaf | Ben Bogen | Understudy/Swing |
 | Young Anna | MiMi Ryder | Understudy/Swing |
 
 ## Cast Replacements
@@ -2479,15 +2529,16 @@ No guest appearances recorded.
 | Assistant Conductor | Mat Eisenstein |
 | Associate Conductor | Annbritt duChateau |
 | Associate Music Director | Annbritt duChateau |
+| Associate Musical Director | Annbritt duChateau |
 | Composer | Kristen Anderson-Lopez, Robert Lopez |
 | Conductor | Brian Usifer, Stephen Oremus |
 | Lyricist | Kristen Anderson-Lopez, Robert Lopez |
 | Music Director | Brian Usifer |
 | Music Supervisor | Stephen Oremus |
-| Music orchestrated by | Dave Metzger |
 | Musical Director | Brian Usifer |
 | Musical Supervisor | Stephen Oremus |
 | Orchestrations | David Metzger |
+| Orchestrator | Dave Metzger |
 | composer/lyricist | Robert Lopez |
 | music director | Brian Usifer |
 | orchestrations | Dave Metzger |
@@ -2496,6 +2547,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Charlie Williams, Sarah O’Gleby |
 | Associate Choreographer | Charlie Williams, Sarah O’Gleby |
 | Associate Director | Adrian Sarple |
 | Choreographer | Rob Ashford |
@@ -2510,19 +2562,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Heather Neil, Stephanie Levin |
+| Assistant Costume Design by | Heather Neil, Stephanie Levin |
 | Assistant Costume Designer | Heather Neil, Stephanie Levin |
-| Assistant Hair Design | Michael Ferguson |
+| Assistant Hair Design by | Michael Ferguson |
 | Assistant Hair Designer | Michael Ferguson |
-| Assistant Lighting Design | Timothy Reed |
+| Assistant Lighting Design by | Timothy Reed |
 | Assistant Lighting Designer | Timothy Reed |
-| Associate Costume Design | Amanda Seymour, David Kaley |
+| Associate Costume Design by | Amanda Seymour, David Kaley |
 | Associate Costume Designer | Amanda Seymour, David Kaley |
-| Associate Lighting Design | Anthony Pearson |
+| Associate Lighting Design by | Anthony Pearson |
 | Associate Lighting Designer | Anthony Pearson |
-| Associate Scenic Design | Frank McCullough, Tim Mackabee |
+| Associate Scenic Design by | Frank McCullough, Tim Mackabee |
 | Associate Scenic Designer | Frank McCullough, Timothy R Mackabee |
-| Associate Sound Design | Justin Stasiw |
+| Associate Sound Design by | Justin Stasiw |
 | Associate Sound Designer | Justin Stasiw |
 | Costume Designer | Christopher Oram |
 | Hair Design | David Brian Brown |
@@ -2550,7 +2602,7 @@ No guest appearances recorded.
 | --- | --- |
 | Co-Producer | Anne Quart |
 | Executive Music Producer | Chris Montan |
-| Producer | Anne Quart, Disney Theatrical Productions, Disney Theatrical Productions (under the direction of Thomas Schumacher) |
+| Producer | Disney Theatrical Productions, Disney Theatrical Productions (under the direction of Thomas Schumacher) |
 | co-producer | Anne Quart |
 | producer | Disney Theatrical Productions |
 | producer (disney theatrical productions) | Thomas Schumacher |
@@ -2572,13 +2624,17 @@ No guest appearances recorded.
 | Dance Captain | Ashley Elizabeth Hale |
 | Fight Captain | Jacob Smith, Matthew Kurtis Lutz |
 | General Manager | Randy Meyer |
-| Music Preparation | Anixter Rice Music Services |
+| Moving Light Programmer | Sean Beach |
+| Music Preparation | Anixter Rice Music Services, Anixter+Rice+Music+Service |
+| Musical Coordinator | Michael Aarons, Michael Keller |
 | Press Representative | Dennis Crowley, Disney on Broadway Publicity |
 | Production Manager | Hunter Chancellor |
 | Production Stage Manager | Charles Underhill, Lisa Dawn Cave |
 | Production Supervisor | Jason Trubitt, Lisa Dawn Cave, Steve "Doc" Zorthian |
 | Senior Production Supervisor | Clifford Schwartz |
 | Stage Manager | Charles Underhill, Kelly Stillwell |
+| Technical Supervisor | Aurora Productions |
+| Video Programmer | Jonathon Lyle, Zach Peletz |
 | casting | Telsey + Company |
 | general manager | Randy Meyer |
 

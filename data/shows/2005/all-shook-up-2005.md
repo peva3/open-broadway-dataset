@@ -524,6 +524,14 @@ people:
       name: "JoAnn M Hunter"
       person_id: "55798"
     - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Lorna Ventura"
+      person_id: "68703"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "JoAnn M Hunter"
+      person_id: "55798"
+    - department: "direction"
       role: "Additional Choreography by"
       name: "Sergio Trujillo"
       person_id: "99320"
@@ -684,17 +692,57 @@ people:
       name: "David H Lawrence"
       person_id: "21808"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Associate Scenic Design by"
+      name: "Robert Bissinger"
+      person_id: "93774"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Ted LeFevre"
+      person_id: "pbp-tedlefevre"
+    - department: "design"
+      role: "Assistant Scenic Design by"
       name: "Dan Kuchar"
       person_id: "20678"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
+      name: "Todd Ivins"
+      person_id: "ibdbp-toddivins"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Michael Auszara"
+      person_id: "pbp-michaelauszara"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Edward Pisoni"
+      person_id: "28210"
+    - department: "design"
+      role: "Assistant Scenic Design by"
       name: "Rob Andrusko"
       person_id: "93577"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Scenic Design by"
+      name: "Richard Jaris"
+      person_id: "92854"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Kevin Brainerd"
+      person_id: "63598"
+    - department: "design"
+      role: "Assistant Costume Design by"
       name: "Daryl Stone"
       person_id: "21369"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "E. Shura Pollatsek"
+      person_id: "pbp-eshurapollatsek"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Mike Farfalla"
+      person_id: "79592"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Jeanne Koenig"
+      person_id: "53990"
     - department: "design"
       role: "Associate Lighting Design/Automated Lighting"
       name: "Aland Henderson"
@@ -703,6 +751,10 @@ people:
       role: "Make-up Designer"
       name: "Angelina Avallone"
       person_id: "5008"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Michael Jones"
+      person_id: "78820"
   producers:
     - role: "producer (in association with)"
       name: "Barney Rosenzweig"
@@ -773,15 +825,6 @@ people:
     - role: "Associate Producer"
       name: "Phil Ciasullo Conard"
       person_id: "pbp-philciasulloconard"
-    - role: "Producer"
-      name: "Bob & Harvey Weinstein"
-      person_id: "ibdbp-bobharveyweinstein"
-    - role: "Producer"
-      name: "Stanley Buchthal"
-      person_id: "ibdbp-stanleybuchthal"
-    - role: "Producer"
-      name: "Nina Essman/Nancy Nagel Gibbs"
-      person_id: "ibdbp-ninaessmannancynagelgibbs"
   crew:
     - role: "marketing"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -903,6 +946,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Automated Lighting Programmer"
+      name: "Richard Tyndall"
+      person_id: "93215"
     - role: "General Manager"
       name: "Alan Wasser Associates"
       person_id: "1954"
@@ -912,12 +958,18 @@ people:
     - role: "Company Manager"
       name: "Mark D Shacket"
       person_id: "74606"
+    - role: "Associate Company Manager"
+      name: "Maria Mazza"
+      person_id: "73119"
     - role: "Production Stage Manager"
       name: "Lois L Griffing"
       person_id: "68347"
     - role: "Assistant Stage Manager"
       name: "Megan J. Schneid"
       person_id: "ibdbp-meganjschneid"
+    - role: "Music Preparation"
+      name: "Kaye Houston Music"
+      person_id: "62914"
     - role: "Press Representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
@@ -1486,6 +1538,7 @@ No guest appearances recorded.
 | --- | --- |
 | Additional Choreography | Sergio Trujillo |
 | Additional Choreography by | Sergio Trujillo |
+| Associate Choreographed by | JoAnn M Hunter, Lorna Ventura |
 | Associate Choreographer | JoAnn M Hunter, Lorna Ventura |
 | Associate Director | Daniel Goldstein |
 | Choreographer | Ken Roberson |
@@ -1500,14 +1553,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Daryl A Stone, Daryl Stone, E. Shura Pollatsek |
+| Assistant Costume Design | Daryl A Stone, E. Shura Pollatsek |
+| Assistant Costume Design by | Daryl Stone, E. Shura Pollatsek |
 | Assistant Lighting Design | Michael Jones |
-| Assistant Scenic Design | Dan Kuchar, Daniel Kuchar, Edward Pisoni, Michael Auszara, Richard Jaris, Rob Andrusko, Robert John Andrusko, Ted LeFevre, Todd Ivins |
+| Assistant Lighting Design by | Michael Jones |
+| Assistant Scenic Design | Daniel Kuchar, Edward Pisoni, Michael Auszara, Richard Jaris, Robert John Andrusko, Ted LeFevre, Todd Ivins |
+| Assistant Scenic Design by | Dan Kuchar, Edward Pisoni, Michael Auszara, Richard Jaris, Rob Andrusko, Ted LeFevre, Todd Ivins |
 | Associate Costume Design | Kevin Brainerd |
+| Associate Costume Design by | Kevin Brainerd |
 | Associate Lighting Design | Aland Henderson, Jeanne Koenig |
+| Associate Lighting Design by | Jeanne Koenig |
 | Associate Lighting Design/Automated Lighting | Aland Henderson |
 | Associate Scenic Design | Robert Bissinger |
+| Associate Scenic Design by | Robert Bissinger |
 | Associate Sound Design | Mike Farfalla |
+| Associate Sound Design by | Mike Farfalla |
 | Costume Design | David C Woolard |
 | Costume Designer | David C Woolard |
 | Hair and Wig Designer | David H Lawrence |
@@ -1539,7 +1599,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Greg Schaffert, Marcia Goldberg, Phil Ciasullo Conard |
-| Producer | Barney Rosenzweig, Bernie Kukoff, Bob & Harvey Weinstein, Bob Weinstein, Clear Channel Entertainment, Eric Falkenstein, FGRW Investments, Harbor Entertainment, Harvey Weinstein, Jean Cheever, Jonathan Pollard, Karen Jason, Margaret Cotter, Meri Krassner, Miramax Films, Nancy Nagel Gibbs, Nina Essman, Nina Essman/Nancy Nagel Gibbs, Stanley Buchthal, Stanley F. Buchthal |
+| Producer | Barney Rosenzweig, Bernie Kukoff, Bob Weinstein, Clear Channel Entertainment, Eric Falkenstein, FGRW Investments, Harbor Entertainment, Harvey Weinstein, Jean Cheever, Jonathan Pollard, Karen Jason, Margaret Cotter, Meri Krassner, Miramax Films, Nancy Nagel Gibbs, Nina Essman, Stanley F. Buchthal |
 | associate producer | Greg Schaffert |
 | producer | Harvey Weinstein |
 | producer (in association with) | Barney Rosenzweig |
@@ -1551,12 +1611,15 @@ No guest appearances recorded.
 | Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Dance Captain | Jenny Lynn Suckling |
 | Assistant Stage Manager | Chris Zaccardi, Megan J. Schneid, Megan Schneid |
+| Associate Company Manager | Maria Mazza |
+| Automated Lighting Programmer | Richard Tyndall |
 | Casting | Bernard Telsey |
 | Company Manager | Mark D Shacket, Mark Shacket |
 | Dance Captain | Jennie Ford, Randy A Davis |
 | General Manager | Alan Wasser, Alan Wasser Associates, Allan Williams |
 | General Press Representative | Barlow Hartman |
 | Marketing | TMG - The Marketing Group |
+| Music Preparation | Kaye Houston Music |
 | Musical Coordinator | Michael Keller |
 | Press Representation | Goodman Media |
 | Press Representative | Andy Snyder, Barlow Hartman Public Relations, Goodman Media, John Barlow, Michael Hartman, Wayne Wolfe |

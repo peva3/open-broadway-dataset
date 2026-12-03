@@ -120,10 +120,6 @@ people:
       role: "Director"
       name: "Luca Ronconi"
       person_id: "69733"
-    - department: "direction"
-      role: "Assistant Director"
-      name: "Angelo Cortu"
-      person_id: "ibdbp-angelocortu"
     - department: "design"
       role: "Scenic Designer"
       name: "Pietro Pagnanelli"
@@ -145,7 +141,7 @@ people:
       person_id: "49074"
     - role: "Producer"
       name: "Consul General of Italy"
-      person_id: "pbp-consulgeneralofitaly"
+      person_id: "ibdbp-consulgeneralofitaly"
     - role: "Producer"
       name: "Italian Cultural Institute"
       person_id: "49074"
@@ -271,7 +267,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Director | Angelo Cortu |
 | Director | Luca Ronconi |
 | director | Luca Ronconi |
 

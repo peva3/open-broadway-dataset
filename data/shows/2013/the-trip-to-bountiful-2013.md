@@ -283,6 +283,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Thelma"
+      performer: "Pascale Armand"
+      person_id: "86752"
+      covers: null
+      start: null
+      end: null
+    - character: "Ludie Watts"
+      performer: "Billy Eugene Jones"
+      person_id: "11507"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -300,6 +312,10 @@ people:
       person_id: "47331"
     - department: "writing"
       role: "Playwright"
+      name: "Horton Foote"
+      person_id: "47331"
+    - department: "writing"
+      role: "Writer"
       name: "Horton Foote"
       person_id: "47331"
     - department: "direction"
@@ -374,6 +390,50 @@ people:
       role: "Assistant to the Lighting Designer"
       name: "Mandi Effpie"
       person_id: "pbp-mandieffpie"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jeff Cowie"
+      person_id: "54158"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Van Broughton Ramsey"
+      person_id: "106664"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Rui Rita"
+      person_id: "96857"
+    - department: "design"
+      role: "Sound Designer"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Aimee Dombo"
+      person_id: "ibdbp-aimeedombo"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Leon Dobkowski"
+      person_id: "66196"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "John Viesta"
+      person_id: "58736"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Alex Neumann"
+      person_id: "2527"
+    - department: "design"
+      role: "Scenery Graphics Designer"
+      name: "Aimee Dombo"
+      person_id: "ibdbp-aimeedombo"
   producers:
     - role: "producer"
       name: "David R Weinreb"
@@ -444,6 +504,21 @@ people:
     - role: "Associate Producer"
       name: "Randolph Sturrup"
       person_id: "91340"
+    - role: "Producer"
+      name: "Stephen Byrd"
+      person_id: "ibdbp-stephenbyrd"
+    - role: "Producer"
+      name: "Alia M Jones"
+      person_id: "3114"
+    - role: "Producer"
+      name: "Carole L. Haber / Philip Geier"
+      person_id: "ibdbp-carolelhaberphilipgeier"
+    - role: "Producer"
+      name: "Wendy Federman / Carl Moellenberg / Ricardo Hornos"
+      person_id: "ibdbp-wendyfedermancarlmoellenbergricardohornos"
+    - role: "Producer"
+      name: "Fifty Church Street Productions / Hallie Foote / Tyson and Kimberly Chandler"
+      person_id: "ibdbp-fiftychurchstreetproductionshalliefootetysonandkimberlychand"
   crew:
     - role: "general manager"
       name: "Peter Bogyo"
@@ -496,6 +571,18 @@ people:
     - role: "Company Manager"
       name: "Elizabeth M Talmadge"
       person_id: "29663"
+    - role: "Automated Lighting Programmer"
+      name: "Jay Penfield"
+      person_id: "53334"
+    - role: "Press Representative"
+      name: "The Hartman Group"
+      person_id: "103794"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
   orchestra:
     - instrument: "Piano"
       performer: "Lynne Shankel"
@@ -983,11 +1070,13 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Houston Ticket Agent; Second Houston Ticket Agent | Bill Kux | Understudy/Swing |
 | Jessie Mae Watts | Linda Powell | Understudy/Swing |
+| Ludie Watts | Billy Eugene Jones | Understudy/Swing |
 | Ludie Watts | Leon Addison Brown | Understudy/Swing |
 | Mrs. Carrie Watts | Pat Bowie | Understudy/Swing |
 | Roy | Charles Turner | Understudy/Swing |
 | Sheriff | Devon Abner | Understudy/Swing |
 | Thelma | Susan Heyward | Understudy/Swing |
+| Thelma | Pascale Armand | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1020,15 +1109,26 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to the Lighting Designer | Mandi Effpie |
+| Associate Costume Design by | Leon Dobkowski |
 | Associate Costume Designer | Leon Dobkowski |
+| Associate Lighting Design by | John Viesta |
 | Associate Lighting Designer | John Viesta |
+| Associate Scenic Design by | Aimee Dombo |
 | Associate Set Designer | Aimee B Dombo |
+| Associate Sound Design by | Alex Neumann |
 | Associate Sound Designer | Alex Neumann |
 | Costume Design | Van Broughton Ramsey |
+| Costume Designer | Van Broughton Ramsey |
+| Hair Designer | Paul Huntley |
 | Lighting Design | Rui Rita |
+| Lighting Designer | Rui Rita |
 | Make-Up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
 | Original Music and Sound Design | John Gromada |
+| Scenery Graphics Designer | Aimee Dombo |
 | Scenic Design | Jeff Cowie |
+| Scenic Designer | Jeff Cowie |
+| Sound Designer | John Gromada |
 | Wig and Hair Design | Paul Huntley |
 | associate scenic designer | Aimee B Dombo |
 | costumes designer | Van Broughton Ramsey |
@@ -1040,7 +1140,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Faith Gay, Francesca Zambello, Marvet Britto, Randolph Sturrup |
-| Producer | Alia Jones-Harvey, Carl Moellenberg, Carole L. Haber, David R Weinreb, Fifty Church Street Productions, Hallie Foote, Kenneth Teaton, Kevin Liles, Kimberly Chandler, Nelle Nugent, Paula Marie Black, Philip Geier, Ricardo Hornos, Stephen C. Byrd, Tyson Chandler, Wendy Federman |
+| Producer | Alia Jones-Harvey, Alia M Jones, Carl Moellenberg, Carole L. Haber, Carole L. Haber / Philip Geier, David R Weinreb, Fifty Church Street Productions, Fifty Church Street Productions / Hallie Foote / Tyson and Kimberly Chandler, Hallie Foote, Kenneth Teaton, Kevin Liles, Kimberly Chandler, Nelle Nugent, Paula Marie Black, Philip Geier, Ricardo Hornos, Stephen Byrd, Stephen C. Byrd, Tyson Chandler, Wendy Federman, Wendy Federman / Carl Moellenberg / Ricardo Hornos |
 | associate producer | Francesca Zambello |
 | producer | David R Weinreb |
 | producer (in association with) | Joseph Sirola |
@@ -1049,12 +1149,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
 | Advertising and Marketing | AKA |
+| Automated Lighting Programmer | Jay Penfield |
 | Casting | Caparelliotis Casting |
 | Company Manager | Elizabeth M Talmadge, Jennifer Hindman Kemp |
 | General Manager | Peter Bogyo |
 | General Press Representative | The Hartman Group |
-| Press Representative | Frances White, Michael Hartman, Tom D'Ambrosio |
+| Marketing | AKA |
+| Press Representative | Frances White, Michael Hartman, The Hartman Group, Tom D'Ambrosio |
 | Production Coordinator | Patrick Mediate |
 | Production Stage Manager | Robert Bennett |
 | Special Promotions | Jeffrey Solis |
@@ -1140,6 +1243,7 @@ Carrie Watts dreams of escape from the bustling city and of a return to simpler 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Trip to Bountiful (play)](https://en.wikipedia.org/wiki/The_Trip_to_Bountiful_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-trip-to-bountiful-stephen-sondheim-theatre-vault-0000013990): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-trip-to-bountiful-493812): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

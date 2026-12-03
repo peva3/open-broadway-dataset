@@ -423,31 +423,31 @@ people:
       name: "Jon Weston"
       person_id: "59075"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Tom Watson"
       person_id: "105667"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Richard Jaris"
       person_id: "92854"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Daniel Urlie"
       person_id: "21082"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Carolyn Wong"
       person_id: "15072"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Jason Strangfeld"
       person_id: "53194"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "TJ Greenway"
       person_id: "pbp-tjgreenway"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Jessica Ford"
       person_id: "55161"
     - department: "design"
@@ -536,9 +536,6 @@ people:
     - role: "Associate Producer"
       name: "Steven Strauss"
       person_id: "101716"
-    - role: "Producer"
-      name: "Gutterman  Winkler"
-      person_id: "42301"
   crew:
     - role: "general manager"
       name: "RichardsCliman Inc"
@@ -1106,23 +1103,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Jessica Ford |
+| Assistant Costume Design by | Jessica Ford |
 | Assistant Costume Designer | Jessica Ford |
-| Assistant Scenic Design | TJ Greenway |
+| Assistant Scenic Design by | TJ Greenway |
 | Assistant Scenic Designer | TJ Greenway |
-| Associate Costume Design | Daniel Urlie |
+| Associate Costume Design by | Daniel Urlie |
 | Associate Costume Designer | Daniel Urlie |
-| Associate Lighting Design | Carolyn Wong |
+| Associate Lighting Design by | Carolyn Wong |
 | Associate Lighting Designer | Carolyn Wong |
-| Associate Scenic Design | Richard Jaris |
+| Associate Scenic Design by | Richard Jaris |
 | Associate Scenic Designer | Richard Jaris |
-| Associate Sound Design | Jason Strangfeld |
+| Associate Sound Design by | Jason Strangfeld |
 | Associate Sound Designer | Jason Strangfeld |
 | Costume Design | Jane Greenwood |
 | Costume Designer | Jane Greenwood |
 | Effects Designer | Jeremy Chernick |
 | Hair and Wig Design | Tom Watson |
-| Hair and Wig Design by | Tom Watson |
+| Hair and Wig Designer | Tom Watson |
 | Lighting Design | Donald Holder |
 | Lighting Designer | Donald Holder |
 | Scenic Design | David Rockwell |
@@ -1139,7 +1136,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Michael Crea, Steven Strauss |
-| Producer | Caiola Productions, Daryl Roth, Dominick LaRuffa, Jr., Dominion Pictures, Gabrielle Palitz, Gutterman  Winkler, JAM Theatricals, Jane Bergère, Jay and Cindy Gutterman, Jeffrey Richards, Jerry Frankel, Jessica Genick, Jim Kierstead, Larry Magid, Louis G. Spisto, Rebecca Gold, Richard Winkler, Rob Hinderliter, SunnySpot Productions, Terry Schnuck, VenuWorks Theatricals, Will Trice |
+| Producer | Caiola Productions, Daryl Roth, Dominick LaRuffa, Jr., Dominion Pictures, Gabrielle Palitz, JAM Theatricals, Jane Bergère, Jay and Cindy Gutterman, Jeffrey Richards, Jerry Frankel, Jessica Genick, Jim Kierstead, Larry Magid, Louis G. Spisto, Rebecca Gold, Richard Winkler, Rob Hinderliter, SunnySpot Productions, Terry Schnuck, VenuWorks Theatricals, Will Trice |
 | associate producer | Steven Strauss |
 | producer | Richard Winkler |
 | producer (by special arrangement) | Roundabout Theatre Company |

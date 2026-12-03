@@ -33,8 +33,18 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
-  producers: []
+  creative:
+    - department: "direction"
+      role: "Artistic Director and Scenographer"
+      name: "Sergio D'Osmo"
+      person_id: "ibdbp-sergiodosmo"
+  producers:
+    - role: "Producer"
+      name: "Consul General of Italy"
+      person_id: "ibdbp-consulgeneralofitaly"
+    - role: "Producer"
+      name: "Italian Cultural Institute"
+      person_id: "49074"
   crew: []
   orchestra: []
   replacements: []
@@ -73,7 +83,6 @@ adaptations: []
 recordings: []
 flags:
   - "no-cast"
-  - "no-credits"
   - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
@@ -142,7 +151,9 @@ No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Artistic Director and Scenographer | Sergio D'Osmo |
 
 ## Design
 
@@ -150,7 +161,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Consul General of Italy, Italian Cultural Institute |
 
 ## Stage Crew
 
@@ -193,8 +206,9 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-cast`, `no-credits`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-cast`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/podrecca-puppet-theatre-company-13275): opening-night credits, orchestra and understudies.

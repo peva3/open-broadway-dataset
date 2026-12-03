@@ -591,7 +591,7 @@ people:
       name: "Adolph Green"
       person_id: "1121"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Bruce Coughlin"
       person_id: "13145"
     - department: "music"
@@ -655,10 +655,6 @@ people:
       name: "Mark Litvin"
       person_id: "74711"
     - department: "direction"
-      role: "Original 1944 production was choreographed by"
-      name: "Jerome Robbins"
-      person_id: "54836"
-    - department: "direction"
       role: "Unbilled choreography by"
       name: "Joey McKneely"
       person_id: "56662"
@@ -674,6 +670,10 @@ people:
       role: "NYSF Senior Director, External Affairs"
       name: "Margaret M Lioi"
       person_id: "72538"
+    - department: "direction"
+      role: "Original 1944 production was choreographed by"
+      name: "Jerome Robbins"
+      person_id: "54836"
     - department: "design"
       role: "scenic designer"
       name: "Adrianne Lobel"
@@ -787,19 +787,19 @@ people:
       name: "Adrianne Lobel"
       person_id: "1193"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Douglas Huszti"
       person_id: "25695"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Dick Jaris"
       person_id: "23481"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Joel Reynolds"
       person_id: "56605"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Jim Feng"
       person_id: "pbp-jimfeng"
     - department: "design"
@@ -807,11 +807,11 @@ people:
       name: "Paul Tazewell"
       person_id: "88040"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Nancy Palmetier"
       person_id: "83560"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Kristian Kraai"
       person_id: "pbp-kristiankraai"
     - department: "design"
@@ -819,15 +819,19 @@ people:
       name: "Paul Gallo"
       person_id: "87618"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Philip Rosenberg"
       person_id: "89833"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Associate Moving Light Designer"
+      name: "Paul J Sonnleitner"
+      person_id: "87715"
+    - department: "design"
+      role: "Assistant Lighting Design by"
       name: "Paul D Miller"
       person_id: "87533"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Jeff Nellis"
       person_id: "54208"
     - department: "design"
@@ -835,7 +839,7 @@ people:
       name: "Jon Weston"
       person_id: "59075"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Andrew Keister"
       person_id: "4733"
     - department: "design"
@@ -964,6 +968,15 @@ people:
     - role: "Stage Manager"
       name: "Kenneth McGee"
       person_id: "ibdbp-kennethmcgee"
+    - role: "Technical Supervisor"
+      name: "Elliot Bertoni"
+      person_id: "ibdbp-elliotbertoni"
+    - role: "Technical Supervisor"
+      name: "Kimberly Parker"
+      person_id: "ibdbp-kimberlyparker"
+    - role: "Technical Supervisor"
+      name: "Rachel J. Semmel"
+      person_id: "ibdbp-racheljsemmel"
     - role: "NYSF Casting"
       name: "Jordan Thaler"
       person_id: "59268"
@@ -1415,8 +1428,8 @@ No guest appearances recorded.
 | Conductor | Kevin Stites |
 | Lyricist | Adolph Green, Betty Comden |
 | Music Orchestrations | Bruce Coughlin |
-| Music orchestrated by | Bruce Coughlin |
 | Musical Director | Kevin Stites |
+| Orchestrator | Bruce Coughlin |
 | associate conductor | Jeffrey Harris |
 | conductor | Kevin Stites |
 | orchestrator | Bruce Coughlin |
@@ -1446,18 +1459,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Kristian Kraai, Nancy Palmetier |
+| Assistant Costume Design by | Kristian Kraai, Nancy Palmetier |
 | Assistant Costume Designer | Kristian Kraai, Nancy Palmatier |
-| Assistant Lighting Design | Jeff Nellis, Paul D Miller |
+| Assistant Lighting Design by | Jeff Nellis, Paul D Miller |
 | Assistant Lighting Designer | Jeff Nellis, Paul Miller |
-| Assistant Scenic Design | Dick Jaris, Jim Feng, Joel Reynolds |
+| Assistant Scenic Design by | Dick Jaris, Jim Feng, Joel Reynolds |
 | Assistant Scenic Designer | Emmett Aiello, Jim Feng, Joel Reynolds, Richard Jaris |
-| Assistant Sound Design | Andrew Keister |
+| Assistant Sound Design by | Andrew Keister |
 | Assistant Sound Designer | Andrew Keister |
 | Associate Costume Designer | Moe Schell |
-| Associate Lighting Design | Philip Rosenberg |
+| Associate Lighting Design by | Philip Rosenberg |
 | Associate Lighting Designer | Philip S Rosenberg |
-| Associate Scenic Design | Douglas Huszti |
+| Associate Moving Light Designer | Paul J Sonnleitner |
+| Associate Scenic Design by | Douglas Huszti |
 | Associate Scenic Designer | Douglas Huszti |
 | Costume Design | Paul Tazewell |
 | Costume Designer | Paul Tazewell |
@@ -1512,7 +1526,7 @@ No guest appearances recorded.
 | Production Supervisor | Bonnie Panson |
 | Stage Manager | Donna A Drake, Karen Armstrong, Kenneth J McGee, Kenneth McGee |
 | Synthesizer Programmer | Bruce Samuels |
-| Technical Supervisor | Tech Production Services, Inc. |
+| Technical Supervisor | Elliot Bertoni, Kimberly Parker, Rachel J. Semmel, Tech Production Services, Inc. |
 | advertising | Inc. Serino Coyne |
 | associate company manager | Percy Gibson |
 | company manager | Julie Crosby |

@@ -82,6 +82,10 @@ people:
       role: "Playwright"
       name: "David Mamet"
       person_id: "22027"
+    - department: "writing"
+      role: "Writer"
+      name: "David Mamet"
+      person_id: "22027"
     - department: "direction"
       role: "assistant director"
       name: "Cat Williams"
@@ -106,6 +110,18 @@ people:
       role: "Fight Choreographer"
       name: "J David Brimmer"
       person_id: "49359"
+    - department: "direction"
+      role: "Fight Choreographer Assistant"
+      name: "Dan O'Driscoll"
+      person_id: "ibdbp-danodriscoll"
+    - department: "direction"
+      role: "Fight Choreographer Assistant"
+      name: "John Robichau"
+      person_id: "ibdbp-johnrobichau"
+    - department: "direction"
+      role: "Fight Choreographer Assistant"
+      name: "Michael Yahn"
+      person_id: "ibdbp-michaelyahn"
     - department: "design"
       role: "assistant scenic designer"
       name: "Antje Ellermann"
@@ -172,6 +188,38 @@ people:
       person_id: "58736"
     - department: "design"
       role: "Assistant Scenic Designer"
+      name: "Antje Ellermann"
+      person_id: "6288"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Laura Bauer"
+      person_id: "64853"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Charles LaPointe"
+      person_id: "16608"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Jenny B Sawyers"
+      person_id: "54639"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Bobby Tilley"
+      person_id: "12345"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "John Viesta"
+      person_id: "58736"
+    - department: "design"
+      role: "Assistant Scenic Design by"
       name: "Antje Ellermann"
       person_id: "6288"
   producers:
@@ -244,6 +292,9 @@ people:
     - role: "Assistant Producer"
       name: "Michael Crea"
       person_id: "78554"
+    - role: "Producer"
+      name: "Herbert Goldsmith Productions, Inc."
+      person_id: "ibdbp-herbertgoldsmithproductionsinc"
   crew:
     - role: "press representative"
       name: "Alana Karpoff"
@@ -320,6 +371,18 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
+    - role: "Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Interactive Marketing"
+      name: "Situation Marketing"
+      person_id: "100363"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -494,6 +557,7 @@ No music credits recorded.
 | Assistant Director | Cat Williams |
 | Director | Neil Pepe |
 | Fight Choreographer | J David Brimmer |
+| Fight Choreographer Assistant | Dan O'Driscoll, John Robichau, Michael Yahn |
 | assistant director | Cat Williams |
 | director | Neil Pepe |
 | fight choreographer | J David Brimmer |
@@ -502,15 +566,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design by | Antje Ellermann |
 | Assistant Scenic Designer | Antje Ellermann |
+| Associate Costume Design by | Bobby Tilley |
 | Associate Costume Designer | Bobby Tilley |
+| Associate Lighting Design by | John Viesta |
 | Associate Lighting Designer | John Viesta |
+| Associate Scenic Design by | Jenny B Sawyers |
 | Associate Scenic Designer | Jenny Sawyers |
 | Costume Design | Laura Bauer |
+| Costume Designer | Laura Bauer |
 | Hair and Wig Design | Charles G LaPointe |
 | Lighting Design | Kenneth Posner |
+| Lighting Designer | Kenneth Posner |
 | Scenic Design | Santo Loquasto |
+| Scenic Designer | Santo Loquasto |
 | Sound Design | Obadiah Eaves |
+| Wig Designer | Charles LaPointe |
 | assistant scenic designer | Antje Ellermann |
 | associate costume designer | Bobby Tilley |
 | associate lighting designer | John Viesta |
@@ -526,7 +598,7 @@ No music credits recorded.
 | --- | --- |
 | Assistant Producer | Michael Crea |
 | Associate Producer | Jeremy Scott Blaustein, Matthew Salloway, Shane Marshall Brown |
-| Producer | Avram Freedberg/Mary Beth Dale, Barry &amp; Carole Kaye, Black-Pereia, Debbie Bisno, Eva Price, Herbert Goldsmith, JAM Theatricals, Jeffrey Richards, Jerry Frankel, Kathleen K Johnson, Kelpie Arts, Kit Seidel, Larry Magid, MEP, Roger Kass, Terry Allen Kramer, Will Dombrowski |
+| Producer | Avram Freedberg/Mary Beth Dale, Barry &amp; Carole Kaye, Black-Pereia, Debbie Bisno, Eva Price, Herbert Goldsmith, Herbert Goldsmith Productions, Inc., JAM Theatricals, Jeffrey Richards, Jerry Frankel, Kathleen K Johnson, Kelpie Arts, Kit Seidel, Larry Magid, MEP, Roger Kass, Terry Allen Kramer, Will Dombrowski |
 | associate producer | Shane Marshall Brown |
 | producer | Jeffrey Richards |
 
@@ -534,17 +606,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Casting | Telsey + Company |
 | Company Manager | Mary Miller |
 | Dialect Coach | Deborah Hecht |
 | General Manager | RichardsCliman Inc |
 | General Press Representative | Jeffrey Richards Associates |
+| Interactive Marketing | Situation Marketing |
 | Interactive Marketing Agency | Situation Interactive |
 | Press Associate | Diana Rissetto, Elon Rutberg |
-| Press Representative | Alana Karpoff, Irene Gandy |
+| Press Representative | Alana Karpoff, Irene Gandy, Jeffrey Richards Associates |
 | Production Stage Manager | Matthew Silver |
 | Stage Manager | Jillian M Oliver |
+| Technical Supervisor | Hudson Theatrical Associates |
 | advertising | Inc. Serino Coyne |
 | casting | Telsey + Company |
 | company manager | Mary Miller |
@@ -613,4 +687,5 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Life in the Theatre](https://en.wikipedia.org/wiki/A_Life_in_the_Theatre) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-life-in-the-theatre-488279): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

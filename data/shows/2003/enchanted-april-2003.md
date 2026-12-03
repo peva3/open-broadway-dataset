@@ -276,9 +276,25 @@ people:
       name: "Rui Rita"
       person_id: "96857"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Todd Potter"
+      person_id: "105247"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Chris Akins"
+      person_id: "17668"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Michael Creason"
+      person_id: "78555"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Alejo Vietti"
+      person_id: "2417"
   producers:
     - role: "assistant to the producer"
       name: "Eric Sanders"
@@ -358,9 +374,6 @@ people:
     - role: "Producer"
       name: "Dramatic Forces"
       person_id: "pbp-dramaticforces"
-    - role: "Associate Producer"
-      name: "Samuel V. Goekjian"
-      person_id: "ibdbp-samuelvgoekjian"
     - role: "Assistant to the Producer"
       name: "Eric Sanders"
       person_id: "31241"
@@ -921,13 +934,17 @@ No music credits recorded.
 | --- | --- |
 | Assistant Scenic Design | Charles Corcoran |
 | Associate Costume Design | Alejo Vietti |
+| Associate Costume Design by | Alejo Vietti |
 | Associate Lighting Design | Chris Akins |
+| Associate Lighting Design by | Chris Akins |
 | Associate Scenic Design | Todd Potter |
+| Associate Scenic Design by | Todd Potter |
 | Associate Sound Design | Michael Creason |
+| Associate Sound Design by | Michael Creason |
 | Costume Design | Jess Goldstein |
 | Costume Designer | Jess Goldstein |
 | Hair Design | Paul Huntley |
-| Hair and Wig Design by | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Rui Rita |
 | Lighting Designer | Rui Rita |
 | Make-up Design | Angelina Avallone |
@@ -949,7 +966,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to the Producer | Eric Sanders |
-| Associate Producer | Jack W. Batman, Lionel Goldfrank III, Samuel V. Goekjian, Tonja Walker Davidson |
+| Associate Producer | Jack W. Batman, Lionel Goldfrank III, Tonja Walker Davidson |
 | Original Producer | Hartford Stage |
 | Producer | Barrie Loeks, Dori Berinstein, Dramatic Forces, Ellen Berman, Frederic B. Vogel, Howard R. Berlin, Irving Welzer, Jeffrey Richards, Jerry Frankel, Jim Loeks, Les Goldman, Libby Adler Mages, Mari Glick, Pearl Berman Greenwald, Raymond J Greenwald, Richard Gross, Terry E Schnuck, Terry Schnuck, Tonja Walker Davidson |
 | assistant to the producer | Eric Sanders |

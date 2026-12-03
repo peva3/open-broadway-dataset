@@ -90,6 +90,18 @@ people:
       role: "Associate Lighting Design"
       name: "John R Lasiter"
       person_id: "58381"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Richard Schurkamp"
+      person_id: "93127"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "John R Lasiter"
+      person_id: "58381"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Keith Gonzales"
+      person_id: "62978"
   producers:
     - role: "producer"
       name: "Magicworks Entertainment"
@@ -131,9 +143,6 @@ people:
     - role: "Advertising"
       name: "Jon Bierman"
       person_id: "59010"
-    - role: "Press Representative"
-      name: "Richard Kornberg +Associates"
-      person_id: "92888"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -276,8 +285,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Costume Design | Richard Schurkamp |
+| Associate Costume Design by | Richard Schurkamp |
 | Associate Lighting Design | John R Lasiter |
+| Associate Lighting Design by | John R Lasiter |
 | Associate Scenic Design | Keith Gonzales |
+| Associate Scenic Design by | Keith Gonzales |
 | associate costume designer | Richard Schurkamp |
 | associate lighting designer | John R Lasiter |
 | associate scenic designer | Keith Gonzales |
@@ -295,7 +307,7 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Grey Entertainment, Inc., Jon Bierman |
 | General Manager | 101 Productions, Ltd. |
-| Press Representative | Don Summa, Richard Kornberg, Richard Kornberg &amp; Associates, Richard Kornberg +Associates, Rick Miramontez |
+| Press Representative | Don Summa, Richard Kornberg, Richard Kornberg &amp; Associates, Rick Miramontez |
 | advertising | Grey Entertainment & Media |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Don Summa |

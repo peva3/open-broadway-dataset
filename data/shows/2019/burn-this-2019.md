@@ -91,6 +91,10 @@ people:
       role: "Playwright"
       name: "Lanford Wilson"
       person_id: "64579"
+    - department: "writing"
+      role: "Writer"
+      name: "Lanford Wilson"
+      person_id: "64579"
     - department: "direction"
       role: "director"
       name: "Michael Mayer"
@@ -175,6 +179,38 @@ people:
       role: "Associate Sound Designer"
       name: "Emma Wilk"
       person_id: "30924"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Clint Ramos"
+      person_id: "19145"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Designer"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Erica Hemminger"
+      person_id: "31299"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Kate Fry"
+      person_id: "62037"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Jon Goldman"
+      person_id: "59031"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Emma Wilk"
+      person_id: "30924"
   producers:
     - role: "producer"
       name: "Adam Zotovich"
@@ -230,6 +266,9 @@ people:
     - role: "Executive Producer"
       name: "Jeffrey M Wilson"
       person_id: "54328"
+    - role: "Producer"
+      name: "Ambassador Theatre Group"
+      person_id: "ibdbp-ambassadortheatregroup"
   crew:
     - role: "general manager"
       name: "Ltd. 101 Productions"
@@ -288,6 +327,21 @@ people:
     - role: "Assistant Company Manager"
       name: "Emily Cates"
       person_id: "pbp-emilycates"
+    - role: "Light Programmer"
+      name: "Tommy Hague"
+      person_id: "105728"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "Casting"
+      name: "James Calleri, CSA"
+      person_id: "ibdbp-jamescallericsa"
+    - role: "Casting"
+      name: "Erica Jensen, CSA"
+      person_id: "ibdbp-ericajensencsa"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -611,14 +665,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design by | Kate Fry |
 | Associate Costume Designer | Kate Fry |
+| Associate Lighting Design by | Jon Goldman |
 | Associate Lighting Designer | Jon Goldman |
+| Associate Scenic Design by | Erica Hemminger |
 | Associate Scenic Designer | Erica Hemminger |
+| Associate Sound Design by | Emma Wilk |
 | Associate Sound Designer | Emma Wilk |
 | Costume Design | Clint Ramos |
+| Costume Designer | Clint Ramos |
 | Lighting Design | Natasha Katz |
+| Lighting Designer | Natasha Katz |
 | Scenic Design | Derek McLane |
+| Scenic Designer | Derek McLane |
 | Sound Design | David Van+Tieghem |
+| Sound Designer | David Van+Tieghem |
 | associate costume design | Kate Fry |
 | associate lighting design | Jon Goldman |
 | associate scenic design | Erica Hemminger |
@@ -633,7 +695,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Eric Schnall, Jeffrey M Wilson, Wendy Orshan |
-| Producer | ATG Entertainment, Adam Zotovich, Barbara Whitman, Big Beach, Cynthia Stroum, David Binder, Jayne Baron Sherman, Ken Schur, OHenryGS Productions, Richard Willis, Ruth Hendel, Sharon Karmazin, The Shubert Organization |
+| Producer | ATG Entertainment, Adam Zotovich, Ambassador Theatre Group, Barbara Whitman, Big Beach, Cynthia Stroum, David Binder, Jayne Baron Sherman, Ken Schur, OHenryGS Productions, Richard Willis, Ruth Hendel, Sharon Karmazin, The Shubert Organization |
 | executive producer | Jeffrey M Wilson |
 | producer | Adam Zotovich |
 
@@ -643,13 +705,15 @@ No music credits recorded.
 | --- | --- |
 | Advertising | RPM |
 | Assistant Company Manager | Emily Cates |
-| Casting | Erica Jensen, James Calleri, Jim Carnahan |
+| Casting | Erica Jensen, Erica Jensen, CSA, James Calleri, James Calleri, CSA, Jim Carnahan, Jim Carnahan C.S.A. |
 | Company Manager | Katie Pope |
 | Dialect Coach | Kate Wilson |
 | Fight Captain | Lisa Iacucci |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Polk &amp; Co. |
+| Light Programmer | Tommy Hague |
 | Press Representative | Colgan McNeil, Kelly Stotmeister, Lauren Duffy, Matt Polk |
+| Production Manager | Aurora Productions |
 | Production Photographer | Matthew Murphy |
 | Production Stage Manager | Lisa Iacucci |
 | Stage Manager | Howard Tilkin |
@@ -719,6 +783,7 @@ The play begins shortly after the funeral of Robbie, a young, gay dancer who dro
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Burn This](https://en.wikipedia.org/wiki/Burn_This) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/burn-this-520708): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

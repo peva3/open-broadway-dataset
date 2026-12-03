@@ -257,23 +257,23 @@ people:
       name: "David Van+Tieghem"
       person_id: "22374"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Jill Bc Du Boff"
       person_id: "55367"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Timothy R Mackabee"
       person_id: "105092"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "David Newell"
       person_id: "22100"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Steve O'Shea"
       person_id: "101561"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Eric Cornwell"
       person_id: "31135"
   producers:
@@ -776,13 +776,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | David Newell |
+| Assistant Costume Design by | David Newell |
 | Assistant Costume Designer | David Newell |
-| Assistant Lighting Design | Eric Cornwell, Steve O'Shea |
+| Assistant Lighting Design by | Eric Cornwell, Steve O'Shea |
 | Assistant Lighting Designer | Eric Cornwell, Steve O'Shea |
-| Assistant Scenic Design | Timothy R Mackabee |
+| Assistant Scenic Design by | Timothy R Mackabee |
 | Assistant Scenic Designer | Timothy R Mackabee |
-| Associate Sound Design | Jill Bc Du Boff |
+| Associate Sound Design by | Jill Bc Du Boff |
 | Associate Sound Designer | Jill Bc Du Boff |
 | Costume Design | Catherine Zuber |
 | Costume Designer | Catherine Zuber |

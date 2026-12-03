@@ -225,6 +225,14 @@ people:
       name: "Peter Fitzgerald"
       person_id: "89144"
     - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Jason Lyons"
+      person_id: "53155"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
       role: "Assistant to the Set Designer"
       name: "Warren Karp"
       person_id: "109519"
@@ -236,10 +244,6 @@ people:
       role: "Assistant to the Sound Designer"
       name: "Randy Hansen"
       person_id: "91368"
-    - department: "design"
-      role: "Wig Designer"
-      name: "Paul Huntley"
-      person_id: "87708"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -537,6 +541,7 @@ No music credits recorded.
 | Assistant to the Set Designer | Warren Karp |
 | Assistant to the Sound Designer | Randy Hansen |
 | Associate Lighting Design | Jason Lyons |
+| Associate Lighting Design by | Jason Lyons |
 | Costume Design | Martin Pakledinaz |
 | Costume Designer | Martin Pakledinaz |
 | Lighting Design | Brian MacDevitt |

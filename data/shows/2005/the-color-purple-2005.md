@@ -779,7 +779,7 @@ people:
       name: "Linda Twine"
       person_id: "67833"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Jonathan Tunick"
       person_id: "59210"
     - department: "music"
@@ -983,39 +983,39 @@ people:
       name: "Charles G LaPointe"
       person_id: "16325"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Eric Renschler"
       person_id: "31232"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Yoshi Tanokura"
       person_id: "ibdbp-yoshitanokura"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Michael McAleer"
       person_id: "78950"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Dennis Ballard"
       person_id: "22999"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Christine Field"
       person_id: "17921"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Mark T Simpson"
       person_id: "74817"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Jennifer Schriever"
       person_id: "54603"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Benjamin Travis"
       person_id: "9453"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Jason Strangfeld"
       person_id: "53194"
     - department: "design"
@@ -1237,12 +1237,15 @@ people:
     - role: "Press Representative"
       name: "Kevin Robak"
       person_id: "pbp-kevinrobak"
-    - role: "General Manager"
-      name: "Amy Beth Jacobs"
-      person_id: "4337"
+    - role: "Automated Lighting Programmer"
+      name: "David Arch"
+      person_id: "21499"
     - role: "Production Manager"
       name: "Arthur Siccardi"
       person_id: "7303"
+    - role: "Music Contractor"
+      name: "Seymour Red Press"
+      person_id: "99389"
     - role: "Casting"
       name: "Bernard Telsey Casting, Inc."
       person_id: "ibdbp-bernardtelseycastinginc"
@@ -1252,16 +1255,16 @@ people:
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
-    - role: "Website Design & Online Marketing Strategy"
+    - role: "Online Marketing Strategy"
       name: "Situation Marketing"
       person_id: "100363"
-    - role: "Website Design & Online Marketing Strategy"
+    - role: "Online Marketing Strategy"
       name: "Damian Bazadona"
       person_id: "ibdbp-damianbazadona"
-    - role: "Website Design & Online Marketing Strategy"
+    - role: "Online Marketing Strategy"
       name: "Ian Bennett"
       person_id: "ibdbp-ianbennett"
-    - role: "Website Design & Online Marketing Strategy"
+    - role: "Online Marketing Strategy"
       name: "Sara Fitzpatrick"
       person_id: "ibdbp-sarafitzpatrick"
   orchestra:
@@ -2747,10 +2750,10 @@ No guest appearances recorded.
 | Lyricist | Allee Willis, Brenda Russell, Stephen Bray |
 | Music Director | Linda Twine |
 | Music Supervisor | Kevin Stites |
-| Music orchestrated by | Jonathan Tunick |
 | Musical Director | Linda Twine |
 | Musical Supervisor | Kevin Stites |
 | Orchestrations | Jonathan Tunick |
+| Orchestrator | Jonathan Tunick |
 | composer/lyricist | Allee Willis |
 | conductor | Linda Twine |
 | dance music arranger | Daryl Waters |
@@ -2778,20 +2781,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Christine Field, Dennis Ballard |
+| Assistant Costume Design by | Christine Field, Dennis Ballard |
 | Assistant Costume Designer | Christine Field, Dennis Ballard |
-| Assistant Lighting Design | Benjamin Travis |
+| Assistant Lighting Design by | Benjamin Travis |
 | Assistant Lighting Designer | Benjamin Travis |
-| Assistant Scenic Design | Yoshi Tanokura |
+| Assistant Scenic Design by | Yoshi Tanokura |
 | Assistant Scenic Designer | Yoshinori Tanokura |
 | Assistant to the Costume Designer | Jacob A Climer |
-| Associate Costume Design | Michael McAleer |
+| Associate Costume Design by | Michael McAleer |
 | Associate Costume Designer | Michael McAleer |
-| Associate Lighting Design | Jennifer Schriever, Mark T Simpson |
+| Associate Lighting Design by | Jennifer Schriever, Mark T Simpson |
 | Associate Lighting Designer | Jen Schriever, Mark T Simpson |
-| Associate Scenic Design | Eric Renschler |
+| Associate Scenic Design by | Eric Renschler |
 | Associate Scenic Designer | Eric Renschler |
-| Associate Sound Design | Jason Strangfeld |
+| Associate Sound Design by | Jason Strangfeld |
 | Associate Sound Designer | Jason Strangfeld |
 | Costume Design | Paul Tazewell |
 | Costume Designer | Paul Tazewell |
@@ -2835,21 +2838,24 @@ No guest appearances recorded.
 | Assistant Company Manager | Doug Gaeta, Elizabeth M Talmadge |
 | Assistant Dance Captain | Jamal Story, Kemba Shannon |
 | Assistant Stage Manager | Kelly Stillwell, Neveen Mahmoud |
+| Automated Lighting Programmer | David Arch |
 | Casting | Bernard Telsey, Bernard Telsey Casting, Inc. |
 | Company Manager | Kimberly Kelley, Tony Magner |
 | Dance Captain | Jamal Story, Stephanie Guiland Brown |
 | Dialect Coach | Deborah Hecht |
 | Fight Captain | James Brown III |
-| General Manager | Amy Beth Jacobs, Amy Jacobs, Nina Lannan Associates |
+| General Manager | Amy Jacobs, Nina Lannan Associates |
 | General Press Representative | Barlow Hartman |
 | Marketing | TMG - The Marketing Group |
+| Music Contractor | Seymour Red Press |
 | Music Copyist | Emily Grishman Music Preparation |
+| Online Marketing Strategy | Damian Bazadona, Ian Bennett, Sara Fitzpatrick, Situation Marketing |
 | Press Representative | Barlow Hartman Public Relations, Carol R Fineman, John Barlow, Kevin Robak, Leslie Papa, Michael Hartman, Wayne Wolfe |
 | Production Manager | Arthur P Siccardi, Arthur Siccardi, Patrick Sullivan |
 | Production Stage Manager | Kristen Harris, Lisa Dawn Cave |
 | Stage Manager | Glynn David Turner |
 | Synthesizer Programmer | Bruce Samuels |
-| Website Design & Online Marketing Strategy | Damian Bazadona, Ian Bennett, Sara Fitzpatrick, Situation Interactive, Situation Marketing |
+| Website Design & Online Marketing Strategy | Situation Interactive |
 | advertising | Inc. Spotco |
 | assistant company manager | Doug Gaeta |
 | assistant stage manager | Kelly Stillwell |

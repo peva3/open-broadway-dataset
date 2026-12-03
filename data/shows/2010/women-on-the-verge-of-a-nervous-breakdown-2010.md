@@ -522,7 +522,15 @@ people:
       name: "Andre Bishop"
       person_id: "4519"
     - department: "direction"
-      role: "Assistant Choreographer"
+      role: "Associate Choreographed by"
+      name: "Lou Castro"
+      person_id: "68872"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Rebecca Tomas"
+      person_id: "pbp-rebeccatomas"
+    - department: "direction"
+      role: "Assistant Choreographed by"
       name: "Mark Stuart Eckstein"
       person_id: "ibdbp-markstuarteckstein"
     - department: "direction"
@@ -658,27 +666,27 @@ people:
       name: "Sven Ortel"
       person_id: "102425"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Mikiko Suzuki MacAdams"
       person_id: "79669"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Jennifer Schriever"
       person_id: "54603"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Drew Levy"
       person_id: "25825"
     - department: "design"
-      role: "Associate Projection Design"
+      role: "Associate Projection Design by"
       name: "S. Katy Tucker"
       person_id: "pbp-skatytucker"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "David Newell"
       person_id: "22100"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Benjamin C. Travis"
       person_id: "ibdbp-benjaminctravis"
   producers:
@@ -812,6 +820,18 @@ people:
     - role: "1st Assistant Stage Manager"
       name: "Andrea O Saraffian"
       person_id: "4598"
+    - role: "Technical Supervisor"
+      name: "Patrick Merryman"
+      person_id: "pbp-patrickmerryman"
+    - role: "Technical Supervisor"
+      name: "William Nagle"
+      person_id: "pbp-williamnagle"
+    - role: "Musical Coordinator"
+      name: "Dean Sharenow"
+      person_id: "22593"
+    - role: "Music Copyist"
+      name: "Emily Grishman Music Preparation / Emily Grishman, Katharine Edmonds"
+      person_id: "ibdbp-emilygrishmanmusicpreparationemilygrishmankatharineedmonds"
     - role: "General Press Representative"
       name: "Philip+Rinaldi+Publicity"
       person_id: "89827"
@@ -1387,7 +1407,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Choreographer | Mark Stuart, Mark Stuart Eckstein, Rebecca Tomas |
+| Assistant Choreographed by | Mark Stuart Eckstein, Rebecca Tomas |
+| Assistant Choreographer | Mark Stuart, Rebecca Tomas |
+| Associate Choreographed by | Lou Castro |
 | Associate Choreographer | Lou Castro |
 | Associate Director | Sarna Lapine |
 | Choreographer | Christopher Gattelli |
@@ -1407,18 +1429,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | David Newell |
+| Assistant Costume Design by | David Newell |
 | Assistant Costume Designer | David Newell |
-| Assistant Lighting Design | Benjamin C. Travis |
+| Assistant Lighting Design by | Benjamin C. Travis |
 | Assistant Lighting Designer | Benjamin Travis |
 | Assistant to the Projection Designer | Lucy Mackinnon |
-| Associate Lighting Design | Jennifer Schriever |
+| Associate Lighting Design by | Jennifer Schriever |
 | Associate Lighting Designer | Jen Schriever |
-| Associate Projection Design | S. Katy Tucker |
+| Associate Projection Design by | S. Katy Tucker |
 | Associate Projection Designer | S. Katy Tucker |
-| Associate Scenic Design | Mikiko Suzuki MacAdams |
+| Associate Scenic Design by | Mikiko Suzuki MacAdams |
 | Associate Set Designer | Mikiko Suzuki MacAdams |
-| Associate Sound Design | Drew Levy |
+| Associate Sound Design by | Drew Levy |
 | Associate Sound Designer | Drew Levy |
 | Costume Designer | Catherine Zuber |
 | Lighting Designer | Brian MacDevitt |
@@ -1478,10 +1500,13 @@ No guest appearances recorded.
 | LCT General Press Agent | Philip Rinaldi |
 | LCT Press Associate | Amanda Kaus, Barbara Carroll |
 | LCT Production Manager | Jeff Hamlin |
+| Music Copyist | Emily Grishman Music Preparation / Emily Grishman, Katharine Edmonds |
+| Musical Coordinator | Dean Sharenow |
 | Production Manager | Jeff Hamlin |
 | Production Stage Manager | Rolt Smith |
 | Properties Coordinator | Kathy FabianPropstar |
 | Synthesizer Programmer | Randy Cohen |
+| Technical Supervisor | Patrick Merryman, William Nagle |
 | advertising | Inc. Serino Coyne |
 | assistant dance captain | Samantha Shafer |
 | associate company manager | Josh Lowenthal |

@@ -490,6 +490,10 @@ people:
       role: "Orchestrator"
       name: "Rob Mathes"
       person_id: "93610"
+    - department: "music"
+      role: "Associate Musical Director"
+      name: "Dan Lipton"
+      person_id: "pbp-danlipton"
     - department: "writing"
       role: "co-bookwriter"
       name: "Brian Yorkey"
@@ -530,6 +534,10 @@ people:
       role: "Fight Director"
       name: "Ron Piretti"
       person_id: "95673"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Patrick McCollum"
+      person_id: "87226"
     - department: "design"
       role: "Scenic and Costume Design"
       name: "David Zinn"
@@ -611,35 +619,35 @@ people:
       name: "Luc Verschueren"
       person_id: "69730"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Brett Banakis"
       person_id: "ibdbp-brettbanakis"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Sarah Laux"
       person_id: "98756"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Vivien Leone"
       person_id: "108228"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Stephen Dobay"
       person_id: "pbp-stephendobay"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Timothy McMath"
       person_id: "ibdbp-timothymcmath"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Meredith Ries"
       person_id: "ibdbp-meredithries"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Robert Sweetnam"
       person_id: "pbp-robertsweetnam"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Kaitlyn Breen"
       person_id: "pbp-kaitlynbreen"
   producers:
@@ -740,12 +748,21 @@ people:
     - role: "Production Photographer"
       name: "Joan Marcus"
       person_id: "55972"
+    - role: "Moving Light Programmer"
+      name: "Justin Freeman"
+      person_id: "ibdbp-justinfreeman"
     - role: "General Manager"
       name: "Baseline Theatrical"
       person_id: "8650"
     - role: "General Manager"
       name: "Andy Jones"
       person_id: "pbp-andyjones"
+    - role: "Musical Coordinator"
+      name: "Dean Sharenow"
+      person_id: "22593"
+    - role: "Synthesizer Programmer"
+      name: "Karl Mansfield"
+      person_id: "61917"
     - role: "Casting"
       name: "Craig Burns CSA"
       person_id: "19956"
@@ -1224,6 +1241,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Music Director | Dan Lipton |
+| Associate Musical Director | Dan Lipton |
 | Composer | Sting |
 | Lyricist | Sting |
 | Musical Director | Rob Mathes |
@@ -1236,6 +1254,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Patrick McCollum |
 | Associate Choreographer | Patrick McCollum |
 | Associate Director | Tom Ridgely |
 | Choreographer | Steven Hoggett |
@@ -1248,16 +1267,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Kaitlyn Breen |
+| Assistant Lighting Design by | Kaitlyn Breen |
 | Assistant Lighting Designer | Kaitlyn Breen |
-| Assistant Scenic Design | Meredith Ries, Robert Sweetnam, Stephen Dobay, Timothy McMath |
+| Assistant Scenic Design by | Meredith Ries, Robert Sweetnam, Stephen Dobay, Timothy McMath |
 | Assistant Scenic Designer | Meredith B. Ries, Robert Sweetnam, Stephen Dobay, Tim McMath |
-| Associate Costume Design | Sarah Laux |
+| Associate Costume Design by | Sarah Laux |
 | Associate Costume Designer | Sarah Laux |
-| Associate Lighting Design | Vivien Leone |
+| Associate Lighting Design by | Vivien Leone |
 | Associate Lighting Designer | Vivien Leone |
 | Associate Projections Designer | David Bengali |
-| Associate Scenic Design | Brett Banakis |
+| Associate Scenic Design by | Brett Banakis |
 | Associate Scenic Designer | Brett J Banakis |
 | Associate Sound Designer | Cody Spencer |
 | Costume Designer | David Zinn |
@@ -1293,13 +1312,16 @@ No guest appearances recorded.
 | Fight Captain | Colby Foytik |
 | General Manager | Andy Jones, Baseline Theatrical |
 | General Press Representative | Sam+Rudy+Media+Relations |
+| Moving Light Programmer | Justin Freeman |
 | Music Copyist | Mike Casteel, Peter Foley |
+| Musical Coordinator | Dean Sharenow |
 | Press Representative | Sam Rudy, Sam+Rudy+Media+Relations, Shane Marshall Brown |
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | J Philip Bassett |
 | Production Supervisor | Brian Lynch, Theatretech, Inc. |
 | Props Supervisor | Buist Bickley |
 | Stage Manager | Amber White |
+| Synthesizer Programmer | Karl Mansfield |
 | UK Casting | Pippa Ailion, Pippa Ailion, CDG |
 | general manager | Baseline Theatricals |
 

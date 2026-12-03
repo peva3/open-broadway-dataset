@@ -357,31 +357,31 @@ people:
       name: "Autograph"
       person_id: "pbp-autograph"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Frank Oliva"
       person_id: "ibdbp-frankoliva"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Barbara Erin Delo"
       person_id: "pbp-barbaraerindelo"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Ken Wills"
       person_id: "pbp-kenwills"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Adam Salberg"
       person_id: "ibdbp-adamsalberg"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Mike Kaukl"
       person_id: "pbp-mikekaukl"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Johanna Pan"
       person_id: "pbp-johannapan"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Amy Price"
       person_id: "pbp-amyprice"
   producers:
@@ -482,6 +482,9 @@ people:
     - role: "Advertising"
       name: "RPM"
       person_id: "pbp-rpm"
+    - role: "Moving Light Programmer"
+      name: "Mo Epps"
+      person_id: "ibdbp-moepps"
     - role: "General Manager"
       name: "Bespoke Theatricals"
       person_id: "10137"
@@ -497,9 +500,6 @@ people:
     - role: "UK Casting Diretor"
       name: "Amy Ball CDG"
       person_id: "ibdbp-amyballcdg"
-    - role: "Press Representative"
-      name: "Polk  Co"
-      person_id: "90270"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -723,15 +723,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Amy Price, Johanna Pan |
-| Assistant Scenic Design | Mike Kaukl |
+| Assistant Costume Design by | Amy Price, Johanna Pan |
+| Assistant Scenic Design by | Mike Kaukl |
 | Assistant Scenic Designer | Mike Kaukl |
-| Associate Costume Design | Barbara Erin Delo |
+| Associate Costume Design by | Barbara Erin Delo |
 | Associate Costume Designer | Barbara Erin Chambers |
-| Associate Lighting Design | Ken Wills |
+| Associate Lighting Design by | Ken Wills |
 | Associate Lighting Designer | Ken Wills |
-| Associate Scenic Design | Frank J. Oliva, Frank Oliva |
-| Associate Sound Design | Adam Salberg |
+| Associate Scenic Design | Frank J. Oliva |
+| Associate Scenic Design by | Frank Oliva |
+| Associate Sound Design by | Adam Salberg |
 | Costume Design | Anna Fleischle |
 | Costume Designer | Anna Fleischle |
 | Lighting Design | Joshua Carr |
@@ -762,7 +763,8 @@ No music credits recorded.
 | Fight Captain | Sebastian Beacon |
 | General Manager | Bespoke Theatricals |
 | General Press Representative | Polk &amp; Co. |
-| Press Representative | Colgan McNeil, Matt Polk, Molly Wyatt, Polk  Co |
+| Moving Light Programmer | Mo Epps |
+| Press Representative | Colgan McNeil, Matt Polk, Molly Wyatt |
 | Production Manager | Hudson Theatrical Associates |
 | Production Stage Manager | Scott Taylor Rollison |
 | Stage Manager | Hannah Sullivan, Veronica Lee |

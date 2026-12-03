@@ -324,9 +324,13 @@ people:
       name: "Shaun Davey"
       person_id: "99570"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Shaun Davey"
       person_id: "99570"
+    - department: "music"
+      role: "Associate Musical Director"
+      name: "Deborah Abramson"
+      person_id: "22657"
     - department: "writing"
       role: "source material (based on story)"
       name: "James Joyce"
@@ -427,6 +431,10 @@ people:
       role: "Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "MaryAnn D Smith"
+      person_id: "76366"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -1085,11 +1093,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Musical Director | Deborah Abramson |
+| Associate Musical Director | Deborah Abramson |
 | Composer | Shaun Davey |
 | Conductor | Charles Prince |
-| Music orchestrated by | Shaun Davey |
 | Musical Director | Charles Prince |
 | Orchestrations | Shaun Davey |
+| Orchestrator | Shaun Davey |
 | associate musical director | Deborah Abramson |
 | musical director | "ii" Charles Prince |
 | orchestrator | Shaun Davey |
@@ -1107,6 +1116,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | MaryAnn D Smith |
+| Assistant Costume Design by | MaryAnn D Smith |
 | Costume Design | Jane Greenwood |
 | Costume Designer | Jane Greenwood |
 | Hair Design | Paul Huntley |

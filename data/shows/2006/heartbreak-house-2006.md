@@ -318,23 +318,23 @@ people:
       name: "John Gromada"
       person_id: "57599"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Tom Watson"
       person_id: "105667"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Timothy R Mackabee"
       person_id: "105092"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Jennifer Moeller"
       person_id: "54570"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Scott Davis"
       person_id: "98954"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Ryan Rumery"
       person_id: "97556"
   producers:
@@ -699,18 +699,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Jennifer Moeller |
+| Assistant Costume Design by | Jennifer Moeller |
 | Assistant Costume Designer | Jennifer Moeller |
-| Assistant Lighting Design | Scott Davis |
+| Assistant Lighting Design by | Scott Davis |
 | Assistant Lighting Designer | Scott Davis |
-| Assistant Scenic Design | Timothy R Mackabee |
+| Assistant Scenic Design by | Timothy R Mackabee |
 | Assistant Set Designer | Timothy R Mackabee |
-| Assistant Sound Design | Ryan Rumery |
+| Assistant Sound Design by | Ryan Rumery |
 | Assistant Sound Designer | Ryan Rumery |
 | Costume Design | Jane Greenwood |
 | Costume Designer | Jane Greenwood |
 | Hair and Wig Design | Tom Watson |
-| Hair and Wig Design by | Tom Watson |
+| Hair and Wig Designer | Tom Watson |
 | Lighting Design | Peter Kaczorowski |
 | Lighting Designer | Peter Kaczorowski |
 | Original Music and Sound Design by | John Gromada |

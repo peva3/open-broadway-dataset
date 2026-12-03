@@ -246,27 +246,27 @@ people:
       name: "Fitz Patton"
       person_id: "33792"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Tom Watson"
       person_id: "105667"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Jennifer Moeller"
       person_id: "54570"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Peter Hoerburger"
       person_id: "89225"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "David Stollings"
       person_id: "22320"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "David Koch"
       person_id: "21925"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Kacie Hultgren"
       person_id: "61681"
   producers:
@@ -367,6 +367,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
     - role: "General Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -601,20 +604,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Scenic Design | Kacie Hultgren |
+| Assistant Scenic Design by | Kacie Hultgren |
 | Assistant Scenic Designer | Kacie Hultgren |
-| Assistant Sound Design | David Koch |
+| Assistant Sound Design by | David Koch |
 | Assistant Sound Designer | David Koch |
-| Associate Costume Design | Jennifer Moeller |
+| Associate Costume Design by | Jennifer Moeller |
 | Associate Costume Designer | Jennifer Moeller |
-| Associate Lighting Design | Peter Hoerburger |
+| Associate Lighting Design by | Peter Hoerburger |
 | Associate Lighting Designer | Peter Hoerburger |
-| Associate Sound Design | David Stollings |
+| Associate Sound Design by | David Stollings |
 | Associate Sound Designer | David Stollings |
 | Costume Design | Jane Greenwood |
 | Costume Designer | Jane Greenwood |
 | Hair and Wig Design | Tom Watson |
-| Hair and Wig Design by | Tom Watson |
+| Hair and Wig Designer | Tom Watson |
 | Lighting Design | Brian MacDevitt |
 | Lighting Designer | Brian MacDevitt |
 | Scenic Design | John Lee Beatty |
@@ -649,6 +652,7 @@ No music credits recorded.
 | Press Representative | Chris Boneau, Jim Byk, Kelly Guiod |
 | Production Supervisor | Barclay Stiff |
 | Stage Manager | Brandon Kahn |
+| Technical Supervisor | Hudson Theatrical Associates |
 | advertising | Inc. Serino Coyne |
 | casting | Jay Binder |
 | general manager | Iron Man Productions |

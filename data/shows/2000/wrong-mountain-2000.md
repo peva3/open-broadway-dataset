@@ -334,15 +334,15 @@ people:
       name: "John Gromada"
       person_id: "57599"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Patrick Fahey"
       person_id: "87175"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Les Dickert"
       person_id: "66600"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Michael Creason"
       person_id: "78555"
   producers:
@@ -443,6 +443,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Technical Supervisor"
+      name: "Brian Lynch"
+      person_id: "12898"
+    - role: "Technical Supervisor"
+      name: "Ken Keneally"
+      person_id: "63175"
     - role: "Marketing"
       name: "The Karpel Group"
       person_id: "103808"
@@ -648,11 +654,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Les Dickert |
+| Assistant Lighting Design by | Les Dickert |
 | Assistant Lighting Designer | Les Dickert |
-| Assistant Sound Design | Michael Creason |
+| Assistant Sound Design by | Michael Creason |
 | Assistant Sound Designer | Michael Creason |
-| Associate Scenic Design | Patrick Fahey |
+| Associate Scenic Design by | Patrick Fahey |
 | Associate Scenic Designer | Patrick Fahey |
 | Costume Design | Giles Cadle |
 | Costume Designer | Giles Cadle |
@@ -690,7 +696,7 @@ No music credits recorded.
 | Press Representative | Adrian Bryan Brown, Amy Jacobs, Boneau  Bryan Brown, Susanne Tighe |
 | Production Stage Manager | James Harker |
 | Stage Manager | Heather Cousens |
-| Technical Supervisor | Unitech II, Corp |
+| Technical Supervisor | Brian Lynch, Ken Keneally, Unitech II, Corp |
 | casting | Jay Binder |
 | company manager | Mary Miller |
 | general manager | Robert C Strickstein |

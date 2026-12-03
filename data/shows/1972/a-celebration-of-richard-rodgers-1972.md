@@ -291,14 +291,11 @@ people:
       role: "Lighting Designer"
       name: "Beverly Emmons"
       person_id: "10931"
-  producers:
-    - role: "Producer"
-      name: "Friends of the Theatre & Music Collection of the Museum of the City of New York"
-      person_id: "ibdbp-friendsofthetheatremusiccollectionofthemuseumofthecityofnewy"
-    - role: "Producer"
-      name: "Anna Sosenko"
-      person_id: "5697"
+  producers: []
   crew:
+    - role: "Production Supervisor"
+      name: "Preston Fischer"
+      person_id: "90385"
     - role: "Stage Manager"
       name: "Preston Fischer"
       person_id: "90385"
@@ -486,9 +483,7 @@ No guest appearances recorded.
 
 ## Producing and Management
 
-| Role | Person |
-| --- | --- |
-| Producer | Anna Sosenko, Friends of the Theatre & Music Collection of the Museum of the City of New York |
+No producing and management credits recorded.
 
 ## Stage Crew
 
@@ -496,6 +491,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Stage Manager | Philip Cusack, Robert Schear |
 | Press Representative | Martin Shwartz, Seymour Krawitz |
+| Production Supervisor | Preston Fischer |
 | Stage Manager | Preston Fischer |
 
 ## Orchestra

@@ -204,11 +204,19 @@ people:
       name: "Elton P Halley"
       person_id: "30469"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Gage Williams"
       person_id: "37499"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Assistant Sound Design by"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Steve Brady"
+      person_id: "101488"
+    - department: "design"
+      role: "Associate Costume Design by"
       name: "Valerie Marcus"
       person_id: "106615"
   producers:
@@ -330,6 +338,9 @@ people:
     - role: "Production Manager"
       name: "Theatersmith, Inc."
       person_id: "ibdbp-theatersmithinc"
+    - role: "Production Supervisor"
+      name: "Christopher C Smith"
+      person_id: "18031"
     - role: "Press Representative"
       name: "The Pete Sanders Group"
       person_id: "pbp-thepetesandersgroup"
@@ -623,9 +634,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Design | Steve Brady |
-| Assistant Scenic Design | Gage Williams |
+| Assistant Lighting Design by | Steve Brady |
+| Assistant Scenic Design by | Gage Williams |
 | Assistant Sound Design | Christopher Cronin |
-| Associate Costume Design | Valerie Marcus, Valerie Marcus Ramshur |
+| Assistant Sound Design by | Christopher Cronin |
+| Associate Costume Design | Valerie Marcus Ramshur |
+| Associate Costume Design by | Valerie Marcus |
 | Costume Design | Paul Tazewell |
 | Costume Designer | Paul Tazewell |
 | Lighting Design | Yael Lubetzky |
@@ -673,6 +687,7 @@ No music credits recorded.
 | Press Representative | Glenna Freedman, Pete Sanders, Terence Womble, The Pete Sanders Group |
 | Production Manager | Full Stage Productions, LLC, Theatersmith, Inc. |
 | Production Stage Manager | Alice Elliott Smith, Alise Elliott Smith |
+| Production Supervisor | Christopher C Smith |
 | Stage Manager | Darcy Stephens, Steven Lukens |
 | company manager | Cheryl Dennis |
 | general manager | Roy Gabay+Theatrical Management |

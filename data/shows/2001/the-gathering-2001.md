@@ -129,10 +129,6 @@ people:
       role: "Composer"
       name: "Andy Stein"
       person_id: "4908"
-    - department: "music"
-      role: "Incidental music by"
-      name: "Andy Stein"
-      person_id: "4908"
     - department: "writing"
       role: "playwright"
       name: "Arje Shaw"
@@ -256,9 +252,6 @@ people:
     - role: "Original Presenter"
       name: "The Jewish Repertory Theatre"
       person_id: "pbp-thejewishrepertorytheatre"
-    - role: "Associate Producer"
-      name: "Elsa Daspin Haft"
-      person_id: "ibdbp-elsadaspinhaft"
   crew:
     - role: "company manager"
       name: "Bobby Driggers"
@@ -320,21 +313,15 @@ people:
     - role: "Promotions"
       name: "The Walton Group"
       person_id: "103955"
-    - role: "Stage Manager"
-      name: "Robert Kellogg"
-      person_id: "94342"
-    - role: "Press Representative"
-      name: "Keith Sherman Associates"
-      person_id: "63023"
-    - role: "Press Representative"
-      name: "Miller Wright"
-      person_id: "ibdbp-millerwright"
     - role: "Advertising"
       name: "The Eliran Murphy Group, Ltd."
       person_id: "ibdbp-theeliranmurphygroupltd"
     - role: "Advertising"
       name: "Jon Bierman"
       person_id: "59010"
+    - role: "Production Photographer"
+      name: "Carol Rosegg"
+      person_id: "14815"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -476,7 +463,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | Andy Stein |
-| Incidental music by | Andy Stein |
 | composer (incidental music) | Andy Stein |
 
 ## Direction and Choreography
@@ -509,7 +495,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Elsa Daspin Haft, Elsa Daspin Suisman, Esther Shaw, Michael H. Goldsmith |
+| Associate Producer | Elsa Daspin Suisman, Esther Shaw, Michael H. Goldsmith |
 | Original Presenter | The Jewish Repertory Theatre |
 | Producer | Bruce Lazarus, Daniel S Wise, Lawrence S Toppall, Martha R. Gasparian, Martin Markinson, Robert Massimi, Steve Alpert |
 | associate producer | Esther Shaw |
@@ -525,11 +511,11 @@ No guest appearances recorded.
 | Company Manager | Bobby Driggers |
 | General Manager | Roger Alan Gindi |
 | General Press Representative | Keith Sherman &amp; Associates |
-| Press Representative | Keith Sherman Associates, Miller Wright |
 | Production Manager | Hillary Blanken, John H. Paull, III, Juniper Street Productions |
+| Production Photographer | Carol Rosegg |
 | Production Stage Manager | Dom Ruggerio |
 | Promotions | The Walton Group |
-| Stage Manager | Betsy Herst, Robert Kellogg |
+| Stage Manager | Betsy Herst |
 | advertising | Jon Bierman |
 | casting | Laurie Smith |
 | company manager | Bobby Driggers |

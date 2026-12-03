@@ -306,6 +306,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Marcus"
+      performer: "William Robert Gaynor"
+      person_id: "111398"
+      covers: null
+      start: null
+      end: null
+    - character: "Marcus"
+      performer: "Curtis Holbrook"
+      person_id: "20133"
+      covers: null
+      start: null
+      end: null
+    - character: "Big Sue"
+      performer: "Kimberly Rehfuss"
+      person_id: "pbp-kimberlyrehfuss"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -357,6 +375,22 @@ people:
       role: "Vocal Arrangement"
       name: "John McDaniel"
       person_id: "58107"
+    - department: "music"
+      role: "Composer"
+      name: "Boy George"
+      person_id: "pbp-boygeorge"
+    - department: "music"
+      role: "Lyricist"
+      name: "Boy George"
+      person_id: "pbp-boygeorge"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Steve Margoshes"
+      person_id: "101546"
+    - department: "music"
+      role: "Assistant Musical Supervisor"
+      name: "Justin A Malakhow"
+      person_id: "61555"
     - department: "writing"
       role: "conceiver"
       name: "Christopher Renshaw"
@@ -373,6 +407,10 @@ people:
       role: "Music Co-Writer"
       name: "Richie Stevens"
       person_id: "pbp-richiestevens"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Charles Busch"
+      person_id: "16028"
     - department: "direction"
       role: "director"
       name: "Christopher Renshaw"
@@ -409,6 +447,18 @@ people:
       role: "Associate Choreographer"
       name: "Madeleine Ehlert"
       person_id: "71252"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Madeleine Ehlert"
+      person_id: "71252"
+    - department: "direction"
+      role: "Choreographic Consultant"
+      name: "Jeff Calhoun"
+      person_id: "54150"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Stephen Donovan"
+      person_id: "101248"
     - department: "design"
       role: "costume designer"
       name: "Bobby Pearce"
@@ -501,6 +551,62 @@ people:
       role: "Assistant Lighting Designer"
       name: "Lara Dubin"
       person_id: "64611"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tim Goodchild"
+      person_id: "104946"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Mike Nicholls"
+      person_id: "pbp-mikenicholls"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bobby Pearce"
+      person_id: "12318"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jonathan Deans"
+      person_id: "59116"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Christine Bateman"
+      person_id: "17893"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Christine Bateman"
+      person_id: "17893"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Nancy Thun"
+      person_id: "83600"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Zhanna Gurvich"
+      person_id: "112587"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Jeffrey M Whitsett"
+      person_id: "54327"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Lara Dubin"
+      person_id: "64611"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Jennifer Arnold"
+      person_id: "pbp-jenniferarnold"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Lee Austin"
+      person_id: "65553"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Peter Hylenski"
+      person_id: "89234"
   producers:
     - role: "associate producer"
       name: "Lori E Seid"
@@ -641,6 +747,27 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "General Manager"
+      name: "The Charlotte Wilcox Company"
+      person_id: "pbp-thecharlottewilcoxcompany"
+    - role: "Production Supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
+    - role: "Assistant Stage Manager"
+      name: "Andrea O Saraffian"
+      person_id: "4598"
+    - role: "Press Representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Casting"
+      name: "Bernard Telsey Casting, Inc."
+      person_id: "ibdbp-bernardtelseycastinginc"
+    - role: "Press Associate"
+      name: "Bill Coyle"
+      person_id: "ibdbp-billcoyle"
   orchestra:
     - instrument: "viola"
       performer: "Arthur Dibble"
@@ -1142,10 +1269,13 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Big Sue | Brooke Elliott | Understudy/Swing |
 | Big Sue | Dioni Michelle Collins | Understudy/Swing |
+| Big Sue | Kimberly Rehfuss | Understudy/Swing |
 | George | Asa Somers | Understudy/Swing |
 | George; Marilyn | Gregory Treco | Understudy/Swing |
 | Leigh Bowery; Philip Sallon | Donnie R Keshawarz | Understudy/Swing |
+| Marcus | William Robert Gaynor | Understudy/Swing |
 | Marcus | Bob Gaynor | Understudy/Swing |
+| Marcus | Curtis Holbrook | Understudy/Swing |
 | Marilyn | Alexander Quiroga | Understudy/Swing |
 | Nicola | Denise Summerford | Understudy/Swing |
 | Nicola | Jennifer K Mrozik | Understudy/Swing |
@@ -1170,13 +1300,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Musical Supervisor | Justin A Malakhow |
 | Associate Conductor | Daniel A Weiss |
 | Co-Composer | Kevan Frost |
+| Composer | Boy George |
 | Conductor | Jason Howland |
 | Incidental Music | John McDaniel |
+| Lyricist | Boy George |
 | Music Orchestrations | Steve Margoshes |
 | Musical Director | Jason Howland |
 | Musical Supervisor | John McDaniel |
+| Orchestrator | Steve Margoshes |
 | Vocal Arrangement | John McDaniel |
 | composer | John Themis |
 | musical director | Jason Howland |
@@ -1187,8 +1321,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Stephen Donovan |
+| Associate Choreographed by | Madeleine Ehlert |
 | Associate Choreographer | Madeleine Ehlert |
 | Choreographer | Mark Dendy |
+| Choreographic Consultant | Jeff Calhoun |
 | Director | Christopher Renshaw |
 | assistant to the director | Stephen Donovan |
 | associate choreographer | Madeleine Ehlert |
@@ -1201,16 +1338,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design by | Jennifer Arnold, Lee Austin |
 | Assistant Costume Designer | Jennifer Arnold, Lee Austin |
+| Assistant Lighting Design by | Jeffrey M Whitsett, Lara Dubin |
 | Assistant Lighting Designer | Jeffrey Whitsett, Lara Dubin |
+| Assistant Scenic Design by | Zhanna Gurvich |
 | Assistant Scenic Designer | Zhanna Gurvich |
+| Associate Scenic Design by | Nancy Thun |
 | Associate Scenic Designer | Nancy Thun |
+| Associate Sound Design by | Peter Hylenski |
 | Associate Sound Designer | Peter Hylenski |
 | Costume Design | Bobby Pearce, Mike Nicholls |
+| Costume Designer | Bobby Pearce, Mike Nicholls |
 | Hair Design | Christine Bateman |
+| Hair Designer | Christine Bateman |
 | Lighting Design | Natasha Katz |
+| Lighting Designer | Natasha Katz |
 | Make-Up Design | Christine Bateman |
+| Make-up Designer | Christine Bateman |
+| Scenic Designer | Tim Goodchild |
 | Sound Design | Jonathan Deans |
+| Sound Designer | Jonathan Deans |
 | assistant costume designer | Lee Austin |
 | assistant lighting designer | Jeffrey M Whitsett |
 | assistant scenic designer | Zhanna Gurvich |
@@ -1237,21 +1385,23 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Acting Coach | Candy Trabucco |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Dina Steinberg |
-| Assistant Stage Manager | Andrea Saraffian |
-| Casting | Bernard Telsey |
+| Assistant Stage Manager | Andrea O Saraffian, Andrea Saraffian |
+| Casting | Bernard Telsey, Bernard Telsey Casting, Inc. |
 | Company Manager | Rob Wallner |
 | Dance Captain | James Tabeek |
 | Dialect Coach | Stephen Gabis |
 | Fight Captain | Asa Somers |
+| General Manager | The Charlotte Wilcox Company |
 | General Press Representative | Barlow Hartman |
 | Marketing | TMG - The Marketing Group |
 | Music Preparation | Emily Grishman Music Preparation |
 | Musical Coordinator | Michael Keller |
-| Press Representative | Bill Coyle, John Barlow, Michael Hartman, Rob Finn |
+| Press Associate | Bill Coyle |
+| Press Representative | Barlow Hartman Public Relations, Bill Coyle, John Barlow, Michael Hartman, Rob Finn |
 | Production Stage Manager | Peter Wolf |
-| Production Supervisor | Arthur P Siccardi |
+| Production Supervisor | Arthur P Siccardi, Arthur Siccardi |
 | Stage Manager | Karen Moore |
 | Synthesizer Programmer | Peter Fish |
 | advertising | Inc. Serino Coyne |
@@ -1380,6 +1530,7 @@ George runs into Jayney, a journalist who now works for the Sun magazine, she is
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Taboo (musical)](https://en.wikipedia.org/wiki/Taboo_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/taboo-13492): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

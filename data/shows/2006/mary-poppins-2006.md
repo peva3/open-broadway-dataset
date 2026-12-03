@@ -1072,6 +1072,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Bert"
+      performer: "Eric B Anthony"
+      person_id: "31105"
+      covers: null
+      start: null
+      end: null
     - character: "Understudy/Swing"
       performer: "Julie Barnes"
       person_id: "61139"
@@ -1385,10 +1391,6 @@ people:
       role: "Musical Supervisor"
       name: "David Caddick"
       person_id: "21587"
-    - department: "music"
-      role: "Associate Conductor"
-      name: "Kristen Blodgette"
-      person_id: "64130"
     - department: "writing"
       role: "source material (based on stories)"
       name: "PL Travers"
@@ -1470,9 +1472,9 @@ people:
       name: "Shaun Kerrison"
       person_id: "99572"
     - department: "direction"
-      role: "Director"
-      name: "Matthew Bourne"
-      person_id: "76666"
+      role: "Associate Choreographed by"
+      name: "Geoffrey Garratt"
+      person_id: "38195"
     - department: "design"
       role: "wig designer"
       name: "Angela Cobbin"
@@ -1590,33 +1592,37 @@ people:
       name: "Steve Canyon Kennedy"
       person_id: "101493"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Bryan Johnson"
       person_id: "13302"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Christine Rowland"
       person_id: "17971"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Mitchell Bloom"
       person_id: "81186"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Patrick Wiley"
       person_id: "87278"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Rick Kelly"
       person_id: "93334"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Daniel Walker"
       person_id: "pbp-danielwalker"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Kristina Kloss"
       person_id: "64173"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "John Shivers"
+      person_id: "58553"
   producers:
     - role: "associate producer"
       name: "James Thane"
@@ -1820,12 +1826,21 @@ people:
     - role: "Interactive Marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "Automated Lighting Programmer"
+      name: "Robert Halliday"
+      person_id: "94201"
     - role: "Production Manager"
       name: "Jason Juenker"
       person_id: "ibdbp-jasonjuenker"
     - role: "Assistant Stage Manager"
       name: "Valerie Lau Kee Lai"
       person_id: "106606"
+    - role: "Music Contractor"
+      name: "David Lai"
+      person_id: "21949"
+    - role: "Music Copyist"
+      name: "Emily Grishman Music Preparation / Emily Grishman, Katharine Edmonds"
+      person_id: "ibdbp-emilygrishmanmusicpreparationemilygrishmankatharineedmonds"
     - role: "Casting"
       name: "Tara Rubin Casting"
       person_id: "103089"
@@ -1841,6 +1856,27 @@ people:
     - role: "Interactive Marketing"
       name: "Situation Marketing"
       person_id: "100363"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
+    - role: "Vocal Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
+    - role: "Production Associate"
+      name: "Jeff Parvin"
+      person_id: "54211"
+    - role: "Production Assistant"
+      name: "Sarah Bierenbaum"
+      person_id: "98690"
+    - role: "Production Assistant"
+      name: "Will O'Hare"
+      person_id: "ibdbp-willohare"
+    - role: "Production Assistant"
+      name: "Thomas Recktenwald"
+      person_id: "104724"
+    - role: "Production Assistant"
+      name: "Verity Van Tassel"
+      person_id: "ibdbp-verityvantassel"
   orchestra:
     - instrument: "oboe/english horn"
       performer: "Alexandra Knoll"
@@ -4655,6 +4691,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Admiral Boom, Bank Chairman | Nick Corley | Understudy/Swing |
 | Admiral Boom, Bank Chairman, Von Hussler, Jack-In-A-Box, Northbrook, Park Keeper, George Banks | Corey Skaggs | Understudy/Swing |
 | Bert | Case Dillard | Understudy/Swing |
+| Bert | Eric B Anthony | Understudy/Swing |
 | Bert | Mark Ledbetter | Understudy/Swing |
 | Bert | Matt Loehr | Understudy/Swing |
 | Bert | Sam Strasfeld | Understudy/Swing |
@@ -4792,7 +4829,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Milton Granger |
-| Associate Conductor | Dale Rieling, Kristen Allen Blodgette, Kristen Blodgette |
+| Associate Conductor | Dale Rieling, Kristen Allen Blodgette |
 | Conductor | Annbritt duChateau, Brad Haak |
 | Dance & Vocal Arrangements | George Stiles |
 | Music Director | Annbritt duChateau, Brad Haak |
@@ -4812,12 +4849,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Geoffrey Garratt |
 | Associate Choreographer | Geoffrey Garratt |
 | Associate Director | Anthony Lyn |
 | Choreographer | Matthew Bourne |
 | Co-Choreographer | Stephen Mear |
 | Co-Director | Matthew Bourne |
-| Director | Matthew Bourne, Richard Eyre |
+| Director | Richard Eyre |
 | Resident Choreographer | Tom Kosis |
 | Resident Director | Shaun Kerrison |
 | Technical Director | David Benken |
@@ -4834,17 +4872,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Patrick Wiley, Rick Kelly |
+| Assistant Costume Design by | Patrick Wiley, Rick Kelly |
 | Assistant Costume Designer | Patrick Wiley, Rick Kelly |
-| Assistant Lighting Design | Kristina Kloss |
+| Assistant Lighting Design by | Kristina Kloss |
 | Assistant Lighting Designer | Kristina Kloss |
-| Associate Costume Design | Christine Rowland, Mitchell Bloom |
+| Associate Costume Design by | Christine Rowland, Mitchell Bloom |
 | Associate Costume Designer | Christine Rowland, Mitchell Bloom |
-| Associate Lighting Design | Daniel Walker |
+| Associate Lighting Design by | Daniel Walker |
 | Associate Lighting Designer | Daniel L. Walker |
-| Associate Scenic Design | Bryan Johnson |
+| Associate Scenic Design by | Bryan Johnson |
 | Associate Scenic Designer | Bryan Johnson |
 | Associate Sound Design | John Shivers |
+| Associate Sound Design by | John Shivers |
 | Broadway Sound Design | Steve Canyon Kennedy |
 | Costume Designer | Bob Crowley |
 | Illusions Designer | Jim Steinmeyer |
@@ -4886,20 +4925,26 @@ No guest appearances recorded.
 | Assistant Stage Manager | Alexis R. Prussack, Jason Trubitt, Michael Wilhoite, Nancy Elizabeth Vest, Terence Orleans Alexander, Valerie Lau Kee, Valerie Lau Kee Lai |
 | Assistant Technical Supervisor | Rose Palombo |
 | Associate General Manager | Alan Wasser |
+| Automated Lighting Programmer | Robert Halliday |
 | Casting | Tara Rubin Casting, The TRC Company |
 | Company Manager | Dave Ehle |
 | Dance Captain | Barrett Davis, Brian Collier, Geoffrey Goldberg, Kelly Jacobs, Rommy Sandhu, Suzanne Hylenski |
 | Dialect & Vocal Coach | Deborah Hecht |
+| Dialect Coach | Deborah Hecht |
 | General Press Representative | Aperture Public Relations |
 | Interactive Marketing | Situation Interactive, Situation Marketing |
-| Music Copyist | Emily Grishman Music Preparation |
+| Music Contractor | David Lai |
+| Music Copyist | Emily Grishman Music Preparation, Emily Grishman Music Preparation / Emily Grishman, Katharine Edmonds |
 | Press Associate | Christine Olver |
 | Press Representative | Aaron Meier, Adriana Douzos, Boneau  Bryan Brown, Chris Boneau, Christine Olver, Jackie Green, Matt Polk, Matt Ross |
+| Production Assistant | Sarah Bierenbaum, Thomas Recktenwald, Verity Van Tassel, Will O'Hare |
+| Production Associate | Jeff Parvin |
 | Production Manager | Jason Juenker |
 | Production Stage Manager | Clifford Schwartz, Jimmie Lee Smith, Mark Dobrow, Tom Capps |
 | Resident Dialect Coach | Shane Ann Younts |
 | Scenic Production Supervisor | Patrick Eviston |
 | Stage Manager | David Sugarman, Jason Trubitt, Mark Dobrow |
+| Vocal Coach | Deborah Hecht |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Laura Eichholz |
 | assistant dance captain | Jonathan Richard Sandler |

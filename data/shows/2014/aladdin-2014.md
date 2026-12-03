@@ -604,9 +604,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Kassim - ?"
-      performer: "Mike Longo"
-      person_id: "ibdbp-mikelongo"
+    - character: "Ensemble - ?"
+      performer: "Cameron Jackson"
+      person_id: "ibdbp-cameronjackson"
       billing: null
       start: null
       end: null
@@ -727,98 +727,32 @@ people:
       start: null
       end: null
     - character: "Understudy/Swing"
-      performer: "Malik Akil"
-      person_id: "71800"
+      performer: "Zare Anguay"
+      person_id: "pbp-zareanguay"
       covers: null
       start: null
       end: null
     - character: "Understudy/Swing"
-      performer: "Gaby Gamache"
-      person_id: "pbp-gabygamache"
+      performer: "Lauren Boyd"
+      person_id: "pbp-laurenboyd"
       covers: null
       start: null
       end: null
     - character: "Understudy/Swing"
-      performer: "Ariel Reid"
-      person_id: "6540"
+      performer: "Michael Bullard"
+      person_id: "pbp-michaelbullard"
       covers: null
       start: null
       end: null
     - character: "Understudy/Swing"
-      performer: "Angelo Soriano"
-      person_id: "pbp-angelosoriano"
+      performer: "Michael Callahan"
+      person_id: "pbp-michaelcallahan"
       covers: null
       start: null
       end: null
     - character: "Understudy/Swing"
-      performer: "Travis Ward Osborne"
-      person_id: "106110"
-      covers: null
-      start: null
-      end: null
-    - character: "Genie, Babkak"
-      performer: "Juwan Crawley"
-      person_id: "pbp-juwancrawley"
-      covers: null
-      start: null
-      end: null
-    - character: "Genie, Babkak, Sultan"
-      performer: "Deonté L. Warren"
-      person_id: "pbp-deontelwarren"
-      covers: null
-      start: null
-      end: null
-    - character: "Aladdin, Kassim"
-      performer: "Jacob Dickey"
-      person_id: "pbp-jacobdickey"
-      covers: null
-      start: null
-      end: null
-    - character: "Jafar, Sultan"
-      performer: "Mark DiConzo"
-      person_id: "pbp-markdiconzo"
-      covers: null
-      start: null
-      end: null
-    - character: "Kassim"
-      performer: "Josh Drake"
-      person_id: "pbp-joshdrake"
-      covers: null
-      start: null
-      end: null
-    - character: "Aladdin, Omar"
-      performer: "Jacob Gutierrez"
-      person_id: "pbp-jacobgutierrez"
-      covers: null
-      start: null
-      end: null
-    - character: "Kassim"
-      performer: "Nathan Lucrezio"
-      person_id: "83933"
-      covers: null
-      start: null
-      end: null
-    - character: "Genie"
-      performer: "Alfie Parker, Jr."
-      person_id: "pbp-alfieparkerjr"
-      covers: null
-      start: null
-      end: null
-    - character: "Babkak"
-      performer: "Charles South"
-      person_id: "pbp-charlessouth"
-      covers: null
-      start: null
-      end: null
-    - character: "Jasmine"
-      performer: "Katie Terza"
-      person_id: "pbp-katieterza"
-      covers: null
-      start: null
-      end: null
-    - character: "Understudy/Swing"
-      performer: "Damian Chambers"
-      person_id: "pbp-damianchambers"
+      performer: "Edward Cuellar"
+      person_id: "pbp-edwardcuellar"
       covers: null
       start: null
       end: null
@@ -829,8 +763,188 @@ people:
       start: null
       end: null
     - character: "Understudy/Swing"
+      performer: "Orianna Hilliard"
+      person_id: "pbp-oriannahilliard"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Sonia Monroy"
+      person_id: "pbp-soniamonroy"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Adriana Negron"
+      person_id: "pbp-adriananegron"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Hugo Pizano Orozco"
+      person_id: "pbp-hugopizanoorozco"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Ryan Rodiño"
+      person_id: "pbp-ryanrodino"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Angelo Soriano"
+      person_id: "pbp-angelosoriano"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Brittany Nicole Williams"
+      person_id: "pbp-brittanynicolewilliams"
+      covers: null
+      start: null
+      end: null
+    - character: "Genie"
+      performer: "Caleb A. Barnett"
+      person_id: "pbp-calebabarnett"
+      covers: null
+      start: null
+      end: null
+    - character: "Jafar, Kassim, Sultan"
+      performer: "Wes Hart"
+      person_id: "109734"
+      covers: null
+      start: null
+      end: null
+    - character: "Genie, Babkak"
+      performer: "Marcus M. Martin"
+      person_id: "pbp-marcusmmartin"
+      covers: null
+      start: null
+      end: null
+    - character: "Jasmine"
+      performer: "Anju Cloud"
+      person_id: "pbp-anjucloud"
+      covers: null
+      start: null
+      end: null
+    - character: "Jafar, Sultan"
+      performer: "Mark DiConzo"
+      person_id: "pbp-markdiconzo"
+      covers: null
+      start: null
+      end: null
+    - character: "Aladdin, Kassim"
+      performer: "Max B. Ehrlich"
+      person_id: "pbp-maxbehrlich"
+      covers: null
+      start: null
+      end: null
+    - character: "Kassim"
+      performer: "Cameron Jackson"
+      person_id: "ibdbp-cameronjackson"
+      covers: null
+      start: null
+      end: null
+    - character: "Jasmine"
+      performer: "Mikayla Renfrow"
+      person_id: "pbp-mikaylarenfrow"
+      covers: null
+      start: null
+      end: null
+    - character: "Aladdin"
+      performer: "Campy Rodriguez"
+      person_id: "pbp-campyrodriguez"
+      covers: null
+      start: null
+      end: null
+    - character: "Omar, Iago"
+      performer: "Marcus Shane"
+      person_id: "pbp-marcusshane"
+      covers: null
+      start: null
+      end: null
+    - character: "Jasmine"
+      performer: "Katie Terza"
+      person_id: "pbp-katieterza"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Malik Akil"
+      person_id: "71800"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Damian Chambers"
+      person_id: "pbp-damianchambers"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Lissa deGuzman"
+      person_id: "pbp-lissadeguzman"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Justin DeParis"
+      person_id: "pbp-justindeparis"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Brian Dillon"
+      person_id: "pbp-briandillon"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Carissa Fiorillo"
+      person_id: "pbp-carissafiorillo"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Gaby Gamache"
+      person_id: "pbp-gabygamache"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jimin Moon"
+      person_id: "pbp-jiminmoon"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Katie Pohlman"
+      person_id: "pbp-katiepohlman"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Ariel Reid"
+      person_id: "6540"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
       performer: "Jeffrey C Sousa"
       person_id: "54278"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jacob Taylor Starks"
+      person_id: "pbp-jacobtaylorstarks"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Cassidy Stoner"
+      person_id: "pbp-cassidystoner"
       covers: null
       start: null
       end: null
@@ -840,9 +954,51 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Alec Varcas"
+      person_id: "pbp-alecvarcas"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Travis Ward Osborne"
+      person_id: "106110"
+      covers: null
+      start: null
+      end: null
     - character: "Genie, Babkak, Sultan"
       performer: "Major Attaway"
       person_id: "pbp-majorattaway"
+      covers: null
+      start: null
+      end: null
+    - character: "Genie, Babkak, Sultan"
+      performer: "Korie Lee Blossey"
+      person_id: "pbp-korieleeblossey"
+      covers: null
+      start: null
+      end: null
+    - character: "Genie, Babkak, Sultan, Genie, Babkak"
+      performer: "Juwan Crawley"
+      person_id: "pbp-juwancrawley"
+      covers: null
+      start: null
+      end: null
+    - character: "Jafar, Sultan, Jafar, Sultan"
+      performer: "Michael Everett"
+      person_id: "78643"
+      covers: null
+      start: null
+      end: null
+    - character: "Genie, Genie, Babkak"
+      performer: "Jeremy Gaston"
+      person_id: "pbp-jeremygaston"
+      covers: null
+      start: null
+      end: null
+    - character: "Jafar, Sultan"
+      performer: "Jared Wayne Gladly"
+      person_id: "pbp-jaredwaynegladly"
       covers: null
       start: null
       end: null
@@ -864,9 +1020,75 @@ people:
       covers: null
       start: null
       end: null
-    - character: "Jafar"
-      performer: "Wes Hart"
-      person_id: "109734"
+    - character: "Jafar, Sultan"
+      performer: "Brandon O'Neill"
+      person_id: "12665"
+      covers: null
+      start: null
+      end: null
+    - character: "Genie, Babkak, Genie, Babkak, Sultan"
+      performer: "Tevae Vontrell Shoels"
+      person_id: "pbp-tevaevontrellshoels"
+      covers: null
+      start: null
+      end: null
+    - character: "Genie, Babkak, Sultan, Genie, Genie, Babkak, Sultan"
+      performer: "Frank Viveros"
+      person_id: "pbp-frankviveros"
+      covers: null
+      start: null
+      end: null
+    - character: "Genie, Babkak, Sultan"
+      performer: "Deonté L. Warren"
+      person_id: "pbp-deontelwarren"
+      covers: null
+      start: null
+      end: null
+    - character: "Aladdin, Omar"
+      performer: "Alain Brutus"
+      person_id: "pbp-alainbrutus"
+      covers: null
+      start: null
+      end: null
+    - character: "Jasmine"
+      performer: "Natalie Kaye Clater"
+      person_id: "pbp-nataliekayeclater"
+      covers: null
+      start: null
+      end: null
+    - character: "Aladdin, Kassim, Aladdin, Kassim, Aladdin, Kassim"
+      performer: "Jacob Dickey"
+      person_id: "pbp-jacobdickey"
+      covers: null
+      start: null
+      end: null
+    - character: "Kassim, Kassim"
+      performer: "Josh Drake"
+      person_id: "pbp-joshdrake"
+      covers: null
+      start: null
+      end: null
+    - character: "Aladdin, Omar, Aladdin, Omar, Aladdin, Omar"
+      performer: "Jacob Gutierrez"
+      person_id: "pbp-jacobgutierrez"
+      covers: null
+      start: null
+      end: null
+    - character: "Iago, Iago, Iago, Iago"
+      performer: "Paul HeeSang Miller"
+      person_id: "87683"
+      covers: null
+      start: null
+      end: null
+    - character: "Babkak"
+      performer: "Cameron Hobbs"
+      person_id: "pbp-cameronhobbs"
+      covers: null
+      start: null
+      end: null
+    - character: "Jasmine"
+      performer: "Kimberly Immanuel"
+      person_id: "pbp-kimberlyimmanuel"
       covers: null
       start: null
       end: null
@@ -876,9 +1098,21 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Aladdin"
+      performer: "Albert Jennings"
+      person_id: "pbp-albertjennings"
+      covers: null
+      start: null
+      end: null
     - character: "Aladdin, Aladdin"
       performer: "Ethan Le Phong"
       person_id: "pbp-ethanlephong"
+      covers: null
+      start: null
+      end: null
+    - character: "Jasmine"
+      performer: "Lizzy Marie Legregin"
+      person_id: "pbp-lizzymarielegregin"
       covers: null
       start: null
       end: null
@@ -888,15 +1122,51 @@ people:
       covers: null
       start: null
       end: null
-    - character: "Jasmine"
+    - character: "Kassim, Kassim"
+      performer: "Nathan Lucrezio"
+      person_id: "83933"
+      covers: null
+      start: null
+      end: null
+    - character: "Jasmine, Jasmine, Jasmine"
       performer: "Heather Makalani"
       person_id: "pbp-heathermakalani"
+      covers: null
+      start: null
+      end: null
+    - character: "Aladdin, Aladdin, Aladdin, Aladdin"
+      performer: "Pierre Marais"
+      person_id: "pbp-pierremarais"
+      covers: null
+      start: null
+      end: null
+    - character: "Genie, Genie"
+      performer: "Alfie Parker, Jr."
+      person_id: "pbp-alfieparkerjr"
+      covers: null
+      start: null
+      end: null
+    - character: "Aladdin, Aladdin"
+      performer: "Julio Rey"
+      person_id: "pbp-juliorey"
+      covers: null
+      start: null
+      end: null
+    - character: "Kassim, Babkak, Babkak"
+      performer: "Charles South"
+      person_id: "pbp-charlessouth"
       covers: null
       start: null
       end: null
     - character: "Kassim"
       performer: "Manny Stark"
       person_id: "pbp-mannystark"
+      covers: null
+      start: null
+      end: null
+    - character: "Aladdin"
+      performer: "David Wright Jr."
+      person_id: "pbp-davidwrightjr"
       covers: null
       start: null
       end: null
@@ -1004,7 +1274,7 @@ people:
       name: "Tim Rice"
       person_id: "104990"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Danny Troob"
       person_id: "21214"
     - department: "music"
@@ -1020,17 +1290,25 @@ people:
       name: "Michael Kosarin"
       person_id: "78859"
     - department: "music"
-      role: "Additional Orchestrations by"
+      role: "Additional orchestrations by"
       name: "Doug Besterman"
       person_id: "25574"
     - department: "music"
-      role: "Additional Orchestrations by"
+      role: "Additional orchestrations by"
       name: "Ned Ginsburg"
       person_id: "pbp-nedginsburg"
     - department: "music"
-      role: "Additional Orchestrations by"
+      role: "Additional orchestrations by"
       name: "Larry Hochman"
       person_id: "64720"
+    - department: "music"
+      role: "Associate Musical Director"
+      name: "Aron Accurso"
+      person_id: "6766"
+    - department: "music"
+      role: "Assistant Musical Director"
+      name: "Annbritt duChateau"
+      person_id: "5767"
     - department: "music"
       role: "Music Supervisor"
       name: "Michael Kosarin"
@@ -1099,6 +1377,10 @@ people:
       role: "Assistant Resident Director"
       name: "Patrick Wetzel"
       person_id: "87275"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "John MacInnis"
+      person_id: "58035"
     - department: "design"
       role: "scenic designer"
       name: "Bob Crowley"
@@ -1224,43 +1506,43 @@ people:
       name: "Milagros Medina Cerdeira"
       person_id: "79680"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Ros Coombes"
       person_id: "ibdbp-roscoombes"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Bryan Johnson"
       person_id: "13302"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Sky Switser"
       person_id: "100399"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Aaron Spivey"
       person_id: "504"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Alex Hawthorn"
       person_id: "2495"
     - department: "design"
-      role: "Associate Make-Up Design"
+      role: "Associate Make-Up Design by"
       name: "Amy Porter"
       person_id: "pbp-amyporter"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Rachel Attridge"
       person_id: "90824"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Dana Burkart"
       person_id: "20778"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Stephen Stratton"
       person_id: "pbp-stephenstratton"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Ken Elliott"
       person_id: "63155"
   producers:
@@ -1520,9 +1802,30 @@ people:
     - role: "Associate Company Manager"
       name: "Amy Gahm"
       person_id: "pbp-amygahm"
+    - role: "Moving Light Programmer"
+      name: "Sean Beach"
+      person_id: "99115"
+    - role: "Assistant Company Manager"
+      name: "Christopher Taggart"
+      person_id: "18160"
+    - role: "Technical Supervisor"
+      name: "Geoffrey Quart"
+      person_id: "38218"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
+    - role: "Technical Supervisor"
+      name: "David Benken"
+      person_id: "21536"
     - role: "Production Stage Manager"
       name: "Clifford Schwartz"
       person_id: "19112"
+    - role: "Musical Coordinator"
+      name: "Howard Joines"
+      person_id: "47447"
+    - role: "Music Preparation"
+      name: "Anixter+Rice+Music+Service"
+      person_id: "5172"
     - role: "Casting"
       name: "Tara Rubin Casting"
       person_id: "103089"
@@ -1644,6 +1947,10 @@ people:
     - instrument: "Trumpet"
       performer: "Don Downs"
       person_id: "23949"
+      chair: null
+    - instrument: "Violins"
+      performer: "Suzanne Ornstein"
+      person_id: "102367"
       chair: null
     - instrument: "Violins"
       performer: "Mineko Yajima"
@@ -5532,6 +5839,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Nikki Long |
 | Ensemble | Rhea Patterson |
 | Ensemble | Yurel Echezarreta |
+| Ensemble - ? | Cameron Jackson |
 | Genie | James Monroe Iglehart |
 | Henchman | Donald Jones Jr. |
 | Henchman; Ensemble | Donald Jones Jr. |
@@ -5541,7 +5849,6 @@ No pre-Broadway engagement recorded.
 | Jafar | Merwin Foard |
 | Jasmine | Courtney Reed |
 | Kassim | Brandon O'Neill |
-| Kassim - ? | Mike Longo |
 | Kassim; Spooky Voice; Voice of the Cave | Brandon O'Neill |
 | Omar | Jonathan Schwartz |
 | Performer | Aleks Pevec |
@@ -5602,36 +5909,61 @@ Roles are alphabetical; the source does not preserve billing order.
 | Aladdin | Trent Saunders | Understudy/Swing |
 | Aladdin | Bud Weber | Understudy/Swing |
 | Aladdin | Joshua Dela Cruz | Understudy/Swing |
+| Aladdin | Albert Jennings | Understudy/Swing |
+| Aladdin | Campy Rodriguez | Understudy/Swing |
+| Aladdin | David Wright Jr. | Understudy/Swing |
 | Aladdin, Aladdin | Ethan Le Phong | Understudy/Swing |
+| Aladdin, Aladdin | Julio Rey | Understudy/Swing |
 | Aladdin, Aladdin | Rodney Ingram | Understudy/Swing |
+| Aladdin, Aladdin, Aladdin, Aladdin | Pierre Marais | Understudy/Swing |
 | Aladdin, Kassim | Mike Longo | Understudy/Swing |
-| Aladdin, Kassim | Jacob Dickey | Understudy/Swing |
-| Aladdin, Omar | Jacob Gutierrez | Understudy/Swing |
+| Aladdin, Kassim | Max B. Ehrlich | Understudy/Swing |
+| Aladdin, Kassim, Aladdin, Kassim, Aladdin, Kassim | Jacob Dickey | Understudy/Swing |
+| Aladdin, Omar | Alain Brutus | Understudy/Swing |
+| Aladdin, Omar, Aladdin, Omar, Aladdin, Omar | Jacob Gutierrez | Understudy/Swing |
 | Babkak | Marisha Wallace | Understudy/Swing |
 | Babkak | Ben Jeffrey | Understudy/Swing |
-| Babkak | Charles South | Understudy/Swing |
+| Babkak | Cameron Hobbs | Understudy/Swing |
 | Genie | Donald Jones Jr. | Understudy/Swing |
-| Genie | Alfie Parker, Jr. | Understudy/Swing |
-| Genie, Babkak | Juwan Crawley | Understudy/Swing |
+| Genie | Caleb A. Barnett | Understudy/Swing |
+| Genie, Babkak | Marcus M. Martin | Understudy/Swing |
+| Genie, Babkak, Genie, Babkak, Sultan | Tevae Vontrell Shoels | Understudy/Swing |
 | Genie, Babkak, Sultan | Deonté L. Warren | Understudy/Swing |
+| Genie, Babkak, Sultan | Korie Lee Blossey | Understudy/Swing |
 | Genie, Babkak, Sultan | Major Attaway | Understudy/Swing |
 | Genie, Babkak, Sultan | Trevor Dion Nicholas | Understudy/Swing |
+| Genie, Babkak, Sultan, Genie, Babkak | Juwan Crawley | Understudy/Swing |
+| Genie, Babkak, Sultan, Genie, Genie, Babkak, Sultan | Frank Viveros | Understudy/Swing |
+| Genie, Genie | Alfie Parker, Jr. | Understudy/Swing |
+| Genie, Genie, Babkak | Jeremy Gaston | Understudy/Swing |
 | Genie; Babkak | Michael James Scott | Understudy/Swing |
 | Iago | Adam Kaokept | Understudy/Swing |
-| Jafar | Wes Hart | Understudy/Swing |
+| Iago, Iago, Iago, Iago | Paul HeeSang Miller | Understudy/Swing |
+| Jafar, Kassim, Sultan | Wes Hart | Understudy/Swing |
+| Jafar, Sultan | Brandon O'Neill | Understudy/Swing |
 | Jafar, Sultan | James Moye | Understudy/Swing |
+| Jafar, Sultan | Jared Wayne Gladly | Understudy/Swing |
 | Jafar, Sultan | Mark DiConzo | Understudy/Swing |
+| Jafar, Sultan, Jafar, Sultan | Michael Everett | Understudy/Swing |
 | Jafar; Sultan | Dennis Stowe | Understudy/Swing |
 | Jafar; Sultan | Merwin Foard | Understudy/Swing |
 | Jasmine | Tia Altinay | Understudy/Swing |
-| Jasmine | Heather Makalani | Understudy/Swing |
+| Jasmine | Anju Cloud | Understudy/Swing |
 | Jasmine | Katie Terza | Understudy/Swing |
+| Jasmine | Kimberly Immanuel | Understudy/Swing |
+| Jasmine | Lizzy Marie Legregin | Understudy/Swing |
+| Jasmine | Mikayla Renfrow | Understudy/Swing |
+| Jasmine | Natalie Kaye Clater | Understudy/Swing |
+| Jasmine, Jasmine, Jasmine | Heather Makalani | Understudy/Swing |
 | Kassim | Jaz Sealey | Understudy/Swing |
-| Kassim | Nathan Lucrezio | Understudy/Swing |
-| Kassim | Josh Drake | Understudy/Swing |
+| Kassim | Cameron Jackson | Understudy/Swing |
 | Kassim | Manny Stark | Understudy/Swing |
 | Kassim | Yurel Echezarreta | Understudy/Swing |
+| Kassim, Babkak, Babkak | Charles South | Understudy/Swing |
+| Kassim, Kassim | Nathan Lucrezio | Understudy/Swing |
+| Kassim, Kassim | Josh Drake | Understudy/Swing |
 | Omar | Andrew Cao | Understudy/Swing |
+| Omar, Iago | Marcus Shane | Understudy/Swing |
 | Swing | Jennifer Rias | Understudy/Swing |
 | Swing | Mike Cannon | Understudy/Swing |
 | Swing | Aleksandr Ivan Pevec | Understudy/Swing |
@@ -5644,9 +5976,29 @@ Roles are alphabetical; the source does not preserve billing order.
 | Understudy/Swing | Malik Akil | Understudy/Swing |
 | Understudy/Swing | Mathew de Guzman | Understudy/Swing |
 | Understudy/Swing | Kathryn Terza | Understudy/Swing |
+| Understudy/Swing | Adriana Negron | Understudy/Swing |
+| Understudy/Swing | Alec Varcas | Understudy/Swing |
 | Understudy/Swing | Angelo Soriano | Understudy/Swing |
+| Understudy/Swing | Brian Dillon | Understudy/Swing |
+| Understudy/Swing | Brittany Nicole Williams | Understudy/Swing |
+| Understudy/Swing | Carissa Fiorillo | Understudy/Swing |
+| Understudy/Swing | Cassidy Stoner | Understudy/Swing |
 | Understudy/Swing | Damian Chambers | Understudy/Swing |
+| Understudy/Swing | Edward Cuellar | Understudy/Swing |
 | Understudy/Swing | Gaby Gamache | Understudy/Swing |
+| Understudy/Swing | Hugo Pizano Orozco | Understudy/Swing |
+| Understudy/Swing | Jacob Taylor Starks | Understudy/Swing |
+| Understudy/Swing | Jimin Moon | Understudy/Swing |
+| Understudy/Swing | Justin DeParis | Understudy/Swing |
+| Understudy/Swing | Katie Pohlman | Understudy/Swing |
+| Understudy/Swing | Lauren Boyd | Understudy/Swing |
+| Understudy/Swing | Lissa deGuzman | Understudy/Swing |
+| Understudy/Swing | Michael Bullard | Understudy/Swing |
+| Understudy/Swing | Michael Callahan | Understudy/Swing |
+| Understudy/Swing | Orianna Hilliard | Understudy/Swing |
+| Understudy/Swing | Ryan Rodiño | Understudy/Swing |
+| Understudy/Swing | Sonia Monroy | Understudy/Swing |
+| Understudy/Swing | Zare Anguay | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -5773,11 +6125,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestrations | Doug Besterman, Larry Hochman, Ned Ginsburg |
-| Additional Orchestrations by | Doug Besterman, Larry Hochman, Ned Ginsburg |
+| Additional orchestrations by | Doug Besterman, Larry Hochman, Ned Ginsburg |
 | Assistant Conductor | Annbritt duChateau |
 | Assistant Music Director | Annbritt duChateau |
+| Assistant Musical Director | Annbritt duChateau |
 | Associate Conductor | Annbritt duChateau, Aron Accurso |
 | Associate Music Director | Aron Accurso |
+| Associate Musical Director | Aron Accurso |
 | Co-Associate Conductor | Annbritt duChateau, David Kreppel, Jamie Schmidt |
 | Composer | Alan Menken |
 | Conductor | Michael Kosarin |
@@ -5787,9 +6141,9 @@ No guest appearances recorded.
 | Incidental music by | Michael Kosarin |
 | Lyricist | Howard Ashman, Tim Rice |
 | Music Supervisor | Michael Kosarin |
-| Music orchestrated by | Danny Troob |
 | Musical Director | Michael Kosarin |
 | Orchestrations | Danny Troob |
+| Orchestrator | Danny Troob |
 | Vocal arrangements by | Michael Kosarin |
 | associate music director | Aron Accurso |
 | composer | Alan Menken |
@@ -5804,6 +6158,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Fight Director | Ted Sharon |
 | Assistant Resident Director | Patrick Wetzel |
+| Associate Choreographed by | John MacInnis |
 | Associate Choreographer | John MacInnis |
 | Associate Director | Ariel Reid, Scott Taylor, Steve Bebout |
 | Associate Resident Director | Casey Hushion |
@@ -5819,20 +6174,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Dana Burkart, Rachel Attridge, Stephen Stratton |
+| Assistant Costume Design by | Dana Burkart, Rachel Attridge, Stephen Stratton |
 | Assistant Costume Designer | Dana Burkart, Rachel Attridge, Stephen Stratton |
-| Assistant Lighting Design | Ken Elliott |
+| Assistant Lighting Design by | Ken Elliott |
 | Assistant Lighting Designer | Ken Elliott |
 | Assistant to the Lighting Designer | Jamie Roderick |
-| Associate Costume Design | Sky Switser |
+| Associate Costume Design by | Sky Switser |
 | Associate Costume Designer | Sky Switser |
-| Associate Lighting Design | Aaron Spivey |
+| Associate Lighting Design by | Aaron Spivey |
 | Associate Lighting Designer | Aaron Spivey |
-| Associate Make-Up Design | Amy Porter |
+| Associate Make-Up Design by | Amy Porter |
 | Associate Make-up Designer | Amy Porter |
-| Associate Scenic Design | Bryan Johnson, Ros Coombes |
+| Associate Scenic Design by | Bryan Johnson, Ros Coombes |
 | Associate Scenic Designer | Bryan Johnson, Rosalind Coombes |
-| Associate Sound Design | Alex Hawthorn |
+| Associate Sound Design by | Alex Hawthorn |
 | Associate Sound Designer | Alex Hawthorn |
 | Costume Design | Gregg Barnes |
 | Costume Designer | Gregg Barnes |
@@ -5871,7 +6226,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne, Situation Interactive |
-| Assistant Company Manager | Alex Reyes |
+| Assistant Company Manager | Alex Reyes, Christopher Taggart |
 | Assistant Dance Captain | Jennifer Rias, Mike Cannon |
 | Assistant Stage Manager | Alexis Shorter, Amy Steinman, Ana M Garcia, Bernadette Schoenborn, Holly R. Coombs, Jason Trubitt, Joshua Pilote, Kalen Sierra Hughes, Matthew Kurtis Lutz, Monica Cuoco, Terrence J Witter, Vanessa Dodgson-Thomas |
 | Associate Company Manager | Alex Reyes, Alyssa Gomez, Amy Gahm, Christopher Taggart, Kristin Stewart |
@@ -5883,7 +6238,9 @@ No guest appearances recorded.
 | Dance Captain | Angelo Soriano, Ariel Reid, Jennifer Rias, Mathew de Guzman, Michael Callahan, Michael Mindlin, Mike Cannon, Nikki Long, Orianna Hilliard |
 | Fight Captain | Angelo Soriano, Ariel Reid, Jaz Sealey, Mathew de Guzman, Michael Bullard, Michael Callahan, Michael Mindlin, Mike Cannon, Trent Saunders |
 | General Manager | Eduardo Castro, Myriah Bash |
-| Music Preparation | Anixter Rice Music Services, Don Rice, Russ Anixter |
+| Moving Light Programmer | Sean Beach |
+| Music Preparation | Anixter Rice Music Services, Anixter+Rice+Music+Service, Don Rice, Russ Anixter |
+| Musical Coordinator | Howard Joines |
 | Press Representative | Disney on Broadway Publicity |
 | Production Manager | Eduardo Castro, Myriah Bash |
 | Production Stage Manager | Alexis Shorter, Clifford Schwartz, Jason Trubitt, Jimmie Lee Smith, Kathleen E Purvis, Kim Vernace |
@@ -5891,6 +6248,7 @@ No guest appearances recorded.
 | Resident Stage Manager | Jimmie Lee Smith |
 | Senior Production Supervisor | Kathleen E Purvis |
 | Stage Manager | Alexis Shorter, Holly R. Coombs, Jason Trubitt, Jimmie Lee Smith, Monica Cuoco |
+| Technical Supervisor | David Benken, Geoffrey Quart, Hudson Theatrical Associates |
 | casting | Tara Rubin Casting |
 | dance captain | Michael Mindlin |
 
@@ -5912,7 +6270,7 @@ No guest appearances recorded.
 | Trombone | Gary Grimaldi |
 | Trumpet | August Haas, Don Downs, Scott Harrell, Tony Kadleck |
 | Violin | Mineko Yajima, Robert Zubrycki |
-| Violins | Mineko Yajima |
+| Violins | Mineko Yajima, Suzanne Ornstein |
 
 ## Other Credits
 

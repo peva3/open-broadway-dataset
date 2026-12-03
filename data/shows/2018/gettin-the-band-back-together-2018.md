@@ -406,6 +406,10 @@ people:
       role: "Associate Choreographer"
       name: "Beth Crandall"
       person_id: "pbp-bethcrandall"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Beth Crandall"
+      person_id: "pbp-bethcrandall"
     - department: "design"
       role: "set designer"
       name: "Derek McLane"
@@ -491,7 +495,7 @@ people:
       name: "John Shivers"
       person_id: "58553"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "J Jared Janas"
       person_id: "49556"
     - department: "design"
@@ -499,27 +503,27 @@ people:
       name: "J Jared Janas"
       person_id: "49556"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Adam Karavatakis"
       person_id: "pbp-adamkaravatakis"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Steven Rotramel"
       person_id: "pbp-stevenrotramel"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Aaron Porter"
       person_id: "pbp-aaronporter"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Kevin Kennedy"
       person_id: "pbp-kevinkennedy"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "David Patridge"
       person_id: "22123"
     - department: "design"
-      role: "Associate Hair Design"
+      role: "Associate Hair Design by"
       name: "Brittany Hartman"
       person_id: "13025"
     - department: "design"
@@ -527,11 +531,11 @@ people:
       name: "Brittany Hartman"
       person_id: "13025"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Sarafina Bush"
       person_id: "pbp-sarafinabush"
     - department: "design"
-      role: "Assistant Hair and Wig Design"
+      role: "Assistant Hair and Wig Design by"
       name: "Stephanie Tomey"
       person_id: "pbp-stephanietomey"
   producers:
@@ -629,7 +633,7 @@ people:
       name: "Marguerite Hoffman"
       person_id: "ibdbp-margueritehoffman"
     - role: "Producer"
-      name: "Darrell Hankey/Trevor Coats/Ladybug Productions"
+      name: "Darrell Hankey / Trevor Coats / Ladybug Productions"
       person_id: "ibdbp-darrellhankeytrevorcoatsladybugproductions"
   crew:
     - role: "Electronic Music Programmer"
@@ -704,9 +708,18 @@ people:
     - role: "Production Photographer"
       name: "Joan Marcus"
       person_id: "55972"
+    - role: "Moving Light Programmer"
+      name: "David Arch"
+      person_id: "21499"
+    - role: "Assistant Company Manager"
+      name: "Andy Lieberman"
+      person_id: "pbp-andylieberman"
     - role: "Stage Manager"
       name: "Kelly A Martindale"
       person_id: "63068"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "Casting"
       name: "Daryl Eisenberg, CSA"
       person_id: "ibdbp-daryleisenbergcsa"
@@ -747,6 +760,18 @@ people:
     - instrument: "Bass"
       performer: "Winston Roye"
       person_id: "112047"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Aurélien Budynek"
+      person_id: "pbp-aurelienbudynek"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Justin Rothberg"
+      person_id: "pbp-justinrothberg"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Kevin Ramessar"
+      person_id: "pbp-kevinramessar"
       chair: null
     - instrument: "Keyboards"
       performer: "Sonny Paladino"
@@ -971,6 +996,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Beth Crandall |
 | Associate Choreographer | Beth Crandall |
 | Associate Director | Dan Barron |
 | Choreographer | Chris Bailey |
@@ -981,24 +1007,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Sarafina Bush |
+| Assistant Costume Design by | Sarafina Bush |
 | Assistant Costume Designer | Sarafina Bush |
-| Assistant Hair and Wig Design | Stephanie Tomey |
+| Assistant Hair and Wig Design by | Stephanie Tomey |
 | Assistant Wig & Hair Designer | Stephanie Tomey |
-| Associate Costume Design | Steven Rotramel |
+| Associate Costume Design by | Steven Rotramel |
 | Associate Costume Designer | Steven Rotramel |
-| Associate Hair Design | Brittany Hartman |
+| Associate Hair Design by | Brittany Hartman |
 | Associate Hair and Makeup Designer | Brittany Hartman |
-| Associate Lighting Design | Aaron Porter |
+| Associate Lighting Design by | Aaron Porter |
 | Associate Lighting Designer | Aaron Porter |
 | Associate Makeup Design | Brittany Hartman |
-| Associate Scenic Design | Adam Karavatakis |
+| Associate Scenic Design by | Adam Karavatakis |
 | Associate Scenic Designer | Adam Karavatakis |
-| Associate Sound Design | David Patridge, Kevin Kennedy |
+| Associate Sound Design by | David Patridge, Kevin Kennedy |
 | Associate Sound Designer | David Patridge, Kevin Kennedy |
 | Costume Design | Emily Rebholz |
 | Costume Designer | Emily Rebholz |
-| Hair and Wig Design by | J Jared Janas |
+| Hair and Wig Designer | J Jared Janas |
 | Hair/Wig and Makeup Design | J Jared Janas |
 | Lighting Design | Ken Billington |
 | Lighting Designer | Ken Billington |
@@ -1017,7 +1043,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Kayla Greenspan, Valerie Novakoff |
-| Producer | Brian Cromwell Smith, Broadway Strategic Return Fund, Carl Daikeler, Darrell Hankey/Trevor Coates/Ladybug Productions, Darrell Hankey/Trevor Coats/Ladybug Productions, Diego Kolankowsky, Douglas K. Atamian/Rich Battista/Gitta Jacobs, Dr. Mojgan Fajiram/Pourrat Monahemi/Grossman-Palamara Productions, Frederic J. Siegel/BF Investments/Sean Attebury, Gary Nelson, H. Richard Hopper, Hunter Arnold, Jim Wagstaffe/Laura Z. Barket/Tamar Tolchin, Judith Manocherian/John McGrain/Steve Reynolds, Ken Davenport, Marguerite Hoffman, Marguerite Steed Hoffman, Marie Barton Stevenson, Networks Presentations, Radical Ars Productions, Richard Roth, Rob Kolson, Roy Putrino, Sandi Moran, Scott Abrams, The Harbert Family/Keith Cromwell/Red Mountain Theatre Company, The Town of Sayreville, New Jersey, Witzend Productions/David Bryant/Drowos Sunshine |
+| Producer | Brian Cromwell Smith, Broadway Strategic Return Fund, Carl Daikeler, Darrell Hankey / Trevor Coats / Ladybug Productions, Darrell Hankey/Trevor Coates/Ladybug Productions, Diego Kolankowsky, Douglas K. Atamian/Rich Battista/Gitta Jacobs, Dr. Mojgan Fajiram/Pourrat Monahemi/Grossman-Palamara Productions, Frederic J. Siegel/BF Investments/Sean Attebury, Gary Nelson, H. Richard Hopper, Hunter Arnold, Jim Wagstaffe/Laura Z. Barket/Tamar Tolchin, Judith Manocherian/John McGrain/Steve Reynolds, Ken Davenport, Marguerite Hoffman, Marguerite Steed Hoffman, Marie Barton Stevenson, Networks Presentations, Radical Ars Productions, Richard Roth, Rob Kolson, Roy Putrino, Sandi Moran, Scott Abrams, The Harbert Family/Keith Cromwell/Red Mountain Theatre Company, The Town of Sayreville, New Jersey, Witzend Productions/David Bryant/Drowos Sunshine |
 | associate producer | Brian Cromwell Smith |
 | producer | Jim Wagstaffe |
 
@@ -1027,7 +1053,7 @@ No guest appearances recorded.
 | --- | --- |
 | Additional Marketing | DTE Agency |
 | Advertising/Marketing | AKA, AKA NYC |
-| Assistant Company Manager | Andrew Lieberman |
+| Assistant Company Manager | Andrew Lieberman, Andy Lieberman |
 | Assistant Stage Manager | Kelly A Martindale |
 | Associate General Manager | Robert E. Schneider |
 | Casting | Ally Beans, Ally Beans, CSA, Daryl Eisenberg, Daryl Eisenberg, CSA, Eisenberg/Beans Casting |
@@ -1038,7 +1064,9 @@ No guest appearances recorded.
 | Fight Captain | Scott Richard Foster |
 | General Manager | DTE Management, Ryan Conway |
 | General Press Representative | Aperture Public Relations |
+| Moving Light Programmer | David Arch |
 | Music Copyist | Mike Casteel Music Service |
+| Musical Coordinator | John Miller |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Imani Punch, Jackie Green |
 | Production Manager | Juniper Street Productions |
 | Production Photographer | Joan Marcus |
@@ -1052,6 +1080,7 @@ No guest appearances recorded.
 | Bass | Winston Roye |
 | Drums/Percussion | Joe Bergamini |
 | Guitar | Aurélien Budynek, Justin Rothberg, Kevin Ramessar |
+| Guitars | Aurélien Budynek, Justin Rothberg, Kevin Ramessar |
 | Keyboard | Kevin Ramessar, Sonny Paladino |
 | Keyboards | Kevin Ramessar, Sonny Paladino |
 

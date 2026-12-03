@@ -260,9 +260,21 @@ people:
       name: "Angelina Avallone"
       person_id: "5008"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Ted LeFevre"
       person_id: "pbp-tedlefevre"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "MaryAnn D Smith"
+      person_id: "76366"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Yael Lubetzky"
+      person_id: "112207"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Jeffrey Yoshi Lee"
+      person_id: "54371"
   producers:
     - role: "producer"
       name: "JAM Theatricals"
@@ -307,10 +319,10 @@ people:
       name: "Debra Black"
       person_id: "22723"
     - role: "Producer"
-      name: "Bill Rollnick/Nancy Ellison Rollnick"
+      name: "Bill Rollnick / Nancy Ellison Rollnick"
       person_id: "ibdbp-billrollnicknancyellisonrollnick"
     - role: "Producer"
-      name: "Daryl Roth/Debra Black"
+      name: "Daryl Roth / Debra Black"
       person_id: "ibdbp-darylrothdebrablack"
   crew:
     - role: "general manager"
@@ -644,9 +656,12 @@ No music credits recorded.
 | --- | --- |
 | Assistant to the Costume Designer | Susan Kowarsh Hall |
 | Associate Costume Design | MaryAnn D Smith |
+| Associate Costume Design by | MaryAnn D Smith |
 | Associate Lighting Design | Yael Lubetzky |
-| Associate Scenic Design | Ted LeFevre |
+| Associate Lighting Design by | Yael Lubetzky |
+| Associate Scenic Design by | Ted LeFevre |
 | Associate Sound Design | Jeffrey Yoshi Lee |
+| Associate Sound Design by | Jeffrey Yoshi Lee |
 | Costume Design | Albert Wolsky |
 | Costume Designer | Albert Wolsky |
 | Hair Designer | David Brian Brown |
@@ -672,7 +687,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Bill Rollnick, Bill Rollnick/Nancy Ellison Rollnick, Bob Boyett, Daryl Roth, Daryl Roth/Debra Black, Debra Black, Eric Falkenstein, JAM Theatricals, Lawrence Horowitz, Nancy Ellison Rollnick, Ostar Productions, Roy Furman, Stephanie P McClelland, The Shubert Organization |
+| Producer | Bill Rollnick, Bill Rollnick / Nancy Ellison Rollnick, Bob Boyett, Daryl Roth, Daryl Roth / Debra Black, Debra Black, Eric Falkenstein, JAM Theatricals, Lawrence Horowitz, Nancy Ellison Rollnick, Ostar Productions, Roy Furman, Stephanie P McClelland, The Shubert Organization |
 | producer | JAM Theatricals |
 | producer (in association with) | Max OnStage |
 

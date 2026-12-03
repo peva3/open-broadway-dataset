@@ -632,6 +632,114 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Jimmy Smith"
+      performer: "Brandon Wardell"
+      person_id: "12676"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Kevin Bernard"
+      person_id: "63592"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Michelle O'Steen-Vivona"
+      person_id: "ibdbp-michelleosteenvivona"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "David Spangenthal"
+      person_id: "ibdbp-davidspangenthal"
+      covers: null
+      start: null
+      end: null
+    - character: "Muzzy Van Hossmere"
+      performer: "Terry Burrell"
+      person_id: "103520"
+      covers: null
+      start: null
+      end: null
+    - character: "Ensemble"
+      performer: "Charlie Brumbly"
+      person_id: "pbp-charliebrumbly"
+      covers: null
+      start: null
+      end: null
+    - character: "Millie Dillmount"
+      performer: "Megan Campbell"
+      person_id: "pbp-megancampbell"
+      covers: null
+      start: null
+      end: null
+    - character: "Ensemble"
+      performer: "Paul Canaan"
+      person_id: "87499"
+      covers: null
+      start: null
+      end: null
+    - character: "Ethel Peas, Ensemble"
+      performer: "Jessica Dillan"
+      person_id: "pbp-jessicadillan"
+      covers: null
+      start: null
+      end: null
+    - character: "Jimmy Smith, Mr. Trevor Graydon, Rodney, Dishwasher, Ensemble"
+      performer: "Matt Farnsworth"
+      person_id: "76577"
+      covers: null
+      start: null
+      end: null
+    - character: "Jimmy Smith, Mr. Trevor Graydon"
+      performer: "Cheyenne Jackson"
+      person_id: "17582"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Dorothy Brown"
+      performer: "Megan McGinnis"
+      person_id: "77965"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Meers"
+      performer: "Anne L Nathan"
+      person_id: "5851"
+      covers: null
+      start: null
+      end: null
+    - character: "Jimmy Smith"
+      performer: "Darren Ritchie"
+      person_id: "21333"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Flannery"
+      performer: "Linda Romoff"
+      person_id: "67816"
+      covers: null
+      start: null
+      end: null
+    - character: "Millie Dillmount"
+      performer: "Emily Rozek"
+      person_id: "pbp-emilyrozek"
+      covers: null
+      start: null
+      end: null
+    - character: "Bun Foo"
+      performer: "Kim Varhola"
+      person_id: "63828"
+      covers: null
+      start: null
+      end: null
+    - character: "Bun Foo, Ching Ho"
+      performer: "Richard Feng Zhu"
+      person_id: "pbp-richardfengzhu"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -711,12 +819,40 @@ people:
       role: "Dance Music Arrangements"
       name: "David Chase"
       person_id: "21615"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Doug Besterman"
+      person_id: "25574"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Ralph Burns"
+      person_id: "91023"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Jeanine Tesori"
+      person_id: "53921"
+    - department: "music"
+      role: "Uncredited orchestrations by"
+      name: "Larry Blank"
+      person_id: "64649"
     - department: "writing"
       role: "source material (based on material)"
       name: "Richard Morris"
       person_id: "92992"
     - department: "writing"
       role: "Original Story and Screenplay for the Universal Pictures Film"
+      name: "Richard Morris"
+      person_id: "92992"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Dick Scanlan"
+      person_id: "23520"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Richard Morris"
+      person_id: "92992"
+    - department: "writing"
+      role: "Original story and screenplay for the Universal Pictures Film by"
       name: "Richard Morris"
       person_id: "92992"
     - department: "direction"
@@ -759,6 +895,18 @@ people:
       role: "Assistant Director"
       name: "Paul Dobie"
       person_id: "87560"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Rebecca Timms"
+      person_id: "91905"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Noah Racey"
+      person_id: "85061"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Jim Augustine"
+      person_id: "55433"
     - department: "design"
       role: "make-up designer"
       name: "Angelina Avallone"
@@ -895,6 +1043,82 @@ people:
       role: "Assistant Wig Designer"
       name: "Amy Solomon"
       person_id: "4438"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jon Weston"
+      person_id: "59075"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Rob Andrusko"
+      person_id: "93577"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Markas Henry"
+      person_id: "74854"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Karen Spahn"
+      person_id: "61836"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Rob Bissinger"
+      person_id: "93588"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Zak Borovay"
+      person_id: "112502"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Christine Field"
+      person_id: "17921"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Kevin Brainerd"
+      person_id: "63598"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Michael McAleer"
+      person_id: "78950"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Eden Miller"
+      person_id: "26862"
+    - department: "design"
+      role: "Assistant Wig Design by"
+      name: "Amy Solomon"
+      person_id: "4438"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Hilary Manners"
+      person_id: "46961"
+    - department: "design"
+      role: "Projection Programmer"
+      name: "Paul Vershbow"
+      person_id: "88064"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Jason Strangfeld"
+      person_id: "53194"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -959,6 +1183,9 @@ people:
     - role: "Associate Producer"
       name: "Clear Channel Entertainment"
       person_id: "18943"
+    - role: "Producer"
+      name: "Dramatic Forces (Dori Berinstein, Jennifer Manocherian, Peg McFeely Golden, Douglas Teitelbaum)"
+      person_id: "ibdbp-dramaticforcesdoriberinsteinjennifermanocherianpegmcfeelygol"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -1068,6 +1295,24 @@ people:
     - role: "Associate Company Manager"
       name: "Seth Marquette"
       person_id: "99343"
+    - role: "Assistant Company Manager"
+      name: "Dean Strober"
+      person_id: "22596"
+    - role: "Production Manager"
+      name: "Theatresmith Inc"
+      person_id: "103998"
+    - role: "Music Preparation"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
+    - role: "General Press Representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Associate Casting"
+      name: "Matt Schreiber"
+      person_id: "76626"
   orchestra:
     - instrument: "Piano"
       performer: "Lawrence Goldberg"
@@ -1164,6 +1409,22 @@ people:
     - instrument: "Piano"
       performer: "Lawrence Yurman"
       person_id: "65415"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Jeff Nelson"
+      person_id: "54210"
+      chair: null
+    - instrument: "Piano"
+      performer: "Larry Goldberg"
+      person_id: "64706"
+      chair: null
+    - instrument: "Bass"
+      performer: "Ray Kilday"
+      person_id: "91552"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Warren Odze"
+      person_id: "109541"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -2564,20 +2825,38 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Bun Foo | JoAnn M Hunter | Understudy/Swing |
+| Bun Foo | Kim Varhola | Understudy/Swing |
+| Bun Foo, Ching Ho | Richard Feng Zhu | Understudy/Swing |
 | Bun Foo; Ching Ho | Darren Lee | Understudy/Swing |
 | Ching Ho | Francis Jue | Understudy/Swing |
+| Ensemble | Paul Canaan | Understudy/Swing |
+| Ensemble | Charlie Brumbly | Understudy/Swing |
+| Ethel Peas, Ensemble | Jessica Dillan | Understudy/Swing |
 | Jimmy Smith | Brandon Sean Wardell | Understudy/Swing |
+| Jimmy Smith | Brandon Wardell | Understudy/Swing |
+| Jimmy Smith | Darren Ritchie | Understudy/Swing |
+| Jimmy Smith, Mr. Trevor Graydon | Cheyenne Jackson | Understudy/Swing |
+| Jimmy Smith, Mr. Trevor Graydon, Rodney, Dishwasher, Ensemble | Matt Farnsworth | Understudy/Swing |
 | Jimmy Smith; Mr. Trevor Graydon | Aaron Ramey | Understudy/Swing |
 | Millie Dillmount | Catherine Brunell | Understudy/Swing |
+| Millie Dillmount | Emily Rozek | Understudy/Swing |
+| Millie Dillmount | Megan Campbell | Understudy/Swing |
 | Miss Dorothy Brown | Jessica Grové | Understudy/Swing |
 | Miss Dorothy Brown | Kate Baldwin | Understudy/Swing |
+| Miss Dorothy Brown | Megan McGinnis | Understudy/Swing |
 | Miss Flannery | Julie Connors | Understudy/Swing |
+| Miss Flannery | Linda Romoff | Understudy/Swing |
 | Mr. Trevor Graydon | Gregg Goodbrod | Understudy/Swing |
+| Mrs. Meers | Anne L Nathan | Understudy/Swing |
 | Mrs. Meers; Muzzy Van Hossmere | Sharon Scruggs | Understudy/Swing |
+| Muzzy Van Hossmere | Terry Burrell | Understudy/Swing |
 | Swing | JP Christensen | Understudy/Swing |
 | Swing | Matt Lashey | Understudy/Swing |
 | Swing | Melissa Bell Chait | Understudy/Swing |
 | Swing; Millie Dillmount; Miss Flannery | Susan Haefner | Understudy/Swing |
+| Understudy/Swing | Kevin Bernard | Understudy/Swing |
+| Understudy/Swing | David Spangenthal | Understudy/Swing |
+| Understudy/Swing | Michelle O'Steen-Vivona | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -2630,7 +2909,10 @@ No guest appearances recorded.
 | Music Supervisor | Michael Rafter |
 | Musical Director | Michael Rafter |
 | Orchestrations | Doug Besterman, Ralph Burns |
+| Orchestrator | Doug Besterman, Ralph Burns |
+| Uncredited orchestrations by | Larry Blank |
 | Vocal Arrangements | Jeanine Tesori |
+| Vocal arrangements by | Jeanine Tesori |
 | assistant conductor | Charles Descarfino |
 | associate conductor | Larry Goldberg |
 | composer | Jeanine Tesori |
@@ -2646,6 +2928,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Paul Dobie |
+| Assistant. to the Choreographer | Jim Augustine |
+| Associate Choreographed by | Noah Racey, Rebecca Timms |
 | Associate Choreographer | Noah Racey, Rebecca Timms |
 | Choreographer | Rob Ashford |
 | Director | Michael Mayer |
@@ -2659,22 +2943,37 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design by | Christine Field, Eden Miller, Kevin Brainerd, Michael McAleer |
 | Assistant Costume Designer | Christine Field, Eden Miller, Kevin Brainerd, Michael McAleer |
+| Assistant Lighting Design by | Hilary Manners |
 | Assistant Lighting Designer | Hilary Manners |
 | Assistant Lighting Designer / Slide Artist | Michelle Habeck |
+| Assistant Scenic Design by | Rob Bissinger, Zak Borovay |
 | Assistant Scenic Designer | Robert Bissinger, Zachary Borovay |
+| Assistant Sound Design by | Jason Strangfeld |
 | Assistant Sound Designer | Jason Strangfeld |
+| Assistant Wig Design by | Amy Solomon |
 | Assistant Wig Designer | Amy Solomon |
+| Associate Costume Design by | Markas Henry |
 | Associate Costume Designer | Markas Henry |
+| Associate Lighting Design by | Karen Spahn |
 | Associate Lighting Designer | Karen Spahn |
 | Associate Lighting Designer / Automated Lights Consultant | Warren Flynn |
+| Associate Scenic Design by | Rob Andrusko |
 | Associate Scenic Designer | Robert John Andrusko |
 | Costume Design | Martin Pakledinaz |
+| Costume Designer | Martin Pakledinaz |
 | Hair Design | Paul Huntley |
+| Hair Designer | Paul Huntley |
 | Lighting Design | Donald Holder |
+| Lighting Designer | Donald Holder |
 | Make-Up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
+| Projection Programmer | Paul Vershbow |
 | Scenic Design | David Gallo |
+| Scenic Designer | David Gallo |
 | Sound Design | Jon Weston |
+| Sound Designer | Jon Weston |
 | assistant costume designer | Eden Miller |
 | assistant lighting designer | Hilary Manners |
 | assistant scenic designer | Zak Borovay |
@@ -2696,7 +2995,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Clear Channel Entertainment, Kristin Caskey, Mike Isaacson |
 | Original Producer | LaJolla Playhouse |
-| Producer | Dori Berinstein, Dramatic Forces, Fox Theatricals, Hal Luftig, Independent Presenters Network, James L Nederlander, Jennifer Manocherian, John York Noble, Libby Adler Mages, Mari Glick, Michael Leavitt, Stewart F Lane, Whoopi Goldberg |
+| Producer | Dori Berinstein, Dramatic Forces, Dramatic Forces (Dori Berinstein, Jennifer Manocherian, Peg McFeely Golden, Douglas Teitelbaum), Fox Theatricals, Hal Luftig, Independent Presenters Network, James L Nederlander, Jennifer Manocherian, John York Noble, Libby Adler Mages, Mari Glick, Michael Leavitt, Stewart F Lane, Whoopi Goldberg |
 | assistant to the producer | Bonnie Comley |
 | associate producer | Mike Isaacson |
 | producer | Fox Theatricals |
@@ -2706,18 +3005,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Assistant Company Manager | Dean Strober |
 | Assistant Stage Manager | Charles Underhill |
+| Associate Casting | Matt Schreiber |
 | Associate Company Manager | Dean Strober, Seth Marquette |
 | Casting | Jim Carnahan |
 | Company Manager | Jim Brandeberry, Ken Davenport |
 | Dance Captain | David Eggers |
 | General Manager | Nina Lannan Associates |
-| General Press Representative | Barlow Hartman |
+| General Press Representative | Barlow Hartman, Barlow Hartman Public Relations |
 | Marketing | TMG - The Marketing Group |
+| Music Preparation | Emily Grishman Music Preparation |
 | Musical Coordinator | John Miller |
 | Press Representative | Jeremy Shaffer, John Barlow, Michael Hartman |
-| Production Manager | Smitty/Theatersmith, Inc. |
+| Production Manager | Smitty/Theatersmith, Inc., Theatresmith Inc |
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | Bonnie L Becker |
 | Stage Manager | Charlene Speyerer, Pat Sosnow |
@@ -2742,15 +3044,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Bass | Raymond Kilday |
+| Bass | Ray Kilday, Raymond Kilday |
 | Cello | Anik Oulianine, Stephanie Cummins |
 | Drums | Warren Odze |
 | French Horn | Brad Gemeinhardt |
-| Guitar | Jack Cavari |
+| Guitar | Jack Cavari, Warren Odze |
 | Harp | Emily Mitchell |
 | Percussion | Charles Descarfino |
-| Piano | Lawrence Goldberg, Lawrence Yurman |
-| Trombone | Jeffrey Nelson, Larry Farrell |
+| Piano | Larry Goldberg, Lawrence Goldberg, Lawrence Yurman |
+| Trombone | Jeff Nelson, Jeffrey Nelson, Larry Farrell |
 | Trumpet | Brian O'Flaherty, Craig Johnson, Glenn Drewes |
 | Violin | Belinda Whitney, Eric DeGioia, Karl Kawahara, Laura Oatts, Mary Whitaker |
 | Woodwinds | Allen Won, Dan Willis, Lawrence Feldman, Walt Weiskopf |
@@ -2853,6 +3155,7 @@ At Sincere Trust, Millie tells the other stenographers that …
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Thoroughly Modern Millie (musical)](https://en.wikipedia.org/wiki/Thoroughly_Modern_Millie_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/thoroughly-modern-millie-13138): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

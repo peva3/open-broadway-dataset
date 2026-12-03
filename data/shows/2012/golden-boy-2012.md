@@ -282,6 +282,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Barker"
+      performer: "Daniel H Jenkins"
+      person_id: "20937"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Tom Moody"
       performer: "Sean Cullen"
@@ -342,6 +349,10 @@ people:
       role: "Playwright"
       name: "Clifford Odets"
       person_id: "19101"
+    - department: "writing"
+      role: "Writer"
+      name: "Clifford Odets"
+      person_id: "19101"
     - department: "direction"
       role: "producer (artistic director, lincoln center theater)"
       name: "Andre Bishop"
@@ -382,6 +393,10 @@ people:
       role: "LCT Managing Director"
       name: "Adam Siegel"
       person_id: "824"
+    - department: "direction"
+      role: "LCT Director of Casting"
+      name: "Daniel Swee"
+      person_id: "21074"
     - department: "design"
       role: "costume designer"
       name: "Catherine Zuber"
@@ -458,6 +473,58 @@ people:
       role: "Assistant Sound Designer"
       name: "Benjamin Furiga"
       person_id: "9397"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Michael Yeargan"
+      person_id: "79307"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter John Still"
+      person_id: "89254"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Marc Salzberg"
+      person_id: "72053"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Mikiko Suzuki MacAdams"
+      person_id: "79669"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Jisun Kim"
+      person_id: "55734"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "David Newell"
+      person_id: "22100"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Ryan Park"
+      person_id: "97552"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Caroline Chao"
+      person_id: "14905"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Jeanne Koenig"
+      person_id: "53990"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Karen Spahn"
+      person_id: "61836"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Benjamin Furiga"
+      person_id: "9397"
   producers:
     - role: "producer (executive producer, lincoln center theater)"
       name: "Bernard Gersten"
@@ -520,6 +587,21 @@ people:
     - role: "Production Photographer"
       name: "Paul Kolnik"
       person_id: "87759"
+    - role: "Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "Technical Supervisor"
+      name: "William Nagle"
+      person_id: "pbp-williamnagle"
+    - role: "Technical Supervisor"
+      name: "Patrick Merryman"
+      person_id: "pbp-patrickmerryman"
+    - role: "Associate Production Manager"
+      name: "Paul Smithyman"
+      person_id: "87999"
+    - role: "General Press Representative"
+      name: "Philip Rinaldi"
+      person_id: "89826"
   orchestra:
     - instrument: "Leadership support provided by The Peter Jay Sharp Foundation's Special Fund for LCT"
       performer: "Peter Jay Sharp"
@@ -958,6 +1040,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Anna | Dagmara Dominczyk |
+| Barker | Daniel H Jenkins |
 | Barker; Boxer, Trainer, Gangster, Cop | Daniel Jenkins |
 | Call Boy; Boxer, Trainer, Gangster, Cop | Karl Glusman |
 | Drake | Sean Cullen |
@@ -1029,6 +1112,7 @@ No music credits recorded.
 | Director | Bartlett Sher |
 | Fight Director | BH Barry |
 | LCT Artistic Director | Andre Bishop |
+| LCT Director of Casting | Daniel Swee |
 | LCT Director of Marketing | Linda Mason Ross |
 | LCT Executive Director of Development & Planning | Hattie K Jutagir |
 | LCT Managing Director | Adam Siegel |
@@ -1040,17 +1124,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design by | David Newell, Ryan Park |
 | Assistant Costume Designer | David Newell, Ryan Park |
+| Assistant Lighting Design by | Caroline Chao, Jeanne Koenig, Karen Spahn |
 | Assistant Lighting Designer | Caroline Chao, Jeanne Koenig, Karen Spahn |
+| Assistant Scenic Design by | Jisun Kim |
 | Assistant Set Designer | Jisun Kim |
+| Assistant Sound Design by | Benjamin Furiga |
 | Assistant Sound Designer | Benjamin Furiga |
 | Associate Make-up and Special FX Designer | Barry Berger |
+| Associate Scenic Design by | Mikiko Suzuki MacAdams |
 | Associate Set Designer | Mikiko Suzuki MacAdams |
 | Costume Design | Catherine Zuber |
+| Costume Designer | Catherine Zuber |
 | Hair and Wig Designer | Jon Carter |
 | Lighting Design | Donald Holder |
+| Lighting Designer | Donald Holder |
 | Make-up and Special FX Designer | Angelina Avallone |
+| Scenic Designer | Michael Yeargan |
 | Sound Design | Marc Salzberg, Peter John Still |
+| Sound Designer | Marc Salzberg, Peter John Still |
 | costume designer | Catherine Zuber |
 | lighting designer | Donald Holder |
 | set designer | Michael Yeargan |
@@ -1070,10 +1163,12 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Serino Coyne |
 | Assistant Stage Manager | B. Bales Karlin, Lisa Ann Chernoff |
+| Associate Production Manager | Paul Smithyman |
 | Casting | Daniel Swee |
 | Company Manager | Bruce Klinger |
 | Dialect Coach | Deborah Hecht |
 | Fight Captain | Daniel Jenkins |
+| General Press Representative | Philip Rinaldi |
 | LCT Associate General Manager | Meghan Lantzy |
 | LCT Associate Production Manager | Paul Smithyman |
 | LCT General Manager | Jessica Niebanck |
@@ -1081,8 +1176,10 @@ No music credits recorded.
 | LCT Press Assistant | Michael Sanders |
 | LCT Press Associate | Amanda Kaus |
 | LCT Production Manager | Jeff Hamlin |
+| Production Manager | Jeff Hamlin |
 | Production Photographer | Paul Kolnik |
 | Stage Manager | Jennifer Rae Moore |
+| Technical Supervisor | Patrick Merryman, William Nagle |
 | general manager | Jessica Niebanck |
 
 ## Orchestra
@@ -1163,6 +1260,7 @@ Six months later, Joe has become a top-ranked prizefighter. He has become disill
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Golden Boy (play)](https://en.wikipedia.org/wiki/Golden_Boy_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/golden-boy-belasco-theatre-vault-0000013877): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/golden-boy-493270): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

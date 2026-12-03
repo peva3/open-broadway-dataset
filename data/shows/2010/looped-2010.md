@@ -210,9 +210,17 @@ people:
       name: "Charles LaPointe"
       person_id: "16608"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Associate Costume Design by"
+      name: "Catherine Parrott"
+      person_id: "ibdbp-catherineparrott"
+    - department: "design"
+      role: "Associate Lighting Design by"
       name: "Anthony Pearson"
       person_id: "6235"
+    - department: "design"
+      role: "Makeup Consultant"
+      name: "Cookie Jordan"
+      person_id: "19665"
   producers:
     - role: "producer (world premiere)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -314,7 +322,13 @@ people:
     - role: "General Manager"
       name: "Leonard Soloway"
       person_id: "66452"
-    - role: "General Press Representative"
+    - role: "Production Supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
+    - role: "Casting"
+      name: "Jay Binder Casting"
+      person_id: "ibdbp-jaybindercasting"
+    - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
     - role: "Advertising"
@@ -509,15 +523,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Anthony Pearson |
 | Assistant to the Scenic Designer | Ann Bartek |
 | Assistant to the Sound Designer | Megan Henninger |
+| Associate Costume Design by | Catherine Parrott |
 | Associate Costume Designer | Cathy Parrott |
+| Associate Lighting Design by | Anthony Pearson |
 | Associate Lighting Designer | Anthony Pearson |
 | Costume Design | William Ivey Long |
 | Costume Designer | William Ivey Long |
 | Lighting Design | Ken Billington |
 | Lighting Designer | Ken Billington |
+| Makeup Consultant | Cookie Jordan |
 | Scenic Design | Adrian W Jones |
 | Scenic Designer | Adrian W Jones |
 | Sound Design | Michael Hooker, Peter Fitzgerald |
@@ -546,14 +562,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Eliran Murphy Group, The Eliran Murphy Group, Ltd. |
-| Casting | Jay Binder |
+| Casting | Jay Binder, Jay Binder Casting |
 | Company Manager | Judith Drasner |
 | General Manager | Leonard Soloway |
-| General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
+| General Press Representative | Aperture Public Relations |
 | Marketing | HHC Marketing |
-| Press Representative | Chris Boneau, Jackie Green, Michael Strassheim |
+| Press Representative | Boneau  Bryan Brown, Chris Boneau, Jackie Green, Michael Strassheim |
 | Production Stage Manager | Bess Marie Glorioso |
-| Production Supervisor | Arthur P Siccardi, Patrick Sullivan |
+| Production Supervisor | Arthur P Siccardi, Arthur Siccardi, Patrick Sullivan |
 | Stage Manager | Ana M Garcia |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Jay Binder |

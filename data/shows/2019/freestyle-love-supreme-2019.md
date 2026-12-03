@@ -299,35 +299,35 @@ people:
       name: "Nevin Steinberg"
       person_id: "84483"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Alexis Distler"
       person_id: "2804"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Rebecca Freund"
       person_id: "pbp-rebeccafreund"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Abby Hahn"
       person_id: "pbp-abbyhahn"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Jon Goldman"
       person_id: "59031"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Jason Crystal"
       person_id: "53112"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Nate Bertone"
       person_id: "pbp-natebertone"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Margaret Peebles"
       person_id: "pbp-margaretpeebles"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Daniel Lundberg"
       person_id: "pbp-daniellundberg"
   producers:
@@ -349,9 +349,6 @@ people:
     - role: "Executive Producer"
       name: "James Hickey"
       person_id: "pbp-jameshickey"
-    - role: "Producer"
-      name: "Jenny & Jon Steingart"
-      person_id: "ibdbp-jennyjonsteingart"
   crew:
     - role: "Production Stage Manager"
       name: "Cody Renard Richard"
@@ -383,9 +380,21 @@ people:
     - role: "Production Stage Manager"
       name: "J Philip Bassett"
       person_id: "49691"
+    - role: "House Manager"
+      name: "Judi Wilfore"
+      person_id: "60657"
+    - role: "Moving Light Programmer"
+      name: "Zakaria Al-Alami"
+      person_id: "ibdbp-zakariaalalami"
     - role: "General Manager"
       name: "Baseline Theatrical"
       person_id: "8650"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
+    - role: "Synthesizer Programmer"
+      name: "Randy Cohen Keyboards"
+      person_id: "pbp-randycohenkeyboards"
     - role: "Press Representative"
       name: "Candi Adams PR"
       person_id: "ibdbp-candiadamspr"
@@ -696,19 +705,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Margaret Peebles |
+| Assistant Lighting Design by | Margaret Peebles |
 | Assistant Lighting Designer | Margaret Peebles |
-| Assistant Scenic Design | Nate Bertone |
+| Assistant Scenic Design by | Nate Bertone |
 | Assistant Scenic Designer | Nate Bertone |
-| Assistant Sound Design | Daniel Lundberg |
+| Assistant Sound Design by | Daniel Lundberg |
 | Assistant Sound Designer | Daniel Lundberg |
-| Associate Costume Design | Abby Hahn, Rebecca Freund |
+| Associate Costume Design by | Abby Hahn, Rebecca Freund |
 | Associate Costume Designer | Abby Hahn, Rebecca Freund |
-| Associate Lighting Design | Jon Goldman |
+| Associate Lighting Design by | Jon Goldman |
 | Associate Lighting Designer | Jon Goldman |
-| Associate Scenic Design | Alexis Distler |
+| Associate Scenic Design by | Alexis Distler |
 | Associate Scenic Designer | Alexis Distler |
-| Associate Sound Design | Jason Crystal |
+| Associate Sound Design by | Jason Crystal |
 | Associate Sound Designer | Jason Crystal |
 | Costume Design | Lisa Zinni |
 | Costume Designer | Lisa Zinni |
@@ -728,7 +737,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Andy Jones, James Hickey |
-| Producer | Jenny & Jon Steingart, Jenny &amp; Jon Steingart, Jill Furman, Lin Manuel Miranda, Thomas Kail |
+| Producer | Jenny &amp; Jon Steingart, Jill Furman, Lin Manuel Miranda, Thomas Kail |
 
 ## Stage Crew
 
@@ -740,10 +749,14 @@ No guest appearances recorded.
 | Company Manager | Holli Campbell |
 | General Manager | Baseline Theatrical |
 | General Press Representative | Candi Adams |
+| House Manager | Judi Wilfore |
+| Moving Light Programmer | Zakaria Al-Alami |
 | Press Representative | Candi Adams PR, Maggie Montalto |
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | Cody Renard Richard, J Philip Bassett |
 | Stage Manager | McKenzie Murphy |
+| Synthesizer Programmer | Randy Cohen Keyboards |
+| Technical Supervisor | Hudson Theatrical Associates |
 
 ## Orchestra
 

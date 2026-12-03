@@ -252,6 +252,10 @@ people:
       name: "Stacey Pepper"
       person_id: "100746"
     - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Stacey Pepper"
+      person_id: "100746"
+    - department: "direction"
       role: "Assistant to the Director"
       name: "Daisy Walker"
       person_id: "20497"
@@ -360,13 +364,33 @@ people:
       name: "Don Swanson"
       person_id: "24117"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Associate Scenic Design by"
+      name: "Lauren Helpern"
+      person_id: "65073"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Jeff Croiter"
+      person_id: "54159"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Robert Bissinger"
+      person_id: "93774"
+    - department: "design"
+      role: "Assistant Scenic Design by"
       name: "Dan Kuchar"
       person_id: "20678"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Scenic Design by"
+      name: "David Caudle"
+      person_id: "pbp-davidcaudle"
+    - department: "design"
+      role: "Assistant Costume Design by"
       name: "Linda Ross"
       person_id: "67818"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Sheafe Walker"
+      person_id: "99604"
     - department: "design"
       role: "Assistant to Lighting Designer"
       name: "Renee Molina"
@@ -466,6 +490,9 @@ people:
     - role: "Advertising"
       name: "Russek Advertising"
       person_id: "96911"
+    - role: "Production Supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - role: "Casting"
       name: "Bernard Telsey Casting, Inc."
       person_id: "ibdbp-bernardtelseycastinginc"
@@ -752,6 +779,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Stacey Pepper |
 | Assistant Choreographer | Stacey Pepper |
 | Assistant to the Director | Daisy Walker |
 | Director | Gip Hoppe |
@@ -765,12 +793,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Linda Ross |
-| Assistant Scenic Design | Dan Kuchar, Daniel Kuchar, David Caudle, Robert Bissinger |
+| Assistant Costume Design by | Linda Ross |
+| Assistant Scenic Design | Daniel Kuchar, David Caudle, Robert Bissinger |
+| Assistant Scenic Design by | Dan Kuchar, David Caudle, Robert Bissinger |
 | Assistant Sound Design | Sheafe Walker |
+| Assistant Sound Design by | Sheafe Walker |
 | Assistant to Lighting Designer | Renee Molina |
 | Associate Lighting Design | Jeff Croiter |
+| Associate Lighting Design by | Jeff Croiter |
 | Associate Scenic Design | Lauren Helpern |
+| Associate Scenic Design by | Lauren Helpern |
 | Costume Design | Susan Santoian |
 | Costume Designer | Susan Santoian |
 | Hair Design | Don Swanson |
@@ -816,7 +848,7 @@ No music credits recorded.
 | Press Associate | Glenna Freedman |
 | Press Representative | Clint Bond Jr., Pete Sanders, The Pete Sanders Group |
 | Production Stage Manager | James Harker |
-| Production Supervisor | Aurora Productions |
+| Production Supervisor | Aurora Productions, Gene O'Donovan |
 | Promotions | The Nancy Richards Group |
 | Stage Manager | Lindsey Ferguson |
 | advertising | Russek Advertising |

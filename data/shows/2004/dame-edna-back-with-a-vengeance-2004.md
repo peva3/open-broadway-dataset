@@ -139,6 +139,14 @@ people:
       role: "Additional Material"
       name: "Andrew Ross"
       person_id: "4788"
+    - department: "writing"
+      role: "Additional material by"
+      name: "Andrew Ross"
+      person_id: "4788"
+    - department: "writing"
+      role: "Additional material by"
+      name: "Robert Horn"
+      person_id: "94262"
     - department: "direction"
       role: "choreographer"
       name: "Jason Gilkison"
@@ -240,19 +248,19 @@ people:
       name: "Stephen Adnitt"
       person_id: "101188"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Nancy Thun"
       person_id: "83600"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Nicholas Dare"
       person_id: "84555"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Josh Epstein"
       person_id: "60299"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Matthew Elie"
       person_id: "76686"
   producers:
@@ -323,9 +331,6 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
-    - role: "Press Representative"
-      name: "Bill Evans +Associates"
-      person_id: "11121"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
@@ -605,13 +610,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Scenic Design | Nicholas Dare |
+| Assistant Scenic Design by | Nicholas Dare |
 | Assistant Scenic Designer | Nicholas Dare |
-| Associate Lighting Design | Josh Epstein |
+| Associate Lighting Design by | Josh Epstein |
 | Associate Lighting Designer | Josh Epstein |
-| Associate Scenic Design | Nancy Thun |
+| Associate Scenic Design by | Nancy Thun |
 | Associate Scenic Designer | Nancy Thun |
-| Associate Sound Design | Matthew Elie |
+| Associate Sound Design by | Matthew Elie |
 | Associate Sound Designer | Matthew Elie |
 | Costume Design | Stephen Adnitt, Will Goodwin |
 | Costume Designer | Stephen Adnitt, Will Goodwin |
@@ -646,7 +651,7 @@ No guest appearances recorded.
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Bill Evans &amp; Associates |
 | Marketing | HHC Marketing |
-| Press Representative | Bill Evans +Associates, Jim Randolph |
+| Press Representative | Jim Randolph |
 | Production Manager | Peter Fulbright, Tech Production Services, Inc. |
 | Production Stage Manager | James W Gibbs |
 | Stage Manager | Ruth Saunders |

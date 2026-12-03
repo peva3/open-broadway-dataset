@@ -345,7 +345,7 @@ people:
       start: null
       end: null
       note: null
-    - character: "Malcolm son of Duncan"
+    - character: "Malcolm (son of Duncan)"
       performer: "Jonny Orsini"
       person_id: "ibdbp-jonnyorsini"
       billing: null
@@ -671,7 +671,7 @@ people:
       name: "Jeff Sugg"
       person_id: "54232"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "David Brian Brown"
       person_id: "21564"
     - department: "design"
@@ -679,39 +679,39 @@ people:
       name: "Angelina Avallone"
       person_id: "5008"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Jeffrey Hinchee"
       person_id: "54304"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Frank McCullough"
       person_id: "35747"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Ryan Park"
       person_id: "97552"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Gary Slootskiy"
       person_id: "37769"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Charles Coes"
       person_id: "16096"
     - department: "design"
-      role: "Associate Projection Design"
+      role: "Associate Projection Design by"
       name: "Daniel Vatsky"
       person_id: "21086"
     - department: "design"
-      role: "Assistant Hair and Wig Design"
+      role: "Assistant Hair and Wig Design by"
       name: "Mitchell Beck"
       person_id: "pbp-mitchellbeck"
     - department: "design"
-      role: "Assistant Hair and Wig Design"
+      role: "Assistant Hair and Wig Design by"
       name: "JT Franchuk"
       person_id: "50027"
     - department: "design"
-      role: "Assistant Make-Up Design"
+      role: "Assistant Make-Up Design by"
       name: "Robert Amodeo"
       person_id: "93692"
   producers:
@@ -800,12 +800,21 @@ people:
     - role: "Production Photographer"
       name: "T Charles Erickson"
       person_id: "102765"
+    - role: "Lighting Programmer"
+      name: "Colin Scott"
+      person_id: "ibdbp-colinscott"
     - role: "General Manager"
       name: "Jessica Niebanck"
       person_id: "55188"
+    - role: "Associate General Manager"
+      name: "Meghan Lantzy"
+      person_id: "77983"
     - role: "Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "Associate Production Manager"
+      name: "Paul Smithyman"
+      person_id: "87999"
     - role: "General Press Representative"
       name: "Philip Rinaldi"
       person_id: "89826"
@@ -999,7 +1008,7 @@ No pre-Broadway engagement recorded.
 | Macduff Boy | Zane King Beers |
 | Macduff Boy | Sam Poon |
 | Malcolm | Jon Orsini |
-| Malcolm son of Duncan | Jonny Orsini |
+| Malcolm (son of Duncan) | Jonny Orsini |
 | Menteth | Triney Sandoval |
 | Menteth; Ensemble | Triney Sandoval |
 | Murderer 1; Ensemble | Ben Horner |
@@ -1078,23 +1087,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Hair and Wig Design | JT Franchuk, Mitchell Beck |
+| Assistant Hair and Wig Design by | JT Franchuk, Mitchell Beck |
 | Assistant Hair/Wigs Designer | JT Franchuk, Mitchell Beck |
-| Assistant Make-Up Design | Robert Amodeo |
+| Assistant Make-Up Design by | Robert Amodeo |
 | Assistant Make-up Designer | Robert Amodeo |
-| Associate Costume Design | Ryan Park |
+| Associate Costume Design by | Ryan Park |
 | Associate Costume Designer | Ryan Park |
-| Associate Lighting Design | Gary Slootskiy |
+| Associate Lighting Design by | Gary Slootskiy |
 | Associate Lighting Designer | Gary Slootskiy |
-| Associate Projection Design | Daniel Vatsky |
+| Associate Projection Design by | Daniel Vatsky |
 | Associate Projections Designer | Daniel Vatsky |
-| Associate Scenic Design | Frank McCullough, Jeffrey Hinchee |
+| Associate Scenic Design by | Frank McCullough, Jeffrey Hinchee |
 | Associate Set Designer | Frank McCullough, Jeffrey Hinchee |
-| Associate Sound Design | Charles Coes |
+| Associate Sound Design by | Charles Coes |
 | Associate Sound Designer | Charles Coes |
 | Costume Design | Catherine Zuber |
 | Costume Designer | Catherine Zuber |
-| Hair and Wig Design by | David Brian Brown |
+| Hair and Wig Designer | David Brian Brown |
 | Hair/Wig Design | David Brian Brown |
 | Lighting Design | Japhy Weideman |
 | Lighting Designer | Japhy Weideman |
@@ -1133,6 +1142,8 @@ No guest appearances recorded.
 | Advertising | Serino Coyne |
 | Assistant Company Manager | Jessica Fried |
 | Assistant Stage Manager | Jason Hindelang |
+| Associate General Manager | Meghan Lantzy |
+| Associate Production Manager | Paul Smithyman |
 | Casting | Daniel Swee |
 | Company Manager | Matthew Markoff |
 | Fight Captain | Derek Wilson |
@@ -1143,6 +1154,7 @@ No guest appearances recorded.
 | LCT General Press Agent | Philip Rinaldi |
 | LCT Press Associate | Amanda Kaus |
 | LCT Production Manager | Jeff Hamlin |
+| Lighting Programmer | Colin Scott |
 | Marketing Promotion | Serino Coyne |
 | Production Manager | Jeff Hamlin |
 | Production Photographer | T Charles Erickson |

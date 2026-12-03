@@ -313,15 +313,15 @@ people:
       name: "Autograph"
       person_id: "pbp-autograph"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Nancy Thun"
       person_id: "83600"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Vivien Leone"
       person_id: "108228"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Jeffrey Yoshi Lee"
       person_id: "54371"
   producers:
@@ -437,6 +437,9 @@ people:
     - role: "Stage Manager"
       name: "Stephen Gruse"
       person_id: "101282"
+    - role: "Assistant to Stuart Thompson"
+      name: "Caroline Prugh"
+      person_id: "14952"
     - role: "General Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -699,11 +702,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Vivien Leone |
+| Assistant Lighting Design by | Vivien Leone |
 | Associate Lighting Designer | Vivien Leone |
-| Associate Scenic Design | Nancy Thun |
+| Associate Scenic Design by | Nancy Thun |
 | Associate Set Designer | Nancy Thun |
-| Associate Sound Design | Jeffrey Yoshi Lee |
+| Associate Sound Design by | Jeffrey Yoshi Lee |
 | Associate Sound Designer | Jeffrey Yoshi Lee |
 | Costume Design | Alice Power |
 | Costume Designer | Alice Powers |
@@ -734,6 +737,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Assistant to Stuart Thompson | Caroline Prugh |
 | Casting | Ellen Lewis, Juliet Taylor, Patricia Kerrigan |
 | Company Manager | Kimberly Kelley |
 | Creative Consultant | Gary Morecambe |

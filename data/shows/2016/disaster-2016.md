@@ -296,6 +296,10 @@ people:
       role: "Book Writer"
       name: "Jack Plotnick"
       person_id: "50564"
+    - department: "writing"
+      role: "Additional Material by"
+      name: "Drew Geraci"
+      person_id: "25820"
     - department: "direction"
       role: "director"
       name: "Jack Plotnick"
@@ -314,6 +318,10 @@ people:
       person_id: "55798"
     - department: "direction"
       role: "Associate Choreographer"
+      name: "Joey Pizzi"
+      person_id: "56667"
+    - department: "direction"
+      role: "Associate Choreographed by"
       name: "Joey Pizzi"
       person_id: "56667"
     - department: "design"
@@ -413,35 +421,35 @@ people:
       name: "Anne Ford Coates"
       person_id: "5818"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Starlet Jacobs"
       person_id: "pbp-starletjacobs"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "David Kaley"
       person_id: "21897"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Ken Wills"
       person_id: "pbp-kenwills"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Jessica Paz"
       person_id: "55191"
     - department: "design"
-      role: "Associate Hair and Wig Design"
+      role: "Associate Hair and Wig Design by"
       name: "Giovanna Calabretta"
       person_id: "40659"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "David Arsenault"
       person_id: "ibdbp-davidarsenault"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Lisa Merik"
       person_id: "pbp-lisamerik"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Kirk Fitzgerald"
       person_id: "pbp-kirkfitzgerald"
   producers:
@@ -487,9 +495,6 @@ people:
     - role: "Associate Producer"
       name: "Adam S. Gordon"
       person_id: "pbp-adamsgordon"
-    - role: "Associate Producer"
-      name: "Gary & Jaime Rubenstein/Sherry Wehner"
-      person_id: "ibdbp-garyjaimerubensteinsherrywehner"
   crew:
     - role: "music contractor"
       name: "Charles Gordon"
@@ -545,9 +550,15 @@ people:
     - role: "Fight Captain"
       name: "Megan Schneid"
       person_id: "77973"
+    - role: "Moving Light Programmer"
+      name: "Jay Penfield"
+      person_id: "53334"
     - role: "Production Manager"
       name: "Brian Lynch"
       person_id: "12898"
+    - role: "Musical Coordinator"
+      name: "Charles Gordon"
+      person_id: "16364"
     - role: "Casting"
       name: "Tara Rubin Casting"
       person_id: "103089"
@@ -557,9 +568,6 @@ people:
     - role: "Casting"
       name: "Kaitlin Shaw, CSA"
       person_id: "ibdbp-kaitlinshawcsa"
-    - role: "Press Representative"
-      name: "Polk  Co"
-      person_id: "90270"
     - role: "Marketing"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
@@ -919,6 +927,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Joey Pizzi |
 | Associate Choreographer | Joey Pizzi |
 | Choreographer | JoAnn M Hunter |
 | Director | Jack Plotnick |
@@ -929,20 +938,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Kirk Fitzgerald |
+| Assistant Lighting Design by | Kirk Fitzgerald |
 | Assistant Lighting Designer | Kirk Fitzgerald |
-| Assistant Scenic Design | David Arsenault, Lisa Merik |
+| Assistant Scenic Design by | David Arsenault, Lisa Merik |
 | Assistant Scenic Designer | Lisa Merik |
 | Assistant Set Designer | David L. Arsenault |
-| Associate Costume Design | David Kaley |
+| Associate Costume Design by | David Kaley |
 | Associate Costume Designer | David Kaley |
 | Associate Hair & Wig Design | Giovanna Calabretta |
-| Associate Hair and Wig Design | Giovanna Calabretta |
-| Associate Lighting Design | Ken Wills |
+| Associate Hair and Wig Design by | Giovanna Calabretta |
+| Associate Lighting Design by | Ken Wills |
 | Associate Lighting Designer | Ken Wills |
-| Associate Scenic Design | Starlet Jacobs |
+| Associate Scenic Design by | Starlet Jacobs |
 | Associate Scenic Designer | Starlet Jacobs |
-| Associate Sound Design | Jessica Paz |
+| Associate Sound Design by | Jessica Paz |
 | Associate Sound Designer | Jessica Paz |
 | Costume Design | William Ivey Long |
 | Costume Designer | William Ivey Long |
@@ -965,7 +974,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Adam S. Gordon, Gary & Jaime Rubenstein/Sherry Wehner, Gary &amp; Jaime Rubenstein/Sherry Wehner, Katherine Ann McGregor, Mary J. Davis, William Megevick/In Fine Company |
+| Associate Producer | Adam S. Gordon, Gary &amp; Jaime Rubenstein/Sherry Wehner, Katherine Ann McGregor, Mary J. Davis, William Megevick/In Fine Company |
 | Producer | Burba Hayes, Carl Daikeler, Hunter Arnold, James Wesley, Mickey Liddell/LD Entertainment, Robert Ahrens |
 | associate producer | Sherry Wehner |
 | producer | James Wesley |
@@ -985,7 +994,9 @@ No guest appearances recorded.
 | General Manager | Chris Aniello, Robert Ahrens |
 | General Press Representative | Polk &amp; Co. |
 | Marketing | Serino Coyne |
-| Press Representative | Adriana Douzos, Colgan McNeil, Matt Polk, Polk  Co |
+| Moving Light Programmer | Jay Penfield |
+| Musical Coordinator | Charles Gordon |
+| Press Representative | Adriana Douzos, Colgan McNeil, Matt Polk |
 | Production Manager | Brian Lynch |
 | Production Stage Manager | Paul J Smith |
 | Stage Manager | Megan Schneid |

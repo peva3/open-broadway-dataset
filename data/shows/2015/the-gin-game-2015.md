@@ -145,6 +145,14 @@ people:
       name: "Maruti Evans"
       person_id: "pbp-marutievans"
     - department: "design"
+      role: "Scenic Designer"
+      name: "Riccardo Hernandez"
+      person_id: "92430"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Riccardo Hernandez"
+      person_id: "92430"
+    - department: "design"
       role: "Lighting Designer"
       name: "Jules Fisher"
       person_id: "60857"
@@ -161,23 +169,23 @@ people:
       name: "Paul Huntley"
       person_id: "87708"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Kristen Robinson"
       person_id: "pbp-kristenrobinson"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Dede Ayite"
       person_id: "22756"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Kristina Kloss"
       person_id: "64173"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "David Sanderson"
       person_id: "22248"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Maruti Evans"
       person_id: "pbp-marutievans"
   producers:
@@ -263,6 +271,9 @@ people:
     - role: "Advertising & Marketing"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Associate General Manager"
+      name: "Nathan Gehan"
+      person_id: "83920"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -272,6 +283,9 @@ people:
     - role: "Marketing"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -502,21 +516,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Scenic Design | Maruti Evans |
+| Assistant Scenic Design by | Maruti Evans |
 | Assistant Set Designer | Maruti Evans |
-| Associate Costume Design | Dede Ayite |
+| Associate Costume Design by | Dede Ayite |
 | Associate Costume Designer | Dede Ayite |
-| Associate Lighting Design | Kristina Kloss |
+| Associate Lighting Design by | Kristina Kloss |
 | Associate Lighting Designer | Kristina Kloss |
-| Associate Scenic Design | Kristen Robinson |
+| Associate Scenic Design by | Kristen Robinson |
 | Associate Set Designer | Kristen Robinson |
-| Associate Sound Design | David Sanderson |
+| Associate Sound Design by | David Sanderson |
 | Associate Sound Designer | David Sanderson |
+| Costume Designer | Riccardo Hernandez |
 | Hair Design | Paul Huntley |
 | Hair Designer | Paul Huntley |
 | Lighting Design | Jules Fisher, Peggy Eisenhauer |
 | Lighting Designer | Jules Fisher, Peggy Eisenhauer |
 | Scenic & Costume Design | Riccardo Hernandez |
+| Scenic Designer | Riccardo Hernandez |
 | Sound Design | David Van+Tieghem |
 | Sound Designer | David Van+Tieghem |
 | costume and scenic designer | Riccardo Hernandez |
@@ -537,11 +553,13 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Serino Coyne |
 | Advertising & Marketing | Serino Coyne |
+| Associate General Manager | Nathan Gehan |
 | Company Manager | Jeff Klein |
 | General Manager | Bespoke Theatricals |
 | General Press Representative | Aperture Public Relations |
 | Marketing | Serino Coyne |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Jim Byk, Kelly Guiod |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Jill Cordle |
 | Props & Set Dressing | Faye Armon-Troncoso |
 | Stage Manager | Morgan R Holbrook |

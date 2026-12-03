@@ -639,7 +639,7 @@ people:
       name: "Glen Kelly"
       person_id: "40925"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Michael Gibson"
       person_id: "78695"
     - department: "music"
@@ -686,6 +686,10 @@ people:
       role: "Assistant Director"
       name: "Michael Unger"
       person_id: "79246"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Chris Peterson"
+      person_id: "17758"
     - department: "design"
       role: "hair designer"
       name: "David Brian Brown"
@@ -775,15 +779,15 @@ people:
       name: "Tony Walton"
       person_id: "105987"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Larry Gruber"
       person_id: "64710"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Daniel Kuchar"
       person_id: "20973"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Jane Mancini"
       person_id: "52672"
     - department: "design"
@@ -791,11 +795,11 @@ people:
       name: "William Ivey Long"
       person_id: "110901"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Lynn Bowling"
       person_id: "70412"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Martha Bromelmeier"
       person_id: "75048"
     - department: "design"
@@ -807,7 +811,7 @@ people:
       name: "Tony Meola"
       person_id: "105935"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Marie Renee Foucher"
       person_id: "73672"
     - department: "design"
@@ -922,12 +926,18 @@ people:
     - role: "General Manager"
       name: "Marvin A. Krauss Associates, Inc."
       person_id: "ibdbp-marvinakraussassociatesinc"
+    - role: "Assistant Company Manager"
+      name: "Craig Clare"
+      person_id: "19961"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
+    - role: "Assistant to Mr. Kaczorowski"
+      name: "Philip Rosenberg"
+      person_id: "89833"
     - role: "Head Props"
       name: "Laura Koch"
       person_id: "64949"
@@ -1079,6 +1089,10 @@ people:
     - instrument: "Woodwind"
       performer: "Ken Berger"
       person_id: "63137"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Alexander Vselensky"
+      person_id: "2721"
       chair: null
     - instrument: "Violin"
       performer: "Alexander Vselensky"
@@ -1870,9 +1884,9 @@ No guest appearances recorded.
 | Incidental Music Arrangements | Glen Kelly |
 | Incidental music arrangements by | Glen Kelly |
 | Lyricist | Fred Ebb |
-| Music orchestrated by | Michael Gibson |
 | Musical Director | David Loud |
 | Orchestrations | Michael Gibson |
+| Orchestrator | Michael Gibson |
 | Vocal Arrangements | David Loud |
 | Vocal arrangements by | David Loud |
 | associate conductor | "i" James Moore |
@@ -1887,6 +1901,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Michael Unger |
+| Associate Choreographed by | Chris Peterson |
 | Associate Choreographer | Chris Peterson |
 | Choreographer | Susan Stroman |
 | Director | Scott Ellis |
@@ -1900,11 +1915,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Designer | Martha Bromelmeier |
-| Assistant Scenic Design | Daniel Kuchar, Jane Mancini, Larry Gruber |
+| Assistant Scenic Design by | Daniel Kuchar, Jane Mancini, Larry Gruber |
 | Assistant Scenic Designer | Daniel Kuchar, Jane Mancini, Larry Gruber |
-| Assistant Sound Design | Marie Renee Foucher |
+| Assistant Sound Design by | Marie Renee Foucher |
 | Assistant Sound Designer | Marie Renee Foucher |
-| Associate Costume Design | Lynn Bowling, Martha Bromelmeier |
+| Associate Costume Design by | Lynn Bowling, Martha Bromelmeier |
 | Associate Costume Designer | Lynn Bowling |
 | Associate Lighting Designer | Amy Appleyard |
 | Costume Design | William Ivey Long |
@@ -1942,8 +1957,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Assistant Company Manager | Craig Clare |
 | Assistant Dance Captain | Angelique Ilo, Scott Taylor |
 | Assistant Stage Manager | James Marr |
+| Assistant to Mr. Kaczorowski | Philip Rosenberg |
 | Casting | Johnson Liff Associates |
 | Company Manager | Carl Pasbjerg |
 | Dance Captain | Chris Peterson |
@@ -1979,7 +1996,7 @@ No guest appearances recorded.
 | Bass | Robert Renino |
 | Bass Trombone / Tuba | Earl McIntyre |
 | Cello | Jennifer Langham |
-| Concert Master | Sasha Vselensky |
+| Concert Master | Alexander Vselensky, Sasha Vselensky |
 | Drums | Bruce Doctor |
 | French Horn | Anita Miller, Roger Wendt |
 | Guitar / Banjo | Greg Utzig |

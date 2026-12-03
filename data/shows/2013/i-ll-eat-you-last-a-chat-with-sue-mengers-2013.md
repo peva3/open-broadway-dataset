@@ -158,31 +158,31 @@ people:
       name: "Fitz Patton"
       person_id: "33792"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Orit Carroll"
       person_id: "ibdbp-oritcarroll"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Jeffrey Hinchee"
       person_id: "54304"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Michelle Matland"
       person_id: "79433"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Craig Stelzenmuller"
       person_id: "19997"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Joshua Reid"
       person_id: "60369"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Alex Hawthorn"
       person_id: "2495"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Lauren Alvarez"
       person_id: "65057"
   producers:
@@ -274,9 +274,6 @@ people:
     - role: "Website Design & Online Marketing"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
-    - role: "Properties"
-      name: "Kathy Fabian"
-      person_id: "62715"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -286,9 +283,15 @@ people:
     - role: "Marketing"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
-    - role: "Website Design & Online Marketing Associate"
+    - role: "Online Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Online Marketing Associate"
       name: "Mark Seeley"
       person_id: "ibdbp-markseeley"
+    - role: "Properties"
+      name: "Kathy Fabian"
+      person_id: "62715"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -526,15 +529,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Scenic Design | Lauren Alvarez |
+| Assistant Scenic Design by | Lauren Alvarez |
 | Assistant Scenic Designer | Lauren Alvarez |
-| Associate Costume Design | Michelle Matland |
+| Associate Costume Design by | Michelle Matland |
 | Associate Costume Designer | Michelle Matland |
-| Associate Lighting Design | Craig Stelzenmuller |
+| Associate Lighting Design by | Craig Stelzenmuller |
 | Associate Lighting Designer | Craig Stelzenmuller |
-| Associate Scenic Design | Jeffrey Hinchee, Orit Carroll |
+| Associate Scenic Design by | Jeffrey Hinchee, Orit Carroll |
 | Associate Scenic Designer | Jeffrey Hinchee, Orit Jacoby Carroll |
-| Associate Sound Design | Alex Hawthorn, Joshua Reid |
+| Associate Sound Design by | Alex Hawthorn, Joshua Reid |
 | Associate Sound Designer | Alex Hawthorn, Joshua Reid |
 | Costume Design | Ann Roth |
 | Costume Designer | Ann Roth |
@@ -568,6 +571,8 @@ No music credits recorded.
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Aperture Public Relations |
 | Marketing | Serino Coyne |
+| Online Marketing | Serino Coyne |
+| Online Marketing Associate | Mark Seeley |
 | Press Representative | Aaron Meier, Adrian Bryan Brown, Boneau  Bryan Brown, Kelly Guiod |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | William Joseph Barnes |
@@ -575,7 +580,6 @@ No music credits recorded.
 | Props | Kathy FabianPropstar |
 | Stage Manager | Laurie Goldfeder |
 | Website Design & Online Marketing | Serino Coyne |
-| Website Design & Online Marketing Associate | Mark Seeley |
 | general manager | Ltd. 101 Productions |
 | production stage manager | Juniper Street Productions |
 | stage manager | Laurie Goldfeder |

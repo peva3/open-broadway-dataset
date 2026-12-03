@@ -312,7 +312,7 @@ people:
       name: "Scott Lehrer"
       person_id: "99012"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "David Brian Brown"
       person_id: "21564"
     - department: "design"
@@ -320,15 +320,15 @@ people:
       name: "Ivana Primorac"
       person_id: "49142"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Matthew Pachtman"
       person_id: "76749"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Jennifer Schriever"
       person_id: "54603"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Will Pickens"
       person_id: "110030"
     - department: "design"
@@ -415,6 +415,9 @@ people:
     - role: "Advertising & Marketing"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Moving Light Programmer"
+      name: "Michael Hill"
+      person_id: "ibdbp-michaelhill"
     - role: "General Manager"
       name: "Stuart Thompson Productions"
       person_id: "101875"
@@ -984,16 +987,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to the Lighting Designer | Jacob Chasman-Beck |
-| Associate Costume Design | Matthew Pachtman |
+| Associate Costume Design by | Matthew Pachtman |
 | Associate Costume Designer | Matthew Pachtman |
-| Associate Lighting Design | Jennifer Schriever |
+| Associate Lighting Design by | Jennifer Schriever |
 | Associate Lighting Designer | Jen Schriever |
-| Associate Sound Design | Will Pickens |
+| Associate Sound Design by | Will Pickens |
 | Associate Sound Designer | Will Pickens |
 | Costume Design | Ann Roth |
 | Costume Designer | Ann Roth |
 | Hair & Wig Design | David Brian Brown |
-| Hair and Wig Design by | David Brian Brown |
+| Hair and Wig Designer | David Brian Brown |
 | Lighting Design | Brian MacDevitt |
 | Lighting Designer | Brian MacDevitt |
 | Make-Up Design | Ivana Primorac |
@@ -1026,6 +1029,7 @@ No guest appearances recorded.
 | Company Manager | Jennifer Hindman Kemp |
 | General Manager | Patrick Gracey, Stuart Thompson Productions |
 | Marketing | Serino Coyne |
+| Moving Light Programmer | Michael Hill |
 | Press Associate | Jim Byk |
 | Press Representative | Aperture Public Relations, Boneau  Bryan Brown, Chris Boneau, Jim Byk, Kelly Guiod |
 | Production Manager | Aurora Productions |

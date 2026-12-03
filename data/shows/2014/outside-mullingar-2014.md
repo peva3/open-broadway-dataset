@@ -239,27 +239,27 @@ people:
       name: "Fitz Patton"
       person_id: "33792"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Tom Watson"
       person_id: "105667"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Kacie Hultgren"
       person_id: "61681"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Patrick Bevilacqua"
       person_id: "87147"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Sean McCullough"
       person_id: "ibdbp-seanmccullough"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Kenneth Wills"
       person_id: "63482"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Justin Stasiw"
       person_id: "pbp-justinstasiw"
   producers:
@@ -336,6 +336,9 @@ people:
     - role: "Production Photographer"
       name: "Joan Marcus"
       person_id: "55972"
+    - role: "Lighting Programmer"
+      name: "John Wilson"
+      person_id: "58843"
     - role: "Production Manager"
       name: "Joshua Helman"
       person_id: "60357"
@@ -621,18 +624,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Sound Design | Justin Stasiw |
+| Assistant Sound Design by | Justin Stasiw |
 | Assistant Sound Designer | Justin Stasiw |
-| Associate Costume Design | Patrick Bevilacqua, Sean McCullough |
+| Associate Costume Design by | Patrick Bevilacqua, Sean McCullough |
 | Associate Costume Designer | Patrick Bevilacqua, Shawn McCulloch |
-| Associate Lighting Design | Kenneth Wills |
+| Associate Lighting Design by | Kenneth Wills |
 | Associate Lighting Designer | Ken Wills |
-| Associate Scenic Design | Kacie Hultgren |
+| Associate Scenic Design by | Kacie Hultgren |
 | Associate Scenic Designer | Kacie Hultgren |
 | Costume Design | Catherine Zuber |
 | Costume Designer | Catherine Zuber |
 | Hair & Wig Design | Tom Watson |
-| Hair and Wig Design by | Tom Watson |
+| Hair and Wig Designer | Tom Watson |
 | Lighting Design | Mark McCullough |
 | Lighting Designer | Mark McCullough |
 | Original Music & Sound Design | Fitz Patton |
@@ -664,6 +667,7 @@ No music credits recorded.
 | Company Manager | Erin Moeller |
 | Dialect Coach | Stephen Gabis |
 | General Press Representative | Aperture Public Relations |
+| Lighting Programmer | John Wilson |
 | MTC Associate General Manager | Lindsey Sag |
 | MTC General Manager | Florie Seery |
 | MTC Production Manager | Joshua Helman |

@@ -431,11 +431,11 @@ people:
       name: "Ira Gasman"
       person_id: "pbp-iragasman"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Don Sebesky"
       person_id: "24103"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Harold Wheeler"
       person_id: "43476"
     - department: "music"
@@ -506,6 +506,10 @@ people:
       role: "WestBeth Theatre Center Producing Director"
       name: "Arnold Engelman"
       person_id: "6706"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Linda Cholodenko"
+      person_id: "67728"
     - department: "design"
       role: "hair designer"
       name: "Bobby H Grayson"
@@ -623,15 +627,15 @@ people:
       name: "Robin Wagner"
       person_id: "95189"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "David Peterson"
       person_id: "22136"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Atkin Pace"
       person_id: "7542"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Thomas Peter Sarr"
       person_id: "104702"
     - department: "design"
@@ -639,11 +643,11 @@ people:
       name: "Martin Pakledinaz"
       person_id: "75332"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Markas Henry"
       person_id: "74854"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Laura Drawbaugh"
       person_id: "64892"
     - department: "design"
@@ -651,15 +655,15 @@ people:
       name: "Richard Pilbrow"
       person_id: "93041"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Dawn Chiang"
       person_id: "22479"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Michael Gottlieb"
       person_id: "78717"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Susan Chute"
       person_id: "102059"
     - department: "design"
@@ -667,15 +671,15 @@ people:
       name: "Peter Fitzgerald"
       person_id: "89144"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Janet Smith"
       person_id: "52948"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Richard Dunning"
       person_id: "92677"
     - department: "design"
-      role: "Assistant Hair Design"
+      role: "Assistant Hair Design by"
       name: "Bob Dente"
       person_id: "pbp-bobdente"
     - department: "design"
@@ -826,6 +830,24 @@ people:
     - role: "Press Agent"
       name: "The Jacksina Company"
       person_id: "103802"
+    - role: "Production Associate"
+      name: "Adam Epstein"
+      person_id: "pbp-adamepstein"
+    - role: "Production Associate"
+      name: "Michael Milton"
+      person_id: "78990"
+    - role: "Production Associate"
+      name: "Jeffrey Solis"
+      person_id: "54353"
+    - role: "Production Associate"
+      name: "Stuart Zimberg"
+      person_id: "101886"
+    - role: "Production Associate"
+      name: "Elaine Bayless"
+      person_id: "ibdbp-elainebayless"
+    - role: "Production Assistant"
+      name: "Patrick Janson"
+      person_id: "87205"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
@@ -1950,9 +1972,9 @@ No guest appearances recorded.
 | Conductor | Gordon Lowry Harrell |
 | Dance & Vocal Arrangements | Cy Coleman, Doug Katsaros |
 | Lyricist | Ira Gasman |
-| Music orchestrated by | Don Sebesky, Harold Wheeler |
 | Musical Director | Gordon Lowry Harrell |
 | Orchestrations | Don Sebesky, Harold Wheeler |
+| Orchestrator | Don Sebesky, Harold Wheeler |
 | Vocal arrangements by | Cy Coleman, Doug Katsaros |
 | vocal music arranger | Doug Katsaros |
 
@@ -1960,6 +1982,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Linda Cholodenko |
 | Assistant Choreographer | Linda Cholodenko |
 | Assistant to the Director | Jennifer Uphoff Gray |
 | Choreographer | Joey McKneely |
@@ -1976,17 +1999,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Laura Drawbaugh, Markas Henry |
+| Assistant Costume Design by | Laura Drawbaugh, Markas Henry |
 | Assistant Costume Designer | Laura Drawbaugh, Markas Henry |
-| Assistant Hair Design | Bob Dente |
+| Assistant Hair Design by | Bob Dente |
 | Assistant Hair Designer | Bob Dente |
-| Assistant Lighting Design | Michael Gottlieb, Susan Chute |
+| Assistant Lighting Design by | Michael Gottlieb, Susan Chute |
 | Assistant Lighting Designer | Michael Gottlieb, Susan Chute |
-| Assistant Scenic Design | Atkin Pace, David Peterson, Thomas Peter Sarr |
+| Assistant Scenic Design by | Atkin Pace, David Peterson, Thomas Peter Sarr |
 | Assistant Scenic Designer | Atkin Pace, David Peterson, Thomas Peter Sarr |
-| Assistant Sound Design | Janet Smith, Richard Dunning |
+| Assistant Sound Design by | Janet Smith, Richard Dunning |
 | Assistant Sound Designer | Janet Smith, Richard Dunning |
-| Associate Lighting Design | Dawn Chiang |
+| Associate Lighting Design by | Dawn Chiang |
 | Associate Lighting Designer | Dawn Chiang |
 | Costume Design | Martin Pakledinaz |
 | Costume Designer | Martin Pakledinaz |
@@ -2036,6 +2059,8 @@ No guest appearances recorded.
 | Musical Coordinator | John Miller |
 | Press Agent | The Jacksina Company |
 | Press Representative | Darrell Shipley, Elsa Wolthausen, Judy Jacksina, Kevin Blanchette, Laura Williams |
+| Production Assistant | Patrick Janson |
+| Production Associate | Adam Epstein, Elaine Bayless, Jeffrey Solis, Michael Milton, Stuart Zimberg |
 | Production Supervisor | Steven Zweigbaum |
 | Stage Manager | Àra Marx |
 | Synthesizer Programmer | Joseph Baker |

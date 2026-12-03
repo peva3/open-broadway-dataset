@@ -222,11 +222,19 @@ people:
       name: "Christopher Cronin"
       person_id: "18047"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Orit Carroll"
       person_id: "ibdbp-oritcarroll"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Assistant Scenic Design by"
+      name: "Jeffrey Hinchee"
+      person_id: "54304"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Michelle Matland"
+      person_id: "79433"
+    - department: "design"
+      role: "Associate Lighting Design by"
       name: "Jennifer Schriever"
       person_id: "54603"
   producers:
@@ -579,9 +587,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Scenic Design | Jeffrey Hinchee |
+| Assistant Scenic Design by | Jeffrey Hinchee |
 | Associate Costume Design | Michelle Matland |
-| Associate Lighting Design | Jen Schriever, Jennifer Schriever |
-| Associate Scenic Design | Orit Carroll, Orit Jacoby Carroll |
+| Associate Costume Design by | Michelle Matland |
+| Associate Lighting Design | Jen Schriever |
+| Associate Lighting Design by | Jennifer Schriever |
+| Associate Scenic Design | Orit Jacoby Carroll |
+| Associate Scenic Design by | Orit Carroll |
 | Costume Design | Ann Roth |
 | Costume Designer | Ann Roth |
 | Lighting Design | Brian MacDevitt |

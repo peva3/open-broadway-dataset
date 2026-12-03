@@ -378,7 +378,7 @@ people:
       name: "Stephen Sondheim"
       person_id: "101404"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Mary Mitchell Campbell"
       person_id: "76121"
     - department: "writing"
@@ -522,7 +522,7 @@ people:
       name: "Andrew Keister"
       person_id: "4733"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "David H Lawrence"
       person_id: "21808"
     - department: "design"
@@ -530,27 +530,27 @@ people:
       name: "Angelina Avallone"
       person_id: "5008"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Mary Hamrick"
       person_id: "75835"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Josh Zangen"
       person_id: "60336"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Sidney Shannon"
       person_id: "100167"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Paul Miller"
       person_id: "87847"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Bradley Clements"
       person_id: "12609"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Michael Bogden"
       person_id: "78478"
   producers:
@@ -681,6 +681,9 @@ people:
     - role: "Production Manager"
       name: "Hillary Blanken"
       person_id: "47063"
+    - role: "Synthesizer Programmer"
+      name: "Randy Cohen"
+      person_id: "91355"
     - role: "Press Representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
@@ -1211,9 +1214,9 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Stephen Sondheim |
 | Lyricist | Stephen Sondheim |
-| Music orchestrated by | Mary Mitchell Campbell |
 | Musical Supervisor | Mary Mitchell Campbell |
 | Orchestrations | Mary Mitchell Campbell |
+| Orchestrator | Mary Mitchell Campbell |
 | Resident Music Supervisor | Lynne Shankel |
 | composer | Stephen Sondheim |
 | musical supervisor | Mary Mitchell Campbell |
@@ -1233,22 +1236,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Bradley Clements |
+| Assistant Lighting Design by | Bradley Clements |
 | Assistant Lighting Designer | Bradley Clements |
-| Assistant Scenic Design | Josh Zangen |
+| Assistant Scenic Design by | Josh Zangen |
 | Assistant Scenic Designer | Josh Zangen |
-| Assistant Sound Design | Michael Bogden |
+| Assistant Sound Design by | Michael Bogden |
 | Assistant Sound Designer | Michael Bogden |
-| Associate Costume Design | Sidney Shannon |
+| Associate Costume Design by | Sidney Shannon |
 | Associate Costume Designer | Sidney Shannon |
-| Associate Lighting Design | Paul Miller |
+| Associate Lighting Design by | Paul Miller |
 | Associate Lighting Designer | Paul Miller |
-| Associate Scenic Design | Mary Hamrick |
+| Associate Scenic Design by | Mary Hamrick |
 | Associate Scenic Designer | Mary Hamrick |
 | Costume Design | Ann Hould Ward |
 | Costume Designer | Ann Hould Ward |
 | Hair and Wig Design | David H Lawrence |
-| Hair and Wig Design by | David H Lawrence |
+| Hair and Wig Designer | David H Lawrence |
 | Lighting Design | Thomas C Hase |
 | Lighting Designer | Thomas C Hase |
 | Make-Up Design | Angelina Avallone |
@@ -1295,6 +1298,7 @@ No guest appearances recorded.
 | Production Photographer | Paul Kolnik |
 | Production Stage Manager | Gary Mickelson |
 | Stage Manager | Newton Cole |
+| Synthesizer Programmer | Randy Cohen |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Claudia Lynch |
 | associate company manager | Jason Pelusio |

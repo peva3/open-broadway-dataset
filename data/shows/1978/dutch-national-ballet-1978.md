@@ -30,9 +30,240 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Unnamed role"
+    - character: "Performer"
+      performer: "Rudolf Nureyev"
+      person_id: "96779"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Maria Aradi"
+      person_id: "ibdbp-mariaaradi"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Laurel Benedict"
+      person_id: "ibdbp-laurelbenedict"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ad Berbers"
+      person_id: "ibdbp-adberbers"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Aina Bilkins"
+      person_id: "ibdbp-ainabilkins"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Joseph Carman"
+      person_id: "ibdbp-josephcarman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jan Willem de Roo"
+      person_id: "ibdbp-janwillemderoo"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dutch National Ballet"
+      person_id: "ibdbp-dutchnationalballet"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Han Ebbelaar"
+      person_id: "ibdbp-hanebbelaar"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Clint Farha"
+      person_id: "ibdbp-clintfarha"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Arnold Goores"
+      person_id: "ibdbp-arnoldgoores"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rowena Greenwood"
+      person_id: "ibdbp-rowenagreenwood"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Judith James"
+      person_id: "ibdbp-judithjames"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Henny Jurriens"
+      person_id: "ibdbp-hennyjurriens"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Leon Koning"
+      person_id: "ibdbp-leonkoning"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Liliane Kuyer"
+      person_id: "ibdbp-lilianekuyer"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Anja Licher"
+      person_id: "ibdbp-anjalicher"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
       performer: "David Loring"
       person_id: "22006"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Sonja Marchiolli"
+      person_id: "ibdbp-sonjamarchiolli"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Zoltan Peter"
+      person_id: "ibdbp-zoltanpeter"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Pieter Roowaan"
+      person_id: "ibdbp-pieterroowaan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Boudewijn Pleines"
+      person_id: "ibdbp-boudewijnpleines"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Alexandra Radius"
+      person_id: "ibdbp-alexandraradius"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Monique Sand"
+      person_id: "ibdbp-moniquesand"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Karin Schnabel"
+      person_id: "ibdbp-karinschnabel"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Francis Sinceretti"
+      person_id: "ibdbp-francissinceretti"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Hlif Svavarsdottir"
+      person_id: "ibdbp-hlifsvavarsdottir"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Valerie Valentine"
+      person_id: "ibdbp-valerievalentine"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rob van Woerkom"
+      person_id: "ibdbp-robvanwoerkom"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mea Venema"
+      person_id: "ibdbp-meavenema"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jeanette Vondersaar"
+      person_id: "ibdbp-jeanettevondersaar"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Wade Walthall"
+      person_id: "ibdbp-wadewalthall"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Carmela Zegarelli"
+      person_id: "ibdbp-carmelazegarelli"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Joanne Zimmerman"
+      person_id: "ibdbp-joannezimmerman"
       billing: null
       start: null
       end: null
@@ -42,76 +273,81 @@ people:
   standbys: []
   creative:
     - department: "music"
-      role: "Composer"
-      name: "Robert Schumann"
-      person_id: "ibdbp-robertschumann"
-    - department: "music"
-      role: "Composer"
-      name: "Riccardo Drigo"
-      person_id: "ibdbp-riccardodrigo"
-    - department: "music"
-      role: "Composer"
-      name: "Leon Minkus"
-      person_id: "ibdbp-leonminkus"
-    - department: "music"
-      role: "Composer"
-      name: "Richard Strauss"
-      person_id: "93176"
-    - department: "music"
-      role: "Composer"
-      name: "Claude Debussy"
-      person_id: "ibdbp-claudedebussy"
-    - department: "music"
-      role: "Composer"
-      name: "Roman Haubenstock-Ramati"
-      person_id: "ibdbp-romanhaubenstockramati"
+      role: "Conductor"
+      name: "André Presser"
+      person_id: "ibdbp-andrepresser"
     - department: "direction"
-      role: "Choreographer"
+      role: "\"Four Schumann Pieces\" choreographed by"
       name: "Hans van Manen"
       person_id: "ibdbp-hansvanmanen"
     - department: "direction"
-      role: "choreography by"
+      role: "\"Le Corsaire\" choreography by"
       name: "Marius Petipa"
       person_id: "ibdbp-mariuspetipa"
     - department: "direction"
-      role: "choreography by"
+      role: "\"Le Corsaire\" choreography by Marius Petipa after"
       name: "Jules Perrot"
       person_id: "ibdbp-julesperrot"
     - department: "direction"
-      role: "choreography by"
+      role: "\"Four Last Songs\" and \"About A Dark House\" choreography by"
       name: "Rudi van Dantzig"
       person_id: "ibdbp-rudivandantzig"
     - department: "direction"
-      role: "choreography by"
+      role: "\"Faun\" choreography by"
       name: "Toer van Schayk"
       person_id: "ibdbp-toervanschayk"
     - department: "design"
-      role: "Scenic Designer"
-      name: "Toer van Schayk"
-      person_id: "ibdbp-toervanschayk"
-    - department: "design"
-      role: "Costume Designer"
-      name: "Toer van Schayk"
-      person_id: "ibdbp-toervanschayk"
-    - department: "design"
-      role: "Lighting Designer"
-      name: "Toer van Schayk"
-      person_id: "ibdbp-toervanschayk"
-    - department: "design"
-      role: "Scenic Designer"
+      role: "\"Four Schumann Pieces\" scenic design by"
       name: "Jean-Paul Vroom"
       person_id: "ibdbp-jeanpaulvroom"
     - department: "design"
-      role: "Costume Designer"
+      role: "\"Four Schumann Pieces\" costume design by"
       name: "Jean-Paul Vroom"
       person_id: "ibdbp-jeanpaulvroom"
     - department: "design"
-      role: "Lighting Designer"
+      role: "\"Four Schumann Pieces\" lighting design by"
       name: "Charles Bristow"
       person_id: "ibdbp-charlesbristow"
-  producers: []
+    - department: "design"
+      role: "\"Four Last Songs,\" \"Faun,\" and \"About a Dark Horse\" scenic design by"
+      name: "Toer van Schayk"
+      person_id: "ibdbp-toervanschayk"
+    - department: "design"
+      role: "\"Four Last Songs,\" \"Faun,\" and \"About a Dark Horse\" costume design by"
+      name: "Toer van Schayk"
+      person_id: "ibdbp-toervanschayk"
+    - department: "design"
+      role: "\"Four Last Songs\" lighting design by"
+      name: "Toer van Schayk"
+      person_id: "ibdbp-toervanschayk"
+  producers:
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "S. A. Gorlinsky"
+      person_id: "pbp-sagorlinsky"
+    - role: "Executive Producer"
+      name: "Lillian Libman"
+      person_id: "67448"
   crew: []
-  orchestra: []
+  orchestra:
+    - instrument: "Violin"
+      performer: "Nadia Koutzen"
+      person_id: "83297"
+      chair: null
+    - instrument: "Violin"
+      performer: "Chris Sander"
+      person_id: "ibdbp-chrissander"
+      chair: null
+    - instrument: "Viola"
+      performer: "Linda Moss"
+      person_id: "ibdbp-lindamoss"
+      chair: null
+    - instrument: "Cello"
+      performer: "Ann Calahan"
+      person_id: "ibdbp-anncalahan"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -153,7 +389,6 @@ flags:
 gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -196,7 +431,40 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Unnamed role | David Loring |
+| Performer | David Loring |
+| Performer | Rudolf Nureyev |
+| Performer | Ad Berbers |
+| Performer | Aina Bilkins |
+| Performer | Alexandra Radius |
+| Performer | Anja Licher |
+| Performer | Arnold Goores |
+| Performer | Boudewijn Pleines |
+| Performer | Carmela Zegarelli |
+| Performer | Clint Farha |
+| Performer | Dutch National Ballet |
+| Performer | Francis Sinceretti |
+| Performer | Han Ebbelaar |
+| Performer | Henny Jurriens |
+| Performer | Hlif Svavarsdottir |
+| Performer | Jan Willem de Roo |
+| Performer | Jeanette Vondersaar |
+| Performer | Joanne Zimmerman |
+| Performer | Joseph Carman |
+| Performer | Judith James |
+| Performer | Karin Schnabel |
+| Performer | Laurel Benedict |
+| Performer | Leon Koning |
+| Performer | Liliane Kuyer |
+| Performer | Maria Aradi |
+| Performer | Mea Venema |
+| Performer | Monique Sand |
+| Performer | Pieter Roowaan |
+| Performer | Rob van Woerkom |
+| Performer | Rowena Greenwood |
+| Performer | Sonja Marchiolli |
+| Performer | Valerie Valentine |
+| Performer | Wade Walthall |
+| Performer | Zoltan Peter |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -216,26 +484,35 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Composer | Claude Debussy, Leon Minkus, Riccardo Drigo, Richard Strauss, Robert Schumann, Roman Haubenstock-Ramati |
+| Conductor | André Presser |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
-| Choreographer | Hans van Manen |
-| choreography by | Jules Perrot, Marius Petipa, Rudi van Dantzig, Toer van Schayk |
+| "Faun" choreography by | Toer van Schayk |
+| "Four Last Songs" and "About A Dark House" choreography by | Rudi van Dantzig |
+| "Four Schumann Pieces" choreographed by | Hans van Manen |
+| "Le Corsaire" choreography by | Marius Petipa |
+| "Le Corsaire" choreography by Marius Petipa after | Jules Perrot |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
-| Costume Designer | Jean-Paul Vroom, Toer van Schayk |
-| Lighting Designer | Charles Bristow, Toer van Schayk |
-| Scenic Designer | Jean-Paul Vroom, Toer van Schayk |
+| "Four Last Songs" lighting design by | Toer van Schayk |
+| "Four Last Songs," "Faun," and "About a Dark Horse" costume design by | Toer van Schayk |
+| "Four Last Songs," "Faun," and "About a Dark Horse" scenic design by | Toer van Schayk |
+| "Four Schumann Pieces" costume design by | Jean-Paul Vroom |
+| "Four Schumann Pieces" lighting design by | Charles Bristow |
+| "Four Schumann Pieces" scenic design by | Jean-Paul Vroom |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Executive Producer | Lillian Libman |
+| Producer | James M Nederlander, S. A. Gorlinsky |
 
 ## Stage Crew
 
@@ -243,7 +520,11 @@ No stage crew credits recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Cello | Ann Calahan |
+| Viola | Linda Moss |
+| Violin | Chris Sander, Nadia Koutzen |
 
 ## Other Credits
 
@@ -269,7 +550,6 @@ No plot summary recorded.
 
 - Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

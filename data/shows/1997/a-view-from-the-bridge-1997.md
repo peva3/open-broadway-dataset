@@ -690,6 +690,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Technical Supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -1381,6 +1384,7 @@ No guest appearances recorded.
 | Production Stage Manager | James Harker, Nancy Harrington |
 | Roundabout General Manager | Ellen Richard |
 | Stage Manager | Shawn Senavinin |
+| Technical Supervisor | Gene O'Donovan |
 | advertising | Inc. Serino Coyne |
 | casting | Julie Tucker |
 | company manager | Denys Baker |

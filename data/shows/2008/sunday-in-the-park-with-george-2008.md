@@ -375,7 +375,7 @@ people:
       name: "Caroline Humphris"
       person_id: "14922"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Jason Carr"
       person_id: "53111"
     - department: "music"
@@ -607,7 +607,7 @@ people:
       name: "The Knifedge Creative Network"
       person_id: "pbp-theknifedgecreativenetwork"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Tom Watson"
       person_id: "105667"
     - department: "design"
@@ -615,7 +615,19 @@ people:
       name: "Angelina Avallone"
       person_id: "5008"
     - department: "design"
-      role: "Production Projection Engineer, Media Programmer and Previsualization & Projection Strategy"
+      role: "Associate Costume Design by"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Paul Toben"
+      person_id: "88046"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Nick Borisjuk"
+      person_id: "84646"
+    - department: "design"
+      role: "Projection Strategy"
       name: "Sam Hopkins"
       person_id: "98111"
   producers:
@@ -746,6 +758,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Moving Light Programmer"
+      name: "David Arch"
+      person_id: "21499"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -1471,10 +1486,10 @@ No guest appearances recorded.
 | Conductor | Caroline Humphris, Tom Murray |
 | Lyricist | Stephen Sondheim |
 | Music Director | Caroline Humphris |
-| Music orchestrated by | Jason Carr |
 | Musical Director | Caroline Humphris |
 | Musical Supervisor | Caroline Humphris |
 | Orchestrations | Jason Carr |
+| Orchestrator | Jason Carr |
 | lyricist | Stephen Sondheim |
 | musical director | Caroline Humphris |
 | orchestrator | Jason Carr |
@@ -1514,19 +1529,22 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant to the Scenic/Costume Designer, UK | Julie Bowles, Machiko Weston, Sarah Cant |
 | Associate Costume Design | Matthew Pachtman |
+| Associate Costume Design by | Matthew Pachtman |
 | Associate Lighting Design | Paul Toben |
+| Associate Lighting Design by | Paul Toben |
 | Associate Sound Design | Nick Borisjuk |
+| Associate Sound Design by | Nick Borisjuk |
 | Costume Design | David Farley |
 | Costume Designer | David Farley |
 | Hair Design | Tom Watson |
-| Hair and Wig Design by | Tom Watson |
+| Hair and Wig Designer | Tom Watson |
 | Lighting Design | Ken Billington |
 | Lighting Designer | Ken Billington |
 | Make-Up Design | Angelina Avallone |
 | Make-up Designer | Angelina Avallone |
-| Production Projection Engineer, Media Programmer and Previsualization & Projection Strategy | Sam Hopkins |
 | Projection Design | Timothy Bird |
 | Projection Designer | The Knifedge Creative Network, Timothy Bird |
+| Projection Strategy | Sam Hopkins |
 | Scenic Designer | David Farley |
 | Sound Design | Sebastian Frost |
 | Sound Designer | Sebastian Frost |
@@ -1566,6 +1584,7 @@ No guest appearances recorded.
 | Dialect Coach | Kate Wilson |
 | General Press Representative | Aperture Public Relations |
 | Interactive Marketing | Damian Bazadona, Joey Oliva, John Lanasa, Ryan Klink, Situation Interactive, Situation Marketing |
+| Moving Light Programmer | David Arch |
 | Musical Coordinator | John Miller |
 | Press Representative | Adrian Bryan Brown, Amy Kass, Boneau  Bryan Brown, Jessica Johnson, Matt Polk |
 | Production Stage Manager | Peter Hanson |

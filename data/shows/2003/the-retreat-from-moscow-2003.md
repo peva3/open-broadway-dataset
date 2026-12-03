@@ -211,13 +211,29 @@ people:
       name: "John Gromada"
       person_id: "57599"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Eric Renschler"
       person_id: "31232"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Costume Design by"
+      name: "Wade Laboissonniere"
+      person_id: "108752"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Jason Lyons"
+      person_id: "53155"
+    - department: "design"
+      role: "Assistant Lighting Design by"
       name: "Anne E. McMills"
       person_id: "ibdbp-anneemcmills"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Sten Severson"
+      person_id: "101103"
     - department: "design"
       role: "Assistant to the Lighting Designer"
       name: "Rachel Eichorn"
@@ -326,6 +342,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Assistant to Stuart Thompson"
+      name: "Caroline Prugh"
+      person_id: "14952"
     - role: "General Press Representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
@@ -673,10 +692,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Wade Laboissonniere |
-| Assistant Lighting Design | Anne E. McMills, Anne McMills, Jason Lyons |
+| Assistant Costume Design by | Wade Laboissonniere |
+| Assistant Lighting Design | Anne McMills, Jason Lyons |
+| Assistant Lighting Design by | Anne E. McMills, Jason Lyons |
 | Assistant Sound Design | Christopher Cronin, Sten Severson |
+| Assistant Sound Design by | Christopher Cronin, Sten Severson |
 | Assistant to the Lighting Designer | Rachel Eichorn |
-| Associate Scenic Design | Eric Renschler |
+| Associate Scenic Design by | Eric Renschler |
 | Costume Design | Jane Greenwood |
 | Costume Designer | Jane Greenwood |
 | Lighting Design | Brian MacDevitt |
@@ -708,6 +730,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
+| Assistant to Stuart Thompson | Caroline Prugh |
 | Associate Company Manager | Matthew Aibel |
 | Casting | Daniel Swee |
 | General Manager | James Triner, Stuart Thompson Productions |

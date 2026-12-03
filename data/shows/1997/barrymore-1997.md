@@ -170,15 +170,19 @@ people:
       name: "Peter Eastman"
       person_id: "89124"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Associate Costume Design by"
+      name: "Mitchell Bloom"
+      person_id: "81186"
+    - department: "design"
+      role: "Assistant Scenic Design by"
       name: "Hyun Joo Kim"
       person_id: "47849"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "James Schuette"
       person_id: "52137"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Traci Klainer McDonnell"
       person_id: "106053"
   producers:
@@ -255,15 +259,9 @@ people:
     - role: "Company Manager"
       name: "David Turner"
       person_id: "22366"
-    - role: "Livent Sr. VP, Casting & Creative Affairs"
-      name: "Marty Bell"
-      person_id: "pbp-martybell"
     - role: "Casting"
       name: "Arnold Mungioli"
       person_id: "ibdbp-arnoldmungioli"
-    - role: "Advertising"
-      name: "LeDonne, Wilner, & Weiner, Inc."
-      person_id: "ibdbp-ledonnewilnerweinerinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -609,9 +607,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Traci Klainer, Traci Klainer McDonnell |
-| Assistant Scenic Design | Hyun Joo Kim, James Schuette |
+| Assistant Lighting Design | Traci Klainer |
+| Assistant Lighting Design by | Traci Klainer McDonnell |
+| Assistant Scenic Design by | Hyun Joo Kim, James Schuette |
 | Associate Costume Design | Mitchell Bloom |
+| Associate Costume Design by | Mitchell Bloom |
 | Associate Designer | Peter Eastman |
 | Costume Design | Santo Loquasto |
 | Costume Designer | Santo Loquasto |
@@ -640,13 +640,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
 | Associate Press Representative | Wayne Wolfe |
 | Casting | Arnold J. Mungioli, Arnold Mungioli, Beth Russell, Mark Simon |
 | Company Manager | David Turner, Devin Keudell |
 | General Manager | Frank P Scardino, Frank Scardino |
 | General Press Representative | Mary Bryant |
-| Livent Sr. VP, Casting & Creative Affairs | Marty Bell |
 | Livent Tour Press Representative | Eleanor Goldhar |
 | Production Stage Manager | Susan Konynenburg |
 | Stage Manager | Jim Semmelman |

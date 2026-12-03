@@ -414,7 +414,7 @@ people:
       name: "Stephen Sondheim"
       person_id: "101404"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Jonathan Tunick"
       person_id: "59210"
     - department: "writing"
@@ -473,6 +473,14 @@ people:
       role: "Center Theatre Group / Ahmanson Theatre Artistic and Producing Director"
       name: "Gordon Davidson"
       person_id: "41263"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Lisa Shriver"
+      person_id: "68054"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Jennifer Copaken"
+      person_id: "pbp-jennifercopaken"
     - department: "design"
       role: "assistant costume designer"
       name: "Amanda Whidden"
@@ -630,7 +638,7 @@ people:
       name: "Elaine J McCarthy"
       person_id: "28888"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Tom Watson"
       person_id: "105667"
     - department: "design"
@@ -638,45 +646,45 @@ people:
       name: "Kate Best"
       person_id: "61989"
     - department: "design"
+      role: "Associate Costume Design by"
+      name: "Devon Painter"
+      person_id: "23208"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Michael Sharpe"
+      person_id: "79166"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Amanda Whidden"
+      person_id: "4208"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Chris Peterson"
+      person_id: "17758"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Jason Lyons"
+      person_id: "53155"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Yael Lubetzky"
+      person_id: "112207"
+    - department: "design"
+      role: "Assistant Projection Design by"
+      name: "Randolph S Briggs"
+      person_id: "91337"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Fitz Patton"
+      person_id: "33792"
+    - department: "design"
       role: "Assistant to the Scenic Designer"
       name: "Douglas R Rogers"
       person_id: "25734"
     - department: "design"
-      role: "Associate Costume Design"
-      name: "Devon Painter"
-      person_id: "23208"
-    - department: "design"
-      role: "Associate Costume Design"
-      name: "Michael Sharpe"
-      person_id: "79166"
-    - department: "design"
-      role: "Assistant Costume Design"
-      name: "Amanda Whidden"
-      person_id: "4208"
-    - department: "design"
-      role: "Assistant Costume Design"
-      name: "Chris Peterson"
-      person_id: "17758"
-    - department: "design"
       role: "Assistant to the Costume Designer"
       name: "Elizabeth Niemczyk"
       person_id: "29696"
-    - department: "design"
-      role: "Associate Lighting Design"
-      name: "Jason Lyons"
-      person_id: "53155"
-    - department: "design"
-      role: "Assistant Lighting Design"
-      name: "Yael Lubetzky"
-      person_id: "112207"
-    - department: "design"
-      role: "Assistant Projection Design"
-      name: "Randolph S Briggs"
-      person_id: "91337"
-    - department: "design"
-      role: "Assistant Sound Design"
-      name: "Fitz Patton"
-      person_id: "33792"
   producers:
     - role: "executive producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -709,7 +717,7 @@ people:
       name: "Dodger Theatricals"
       person_id: "23694"
     - role: "Producer"
-      name: "TheatreDreams/AEG Live"
+      name: "TheatreDreams / AEG Live"
       person_id: "ibdbp-theatredreamsaeglive"
     - role: "Executive Producer"
       name: "Dodger Management Group (Sally Campbell Morse, Robert C. Strickstein)"
@@ -826,6 +834,18 @@ people:
     - role: "Stage Manager"
       name: "David Hyslop"
       person_id: "21874"
+    - role: "Automated Lighting Programmer"
+      name: "David Arch"
+      person_id: "21499"
+    - role: "Technical Supervisor"
+      name: "Elliot Bertoni"
+      person_id: "ibdbp-elliotbertoni"
+    - role: "Technical Supervisor"
+      name: "Jarid Sumner"
+      person_id: "ibdbp-jaridsumner"
+    - role: "Music Contractor"
+      name: "Ron Sell"
+      person_id: "95686"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -1683,9 +1703,9 @@ No guest appearances recorded.
 | Composer | Stephen Sondheim |
 | Conductor | Paul Gemignani |
 | Lyricist | Stephen Sondheim |
-| Music orchestrated by | Jonathan Tunick |
 | Musical Director | Paul Gemignani |
 | Orchestrations | Jonathan Tunick |
+| Orchestrator | Jonathan Tunick |
 | assistant conductor | Dan Riddle |
 | composer | Stephen Sondheim |
 | musical director | Paul Gemignani |
@@ -1695,6 +1715,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Jennifer Copaken, Lisa Shriver |
 | Assistant Choreographer | Jennifer Copaken, Lisa Shriver |
 | Assistant Director | John Maloney |
 | Center Theatre Group / Ahmanson Theatre Artistic and Producing Director | Gordon Davidson |
@@ -1711,26 +1732,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Amanda Whidden, Chris Peterson |
+| Assistant Costume Design by | Amanda Whidden, Chris Peterson |
 | Assistant Costume Designer | Amanda Whidden, Chris Peterson |
 | Assistant Hair Designer | Charles G LaPointe |
-| Assistant Lighting Design | Yael Lubetzky |
+| Assistant Lighting Design by | Yael Lubetzky |
 | Assistant Lighting Designer | Yael Lubetzky |
-| Assistant Projection Design | Randolph S Briggs |
+| Assistant Projection Design by | Randolph S Briggs |
 | Assistant Projection Designer | Randolph S Briggs |
-| Assistant Sound Design | Fitz Patton |
+| Assistant Sound Design by | Fitz Patton |
 | Assistant Sound Designer | Fitz Patton |
 | Assistant to the Costume Designer | Elizabeth Niemczyk |
 | Assistant to the Scenic Designer | Douglas R Rogers |
-| Associate Costume Design | Devon Painter, Michael Sharpe |
+| Associate Costume Design by | Devon Painter, Michael Sharpe |
 | Associate Costume Designer | Devon Painter, Michael Sharpe |
-| Associate Lighting Design | Jason Lyons |
+| Associate Lighting Design by | Jason Lyons |
 | Associate Lighting Designer | Jason Lyons |
 | Associate Sound Designer | Simon Matthews |
 | Costume Design | Susan Hilferty |
 | Costume Designer | Susan Hilferty |
 | Hair and Wig Design | Tom Watson |
-| Hair and Wig Design by | Tom Watson |
+| Hair and Wig Designer | Tom Watson |
 | Lighting Design | Brian MacDevitt |
 | Lighting Designer | Brian MacDevitt |
 | Make-Up Artist | Kate Best |
@@ -1763,7 +1784,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Lauren Mitchell |
 | Executive Producer | Dodger Management Group, Dodger Management Group (Sally Campbell Morse, Robert C. Strickstein) |
-| Producer | Dodger Theatricals, Joop Van+Den+Ende, Stage Holding, The+Dodgers, TheatreDreams, Inc., TheatreDreams/AEG Live |
+| Producer | Dodger Theatricals, Joop Van+Den+Ende, Stage Holding, The+Dodgers, TheatreDreams / AEG Live, TheatreDreams, Inc. |
 | associate producer | Lauren Mitchell |
 | executive producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Joop Van+Den+Ende |
@@ -1775,18 +1796,19 @@ No guest appearances recorded.
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Matthew Aibel |
 | Assistant Stage Manager | Scott Taylor Rollison |
+| Automated Lighting Programmer | David Arch |
 | Casting | Jim Carnahan |
 | Company Manager | Kimberly Kelley |
 | Dance Captain | Jennifer Malenke |
 | General Manager | Robert C Strickstein, Sally Campbell Morse |
 | Marketing | Dodger Marketing |
 | Marketing Consultant | Margery Singer |
-| Music Contractor | Ronald Sell |
+| Music Contractor | Ron Sell, Ronald Sell |
 | Press Associate | Amy Jacobs, Juliana Hannett, Susanne Tighe |
 | Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Production Supervisor | Beverley Randolph |
 | Stage Manager | David Hyslop, Lisa Dawn Cave |
-| Technical Supervisor | Tech Production Services, Inc. |
+| Technical Supervisor | Elliot Bertoni, Jarid Sumner, Tech Production Services, Inc. |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Matthew Aibel |
 | assistant stage manager | Scott Taylor Rollison |

@@ -1254,6 +1254,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Eddie"
+      performer: "Paul HeeSang Miller"
+      person_id: "87683"
+      covers: null
+      start: null
+      end: null
     - character: "Donna Sheridan, Tanya"
       performer: "Carol Linnea Johnson"
       person_id: "pbp-carollinneajohnson"
@@ -1275,12 +1281,6 @@ people:
     - character: "Rosie, Tanya, Donna Sheridan"
       performer: "Corinne Melançon"
       person_id: "pbp-corinnemelancon"
-      covers: null
-      start: null
-      end: null
-    - character: "Eddie"
-      performer: "Paul HeeSang Miller"
-      person_id: "87683"
       covers: null
       start: null
       end: null
@@ -1728,21 +1728,33 @@ people:
       name: "Benny Andersson"
       person_id: "pbp-bennyandersson"
     - department: "music"
+      role: "Composer"
+      name: "Björn Ulvaeus"
+      person_id: "pbp-bjornulvaeus"
+    - department: "music"
       role: "Lyricist"
       name: "Benny Andersson"
       person_id: "pbp-bennyandersson"
+    - department: "music"
+      role: "Lyricist"
+      name: "Björn Ulvaeus"
+      person_id: "pbp-bjornulvaeus"
     - department: "music"
       role: "Musical Director"
       name: "David Holcenberg"
       person_id: "21853"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Benny Andersson"
       person_id: "pbp-bennyandersson"
     - department: "music"
-      role: "Associate Conductor"
-      name: "Rob Preuss"
-      person_id: "93618"
+      role: "Orchestrator"
+      name: "Björn Ulvaeus"
+      person_id: "pbp-bjornulvaeus"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Martin Koch"
+      person_id: "75291"
     - department: "writing"
       role: "bookwriter"
       name: "Catherine Johnson"
@@ -1763,6 +1775,10 @@ people:
       role: "Book Writer"
       name: "Catherine Johnson"
       person_id: "15397"
+    - department: "writing"
+      role: "Additional material by"
+      name: "Martin Koch"
+      person_id: "75291"
     - department: "direction"
       role: "choreographer"
       name: "Anthony Van+Laast"
@@ -1811,6 +1827,10 @@ people:
       role: "Associate Choreographer"
       name: "Janet Rothermel"
       person_id: "52939"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Nichola Treherne"
+      person_id: "84528"
     - department: "design"
       role: "sound designer"
       name: "Andrew Bruce"
@@ -1944,47 +1964,47 @@ people:
       name: "Paul Huntley"
       person_id: "87708"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Nancy Thun"
       person_id: "83600"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Jonathan Allen"
       person_id: "pbp-jonathanallen"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Lucy Gaiger"
       person_id: "pbp-lucygaiger"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Scott Traugott"
       person_id: "99074"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "David Holmes"
       person_id: "21855"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Ed McCarthy"
       person_id: "26599"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Andy Voller"
       person_id: "4914"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Brian Beasley"
       person_id: "12801"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "David Patridge"
       person_id: "22123"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Robert J Martin"
       person_id: "94291"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Jeffrey Lowney"
       person_id: "pbp-jeffreylowney"
   producers:
@@ -2214,6 +2234,12 @@ people:
     - role: "Company Manager"
       name: "Devin M Keudell"
       person_id: "23203"
+    - role: "Technical Supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
+    - role: "Musical Coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
     - role: "Casting"
       name: "Tara Rubin Casting"
       person_id: "103089"
@@ -2229,6 +2255,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
+    - role: "Production Assistant"
+      name: "Jason Trubitt"
+      person_id: "53204"
+    - role: "Production Assistant"
+      name: "Neveen Mahmoud"
+      person_id: "84467"
   orchestra:
     - instrument: "percussion"
       performer: "David Nyberg"
@@ -7049,17 +7081,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Conductor | Rob Preuss |
 | Associate Music Director | Rob Preuss, Steve Marzullo |
 | Associate Music Supervisor | David Holcenberg |
-| Composer | Benny Andersson |
+| Composer | Benny Andersson, Björn Ulvaeus |
 | Conductor | David Holcenberg, Rob Preuss, Wendy Bobbitt Cavett |
-| Lyricist | Benny Andersson |
+| Lyricist | Benny Andersson, Björn Ulvaeus |
 | Music Director | David Holcenberg, Rob Preuss, Wendy Bobbitt Cavett |
-| Music orchestrated by | Benny Andersson |
 | Musical Director | David Holcenberg |
 | Musical Supervisor | Martin Koch |
 | Orchestrations | Benny Andersson, Björn Ulvaeus |
+| Orchestrator | Benny Andersson, Björn Ulvaeus, Martin Koch |
 | conductor | David Holcenberg |
 | lyricist | BjÃ¶rn Ulvaeus |
 | musical supervisor | Martin Koch |
@@ -7069,6 +7100,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Nichola Treherne |
 | Associate Choreographer | Janet Rothermel, Nichola Treherne |
 | Associate Director | Martha Banta, Robert McQueen |
 | Choreographer | Anthony Van+Laast |
@@ -7084,19 +7116,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Robert J Martin |
+| Assistant Costume Design by | Robert J Martin |
 | Assistant Costume Designer | Angela Kahler, Brian Russman, Robert J Martin |
-| Assistant Lighting Design | Jeffrey Lowney |
+| Assistant Lighting Design by | Jeffrey Lowney |
 | Assistant Lighting Designer | Jeffrey Lowney |
-| Associate Costume Design | Lucy Gaiger, Scott Traugott |
+| Associate Costume Design by | Lucy Gaiger, Scott Traugott |
 | Associate Costume Designer | Lucy Gaiger, Scott Traugott |
 | Associate Hair Designer | Josh Marquette |
-| Associate Lighting Design | Andy Voller, David Holmes, Ed McCarthy |
+| Associate Lighting Design by | Andy Voller, David Holmes, Ed McCarthy |
 | Associate Lighting Designer | Andrew Voller, David Holmes, Ed McCarthy |
-| Associate Scenic Design | Jonathan Allen, Nancy Thun |
+| Associate Scenic Design by | Jonathan Allen, Nancy Thun |
 | Associate Scenic Designer (UK) | Jonathan Allen |
 | Associate Scenic Designer (US) | Nancy Thun |
-| Associate Sound Design | Brian Beasley, David Patridge |
+| Associate Sound Design by | Brian Beasley, David Patridge |
 | Associate Sound Designer | Brian Beasley, Brian Buchanan, David Patridge |
 | Lighting Design | Howard Harrison |
 | Lighting Designer | Howard Harrison |
@@ -7148,12 +7180,15 @@ No guest appearances recorded.
 | Marketing Direction | McCabes |
 | Marketing Direction (Worldwide) | McCabes |
 | Marketing US | TMG - The Marketing Group |
+| Musical Coordinator | Michael Keller |
 | Press Representative | Adrian Bryan Brown, Aperture Public Relations, Boneau  Bryan Brown, Jackie Green, Jennie Mamary, Joe Perrotta, Karalee Dawn, Kelly Guiod, Steven Padla |
+| Production Assistant | Jason Trubitt, Neveen Mahmoud |
 | Production Manager | Arthur P Siccardi |
 | Production Stage Manager | Andrew Fenton, Sherry Cohen |
 | Production Supervisor | Tom Capps |
 | Stage Manager | Dean R Greer, Lisa Buxbaum, Michael Pule, Sherry Cohen |
 | Synthesizer Programmer | Nick Gilpin |
+| Technical Supervisor | Arthur Siccardi |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Charlene Speyerer |
 | casting | Tara Rubin Casting |

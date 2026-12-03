@@ -353,7 +353,7 @@ people:
       name: "Shelton Becton"
       person_id: "99739"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Don Sebesky"
       person_id: "24103"
     - department: "music"
@@ -429,7 +429,7 @@ people:
       name: "Sheldon Epps"
       person_id: "99678"
     - department: "direction"
-      role: "Assistant Choreographer"
+      role: "Assistant Choreographed by"
       name: "Tyrone A Jackson"
       person_id: "106364"
     - department: "direction"
@@ -589,47 +589,47 @@ people:
       name: "Jason H Thompson"
       person_id: "53126"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "David H Lawrence"
       person_id: "21808"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Aimee B Dombo"
       person_id: "1486"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Jeremy W Foil"
       person_id: "54761"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Sarah Sophia Lidz"
       person_id: "98805"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Ryan O'Gara"
       person_id: "97551"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Amanda Bujak"
       person_id: "4169"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Wallace Flories"
       person_id: "108825"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Josh Liebert"
       person_id: "60312"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Robert Hanlon"
       person_id: "ibdbp-roberthanlon"
     - department: "design"
-      role: "Assistant Hair Design"
+      role: "Assistant Hair Design by"
       name: "Linda Rice"
       person_id: "67813"
     - department: "design"
-      role: "Assistant Make-Up Design"
+      role: "Assistant Make-Up Design by"
       name: "Oslyn Holder"
       person_id: "86286"
   producers:
@@ -787,9 +787,21 @@ people:
     - role: "Website Design & Internet Marketing"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Automated Lighting Programmer"
+      name: "David Arch"
+      person_id: "21499"
     - role: "Company Manager"
       name: "Mathew Sherr"
       person_id: "76519"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Music Preparation"
+      name: "Emily Grishman"
+      person_id: "30708"
+    - role: "Music Preparation"
+      name: "Katharine Edmonds"
+      person_id: "62160"
     - role: "Press Representative"
       name: "The Hartman Group"
       person_id: "103794"
@@ -1200,10 +1212,10 @@ No guest appearances recorded.
 | Music Arrangements | Rahn Coleman |
 | Music Director | Shelton Becton |
 | Music Supervisor | Rahn Coleman |
-| Music orchestrated by | Don Sebesky |
 | Musical Director | Shelton Becton |
 | Musical Supervisor | Rahn Coleman |
 | Orchestrations | Don Sebesky |
+| Orchestrator | Don Sebesky |
 | associate conductor | Joel Scott |
 | conductor | Shelton Becton |
 | musical supervisor | Rahn Coleman |
@@ -1213,7 +1225,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Choreographer | Tyrone A Jackson, Tyrone Jackson |
+| Assistant Choreographed by | Tyrone A Jackson |
+| Assistant Choreographer | Tyrone Jackson |
 | Choreographer | Birgitte Mutrux |
 | Co-Director | Floyd Mutrux, Sheldon Epps |
 | Director | Floyd Mutrux, Sheldon Epps |
@@ -1230,28 +1243,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Amanda Bujak |
+| Assistant Costume Design by | Amanda Bujak |
 | Assistant Costume Designer | Amanda Bujak |
-| Assistant Hair Design | Linda Rice |
+| Assistant Hair Design by | Linda Rice |
 | Assistant Hair Designer | Linda Rice |
-| Assistant Make-Up Design | Oslyn Holder |
+| Assistant Make-Up Design by | Oslyn Holder |
 | Assistant Projection Designer | Jeff Teeter, Resa Deverich |
 | Assistant Scenic Designer | Melissa Shakun |
-| Assistant Sound Design | Josh Liebert, Robert Hanlon |
+| Assistant Sound Design by | Josh Liebert, Robert Hanlon |
 | Assistant Sound Designer | Bob Hanlon, Josh Liebert |
-| Associate Costume Design | Sarah Sophia Lidz |
+| Associate Costume Design by | Sarah Sophia Lidz |
 | Associate Costume Designer | Sarah Sophia Lidz |
-| Associate Lighting Design | Ryan O'Gara |
+| Associate Lighting Design by | Ryan O'Gara |
 | Associate Lighting Designer | Ryan O'Gara |
 | Associate Make-Up Designer | Oslyn Holder |
-| Associate Scenic Design | Aimee B Dombo, Jeremy W Foil |
+| Associate Scenic Design by | Aimee B Dombo, Jeremy W Foil |
 | Associate Scenic Designer | Aimee B Dombo, Jeremy W Foil |
-| Associate Sound Design | Wallace Flories |
+| Associate Sound Design by | Wallace Flories |
 | Associate Sound Designer | Wallace Flores |
 | Costume Design | Lizz Wolf |
 | Costume Designer | Lizz Wolf |
 | Hair & Wig Design | David H Lawrence |
-| Hair and Wig Design by | David H Lawrence |
+| Hair and Wig Designer | David H Lawrence |
 | Lighting Design | Howell Binkley |
 | Lighting Designer | Howell Binkley |
 | Projection Design | Jason Thompson |
@@ -1296,6 +1309,7 @@ No guest appearances recorded.
 | Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Maia Sutton |
 | Assistant Stage Manager | Jason Brouillard |
+| Automated Lighting Programmer | David Arch |
 | Casting | Telsey + Company |
 | Company Manager | Mathew Sherr, Matthew Sherr |
 | Dance Captain | Erica Dorfler |
@@ -1303,7 +1317,8 @@ No guest appearances recorded.
 | General Press Representative | The Hartman Group |
 | Marketing | Anne Rippey, Type A Marketing |
 | Marketing Direction | Anne Rippey, Type A Marketing |
-| Music Preparation | Emily Grishman Music Preparation |
+| Music Preparation | Emily Grishman, Emily Grishman Music Preparation, Katharine Edmonds |
+| Musical Coordinator | John Miller |
 | Press Representative | Michael Hartman, Nicole Capatasto, The Hartman Group, Wayne Wolfe |
 | Production Stage Manager | Joshua Halperin |
 | Production/Technical Supervisor | Brian Lynch, Theatretech, Inc. |

@@ -57,6 +57,10 @@ people:
       role: "Additional Material"
       name: "Rob Tannenbaum"
       person_id: "pbp-robtannenbaum"
+    - department: "writing"
+      role: "Additional material by"
+      name: "Rob Tattenbaum"
+      person_id: "93627"
     - department: "direction"
       role: "director"
       name: "Peter Askin"
@@ -85,6 +89,10 @@ people:
       role: "Lighting Designer"
       name: "Kevin Adams"
       person_id: "63579"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Ben Stanton"
+      person_id: "9304"
   producers:
     - role: "producer"
       name: "Tate Entertainment Group"
@@ -159,21 +167,18 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
-    - role: "Production Stage Manager"
-      name: "Todd Grove"
-      person_id: "105228"
-    - role: "Stage Manager"
-      name: "Pat Sosnow"
-      person_id: "86869"
-    - role: "Press Representative"
-      name: "Bill Evans +Associates"
-      person_id: "11121"
+    - role: "Associate General Manager"
+      name: "Paul Morer Productions, Ltd."
+      person_id: "pbp-paulmorerproductionsltd"
     - role: "Advertising"
       name: "Weiner Associates"
       person_id: "ibdbp-weinerassociates"
     - role: "Advertising"
       name: "Jim Weiner"
       person_id: "55588"
+    - role: "Sound Consultant"
+      name: "Richard Fitzgerald"
+      person_id: "92720"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -396,6 +401,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Lighting Design | Ben Stanton |
+| Associate Lighting Design by | Ben Stanton |
 | Lighting Design | Kevin Adams |
 | Lighting Designer | Kevin Adams |
 | associate lighting designer | Ben Stanton |
@@ -413,16 +419,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Jim Weiner, Lawrence Weiner And Associates, Weiner Associates |
-| Associate General Manager | Paul Morer |
+| Associate General Manager | Paul Morer, Paul Morer Productions, Ltd. |
 | Company Manager | Jonathan Shulman |
 | General Manager | Entertainment Production Group |
 | General Press Representative | Bill Evans &amp; Associates |
 | Marketing | The Karpel Group |
 | Personal Publicity for Mr. Leguizamo | Ina Treciokas, Lisa Kussell |
-| Press Representative | Bill Evans +Associates, Jim Randolph, Terry M. Lilly |
-| Production Stage Manager | Pat Sosnow, Todd Grove |
-| Sound Consultant | T Richard Fitzgerald |
-| Stage Manager | Pat Sosnow |
+| Press Representative | Jim Randolph, Terry M. Lilly |
+| Production Stage Manager | Pat Sosnow |
+| Sound Consultant | Richard Fitzgerald, T Richard Fitzgerald |
 | advertising | Jim Weiner |
 | associate general manager | Paul Morer Productions |
 | company manager | Jonathan Shulman |

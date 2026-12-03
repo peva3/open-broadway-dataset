@@ -1507,9 +1507,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Kathryn Allison"
-      person_id: "ibdbp-kathrynallison"
+    - character: "Ensemble - ?"
+      performer: "Tyler Eisenreich"
+      person_id: "106342"
       billing: null
       start: null
       end: null
@@ -1600,74 +1600,92 @@ people:
       start: null
       end: null
     - character: "Understudy/Swing"
-      performer: "Antonette Cohen"
-      person_id: "pbp-antonettecohen"
+      performer: "Lauren Boyd"
+      person_id: "pbp-laurenboyd"
       covers: null
       start: null
       end: null
     - character: "Understudy/Swing"
-      performer: "Michael Di Liberto"
-      person_id: "pbp-michaeldiliberto"
+      performer: "Matt Farcher"
+      person_id: "76576"
       covers: null
       start: null
       end: null
     - character: "Understudy/Swing"
-      performer: "Tess Ferrell"
-      person_id: "pbp-tessferrell"
+      performer: "Lisa Finegold"
+      person_id: "67982"
       covers: null
       start: null
       end: null
     - character: "Understudy/Swing"
-      performer: "Jenny Florkowski"
-      person_id: "pbp-jennyflorkowski"
+      performer: "Tristan Hill"
+      person_id: "pbp-tristanhill"
       covers: null
       start: null
       end: null
     - character: "Understudy/Swing"
-      performer: "Marissa Lupp"
-      person_id: "pbp-marissalupp"
+      performer: "Jesse JP Johnson"
+      person_id: "55107"
       covers: null
       start: null
       end: null
     - character: "Understudy/Swing"
-      performer: "Lauren Sambataro"
-      person_id: "pbp-laurensambataro"
+      performer: "Kelsey Kaufman"
+      person_id: "pbp-kelseykaufman"
       covers: null
       start: null
       end: null
     - character: "Understudy/Swing"
-      performer: "Nicky Venditti"
-      person_id: "pbp-nickyvenditti"
+      performer: "Ryan Mac"
+      person_id: "pbp-ryanmac"
       covers: null
       start: null
       end: null
-    - character: "Elphaba"
-      performer: "Jennifer DiNoia"
-      person_id: "pbp-jenniferdinoia"
+    - character: "Understudy/Swing"
+      performer: "Zoë Marín-Larson"
+      person_id: "pbp-zoemarinlarson"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Micaela Martinez"
+      person_id: "pbp-micaelamartinez"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Hunter Mikles"
+      person_id: "pbp-huntermikles"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Dashi' Mitchell"
+      person_id: "pbp-dashimitchell"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "David Scott Purdy"
+      person_id: "pbp-davidscottpurdy"
       covers: null
       start: null
       end: null
     - character: "Glinda"
-      performer: "Brittney Johnson"
-      person_id: "13033"
+      performer: "Celia Hottenstein"
+      person_id: "pbp-celiahottenstein"
       covers: null
       start: null
       end: null
-    - character: "Madame Morrible"
-      performer: "Kathryn Allison"
-      person_id: "ibdbp-kathrynallison"
+    - character: "Elphaba"
+      performer: "Oluchi Nwaokorie"
+      person_id: "pbp-oluchinwaokorie"
       covers: null
       start: null
       end: null
-    - character: "Boq"
-      performer: "Larkin Bogan"
-      person_id: "64625"
-      covers: null
-      start: null
-      end: null
-    - character: "Chistery"
-      performer: "Stephen Carrasco"
-      person_id: "101219"
+    - character: "Witch's Mother, Midwife"
+      performer: "Ixchel Cuellar"
+      person_id: "pbp-ixchelcuellar"
       covers: null
       start: null
       end: null
@@ -1683,27 +1701,21 @@ people:
       covers: null
       start: null
       end: null
-    - character: "Glinda"
-      performer: "Celia Hottenstein"
-      person_id: "pbp-celiahottenstein"
+    - character: "Chistery"
+      performer: "Stephen Hernandez"
+      person_id: "pbp-stephenhernandez"
       covers: null
       start: null
       end: null
-    - character: "Nessarose"
-      performer: "Courtney Iventosch"
-      person_id: "19906"
+    - character: "Boq"
+      performer: "Yando Lopez"
+      person_id: "pbp-yandolopez"
       covers: null
       start: null
       end: null
-    - character: "Madame Morrible"
-      performer: "Katie Ladner"
-      person_id: "62766"
-      covers: null
-      start: null
-      end: null
-    - character: "Glinda"
-      performer: "Lindsay K. Northen"
-      person_id: "pbp-lindsayknorthen"
+    - character: "Nessarose, Glinda"
+      performer: "Allsun O'Malley"
+      person_id: "pbp-allsunomalley"
       covers: null
       start: null
       end: null
@@ -1713,9 +1725,9 @@ people:
       covers: null
       start: null
       end: null
-    - character: "The Wonderful Wizard of Oz, Doctor Dillamond"
-      performer: "William Ryall"
-      person_id: "111426"
+    - character: "Madame Morrible"
+      performer: "MiMi Scardulla"
+      person_id: "pbp-mimiscardulla"
       covers: null
       start: null
       end: null
@@ -1725,15 +1737,21 @@ people:
       covers: null
       start: null
       end: null
-    - character: "Witch's Father, Ozian Official"
-      performer: "Cary Tedder"
-      person_id: "15211"
+    - character: "The Wonderful Wizard of Oz, Doctor Dillamond"
+      performer: "Michael Thatcher"
+      person_id: "pbp-michaelthatcher"
       covers: null
       start: null
       end: null
     - character: "Madame Morrible"
       performer: "Christianne Tisdale"
       person_id: "17846"
+      covers: null
+      start: null
+      end: null
+    - character: "Witch's Father, Ozian Official"
+      performer: "Michael Williams"
+      person_id: "79294"
       covers: null
       start: null
       end: null
@@ -1762,6 +1780,12 @@ people:
       start: null
       end: null
     - character: "Understudy/Swing"
+      performer: "Larkin Bogan"
+      person_id: "64625"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
       performer: "Angela Brydon"
       person_id: "4942"
       covers: null
@@ -1780,8 +1804,26 @@ people:
       start: null
       end: null
     - character: "Understudy/Swing"
+      performer: "Stephen Carrasco"
+      person_id: "101219"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
       performer: "Catherine Charlebois"
       person_id: "pbp-catherinecharlebois"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Antonette Cohen"
+      person_id: "pbp-antonettecohen"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Michael Di Liberto"
+      person_id: "pbp-michaeldiliberto"
       covers: null
       start: null
       end: null
@@ -1816,6 +1858,12 @@ people:
       start: null
       end: null
     - character: "Understudy/Swing"
+      performer: "Tess Ferrell"
+      person_id: "pbp-tessferrell"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
       performer: "Lori+Ann Ferreri"
       person_id: "68634"
       covers: null
@@ -1824,6 +1872,12 @@ people:
     - character: "Understudy/Swing"
       performer: "Adam Fleming"
       person_id: "774"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jenny Florkowski"
+      person_id: "pbp-jennyflorkowski"
       covers: null
       start: null
       end: null
@@ -1870,6 +1924,18 @@ people:
       start: null
       end: null
     - character: "Understudy/Swing"
+      performer: "Afra Hines"
+      person_id: "1255"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Clair Rachel Howell"
+      person_id: "pbp-clairrachelhowell"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
       performer: "Ryan Jackson"
       person_id: "pbp-ryanjackson"
       covers: null
@@ -1882,8 +1948,8 @@ people:
       start: null
       end: null
     - character: "Understudy/Swing"
-      performer: "Jesse JP Johnson"
-      person_id: "55107"
+      performer: "Alison Jantzie"
+      person_id: "3594"
       covers: null
       start: null
       end: null
@@ -1924,6 +1990,18 @@ people:
       start: null
       end: null
     - character: "Understudy/Swing"
+      performer: "Marissa Lupp"
+      person_id: "pbp-marissalupp"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Kevin Massey"
+      person_id: "63671"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
       performer: "Sterling Masters"
       person_id: "pbp-sterlingmasters"
       covers: null
@@ -1932,12 +2010,6 @@ people:
     - character: "Understudy/Swing"
       performer: "Emily Mechler"
       person_id: "30748"
-      covers: null
-      start: null
-      end: null
-    - character: "Understudy/Swing"
-      performer: "Dashi' Mitchell"
-      person_id: "pbp-dashimitchell"
       covers: null
       start: null
       end: null
@@ -1966,8 +2038,20 @@ people:
       start: null
       end: null
     - character: "Understudy/Swing"
+      performer: "Jackie Raye"
+      person_id: "pbp-jackieraye"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
       performer: "Amanda Rose"
       person_id: "4198"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Lauren Sambataro"
+      person_id: "pbp-laurensambataro"
       covers: null
       start: null
       end: null
@@ -1984,8 +2068,20 @@ people:
       start: null
       end: null
     - character: "Understudy/Swing"
+      performer: "Jenna Nicole Schoen"
+      person_id: "pbp-jennanicoleschoen"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
       performer: "Libby Servais"
       person_id: "67151"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Bret Shuford"
+      person_id: "12772"
       covers: null
       start: null
       end: null
@@ -2014,8 +2110,20 @@ people:
       start: null
       end: null
     - character: "Understudy/Swing"
+      performer: "Maggie Van Wieringen"
+      person_id: "pbp-maggievanwieringen"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
       performer: "Shanna VanDerwerker"
       person_id: "99482"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Nicky Venditti"
+      person_id: "pbp-nickyvenditti"
       covers: null
       start: null
       end: null
@@ -2097,9 +2205,27 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Glinda"
+      performer: "Amanda Jane Cooper"
+      person_id: "pbp-amandajanecooper"
+      covers: null
+      start: null
+      end: null
     - character: "Elphaba"
       performer: "Lilli Cooper"
       person_id: "67260"
+      covers: null
+      start: null
+      end: null
+    - character: "Elphaba"
+      performer: "Lissa deGuzman"
+      person_id: "pbp-lissadeguzman"
+      covers: null
+      start: null
+      end: null
+    - character: "Elphaba, Elphaba"
+      performer: "Jennifer DiNoia"
+      person_id: "pbp-jenniferdinoia"
       covers: null
       start: null
       end: null
@@ -2122,6 +2248,12 @@ people:
       start: null
       end: null
     - character: "Elphaba"
+      performer: "Keri René Fuller"
+      person_id: "pbp-kerirenefuller"
+      covers: null
+      start: null
+      end: null
+    - character: "Elphaba"
       performer: "Laurel Harris"
       person_id: "65051"
       covers: null
@@ -2130,6 +2262,12 @@ people:
     - character: "Glinda"
       performer: "Megan Hilty"
       person_id: "77961"
+      covers: null
+      start: null
+      end: null
+    - character: "Glinda"
+      performer: "Brittney Johnson"
+      person_id: "13033"
       covers: null
       start: null
       end: null
@@ -2151,6 +2289,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Madame Morrible, Madame Morrible"
+      performer: "Megan Loomis"
+      person_id: "pbp-meganloomis"
+      covers: null
+      start: null
+      end: null
     - character: "Glinda"
       performer: "Ginna Claire Mason"
       person_id: "pbp-ginnaclairemason"
@@ -2160,6 +2304,18 @@ people:
     - character: "Glinda"
       performer: "Alli Mauzey"
       person_id: "3842"
+      covers: null
+      start: null
+      end: null
+    - character: "Elphaba"
+      performer: "Mary Kate Morrissey"
+      person_id: "pbp-marykatemorrissey"
+      covers: null
+      start: null
+      end: null
+    - character: "Glinda"
+      performer: "Jennafer Newberry"
+      person_id: "pbp-jennafernewberry"
       covers: null
       start: null
       end: null
@@ -2182,8 +2338,20 @@ people:
       start: null
       end: null
     - character: "Elphaba"
+      performer: "Talia Suskauer"
+      person_id: "102959"
+      covers: null
+      start: null
+      end: null
+    - character: "Elphaba"
       performer: "Mariand Torres"
       person_id: "73260"
+      covers: null
+      start: null
+      end: null
+    - character: "Glinda, Glinda, Glinda, Glinda"
+      performer: "Allie Trimm"
+      person_id: "3851"
       covers: null
       start: null
       end: null
@@ -2202,6 +2370,12 @@ people:
     - character: "Boq"
       performer: "Aaron J Albano"
       person_id: "481"
+      covers: null
+      start: null
+      end: null
+    - character: "Madame Morrible"
+      performer: "Kathryn Allison"
+      person_id: "ibdbp-kathrynallison"
       covers: null
       start: null
       end: null
@@ -2235,6 +2409,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Glinda, Nessarose"
+      performer: "Beka Burnham"
+      person_id: "pbp-bekaburnham"
+      covers: null
+      start: null
+      end: null
     - character: "Witch's Father, Ozian Official"
       performer: "Ben Cameron"
       person_id: "9153"
@@ -2259,15 +2439,33 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Madame Morrible"
+      performer: "Meg Doherty"
+      person_id: "pbp-megdoherty"
+      covers: null
+      start: null
+      end: null
     - character: "Glinda"
       performer: "Sarah Jane Everman"
       person_id: "98742"
       covers: null
       start: null
       end: null
+    - character: "Chistery"
+      performer: "Aydin Eyikan"
+      person_id: "pbp-aydineyikan"
+      covers: null
+      start: null
+      end: null
     - character: "Glinda"
       performer: "Melissa Fahn"
       person_id: "78099"
+      covers: null
+      start: null
+      end: null
+    - character: "Witch's Mother, Midwife"
+      performer: "Hannah Florence"
+      person_id: "43067"
       covers: null
       start: null
       end: null
@@ -2301,6 +2499,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Nessarose"
+      performer: "Courtney Iventosch"
+      person_id: "19906"
+      covers: null
+      start: null
+      end: null
     - character: "Chistery"
       performer: "Reed Kelly"
       person_id: "91950"
@@ -2313,9 +2517,21 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Madame Morrible"
+      performer: "Katie Ladner"
+      person_id: "62766"
+      covers: null
+      start: null
+      end: null
     - character: "Elphaba"
       performer: "Caissie Levy"
       person_id: "13966"
+      covers: null
+      start: null
+      end: null
+    - character: "Witch's Mother, Midwife"
+      performer: "Libby Lloyd"
+      person_id: "pbp-libbylloyd"
       covers: null
       start: null
       end: null
@@ -2349,15 +2565,33 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Fiyero"
+      performer: "Michael McCorry Rose"
+      person_id: "pbp-michaelmccorryrose"
+      covers: null
+      start: null
+      end: null
     - character: "Boq"
       performer: "Joseph Medeiros"
       person_id: "59844"
       covers: null
       start: null
       end: null
+    - character: "Witch's Father, Ozian Official"
+      performer: "Jo’Nathan Michael"
+      person_id: "pbp-jonathanmichael"
+      covers: null
+      start: null
+      end: null
     - character: "Elphaba"
       performer: "Vicki Noon"
       person_id: "107103"
+      covers: null
+      start: null
+      end: null
+    - character: "Glinda"
+      performer: "Lindsay K. Northen"
+      person_id: "pbp-lindsayknorthen"
       covers: null
       start: null
       end: null
@@ -2398,12 +2632,6 @@ people:
       start: null
       end: null
     - character: "Fiyero"
-      performer: "Michael McCorry Rose"
-      person_id: "pbp-michaelmccorryrose"
-      covers: null
-      start: null
-      end: null
-    - character: "Fiyero"
       performer: "Josh Rouah"
       person_id: "pbp-joshrouah"
       covers: null
@@ -2412,6 +2640,12 @@ people:
     - character: "Fiyero"
       performer: "Constantine Rousouli"
       person_id: "19635"
+      covers: null
+      start: null
+      end: null
+    - character: "The Wonderful Wizard of Oz, Doctor Dillamond, Doctor Dillamond, The Wonderful Wizard of Oz, The Wonderful Wizard of Oz, Doctor Dillamond"
+      performer: "William Ryall"
+      person_id: "111426"
       covers: null
       start: null
       end: null
@@ -2445,6 +2679,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Madame Morrible, Madame Morrible"
+      performer: "Tregoney Shepherd"
+      person_id: "pbp-tregoneyshepherd"
+      covers: null
+      start: null
+      end: null
     - character: "Glinda, Nessarose"
       performer: "Megan Sikora"
       person_id: "77974"
@@ -2460,6 +2700,12 @@ people:
     - character: "Elphaba, Elphaba, Nessarose"
       performer: "Carla Stickler"
       person_id: "pbp-carlastickler"
+      covers: null
+      start: null
+      end: null
+    - character: "Witch's Father, Ozian Official"
+      performer: "Cary Tedder"
+      person_id: "15211"
       covers: null
       start: null
       end: null
@@ -2484,6 +2730,12 @@ people:
     - character: "Fiyero"
       performer: "Ryan Vasquez"
       person_id: "97569"
+      covers: null
+      start: null
+      end: null
+    - character: "Nessarose"
+      performer: "Katie Webber"
+      person_id: "62777"
       covers: null
       start: null
       end: null
@@ -2679,7 +2931,7 @@ people:
       name: "Stephen Oremus"
       person_id: "101358"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "William David Brohn"
       person_id: "110475"
     - department: "writing"
@@ -2759,7 +3011,7 @@ people:
       name: "Wayne Cilento"
       person_id: "109592"
     - department: "direction"
-      role: "Assistant Choreographer"
+      role: "Assistant Choreographed by"
       name: "Corinne McFadden"
       person_id: "19775"
     - department: "design"
@@ -2967,11 +3219,11 @@ people:
       name: "Elaine J McCarthy"
       person_id: "28888"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Tom Watson"
       person_id: "105667"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Edward Pierce"
       person_id: "28208"
     - department: "design"
@@ -2979,31 +3231,31 @@ people:
       name: "Joseph Dulude II"
       person_id: "59554"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Nick Francone"
       person_id: "84663"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Michael Sharpe"
       person_id: "79166"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Ken Mooney"
       person_id: "pbp-kenmooney"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Maiko Matsushima"
       person_id: "71700"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Amanda Whidden"
       person_id: "4208"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Amy Clark"
       person_id: "4349"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Karen Spahn"
       person_id: "61836"
     - department: "design"
@@ -3011,27 +3263,27 @@ people:
       name: "Warren Flynn"
       person_id: "109503"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Ben Stanton"
       person_id: "9304"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Kai Harada"
       person_id: "61692"
     - department: "design"
-      role: "Assistant Projection Design"
+      role: "Assistant Projection Design by"
       name: "Jenny Lee"
       person_id: "pbp-jennylee"
     - department: "design"
-      role: "Assistant Projection Design"
+      role: "Assistant Projection Design by"
       name: "Michael Patterson"
       person_id: "79053"
     - department: "design"
-      role: "Assistant Projection Design"
+      role: "Assistant Projection Design by"
       name: "Jacob Daniel Pinholster"
       person_id: "50867"
     - department: "design"
-      role: "Associate Hair Design"
+      role: "Associate Hair Design by"
       name: "Charles LaPointe"
       person_id: "16608"
   producers:
@@ -3513,6 +3765,9 @@ people:
     - role: "General Manager"
       name: "EGS"
       person_id: "ibdbp-egs"
+    - role: "Musical Coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
     - role: "Press Representative"
       name: "The Publicity Office"
       person_id: "103886"
@@ -3775,6 +4030,10 @@ people:
       performer: "Margaret Dyer"
       person_id: "pbp-margaretdyer"
       chair: null
+    - instrument: "Concert Master"
+      performer: "Christian Hebel"
+      person_id: "17822"
+      chair: null
     - instrument: "Trumpet/Flugelhorn"
       performer: "Jon Owens"
       person_id: "59053"
@@ -3787,7 +4046,7 @@ people:
       performer: "Helen Campo"
       person_id: "45049"
       chair: null
-    - instrument: "Oboe/English horn/Bass Oboe"
+    - instrument: "Oboe/English Horn/Bass Oboe"
       performer: "Tuck Lee"
       person_id: "106290"
       chair: null
@@ -3803,7 +4062,7 @@ people:
       performer: "Gary Seligson"
       person_id: "37764"
       chair: null
-    - instrument: "Acoustic & Electric Bass"
+    - instrument: "Electric Bass"
       performer: "Konrad Adderley"
       person_id: "64097"
       chair: null
@@ -11137,8 +11396,8 @@ No pre-Broadway engagement recorded.
 | Ensemble | Michael Seelbach |
 | Ensemble | Ben Cameron |
 | Ensemble | Rhett G George |
-| Ensemble | Kathryn Allison |
 | Ensemble | Corinne McFadden Herrera |
+| Ensemble - ? | Tyler Eisenreich |
 | Ensemble; Midwife | Jan Neuberger |
 | Ensemble; Ozian Official; Witch's Father | Sean McCourt |
 | Ensemble; Witch's Mother | Cristy Candler |
@@ -11336,22 +11595,24 @@ Roles are alphabetical; the source does not preserve billing order.
 | Boq | Andrew Palermo | Understudy/Swing |
 | Boq | Aaron J Albano | Understudy/Swing |
 | Boq | Joseph Medeiros | Understudy/Swing |
-| Boq | Larkin Bogan | Understudy/Swing |
 | Boq | Noah Rivera | Understudy/Swing |
 | Boq | Adam Sanford | Understudy/Swing |
 | Boq | Eddie Pendergraft | Understudy/Swing |
 | Boq | Jeff Heimbrock | Understudy/Swing |
 | Boq | Robb Sapp | Understudy/Swing |
+| Boq | Yando Lopez | Understudy/Swing |
 | Boq | Zach Hanna | Understudy/Swing |
-| Chistery | Stephen Carrasco | Understudy/Swing |
 | Chistery | CJ Tyson | Understudy/Swing |
 | Chistery | Reed Kelly | Understudy/Swing |
+| Chistery | Aydin Eyikan | Understudy/Swing |
+| Chistery | Stephen Hernandez | Understudy/Swing |
 | Doctor Dillamond, The Wonderful Wizard of Oz | Eric Jon Mahlum | Understudy/Swing |
 | Doctor Dillamond, The Wonderful Wizard of Oz | Keith A. Bearden | Understudy/Swing |
 | Doctor Dillamond, The Wonderful Wizard of Oz | Wade McCollum | Understudy/Swing |
 | Doctor Dillamond, The Wonderful Wizard of Oz, Fiyero | Curt Hansen | Understudy/Swing |
 | Doctor Dillamond; The Wonderful Wizard of Oz | Sean McCourt | Understudy/Swing |
 | Elphaba | Stephanie Torns | Understudy/Swing |
+| Elphaba | Talia Suskauer | Understudy/Swing |
 | Elphaba | Vicki Noon | Understudy/Swing |
 | Elphaba | Brandi Chavonne Massey | Understudy/Swing |
 | Elphaba | Caissie Levy | Understudy/Swing |
@@ -11371,7 +11632,11 @@ Roles are alphabetical; the source does not preserve billing order.
 | Elphaba | Christine Dwyer | Understudy/Swing |
 | Elphaba | Emily Koch | Understudy/Swing |
 | Elphaba | Emily Rogers | Understudy/Swing |
-| Elphaba | Jennifer DiNoia | Understudy/Swing |
+| Elphaba | Keri René Fuller | Understudy/Swing |
+| Elphaba | Lissa deGuzman | Understudy/Swing |
+| Elphaba | Mary Kate Morrissey | Understudy/Swing |
+| Elphaba | Oluchi Nwaokorie | Understudy/Swing |
+| Elphaba, Elphaba | Jennifer DiNoia | Understudy/Swing |
 | Elphaba, Elphaba, Nessarose | Carla Stickler | Understudy/Swing |
 | Elphaba, Nessarose | Hannah Shankman | Understudy/Swing |
 | Elphaba; Nessarose | Eden Espinosa | Understudy/Swing |
@@ -11404,15 +11669,19 @@ Roles are alphabetical; the source does not preserve billing order.
 | Glinda | Melissa Bell Chait | Understudy/Swing |
 | Glinda | Melissa Fahn | Understudy/Swing |
 | Glinda | Sarah Jane Everman | Understudy/Swing |
+| Glinda | Amanda Jane Cooper | Understudy/Swing |
 | Glinda | Celia Hottenstein | Understudy/Swing |
 | Glinda | Ginna Claire Mason | Understudy/Swing |
+| Glinda | Jennafer Newberry | Understudy/Swing |
 | Glinda | Kate Fahrner | Understudy/Swing |
 | Glinda | Katie Adams | Understudy/Swing |
 | Glinda | Laura Woyasz | Understudy/Swing |
 | Glinda | Lindsay K. Northen | Understudy/Swing |
 | Glinda | Lisa Livesay | Understudy/Swing |
 | Glinda, Glinda | Heather Spore | Understudy/Swing |
+| Glinda, Glinda, Glinda, Glinda | Allie Trimm | Understudy/Swing |
 | Glinda, Nessarose | Megan Sikora | Understudy/Swing |
+| Glinda, Nessarose | Beka Burnham | Understudy/Swing |
 | Madame Morrible | Christianne Tisdale | Understudy/Swing |
 | Madame Morrible | Dioni Michelle Collins | Understudy/Swing |
 | Madame Morrible | Gaelen Gilliland | Understudy/Swing |
@@ -11424,18 +11693,28 @@ Roles are alphabetical; the source does not preserve billing order.
 | Madame Morrible | Kathryn Allison | Understudy/Swing |
 | Madame Morrible | Jane Brockman | Understudy/Swing |
 | Madame Morrible | Kathy Santen | Understudy/Swing |
+| Madame Morrible | Meg Doherty | Understudy/Swing |
+| Madame Morrible | MiMi Scardulla | Understudy/Swing |
 | Madame Morrible, Madame Morrible | Betsy Werbel | Understudy/Swing |
+| Madame Morrible, Madame Morrible | Megan Loomis | Understudy/Swing |
+| Madame Morrible, Madame Morrible | Tregoney Shepherd | Understudy/Swing |
 | Nessarose | Courtney Iventosch | Understudy/Swing |
 | Nessarose | Cristy Candler | Understudy/Swing |
+| Nessarose | Katie Webber | Understudy/Swing |
+| Nessarose, Glinda | Allsun O'Malley | Understudy/Swing |
 | Swing | Adinah Alexander | Understudy/Swing |
 | Swing | Derrick Williams | Understudy/Swing |
 | Swing | Kristen Leigh Gorski | Understudy/Swing |
 | Swing | Mark Myars | Understudy/Swing |
 | Swing; Madame Morrible | Lorna Ventura | Understudy/Swing |
-| The Wonderful Wizard of Oz, Doctor Dillamond | William Ryall | Understudy/Swing |
 | The Wonderful Wizard of Oz, Doctor Dillamond | Michael DeVries | Understudy/Swing |
+| The Wonderful Wizard of Oz, Doctor Dillamond | Michael Thatcher | Understudy/Swing |
+| The Wonderful Wizard of Oz, Doctor Dillamond, Doctor Dillamond, The Wonderful Wizard of Oz, The Wonderful Wizard of Oz, Doctor Dillamond | William Ryall | Understudy/Swing |
+| Understudy/Swing | Stephen Carrasco | Understudy/Swing |
 | Understudy/Swing | Stephen Lee Anderson | Understudy/Swing |
 | Understudy/Swing | Todd Anderson | Understudy/Swing |
+| Understudy/Swing | Afra Hines | Understudy/Swing |
+| Understudy/Swing | Bret Shuford | Understudy/Swing |
 | Understudy/Swing | Briana Yacavone | Understudy/Swing |
 | Understudy/Swing | Charlie Sutton | Understudy/Swing |
 | Understudy/Swing | Clyde Alves | Understudy/Swing |
@@ -11445,6 +11724,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Understudy/Swing | Alexis Ann Carra | Understudy/Swing |
 | Understudy/Swing | Emily Mechler | Understudy/Swing |
 | Understudy/Swing | Eric Stretch | Understudy/Swing |
+| Understudy/Swing | Alison Jantzie | Understudy/Swing |
 | Understudy/Swing | Gregory Haney | Understudy/Swing |
 | Understudy/Swing | Amanda Rose | Understudy/Swing |
 | Understudy/Swing | Angela Brydon | Understudy/Swing |
@@ -11455,9 +11735,13 @@ Roles are alphabetical; the source does not preserve billing order.
 | Understudy/Swing | Jonathan Warren | Understudy/Swing |
 | Understudy/Swing | Anthony Galde | Understudy/Swing |
 | Understudy/Swing | Katherine Tokarz | Understudy/Swing |
+| Understudy/Swing | Kevin Massey | Understudy/Swing |
+| Understudy/Swing | Larkin Bogan | Understudy/Swing |
 | Understudy/Swing | Libby Servais | Understudy/Swing |
+| Understudy/Swing | Lisa Finegold | Understudy/Swing |
 | Understudy/Swing | Lori+Ann Ferreri | Understudy/Swing |
 | Understudy/Swing | Marty Thomas | Understudy/Swing |
+| Understudy/Swing | Matt Farcher | Understudy/Swing |
 | Understudy/Swing | Adam Fleming | Understudy/Swing |
 | Understudy/Swing | Meggie Cansler | Understudy/Swing |
 | Understudy/Swing | Peter C Ermides | Understudy/Swing |
@@ -11472,31 +11756,48 @@ Roles are alphabetical; the source does not preserve billing order.
 | Understudy/Swing | Brian Munn | Understudy/Swing |
 | Understudy/Swing | Brian Wanee | Understudy/Swing |
 | Understudy/Swing | Catherine Charlebois | Understudy/Swing |
+| Understudy/Swing | Clair Rachel Howell | Understudy/Swing |
 | Understudy/Swing | Colby Q. Lindeman | Understudy/Swing |
 | Understudy/Swing | Dashi' Mitchell | Understudy/Swing |
+| Understudy/Swing | David Scott Purdy | Understudy/Swing |
 | Understudy/Swing | Emily Ferranti | Understudy/Swing |
 | Understudy/Swing | Erin Wilson | Understudy/Swing |
+| Understudy/Swing | Hunter Mikles | Understudy/Swing |
+| Understudy/Swing | Jackie Raye | Understudy/Swing |
+| Understudy/Swing | Jenna Nicole Schoen | Understudy/Swing |
 | Understudy/Swing | Jenny Florkowski | Understudy/Swing |
 | Understudy/Swing | Kelly Lafarga | Understudy/Swing |
+| Understudy/Swing | Kelsey Kaufman | Understudy/Swing |
 | Understudy/Swing | Kevin Jordan | Understudy/Swing |
 | Understudy/Swing | Kristina Fernandez | Understudy/Swing |
+| Understudy/Swing | Lauren Boyd | Understudy/Swing |
 | Understudy/Swing | Lauren Haughton | Understudy/Swing |
 | Understudy/Swing | Lauren Sambataro | Understudy/Swing |
 | Understudy/Swing | Lindsay Janisse | Understudy/Swing |
 | Understudy/Swing | Lindsay Wood | Understudy/Swing |
+| Understudy/Swing | Maggie Van Wieringen | Understudy/Swing |
 | Understudy/Swing | Marissa Lupp | Understudy/Swing |
+| Understudy/Swing | Micaela Martinez | Understudy/Swing |
 | Understudy/Swing | Michael Di Liberto | Understudy/Swing |
 | Understudy/Swing | Nicky Venditti | Understudy/Swing |
 | Understudy/Swing | Peter Ermides | Understudy/Swing |
 | Understudy/Swing | Robin Wilner | Understudy/Swing |
 | Understudy/Swing | Ryan Jackson | Understudy/Swing |
+| Understudy/Swing | Ryan Mac | Understudy/Swing |
 | Understudy/Swing | Ryan Patrick Kelly | Understudy/Swing |
 | Understudy/Swing | Spencer Jones | Understudy/Swing |
 | Understudy/Swing | Sterling Masters | Understudy/Swing |
 | Understudy/Swing | Tess Ferrell | Understudy/Swing |
 | Understudy/Swing | Tiffany Haas | Understudy/Swing |
+| Understudy/Swing | Tristan Hill | Understudy/Swing |
+| Understudy/Swing | Zoë Marín-Larson | Understudy/Swing |
 | Witch's Father, Ozian Official | Cary Tedder | Understudy/Swing |
+| Witch's Father, Ozian Official | Michael Williams | Understudy/Swing |
 | Witch's Father, Ozian Official | Ben Cameron | Understudy/Swing |
+| Witch's Father, Ozian Official | Jo’Nathan Michael | Understudy/Swing |
+| Witch's Mother, Midwife | Hannah Florence | Understudy/Swing |
+| Witch's Mother, Midwife | Ixchel Cuellar | Understudy/Swing |
+| Witch's Mother, Midwife | Libby Lloyd | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -11787,10 +12088,10 @@ No guest appearances recorded.
 | Lyricist | Stephen Schwartz |
 | Music Arrangements | Alex Lacamoire, Stephen Oremus |
 | Music Director | Alex Lacamoire, Ben Cohn, Bryan Perri, Dan Micciche, Dominick Amendum, Robert Billig, Stephen Oremus |
-| Music orchestrated by | William David Brohn |
 | Musical Director | Stephen Oremus |
 | Musical Supervisor | Stephen Oremus |
 | Orchestrations | William David Brohn |
+| Orchestrator | William David Brohn |
 | assistant conductor | TO Sterrett |
 | associate music supervisor | Dominick Amendum |
 | dance music arranger | James Lynn Abbott |
@@ -11802,7 +12103,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Choreographer | Corinne McFadden, Corinne McFadden Herrera |
+| Assistant Choreographed by | Corinne McFadden |
+| Assistant Choreographer | Corinne McFadden Herrera |
 | Assistant Director | Lisa Leguillou, Paul Dobie |
 | Associate Choreographer | Corinne McFadden Herrera |
 | Associate Director | Lisa Leguillou |
@@ -11822,30 +12124,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Amanda Whidden, Amy Clark, Maiko Matsushima |
+| Assistant Costume Design by | Amanda Whidden, Amy Clark, Maiko Matsushima |
 | Assistant Costume Designer | Amanda Whidden, Amy Clark, Maiko Matsushima |
-| Assistant Lighting Design | Ben Stanton |
+| Assistant Lighting Design by | Ben Stanton |
 | Assistant Lighting Designer | Ben Stanton |
-| Assistant Projection Design | Jacob Daniel Pinholster, Jenny Lee, Michael Patterson |
+| Assistant Projection Design by | Jacob Daniel Pinholster, Jenny Lee, Michael Patterson |
 | Assistant Projection Designer | Anne McMills, Jacob Daniel Pinholster, Jenny Lee, Michael Patterson |
-| Assistant Scenic Design | Nick Francone |
+| Assistant Scenic Design by | Nick Francone |
 | Assistant Scenic Designer | Nick Francone |
-| Associate Costume Design | Ken Mooney, Michael Sharpe |
+| Associate Costume Design by | Ken Mooney, Michael Sharpe |
 | Associate Costume Designer | Ken Mooney, Michael Sharpe |
-| Associate Hair Design | Charles LaPointe |
+| Associate Hair Design by | Charles LaPointe |
 | Associate Hair Designer | Charles G LaPointe |
-| Associate Lighting Design | Karen Spahn |
+| Associate Lighting Design by | Karen Spahn |
 | Associate Lighting Designer | Karen Spahn |
 | Associate Lighting Designer / Automated Lights | Warren Flynn |
 | Associate Lighting Designer/Automated Lights | Warren Flynn |
 | Associate Projection Designer | Anne McMills, Shawn E Boyle |
-| Associate Scenic Design | Edward Pierce |
+| Associate Scenic Design by | Edward Pierce |
 | Associate Scenic Designer | Edward Pierce |
-| Associate Sound Design | Kai Harada |
+| Associate Sound Design by | Kai Harada |
 | Associate Sound Designer | Kai Harada, Zach Williamson |
 | Costume Design | Susan Hilferty |
 | Costume Designer | Susan Hilferty |
-| Hair and Wig Design by | Tom Watson |
+| Hair and Wig Designer | Tom Watson |
 | Lighting Design | Kenneth Posner |
 | Lighting Designer | Kenneth Posner |
 | Make-Up Design | Joe Dulude II |
@@ -11907,6 +12209,7 @@ No guest appearances recorded.
 | Marketing | Betsy Bernstein, TMG - The Marketing Group, Uma McCrosson, bdb+marketing |
 | Music Preparation | Anixter Rice Music Services |
 | Music Preparation Supervisor | Miller Music Services |
+| Musical Coordinator | Michael Keller |
 | Online Marketing | Situation Interactive |
 | Press Representative | Bob Fennell, Colleen Dunn, Emma Bird, Frances White, Kathryn Weakland, Kelly Stotmeister, Lauren Duffy, Lauren Murphy, Marc Thibodeau, Marly Leighton, Matt Polk, Michael Hartman, Michael S Borowski, Nicolette Carcaldi, Ryan Ratelle, The Publicity Office, Tom D'Ambrosio |
 | Production Manager | Franklin Swann |
@@ -11932,7 +12235,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Acoustic & Electric Bass | Konrad Adderley |
 | Bass | Konrad Adderley, Michael Olatuja |
 | Bass Trombone | Douglas Purviance, Jahi Alexander |
 | Bassoon/Baritone Sax/Clarinet/Bass Clarinet | John Campo |
@@ -11940,9 +12242,11 @@ No guest appearances recorded.
 | Cello | Daniel D Miller |
 | Clarinet /Bass Clarinet/Soprano Sax | John Moses |
 | Clarinet/Soprano Sax | John J Moses, Megan Shumate-Beaumont |
+| Concert Master | Christian Hebel |
 | Concertmaster | Christian Hebel, Roy Lewis |
 | Drums | Gary Seligson, Matt VanderEnde |
 | Drums/Percussion/Electronic | Gary Seligson |
+| Electric Bass | Konrad Adderley |
 | Flute | Helen Campo |
 | Flute/Piccolo/Alto Flute | Helen Campo |
 | French Horn | Chad Yarbrough, Kelly Dent, Theo Primis |
@@ -11952,7 +12256,7 @@ No guest appearances recorded.
 | Keyboards | David Evans, Paul Loesel |
 | Lead Trumpet | Jon Owens |
 | Oboe | Tuck Lee |
-| Oboe/English horn/Bass Oboe | Tuck Lee |
+| Oboe/English Horn/Bass Oboe | Tuck Lee |
 | Percussion | Andrew Jones |
 | Percussion/Mallets/Timpani | Andrew Jones |
 | Piano/Synthesizer | Adam Ben David, Alex Lacamoire, Ben Cohn, Chris Haberl, David Pepin, Paul Masse, TO Sterrett |

@@ -29,16 +29,85 @@ venues:
     engagements: []
   tours: []
 people:
-  cast: []
+  cast:
+    - character: "A young servant"
+      performer: "Luciano Adiletto"
+      person_id: "ibdbp-lucianoadiletto"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Serpina"
+      performer: "Valeria Baiano"
+      person_id: "ibdbp-valeriabaiano"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cembalist"
+      performer: "Sergio Magli"
+      person_id: "ibdbp-sergiomagli"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Uberto"
+      performer: "Silvano Pagluica"
+      person_id: "ibdbp-silvanopagluica"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vespone"
+      performer: "Virgilio Villane"
+      person_id: "ibdbp-virgiliovillane"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "Giovanni Battista Pergolesi"
+      person_id: "40660"
+    - department: "music"
+      role: "Conductor"
+      name: "Herbert Handt"
+      person_id: "ibdbp-herberthandt"
     - department: "writing"
       role: "libretto/music"
       name: "Giovanni Battista Pergolesi"
       person_id: "40660"
-  producers: []
+    - department: "writing"
+      role: "Libretto by"
+      name: "Gennaro Antonio Federico"
+      person_id: "ibdbp-gennaroantoniofederico"
+    - department: "direction"
+      role: "Director"
+      name: "Roberto De Simone"
+      person_id: "ibdbp-robertodesimone"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Mauro Carosi"
+      person_id: "ibdbp-maurocarosi"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Mauro Carosi"
+      person_id: "ibdbp-maurocarosi"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Pasquale Netti"
+      person_id: "ibdbp-pasqualenetti"
+  producers:
+    - role: "Producer"
+      name: "Consul General of Italy"
+      person_id: "ibdbp-consulgeneralofitaly"
+    - role: "Producer"
+      name: "Italian Cultural Institute"
+      person_id: "49074"
   crew: []
   orchestra: []
   replacements: []
@@ -76,12 +145,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-cast"
   - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -133,7 +200,15 @@ No pre-Broadway engagement recorded.
 
 ## Cast
 
-No cast credits recorded.
+| Character | Performer |
+| --- | --- |
+| A young servant | Luciano Adiletto |
+| Cembalist | Sergio Magli |
+| Serpina | Valeria Baiano |
+| Uberto | Silvano Pagluica |
+| Vespone | Virgilio Villane |
+
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
@@ -149,19 +224,30 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | Giovanni Battista Pergolesi |
+| Conductor | Herbert Handt |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Roberto De Simone |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Designer | Mauro Carosi |
+| Lighting Designer | Pasquale Netti |
+| Scenic Designer | Mauro Carosi |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Consul General of Italy, Italian Cultural Institute |
 
 ## Stage Crew
 
@@ -197,7 +283,6 @@ Serpina convinces Vespone to trick Uberto into marrying her. She informs Uberto 
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No cast credits recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -206,9 +291,10 @@ Serpina convinces Vespone to trick Uberto into marrying her. She informs Uberto 
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-cast`, `no-understudies`, `no-box-office`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [La serva padrona](https://en.wikipedia.org/wiki/La_serva_padrona) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/la-serva-padrona-13276): opening-night credits, orchestra and understudies.

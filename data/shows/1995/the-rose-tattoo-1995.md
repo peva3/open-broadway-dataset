@@ -435,9 +435,6 @@ people:
     - role: "Circle in the Square General Manager"
       name: "Don Roe"
       person_id: "24090"
-    - role: "Advertising"
-      name: "LeDonne, Wilner, & Weiner, Inc."
-      person_id: "ibdbp-ledonnewilnerweinerinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -750,7 +747,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
 | Assistant Stage Manager | Wm. Hare |
 | Casting | Amy Schecter, Stuart Howard |
 | Circle in the Square General Manager | Don Roe |

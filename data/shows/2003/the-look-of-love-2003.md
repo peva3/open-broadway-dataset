@@ -194,7 +194,7 @@ people:
       name: "Hal David"
       person_id: "42875"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Don Sebesky"
       person_id: "24103"
     - department: "writing"
@@ -277,6 +277,10 @@ people:
       role: "Roundabout Founding Director"
       name: "Gene Feist"
       person_id: "37932"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Debra McWaters"
+      person_id: "22739"
     - department: "direction"
       role: "Roundabout Director of Artistic Development / Casting"
       name: "Jim Carnahan"
@@ -402,27 +406,27 @@ people:
       name: "Hagen Linss"
       person_id: "42845"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Michael Auzsura"
       person_id: "pbp-michaelauzsura"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Shoko Kambara"
       person_id: "99984"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Mark T Simpson"
       person_id: "74817"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Gregg Carville"
       person_id: "pbp-greggcarville"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Brian Russman"
       person_id: "12943"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "T J McEvoy"
       person_id: "102803"
   producers:
@@ -544,6 +548,9 @@ people:
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "Assistant to Mr. Pakledinaz"
+      name: "Janine McCabe"
+      person_id: "53023"
   orchestra:
     - instrument: "Keyboard 2"
       performer: "Sue Anschutz"
@@ -807,8 +814,8 @@ No guest appearances recorded.
 | Lyricist | Hal David |
 | Music Arrangements | David Loud |
 | Music Orchestrations | Don Sebesky |
-| Music orchestrated by | Don Sebesky |
 | Musical Director | David Loud |
+| Orchestrator | Don Sebesky |
 | assistant conductor | Philip Fortenberry |
 | associate conductor | Sue Anschutz |
 | composer | Burt Bacharach |
@@ -822,6 +829,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Director | Evan Cabnet |
 | Assistant. to the Choreographer | Chase Brock, Darren Gibson |
+| Associate Choreographed by | Debra McWaters |
 | Associate Choreographer | Debra McWaters |
 | Choreographer | Ann Reinking |
 | Director | Scott Ellis |
@@ -846,13 +854,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Brian Russman |
+| Assistant Costume Design by | Brian Russman |
 | Assistant Costume Designer | Brian Russman |
-| Assistant Lighting Design | Gregg Carville, Mark T Simpson |
+| Assistant Lighting Design by | Gregg Carville, Mark T Simpson |
 | Assistant Lighting Designer | Gregg Carville, Mark T Simpson |
-| Assistant Scenic Design | Michael Auzsura, Shoko Kambara |
+| Assistant Scenic Design by | Michael Auzsura, Shoko Kambara |
 | Assistant Scenic Designer | Michael Auzsura, Shoko Kambara |
-| Assistant Sound Design | T J McEvoy |
+| Assistant Sound Design by | T J McEvoy |
 | Assistant Sound Designer | T J McEvoy |
 | Costume Design | Martin Pakledinaz |
 | Costume Designer | Martin Pakledinaz |
@@ -893,6 +901,7 @@ No guest appearances recorded.
 | Advertising | Eliran Murphy Group, The Eliran Murphy Group, Ltd. |
 | Assistant Stage Manager | Michael Sisolak |
 | Assistant to Ann Reinking | Chase Brock, Darren Gibson |
+| Assistant to Mr. Pakledinaz | Janine McCabe |
 | Company Manager | Laura Janik Cronin |
 | General Manager | RichardsCliman Inc |
 | General Press Representative | Aperture Public Relations |

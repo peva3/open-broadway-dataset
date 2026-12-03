@@ -172,13 +172,13 @@ people:
       name: "The Eugene O'Neill Memorial Theatre Center"
       person_id: "pbp-theeugeneoneillmemorialtheatrecenter"
     - department: "writing"
-      role: "Originally presented at National Playwright's Conference of"
-      name: "The Eugene O'Neill Theatre Center"
-      person_id: "ibdbp-theeugeneoneilltheatrecenter"
-    - department: "writing"
       role: "Writer"
       name: "August Wilson"
       person_id: "7678"
+    - department: "writing"
+      role: "Originally presented at National Playwright's Conference of"
+      name: "The Eugene O'Neill Theatre Center"
+      person_id: "ibdbp-theeugeneoneilltheatrecenter"
     - department: "direction"
       role: "director"
       name: "Lloyd Richards"
@@ -378,6 +378,18 @@ people:
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
+    - role: "Promotions"
+      name: "Boneau / Bryan-Brown Promotions"
+      person_id: "ibdbp-boneaubryanbrownpromotions"
+    - role: "Promotions"
+      name: "Scott Walton"
+      person_id: "99078"
+    - role: "Promotions"
+      name: "Paula Mallino"
+      person_id: "ibdbp-paulamallino"
+    - role: "Promotions"
+      name: "Meredith Westgate Moore"
+      person_id: "78242"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -995,7 +1007,7 @@ No guest appearances recorded.
 | Marketing | Pamela Sheree Booker |
 | Press Representative | Andy Shearer, Bob Fennell, Boneau  Bryan Brown, Chris Boneau, Stephen Pitalo, Susanne Tighe |
 | Production Stage Manager | Jane E Neufeld |
-| Promotions | Aperture Public Relations |
+| Promotions | Aperture Public Relations, Boneau / Bryan-Brown Promotions, Meredith Westgate Moore, Paula Mallino, Scott Walton |
 | Stage Manager | Narda Alcorn |
 | Technical Supervisor | Gene O'Donovan |
 | advertising | Inc. Serino Coyne |

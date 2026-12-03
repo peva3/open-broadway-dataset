@@ -323,7 +323,7 @@ people:
       name: "Adam Cork"
       person_id: "766"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Richard Mawbey"
       person_id: "92966"
     - department: "design"
@@ -331,13 +331,25 @@ people:
       name: "Angelina Avallone"
       person_id: "5008"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Costume Design by"
+      name: "Scott Traugott"
+      person_id: "99074"
+    - department: "design"
+      role: "Associate Lighting Design by"
       name: "Daniel Walker"
       person_id: "pbp-danielwalker"
     - department: "design"
       role: "Associate Lighting Designer/Moving Lights Programmer"
       name: "Victoria Smerdon"
       person_id: "107316"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Brian Russman"
+      person_id: "12943"
   producers:
     - role: "producer"
       name: "Matthew Byam Shaw"
@@ -382,7 +394,7 @@ people:
       name: "Debra Black"
       person_id: "22723"
     - role: "Producer"
-      name: "Annette Niemtzow/Harlene Freezer"
+      name: "Annette Niemtzow / Harlene Freezer"
       person_id: "ibdbp-annetteniemtzowharlenefreezer"
     - role: "Producer"
       name: "The Weinstein Company"
@@ -481,6 +493,9 @@ people:
     - role: "UK Production Photographer"
       name: "Johan Perrson"
       person_id: "56677"
+    - role: "UK Technical Supervisor"
+      name: "Patrick Molony"
+      person_id: "87236"
     - role: "UK Casting"
       name: "Anne McNulty"
       person_id: "5872"
@@ -968,15 +983,19 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Brian Russman |
+| Assistant Costume Design by | Brian Russman |
 | Associate Costume Design | Scott Traugott |
-| Associate Lighting Design | Daniel L. Walker, Daniel Walker, Victoria Smerdon |
+| Associate Costume Design by | Scott Traugott |
+| Associate Lighting Design | Daniel L. Walker, Victoria Smerdon |
+| Associate Lighting Design by | Daniel Walker |
 | Associate Lighting Designer/Moving Lights Programmer | Victoria Smerdon |
 | Associate Sound Design | Christopher Cronin |
+| Associate Sound Design by | Christopher Cronin |
 | Costume Design | Christopher Oram |
 | Costume Design Assistant | Cory Ching, Robert J Martin |
 | Costume Designer | Christopher Oram |
 | Hair Design | Richard Mawbey |
-| Hair and Wig Design by | Richard Mawbey |
+| Hair and Wig Designer | Richard Mawbey |
 | Lighting Design | Neil Austin |
 | Lighting Designer | Neil Austin |
 | Make-up Design | Angelina Avallone |
@@ -999,7 +1018,7 @@ No guest appearances recorded.
 | --- | --- |
 | Co-Producer | Annette Niemtzow, David Binder, Debra Black, Harlene Freezer, Weinstein Live Entertainment |
 | Original Producer | The Donmar Warehouse |
-| Producer | ACT Productions, Annette Niemtzow/Harlene Freezer, Arielle Tepper, Arielle Tepper Madover, David Binder, Debra Black, Matthew Byam Shaw, Robert Fox, The Donmar Warehouse (Michael Grandage, Artistic Director), The Weinstein Company |
+| Producer | ACT Productions, Annette Niemtzow / Harlene Freezer, Arielle Tepper, Arielle Tepper Madover, David Binder, Debra Black, Matthew Byam Shaw, Robert Fox, The Donmar Warehouse (Michael Grandage, Artistic Director), The Weinstein Company |
 | producer | Matthew Byam Shaw |
 
 ## Stage Crew
@@ -1022,6 +1041,7 @@ No guest appearances recorded.
 | U.S. Technical Supervisor | Aurora Productions |
 | UK Casting | Anne McNulty |
 | UK Production Photographer | Johan Perrson |
+| UK Technical Supervisor | Patrick Molony |
 | advertising | Inc. Spotco |
 | casting | Daniel Swee |
 | casting (uk) | Anne McNulty |

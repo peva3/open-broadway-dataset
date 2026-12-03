@@ -171,11 +171,11 @@ people:
       name: "Donald Holder"
       person_id: "24273"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Caleb Levengood"
       person_id: "13994"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Carolyn Wong"
       person_id: "15072"
   producers:
@@ -222,7 +222,7 @@ people:
       name: "Center Theatre Group"
       person_id: "pbp-centertheatregroup"
     - role: "Producer"
-      name: "Brian Fenty/Martha H. Jones"
+      name: "Brian Fenty / Martha H. Jones"
       person_id: "ibdbp-brianfentymarthahjones"
   crew:
     - role: "marketing"
@@ -303,9 +303,6 @@ people:
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
-    - role: "Marketing"
-      name: "B & B Marketing"
-      person_id: "ibdbp-bbmarketing"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -488,9 +485,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Lighting Design | Carolyn Wong |
+| Associate Lighting Design by | Carolyn Wong |
 | Associate Lighting Designer | Carolyn Wong |
-| Associate Scenic Design | Caleb Levengood |
+| Associate Scenic Design by | Caleb Levengood |
 | Associate Scenic Designer | Caleb Levengood |
 | Costume Design | Catherine Zuber |
 | Costume Designer | Catherine Zuber |
@@ -508,7 +505,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Arlene Scanlan, Brian Fenty/Martha H. Jones, Brian M. Fenty, Carla Emil, Center Theatre Group, Elie Hirschfeld, Ergo Entertainment, Harbor Entertainment, Hop Theatricals, Jed Bernstein, Jeffrey Finn, Ken Davenport, Martha H. Jones, Rachel Hirschfeld |
+| Producer | Arlene Scanlan, Brian Fenty / Martha H. Jones, Brian M. Fenty, Carla Emil, Center Theatre Group, Elie Hirschfeld, Ergo Entertainment, Harbor Entertainment, Hop Theatricals, Jed Bernstein, Jeffrey Finn, Ken Davenport, Martha H. Jones, Rachel Hirschfeld |
 | producer | Hop Theatricals |
 
 ## Stage Crew
@@ -520,7 +517,7 @@ No music credits recorded.
 | Fight Captain | Charles Means |
 | General Manager | Alan Wasser, Allan Williams, Mark D Shacket, Mark Shacket |
 | General Press Representative | The Publicity Office |
-| Marketing | B & B Marketing, B&amp;B Marketing |
+| Marketing | B&amp;B Marketing |
 | Press Representative | Jeremy Shaffer, Marc Thibodeau, Matthew Fasano, Michael S Borowski |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | Charles Means |

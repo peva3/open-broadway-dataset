@@ -152,6 +152,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Tim, Brian"
+      performer: "David Tay"
+      person_id: "pbp-davidtay"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -167,6 +173,10 @@ people:
       role: "Music Arrangements"
       name: "Ilona Sekacz"
       person_id: "48151"
+    - department: "music"
+      role: "Incidental music by"
+      name: "J S Bach"
+      person_id: "49746"
     - department: "writing"
       role: "playwright"
       name: "Pam Gems"
@@ -215,6 +225,14 @@ people:
       role: "Director of the Royal National Theatre"
       name: "Richard Eyre"
       person_id: "92701"
+    - department: "direction"
+      role: "Director of Development"
+      name: "Barbara Groves"
+      person_id: "8237"
+    - department: "direction"
+      role: "Director of Marketing"
+      name: "Mark Christian Subias"
+      person_id: "74603"
     - department: "design"
       role: "sound designer"
       name: "Freya Edwards"
@@ -255,6 +273,22 @@ people:
       role: "Assistant Sound Design"
       name: "Gary Giles"
       person_id: "pbp-garygiles"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tim Hatley"
+      person_id: "104950"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Tim Hatley"
+      person_id: "104950"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Mumford"
+      person_id: "89348"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Freya Edwards"
+      person_id: "37150"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -341,6 +375,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Coordinator"
+      name: "Claudia Park Cruz"
+      person_id: "18856"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra:
     - instrument: "Pianist / Keyboards"
       performer: "Andrew Lippa"
@@ -644,6 +684,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Elsie; Patricia | Kirstin Allen | Understudy/Swing |
 | Gwen; Hilda | Julia Gibson | Understudy/Swing |
 | Henry; Stanley | Ronald Bagden | Understudy/Swing |
+| Tim, Brian | David Tay | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -657,6 +698,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Incidental music by | J S Bach |
 | Music Arrangements | Ilona Sekacz |
 | composer (incidental music) | J S Bach |
 | music arranger | Ilona Sekacz |
@@ -671,6 +713,8 @@ No guest appearances recorded.
 | Circle in the Square Director of Planning and Development | Barbara Groves |
 | Circle in the Square Producing Director | Gregory Mosher |
 | Director | John Caird |
+| Director of Development | Barbara Groves |
+| Director of Marketing | Mark Christian Subias |
 | Director of the Royal National Theatre | Richard Eyre |
 | assistant director | Thomas Caruso |
 | director | John Caird |
@@ -684,9 +728,13 @@ No guest appearances recorded.
 | Assistant Lighting Design | David Lander |
 | Assistant Sound Design | Gary Giles |
 | Costume Design | Tim Hatley |
+| Costume Designer | Tim Hatley |
 | Lighting Design | Peter Mumford |
+| Lighting Designer | Peter Mumford |
 | Scenic Design | Tim Hatley |
+| Scenic Designer | Tim Hatley |
 | Sound Design | Freya Edwards |
+| Sound Designer | Freya Edwards |
 | costume designer | Tim Hatley |
 | lighting designer | Peter Mumford |
 | sound designer | Freya Edwards |
@@ -705,12 +753,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Casting | Hopkins, Smith &amp; Barden |
 | Circle in the Square Production Coordinator | Claudia Park Cruz |
 | General Press Representative | Bill Evans &amp; Associates |
 | Marketing | Evan Shapiro, FourFront, Inc., Liz Barhydt |
 | Press Representative | Jim Randolph, Michael S Borowski, Terry M. Lilly |
+| Production Coordinator | Claudia Park Cruz |
 | Production Stage Manager | R Wade Jackson |
 | Production Supervisor | Gene O'Donovan |
 | Production Supervisor - UK | Jason Barnes |
@@ -791,6 +840,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Stanley (play)](https://en.wikipedia.org/wiki/Stanley_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/stanley-5145): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

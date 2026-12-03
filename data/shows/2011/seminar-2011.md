@@ -141,6 +141,10 @@ people:
       role: "Playwright"
       name: "Theresa Rebeck"
       person_id: "104260"
+    - department: "writing"
+      role: "Writer"
+      name: "Theresa Rebeck"
+      person_id: "104260"
     - department: "direction"
       role: "director"
       name: "Sam Gold"
@@ -195,6 +199,42 @@ people:
       person_id: "2527"
     - department: "design"
       role: "Assistant Costume Designer"
+      name: "Matthew Simonelli"
+      person_id: "pbp-matthewsimonelli"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Zinn"
+      person_id: "22451"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David Zinn"
+      person_id: "22451"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ben Stanton"
+      person_id: "9304"
+    - department: "design"
+      role: "Sound Designer"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Josh Zangen"
+      person_id: "60336"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Jacob A Climer"
+      person_id: "50861"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Ken Elliott"
+      person_id: "63155"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Alex Neumann"
+      person_id: "2527"
+    - department: "design"
+      role: "Assistant Costume Design by"
       name: "Matthew Simonelli"
       person_id: "pbp-matthewsimonelli"
   producers:
@@ -286,6 +326,24 @@ people:
     - role: "Advertising & Marketing"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Manager"
+      name: "Colleen Houlehen"
+      person_id: "ibdbp-colleenhoulehen"
+    - role: "Production Manager"
+      name: "Sheena Crespo"
+      person_id: "ibdbp-sheenacrespo"
+    - role: "Press Representative"
+      name: "The Publicity Office"
+      person_id: "103886"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Marketing"
+      name: "Ian Weiss"
+      person_id: "ibdbp-ianweiss"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -610,15 +668,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design by | Matthew Simonelli |
 | Assistant Costume Designer | Matthew Simonelli |
+| Associate Costume Design by | Jacob A Climer |
 | Associate Costume Designer | Jacob A Climer |
+| Associate Lighting Design by | Ken Elliott |
 | Associate Lighting Designer | Ken Elliott |
+| Associate Scenic Design by | Josh Zangen |
 | Associate Set Designer | Josh Zangen |
+| Associate Sound Design by | Alex Neumann |
 | Associate Sound Designer | Alex Neumann |
 | Costume Design | David Zinn |
+| Costume Designer | David Zinn |
 | Lighting Design | Ben Stanton |
+| Lighting Designer | Ben Stanton |
 | Scenic Design | David Zinn |
+| Scenic Designer | David Zinn |
 | Sound Design | John Gromada |
+| Sound Designer | John Gromada |
 | costume designer | David Zinn |
 | lighting designer | Ben Stanton |
 
@@ -636,12 +703,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Advertising & Marketing | Serino Coyne |
 | Casting | David Caparelliotis, Melcap Casting |
 | Company Manager | Barbara Crompton |
 | General Press Representative | The Publicity Office |
-| Press Representative | Jeremy Shaffer, Marc Thibodeau, Michael S Borowski |
-| Production Manager | Peter Fulbright, Tech Production Services, Inc. |
+| Marketing | Ian Weiss, Serino Coyne |
+| Press Representative | Jeremy Shaffer, Marc Thibodeau, Michael S Borowski, The Publicity Office |
+| Production Manager | Colleen Houlehen, Peter Fulbright, Sheena Crespo, Tech Production Services, Inc. |
 | Production Stage Manager | Charles Means |
 | Stage Manager | Lisa Buxbaum |
 
@@ -703,5 +772,6 @@ Set in present-day New York City, Seminar follows four young writers — Kate, M
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Seminar (play)](https://en.wikipedia.org/wiki/Seminar_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/seminar-490651): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

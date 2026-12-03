@@ -184,6 +184,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Horse"
+      performer: "Tyrone A Jackson"
+      person_id: "106364"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Martin Dysart"
       performer: "Bill Buell"
@@ -318,6 +325,34 @@ people:
       role: "Associate Lighting Designer"
       name: "Ted Mather"
       person_id: "103246"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Napier"
+      person_id: "58223"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John Napier"
+      person_id: "58223"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David Hersey"
+      person_id: "21841"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Gregory Clarke"
+      person_id: "41954"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Ted Mather"
+      person_id: "103246"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Chloe Chapin"
+      person_id: "17645"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Raymond Huessy"
+      person_id: "91724"
   producers:
     - role: "producer"
       name: "Spring Sirkin"
@@ -361,6 +396,9 @@ people:
     - role: "Original Producer in London"
       name: "Dafydd Rogers"
       person_id: "20414"
+    - role: "Producer"
+      name: "Arielle Tepper Madover"
+      person_id: "6542"
   crew:
     - role: "stage manager"
       name: "Allison Sommers"
@@ -440,6 +478,21 @@ people:
     - role: "Production Photographer"
       name: "Carol Rosegg"
       person_id: "14815"
+    - role: "Moving Light Programmer"
+      name: "Rob Halliday"
+      person_id: "ibdbp-robhalliday"
+    - role: "Casting"
+      name: "Bernard Telsey Casting, Inc."
+      person_id: "ibdbp-bernardtelseycastinginc"
+    - role: "General Press Representative"
+      name: "Sam+Rudy+Media+Relations"
+      person_id: "98185"
+    - role: "Vocal Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -764,6 +817,7 @@ No pre-Broadway engagement recorded.
 | Hesther Saloman | Kate Mulgrew |
 | Hesther Salomon | Kate Mulgrew |
 | Horse | Spencer Liff |
+| Horse | Tyrone A Jackson |
 | Horse | Tyrone Jackson |
 | Horse | Adesola Osakalumi |
 | Horse | Collin Baja |
@@ -821,12 +875,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design by | Chloe Chapin |
 | Associate Costume Designer | Chloe Chapin |
+| Associate Lighting Design by | Ted Mather |
 | Associate Lighting Designer | Ted Mather |
+| Associate Scenic Design by | Raymond Huessy |
 | Associate Set Designer | Raymond Huessy |
+| Costume Designer | John Napier |
 | Lighting Design | David Hersey |
+| Lighting Designer | David Hersey |
 | Scenic Design | John Napier |
+| Scenic Designer | John Napier |
 | Sound Design | Gregory Clarke |
+| Sound Designer | Gregory Clarke |
 | associate costume designer | Chloe Chapin |
 | associate lighting designer | Ted Mather |
 | associate scenic designer | Raymond Huessy |
@@ -839,25 +900,27 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Original Producer in London | Dafydd Rogers, David Pugh |
-| Producer | Arielle Tepper, Bill Kenwright, Chase Mishkin, Elizabeth I McCann, Emily Landau, Hirschfeld Productions, John Gore, Peter May, Roger Berlind, Spring Sirkin, The Shubert Organization |
+| Producer | Arielle Tepper, Arielle Tepper Madover, Bill Kenwright, Chase Mishkin, Elizabeth I McCann, Emily Landau, Hirschfeld Productions, John Gore, Peter May, Roger Berlind, Spring Sirkin, The Shubert Organization |
 | producer | Spring Sirkin |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Brian Rardin |
-| Casting | Bernard Telsey, Telsey + Company |
+| Casting | Bernard Telsey, Bernard Telsey Casting, Inc., Telsey + Company |
 | Company Manager | Kim Sellon |
 | Dance Captain | Spencer Liff |
 | Dialect & Vocal Coach | Deborah Hecht |
 | General Manager | Joey Parnes |
-| General Press Representative | Sam Rudy |
+| General Press Representative | Sam Rudy, Sam+Rudy+Media+Relations |
+| Moving Light Programmer | Rob Halliday |
 | Press Representative | Dale R. Heller, Jim Randolph, Robert Lasko, Sam Rudy |
 | Production Photographer | Carol Rosegg |
 | Production Stage Manager | Susie Cordon |
 | Stage Manager | Allison Sommers |
+| Vocal Coach | Deborah Hecht |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Brian Rardin |
 | casting | Inc. Bernard Telsey Casting |
@@ -941,6 +1004,7 @@ Dysart meets with Dalton, who tells him that he first held Alan to be a model wo
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Equus (play)](https://en.wikipedia.org/wiki/Equus_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/equus-broadhurst-theatre-vault-0000001989): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/equus-478547): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

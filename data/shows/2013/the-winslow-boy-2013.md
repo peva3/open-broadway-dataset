@@ -230,10 +230,6 @@ people:
       name: "Greg Backstrom"
       person_id: "41875"
     - department: "direction"
-      role: "Assistant Director"
-      name: "Gabriel Weissman"
-      person_id: "ibdbp-gabrielweissman"
-    - department: "direction"
       role: "Founding Director"
       name: "Gene Feist"
       person_id: "37932"
@@ -306,7 +302,7 @@ people:
       name: "Drew Levy"
       person_id: "25825"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
     - department: "design"
@@ -314,15 +310,15 @@ people:
       name: "Ashley Ryan"
       person_id: "7489"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Brian J Bustos"
       person_id: "12878"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Travis McHale"
       person_id: "pbp-travismchale"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Rachel Nemec"
       person_id: "90860"
     - department: "design"
@@ -330,7 +326,7 @@ people:
       name: "Simon Wells"
       person_id: "ibdbp-simonwells"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Stephanie Celustka"
       person_id: "101123"
   producers:
@@ -367,7 +363,7 @@ people:
       person_id: "22954"
     - role: "Associate General Manager"
       name: "Maggie Cantrick"
-      person_id: "pbp-maggiecantrick"
+      person_id: "ibdbp-maggiecantrick"
     - role: "Company Manager"
       name: "Carly DiFulvio Allen"
       person_id: "pbp-carlydifulvioallen"
@@ -407,9 +403,6 @@ people:
     - role: "Casting"
       name: "Stephen Kopel C.S.A."
       person_id: "101316"
-    - role: "Press Representative"
-      name: "Polk  Co"
-      person_id: "90270"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
@@ -646,7 +639,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Director | Gabriel Vega Weissman, Gabriel Weissman |
+| Assistant Director | Gabriel Vega Weissman |
 | Director | Lindsay Posner |
 | Founding Director | Gene Feist |
 | Period Movement & Choreography | Frank Ventura |
@@ -668,17 +661,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Scenic Design | Rachel Nemec |
+| Assistant Scenic Design by | Rachel Nemec |
 | Assistant Set Designer | Rachel Nemec |
-| Assistant Sound Design | Stephanie Celustka |
+| Assistant Sound Design by | Stephanie Celustka |
 | Assistant Sound Designer | Stephanie Celustka |
-| Associate Costume Design | Brian J Bustos |
+| Associate Costume Design by | Brian J Bustos |
 | Associate Costume Designer | Brian J Bustos |
-| Associate Lighting Design | Travis McHale |
+| Associate Lighting Design by | Travis McHale |
 | Associate Lighting Designer | Travis McHale |
 | Costume Designer | Peter McKintosh |
 | Hair and Wig Design | Paul Huntley |
-| Hair and Wig Design by | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | David Lander |
 | Lighting Designer | David Lander |
 | Make-Up Design | Ashley Ryan |
@@ -714,7 +707,7 @@ No music credits recorded.
 | Dialect Coach | Stephen Gabis |
 | General Press Representative | Polk &amp; Co. |
 | Interactive Marketing | Situation Interactive |
-| Press Representative | Jessica Johnson, Layne McNish, Matt Polk, Polk  Co |
+| Press Representative | Jessica Johnson, Layne McNish, Matt Polk |
 | Production Manager | Aurora Productions |
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | Nevin Hedley |

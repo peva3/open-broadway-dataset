@@ -413,7 +413,7 @@ people:
       name: "Stephen Sondheim"
       person_id: "101404"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Michael Starobin"
       person_id: "79203"
     - department: "music"
@@ -557,11 +557,7 @@ people:
       name: "Tal Yarden"
       person_id: "102950"
     - department: "design"
-      role: "Projection Designer"
-      name: "Christopher Ash"
-      person_id: "18004"
-    - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Cookie Jordan"
       person_id: "19665"
     - department: "design"
@@ -569,23 +565,23 @@ people:
       name: "Joe Dulude II"
       person_id: "56306"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Alexis Distler"
       person_id: "2804"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Evan Prizant"
       person_id: "pbp-evanprizant"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Ed McCarthy"
       person_id: "26599"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Josh Millican"
       person_id: "pbp-joshmillican"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Mike Megliola"
       person_id: "ibdbp-mikemegliola"
     - department: "design"
@@ -650,18 +646,6 @@ people:
     - role: "Producer"
       name: "Jere Harris and Darren DeVerna"
       person_id: "ibdbp-jereharrisanddarrendeverna"
-    - role: "Producer"
-      name: "Benjamin Lowy & Adrian Salpeter"
-      person_id: "ibdbp-benjaminlowyadriansalpeter"
-    - role: "Producer"
-      name: "New York City Center (Arlene Shuler, President & CEO, Mark Litvin, Managing Director)"
-      person_id: "ibdbp-newyorkcitycenterarleneshulerpresidentceomarklitvinmanagingd"
-    - role: "Associate Producer"
-      name: "Glass Half Full Productions"
-      person_id: "pbp-glasshalffullproductions"
-    - role: "Associate Producer"
-      name: "The Silver Foxes"
-      person_id: "103910"
   crew:
     - role: "company manager"
       name: "Holly Sutton"
@@ -750,15 +734,21 @@ people:
     - role: "Production Photographer"
       name: "Matthew Murphy"
       person_id: "pbp-matthewmurphy"
+    - role: "Moving Light Programmer"
+      name: "Victor Seastone"
+      person_id: "107234"
+    - role: "Automated Light Bulb Winch Programmer"
+      name: "Chelsea Zalikowski"
+      person_id: "ibdbp-chelseazalikowski"
+    - role: "Musical Coordinator"
+      name: "Seymour Red Press"
+      person_id: "99389"
     - role: "Casting"
       name: "Carrie Gardner C.S.A."
       person_id: "15108"
     - role: "Casting"
       name: "Stephen Kopel C.S.A."
       person_id: "101316"
-    - role: "Press Representative"
-      name: "DKC/O&M"
-      person_id: "ibdbp-dkcom"
   orchestra:
     - instrument: "executive producer (ambassador theatre group)"
       performer: "Adam Speers"
@@ -816,10 +806,6 @@ people:
       performer: "Bill Ellison"
       person_id: "11117"
       chair: null
-    - instrument: "Executive Producer for Ambassador Theatre Group"
-      performer: "Adam Speers"
-      person_id: "830"
-      chair: null
     - instrument: "French Horn"
       performer: "RJ Kelley"
       person_id: "90790"
@@ -839,6 +825,10 @@ people:
     - instrument: "Keyboards"
       performer: "Marco Paguia"
       person_id: "72206"
+      chair: null
+    - instrument: "Executive Producer for Ambassador Theatre Group"
+      performer: "Adam Speers"
+      person_id: "830"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1061,9 +1051,9 @@ No guest appearances recorded.
 | Conductor | Chris Fenwick |
 | Lyricist | Stephen Sondheim |
 | Music Director | Chris Fenwick |
-| Music orchestrated by | Michael Starobin |
 | Musical Director | Chris Fenwick |
 | Orchestrations | Michael Starobin |
+| Orchestrator | Michael Starobin |
 | lyricist | Stephen Sondheim |
 | music director | Chris Fenwick |
 | orchestrator | Michael Starobin |
@@ -1084,25 +1074,25 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Hair/Wig Designer | Robert Miller-Navarre |
-| Assistant Lighting Design | Mike Megliola |
+| Assistant Lighting Design by | Mike Megliola |
 | Assistant Lighting Designer | Michael A. Megliola |
 | Assistant Sound Designer | Ben Truppin-Brown |
-| Associate Costume Design | Evan Prizant |
+| Associate Costume Design by | Evan Prizant |
 | Associate Costume Designer | Evan Prizant |
-| Associate Lighting Design | Ed McCarthy |
+| Associate Lighting Design by | Ed McCarthy |
 | Associate Lighting Designer | Ed McCarthy |
-| Associate Scenic Design | Alexis Distler |
+| Associate Scenic Design by | Alexis Distler |
 | Associate Scenic Designer | Alexis Distler |
-| Associate Sound Design | Josh Millican |
+| Associate Sound Design by | Josh Millican |
 | Associate Sound Designer | Josh Millican |
 | Co-Projections Designer | Christopher Ash |
 | Costume Designer | Clint Ramos |
 | Hair & Wig Designer | Cookie Jordan |
-| Hair and Wig Design by | Cookie Jordan |
+| Hair and Wig Designer | Cookie Jordan |
 | Lighting Designer | Ken Billington |
 | Make-up Designer | Joe Dulude II |
 | Makeup Design | Joe Dulude II |
-| Projection Designer | Christopher Ash, Tal Yarden |
+| Projection Designer | Tal Yarden |
 | Projections Designer | Tal Yarden |
 | Scenic Designer | Beowulf Boritt |
 | Sound Designer | Kai Harada |
@@ -1120,10 +1110,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Glass Half Full Productions, The Silver Foxes |
 | Executive Producer | Adam Speers |
 | Originating Producer | New York City Center |
-| Producer | ATG Entertainment, Ambassador Theatre Group, Benjamin Lowy & Adrian Salpeter, Benjamin Lowy &amp; Adrian Salpeter, Caiola Productions, Carole Shorenstein Hays, Claire-Bridget Kenwright, J/K/R/S, Jeanine Tesori, Jeffrey Finn, Jere Harris and Darren DeVerna, Jeremiah J. Harris &amp; Darren P. Deverna, LD Entertainment, New York City Center (Arlene Shuler, President & CEO, Mark Litvin, Managing Director), Riva Marker, TulchinBartner Productions |
+| Producer | ATG Entertainment, Ambassador Theatre Group, Benjamin Lowy &amp; Adrian Salpeter, Caiola Productions, Carole Shorenstein Hays, Claire-Bridget Kenwright, J/K/R/S, Jeanine Tesori, Jeffrey Finn, Jere Harris and Darren DeVerna, Jeremiah J. Harris &amp; Darren P. Deverna, LD Entertainment, Riva Marker, TulchinBartner Productions |
 | associate producer | The Silver Foxes |
 | producer | Jeanine Tesori |
 | producer (president & ceo, new york city center) | Arlene Shuler |
@@ -1136,13 +1125,16 @@ No guest appearances recorded.
 | Assistant Stage Manager | Kate Croasdale |
 | Assistant Synthesizer Programmer | Jeremy King |
 | Associate General Manager | Ron Gubin |
+| Automated Light Bulb Winch Programmer | Chelsea Zalikowski |
 | Casting | Carrie Gardner, Carrie Gardner C.S.A., Stephen Kopel, Stephen Kopel C.S.A. |
 | Company Manager | Holly Sutton, Jolie Gabler |
 | Dance Captain | Laura Irion |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | DKC/O&amp;M |
 | Marketing/ATG | Damien Hewitt |
-| Press Representative | Chelsea Nachman, DKC/O&M, Michael Jorgensen, Molly Barnett, Rick Miramontez |
+| Moving Light Programmer | Victor Seastone |
+| Musical Coordinator | Seymour Red Press |
+| Press Representative | Chelsea Nachman, Michael Jorgensen, Molly Barnett, Rick Miramontez |
 | Production Photographer | Matthew Murphy |
 | Production Supervisor | Peter Lawrence |
 | Props Supervisor | Kathy FabianPropstar |

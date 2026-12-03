@@ -256,19 +256,19 @@ people:
       name: "Mark Bennett"
       person_id: "74580"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Jesse Poleshuck"
       person_id: "55127"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Michael McDonald"
       person_id: "78961"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Michele Disco"
       person_id: "79377"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Mike Creason"
       person_id: "79579"
   producers:
@@ -387,12 +387,21 @@ people:
     - role: "Advertising Photography"
       name: "Alastair Thain"
       person_id: "pbp-alastairthain"
+    - role: "Company Manager"
+      name: "Kim Sellon"
+      person_id: "63820"
     - role: "Casting"
       name: "Bernard Telsey Casting, Inc."
       person_id: "ibdbp-bernardtelseycastinginc"
+    - role: "Marketing"
+      name: "Keith Hurd"
+      person_id: "62987"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
+    - role: "Production Photographer"
+      name: "Carol Rosegg"
+      person_id: "14815"
     - role: "Advertising Photographer"
       name: "Alistair Thain"
       person_id: "3621"
@@ -869,13 +878,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Michael McDonald |
+| Assistant Costume Design by | Michael McDonald |
 | Assistant Costume Designer | Michael McDonald |
-| Assistant Lighting Design | Michele Disco |
+| Assistant Lighting Design by | Michele Disco |
 | Assistant Lighting Designer | Michele Disco |
-| Assistant Scenic Design | Jesse Poleshuck |
+| Assistant Scenic Design by | Jesse Poleshuck |
 | Assistant Set Designer | Jesse Poleshuck |
-| Assistant Sound Design | Mike Creason |
+| Assistant Sound Design by | Mike Creason |
 | Associate Sound Designer | Michael Creason |
 | Costume Design | Elizabeth Hope Clancy |
 | Costume Designer | Elizabeth Hope Clancy |
@@ -908,10 +917,11 @@ No music credits recorded.
 | Advertising Photographer | Alistair Thain |
 | Advertising Photography | Alastair Thain |
 | Casting | Bernard Telsey, Bernard Telsey Casting, Inc. |
-| Company Manager | Elizabeth M Blitzer |
+| Company Manager | Elizabeth M Blitzer, Kim Sellon |
 | General Manager | Joey Parnes |
-| Marketing | TMG - The Marketing Group |
+| Marketing | Keith Hurd, TMG - The Marketing Group |
 | Press Representative | James Shubert, Kevin P McAnarney, Nancy Khuu, Sam Rudy, Shirley Herz, Shirley+Herz+Associates |
+| Production Photographer | Carol Rosegg |
 | Production Stage Manager | Erica Schwartz |
 | Stage Manager | Charles Means |
 | advertising | Inc. Spotco |

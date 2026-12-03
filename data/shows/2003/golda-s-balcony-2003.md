@@ -206,15 +206,19 @@ people:
       name: "Paul Huntley"
       person_id: "87708"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Robert Etter"
       person_id: "94068"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Sound Design by"
+      name: "Robert Kaplowitz"
+      person_id: "94328"
+    - department: "design"
+      role: "Associate Lighting Design by"
       name: "Rob White"
       person_id: "93632"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Todd Potter"
       person_id: "105247"
     - department: "design"
@@ -222,15 +226,15 @@ people:
       name: "Donyale Werle"
       person_id: "24510"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Heather Dunbar"
       person_id: "44852"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Trevor McGinness"
       person_id: "106144"
     - department: "design"
-      role: "Associate Projection Design"
+      role: "Associate Projection Design by"
       name: "Eric Suquet"
       person_id: "31261"
   producers:
@@ -406,18 +410,18 @@ people:
     - role: "Production Manager"
       name: "Gene O'Donovan"
       person_id: "38003"
-    - role: "Properties Artisan"
-      name: "Kathy Fabian"
-      person_id: "62715"
-    - role: "Press Representative"
-      name: "Richard Kornberg +Associates"
-      person_id: "92888"
-    - role: "Advertising & Marketing"
+    - role: "Production Supervisor"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Marketing"
       name: "Manhattan Ensemble Theatre (David Fishelson, Producer)"
       person_id: "ibdbp-manhattanensembletheatredavidfishelsonproducer"
     - role: "Manhattan Ensemble Theater Marketing Associate"
       name: "Perrie Samotin"
       person_id: "88920"
+    - role: "Properties Artisan"
+      name: "Kathy Fabian"
+      person_id: "62715"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -949,19 +953,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Trevor McGinness |
+| Assistant Costume Design by | Trevor McGinness |
 | Assistant Costume Designer | Trevor McGinness |
-| Assistant Scenic Design | Heather Dunbar |
+| Assistant Scenic Design by | Heather Dunbar |
 | Assistant Scenic Designer and Backdrop Photo | Donyale Werle |
 | Assistant Set Designer | Heather Dunbar |
 | Assistant Set Designer and Backdrop Photo | Donyale Werle |
-| Associate Lighting Design | Rob White |
+| Associate Lighting Design by | Rob White |
 | Associate Lighting Designer | Rob White |
-| Associate Projection Design | Eric Suquet |
+| Associate Projection Design by | Eric Suquet |
 | Associate Projection Designer | Eric Suquet |
-| Associate Scenic Design | Todd Potter |
+| Associate Scenic Design by | Todd Potter |
 | Associate Set Designer | Todd Potter |
-| Associate Sound Design | Robert Etter, Robert Kaplowitz |
+| Associate Sound Design | Robert Kaplowitz |
+| Associate Sound Design by | Robert Etter, Robert Kaplowitz |
 | Associate Sound Designer | Robert Etter |
 | Costume Design | Jess Goldstein |
 | Costume Designer | Jess Goldstein |
@@ -1002,7 +1007,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | Manhattan Ensemble Theater, Manhattan Ensemble Theatre (David Fishelson, Producer) |
+| Advertising & Marketing | Manhattan Ensemble Theater |
 | Company Manager | Cheryl Dennis |
 | General Manager | Roy Gabay, Roy Gabay+Theatrical Management |
 | MET Business Manager | Sara S Sahin |
@@ -1011,10 +1016,12 @@ No music credits recorded.
 | Manhattan Ensemble Theater Business Manager | Sara S Sahin |
 | Manhattan Ensemble Theater General Manager | Laura K. von Holt |
 | Manhattan Ensemble Theater Marketing Associate | Perrie Samotin |
-| Press Representative | Carrie Friedman, Don Summa, Richard Kornberg &amp; Associates, Richard Kornberg +Associates, Rick Miramontez, Tom D'Ambrosio |
+| Marketing | Manhattan Ensemble Theatre (David Fishelson, Producer) |
+| Press Representative | Carrie Friedman, Don Summa, Richard Kornberg &amp; Associates, Rick Miramontez, Tom D'Ambrosio |
 | Production Associate | Francesca Channing Secco |
 | Production Manager | Gene O'Donovan |
 | Production Stage Manager | Charles M. Turner III |
+| Production Supervisor | Aurora Productions |
 | Properties Artisan | Kathy Fabian, Kathy FabianPropstar |
 | Wardrobe Supervisor | Trevor McGinness |
 | advertising & marketing | Manhattan Ensemble Theatre |

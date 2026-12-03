@@ -233,23 +233,23 @@ people:
       name: "Tom Watson"
       person_id: "105667"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Paul Weimer"
       person_id: "88082"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "China Lee"
       person_id: "17620"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Gina Scherr"
       person_id: "40603"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Chris Cronin"
       person_id: "17689"
     - department: "design"
-      role: "Associate Projection Design"
+      role: "Associate Projection Design by"
       name: "Caite Hevner Kemp"
       person_id: "ibdbp-caitehevnerkemp"
   producers:
@@ -278,7 +278,7 @@ people:
       name: "Kevin Emrick"
       person_id: "63635"
     - role: "Producer"
-      name: "Elizabeth Williams/Jack M. Dalgleish"
+      name: "Elizabeth Williams / Jack M. Dalgleish"
       person_id: "ibdbp-elizabethwilliamsjackmdalgleish"
   crew:
     - role: "production manager"
@@ -353,6 +353,9 @@ people:
     - role: "Stage Manager"
       name: "Michelle Heller"
       person_id: "pbp-michelleheller"
+    - role: "Moving Light Programmer"
+      name: "Jay Penfield"
+      person_id: "53334"
     - role: "General Manager"
       name: "Stuart Thompson Productions"
       person_id: "101875"
@@ -562,15 +565,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Costume Design | China Lee |
+| Associate Costume Design by | China Lee |
 | Associate Costume Designer | China Lee |
-| Associate Lighting Design | Gina Scherr |
+| Associate Lighting Design by | Gina Scherr |
 | Associate Lighting Designer | Gina Scherr |
-| Associate Projection Design | Caite Hevner Kemp |
+| Associate Projection Design by | Caite Hevner Kemp |
 | Associate Projection Designer | Caite Hevner |
-| Associate Scenic Design | Paul Weimer |
+| Associate Scenic Design by | Paul Weimer |
 | Associate Scenic Designer | Paul Weimer |
-| Associate Sound Design | Chris Cronin |
+| Associate Sound Design by | Chris Cronin |
 | Associate Sound Designer | Christopher Cronin |
 | Costume Designer | Stephen Brimson Lewis |
 | Hair & Make-up Design | Tom Watson |
@@ -599,7 +602,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Kevin Emrick |
-| Producer | Elizabeth Williams, Elizabeth Williams/Jack M. Dalgleish, Jack M. Dalgleish, Jon B Platt, NOMANGO Productions, Stuart Thompson |
+| Producer | Elizabeth Williams, Elizabeth Williams / Jack M. Dalgleish, Jack M. Dalgleish, Jon B Platt, NOMANGO Productions, Stuart Thompson |
 | associate producer | Kevin Emrick |
 | producer | Elizabeth Williams |
 
@@ -613,6 +616,7 @@ No guest appearances recorded.
 | General Manager | Marshall B Purdy, Stuart Thompson Productions |
 | General Press Representative | Aperture Public Relations |
 | Marketing | Julie Wechsler, Kristen Rathbun, SpotCo |
+| Moving Light Programmer | Jay Penfield |
 | Press Associate | Christine Olver |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Christine Olver, Susanne Tighe |
 | Production Manager | Aurora Productions |

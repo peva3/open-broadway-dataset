@@ -181,19 +181,19 @@ people:
       name: "Autograph"
       person_id: "pbp-autograph"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Michael Carnahan"
       person_id: "78522"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Kristin Dempsey"
       person_id: "pbp-kristindempsey"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Karen Spahn"
       person_id: "61836"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Chris Cronin"
       person_id: "17689"
   producers:
@@ -236,12 +236,6 @@ people:
     - role: "Associate Producer"
       name: "1001 Nights Productions"
       person_id: "pbp-1001nightsproductions"
-    - role: "Associate Producer"
-      name: "JFL Theatricals"
-      person_id: "50026"
-    - role: "Associate Producer"
-      name: "1001 Nights"
-      person_id: "ibdbp-1001nights"
   crew:
     - role: "casting"
       name: "Jim Carnahan"
@@ -528,13 +522,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Costume Design | Kristin Dempsey |
+| Associate Costume Design by | Kristin Dempsey |
 | Associate Costume Designer | Kristin Dempsey |
-| Associate Lighting Design | Karen Spahn |
+| Associate Lighting Design by | Karen Spahn |
 | Associate Lighting Designer | Karen Spahn |
-| Associate Scenic Design | Michael Carnahan |
+| Associate Scenic Design by | Michael Carnahan |
 | Associate Scenic Designer | Michael Carnahan |
-| Associate Sound Design | Chris Cronin |
+| Associate Sound Design by | Chris Cronin |
 | Associate Sound Designer | Christopher Cronin |
 | Costume Designer | Ultz |
 | Designer | Ultz |
@@ -550,7 +544,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | 1001 Nights, 1001 Nights Productions, JFL Theatricals, Just+For+Laughs+Theatricals |
+| Associate Producer | 1001 Nights Productions, Just+For+Laughs+Theatricals |
 | Originating Producer | The Royal Court Theatre |
 | Producer | Circle in the Square Theatre School, Colin Callender, Roger Berlind, Scott Landis, Scott Rudin, Sonia Friedman Productions, Stuart Thompson, TulchinBartner Productions |
 | associate producer | JFL Theatricals |

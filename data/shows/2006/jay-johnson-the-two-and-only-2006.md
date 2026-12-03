@@ -130,13 +130,21 @@ people:
       name: "David Gotwald"
       person_id: "21784"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Jo Winiarski"
       person_id: "55792"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Jessie Moore"
       person_id: "55281"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Nicholas Phillips"
+      person_id: "84600"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Steve O'Shea"
+      person_id: "101561"
   producers:
     - role: "producer"
       name: "Dan Whitten"
@@ -244,12 +252,6 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
-    - role: "Press Representative"
-      name: "O+M Co"
-      person_id: "85596"
-    - role: "Press Representative"
-      name: "OriglioMiramontez Co"
-      person_id: "86131"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
@@ -436,8 +438,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Design | Nicholas Phillips, Steve O'Shea |
-| Assistant Scenic Design | Jessie Moore |
-| Associate Scenic Design | Jo Winiarski |
+| Assistant Lighting Design by | Nicholas Phillips, Steve O'Shea |
+| Assistant Scenic Design by | Jessie Moore |
+| Associate Scenic Design by | Jo Winiarski |
 | Lighting Design | Clifton Taylor |
 | Lighting Designer | Clifton Taylor |
 | Scenic Designer | Beowulf Boritt |
@@ -468,7 +471,6 @@ No music credits recorded.
 | General Manager | Gindi Theatrical Management |
 | General Press Representative | DKC/O&amp;M, Richard Hillman, Rick Miramontez |
 | Marketing | HHC Marketing |
-| Press Representative | O+M Co, OriglioMiramontez Co |
 | Production Manager | Jeff Wild, Robert G. Mahon III |
 | Production Stage Manager | Lori Ann Zepp |
 | advertising | Inc. Serino Coyne |

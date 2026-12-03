@@ -234,10 +234,6 @@ people:
       role: "Vocal arrangements by"
       name: "Todd Ellison"
       person_id: "105223"
-    - department: "music"
-      role: "Music orchestrated by"
-      name: "Michel Legrand"
-      person_id: "79352"
     - department: "writing"
       role: "librettist"
       name: "Didier van Cauwelaert"
@@ -311,7 +307,7 @@ people:
       name: "Rick Sordelet"
       person_id: "93359"
     - department: "direction"
-      role: "Assistant Choreographer"
+      role: "Assistant Choreographed by"
       name: "Lisa Shriver"
       person_id: "68054"
     - department: "design"
@@ -411,15 +407,23 @@ people:
       name: "Dan Moses Schreier"
       person_id: "20711"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Tom Watson"
       person_id: "105667"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Orit Carroll"
       person_id: "ibdbp-oritcarroll"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Associate Costume Design by"
+      name: "Brian Russman"
+      person_id: "12943"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "David Bullard"
+      person_id: "21571"
+    - department: "design"
+      role: "Assistant Costume Design by"
       name: "Kate Jones"
       person_id: "62059"
   producers:
@@ -520,9 +524,9 @@ people:
     - role: "General Manager"
       name: "Niko Associates, Inc. (Manny Kladitis, Founder and President)"
       person_id: "ibdbp-nikoassociatesincmannykladitisfounderandpresident"
-    - role: "Press Representative"
-      name: "Bill Evans +Associates"
-      person_id: "11121"
+    - role: "House Music Contractor"
+      name: "Bill Hayes"
+      person_id: "11148"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
@@ -545,10 +549,6 @@ people:
     - instrument: "Shubert Organization Creative Projects Director"
       performer: "D.S. Moynihan"
       person_id: "pbp-dsmoynihan"
-      chair: null
-    - instrument: "Pianos by"
-      performer: "Steinway & Sons"
-      person_id: "ibdbp-steinwaysons"
       chair: null
   replacements: []
   guest_appearances: []
@@ -1010,7 +1010,6 @@ No guest appearances recorded.
 | Associate Conductor | Antony Geralis |
 | Composer | Michel Legrand |
 | Conductor | Todd Ellison |
-| Music orchestrated by | Michel Legrand |
 | Musical Director | Todd Ellison |
 | Orchestrator | Michel Legrand |
 | Vocal Arrangements | Todd Ellison |
@@ -1024,7 +1023,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Choreographer | Lisa Shriver |
+| Assistant Choreographed by | Lisa Shriver |
 | Assistant Director | Darren Katz |
 | Associate Choreographer | Lisa Shriver |
 | Choreographer | Jane Comfort |
@@ -1041,14 +1040,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Kate Jones |
+| Assistant Costume Design by | Kate Jones |
 | Assistant Sound Design | David Bullard |
+| Assistant Sound Design by | David Bullard |
 | Associate Costume Design | Brian Russman |
-| Associate Scenic Design | Orit Carroll, Orit Jacoby Carroll |
+| Associate Costume Design by | Brian Russman |
+| Associate Scenic Design | Orit Jacoby Carroll |
+| Associate Scenic Design by | Orit Carroll |
 | Costume Design | Dona Granata |
 | Costume Designer | Dona Granata |
 | Hair Design | Tom Watson |
-| Hair and Wig Design by | Tom Watson |
+| Hair and Wig Designer | Tom Watson |
 | Lighting Design | Jules Fisher, Peggy Eisenhauer |
 | Lighting Designer | Jules Fisher, Peggy Eisenhauer |
 | Scenic Design | Scott Pask |
@@ -1084,9 +1086,10 @@ No guest appearances recorded.
 | Dance Captain | Christian Borle |
 | General Manager | Niko Associates, Inc. (Manny Kladitis, Founder and President), Niko Companies, Ltd. |
 | General Press Representative | Bill Evans &amp; Associates |
+| House Music Contractor | Bill Hayes |
 | Marketing | The Nancy Richards Group |
 | Music Preparation | Miller Music Services |
-| Press Representative | Bill Evans +Associates, Jim Randolph |
+| Press Representative | Jim Randolph |
 | Production Stage Manager | Leila Knox |
 | Production Supervisor | O'Donovan &amp; Bradford |
 | Stage Manager | David Sugarman |
@@ -1110,7 +1113,6 @@ No guest appearances recorded.
 | --- | --- |
 | Bass | Mark Vanderpoel |
 | Percussion | Bill Hayes |
-| Pianos by | Steinway & Sons |
 | Shubert Organization Creative Projects Director | D.S. Moynihan |
 | Woodwinds | Ben Kono |
 

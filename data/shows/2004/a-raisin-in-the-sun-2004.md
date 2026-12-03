@@ -355,27 +355,27 @@ people:
       name: "T Richard Fitzgerald"
       person_id: "102831"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Charles LaPointe"
       person_id: "16608"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Austin K Sanderson"
       person_id: "7786"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Charles Corcoran"
       person_id: "16117"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Anne E. McMills"
       person_id: "ibdbp-anneemcmills"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Jason Lyons"
       person_id: "53155"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Carl Casella"
       person_id: "14242"
   producers:
@@ -515,6 +515,9 @@ people:
     - role: "Business Development"
       name: "Gary Kaplan"
       person_id: "37722"
+    - role: "Dialect and Vocal Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "Press Representative"
       name: "The Publicity Office"
       person_id: "103886"
@@ -964,20 +967,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Jason Lyons |
+| Assistant Lighting Design by | Jason Lyons |
 | Assistant Lighting Designer | Jason Lyons |
-| Assistant Scenic Design | Charles Corcoran |
+| Assistant Scenic Design by | Charles Corcoran |
 | Assistant Set Designer | Charles Corcoran |
-| Assistant Sound Design | Carl Casella |
+| Assistant Sound Design by | Carl Casella |
 | Assistant Sound Designer | Carl Casella |
-| Associate Costume Design | Austin K Sanderson |
+| Associate Costume Design by | Austin K Sanderson |
 | Associate Costume Designer | Austin K Sanderson |
-| Associate Lighting Design | Anne E. McMills |
+| Associate Lighting Design by | Anne E. McMills |
 | Associate Lighting Designer | Anne McMills |
 | Costume Design | Paul Tazewell |
 | Costume Designer | Paul Tazewell |
 | Hair Design | Charles G LaPointe |
-| Hair and Wig Design by | Charles LaPointe |
+| Hair and Wig Designer | Charles LaPointe |
 | Lighting Design | Brian MacDevitt |
 | Lighting Designer | Brian MacDevitt |
 | Scenic Design | Thomas Lynch |
@@ -1014,6 +1017,7 @@ No guest appearances recorded.
 | Casting | James Calleri |
 | Company Manager | Eric Muratalla, G Eric Muratalla |
 | Dialect Coach | Kate Wilson |
+| Dialect and Vocal Coach | Kate Wilson |
 | General Manager | Lisa M Poyer, Robert Cole, Robert Cole Productions, Inc. |
 | General Press Representative | The Publicity Office |
 | Press Representative | Bob Fennell, Marc Thibodeau, Michael S Borowski, The Publicity Office |

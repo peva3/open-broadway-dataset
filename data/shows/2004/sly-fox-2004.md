@@ -247,6 +247,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Court Clerk"
+      performer: "Professor Irwin Corey"
+      person_id: "ibdbp-professorirwincorey"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Simon Able"
       performer: "Jeremy Hollingworth"
@@ -302,6 +309,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Jethro Crouch"
+      performer: "Professor Irwin Corey"
+      person_id: "ibdbp-professorirwincorey"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -337,6 +350,14 @@ people:
       role: "Fight Director"
       name: "BH Barry"
       person_id: "7994"
+    - department: "direction"
+      role: "Fight Staging by"
+      name: "BH Barry"
+      person_id: "7994"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Jessica Brickman"
+      person_id: "55150"
     - department: "design"
       role: "costume designer"
       name: "Albert Wolsky"
@@ -421,6 +442,46 @@ people:
       role: "Hair Supervisor"
       name: "Marty Kopulsky"
       person_id: "75418"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jesse Poleshuck"
+      person_id: "55127"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Albert Wolsky"
+      person_id: "2293"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Phil Monat"
+      person_id: "89603"
+    - department: "design"
+      role: "Sound Designer"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Carl Casella"
+      person_id: "14242"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Frank McCullough"
+      person_id: "35747"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "MaryAnn D Smith"
+      person_id: "76366"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "John Tees, III"
+      person_id: "pbp-johnteesiii"
   producers:
     - role: "producer (by arrangement with)"
       name: "Andrew Braunsberg"
@@ -549,6 +610,12 @@ people:
     - role: "Company Manager"
       name: "Laura Heller"
       person_id: "64926"
+    - role: "Press Representative"
+      name: "The Publicity Office"
+      person_id: "103886"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -806,6 +873,7 @@ No pre-Broadway engagement recorded.
 | Captain Crouch | Nicholas Wyman |
 | Captain Crouch | Nick Wyman |
 | Court Clerk | Irwin Corey |
+| Court Clerk | Professor Irwin Corey |
 | Crouch's Servant | "i" Jason Ma |
 | Crouch's Servant | Jason Ma |
 | First Servant | Jeremy Hollingworth |
@@ -843,6 +911,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Captain Crouch | Robert LaVelle | Understudy/Swing |
 | Court Clerk; Jethro Crouch; The Chief of Police | Charles Antalosky | Understudy/Swing |
 | Jethro Crouch | Irwin Corey | Understudy/Swing |
+| Jethro Crouch | Professor Irwin Corey | Understudy/Swing |
 | Miss Fancy; Mrs. Truckle | Linda Halaska | Understudy/Swing |
 | Simon Able | Jeremy Hollingworth | Understudy/Swing |
 
@@ -862,8 +931,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Jessica Brickman |
 | Director | Arthur Penn |
 | Fight Director | BH Barry |
+| Fight Staging by | BH Barry |
 | assistant to the director | Jessica Brickman |
 | director | Arthur Penn |
 | fight staging | BH Barry |
@@ -874,15 +945,23 @@ No music credits recorded.
 | --- | --- |
 | 2nd Assistant Lighting Designer | George Gountas |
 | 2nd assistant lighting designer | George Gountas |
+| Assistant Lighting Design by | John Tees, III |
 | Assistant Lighting Designer | John Tees, III |
+| Assistant Scenic Design by | Frank McCullough |
 | Assistant Set Designer | Frank McCullough |
+| Associate Costume Design by | MaryAnn D Smith |
 | Associate Costume Designer | MaryAnn D Smith |
 | Costume Design | Albert Wolsky |
+| Costume Designer | Albert Wolsky |
 | Hair Supervisor | Marty Kopulsky |
 | Lighting Design | Phil Monat |
+| Lighting Designer | Phil Monat |
 | Scenic Design | George Jenkins, Jesse Poleshuck |
+| Scenic Designer | George Jenkins, Jesse Poleshuck |
 | Sound Design | Carl Casella, T Richard Fitzgerald |
+| Sound Designer | Carl Casella, T Richard Fitzgerald |
 | Wig Design | Paul Huntley |
+| Wig Designer | Paul Huntley |
 | assistant lighting designer | John Sloan III |
 | associate costume designer | MaryAnn D Smith |
 | costume designer | Albert Wolsky |
@@ -906,14 +985,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Casting | Amy Schecter, Stuart Howard |
 | Company Manager | Chris Morey, Laura Heller |
 | Fight Captain | Gordon Joseph Weiss |
 | General Manager | Peter Bogyo |
 | General Press Representative | The Publicity Office |
 | Marketing | TMG - The Marketing Group |
-| Press Representative | Bob Fennell, Marc Thibodeau, Michael S Borowski |
+| Press Representative | Bob Fennell, Marc Thibodeau, Michael S Borowski, The Publicity Office |
 | Production Stage Manager | Marybeth Abel |
 | Stage Manager | Andrew Neal, Bryan Landrine |
 | Technical Supervisor | Kenneth G Keneally, Teckeneally, Inc. |
@@ -990,5 +1069,6 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sly Fox](https://en.wikipedia.org/wiki/Sly_Fox) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/sly-fox-13536): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

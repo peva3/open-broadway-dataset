@@ -233,6 +233,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Aaron C. Finley"
+      person_id: "pbp-aaroncfinley"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Satine"
       performer: "Ashley Loren"
@@ -324,6 +331,414 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Caleb Marshall"
+      person_id: "ibdbp-calebmarshall"
+      covers: null
+      start: null
+      end: null
+    - character: "Arabia, La Chocolat"
+      performer: "Ericka Hunter"
+      person_id: "31330"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Dabria Aguilar"
+      person_id: "pbp-dabriaaguilar"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Carina R. Avila"
+      person_id: "pbp-carinaravila"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Joe Beauregard"
+      person_id: "pbp-joebeauregard"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Giovanni Bonaventura"
+      person_id: "pbp-giovannibonaventura"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Cameron Burke"
+      person_id: "pbp-cameronburke"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Nick Burrage"
+      person_id: "pbp-nickburrage"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jack Cahill-Lemme"
+      person_id: "pbp-jackcahilllemme"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Olivia Cece"
+      person_id: "pbp-oliviacece"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Lauren Celentano"
+      person_id: "pbp-laurencelentano"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Raúl Contreras"
+      person_id: "pbp-raulcontreras"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Alexa De Barr"
+      person_id: "2567"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Mia DeWeese"
+      person_id: "78373"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Mark Doyle"
+      person_id: "pbp-markdoyle"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Yurel Echezarreta"
+      person_id: "pbp-yurelechezarreta"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Tyler Eisenreich"
+      person_id: "106342"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Tilly Evans Krueger"
+      person_id: "104918"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Tamrin Goldberg"
+      person_id: "pbp-tamringoldberg"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Lauren EJ Hamilton"
+      person_id: "65067"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Stephen Hernandez"
+      person_id: "pbp-stephenhernandez"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jordan Fife Hunt"
+      person_id: "pbp-jordanfifehunt"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Nathaniel Hunt"
+      person_id: "pbp-nathanielhunt"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Melissa Hunter McCann"
+      person_id: "pbp-melissahuntermccann"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Cameron Mitchell Jackson"
+      person_id: "pbp-cameronmitchelljackson"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Tasia Jungbauer"
+      person_id: "pbp-tasiajungbauer"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Adam J. Levy"
+      person_id: "pbp-adamjlevy"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jose-Luis Lopez, Jr."
+      person_id: "ibdbp-joseluislopezjr"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Kara Menendez"
+      person_id: "pbp-karamenendez"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Brayden Newby"
+      person_id: "pbp-braydennewby"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Fred Odgaard"
+      person_id: "36580"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Kelsey Orem"
+      person_id: "63122"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Justin Prescott"
+      person_id: "61593"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Amy Quanbeck"
+      person_id: "4418"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Benjamin Rivera"
+      person_id: "9440"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Adéa Michelle Sessoms"
+      person_id: "pbp-adeamichellesessoms"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Brandon Stonestreet"
+      person_id: "pbp-brandonstonestreet"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jeff Sullivan"
+      person_id: "pbp-jeffsullivan"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Halli Toland"
+      person_id: "42990"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Michael Bryan Wang"
+      person_id: "pbp-michaelbryanwang"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Travis Ward Osborne"
+      person_id: "106110"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Valeria Yamin"
+      person_id: "pbp-valeriayamin"
+      covers: null
+      start: null
+      end: null
+    - character: "Harold Zidler"
+      performer: "Austin Durant"
+      person_id: "7781"
+      covers: null
+      start: null
+      end: null
+    - character: "Satine"
+      performer: "Rayven Bailey"
+      person_id: "pbp-rayvenbailey"
+      covers: null
+      start: null
+      end: null
+    - character: "La Chocolat, Nini, Arabia"
+      performer: "Keely Beirne"
+      person_id: "pbp-keelybeirne"
+      covers: null
+      start: null
+      end: null
+    - character: "Nini"
+      performer: "Sarah Bowden"
+      person_id: "pbp-sarahbowden"
+      covers: null
+      start: null
+      end: null
+    - character: "Baby Doll, La Chocolat"
+      performer: "Maya Bowles"
+      person_id: "pbp-mayabowles"
+      covers: null
+      start: null
+      end: null
+    - character: "Harold Zidler, Toulouse-Lautrec"
+      performer: "Patrick Clanton"
+      person_id: "pbp-patrickclanton"
+      covers: null
+      start: null
+      end: null
+    - character: "Satine"
+      performer: "Nicci Claspell"
+      person_id: "pbp-nicciclaspell"
+      covers: null
+      start: null
+      end: null
+    - character: "Santiago, Santiago"
+      performer: "Alexander Gil Cruz"
+      person_id: "pbp-alexandergilcruz"
+      covers: null
+      start: null
+      end: null
+    - character: "Baby Doll"
+      performer: "Kevin Curtis"
+      person_id: "pbp-kevincurtis"
+      covers: null
+      start: null
+      end: null
+    - character: "Harold Zidler, Toulouse-Lautrec"
+      performer: "Bobby Daye"
+      person_id: "12268"
+      covers: null
+      start: null
+      end: null
+    - character: "Harold Zidler, Toulouse-Lautrec, Harold Zidler, Toulouse-Lautrec"
+      performer: "Jeremy Gaston"
+      person_id: "pbp-jeremygaston"
+      covers: null
+      start: null
+      end: null
+    - character: "Baby Doll"
+      performer: "Kamal Lado"
+      person_id: "pbp-kamallado"
+      covers: null
+      start: null
+      end: null
+    - character: "Arabia, Baby Doll, Arabia, Baby Doll"
+      performer: "Heather Makalani"
+      person_id: "pbp-heathermakalani"
+      covers: null
+      start: null
+      end: null
+    - character: "Baby Doll"
+      performer: "Nick Martinez"
+      person_id: "pbp-nickmartinez"
+      covers: null
+      start: null
+      end: null
+    - character: "La Chocolat, Arabia"
+      performer: "Janayé McAlpine"
+      person_id: "pbp-janayemcalpine"
+      covers: null
+      start: null
+      end: null
+    - character: "Santiago"
+      performer: "Omar Nieves"
+      person_id: "pbp-omarnieves"
+      covers: null
+      start: null
+      end: null
+    - character: "La Chocolat"
+      performer: "Khori Michelle Petinaud"
+      person_id: "63749"
+      covers: null
+      start: null
+      end: null
+    - character: "Christian, The Duke of Monroth"
+      performer: "Christian Probst"
+      person_id: "pbp-christianprobst"
+      covers: null
+      start: null
+      end: null
+    - character: "Arabia"
+      performer: "Arianna Rosario"
+      person_id: "6526"
+      covers: null
+      start: null
+      end: null
+    - character: "Santiago"
+      performer: "Julius Anthony Rubio"
+      person_id: "61325"
+      covers: null
+      start: null
+      end: null
+    - character: "Zidler, Toulouse-Lautrec"
+      performer: "Byron St. Cyr"
+      person_id: "ibdbp-byronstcyr"
+      covers: null
+      start: null
+      end: null
+    - character: "La Chocolat, La Chocolat"
+      performer: "Brooke Taylor"
+      person_id: "pbp-brooketaylor"
+      covers: null
+      start: null
+      end: null
+    - character: "Harold Zidler, Toulouse-Lautrec"
+      performer: "Frank Viveros"
+      person_id: "pbp-frankviveros"
+      covers: null
+      start: null
+      end: null
+    - character: "La Chocolat"
+      performer: "Bria Jené Williams"
+      person_id: "pbp-briajenewilliams"
+      covers: null
+      start: null
+      end: null
+    - character: "La Chocolat, Arabia, La Chocolat, Arabia"
+      performer: "Jordan Wynn"
+      person_id: "pbp-jordanwynn"
+      covers: null
+      start: null
+      end: null
+    - character: "Santiago"
+      performer: "Ricardo A Zayas"
+      person_id: "92413"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -379,8 +794,36 @@ people:
       role: "Associate Music Supervisor"
       name: "Cian McCarthy"
       person_id: "pbp-cianmccarthy"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Justin Levine"
+      person_id: "61580"
+    - department: "music"
+      role: "Co-orchestrated by"
+      name: "Katie Kresek"
+      person_id: "pbp-katiekresek"
+    - department: "music"
+      role: "Co-orchestrated by"
+      name: "Charlie Rosen"
+      person_id: "17233"
+    - department: "music"
+      role: "Co-orchestrated by"
+      name: "Matt Stine"
+      person_id: "76630"
+    - department: "music"
+      role: "Musical Director"
+      name: "Cian McCarthy"
+      person_id: "pbp-cianmccarthy"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Justin Levine"
+      person_id: "61580"
     - department: "writing"
       role: "book writer"
+      name: "John Logan"
+      person_id: "57995"
+    - department: "writing"
+      role: "Book Writer"
       name: "John Logan"
       person_id: "57995"
     - department: "direction"
@@ -447,6 +890,14 @@ people:
       role: "Ticketing & Revenue Director"
       name: "Brian DeVito"
       person_id: "pbp-briandevito"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Katie Spelman"
+      person_id: "pbp-katiespelman"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Mia DeWeese"
+      person_id: "78373"
     - department: "design"
       role: "costume designer"
       name: "Catherine Zuber"
@@ -531,6 +982,62 @@ people:
       role: "Associate Costume Designer"
       name: "Dara Affholter"
       person_id: "pbp-daraaffholter"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Justin Townsend"
+      person_id: "61605"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "Hair Designer"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Sarah Cimino"
+      person_id: "pbp-sarahcimino"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Erica Hemminger"
+      person_id: "31299"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Wilberth Gonzalez"
+      person_id: "pbp-wilberthgonzalez"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Nick Solyom"
+      person_id: "84715"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Justin Stasiw"
+      person_id: "pbp-justinstasiw"
+    - department: "design"
+      role: "Associate Hair Design by"
+      name: "Michael Buonincontro"
+      person_id: "pbp-michaelbuonincontro"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Brandon McNeel"
+      person_id: "pbp-brandonmcneel"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "AC Gottlieb"
+      person_id: "pbp-acgottlieb"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Katy Atwell"
+      person_id: "pbp-katyatwell"
   producers:
     - role: "executive producer"
       name: "Bill Damaschke"
@@ -637,6 +1144,21 @@ people:
     - role: "Producer"
       name: "Jujamcyn Theaters"
       person_id: "pbp-jujamcyntheaters"
+    - role: "Producer"
+      name: "Bill Damaschke"
+      person_id: "11095"
+    - role: "Producer"
+      name: "Aaron Lustbader"
+      person_id: "490"
+    - role: "Producer"
+      name: "Hunter Arnold"
+      person_id: "pbp-hunterarnold"
+    - role: "Producer"
+      name: "Darren Bagert"
+      person_id: "pbp-darrenbagert"
+    - role: "Producer"
+      name: "Erica Lynn Schwartz/Matt Picheny/Stephanie Rosenberg"
+      person_id: "pbp-ericalynnschwartzmattpichenystephanierosenberg"
   crew:
     - role: "casting"
       name: "Jim Simpson and"
@@ -803,6 +1325,21 @@ people:
     - role: "Assistant General Manager"
       name: "Nzinga Williams"
       person_id: "pbp-nzingawilliams"
+    - role: "Moving Light Programmer"
+      name: "Brad Gray"
+      person_id: "12568"
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Musical Coordinator"
+      name: "Michael Aarons"
+      person_id: "78404"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Assistant Dance Captain"
+      name: "Fred Odgaard"
+      person_id: "36580"
   orchestra:
     - instrument: "Musician"
       performer: "Kelsie Watts"
@@ -1847,6 +2384,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Reed Luplau |
 | Ensemble | Benjamin Rivera |
 | Ensemble | Sam J Cahn |
+| Ensemble | Aaron C. Finley |
 | Harold Zidler | Danny Burstein |
 | Le Chocolat | Jacqueline B Arnold |
 | Nini | Robyn Hurder |
@@ -1865,14 +2403,40 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Arabia | Arianna Rosario | Understudy/Swing |
+| Arabia, Baby Doll, Arabia, Baby Doll | Heather Makalani | Understudy/Swing |
+| Arabia, La Chocolat | Ericka Hunter | Understudy/Swing |
+| Baby Doll | Kamal Lado | Understudy/Swing |
+| Baby Doll | Kevin Curtis | Understudy/Swing |
+| Baby Doll | Nick Martinez | Understudy/Swing |
+| Baby Doll, La Chocolat | Maya Bowles | Understudy/Swing |
+| Christian, The Duke of Monroth | Christian Probst | Understudy/Swing |
 | Christian; The Duke of Monroth | Aaron C. Finley | Understudy/Swing |
+| Harold Zidler | Austin Durant | Understudy/Swing |
+| Harold Zidler, Toulouse-Lautrec | Bobby Daye | Understudy/Swing |
+| Harold Zidler, Toulouse-Lautrec | Frank Viveros | Understudy/Swing |
+| Harold Zidler, Toulouse-Lautrec | Patrick Clanton | Understudy/Swing |
+| Harold Zidler, Toulouse-Lautrec, Harold Zidler, Toulouse-Lautrec | Jeremy Gaston | Understudy/Swing |
 | Harold Zidler; The Duke of Monroth; Toulouse-Lautrec | Kevyn Morrow | Understudy/Swing |
+| La Chocolat | Khori Michelle Petinaud | Understudy/Swing |
 | La Chocolat | Bahiyah Hibah | Understudy/Swing |
+| La Chocolat | Bria Jené Williams | Understudy/Swing |
+| La Chocolat, Arabia | Janayé McAlpine | Understudy/Swing |
+| La Chocolat, Arabia, La Chocolat, Arabia | Jordan Wynn | Understudy/Swing |
+| La Chocolat, La Chocolat | Brooke Taylor | Understudy/Swing |
+| La Chocolat, Nini, Arabia | Keely Beirne | Understudy/Swing |
 | La Chocolat; Arabia | Ericka Hunter Yang | Understudy/Swing |
 | Nini | Jodi McFadden | Understudy/Swing |
+| Nini | Sarah Bowden | Understudy/Swing |
 | Nini; Baby Doll | Morgan Marcell | Understudy/Swing |
 | Santiago | Brandt Martinez | Understudy/Swing |
+| Santiago | Julius Anthony Rubio | Understudy/Swing |
+| Santiago | Ricardo A Zayas | Understudy/Swing |
+| Santiago | Omar Nieves | Understudy/Swing |
+| Santiago, Santiago | Alexander Gil Cruz | Understudy/Swing |
 | Satine | Ashley Loren | Understudy/Swing |
+| Satine | Nicci Claspell | Understudy/Swing |
+| Satine | Rayven Bailey | Understudy/Swing |
 | Swing | Kaitlin Mesh | Understudy/Swing |
 | Swing; Baby Doll | Evan Kinnane | Understudy/Swing |
 | Swing; Christian; Harold Zidler; The Duke of Monroth | Dylan Paul | Understudy/Swing |
@@ -1880,6 +2444,48 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Santiago | Caleb Marshall-Villarreal | Understudy/Swing |
 | Swing; Satine; Arabia | Amber Ardolino | Understudy/Swing |
 | Toulouse-Lautrec | Olutayo Bosede | Understudy/Swing |
+| Understudy/Swing | Tilly Evans Krueger | Understudy/Swing |
+| Understudy/Swing | Travis Ward Osborne | Understudy/Swing |
+| Understudy/Swing | Tyler Eisenreich | Understudy/Swing |
+| Understudy/Swing | Alexa De Barr | Understudy/Swing |
+| Understudy/Swing | Fred Odgaard | Understudy/Swing |
+| Understudy/Swing | Halli Toland | Understudy/Swing |
+| Understudy/Swing | Amy Quanbeck | Understudy/Swing |
+| Understudy/Swing | Justin Prescott | Understudy/Swing |
+| Understudy/Swing | Kelsey Orem | Understudy/Swing |
+| Understudy/Swing | Lauren EJ Hamilton | Understudy/Swing |
+| Understudy/Swing | Mia DeWeese | Understudy/Swing |
+| Understudy/Swing | Benjamin Rivera | Understudy/Swing |
+| Understudy/Swing | Caleb Marshall | Understudy/Swing |
+| Understudy/Swing | Jose-Luis Lopez, Jr. | Understudy/Swing |
+| Understudy/Swing | Adam J. Levy | Understudy/Swing |
+| Understudy/Swing | Adéa Michelle Sessoms | Understudy/Swing |
+| Understudy/Swing | Brandon Stonestreet | Understudy/Swing |
+| Understudy/Swing | Brayden Newby | Understudy/Swing |
+| Understudy/Swing | Cameron Burke | Understudy/Swing |
+| Understudy/Swing | Cameron Mitchell Jackson | Understudy/Swing |
+| Understudy/Swing | Carina R. Avila | Understudy/Swing |
+| Understudy/Swing | Dabria Aguilar | Understudy/Swing |
+| Understudy/Swing | Giovanni Bonaventura | Understudy/Swing |
+| Understudy/Swing | Jack Cahill-Lemme | Understudy/Swing |
+| Understudy/Swing | Jeff Sullivan | Understudy/Swing |
+| Understudy/Swing | Joe Beauregard | Understudy/Swing |
+| Understudy/Swing | Jordan Fife Hunt | Understudy/Swing |
+| Understudy/Swing | Kara Menendez | Understudy/Swing |
+| Understudy/Swing | Lauren Celentano | Understudy/Swing |
+| Understudy/Swing | Mark Doyle | Understudy/Swing |
+| Understudy/Swing | Melissa Hunter McCann | Understudy/Swing |
+| Understudy/Swing | Michael Bryan Wang | Understudy/Swing |
+| Understudy/Swing | Nathaniel Hunt | Understudy/Swing |
+| Understudy/Swing | Nick Burrage | Understudy/Swing |
+| Understudy/Swing | Olivia Cece | Understudy/Swing |
+| Understudy/Swing | Raúl Contreras | Understudy/Swing |
+| Understudy/Swing | Stephen Hernandez | Understudy/Swing |
+| Understudy/Swing | Tamrin Goldberg | Understudy/Swing |
+| Understudy/Swing | Tasia Jungbauer | Understudy/Swing |
+| Understudy/Swing | Valeria Yamin | Understudy/Swing |
+| Understudy/Swing | Yurel Echezarreta | Understudy/Swing |
+| Zidler, Toulouse-Lautrec | Byron St. Cyr | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1981,9 +2587,13 @@ No guest appearances recorded.
 | Associate Conductor | Jeff Tanski |
 | Associate Music Supervisor | Cian McCarthy |
 | Co-Orchestrations | Charlie Rosen, Katie Kresek, Matt Stine |
+| Co-orchestrated by | Charlie Rosen, Katie Kresek, Matt Stine |
 | Conductor | Andrew Graham, Cian McCarthy, Julie McBride, Lily Ling |
 | Music Director | Andrew Graham, Julie McBride |
+| Musical Director | Cian McCarthy |
+| Musical Supervisor | Justin Levine |
 | Orchestrations | Justin Levine |
+| Orchestrator | Justin Levine |
 | music supervisor | Justin Levine |
 
 ## Direction and Choreography
@@ -1991,6 +2601,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Catie Davis, NJ Agwuna |
+| Associate Choreographed by | Katie Spelman, Mia DeWeese |
 | Associate Choreographer | Katie Spelman, Mia DeWeese |
 | Associate Director | Ashley Rodbro, David Ruttura, Matt DiCarlo, Samantha Saltzman |
 | Choreographer | Sonya Tayeh |
@@ -2005,20 +2616,34 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design by | AC Gottlieb |
 | Assistant Costume Designer | AC Gottlieb, Dara Affholter |
+| Assistant Lighting Design by | Katy Atwell |
 | Assistant Lighting Designer | Katy Atwell |
+| Assistant Scenic Design by | Brandon McNeel |
 | Assistant Scenic Designer | Brandon McNeel |
+| Associate Costume Design by | Wilberth Gonzalez |
 | Associate Costume Designer | Dara Affholter, Wilberth Gonzalez |
+| Associate Hair Design by | Michael Buonincontro |
 | Associate Hair Designer | Michael Buonincontro |
+| Associate Lighting Design by | Nick Solyom |
 | Associate Lighting Designer | Nick Solyom |
+| Associate Scenic Design by | Erica Hemminger |
 | Associate Scenic Designer | Erica Hemminger |
+| Associate Sound Design by | Justin Stasiw |
 | Associate Sound Designer | Justin Stasiw |
 | Costume Design | Catherine Zuber |
+| Costume Designer | Catherine Zuber |
 | Hair Design | David Brian Brown |
+| Hair Designer | David Brian Brown |
 | Lighting Design | Justin Townsend |
+| Lighting Designer | Justin Townsend |
 | Make-up Design | Sarah Cimino |
+| Make-up Designer | Sarah Cimino |
 | Scenic Design | Derek McLane |
+| Scenic Designer | Derek McLane |
 | Sound Design | Peter Hylenski |
+| Sound Designer | Peter Hylenski |
 | costume designer | Catherine Zuber |
 | lighting designer | Justin Townsend |
 | set designer | Derek McLane |
@@ -2032,7 +2657,7 @@ No guest appearances recorded.
 | Co-Producer | AF Creative Media/International Theatre Fund, Aaron Lustbader, Adam Blanshay Productions/Nicolas &amp; Charles Talar, Aleri Entertainment, Baz &amp; Co./Len Blavatnik, CJ ENM, Candy Spelling/Tulchin Bartner, Carl Daikeler/Sandi Moran, Darren Bagert, Desantis-Baugh Productions, Endeavor Content, Eric Falkenstein/Suzanne Grant, Erica Lynn Schwartz/Matt Picheny/Stephanie Rosenberg, Gilad-Rogowsky/InStone Productions, Harmonia Holdings/Sophie Qi, Hunter Arnold, Iris Smith, Jennifer Fischer, John Gore Organization, MEHR-BB Entertainment, Nederlander Presentations/IPN, Peter May/Sandy Robertson, Red Mountain Theatre Company/42nd.Club, Roy Furman, Spencer B. Ross, Tom &amp; Pam Faludy, Triptyk Studios |
 | Executive Producer | Bill Damaschke |
 | Music Producer | Matt Stine |
-| Producer | Carmen Pavlovic, Gerry Ryan, Global Creatures, Jujamcyn Theaters |
+| Producer | Aaron Lustbader, Bill Damaschke, Carmen Pavlovic, Darren Bagert, Erica Lynn Schwartz/Matt Picheny/Stephanie Rosenberg, Gerry Ryan, Global Creatures, Hunter Arnold, Jujamcyn Theaters |
 | executive producer | Bill Damaschke |
 | music producer | Matt Stine |
 
@@ -2042,7 +2667,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | RPM |
 | Assistant Company Manager | Allison Dufford, Stella Ji |
-| Assistant Dance Captain | Fredric Rodriguez Odgaard, Michael Bryan Wang, Raúl Contreras, Tamrin Goldberg |
+| Assistant Dance Captain | Fred Odgaard, Fredric Rodriguez Odgaard, Michael Bryan Wang, Raúl Contreras, Tamrin Goldberg |
 | Assistant General Manager | Nzinga Williams |
 | Assistant Stage Manager | Julie Baldauff, Kyle Largent, Michelle Bosch |
 | Associate Company Manager | Allison Dufford, Emmy Steele, Stella Ji |
@@ -2056,8 +2681,11 @@ No guest appearances recorded.
 | Electronic Music Programmer | Taylor Williams |
 | General Manager | Aaron Lustbader, Foresight Theatrical, Nick Ginsberg |
 | General Press Representative | Aperture Public Relations |
+| Moving Light Programmer | Brad Gray |
 | Music Preparation Services | Emily Grishman Music Preparation |
-| Press Representative | Adrian Bryan Brown, Heath Schwartz, Jordan Goins, Kenya Williams, Melissa Cohen, Michelle Farabaugh, Susanne Tighe |
+| Musical Coordinator | Michael Aarons |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Heath Schwartz, Jordan Goins, Kenya Williams, Melissa Cohen, Michelle Farabaugh, Susanne Tighe |
+| Production Manager | Juniper Street Productions |
 | Production Photographer | Evan Zimmerman, Matthew Murphy |
 | Production Props | Buist Bickley, Colin Roche |
 | Production Stage Manager | Davin De Santis, Michael J Passaro |
@@ -2181,5 +2809,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Moulin Rouge! (musical)](https://en.wikipedia.org/wiki/Moulin_Rouge%21_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/moulin-rouge-the-musical-hirschfeld-theatre-2019-2020): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/moulin-rouge-520640): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -190,7 +190,7 @@ people:
       name: "Wendall K Harrington"
       person_id: "109666"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
     - department: "design"
@@ -198,27 +198,27 @@ people:
       name: "Angelina Avallone"
       person_id: "5008"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Warren Karp"
       person_id: "109519"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "MaryAnn D Smith"
       person_id: "76366"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Jeff Nellis"
       person_id: "54208"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Chris Akins"
       person_id: "17668"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Janet Smith"
       person_id: "52948"
     - department: "design"
-      role: "Assistant Projection Design"
+      role: "Assistant Projection Design by"
       name: "Michael Clark"
       person_id: "78539"
   producers:
@@ -304,9 +304,9 @@ people:
     - role: "General Manager"
       name: "Soloway  Levy"
       person_id: "100505"
-    - role: "Press Representative"
-      name: "Richard Kornberg +Associates"
-      person_id: "92888"
+    - role: "Technical Supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "Advertising"
       name: "The Eliran Murphy Group, Ltd."
       person_id: "ibdbp-theeliranmurphygroupltd"
@@ -445,22 +445,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | MaryAnn D Smith |
+| Assistant Costume Design by | MaryAnn D Smith |
 | Assistant Costume Designer | MaryAnn D Smith |
-| Assistant Lighting Design | Chris Akins |
+| Assistant Lighting Design by | Chris Akins |
 | Assistant Lighting Designer | Chris Akins |
-| Assistant Projection Design | Michael Clark |
+| Assistant Projection Design by | Michael Clark |
 | Assistant Projection Designer | Michael Clark |
-| Assistant Scenic Design | Warren Karp |
+| Assistant Scenic Design by | Warren Karp |
 | Assistant Set Designer | Warren Karp |
-| Associate Lighting Design | Jeff Nellis |
+| Associate Lighting Design by | Jeff Nellis |
 | Associate Lighting Designer | Jeff Nellis |
-| Associate Sound Design | Janet Smith |
+| Associate Sound Design by | Janet Smith |
 | Associate Sound Designer | Janet Smith |
 | Costume Design | Jane Greenwood |
 | Costume Designer | Jane Greenwood |
 | Hair and Wig Design | Paul Huntley |
-| Hair and Wig Design by | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Kenneth Posner |
 | Lighting Designer | Kenneth Posner |
 | Make-Up Design | Angelina Avallone |
@@ -504,10 +504,10 @@ No music credits recorded.
 | Casting Consultant for Elliot Martin Productions | Marjorie Martin |
 | General Manager | Soloway  Levy |
 | General Press Representative | Richard Kornberg &amp; Associates |
-| Press Representative | Carrie Friedman, Don Summa, Richard Kornberg +Associates, Rick Miramontez, Tom D'Ambrosio |
+| Press Representative | Carrie Friedman, Don Summa, Rick Miramontez, Tom D'Ambrosio |
 | Production Stage Manager | Dianne Trulock |
 | Stage Manager | Matthew Aaron Stern |
-| Technical Supervisor | Arthur P Siccardi |
+| Technical Supervisor | Arthur P Siccardi, Arthur Siccardi |
 | casting | Pat McCorkle |
 | casting consultant (for elliot martin productions) | Marjorie Martin |
 | general manager | Soloway  Levy |

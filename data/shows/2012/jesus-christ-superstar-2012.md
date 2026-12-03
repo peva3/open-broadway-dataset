@@ -458,6 +458,14 @@ people:
       role: "Director of Marketing"
       name: "Jessica Ludwig"
       person_id: "55182"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Bradley \"Shooz\" Rapier"
+      person_id: "pbp-bradleyshoozrapier"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Marc Kimelman"
+      person_id: "72016"
     - department: "design"
       role: "lighting designer"
       name: "Howell Binkley"
@@ -563,47 +571,47 @@ people:
       name: "Steve Canyon Kennedy"
       person_id: "101493"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Steven C Kemp"
       person_id: "101634"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Katie Irish"
       person_id: "62761"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Ryan O'Gara"
       person_id: "97551"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Walter Trarbach"
       person_id: "109339"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Andrew Keister"
       person_id: "4733"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Brandon Kleiman"
       person_id: "pbp-brandonkleiman"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Angrette McCloskey"
       person_id: "pbp-angrettemccloskey"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Dustin O'Neill"
       person_id: "25955"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Angela M Kahler"
       person_id: "4966"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Amanda Zieve"
       person_id: "4210"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Jana Hoglund"
       person_id: "52443"
   producers:
@@ -701,13 +709,13 @@ people:
       name: "Joe Corcoran"
       person_id: "ibdbp-joecorcoran"
     - role: "Producer"
-      name: "Detsky/Sokolowski/Kassie"
+      name: "Detsky / Sokolowski / Kassie"
       person_id: "ibdbp-detskysokolowskikassie"
     - role: "Producer"
-      name: "Florin-Blanshay-Fan/Broadway Across America"
+      name: "Florin-Blanshay-Fan / Broadway Across America"
       person_id: "ibdbp-florinblanshayfanbroadwayacrossamerica"
     - role: "Producer"
-      name: "Shin/Coleman"
+      name: "Shin / Coleman"
       person_id: "ibdbp-shincoleman"
     - role: "Producer"
       name: "TheatreDreams North America, LLC"
@@ -782,12 +790,21 @@ people:
     - role: "Production Photographer"
       name: "Joan Marcus"
       person_id: "55972"
+    - role: "Automated Lighting Programmer"
+      name: "Timothy F Rogers"
+      person_id: "105052"
     - role: "General Manager"
       name: "Dodger Management Group"
       person_id: "23691"
     - role: "Assistant Stage Manager"
       name: "Kelly Martindale"
       person_id: "63094"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Synthesizer Programmer"
+      name: "Greg Diakun"
+      person_id: "pbp-gregdiakun"
     - role: "New York Casting"
       name: "Tara Rubin Casting"
       person_id: "103089"
@@ -1246,8 +1263,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Marc Kimelman |
 | Assistant Choreographer | Marc Kimelman |
 | Assistant Director | Lezlie Wade |
+| Associate Choreographed by | Bradley "Shooz" Rapier |
 | Associate Choreographer | Bradley "Shooz" Rapier |
 | Choreographer | Lisa Shriver |
 | Director | Des McAnuff |
@@ -1264,22 +1283,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Angela M Kahler |
+| Assistant Costume Design by | Angela M Kahler |
 | Assistant Costume Designer | Angela Kahler |
-| Assistant Lighting Design | Amanda Zieve |
+| Assistant Lighting Design by | Amanda Zieve |
 | Assistant Lighting Designer | Amanda Zieve |
-| Assistant Scenic Design | Angrette McCloskey, Brandon Kleiman, Dustin O'Neill |
+| Assistant Scenic Design by | Angrette McCloskey, Brandon Kleiman, Dustin O'Neill |
 | Assistant Set Designer | Angrette McCloskey, Brandon Kleiman, Dustin O'Neill |
-| Assistant Sound Design | Jana Hoglund |
+| Assistant Sound Design by | Jana Hoglund |
 | Assistant Sound Designer | Jana Hoglund |
 | Assistant Video Designer | Davida Tkach |
-| Associate Costume Design | Katie Irish |
+| Associate Costume Design by | Katie Irish |
 | Associate Costume Designer | Katie Irish |
-| Associate Lighting Design | Ryan O'Gara |
+| Associate Lighting Design by | Ryan O'Gara |
 | Associate Lighting Designer | Ryan O'Gara |
-| Associate Scenic Design | Steven C Kemp |
+| Associate Scenic Design by | Steven C Kemp |
 | Associate Scenic Designer | Steven Kemp |
-| Associate Sound Design | Andrew Keister, Walter Trarbach |
+| Associate Sound Design by | Andrew Keister, Walter Trarbach |
 | Associate Sound Designer | Andrew Keister, Walter Trarbach |
 | Costume Design | Paul Tazewell |
 | Costume Designer | Paul Tazewell |
@@ -1303,7 +1322,7 @@ No guest appearances recorded.
 | Associate Producer | Lauren Mitchell, Nederlander Presentations Inc |
 | Executive Producer | Sally Campbell Morse |
 | Original Producer | The+Stratford+Shakespeare+Festival |
-| Producer | Adam Blanshay, Allan Detsky, Anita Waxman, Broadway+Across+America, Chunsoo Shin, David Kassie, Detsky/Sokolowski/Kassie, Dodger Properties, Florin-Blanshay-Fan/Broadway Across America, Howard Sokolowski, Jacki Barlia Florin, Joe &amp; Dan Corcoran, Joe Corcoran, Kevin and Tamara Kinsella, LW Entertainment, Latitude Link, Lily Fan, Pelican Group, Really Useful Group, Rich/Caudwell, Roger Coleman, Shin/Coleman, Tamara and Kevin Kinsella, The Pelican Group, The+Dodgers, TheatreDreams North America, LLC, TheatreDreams, Inc., Waxman-Dokton |
+| Producer | Adam Blanshay, Allan Detsky, Anita Waxman, Broadway+Across+America, Chunsoo Shin, David Kassie, Detsky / Sokolowski / Kassie, Dodger Properties, Florin-Blanshay-Fan / Broadway Across America, Howard Sokolowski, Jacki Barlia Florin, Joe &amp; Dan Corcoran, Joe Corcoran, Kevin and Tamara Kinsella, LW Entertainment, Latitude Link, Lily Fan, Pelican Group, Really Useful Group, Rich/Caudwell, Roger Coleman, Shin / Coleman, Tamara and Kevin Kinsella, The Pelican Group, The+Dodgers, TheatreDreams North America, LLC, TheatreDreams, Inc., Waxman-Dokton |
 | associate producer | Lauren Mitchell |
 | producer | Dodger Properties |
 | producer (original) | The+Stratford+Shakespeare+Festival |
@@ -1318,12 +1337,14 @@ No guest appearances recorded.
 | Assistant Stage Manager | Kelly A Martindale, Kelly Martindale |
 | Associate General Manager | Flora Johnstone |
 | Associate Technical Supervisor | John Tiggeloven |
+| Automated Lighting Programmer | Timothy F Rogers |
 | Company Manager | Kimberly Kelley |
 | Dance Captain | Matthew Rossoff |
 | Fight Captain | Julius Sermonia |
 | General Manager | Dodger Management Group |
 | Marketing | Dodger Marketing |
 | Marketing Associate | Ann E Van+Nostrand, Jessica Morris, Tony Lance |
+| Musical Coordinator | John Miller |
 | National Press Representative | Aperture Public Relations |
 | New York Casting | Tara Rubin Casting, The TRC Company |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Emily Meagher, Susanne Tighe |
@@ -1335,6 +1356,7 @@ No guest appearances recorded.
 | Stage Manager | Brian Scott |
 | Stratford Casting | Beth Russell |
 | Synth Programmer | Greg Diakun |
+| Synthesizer Programmer | Greg Diakun |
 | Technical Supervisor | Hudson Theatrical Associates |
 
 ## Orchestra

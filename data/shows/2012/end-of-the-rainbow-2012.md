@@ -99,7 +99,7 @@ people:
       name: "Chris Egan"
       person_id: "pbp-chrisegan"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Chris Egan"
       person_id: "pbp-chrisegan"
     - department: "music"
@@ -179,11 +179,11 @@ people:
       name: "Gareth Owen"
       person_id: "37598"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Caroline Chao"
       person_id: "14905"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Joanna Lynne Staub"
       person_id: "56090"
   producers:
@@ -242,23 +242,14 @@ people:
       name: "John Johnson"
       person_id: "57844"
     - role: "Producer"
-      name: "ShadowCatcher Entertainment/Alhadeff Productions"
+      name: "ShadowCatcher Entertainment / Alhadeff Productions"
       person_id: "ibdbp-shadowcatcherentertainmentalhadeffproductions"
     - role: "Producer"
       name: "National Angels U.S. Inc."
       person_id: "ibdbp-nationalangelsusinc"
     - role: "Producer"
-      name: "Charles Diamond/Jenny Topper"
+      name: "Charles Diamond / Jenny Topper"
       person_id: "ibdbp-charlesdiamondjennytopper"
-    - role: "Producer"
-      name: "Myla Lerner/Barbara & Buddy Freitag"
-      person_id: "ibdbp-mylalernerbarbarabuddyfreitag"
-    - role: "Producer"
-      name: "Spring Sirkin/Candy Gold"
-      person_id: "ibdbp-springsirkincandygold"
-    - role: "Producer"
-      name: "SD Wagner"
-      person_id: "97695"
   crew:
     - role: "Music Copyist"
       name: "Emily Grishman"
@@ -296,15 +287,18 @@ people:
     - role: "Production Photographer"
       name: "Carol Rosegg"
       person_id: "14815"
+    - role: "Moving Light Programmer"
+      name: "Michael Hill"
+      person_id: "ibdbp-michaelhill"
     - role: "General Manager"
       name: "Joey+Parnes+Productions"
       person_id: "56666"
+    - role: "Musical Coordinator"
+      name: "Seymour Red Press"
+      person_id: "99389"
     - role: "Casting"
       name: "Pat McCorkle, C.S.A."
       person_id: "ibdbp-patmccorklecsa"
-    - role: "Press Representative"
-      name: "O+M Co"
-      person_id: "85596"
     - role: "Advertising"
       name: "AKA"
       person_id: "pbp-aka"
@@ -660,9 +654,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Music orchestrated by | Chris Egan |
 | Musical Director | Jeffrey Saver |
 | Orchestrations | Chris Egan |
+| Orchestrator | Chris Egan |
 
 ## Direction and Choreography
 
@@ -676,9 +670,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Lighting Design | Caroline Chao |
+| Associate Lighting Design by | Caroline Chao |
 | Associate Lighting Designer | Caroline Chao |
-| Associate Sound Design | Joanna Lynne Staub |
+| Associate Sound Design by | Joanna Lynne Staub |
 | Associate Sound Designer | Joanna Lynne Staub |
 | Costume Design | William Dudley |
 | Costume Designer | William Dudley |
@@ -695,7 +689,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Alhadeff Productions, Barbara &amp; Buddy Freitag, Candy Kosow Gold, Charles Diamond, Charles Diamond/Jenny Topper, Chase Mishkin, Ellis Goodman, Hilary A Williams, Jenny Topper, Joey Parnes, John Johnson, Laurence Myers, Lee Dean, Myla Lerner, Myla Lerner/Barbara & Buddy Freitag, National Angels Limited, National Angels U.S. Inc., SD Wagner, ShadowCatcher Entertainment, ShadowCatcher Entertainment/Alhadeff Productions, Spring Sirkin, Spring Sirkin/Candy Gold, Sue Wagner |
+| Producer | Alhadeff Productions, Barbara &amp; Buddy Freitag, Candy Kosow Gold, Charles Diamond, Charles Diamond / Jenny Topper, Chase Mishkin, Ellis Goodman, Hilary A Williams, Jenny Topper, Joey Parnes, John Johnson, Laurence Myers, Lee Dean, Myla Lerner, National Angels Limited, National Angels U.S. Inc., ShadowCatcher Entertainment, ShadowCatcher Entertainment / Alhadeff Productions, Spring Sirkin, Sue Wagner |
 | producer | Hilary A Williams |
 
 ## Stage Crew
@@ -711,8 +705,10 @@ No guest appearances recorded.
 | General Manager | Joey+Parnes+Productions |
 | Interactive Marketing | AKA |
 | Marketing | AKA |
+| Moving Light Programmer | Michael Hill |
 | Music Copyist | Emily Grishman |
-| Press Representative | Andy Snyder, DKC/O&amp;M, O+M Co, Rick Miramontez |
+| Musical Coordinator | Seymour Red Press |
+| Press Representative | Andy Snyder, DKC/O&amp;M, Rick Miramontez |
 | Production Photographer | Carol Rosegg |
 | Production Stage Manager | Mark Dobrow |
 | Stage Manager | Rachel Zack |

@@ -233,20 +233,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Law Terrell Dunford"
-      person_id: "pbp-lawterrelldunford"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Reverend Marlowe"
-      performer: "David Pittu"
-      person_id: "22143"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies:
     - character: "Swing; Elizabeth Laine; Mrs. Burke; Soloists"
       performer: "Jennifer Blood"
@@ -302,6 +288,36 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Alex Joseph Grayson"
+      person_id: "pbp-alexjosephgrayson"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Housso Sémon"
+      person_id: "pbp-houssosemon"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Edward Staudenmayer"
+      person_id: "28310"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Anastasia Talley"
+      person_id: "pbp-anastasiatalley"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Aidan Wharton"
+      person_id: "pbp-aidanwharton"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -350,9 +366,13 @@ people:
       name: "Bob Dylan"
       person_id: "11977"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Simon Hale"
       person_id: "100284"
+    - department: "music"
+      role: "Musical Director"
+      name: "Marco Paguia"
+      person_id: "72206"
     - department: "music"
       role: "Musical Supervisor"
       name: "Simon Hale"
@@ -485,6 +505,30 @@ people:
       role: "Sound Designer"
       name: "Simon Baker"
       person_id: "100271"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Frank McCullough"
+      person_id: "35747"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Evan Prizant"
+      person_id: "pbp-evanprizant"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Sarah Johnston"
+      person_id: "98747"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Charles Coes"
+      person_id: "16096"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Tijana Bjelajac"
+      person_id: "pbp-tijanabjelajac"
   producers:
     - role: "Executive Producer"
       name: "Aaron Lustbader"
@@ -562,8 +606,11 @@ people:
       name: "Sony Music Entertainment/Sony ATV"
       person_id: "ibdbp-sonymusicentertainmentsonyatv"
     - role: "Producer"
-      name: "Sonia Friedman"
-      person_id: "ibdbp-soniafriedman"
+      name: "Barbara H. Freitag"
+      person_id: "ibdbp-barbarahfreitag"
+    - role: "Producer"
+      name: "The Old Vic"
+      person_id: "ibdbp-theoldvic"
   crew:
     - role: "production stage manager"
       name: "Jeff Brancato"
@@ -664,6 +711,36 @@ people:
     - role: "Company Manager"
       name: "Alexandra Wolfe"
       person_id: "pbp-alexandrawolfe"
+    - role: "Moving Light Programmer"
+      name: "Colin Chauche"
+      person_id: "pbp-colinchauche"
+    - role: "General Manager"
+      name: "Foresight Theatrical"
+      person_id: "34423"
+    - role: "General Manager"
+      name: "Aaron Lustbader"
+      person_id: "490"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
+    - role: "Musical Coordinator"
+      name: "Dean Sharenow"
+      person_id: "22593"
+    - role: "Casting"
+      name: "Jordan Thaler, C.S.A."
+      person_id: "ibdbp-jordanthalercsa"
+    - role: "Casting"
+      name: "Heidi Griffiths, C.S.A."
+      person_id: "ibdbp-heidigriffithscsa"
+    - role: "Press Representative"
+      name: "Rubenstein"
+      person_id: "pbp-rubenstein"
+    - role: "Press Representative"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "Advertising"
+      name: "ARTHOUSE"
+      person_id: "pbp-arthouse"
   orchestra:
     - instrument: "Piano/Harmonium"
       performer: "Marco Paguia"
@@ -993,7 +1070,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Matthew Frederick Harris |
 | Ensemble | Rachel Stern |
 | Ensemble | Ben Mayne |
-| Ensemble | Law Terrell Dunford |
 | Gene Laine | Colton Ryan |
 | Joe Scott | Austin Scott |
 | Kate Draper | Caitlin Houlahan |
@@ -1004,7 +1080,6 @@ No pre-Broadway engagement recorded.
 | Mrs. Neilson | Jeannette Bayardelle |
 | Mrs. Nielsen | Jeannette Bayardelle |
 | Nick Laine | Jay O Sanders |
-| Reverend Marlowe | David Pittu |
 | Reverend Marlowe | Matt McGrath |
 | Soloist/Ensemble | Chelsea Lee Williams |
 | Soloist/Ensemble | John Schiappa |
@@ -1028,6 +1103,11 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Joe Scott; Elias Burke | Law Terrell Dunford | Understudy/Swing |
 | Swing; Kate Draper; Soloists | Chiara Trentalange | Understudy/Swing |
 | Swing; Nick Laine; Mr. Burke; Dr. Walker; Mr. Perry; Soloists | Bob Walton | Understudy/Swing |
+| Understudy/Swing | Edward Staudenmayer | Understudy/Swing |
+| Understudy/Swing | Aidan Wharton | Understudy/Swing |
+| Understudy/Swing | Alex Joseph Grayson | Understudy/Swing |
+| Understudy/Swing | Anastasia Talley | Understudy/Swing |
+| Understudy/Swing | Housso Sémon | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1058,9 +1138,10 @@ No guest appearances recorded.
 | Lyricist | Bob Dylan |
 | Music Director | Marco Paguia |
 | Music Supervisor | Simon Hale |
-| Music orchestrated by | Simon Hale |
+| Musical Director | Marco Paguia |
 | Musical Supervisor | Simon Hale |
 | Orchestrations and Arrangements | Simon Hale |
+| Orchestrator | Simon Hale |
 | composer | Bob Dylan |
 | music director | Marco Paguia |
 | orchestrator, arranger, music supervisor | Simon Hale |
@@ -1086,13 +1167,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design by | Tijana Bjelajac |
 | Assistant Scenic Designer | Tijana Bjelajac |
+| Associate Costume Design by | Evan Prizant |
 | Associate Costume Designer | Evan Prizant |
+| Associate Lighting Design by | Sarah Johnston |
 | Associate Lighting Designer | Sarah Johnston |
+| Associate Scenic Design by | Frank McCullough |
 | Associate Scenic Designer | Frank McCullough |
+| Associate Sound Design by | Charles Coes |
 | Associate Sound Designer | Charles Coes |
 | Costume Design | Rae Smith |
 | Costume Designer | Rae Smith |
+| Hair and Wig Designer | Campbell Young Associates |
 | Lighting Design | Mark Henderson |
 | Lighting Designer | Mark Henderson |
 | Scenic Design | Rae Smith |
@@ -1110,32 +1197,37 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Aaron Lustbader |
-| Producer | Barbara Freitag, Charlie Parsons, David Mirvish, Diana DiMenna, Dianne Roberts, Eric and Marsi Gardiner, Independent Presenters Network, John Gore Organization, Len Blavatnik, MaryBeth O'Connor, Nederlander Presentations Inc, Patrick Catullo, Rod Kaats, Runaway Entertainment, Sonia Friedman, Sony Music Entertainment, Sony Music Entertainment/Sony ATV, SonyATV+Music+Publishing, Steven Lappin, The Old Vic Theatre, The Public Theater, The+Dodgers, Tommy Mottola, Tristan Baker |
+| Producer | Barbara Freitag, Barbara H. Freitag, Charlie Parsons, David Mirvish, Diana DiMenna, Dianne Roberts, Eric and Marsi Gardiner, Independent Presenters Network, John Gore Organization, Len Blavatnik, MaryBeth O'Connor, Nederlander Presentations Inc, Patrick Catullo, Rod Kaats, Runaway Entertainment, Sony Music Entertainment, Sony Music Entertainment/Sony ATV, SonyATV+Music+Publishing, Steven Lappin, The Old Vic, The Old Vic Theatre, The Public Theater, The+Dodgers, Tommy Mottola, Tristan Baker |
 | Producer, The Old Vic | Georgia Gatti |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | AKA |
+| Advertising | AKA, ARTHOUSE |
 | Assistant Company Manager | Alexandra Wolfe, Indigo Sparks |
 | Assistant Stage Manager | David Lurie-Perret, Kaelyn Kreicbergs |
 | Associate Company Manager | Elizabeth Rublein |
-| Casting | Heidi Griffiths, Jordan Thaler |
+| Casting | Heidi Griffiths, Heidi Griffiths, C.S.A., Jordan Thaler, Jordan Thaler, C.S.A. |
 | Company Manager | Alexandra Wolfe, Ashley Berman |
 | Dance Captain | Chiara Trentalange |
 | Dialect Coach | Susan Finch |
 | Digital Marketing and Advertising | ARTHOUSE |
 | Fight Captain | Ben Mayne |
+| General Manager | Aaron Lustbader, Foresight Theatrical |
 | General Press Representative | Alexis Reynolds, Amy Jacobs, Juliana Hannett, Nicole Suder, Rubenstein |
 | Integrated Experience Marketing | Super Awesome Friends |
 | Marketing Strategy and Direction | On the Rialto |
+| Moving Light Programmer | Colin Chauche |
 | Music Copyist | Adriana Grace, Alden Terry, Emily Grishman Music Preparation |
+| Musical Coordinator | Dean Sharenow |
+| Press Representative | Amy Jacobs, Rubenstein |
 | Press and Marketing Reach | Linda J. Stewart |
 | Production Photographer | Matthew Murphy |
 | Production Props | Emiliano Pares |
 | Production Stage Manager | Jeff Brancato |
 | Stage Manager | David Lurie-Perret, Laurie Goldfeder |
+| Technical Supervisor | Hudson Theatrical Associates |
 | assistant stage manager | Kaelyn Kreicbergs |
 | production stage manager | Jeff Brancato |
 | stage manager | Laurie Goldfeder |

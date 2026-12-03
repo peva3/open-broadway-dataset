@@ -280,23 +280,23 @@ people:
       name: "Campbell Young Associates"
       person_id: "14111"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Jerome K. Martin"
       person_id: "ibdbp-jeromekmartin"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Sarah Laux"
       person_id: "98756"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Oliver Wason"
       person_id: "pbp-oliverwason"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Christopher Cronin"
       person_id: "18047"
     - department: "design"
-      role: "Associate Projection Design"
+      role: "Associate Projection Design by"
       name: "Andrew Bauer"
       person_id: "4644"
   producers:
@@ -387,21 +387,6 @@ people:
     - role: "Producer"
       name: "Ambassador Theatre Group"
       person_id: "ibdbp-ambassadortheatregroup"
-    - role: "Producer"
-      name: "Jay Alix & Una Jackman"
-      person_id: "ibdbp-jayalixunajackman"
-    - role: "Producer"
-      name: "JFL Theatricals"
-      person_id: "50026"
-    - role: "Producer"
-      name: "Barbara Freitag & Patty Baker"
-      person_id: "ibdbp-barbarafreitagpattybaker"
-    - role: "Producer"
-      name: "Benjamin Lowy & Adrian Salpeter"
-      person_id: "ibdbp-benjaminlowyadriansalpeter"
-    - role: "Producer"
-      name: "John Mara, Jr. & Benjamin Simpson"
-      person_id: "ibdbp-johnmarajrbenjaminsimpson"
   crew:
     - role: "Casting"
       name: "Caparelliotis Casting"
@@ -451,12 +436,12 @@ people:
     - role: "Press Representative"
       name: "Aaron Meier"
       person_id: "491"
+    - role: "Moving Light Programmer"
+      name: "Greg Purnell"
+      person_id: "ibdbp-gregpurnell"
     - role: "General Manager"
       name: "Joey+Parnes+Productions"
       person_id: "56666"
-    - role: "Press Representative"
-      name: "DKC/O&M"
-      person_id: "ibdbp-dkcom"
     - role: "Advertising"
       name: "BLT Communications, Inc."
       person_id: "ibdbp-bltcommunicationsinc"
@@ -963,15 +948,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Costume Design | Sarah Laux |
+| Associate Costume Design by | Sarah Laux |
 | Associate Costume Designer | Sarah Laux |
-| Associate Lighting Design | Oliver Wason |
+| Associate Lighting Design by | Oliver Wason |
 | Associate Lighting Designer | Oliver Wason |
-| Associate Projection Design | Andrew Bauer |
+| Associate Projection Design by | Andrew Bauer |
 | Associate Projection Designer | C. Andrew Bauer |
-| Associate Scenic Design | Jerome K. Martin |
+| Associate Scenic Design by | Jerome K. Martin |
 | Associate Scenic Designer | Jerome Martin |
-| Associate Sound Design | Christopher Cronin |
+| Associate Sound Design by | Christopher Cronin |
 | Associate Sound Designer | Christopher Cronin |
 | Costume Design | David Zinn |
 | Costume Designer | David Zinn |
@@ -994,7 +979,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
-| Producer | ATG Entertainment, Al Nocciolino, Ambassador Theatre Group, Barbara Freitag & Patty Baker, Barbara Freitag &amp; Patty Baker, Barry Diller, Benjamin Lowy & Adrian Salpeter, Benjamin Lowy &amp; Adrian Salpeter, Carole Shorenstein Hays, Diana DiMenna, Eli Bush, Heni Koenigsberg, JFL Theatricals, James L Nederlander, Jay Alix & Una Jackman, Jay Alix &amp; Una Jackman, John Gore Organization, John Mara, Jr. & Benjamin Simpson, John Mara, Jr. &amp; Benjamin Simpson, Just+For+Laughs+Theatricals, Len Blavatnik, Peter May, Scott Rudin, Seth A. Goldstein, Stephanie P McClelland, The John Gore Organization, True Love Productions, Universal Stage Productions, Universal Theatrical Group |
+| Producer | ATG Entertainment, Al Nocciolino, Ambassador Theatre Group, Barbara Freitag &amp; Patty Baker, Barry Diller, Benjamin Lowy &amp; Adrian Salpeter, Carole Shorenstein Hays, Diana DiMenna, Eli Bush, Heni Koenigsberg, James L Nederlander, Jay Alix &amp; Una Jackman, John Gore Organization, John Mara, Jr. &amp; Benjamin Simpson, Just+For+Laughs+Theatricals, Len Blavatnik, Peter May, Scott Rudin, Seth A. Goldstein, Stephanie P McClelland, The John Gore Organization, True Love Productions, Universal Stage Productions, Universal Theatrical Group |
 | producer | Scott Rudin, Stephanie P McClelland |
 
 ## Stage Crew
@@ -1007,7 +992,8 @@ No music credits recorded.
 | Company Manager | Kendall Booher |
 | General Manager | Joey+Parnes+Productions |
 | General Press Representative | DKC/O&amp;M |
-| Press Representative | Aaron Meier, Andy Snyder, DKC/O&M, Matthew Troillett, Rick Miramontez, Scott Braun |
+| Moving Light Programmer | Greg Purnell |
+| Press Representative | Aaron Meier, Andy Snyder, Matthew Troillett, Rick Miramontez, Scott Braun |
 | Production Manager | Aurora Productions |
 | Production Photographer | Brigitte Lacombe |
 | Production Stage Manager | J. Jason Daunter |

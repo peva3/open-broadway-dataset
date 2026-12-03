@@ -271,7 +271,7 @@ people:
       name: "Richard DiBella"
       person_id: "pbp-richarddibella"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Charles G LaPointe"
       person_id: "16325"
     - department: "design"
@@ -279,27 +279,27 @@ people:
       name: "Adam Bailey"
       person_id: "754"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Aimee B Dombo"
       person_id: "1486"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Sarah Laux"
       person_id: "98756"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Jake DeGroot"
       person_id: "51086"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Jason Crystal"
       person_id: "53112"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "David Thomas"
       person_id: "pbp-davidthomas"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Wilburn Bonnell"
       person_id: "109849"
   producers:
@@ -364,13 +364,13 @@ people:
       name: "Josh Fiedler"
       person_id: "pbp-joshfiedler"
     - role: "Producer"
-      name: "Bruce Bendell/Scott Prisand"
+      name: "Bruce Bendell / Scott Prisand"
       person_id: "ibdbp-brucebendellscottprisand"
     - role: "Producer"
-      name: "Burnt Umber/Rebecca Gold"
+      name: "Burnt Umber / Rebecca Gold"
       person_id: "ibdbp-burntumberrebeccagold"
     - role: "Producer"
-      name: "Debbie Buslik/Jamie Bendell"
+      name: "Debbie Buslik / Jamie Bendell"
       person_id: "ibdbp-debbiebuslikjamiebendell"
   crew:
     - role: "Production Stage Manager"
@@ -403,6 +403,9 @@ people:
     - role: "Marketing"
       name: "DTE Agency"
       person_id: "pbp-dteagency"
+    - role: "Moving Light Programmer"
+      name: "Evan Purcell"
+      person_id: "ibdbp-evanpurcell"
     - role: "General Manager"
       name: "Lizbeth Cone"
       person_id: "68165"
@@ -588,21 +591,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Wilburn Bonnell |
+| Assistant Lighting Design by | Wilburn Bonnell |
 | Assistant Lighting Designer | Wilburn Bonnell |
 | Assistant Sound Designer | David Thomas |
-| Associate Costume Design | Sarah Laux |
+| Associate Costume Design by | Sarah Laux |
 | Associate Costume Designer | Sarah Laux |
-| Associate Lighting Design | Jake DeGroot |
+| Associate Lighting Design by | Jake DeGroot |
 | Associate Lighting Designer | Jake DeGroot |
-| Associate Scenic Design | Aimee B Dombo |
+| Associate Scenic Design by | Aimee B Dombo |
 | Associate Scenic Designer | Aimee B Dombo |
-| Associate Sound Design | David Thomas, Jason Crystal |
+| Associate Sound Design by | David Thomas, Jason Crystal |
 | Associate Sound Designer | Jason Crystal |
 | Costume Design | Jessica Wegener Shay |
 | Costume Designer | Jessica Wegener Shay |
 | Hair and Wig Design | Charles G LaPointe |
-| Hair and Wig Design by | Charles G LaPointe |
+| Hair and Wig Designer | Charles G LaPointe |
 | Lighting Design | Jeff Croiter |
 | Lighting Designer | Jeff Croiter |
 | Make-Up Designer | Ashley Ryan |
@@ -624,7 +627,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Josh Fiedler |
-| Producer | Amanda Lipitz, Bruce Bendell, Bruce Bendell/Scott Prisand, Burnt Umber Productions, Burnt Umber/Rebecca Gold, Cynthia Stroum, Debbie Buslik/Jamie Bendell, Debra Buslik, Jamie Bendell, Karen Segal, Kevin Kinsella, Kevin McCollum, Morris Berchard, Playing Pretend Productions, Rebecca Gold, Richard Vague, Robyn Goodman, Russell J. Notides, Scott M. Delman, Scott Prisand |
+| Producer | Amanda Lipitz, Bruce Bendell, Bruce Bendell / Scott Prisand, Burnt Umber / Rebecca Gold, Burnt Umber Productions, Cynthia Stroum, Debbie Buslik / Jamie Bendell, Debra Buslik, Jamie Bendell, Karen Segal, Kevin Kinsella, Kevin McCollum, Morris Berchard, Playing Pretend Productions, Rebecca Gold, Richard Vague, Robyn Goodman, Russell J. Notides, Scott M. Delman, Scott Prisand |
 | associate producer | Josh Fielder |
 | producer | Richard Vague |
 
@@ -638,6 +641,7 @@ No guest appearances recorded.
 | General Manager | Lizbeth Cone, Stephen Kocis |
 | General Press Representative | Sam+Rudy+Media+Relations |
 | Marketing | DTE Agency, DTE Marketing |
+| Moving Light Programmer | Evan Purcell |
 | Online Marketing | Situation Interactive |
 | Press Associate | Bill Coyle |
 | Press Representative | Bill Coyle, Sam Rudy, Sam+Rudy+Media+Relations, Shane Marshall Brown |

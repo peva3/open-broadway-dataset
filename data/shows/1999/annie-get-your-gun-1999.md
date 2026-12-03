@@ -665,6 +665,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Leasen Beth Almquist"
+      person_id: "ibdbp-leasenbethalmquist"
+      covers: null
+      start: null
+      end: null
     - character: "Frank Butler, Col. Wm. F. Cody"
       performer: "Christopher Coucill"
       person_id: "ibdbp-christophercoucill"
@@ -895,7 +901,7 @@ people:
       name: "Irving Berlin"
       person_id: "48723"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Bruce Coughlin"
       person_id: "13145"
     - department: "music"
@@ -940,6 +946,10 @@ people:
       person_id: "54150"
     - department: "direction"
       role: "Associate Choreographer"
+      name: "Patti D'Beck"
+      person_id: "87343"
+    - department: "direction"
+      role: "Associate Choreographed by"
       name: "Patti D'Beck"
       person_id: "87343"
     - department: "design"
@@ -1071,17 +1081,41 @@ people:
       name: "David Brian Brown"
       person_id: "21564"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Associate Scenic Design by"
+      name: "Larry Gruber"
+      person_id: "64710"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Scott Traugott"
+      person_id: "99074"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Stan Pressner"
+      person_id: "100804"
+    - department: "design"
+      role: "Assistant Scenic Design by"
       name: "Dan Kuchar"
       person_id: "20678"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Scenic Design by"
+      name: "Klara Zieglerova"
+      person_id: "64068"
+    - department: "design"
+      role: "Assistant Costume Design by"
       name: "Angela M Kahler"
       person_id: "4966"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Kristain Kraai"
       person_id: "ibdbp-kristainkraai"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Kevin Lawson"
+      person_id: "63662"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "JR Conklin"
+      person_id: "49976"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -1119,9 +1153,6 @@ people:
     - role: "Associate Producer"
       name: "Judith Ann Abrams"
       person_id: "pbp-judithannabrams"
-    - role: "Producer"
-      name: "Barry & Fran Weissler"
-      person_id: "ibdbp-barryfranweissler"
   crew:
     - role: "press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -1282,9 +1313,9 @@ people:
     - role: "Production Manager"
       name: "Arthur Siccardi"
       person_id: "7303"
-    - role: "Stage Manager"
-      name: "Henry Kolenko"
-      person_id: "pbp-henrykolenko"
+    - role: "Musical Coordinator"
+      name: "John Monaco"
+      person_id: "58182"
     - role: "Casting"
       name: "Betsy D. Bernstein"
       person_id: "ibdbp-betsydbernstein"
@@ -1297,6 +1328,9 @@ people:
     - role: "Press Associate"
       name: "Bill Coyle"
       person_id: "ibdbp-billcoyle"
+    - role: "Assistant to Mr. Walton"
+      name: "Joanie Schlaffer"
+      person_id: "ibdbp-joanieschlaffer"
   orchestra:
     - instrument: "percussion"
       performer: "Beth Ravin"
@@ -1473,6 +1507,10 @@ people:
     - instrument: "Woodwinds V"
       performer: "John Campo"
       person_id: "57068"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Todd Reynolds"
+      person_id: "105248"
       chair: null
     - instrument: "Trumpet I"
       performer: "Christian Jaudes"
@@ -2667,6 +2705,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Tommy Keeler | Timothy Ellis | Understudy/Swing |
 | Tommy Keeler | Craig D'Amico | Understudy/Swing |
 | Understudy/Swing | Brian Shepard | Understudy/Swing |
+| Understudy/Swing | Leasen Beth Almquist | Understudy/Swing |
 | Understudy/Swing | Keith Fortner | Understudy/Swing |
 | Winnie Tate | Carolyn Ockert Haythe | Understudy/Swing |
 | Winnie Tate | Alice Rietveld | Understudy/Swing |
@@ -2723,8 +2762,8 @@ No guest appearances recorded.
 | Incidental Music Arrangements | John McDaniel |
 | Lyricist | Irving Berlin |
 | Music Orchestrator | Bruce Coughlin |
-| Music orchestrated by | Bruce Coughlin |
 | Musical Director | Marvin Laird |
+| Orchestrator | Bruce Coughlin |
 | Supervising Musical Director | John McDaniel |
 | Vocal Arrangements | John McDaniel |
 | Vocal arrangements by | John McDaniel |
@@ -2737,6 +2776,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Patti D'Beck |
 | Associate Choreographer | Patti D'Beck |
 | Choreographer | Graciela Daniele, Jeff Calhoun |
 | Director | Graciela Daniele |
@@ -2747,13 +2787,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Angela Kahler, Angela M Kahler, Kristain Kraai, Kristian Kraai |
+| Assistant Costume Design | Angela Kahler, Kristian Kraai |
+| Assistant Costume Design by | Angela M Kahler, Kristain Kraai |
 | Assistant Lighting Design | Kevin Lawson |
-| Assistant Scenic Design | Dan Kuchar, Daniel Kuchar, Klara Zieglerova |
+| Assistant Lighting Design by | Kevin Lawson |
+| Assistant Scenic Design | Daniel Kuchar, Klara Zieglerova |
+| Assistant Scenic Design by | Dan Kuchar, Klara Zieglerova |
 | Assistant Sound Design | JR Conklin |
+| Assistant Sound Design by | JR Conklin |
 | Associate Costume Design | Scott Traugott |
+| Associate Costume Design by | Scott Traugott |
 | Associate Lighting Design | Stan Pressner |
+| Associate Lighting Design by | Stan Pressner |
 | Associate Scenic Design | Larry Gruber |
+| Associate Scenic Design by | Larry Gruber |
 | Costume Design | William Ivey Long |
 | Costume Designer | William Ivey Long |
 | Hair Design | David Brian Brown |
@@ -2783,7 +2830,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Alecia Parker, Judith Ann Abrams |
-| Producer | Barry & Fran Weissler, Barry &amp; Fran Weissler, Hal Luftig, Irving Welzer, Kardana Productions, Michael Watt |
+| Producer | Barry &amp; Fran Weissler, Hal Luftig, Irving Welzer, Kardana Productions, Michael Watt |
 | Producer, Kardana Productions | John N. Hart Jr. |
 | associate producer | Alecia Parker |
 | producer | Fran Weissler |
@@ -2796,7 +2843,7 @@ No guest appearances recorded.
 | Advertising | SpotCo |
 | Assistant Company Manager | Maggie Edelman |
 | Assistant to Mr. Long | Brian Russman, Karl Ruckdeschel |
-| Assistant to Mr. Walton | Daniela Salgado Galli, Joanie Schlafer, Joshua Sherman, Sonja Kloevekorn |
+| Assistant to Mr. Walton | Daniela Salgado Galli, Joanie Schlafer, Joanie Schlaffer, Joshua Sherman, Sonja Kloevekorn |
 | Associate Company Manager | Henry Kolenko |
 | Casting | Amy Schecter, Betsy D. Bernstein, Betsy Dollinger, Howard Meltzer, Howie Cherpakov, Stuart Howard |
 | Company Manager | J Anthony Magner, Michael Gill, Richard Biederman |
@@ -2804,13 +2851,14 @@ No guest appearances recorded.
 | General Manager | Nina Lannan, Nina Lannan Associates |
 | Moving Lights Programmer | Laura Frank |
 | Music Copyist | Emily Grishman Music Preparation |
+| Musical Coordinator | John Monaco |
 | National Press Representative | The Pete Sanders Group |
 | Press Associate | Bill Coyle, Glenna Freedman |
 | Press Representative | Bill Coyle, Glenna Freedman, Miguel Tuason, Pete Sanders, The Pete Sanders Group |
 | Production Manager | Arthur P Siccardi, Arthur Siccardi |
 | Production Stage Manager | Kristen Harris, Richard Hester |
 | Production Supervisor | Peter Lawrence |
-| Stage Manager | Henry Kolenko, Jim Woolley, Lora K. Powell, Michelle Bosch, Richard Hester, Rick Steiger |
+| Stage Manager | Jim Woolley, Lora K. Powell, Michelle Bosch, Richard Hester, Rick Steiger |
 | Synthesizer Programmer | Bruce Samuels |
 | Technical Supervisor | Arthur P Siccardi |
 | assistant to mr. long | Brian Russman |
@@ -2836,6 +2884,7 @@ No guest appearances recorded.
 | Bass Trombone/Tuba | Morris Kianuma |
 | Cello I | Clay C Ruede, Clay Reude |
 | Cello II | Marisol Espada |
+| Concert Master | Todd Reynolds |
 | Concertmaster I/Stage Solo | Todd Reynolds |
 | Drums | Cubby O'Brien |
 | French Horn | Roger Wendt |

@@ -135,7 +135,7 @@ people:
       person_id: "49074"
     - role: "Producer"
       name: "Consul General of Italy"
-      person_id: "pbp-consulgeneralofitaly"
+      person_id: "ibdbp-consulgeneralofitaly"
     - role: "Producer"
       name: "Italian Cultural Institute"
       person_id: "49074"

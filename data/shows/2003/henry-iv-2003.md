@@ -505,10 +505,6 @@ people:
       name: "Andre Bishop"
       person_id: "4519"
     - department: "direction"
-      role: "Associate Director"
-      name: "Matt August"
-      person_id: "76545"
-    - department: "direction"
       role: "Assistant to the Director"
       name: "Eli Gonda"
       person_id: "29296"
@@ -617,27 +613,19 @@ people:
       name: "Mark Bennett"
       person_id: "74580"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Randall K Richards"
       person_id: "91296"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Alejo Vietti"
       person_id: "2417"
     - department: "design"
-      role: "Assistant to the Costume Designer"
-      name: "China Lee"
-      person_id: "17620"
-    - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Charles Pennebaker"
       person_id: "16828"
     - department: "design"
-      role: "Assistant to the Lighting Designer"
-      name: "Sean Kane"
-      person_id: "99144"
-    - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Michael Creason"
       person_id: "78555"
     - department: "design"
@@ -648,6 +636,14 @@ people:
       role: "Wig Designer"
       name: "Charles LaPointe"
       person_id: "16608"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "China Lee"
+      person_id: "17620"
+    - department: "design"
+      role: "Assistant to the Lighting Designer"
+      name: "Sean Kane"
+      person_id: "99144"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -716,6 +712,9 @@ people:
     - role: "Advertising"
       name: "Rave Advertising"
       person_id: "pbp-raveadvertising"
+    - role: "Moving Light Programmer"
+      name: "Victor Seastone"
+      person_id: "107234"
     - role: "Production Stage Manager"
       name: "Michael Brunner"
       person_id: "78496"
@@ -1227,7 +1226,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Fight Director | Wayne Kohanek |
 | Assistant to the Director | Eli Gonda |
-| Associate Director | Mathew August, Matt August |
+| Associate Director | Mathew August |
 | Director | Jack O'Brien |
 | LCT Artistic Director | Andre Bishop |
 | LCT Casting Director | Daniel Swee |
@@ -1245,15 +1244,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Charles Pennebaker |
+| Assistant Lighting Design by | Charles Pennebaker |
 | Assistant Lighting Designer | Charles Pennebaker |
 | Assistant to the Costume Designer | China Lee |
 | Assistant to the Lighting Designer | Sean Kane |
-| Associate Costume Design | Alejo Vietti |
+| Associate Costume Design by | Alejo Vietti |
 | Associate Costume Designer | Alejo Vietti |
-| Associate Scenic Design | Randall K Richards |
+| Associate Scenic Design by | Randall K Richards |
 | Associate Set Designer | Randall K Richards |
-| Associate Sound Design | Michael Creason |
+| Associate Sound Design by | Michael Creason |
 | Associate Sound Designer | Michael Creason |
 | Costume Design | Jess Goldstein |
 | Costume Designer | Jess Goldstein |
@@ -1302,6 +1301,7 @@ No guest appearances recorded.
 | LCT General Manager | Adam Siegel |
 | LCT General Press Agent | Philip Rinaldi |
 | LCT Production Manager | Jeff Hamlin |
+| Moving Light Programmer | Victor Seastone |
 | Production Stage Manager | Michael Brunner |
 | Stage Manager | Michael Brunner |
 | assistant company manager | Josh Lowenthal |

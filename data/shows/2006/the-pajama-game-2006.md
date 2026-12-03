@@ -348,11 +348,11 @@ people:
       name: "David Chase"
       person_id: "21615"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Dick Lieb"
       person_id: "23497"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Danny Troob"
       person_id: "21214"
     - department: "music"
@@ -451,6 +451,10 @@ people:
       role: "Roundabout Founding Director"
       name: "Gene Feist"
       person_id: "37932"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Vince Pesce"
+      person_id: "107385"
     - department: "direction"
       role: "Roundabout Director of Artistic Development / Casting"
       name: "Jim Carnahan"
@@ -552,27 +556,31 @@ people:
       name: "Brian Ronan"
       person_id: "12938"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Design by"
       name: "Shoko Kambara"
       person_id: "99984"
     - department: "design"
-      role: "Assistant Costume Design"
-      name: "Martin Lopez"
-      person_id: "pbp-martinlopez"
-    - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Karen Spahn"
       person_id: "61836"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Costume Design by"
+      name: "Martin Lopez"
+      person_id: "pbp-martinlopez"
+    - department: "design"
+      role: "Assistant Lighting Design by"
       name: "Jennifer Schriever"
       person_id: "54603"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Mike Creason"
       person_id: "79579"
   producers:
@@ -676,12 +684,18 @@ people:
     - role: "Advertising"
       name: "Eliran Murphy Group"
       person_id: "pbp-eliranmurphygroup"
+    - role: "Moving Light Programmer"
+      name: "Josh Weitzman"
+      person_id: "60331"
     - role: "Production Stage Manager"
       name: "David John O'Brien"
       person_id: "21889"
     - role: "Assistant Stage Manager"
       name: "Stephen Gruse"
       person_id: "101282"
+    - role: "Musical Coordinator"
+      name: "Seymour Red Press"
+      person_id: "99389"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -773,13 +787,13 @@ people:
       performer: "Marilyn Reynolds"
       person_id: "73871"
       chair: null
-    - instrument: "Drums"
-      performer: "Paul Pizutti"
-      person_id: "87913"
-      chair: null
     - instrument: "Guitar"
       performer: "Jim Hershman"
       person_id: "55488"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Paul Pizutti"
+      person_id: "87913"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1459,10 +1473,10 @@ No guest appearances recorded.
 | Conductor | Rob Berman, Robert Berman |
 | Lyricist | Jerry Ross, Richard Adler |
 | Music Director | Robert Berman |
-| Music orchestrated by | Danny Troob, Dick Lieb |
 | Musical Director | Rob Berman |
 | Musical Supervisor | David Chase |
 | Orchestrations | Danny Troob, Dick Lieb |
+| Orchestrator | Danny Troob, Dick Lieb |
 | Vocal & Dance Arranger | David Chase |
 | Vocal and Dance Arranger | David Chase |
 | lyricist | Jerry Ross |
@@ -1474,6 +1488,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Vince Pesce |
 | Associate Choreographer | Vince Pesce |
 | Associate Director | Marc Bruni |
 | Choreographer | Kathleen Marshall |
@@ -1499,23 +1514,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Martin Lopez |
+| Assistant Costume Design by | Martin Lopez |
 | Assistant Costume Designer | Martin Lopez |
-| Assistant Lighting Design | Jennifer Schriever |
+| Assistant Lighting Design by | Jennifer Schriever |
 | Assistant Lighting Designer | Jen Schriever |
-| Assistant Sound Design | Mike Creason |
+| Assistant Sound Design by | Mike Creason |
 | Assistant Sound Designer | Michael Creason |
-| Associate Lighting Design | Karen Spahn |
+| Associate Lighting Design by | Karen Spahn |
 | Associate Lighting Designer | Karen Spahn |
-| Associate Scenic Design | Shoko Kambara |
+| Associate Scenic Design by | Shoko Kambara |
 | Associate Set Designer | Shoko Kambara |
 | Costume Design | Martin Pakledinaz |
 | Costume Designer | Martin Pakledinaz |
 | Hair & Wig Design | Paul Huntley |
-| Hair and Wig Design by | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Peter Kaczorowski |
 | Lighting Designer | Peter Kaczorowski |
 | Make-Up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
 | Scenic Designer | Derek McLane |
 | Sound Design | Brian Ronan |
 | Sound Designer | Brian Ronan |
@@ -1548,7 +1564,9 @@ No guest appearances recorded.
 | Company Manager | Denys Baker |
 | Dance Captain | David Eggers |
 | General Press Representative | Aperture Public Relations |
+| Moving Light Programmer | Josh Weitzman |
 | Music Copyist | Anixter Rice Music Services |
+| Musical Coordinator | Seymour Red Press |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Jessica Johnson, Matt Polk, Shanna Marcus |
 | Production Stage Manager | David John O'Brien, David O'Brien |
 | Roundabout General Manager | Sydney Beers |
@@ -1572,8 +1590,7 @@ No guest appearances recorded.
 | --- | --- |
 | Bass | Neal Caine |
 | Cello | Beth Sturdevant |
-| Drums | Paul Pizutti |
-| Drums/Percussion | Paul Pizzuti |
+| Drums/Percussion | Paul Pizutti, Paul Pizzuti |
 | Guitar | James Hershman, Jim Hershman |
 | Piano | Chris Fenwick |
 | Reeds | John Winder, Steven Kenyon |

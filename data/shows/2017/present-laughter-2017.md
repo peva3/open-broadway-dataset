@@ -178,6 +178,10 @@ people:
       role: "Playwright"
       name: "Noel Coward"
       person_id: "85087"
+    - department: "writing"
+      role: "Writer"
+      name: "Noel Coward"
+      person_id: "85087"
     - department: "direction"
       role: "director"
       name: "Moritz von Stuelpnagel"
@@ -263,31 +267,31 @@ people:
       name: "Josh Marquette"
       person_id: "60315"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Tim McMath"
       person_id: "pbp-timmcmath"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Tricia Barsamian"
       person_id: "106162"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Kirk Fitzgerald"
       person_id: "pbp-kirkfitzgerald"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Patrick LaChance"
       person_id: "87216"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Shannon Slaton"
       person_id: "99500"
     - department: "design"
-      role: "Associate Hair Design"
+      role: "Associate Hair Design by"
       name: "Sabana Majeed"
       person_id: "pbp-sabanamajeed"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Mark Koss"
       person_id: "pbp-markkoss"
     - department: "design"
@@ -413,6 +417,9 @@ people:
     - role: "Press Representative"
       name: "Collin Yarusso"
       person_id: "pbp-collinyarusso"
+    - role: "Lighting Programmer"
+      name: "Chelsea Zalikowski"
+      person_id: "ibdbp-chelseazalikowski"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -422,9 +429,6 @@ people:
     - role: "Casting"
       name: "Adam Caldwell, CSA"
       person_id: "ibdbp-adamcaldwellcsa"
-    - role: "Press Representative"
-      name: "DKC/O&M"
-      person_id: "ibdbp-dkcom"
     - role: "Marketing, Content and Community"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
@@ -856,14 +860,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Mark Koss |
+| Assistant Costume Design by | Mark Koss |
 | Assistant Costume Designer | Mark Koss |
-| Associate Costume Design | Tricia Barsamian |
-| Associate Hair Design | Sabana Majeed |
+| Associate Costume Design by | Tricia Barsamian |
+| Associate Hair Design by | Sabana Majeed |
 | Associate Hair Designer | Sabana Majeed |
-| Associate Lighting Design | Kirk Fitzgerald |
-| Associate Scenic Design | Tim McMath |
-| Associate Sound Design | Patrick LaChance, Shannon Slaton |
+| Associate Lighting Design by | Kirk Fitzgerald |
+| Associate Scenic Design by | Tim McMath |
+| Associate Sound Design by | Patrick LaChance, Shannon Slaton |
 | Associate Sound Designer | Patrick LaChance, Shannon Slaton |
 | Costume Design | Susan Hilferty |
 | Costume Designer | Susan Hilferty |
@@ -904,8 +908,9 @@ No music credits recorded.
 | Dialect Coach | Stephen Gabis |
 | General Manager | Bespoke Theatricals |
 | General Press Representative | DKC/O&amp;M |
+| Lighting Programmer | Chelsea Zalikowski |
 | Marketing, Content and Community | Serino Coyne |
-| Press Representative | Collin Yarusso, DKC/O&M, Michael Jorgensen, Rick Miramontez, Scott Braun |
+| Press Representative | Collin Yarusso, Michael Jorgensen, Rick Miramontez, Scott Braun |
 | Production Manager | Juniper Street Productions |
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | James FitzSimmons |

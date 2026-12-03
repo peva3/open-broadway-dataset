@@ -218,19 +218,19 @@ people:
       name: "Fitz Patton"
       person_id: "33792"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Jerome Martin"
       person_id: "54823"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Porsche McGovern"
       person_id: "pbp-porschemcgovern"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Ryan Park"
       person_id: "97552"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Patrick LaChance"
       person_id: "87216"
   producers:
@@ -295,6 +295,12 @@ people:
     - role: "Production Photographer"
       name: "Joan Marcus"
       person_id: "55972"
+    - role: "Associate General Manager"
+      name: "Lindsey Sag"
+      person_id: "67871"
+    - role: "Assistant Production Manager"
+      name: "Sadie Alisa"
+      person_id: "pbp-sadiealisa"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -593,13 +599,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Ryan Park |
+| Assistant Costume Design by | Ryan Park |
 | Assistant Costume Designer | Elivia Bovenzi, Ryan Park |
-| Assistant Sound Design | Patrick LaChance |
+| Assistant Sound Design by | Patrick LaChance |
 | Assistant Sound Designer | Patrick LaChance |
-| Associate Lighting Design | Porsche McGovern |
+| Associate Lighting Design by | Porsche McGovern |
 | Associate Lighting Designer | Porsche McGovern |
-| Associate Scenic Design | Jerome Martin |
+| Associate Scenic Design by | Jerome Martin |
 | Associate Scenic Designer | Jerome Martin |
 | Costume Design | Catherine Zuber |
 | Costume Designer | Catherine Zuber |
@@ -630,6 +636,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
+| Assistant Production Manager | Sadie Alisa |
+| Associate General Manager | Lindsey Sag |
 | Casting | Caparelliotis Casting, Nancy Piccione |
 | Company Manager | Erin Moeller |
 | General Manager | Florie Seery |

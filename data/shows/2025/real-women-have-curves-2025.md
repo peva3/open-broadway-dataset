@@ -525,7 +525,7 @@ people:
       person_id: "ibdbp-creativelink"
     - role: "Press Representative"
       name: "Blanca Lassalle"
-      person_id: "pbp-blancalassalle"
+      person_id: "ibdbp-blancalassalle"
     - role: "Press Representative"
       name: "Lara Gallardo"
       person_id: "pbp-laragallardo"

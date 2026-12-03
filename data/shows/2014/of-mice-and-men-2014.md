@@ -277,27 +277,27 @@ people:
       name: "John McNulty"
       person_id: "58132"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Kevin Depinet"
       person_id: "pbp-kevindepinet"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Moria Clinton"
       person_id: "81821"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Gary Slootskiy"
       person_id: "37769"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Chris Cronin"
       person_id: "17689"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Courtney O’Neill"
       person_id: "pbp-courtneyoneill"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "JAX Messenger"
       person_id: "pbp-jaxmessenger"
   producers:
@@ -380,16 +380,16 @@ people:
       name: "Matthew Masten"
       person_id: "pbp-matthewmasten"
     - role: "Producer"
-      name: "Latitude Link/Piedmont Productions"
+      name: "Latitude Link / Piedmont Productions"
       person_id: "ibdbp-latitudelinkpiedmontproductions"
     - role: "Producer"
       name: "Ruth Hendel/Barbara Whitman"
       person_id: "pbp-ruthhendelbarbarawhitman"
     - role: "Producer"
-      name: "Marianne Mills/Jayne Baron Sherman"
+      name: "Marianne Mills / Jayne Baron Sherman"
       person_id: "ibdbp-mariannemillsjaynebaronsherman"
     - role: "Producer"
-      name: "Judy Kent/Wendy Knudsen"
+      name: "Judy Kent / Wendy Knudsen"
       person_id: "ibdbp-judykentwendyknudsen"
   crew:
     - role: "Production Stage Manager"
@@ -452,6 +452,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Howard Tilkin"
       person_id: "pbp-howardtilkin"
+    - role: "Moving Light Programmer"
+      name: "Colin Scott"
+      person_id: "ibdbp-colinscott"
     - role: "Production Stage Manager"
       name: "Jane Grey"
       person_id: "52593"
@@ -461,9 +464,6 @@ people:
     - role: "Casting"
       name: "Erica Jensen"
       person_id: "pbp-ericajensen"
-    - role: "Press Representative"
-      name: "Polk  Co"
-      person_id: "90270"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -801,17 +801,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | JAX Messenger |
+| Assistant Lighting Design by | JAX Messenger |
 | Assistant Lighting Designer | JAX Messenger |
-| Assistant Scenic Design | Courtney O’Neill |
+| Assistant Scenic Design by | Courtney O’Neill |
 | Assistant Scenic Designer | Courtney O’Neill |
-| Associate Costume Design | Moria Clinton |
+| Associate Costume Design by | Moria Clinton |
 | Associate Costume Designer | Moria Sine Clinton |
-| Associate Lighting Design | Gary Slootskiy |
+| Associate Lighting Design by | Gary Slootskiy |
 | Associate Lighting Designer | Gary Slootskiy |
-| Associate Scenic Design | Kevin Depinet |
+| Associate Scenic Design by | Kevin Depinet |
 | Associate Scenic Designer | Kevin Depinet |
-| Associate Sound Design | Chris Cronin |
+| Associate Sound Design by | Chris Cronin |
 | Associate Sound Designer | Christopher Cronin |
 | Costume Design | Suttirat Larlarb |
 | Costume Designer | Suttirat Larlarb |
@@ -835,7 +835,7 @@ No music credits recorded.
 | --- | --- |
 | Associate Producer | Eric Schnall, Mark Berger, Matthew Masten |
 | Executive Producer | 101 Productions, Ltd. |
-| Producer | Adam Zotovich, Barbara Whitman, Darren Bagert, David Binder, Jayne Baron Sherman, Judy Kent, Judy Kent/Wendy Knudsen, Kate Lear, Kevin Niu, Latitude Link, Latitude Link/Piedmont Productions, Marc Turtletaub, Marianne Mills, Marianne Mills/Jayne Baron Sherman, Martin Massman, Michael Watt, Paula Marie Black, Piedmont Productions, Raise the Roof, Ruth Hendel, Ruth Hendel/Barbara Whitman, The Shubert Organization, Wendy Knudsen |
+| Producer | Adam Zotovich, Barbara Whitman, Darren Bagert, David Binder, Jayne Baron Sherman, Judy Kent, Judy Kent / Wendy Knudsen, Kate Lear, Kevin Niu, Latitude Link, Latitude Link / Piedmont Productions, Marc Turtletaub, Marianne Mills, Marianne Mills / Jayne Baron Sherman, Martin Massman, Michael Watt, Paula Marie Black, Piedmont Productions, Raise the Roof, Ruth Hendel, Ruth Hendel/Barbara Whitman, The Shubert Organization, Wendy Knudsen |
 | associate producer | Eric Schnall |
 | executive producer | Ltd. 101 Productions |
 | producer | Adam Zotovich |
@@ -853,7 +853,8 @@ No music credits recorded.
 | Fight Captain | James McMenamin |
 | General Press Representative | Polk &amp; Co. |
 | Interactive Marketing | Situation Interactive |
-| Press Representative | Colgan McNeil, Matt Polk, Polk  Co, Sasha Pensanti, Wayne Wolfe |
+| Moving Light Programmer | Colin Scott |
+| Press Representative | Colgan McNeil, Matt Polk, Sasha Pensanti, Wayne Wolfe |
 | Production Photographer | Richard Phibbs |
 | Production Stage Manager | Jane Grey, Jane Grey-Jones |
 | Stage Manager | Cambra Overend, Sara J. Grady |

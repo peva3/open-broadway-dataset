@@ -279,7 +279,7 @@ people:
       name: "Fitz Patton"
       person_id: "33792"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Campbell Young Associates"
       person_id: "14111"
     - department: "design"
@@ -287,31 +287,31 @@ people:
       name: "Campbell Young Associates"
       person_id: "14111"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Orit Jacoby Carroll"
       person_id: "86143"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Jerome Martin"
       person_id: "54823"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Matthew Pachtman"
       person_id: "76749"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Sarah Cubbage"
       person_id: "98709"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Craig Stelzenmuller"
       person_id: "19997"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Justin Stasiw"
       person_id: "pbp-justinstasiw"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Jeff Hinchee"
       person_id: "ibdbp-jeffhinchee"
   producers:
@@ -408,15 +408,6 @@ people:
     - role: "Producer"
       name: "LAMS Productions"
       person_id: "ibdbp-lamsproductions"
-    - role: "Producer"
-      name: "Mark Lee & Ed Filipowski"
-      person_id: "ibdbp-markleeedfilipowski"
-    - role: "Producer"
-      name: "Harold Newman"
-      person_id: "43385"
-    - role: "Producer"
-      name: "Tom Smedes and Peter Stern"
-      person_id: "ibdbp-tomsmedesandpeterstern"
   crew:
     - role: "general manager"
       name: "RichardsCliman Inc"
@@ -475,15 +466,18 @@ people:
     - role: "Press Representative"
       name: "Lily Robinson"
       person_id: "pbp-lilyrobinson"
+    - role: "Moving Light Programmer"
+      name: "Alex Fogel"
+      person_id: "2486"
     - role: "Production Stage Manager"
       name: "Jane Grey"
       person_id: "52593"
+    - role: "Promotions"
+      name: "AKA"
+      person_id: "pbp-aka"
     - role: "Marketing"
       name: "AKA"
       person_id: "pbp-aka"
-    - role: "Press Representative"
-      name: "O+M Co"
-      person_id: "85596"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -901,19 +895,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Scenic Design | Jeff Hinchee |
+| Assistant Scenic Design by | Jeff Hinchee |
 | Assistant Scenic Designer | Jeffrey Hinchee |
-| Associate Costume Design | Matthew Pachtman, Sarah Cubbage |
+| Associate Costume Design by | Matthew Pachtman, Sarah Cubbage |
 | Associate Costume Designer | Matthew Pachtman, Sarah Cubbage |
-| Associate Lighting Design | Craig Stelzenmuller |
+| Associate Lighting Design by | Craig Stelzenmuller |
 | Associate Lighting Designer | Craig Stelzenmuller |
-| Associate Scenic Design | Jerome Martin, Orit Jacoby Carroll |
+| Associate Scenic Design by | Jerome Martin, Orit Jacoby Carroll |
 | Associate Scenic Designer | Jerome Martin, Orit Jacoby Carroll |
-| Associate Sound Design | Justin Stasiw |
+| Associate Sound Design by | Justin Stasiw |
 | Associate Sound Designer | Justin Stasiw |
 | Costume Design | Ann Roth |
 | Costume Designer | Ann Roth |
-| Hair and Wig Design by | Campbell Young Associates |
+| Hair and Wig Designer | Campbell Young Associates |
 | Hair, Wig and Make-up Design | Campbell Young Associates |
 | Lighting Design | Philip S Rosenberg |
 | Lighting Designer | Philip Rosenberg |
@@ -932,7 +926,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Barbara Freitag, Barbara Freitag and Loraine Alterman Boyle, Brian Cromwell Smith, Caiola Productions, Carl Daikeler, Hal Newman, Harold Newman, Hugh Hayes, Hunter Arnold, James Fantaci, Jim Fantaci, Jim Herbert, Ken Davenport, LAMS Productions, LAMS Productions, Inc., Loraine Alterman Boyle, Mark Lee & Ed Filipowski, Mark Lee &amp; Ed Filipowski, Morris Berchard, Morris Berchard and Susan Dietz, Peter Stern, Ricardo F. Hornos, Ricardo Hornos, Roy Furman, Roy Putrino, Sanford Robertson, Scott Landis, Stephanie Kramer, Susan Dietz, Tom Kirdahy, Tom Smedes, Tom Smedes and Peter Stern, Wendy Federman |
+| Producer | Barbara Freitag, Barbara Freitag and Loraine Alterman Boyle, Brian Cromwell Smith, Caiola Productions, Carl Daikeler, Hal Newman, Hugh Hayes, Hunter Arnold, James Fantaci, Jim Fantaci, Jim Herbert, Ken Davenport, LAMS Productions, LAMS Productions, Inc., Loraine Alterman Boyle, Mark Lee &amp; Ed Filipowski, Morris Berchard, Morris Berchard and Susan Dietz, Peter Stern, Ricardo F. Hornos, Ricardo Hornos, Roy Furman, Roy Putrino, Sanford Robertson, Scott Landis, Stephanie Kramer, Susan Dietz, Tom Kirdahy, Tom Smedes, Wendy Federman |
 | producer | Peter Stern |
 
 ## Stage Crew
@@ -947,9 +941,11 @@ No music credits recorded.
 | General Manager | RichardsCliman Inc |
 | General Press Representative | DKC/O&amp;M |
 | Marketing | AKA, DTE Agency |
-| Press Representative | Lily Robinson, Michael Jorgensen, O+M Co, Rick Miramontez, Scott Braun |
+| Moving Light Programmer | Alex Fogel |
+| Press Representative | Lily Robinson, Michael Jorgensen, Rick Miramontez, Scott Braun |
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | Jane Grey, Jane Grey-Jones |
+| Promotions | AKA |
 | Props Supervisor | Buist Bickley |
 | Technical Supervisor | Hudson Theatrical Associates |
 | general manager | RichardsCliman Inc |

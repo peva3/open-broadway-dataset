@@ -256,9 +256,13 @@ people:
       name: "Renée Brode"
       person_id: "pbp-reneebrode"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Campbell Young Associates"
       person_id: "14111"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Renée Brode"
+      person_id: "pbp-reneebrode"
   producers:
     - role: "producer"
       name: "Rachel Weinstein"
@@ -378,6 +382,9 @@ people:
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
+    - role: "Musical Coordinator"
+      name: "David Titcomb"
+      person_id: "pbp-davidtitcomb"
     - role: "US Casting"
       name: "Jim Carnahan C.S.A."
       person_id: "55455"
@@ -863,9 +870,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Design by | Renée Brode |
 | Associate Lighting Designer | Renée Brode |
 | Designer | Jonathan Fensom |
-| Hair and Wig Design by | Campbell Young Associates |
+| Hair and Wig Designer | Campbell Young Associates |
 | Hair and Wigs | Campbell Young Associates |
 | Lighting Designer | Paul Russell |
 | designer | Jonathan Fensom |
@@ -887,6 +895,7 @@ No guest appearances recorded.
 | Assistant General Manager | Mattea Cogliano-Benedict |
 | Company Manager | Deirdre Murphy |
 | General Press Representative | Sam+Rudy+Media+Relations |
+| Musical Coordinator | David Titcomb |
 | Press Representative | Jim Byk, Joe Trentacosta, Miguel Mendiola, Sam Rudy, Sam+Rudy+Media+Relations, Shane Marshall Brown |
 | Production Manager | Aurora Productions |
 | Production Photographer | Joan Marcus |

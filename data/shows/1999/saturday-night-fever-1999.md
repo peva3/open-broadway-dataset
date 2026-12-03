@@ -758,9 +758,13 @@ people:
       name: "Phil Edwards"
       person_id: "89565"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Nigel Wright"
       person_id: "84829"
+    - department: "music"
+      role: "Assistant Musical Director"
+      name: "Henry Aronson"
+      person_id: "45987"
     - department: "writing"
       role: "bookwriter"
       name: "Nan Knighton"
@@ -841,6 +845,10 @@ people:
       role: "Fight Director"
       name: "J Allen Suddeth"
       person_id: "49245"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Karen Bruce"
+      person_id: "61761"
     - department: "design"
       role: "lighting designer"
       name: "Andrew Bridge"
@@ -966,35 +974,35 @@ people:
       name: "Leon Gagliardi"
       person_id: "66207"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "David Peterson"
       person_id: "22136"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Atkin Pace"
       person_id: "7542"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Vivien Leone"
       person_id: "108228"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Philip Rosenberg"
       person_id: "89833"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Paul D Miller"
       person_id: "87533"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Patrick Chevillot"
       person_id: "87157"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Patrick Wiley"
       person_id: "87278"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "John Gibson"
       person_id: "57550"
   producers:
@@ -1185,12 +1193,18 @@ people:
     - role: "General Manager"
       name: "Niko Associates, Inc. (Manny Kladitis, Founder and President)"
       person_id: "ibdbp-nikoassociatesincmannykladitisfounderandpresident"
+    - role: "Production Supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "Casting"
       name: "Bernard Telsey Casting, Inc."
       person_id: "ibdbp-bernardtelseycastinginc"
-    - role: "Press Representative"
-      name: "Bill Evans +Associates"
-      person_id: "11121"
+    - role: "Online Marketing"
+      name: "BuyBroadway"
+      person_id: "ibdbp-buybroadway"
+    - role: "Online Marketing"
+      name: "Toby Simkin"
+      person_id: "105198"
   orchestra:
     - instrument: "drums"
       performer: "Christopher Aaron Parker"
@@ -1274,7 +1288,7 @@ people:
       chair: null
     - instrument: "Percussion"
       performer: "James Musto"
-      person_id: "pbp-jamesmusto"
+      person_id: "ibdbp-jamesmusto"
       chair: null
     - instrument: "Percussion"
       performer: "Jon Berger"
@@ -1996,15 +2010,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Musical Director | Henry Aronson |
 | Associate Conductor | Henry Aronson |
 | Composer | The Bee Gees |
 | Conductor | Martyn Axe |
 | Dance and Vocal Arrangements | Phil Edwards |
 | Dance and vocal arrangements by | Phil Edwards |
 | Music Orchestrator | Nigel Wright |
-| Music orchestrated by | Nigel Wright |
 | Musical Director | Martyn Axe |
 | Musical Supervisor | Phil Edwards |
+| Orchestrator | Nigel Wright |
 | associate conductor | Henry Aronson |
 | composer | The Bee Gees |
 | composer/lyricist | Maurice Gibb |
@@ -2019,6 +2034,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Tony Edge |
+| Associate Choreographed by | Karen Bruce |
 | Associate Choreographer | Karen Bruce |
 | Choreographer | Arlene Phillips |
 | Director | Arlene Phillips |
@@ -2033,16 +2049,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Patrick Wiley |
+| Assistant Costume Design by | Patrick Wiley |
 | Assistant Costume Designer | Patrick Wiley |
-| Assistant Lighting Design | Paul D Miller, Philip Rosenberg |
+| Assistant Lighting Design by | Paul D Miller, Philip Rosenberg |
 | Assistant Lighting Designer | Paul Miller, Philip S Rosenberg |
-| Assistant Scenic Design | Atkin Pace, David Peterson |
+| Assistant Scenic Design by | Atkin Pace, David Peterson |
 | Assistant Scenic Designer | Atkin Pace, David Peterson |
-| Assistant Sound Design | John Gibson |
-| Associate Costume Design | Patrick Chevillot |
+| Assistant Sound Design by | John Gibson |
+| Associate Costume Design by | Patrick Chevillot |
 | Associate Costume Designer | Patrick Chevillot |
-| Associate Lighting Design | Vivien Leone |
+| Associate Lighting Design by | Vivien Leone |
 | Associate Lighting Designer | Vivien Leone |
 | Associate Sound Designer | John Gibson |
 | Costume Design | Andy Edwards |
@@ -2096,9 +2112,10 @@ No guest appearances recorded.
 | Marketing | Craig Karpel, Evan James Schapiro, Kristin Kopp, Scott B. Rosen, The Karpel Group |
 | Music Preparation | Larry H. Abel, Music Preparation International |
 | Musical Coordinator | William Meade |
-| Press Representative | Bill Evans, Bill Evans +Associates, Jim Randolph, Jonathan Schwartz, Terry Lilly |
+| Online Marketing | BuyBroadway, Toby Simkin |
+| Press Representative | Bill Evans, Jim Randolph, Jonathan Schwartz, Terry Lilly |
 | Production Stage Manager | David Lober, Jimmie Lee Smith, Perry Cline |
-| Production Supervisor | Arthur P Siccardi |
+| Production Supervisor | Arthur P Siccardi, Arthur Siccardi |
 | Stage Manager | Jimmie Lee Smith, Maximo Torres |
 | assistant stage manager | Rebecca C Monroe |
 | casting | Inc. Bernard Telsey Casting |

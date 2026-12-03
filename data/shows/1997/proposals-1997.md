@@ -305,13 +305,29 @@ people:
       name: "Tom Clark"
       person_id: "105334"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Eric Renschler"
       person_id: "31232"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Shelley Barclay"
       person_id: "99706"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "MaryAnn D Smith"
+      person_id: "76366"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Jean Paul Szczepanski"
+      person_id: "53841"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "JR Conklin"
+      person_id: "49976"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Christopher Cronin"
+      person_id: "18047"
   producers:
     - role: "producer"
       name: "Emanuel Azenberg"
@@ -386,9 +402,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
-    - role: "Press Representative"
-      name: "Bill Evans +Associates"
-      person_id: "11121"
+    - role: "Technical Supervisor"
+      name: "Unitech II, Corp"
+      person_id: "pbp-unitechiicorp"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
@@ -597,9 +613,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | MaryAnn D Smith |
+| Assistant Costume Design by | MaryAnn D Smith |
 | Assistant Lighting Design | Jean Paul Szczepanski |
-| Assistant Scenic Design | Eric Renschler, Shelley Barclay |
+| Assistant Lighting Design by | Jean Paul Szczepanski |
+| Assistant Scenic Design by | Eric Renschler, Shelley Barclay |
 | Assistant Sound Design | Christopher Cronin, JR Conklin |
+| Assistant Sound Design by | Christopher Cronin, JR Conklin |
 | Costume Design | Jane Greenwood |
 | Costume Designer | Jane Greenwood |
 | Lighting Design | Brian MacDevitt |
@@ -636,8 +655,9 @@ No guest appearances recorded.
 | Company Manager | Edward J Nelson |
 | General Manager | Abbie M Strassler, John S Corker |
 | General Press Representative | Bill Evans &amp; Associates |
-| Press Representative | Bill Evans +Associates, Jim Randolph, Jonathan Schwartz, Terry M. Lilly |
+| Press Representative | Jim Randolph, Jonathan Schwartz, Terry M. Lilly |
 | Production Stage Manager | William Joseph Barnes |
+| Technical Supervisor | Unitech II, Corp |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Brendan Smith |
 | casting | Jay Binder |

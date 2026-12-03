@@ -562,7 +562,7 @@ people:
       name: "Henry Krieger"
       person_id: "46221"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Harold Wheeler"
       person_id: "43476"
     - department: "writing"
@@ -615,6 +615,14 @@ people:
       person_id: "23197"
     - department: "direction"
       role: "Associate Choreographer"
+      name: "Robert Tatad"
+      person_id: "94880"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Devanand N Janki"
+      person_id: "23197"
+    - department: "direction"
+      role: "Associate Choreographed by"
       name: "Robert Tatad"
       person_id: "94880"
     - department: "design"
@@ -847,7 +855,7 @@ people:
       chair: null
     - instrument: "Violin"
       performer: "Ashley Horne"
-      person_id: "pbp-ashleyhorne"
+      person_id: "ibdbp-ashleyhorne"
       chair: null
     - instrument: "Woodwinds"
       performer: "Jimmy Cozier"
@@ -1043,9 +1051,9 @@ No guest appearances recorded.
 | Composer | Henry Krieger |
 | Conductor | Seth Rudetsky |
 | Lyricist | Tom Eyen |
-| Music orchestrated by | Harold Wheeler |
 | Musical Director | Seth Rudetsky |
 | Orchestrations | Harold Wheeler |
+| Orchestrator | Harold Wheeler |
 | composer | Henry Krieger |
 | musical director | Seth Rudetsky |
 | orchestrator | Harold Wheeler |
@@ -1055,6 +1063,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Devanand N Janki, Robert Tatad |
 | Associate Choreographer | Devanand N Janki, Robert Tatad |
 | Choreographer | Brenda Braxton, Danny Herman |
 | Director | Brenda Braxton, Danny Herman |

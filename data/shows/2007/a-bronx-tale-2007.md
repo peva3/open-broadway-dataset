@@ -130,23 +130,23 @@ people:
       name: "John Gromada"
       person_id: "57599"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Patrick Tennant"
       person_id: "87262"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Michael Jones"
       person_id: "78820"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Paul Hackenmueller"
       person_id: "87663"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Christopher Cronin"
       person_id: "18047"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Sten Severson"
       person_id: "101103"
   producers:
@@ -268,6 +268,9 @@ people:
     - role: "Wardrobe Provided By"
       name: "ISAIA"
       person_id: "pbp-isaia"
+    - role: "Moving Light Programmer"
+      name: "David Arch"
+      person_id: "21499"
     - role: "General Manager"
       name: "Caroline Prugh"
       person_id: "14952"
@@ -552,11 +555,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Michael Jones, Paul Hackenmueller |
+| Assistant Lighting Design by | Michael Jones, Paul Hackenmueller |
 | Assistant Lighting Designer | Michael Jones, Paul Hackenmueller |
-| Assistant Scenic Design | Patrick Tennant |
+| Assistant Scenic Design by | Patrick Tennant |
 | Assistant Scenic Designer | Patrick Tennant |
-| Assistant Sound Design | Christopher Cronin, Sten Severson |
+| Assistant Sound Design by | Christopher Cronin, Sten Severson |
 | Assistant Sound Designer | Christopher Cronin, Sten Severson |
 | Lighting Design | Paul Gallo |
 | Lighting Designer | Paul Gallo |
@@ -593,6 +596,7 @@ No music credits recorded.
 | Company Manager | Cassidy J Briggs |
 | General Manager | Caroline Prugh, James Triner, Stuart Thompson Productions |
 | General Press Representative | Aperture Public Relations, Boneau  Bryan Brown, Jackie Green, Matt Ross |
+| Moving Light Programmer | David Arch |
 | Press Representative | Adrian Bryan Brown, Jackie Green, Matt Ross |
 | Production Manager | Asia Evans, Aurora Productions, John Horsman, Melissa Mazdra |
 | Production Stage Manager | James Harker |

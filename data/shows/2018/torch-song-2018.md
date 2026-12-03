@@ -283,7 +283,7 @@ people:
       name: "John Gromada"
       person_id: "57599"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Charles G LaPointe"
       person_id: "16325"
     - department: "design"
@@ -291,27 +291,27 @@ people:
       name: "Joe Dulude II"
       person_id: "56306"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Tim McMath"
       person_id: "pbp-timmcmath"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Evan Prizant"
       person_id: "pbp-evanprizant"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Greg Solomon"
       person_id: "pbp-gregsolomon"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Josh Samuels"
       person_id: "60325"
     - department: "design"
-      role: "Associate Hair and Wig Design"
+      role: "Associate Hair and Wig Design by"
       name: "Rachael Geier"
       person_id: "pbp-rachaelgeier"
     - department: "design"
-      role: "Associate Make-Up Design"
+      role: "Associate Make-Up Design by"
       name: "Valeria Kole"
       person_id: "pbp-valeriakole"
   producers:
@@ -381,12 +381,6 @@ people:
     - role: "Associate Producer"
       name: "Keith Hallworth"
       person_id: "62982"
-    - role: "Producer"
-      name: "Eric Kuhn & Justin Mikita"
-      person_id: "ibdbp-erickuhnjustinmikita"
-    - role: "Producer"
-      name: "CJC & Priest/Judith Ann Abrams"
-      person_id: "ibdbp-cjcpriestjudithannabrams"
   crew:
     - role: "general manager"
       name: "RCI Theatricals"
@@ -439,15 +433,15 @@ people:
     - role: "Production Photographer"
       name: "Matthew Murphy"
       person_id: "pbp-matthewmurphy"
+    - role: "Lighting Programmer"
+      name: "John Wilson"
+      person_id: "58843"
     - role: "Stage Manager"
       name: "Ben Freedman"
       person_id: "pbp-benfreedman"
     - role: "Casting"
       name: "Adam Caldwell, CSA"
       person_id: "ibdbp-adamcaldwellcsa"
-    - role: "Press Representative"
-      name: "DKC/O&M"
-      person_id: "ibdbp-dkcom"
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
@@ -703,21 +697,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Costume Design | Evan Prizant |
+| Associate Costume Design by | Evan Prizant |
 | Associate Costume Designer | Evan Prizant |
-| Associate Hair and Wig Design | Rachael Geier |
+| Associate Hair and Wig Design by | Rachael Geier |
 | Associate Hair/Wig Designer | Rachael Geier |
-| Associate Lighting Design | Greg Solomon |
+| Associate Lighting Design by | Greg Solomon |
 | Associate Lighting Designer | Greg Solomon |
-| Associate Make-Up Design | Valeria Kole |
+| Associate Make-Up Design by | Valeria Kole |
 | Associate Makeup Designer | Valeria Kole |
-| Associate Scenic Design | Tim McMath |
+| Associate Scenic Design by | Tim McMath |
 | Associate Scenic Designer | Tim McMath |
-| Associate Sound Design | Josh Samuels |
+| Associate Sound Design by | Josh Samuels |
 | Associate Sound Designer | Josh Samuels |
 | Costume Design | Clint Ramos |
 | Costume Designer | Clint Ramos |
-| Hair and Wig Design by | Charles G LaPointe |
+| Hair and Wig Designer | Charles G LaPointe |
 | Hair/Wig Design | Charles G LaPointe |
 | Lighting Design | David Lander |
 | Lighting Designer | David Lander |
@@ -742,7 +736,7 @@ No music credits recorded.
 | --- | --- |
 | Associate Producer | Keith Hallworth |
 | Executive Producer | Nicole Kastrinos, Red Awning |
-| Producer | Burnt Umber/True Love Productions, CJC & Priest/Judith Ann Abrams, CJC &amp; Priest/Judith Ann Abrams, Caiola Productions/Torchbearers, David Mirvish, Eric Kuhn & Justin Mikita, Eric Kuhn &amp; Justin Mikita, Jujamcyn Theaters, Ken Fakler, Lassen Blume/Karmen Boyz Productions, Richie Jackson, Second Stage Theater, Stephanie P McClelland |
+| Producer | Burnt Umber/True Love Productions, CJC &amp; Priest/Judith Ann Abrams, Caiola Productions/Torchbearers, David Mirvish, Eric Kuhn &amp; Justin Mikita, Jujamcyn Theaters, Ken Fakler, Lassen Blume/Karmen Boyz Productions, Richie Jackson, Second Stage Theater, Stephanie P McClelland |
 | associate producer | Keith Hallworth |
 | executive producer | Nicole Kastrinos |
 | producer | Second Stage Theater |
@@ -766,8 +760,9 @@ No music credits recorded.
 | Fight Captain | Claybourne Elder |
 | General Manager | RCI Theatricals |
 | General Press Representative | DKC/O&amp;M |
+| Lighting Programmer | John Wilson |
 | Marketing | Serino Coyne |
-| Press Representative | Aaron Meier, DKC/O&M, Marie Bshara, Rick Miramontez |
+| Press Representative | Aaron Meier, Marie Bshara, Rick Miramontez |
 | Production Manager | Bethany Weinstein Stewert |
 | Production Photographer | Matthew Murphy |
 | Production Stage Manager | Frank Lombardi |

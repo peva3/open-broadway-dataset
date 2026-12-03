@@ -234,7 +234,7 @@ people:
       name: "Bray Poor"
       person_id: "12692"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Tom Watson"
       person_id: "105667"
     - department: "design"
@@ -242,19 +242,19 @@ people:
       name: "Tommy Kurzman"
       person_id: "105742"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Abby J. Smith"
       person_id: "pbp-abbyjsmith"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Alice Tavener"
       person_id: "pbp-alicetavener"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Tess James"
       person_id: "pbp-tessjames"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "John McKenna"
       person_id: "58123"
   producers:
@@ -310,6 +310,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Rachel A. Zucker"
       person_id: "pbp-rachelazucker"
+    - role: "Moving Light Programmer"
+      name: "Jonah Camiel"
+      person_id: "ibdbp-jonahcamiel"
     - role: "\"True West\" General Manager"
       name: "Denise Cooper"
       person_id: "22954"
@@ -319,9 +322,6 @@ people:
     - role: "Casting"
       name: "Jim Carnahan C.S.A."
       person_id: "55455"
-    - role: "Press Representative"
-      name: "Polk  Co"
-      person_id: "90270"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
@@ -545,18 +545,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Costume Design | Alice Tavener |
+| Associate Costume Design by | Alice Tavener |
 | Associate Costume Designer | Alice Tavener |
-| Associate Lighting Design | Tess James |
+| Associate Lighting Design by | Tess James |
 | Associate Lighting Designer | Tess James |
-| Associate Scenic Design | Abby J. Smith |
+| Associate Scenic Design by | Abby J. Smith |
 | Associate Set Designer | Abby J. Smith |
-| Associate Sound Design | John McKenna |
+| Associate Sound Design by | John McKenna |
 | Associate Sound Designer | John Daniel McKenna |
 | Costume Design | Kaye Voyce |
 | Costume Designer | Kaye Voyce |
 | Hair and Wig Design | Tom Watson |
-| Hair and Wig Design by | Tom Watson |
+| Hair and Wig Designer | Tom Watson |
 | Lighting Design | Jane Cox |
 | Lighting Designer | Jane Cox |
 | Make-up Designer | Tommy Kurzman |
@@ -587,7 +587,8 @@ No music credits recorded.
 | General Manager | Denise Cooper |
 | General Manager, Roundabout Theatre Company | Sydney Beers |
 | General Press Representative | Polk &amp; Co. |
-| Press Representative | Jeffrey Fauver, Jessica Johnson, Maral Chouljian, Matt Polk, Polk  Co |
+| Moving Light Programmer | Jonah Camiel |
+| Press Representative | Jeffrey Fauver, Jessica Johnson, Maral Chouljian, Matt Polk |
 | Production Manager | Aurora Productions |
 | Production Photographer | Joan Marcus |
 | Production Properties Supervisor | Kathy FabianPropstar |

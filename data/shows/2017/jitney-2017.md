@@ -234,10 +234,6 @@ people:
       name: "Lynne Randall"
       person_id: "70514"
     - department: "direction"
-      role: "Associate Director"
-      name: "Awoye Timpo"
-      person_id: "ibdbp-awoyetimpo"
-    - department: "direction"
       role: "MTC Director of Production"
       name: "Joshua Helman"
       person_id: "60357"
@@ -354,23 +350,23 @@ people:
       name: "Robert Charles Vallance"
       person_id: "95034"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Ann Beyersdorfer"
       person_id: "5198"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Solomon Weisbard"
       person_id: "100500"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Charles Coes"
       person_id: "16096"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Michael Magaraci"
       person_id: "pbp-michaelmagaraci"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Tess James"
       person_id: "pbp-tessjames"
   producers:
@@ -444,6 +440,15 @@ people:
     - role: "Production Photographer"
       name: "Joan Marcus"
       person_id: "55972"
+    - role: "Associate General Manager"
+      name: "Lindsey Sag"
+      person_id: "67871"
+    - role: "Associate Production Manager"
+      name: "Celeste Lagrotteria"
+      person_id: "pbp-celestelagrotteria"
+    - role: "Assistant Production Manager"
+      name: "Sadie Alisa"
+      person_id: "pbp-sadiealisa"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -924,7 +929,7 @@ No music credits recorded.
 | --- | --- |
 | Artistic Director, Manhattan Theatre Club | Lynne Meadow |
 | Associate Artistic Director, Manhattan Theatre Club | Stephen M Kaus |
-| Associate Director | Awoye Timpo, Awpye Timpo |
+| Associate Director | Awpye Timpo |
 | Director | Ruben Santiago Hudson |
 | Director of Artistic Operations, Manhattan Theatre Club | Amy Gilkes Loe |
 | Director of Development, Manhattan Theatre Club | Lynne Randall |
@@ -945,15 +950,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Michael Magaraci |
+| Assistant Costume Design by | Michael Magaraci |
 | Assistant Costume Designer | Michael Magaraci |
-| Assistant Lighting Design | Tess James |
+| Assistant Lighting Design by | Tess James |
 | Assistant Lighting Designer | Tess James |
-| Associate Lighting Design | Solomon Weisbard |
+| Associate Lighting Design by | Solomon Weisbard |
 | Associate Lighting Designer | Solomon Weisbard |
-| Associate Scenic Design | Ann Beyersdorfer |
+| Associate Scenic Design by | Ann Beyersdorfer |
 | Associate Scenic Designer | Ann Beyersdorfer |
-| Associate Sound Design | Charles Coes |
+| Associate Sound Design by | Charles Coes |
 | Associate Sound Designer | Charles Coes |
 | Costume Design | Toni Leslie James |
 | Costume Designer | Toni Leslie James |
@@ -992,6 +997,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne |
+| Assistant Production Manager | Sadie Alisa |
+| Associate General Manager | Lindsey Sag |
+| Associate Production Manager | Celeste Lagrotteria |
 | Casting | Caparelliotis Casting, Nancy Piccione |
 | Company Manager | Robert Carroll |
 | General Manager | Florie Seery |

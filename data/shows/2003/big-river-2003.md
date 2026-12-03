@@ -303,6 +303,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dick Simon"
+      performer: "Ryan Schlecht"
+      person_id: "ibdbp-ryanschlecht"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Standby; Ensemble; Joanna Wilkes; Mary Jane Wilkes; Voice of Joanna Wilkes; Voice of Miss Watson; Voice of Sally; Widow Douglas"
       performer: "Catherine Brunell"
@@ -355,6 +362,12 @@ people:
     - character: "Duke; Pap Finn"
       performer: "Ryan Schlect"
       person_id: "97557"
+      covers: null
+      start: null
+      end: null
+    - character: "Huckleberry Finn, Pap Finn, Duke"
+      performer: "Ryan Schlecht"
+      person_id: "ibdbp-ryanschlecht"
       covers: null
       start: null
       end: null
@@ -586,31 +599,31 @@ people:
       name: "Peter Fitzgerald"
       person_id: "89144"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Carol F Doran"
       person_id: "14715"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Randall Parsons"
       person_id: "91301"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Caroline Quiroga"
       person_id: "14954"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Brian J Bustos"
       person_id: "12878"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "John Viesta"
       person_id: "58736"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Janet Smith"
       person_id: "52948"
     - department: "design"
-      role: "Assistant Hair and Wig Design"
+      role: "Assistant Hair and Wig Design by"
       name: "Joyce Ann Litrell"
       person_id: "60479"
   producers:
@@ -1017,6 +1030,7 @@ No pre-Broadway engagement recorded.
 | Alice's Daughter; Ensemble; Slave | Christina Ellison Dunams |
 | Alice; Ensemble; Slave; Voice of Alice's Daughter | Gwen Stewart |
 | Andy; Ben Rogers; Ensemble; Puppeteer; Ronald Robinson; Voice of Sheriff Bell; Voice of Young Fool | Scott Barnhardt |
+| Dick Simon | Ryan Schlecht |
 | Dick Simon; Ensemble; Hank; Sheriff Bell; Young Fool | Ryan Schlect |
 | Doctor | Walter Charles |
 | Doctor; Ensemble; Preacher; Voice of Duke; Voice of First Man; Voice of Judge | Walter Charles |
@@ -1060,6 +1074,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Duke; Pap Finn | Ryan Schlect | Understudy/Swing |
+| Huckleberry Finn, Pap Finn, Duke | Ryan Schlecht | Understudy/Swing |
 | Mark Twain | Drew McVety | Understudy/Swing |
 | Miss Watson; Sally Phelps | Alexandria Wailes | Understudy/Swing |
 | Standby; Andy; Ben Rogers; Donald Robinson; Ensemble; Jo Harper; Lafe; Puppeteer; Ronald Robinson; Voice of Sheriff Bell; Voice of Young Fool | Kevin Massey | Understudy/Swing |
@@ -1118,21 +1133,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Brian J Bustos, Caroline Quiroga |
+| Assistant Costume Design by | Brian J Bustos, Caroline Quiroga |
 | Assistant Costume Designer | Brian J Bustos, Caroline Quiroga |
 | Assistant Hair Designer | Joyce Ann Litrell |
-| Assistant Hair and Wig Design | Joyce Ann Litrell |
-| Assistant Lighting Design | John Viesta |
+| Assistant Hair and Wig Design by | Joyce Ann Litrell |
+| Assistant Lighting Design by | John Viesta |
 | Assistant Lighting Designer | John Viesta |
-| Assistant Scenic Design | Randall Parsons |
+| Assistant Scenic Design by | Randall Parsons |
 | Assistant Set Designer | Randall Parsons |
-| Assistant Sound Design | Janet Smith |
+| Assistant Sound Design by | Janet Smith |
 | Assistant Sound Designer | Janet Smith |
 | Assistant Wig Designer | Joyce Ann Litrell |
 | Costume Design | David R Zyla |
 | Costume Designer | David R Zyla |
 | Hair Design | Carol F Doran |
-| Hair and Wig Design by | Carol F Doran |
+| Hair and Wig Designer | Carol F Doran |
 | Lighting Design | Michael Gilliam |
 | Lighting Designer | Michael Gilliam |
 | Scenic Design | Ray Klausen |

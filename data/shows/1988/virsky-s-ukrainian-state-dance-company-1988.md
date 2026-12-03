@@ -30,7 +30,7 @@ venues:
   tours: []
 people:
   cast:
-    - character: "The Old Captain in \"Dance of the Zaporozhian Cossacks\" Alternate"
+    - character: "The Old Captain (in \"Dance of the Zaporozhian Cossacks\") Alternate"
       performer: "Nikolai Badrak"
       person_id: "ibdbp-nikolaibadrak"
       billing: null
@@ -107,14 +107,14 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Young Cossack in \"Dance of the Zaporozhian Cossacks\""
+    - character: "The Young Cossack (in \"Dance of the Zaporozhian Cossacks\")"
       performer: "Valeri Magitov"
       person_id: "ibdbp-valerimagitov"
       billing: null
       start: null
       end: null
       note: null
-    - character: "The Boy in \"Under the Cherry Tree\" Alternate"
+    - character: "The Boy (in \"Under the Cherry Tree\") Alternate"
       performer: "Sergei Makarov"
       person_id: "ibdbp-sergeimakarov"
       billing: null
@@ -135,7 +135,7 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Old Suitor in \"Under the Cherry Tree\" Alternate"
+    - character: "The Old Suitor (in \"Under the Cherry Tree\") Alternate"
       performer: "Nikolai Nazarenko"
       person_id: "ibdbp-nikolainazarenko"
       billing: null
@@ -149,28 +149,28 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Boy in \"Under the Cherry Tree\" Alternate"
+    - character: "The Boy (in \"Under the Cherry Tree\") Alternate"
       performer: "Vyacheslav Nedostup"
       person_id: "ibdbp-vyacheslavnedostup"
       billing: null
       start: null
       end: null
       note: null
-    - character: "The Girl in \"Under the Cherry Tree\" Alternate"
+    - character: "The Girl (in \"Under the Cherry Tree\") Alternate"
       performer: "Tatiana Platonova"
       person_id: "ibdbp-tatianaplatonova"
       billing: null
       start: null
       end: null
       note: null
-    - character: "The Old Captain in \"Dance of the Zaporozhian Cossacks\" Alternate"
+    - character: "The Old Captain (in \"Dance of the Zaporozhian Cossacks\") Alternate"
       performer: "Yuri Sardakovsky"
       person_id: "ibdbp-yurisardakovsky"
       billing: null
       start: null
       end: null
       note: null
-    - character: "The Girl in \"Under the Cherry Tree\" Alternate"
+    - character: "The Girl (in \"Under the Cherry Tree\") Alternate"
       performer: "Lora Sokolova"
       person_id: "ibdbp-lorasokolova"
       billing: null
@@ -284,11 +284,11 @@ people:
       name: "Miroslav Vantukh"
       person_id: "80459"
     - department: "direction"
-      role: "Assistant Choreographer"
+      role: "Assistant Choreographed by"
       name: "Boris Chernousov"
       person_id: "pbp-borischernousov"
     - department: "direction"
-      role: "Assistant Choreographer"
+      role: "Assistant Choreographed by"
       name: "Evgeni Averyanov"
       person_id: "pbp-evgeniaveryanov"
     - department: "design"
@@ -428,14 +428,14 @@ No pre-Broadway engagement recorded.
 | Dancer | Victor Litvinenko |
 | Dancer | Victor Mishko |
 | Dancer | Yuri Vrazhkin |
-| The Boy in "Under the Cherry Tree" Alternate | Sergei Makarov |
-| The Boy in "Under the Cherry Tree" Alternate | Vyacheslav Nedostup |
-| The Girl in "Under the Cherry Tree" Alternate | Lora Sokolova |
-| The Girl in "Under the Cherry Tree" Alternate | Tatiana Platonova |
-| The Old Captain in "Dance of the Zaporozhian Cossacks" Alternate | Nikolai Badrak |
-| The Old Captain in "Dance of the Zaporozhian Cossacks" Alternate | Yuri Sardakovsky |
-| The Old Suitor in "Under the Cherry Tree" Alternate | Nikolai Nazarenko |
-| The Young Cossack in "Dance of the Zaporozhian Cossacks" | Valeri Magitov |
+| The Boy (in "Under the Cherry Tree") Alternate | Sergei Makarov |
+| The Boy (in "Under the Cherry Tree") Alternate | Vyacheslav Nedostup |
+| The Girl (in "Under the Cherry Tree") Alternate | Lora Sokolova |
+| The Girl (in "Under the Cherry Tree") Alternate | Tatiana Platonova |
+| The Old Captain (in "Dance of the Zaporozhian Cossacks") Alternate | Nikolai Badrak |
+| The Old Captain (in "Dance of the Zaporozhian Cossacks") Alternate | Yuri Sardakovsky |
+| The Old Suitor (in "Under the Cherry Tree") Alternate | Nikolai Nazarenko |
+| The Young Cossack (in "Dance of the Zaporozhian Cossacks") | Valeri Magitov |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -463,7 +463,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Artistic Director and Choreographer | Miroslav Vantukh |
-| Assistant Choreographer | Boris Chernousov, Evgeni Averyanov |
+| Assistant Choreographed by | Boris Chernousov, Evgeni Averyanov |
 | Choreographer | Boris Chernousov, Evgeni Averyanov, Miroslav Vantukh |
 | Choreography for 'Dance of the Zaporozhian Cossacks' by | Pavlo Virsky |
 | Choreography for 'Gopak' by | Pavlo Virsky |

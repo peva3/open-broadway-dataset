@@ -376,6 +376,42 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Grace Slear"
+      person_id: "pbp-graceslear"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "DeAnne Stewart"
+      person_id: "pbp-deannestewart"
+      covers: null
+      start: null
+      end: null
+    - character: "Bella"
+      performer: "Annelise Baker"
+      person_id: "5956"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Jane Healy"
+      performer: "Janine DiVita"
+      person_id: "53020"
+      covers: null
+      start: null
+      end: null
+    - character: "Frankie Healy"
+      performer: "Veronica Otim"
+      person_id: "pbp-veronicaotim"
+      covers: null
+      start: null
+      end: null
+    - character: "Jo"
+      performer: "Wren Rivera"
+      person_id: "pbp-wrenrivera"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -428,13 +464,17 @@ people:
       name: "Alanis Morissette"
       person_id: "1975"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Tom Kitt"
       person_id: "105470"
     - department: "music"
       role: "Musical Director"
       name: "Bryan Perri"
       person_id: "pbp-bryanperri"
+    - department: "music"
+      role: "Associate Musical Director"
+      name: "Matthew Doebler"
+      person_id: "pbp-matthewdoebler"
     - department: "writing"
       role: "bookwriter"
       name: "Diablo Cody"
@@ -515,6 +555,18 @@ people:
       role: "Movement Direction and Choreography by"
       name: "Sidi Larbi Cherkaoui"
       person_id: "100052"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Abbey O'Brien"
+      person_id: "518"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Marc Kimelman"
+      person_id: "72016"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Ebony Williams"
+      person_id: "26513"
     - department: "design"
       role: "costume design"
       name: "Emily Rebholz"
@@ -616,6 +668,10 @@ people:
       name: "Tony Lauro"
       person_id: "pbp-tonylauro"
     - department: "design"
+      role: "Scenic Designer"
+      name: "Riccardo Hernandez"
+      person_id: "92430"
+    - department: "design"
       role: "Costume Designer"
       name: "Emily Rebholz"
       person_id: "30770"
@@ -628,7 +684,7 @@ people:
       name: "Jonathan Deans"
       person_id: "59116"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "J Jared Janas"
       person_id: "49556"
     - department: "design"
@@ -636,47 +692,47 @@ people:
       name: "J Jared Janas"
       person_id: "49556"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Claire DeLiso"
       person_id: "pbp-clairedeliso"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Sarafina Bush"
       person_id: "pbp-sarafinabush"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Chris Thielking"
       person_id: "pbp-christhielking"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Brian Hsieh"
       person_id: "12875"
     - department: "design"
-      role: "Associate Hair and Wig Design"
+      role: "Associate Hair and Wig Design by"
       name: "Brittany Hartman"
       person_id: "13025"
     - department: "design"
-      role: "Associate Make-Up Design"
+      role: "Associate Make-Up Design by"
       name: "Brittany Hartman"
       person_id: "13025"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Maruti Evans"
       person_id: "pbp-marutievans"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Isabelle Coler"
       person_id: "pbp-isabellecoler"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Kate McGee"
       person_id: "pbp-katemcgee"
     - department: "design"
-      role: "Assistant Hair and Wig Design"
+      role: "Assistant Hair and Wig Design by"
       name: "Stephanie Tomey"
       person_id: "pbp-stephanietomey"
     - department: "design"
-      role: "Assistant Make-Up Design"
+      role: "Assistant Make-Up Design by"
       name: "Stephanie Tomey"
       person_id: "pbp-stephanietomey"
   producers:
@@ -803,33 +859,6 @@ people:
     - role: "Producer"
       name: "Jujamcyn Theaters"
       person_id: "pbp-jujamcyntheaters"
-    - role: "Producer"
-      name: "Level Forward & Abigail Disney"
-      person_id: "ibdbp-levelforwardabigaildisney"
-    - role: "Producer"
-      name: "BSL Enterprises, LLC"
-      person_id: "ibdbp-bslenterprisesllc"
-    - role: "Producer"
-      name: "Darren DeVerna & Jeremiah Harris"
-      person_id: "ibdbp-darrendevernajeremiahharris"
-    - role: "Producer"
-      name: "Sue Gilad & Larry Rogowsky"
-      person_id: "ibdbp-suegiladlarryrogowsky"
-    - role: "Producer"
-      name: "Harmonia"
-      person_id: "ibdbp-harmonia"
-    - role: "Producer"
-      name: "John Gore Theatrical Group"
-      person_id: "ibdbp-johngoretheatricalgroup"
-    - role: "Producer"
-      name: "Melissa M. Jones & Barbara H. Freitag"
-      person_id: "ibdbp-melissamjonesbarbarahfreitag"
-    - role: "Producer"
-      name: "Jason Taylor & Sydney Suiter"
-      person_id: "ibdbp-jasontaylorsydneysuiter"
-    - role: "Producer"
-      name: "The American Repertory Theatre"
-      person_id: "ibdbp-theamericanrepertorytheatre"
     - role: "Consulting Producer"
       name: "Tamar Climan"
       person_id: "102973"
@@ -909,9 +938,21 @@ people:
     - role: "House Manager"
       name: "Joseph Tantalo"
       person_id: "ibdbp-josephtantalo"
+    - role: "Moving Light Programmer"
+      name: "Brad Gray"
+      person_id: "12568"
+    - role: "Assistant Company Manager"
+      name: "Ryan M. Sweeney"
+      person_id: "ibdbp-ryanmsweeney"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
     - role: "Stage Manager"
       name: "Jennifer Rogers"
       person_id: "ibdbp-jenniferrogers"
+    - role: "Musical Coordinator"
+      name: "Michael Aarons"
+      person_id: "78404"
     - role: "Casting"
       name: "Stephen Kopel C.S.A."
       person_id: "101316"
@@ -967,14 +1008,6 @@ people:
       performer: "Jessica Wang"
       person_id: "pbp-jessicawang"
       chair: null
-    - instrument: "Guitars"
-      performer: "Eric Davis"
-      person_id: "31139"
-      chair: null
-    - instrument: "Guitars"
-      performer: "Alex Nolan"
-      person_id: "pbp-alexnolan"
-      chair: null
     - instrument: "Associate Keyboard Programmer"
       performer: "Sam Starobin"
       person_id: "pbp-samstarobin"
@@ -983,9 +1016,13 @@ people:
       performer: "Tim Crook"
       person_id: "pbp-timcrook"
       chair: null
-    - instrument: "Assistant Keyboard Programmer"
-      performer: "Adam Pietrykowski"
-      person_id: "ibdbp-adampietrykowski"
+    - instrument: "Guitars"
+      performer: "Eric Davis"
+      person_id: "31139"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Alex Nolan"
+      person_id: "pbp-alexnolan"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1626,9 +1663,13 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Bella | Annelise Baker | Understudy/Swing |
 | Frankie Healy | Nora Schell | Understudy/Swing |
+| Frankie Healy | Veronica Otim | Understudy/Swing |
 | Jo | Ezra Menas | Understudy/Swing |
 | Jo | Iris Menas | Understudy/Swing |
+| Jo | Wren Rivera | Understudy/Swing |
+| Mary Jane Healy | Janine DiVita | Understudy/Swing |
 | Mary Jane Healy | Laurel Harris | Understudy/Swing |
 | Mary Jane Healy; Bella | Jane Bruce | Understudy/Swing |
 | Nick Healy | Logan Hart | Understudy/Swing |
@@ -1638,6 +1679,8 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Kelsey Orem | Understudy/Swing |
 | Swing; Frankie Healy | Yana Perrault | Understudy/Swing |
 | Swing; Steve Healy | Zach Hess | Understudy/Swing |
+| Understudy/Swing | DeAnne Stewart | Understudy/Swing |
+| Understudy/Swing | Grace Slear | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1665,14 +1708,15 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Conductor | Damien Bassman |
 | Associate Music Director | Emily Marshall, Matthew Doebler |
+| Associate Musical Director | Matthew Doebler |
 | Composer | Alanis Morissette, Glen Ballard |
 | Conductor | Bryan Perri |
 | Lyricist | Alanis Morissette |
 | Music Director | Bryan Perri |
-| Music orchestrated by | Tom Kitt |
 | Musical Director | Bryan Perri |
 | Musical Supervisor | Tom Kitt |
 | Orchestrations | Tom Kitt |
+| Orchestrator | Tom Kitt |
 | composer | Alanis Morissette |
 | musical supervisor | Tom Kitt |
 
@@ -1680,8 +1724,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Ebony Williams |
 | Assistant Choreographer | Ebony Williams |
 | Assistant Director | Kaycee Swierc, abigail jean-baptiste |
+| Associate Choreographed by | Abbey O'Brien, Marc Kimelman |
 | Associate Choreographer | Abbey O'Brien, Ebony Williams, Marc Kimelman |
 | Associate Director | Mia Walker |
 | Director | Diane Paulus |
@@ -1696,37 +1742,38 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Isabelle Coler |
+| Assistant Costume Design by | Isabelle Coler |
 | Assistant Costume Designer | Adrienne Clare Wasserman, Isabelle Coler |
-| Assistant Hair and Wig Design | Stephanie Tomey |
+| Assistant Hair and Wig Design by | Stephanie Tomey |
 | Assistant Hair, Wig, & Makeup Designer | Stephanie Tomey |
-| Assistant Lighting Design | Kate McGee |
+| Assistant Lighting Design by | Kate McGee |
 | Assistant Lighting Designer | Kate McGee, Stoli Stolnack |
-| Assistant Make-Up Design | Stephanie Tomey |
-| Assistant Scenic Design | Maruti Evans |
+| Assistant Make-Up Design by | Stephanie Tomey |
+| Assistant Scenic Design by | Maruti Evans |
 | Assistant Scenic Designer | Maruti Evans |
 | Assistant Video Designer | Lacey Erb |
-| Associate Costume Design | Sarafina Bush |
+| Associate Costume Design by | Sarafina Bush |
 | Associate Costume Designer | Sarafina Bush |
-| Associate Hair and Wig Design | Brittany Hartman |
+| Associate Hair and Wig Design by | Brittany Hartman |
 | Associate Hair, Wig, & Makeup Designer | Brittany Hartman, Tony Lauro |
-| Associate Lighting Design | Chris Thielking |
+| Associate Lighting Design by | Chris Thielking |
 | Associate Lighting Designer | Chris Thielking, María-Cristina Fusté |
-| Associate Make-Up Design | Brittany Hartman |
-| Associate Scenic Design | Claire DeLiso |
+| Associate Make-Up Design by | Brittany Hartman |
+| Associate Scenic Design by | Claire DeLiso |
 | Associate Scenic Designer | Claire DeLiso |
-| Associate Sound Design | Brian Hsieh |
+| Associate Sound Design by | Brian Hsieh |
 | Associate Sound Designer | Brian Hsieh |
 | Associate Video Designer | Brian McMullen |
 | Costume Design | Emily Rebholz |
 | Costume Designer | Emily Rebholz |
-| Hair and Wig Design by | J Jared Janas |
+| Hair and Wig Designer | J Jared Janas |
 | Hair, Wig, & Makeup Design | J Jared Janas |
 | Lighting Design | Justin Townsend |
 | Lighting Designer | Justin Townsend |
 | Make-up Designer | J Jared Janas |
 | Original Video Designer | Finn Ross |
 | Scenic Design | Riccardo Hernandez |
+| Scenic Designer | Riccardo Hernandez |
 | Sound Design | Jonathan Deans |
 | Sound Designer | Jonathan Deans |
 | costume design | Emily Rebholz |
@@ -1739,7 +1786,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Consulting Producer | Tamar Climan |
-| Producer | 42nd.Club, Arvind Ethan David, BSL Enterprises, LLC, BSL Partners, Bard Theatricals, Bellanca Smigel Rutter, Betsy Dollinger, Burnt Umber Productions, Caiola Productions, Christina Isaly Liceaga, Concord Theatricals, Darren DeVerna & Jeremiah Harris, Daryl Roth, David Mirvish, Dean Borell Moravis Silver, Eva Price, FG Productions, Geffen Playhouse-Tenenbaum-Feinberg, Harmonia, Harmonia Holdings/Sophie Qi, Independent Presenters Network, Iris Smith, James L Nederlander, Jana Bezdek, Jason Taylor & Sydney Suiter, Jason Taylor and Sydney Suiter, Jeremiah J. Harris &amp; Darren P. Deverna, John Gore Organization, John Gore Theatrical Group, Jujamcyn Theaters, Lamplighter Projects, Len Blavatnik, Level Forward & Abigail Disney, Level Forward &amp; Abigail Disney, M. Kilburg Reedy, Melissa M. Jones & Barbara H. Freitag, Melissa M. Jones and Barbara H. Freitag, Rachel Weinstein, Spencer B. Ross, Stephanie Kramer, Stephen G. Johnson, Sue Gilad & Larry Rogowsky, Sue Gilad &amp; Larry Rogowsky, Sundowners, Susan Edelstein, The American Repertory Theatre, The Araca Group, Universal Music Group, Vivek J. Tiwary, W.I.T. Productions/Gabriel Creative Partners |
+| Producer | 42nd.Club, Arvind Ethan David, BSL Partners, Bard Theatricals, Bellanca Smigel Rutter, Betsy Dollinger, Burnt Umber Productions, Caiola Productions, Christina Isaly Liceaga, Concord Theatricals, Daryl Roth, David Mirvish, Dean Borell Moravis Silver, Eva Price, FG Productions, Geffen Playhouse-Tenenbaum-Feinberg, Harmonia Holdings/Sophie Qi, Independent Presenters Network, Iris Smith, James L Nederlander, Jana Bezdek, Jason Taylor and Sydney Suiter, Jeremiah J. Harris &amp; Darren P. Deverna, John Gore Organization, Jujamcyn Theaters, Lamplighter Projects, Len Blavatnik, Level Forward &amp; Abigail Disney, M. Kilburg Reedy, Melissa M. Jones and Barbara H. Freitag, Rachel Weinstein, Spencer B. Ross, Stephanie Kramer, Stephen G. Johnson, Sue Gilad &amp; Larry Rogowsky, Sundowners, Susan Edelstein, The Araca Group, Universal Music Group, Vivek J. Tiwary, W.I.T. Productions/Gabriel Creative Partners |
 
 ## Stage Crew
 
@@ -1747,7 +1794,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | RPM |
 | Advertising & Marketing | SpotCo |
-| Assistant Company Manager | Ryan Sweeney |
+| Assistant Company Manager | Ryan M. Sweeney, Ryan Sweeney |
 | Assistant Dance Captain | Yeman Brown |
 | Assistant Stage Manager | Alex Eberle, Taylor Brennan |
 | Casting | C12 Casting, Stephen Kopel, Stephen Kopel C.S.A. |
@@ -1757,18 +1804,20 @@ No guest appearances recorded.
 | General Press Representative | Vivacity Media Group |
 | House Manager | Joseph Tantalo |
 | Interactive Marketing | Situation Interactive |
+| Moving Light Programmer | Brad Gray |
 | Music Preparation | Emily Grishman |
+| Musical Coordinator | Michael Aarons |
 | Press Representative | Kelly Wells, Leslie Papa, Macy Sullivan, Maggie Trabucco, Vivacity Media Group, Whitney Holden Gore |
 | Production Photographer | Matthew Murphy |
 | Production Stage Manager | Ira Mont |
 | Stage Manager | Jennifer N Rogers, Jennifer Rogers, Victoria Navarro |
+| Technical Supervisor | Hudson Theatrical Associates |
 | production stage manager | Ira Mont |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
-| Assistant Keyboard Programmer | Adam Pietrykowski |
 | Associate Keyboard Programmer | Sam Starobin, Tim Crook |
 | Bass | Alex Smith, Vashon Johnson |
 | Cello | Jessica Wang, Kristine Kruta |

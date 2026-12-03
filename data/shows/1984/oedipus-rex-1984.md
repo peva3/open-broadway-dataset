@@ -222,14 +222,6 @@ people:
       role: "Director"
       name: "Minos Volanakis"
       person_id: "80347"
-    - department: "direction"
-      role: "Assistant Director"
-      name: "Vassilis Kyritsis"
-      person_id: "ibdbp-vassiliskyritsis"
-    - department: "direction"
-      role: "Assistant Director"
-      name: "Goerge Vouros"
-      person_id: "ibdbp-goergevouros"
     - department: "design"
       role: "costume designer"
       name: "Dionysis Fotopoulos"
@@ -417,7 +409,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Director | Goerge Vouros, Vassilis Kyritsis |
 | Director | Minos Volanakis |
 | director | Minos Volanakis |
 

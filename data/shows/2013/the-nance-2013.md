@@ -128,6 +128,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Broadway debut Ned"
+      performer: "Jonny Orsini"
+      person_id: "ibdbp-jonnyorsini"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Chauncey"
       performer: "Stephen DeRosa"
@@ -178,12 +185,20 @@ people:
       role: "Orchestrations"
       name: "Larry Blank"
       person_id: "64649"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Larry Blank"
+      person_id: "64649"
     - department: "writing"
       role: "playwright"
       name: "Douglas Carter Beane"
       person_id: "25646"
     - department: "writing"
       role: "Playwright"
+      name: "Douglas Carter Beane"
+      person_id: "25646"
+    - department: "writing"
+      role: "Writer"
       name: "Douglas Carter Beane"
       person_id: "25646"
     - department: "direction"
@@ -230,6 +245,18 @@ people:
       role: "LCT Artistic Director"
       name: "Andre Bishop"
       person_id: "4519"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Joey Pizzi"
+      person_id: "56667"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Jim Borstelmann"
+      person_id: "55444"
+    - department: "direction"
+      role: "LCT Director of Casting"
+      name: "Daniel Swee"
+      person_id: "21074"
     - department: "design"
       role: "costumes designer"
       name: "Ann Roth"
@@ -290,6 +317,50 @@ people:
       role: "Assistant Lighting Designer"
       name: "Weston Wetzel"
       person_id: "pbp-westonwetzel"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Japhy Weideman"
+      person_id: "53051"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Leon Rothenberg"
+      person_id: "66264"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Justin Partier"
+      person_id: "61588"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Danny Erdberg"
+      person_id: "21166"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Kacie Hultgren"
+      person_id: "61681"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Jessica Pabst"
+      person_id: "55189"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Weston Wetzel"
+      person_id: "pbp-westonwetzel"
   producers:
     - role: "producer (executive producer, lincoln center theater)"
       name: "Bernard Gersten"
@@ -346,6 +417,33 @@ people:
     - role: "Production Photographer"
       name: "Joan Marcus"
       person_id: "55972"
+    - role: "LCT Associate General Manager"
+      name: "Meghan Lantzy"
+      person_id: "77983"
+    - role: "Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "Technical Supervisor"
+      name: "William Nagle"
+      person_id: "pbp-williamnagle"
+    - role: "Technical Supervisor"
+      name: "Patrick Merryman"
+      person_id: "pbp-patrickmerryman"
+    - role: "Associate Production Manager"
+      name: "Paul Smithyman"
+      person_id: "87999"
+    - role: "Assistant Stage Manager"
+      name: "Andrea O Saraffian"
+      person_id: "4598"
+    - role: "Musical Coordinator"
+      name: "Bruce Doctor"
+      person_id: "13156"
+    - role: "Music Copyist"
+      name: "Anixter+Rice+Music+Service"
+      person_id: "5172"
+    - role: "General Press Representative"
+      name: "Philip Rinaldi"
+      person_id: "89826"
   orchestra:
     - instrument: "Drums/Percussion"
       performer: "Bruce Doctor"
@@ -804,6 +902,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Broadway debut Ned | Jonny Orsini |
 | Carmen | Andrea Burns |
 | Charley | Matthew Goodrich |
 | Charlie, a Stagehand | Geoffrey Allen Murphy |
@@ -845,6 +944,7 @@ No guest appearances recorded.
 | --- | --- |
 | Conductor | David Gursky |
 | Orchestrations | Larry Blank |
+| Orchestrator | Larry Blank |
 | composer (original music) | Glen Kelly |
 | conductor | David Gursky |
 
@@ -853,10 +953,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Seth Sikes |
+| Associate Choreographed by | Jim Borstelmann |
 | Associate Choreographer | Jim Borstelmann |
+| Choreographer | Joey Pizzi |
 | Choreography | Joey Pizzi |
 | Director | Jack O'Brien |
 | LCT Artistic Director | Andre Bishop |
+| LCT Director of Casting | Daniel Swee |
 | LCT Director of Marketing | Linda Mason Ross |
 | LCT Executive Director of Development & Planning | Hattie K Jutagir |
 | LCT Managing Director | Adam Siegel |
@@ -868,17 +971,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design by | Jessica Pabst |
 | Assistant Costume Designer | Jessica Pabst |
+| Assistant Lighting Design by | Weston Wetzel |
 | Assistant Lighting Designer | Weston Wetzel |
+| Assistant Scenic Design by | Kacie Hultgren |
 | Assistant Set Designer | Kacie Hultgren |
+| Associate Costume Design by | Matthew Pachtman |
 | Associate Costume Designer | Matthew Pachtman |
+| Associate Lighting Design by | Justin Partier |
 | Associate Lighting Designer | Justin Partier |
+| Associate Sound Design by | Danny Erdberg |
 | Associate Sound Designer | Danny Erdberg |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
+| Hair and Wig Designer | David Brian Brown |
 | Hair/Wig Design | David Brian Brown |
 | Lighting Design | Japhy Weideman |
+| Lighting Designer | Japhy Weideman |
 | Make-up Designer | Allen Weisinger |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Leon Rothenberg |
+| Sound Designer | Leon Rothenberg |
 | costumes designer | Ann Roth |
 | lighting designer | Japhy Weideman |
 | sets designer | John Lee Beatty |
@@ -897,19 +1011,25 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne |
-| Assistant Stage Manager | Andrea Saraffian |
+| Assistant Stage Manager | Andrea O Saraffian, Andrea Saraffian |
+| Associate Production Manager | Paul Smithyman |
 | Casting | Daniel Swee |
 | Company Manager | Matthew Markoff |
 | Dance Captain | Megan Sikora |
 | General Press Agent | Philip Rinaldi |
+| General Press Representative | Philip Rinaldi |
+| LCT Associate General Manager | Meghan Lantzy |
 | LCT General Manager | Jessica Niebanck |
 | LCT Production Manager | Jeff Hamlin |
 | Marketing Promotion | Serino Coyne |
-| Music Copyist | Anixter Rice Music Services |
+| Music Copyist | Anixter Rice Music Services, Anixter+Rice+Music+Service |
+| Musical Coordinator | Bruce Doctor |
 | Press Associate | Amanda Kaus, Ryan Hallett |
+| Production Manager | Jeff Hamlin |
 | Production Photographer | Joan Marcus |
 | Stage Manager | Rolt Smith |
 | Synthesizer Programmer | Randy Cohen |
+| Technical Supervisor | Patrick Merryman, William Nagle |
 
 ## Orchestra
 
@@ -996,6 +1116,7 @@ Finally, Chauncey appears on stage in …
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Nance](https://en.wikipedia.org/wiki/The_Nance) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-nance-lyceum-theatre-vault-0000013989): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-nance-493671): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

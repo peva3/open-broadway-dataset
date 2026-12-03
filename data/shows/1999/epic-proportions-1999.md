@@ -306,6 +306,46 @@ people:
       role: "Sound Designer"
       name: "Aural Fixation"
       person_id: "7757"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Dawn Robyn Petrilk"
+      person_id: "pbp-dawnrobynpetrilk"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Jeff Nellis"
+      person_id: "54208"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Philip Rosenberg"
+      person_id: "89833"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Ken Travis"
+      person_id: "63239"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Kevin Cwalina"
+      person_id: "pbp-kevincwalina"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "David Swayze"
+      person_id: "ibdbp-davidswayze"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Laura Oppenheimer"
+      person_id: "64987"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Hilary Manners"
+      person_id: "46961"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Jessica Fried"
+      person_id: "55162"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Michael McAleer"
+      person_id: "78950"
   producers:
     - role: "producer"
       name: "Mark Schwartz"
@@ -416,6 +456,12 @@ people:
     - role: "Press Associate"
       name: "Glenna Freedman"
       person_id: "41009"
+    - role: "Production Assistant"
+      name: "Steve Bebout"
+      person_id: "pbp-stevebebout"
+    - role: "Production Assistant"
+      name: "Jared Geller"
+      person_id: "53064"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -639,11 +685,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design by | Laura Oppenheimer |
 | Assistant Costume Designer | Laura Oppenheimer |
+| Assistant Lighting Design by | Hilary Manners |
 | Assistant Lighting Designer | Hilary Manners |
+| Assistant Scenic Design by | David Swayze, Kevin Cwalina |
 | Assistant Scenic Designer | David Swazye, Kevin Cwalina |
+| Assistant to the Costume Designer | Jessica Fried, Michael McAleer |
+| Associate Lighting Design by | Jeff Nellis, Philip Rosenberg |
 | Associate Lighting Designer | Jeff Nellis, Philip S Rosenberg |
+| Associate Scenic Design by | Dawn Robyn Petrilk |
 | Associate Scenic Designer | Dawn Robyn Petrilk |
+| Associate Sound Design by | Ken Travis |
 | Associate Sound Designer | Ken Travis |
 | Costume Design | William Ivey Long |
 | Costume Designer | William Ivey Long |
@@ -682,6 +735,7 @@ No music credits recorded.
 | Marketing | Pro-Marketing |
 | Press Associate | Glenna Freedman |
 | Press Representative | Bill Coyle, Glenna Freedman, Miguel Tuason, Pete Sanders, The Pete Sanders Group |
+| Production Assistant | Jared Geller, Steve Bebout |
 | Production Stage Manager | Rick Steiger |
 | Promotions | Gary Shaffer Promotions |
 | Promotions and Marketing | Pro-Marketing |

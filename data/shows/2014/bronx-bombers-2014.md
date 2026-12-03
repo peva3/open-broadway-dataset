@@ -280,23 +280,23 @@ people:
       name: "Paul Huntley"
       person_id: "87708"
     - department: "design"
-      role: "Assistant Scenic Design"
-      name: "Alexis Distler"
-      person_id: "2804"
-    - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Jason Lajka"
       person_id: "pbp-jasonlajka"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Scenic Design by"
+      name: "Alexis Distler"
+      person_id: "2804"
+    - department: "design"
+      role: "Assistant Costume Design by"
       name: "Kim Krumm Sorenson"
       person_id: "pbp-kimkrummsorenson"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Ryan O'Gara"
       person_id: "97551"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Grant Wilcoxen"
       person_id: "pbp-grantwilcoxen"
   producers:
@@ -379,15 +379,15 @@ people:
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
-    - role: "Press Representative"
-      name: "Polk  Co"
-      person_id: "90270"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
     - role: "Marketing"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
+    - role: "Dialect Coach"
+      name: "Jane Fujita"
+      person_id: "ibdbp-janefujita"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -572,12 +572,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Kim Krumm Sorenson |
+| Assistant Costume Design by | Kim Krumm Sorenson |
 | Assistant Costume Designer | Kim Krumm Sorenson |
-| Assistant Lighting Design | Grant Wilcoxen, Ryan O'Gara |
+| Assistant Lighting Design by | Grant Wilcoxen, Ryan O'Gara |
 | Assistant Lighting Designer | Grant Wilcoxen, Ryan O'Gara |
-| Assistant Scenic Design | Alexis Distler, Jason Lajka |
+| Assistant Scenic Design by | Alexis Distler |
 | Assistant Scenic Designer | Alexis Distler |
+| Associate Scenic Design by | Jason Lajka |
 | Associate Scenic Designer | Jason Lajka |
 | Associate Sound Designer | Will Pickens |
 | Costume Design | David C Woolard |
@@ -610,6 +611,7 @@ No guest appearances recorded.
 | Advertising & Marketing | SpotCo |
 | Casting | Stephanie Klapper |
 | Company Manager | James Viggiano |
+| Dialect Coach | Jane Fujita |
 | Fight Captain | John Wernke |
 | General Manager | RichardsCliman Inc |
 | General Manager, Circle in the Square | Susan Frankel |
@@ -617,7 +619,7 @@ No guest appearances recorded.
 | Interactive Marketing | Situation Interactive |
 | Marketing | SPOTCo, Inc. |
 | Marketing Coordinator | Marissa Stoll |
-| Press Representative | Jessica Johnson, Layne McNish, Matt Polk, Michelle Bergmann, Polk  Co |
+| Press Representative | Jessica Johnson, Layne McNish, Matt Polk, Michelle Bergmann |
 | Production Manager | Aurora Productions |
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | Adam John Hunter |

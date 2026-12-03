@@ -340,7 +340,7 @@ people:
       name: "David Van+Tieghem"
       person_id: "22374"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Tom Watson"
       person_id: "105667"
     - department: "design"
@@ -348,31 +348,31 @@ people:
       name: "Angelina Avallone"
       person_id: "5008"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "David Sanderson"
       person_id: "22248"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Kacie Hultgren"
       person_id: "61681"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Patrick Bevilacqua"
       person_id: "87147"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Ryan Park"
       person_id: "97552"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Cole McCarty"
       person_id: "pbp-colemccarty"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "David Newell"
       person_id: "22100"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Ken Elliott"
       person_id: "63155"
   producers:
@@ -446,6 +446,12 @@ people:
     - role: "Production Manager"
       name: "Joshua Helman"
       person_id: "60357"
+    - role: "Associate Production Manager"
+      name: "Bethany Weinstein"
+      person_id: "10364"
+    - role: "Assistant Production Manager"
+      name: "Kevin Service"
+      person_id: "ibdbp-kevinservice"
     - role: "Marketing"
       name: "Debra Waxman Pilla"
       person_id: "22749"
@@ -667,18 +673,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Cole McCarty, David Newell, Patrick Bevilacqua, Ryan Park |
+| Assistant Costume Design by | Cole McCarty, David Newell, Patrick Bevilacqua, Ryan Park |
 | Assistant Costume Designer | Cole McCarty, David Newell, Patrick Bevilacqua, Ryan Park |
-| Assistant Lighting Design | Ken Elliott |
+| Assistant Lighting Design by | Ken Elliott |
 | Assistant Lighting Designer | Ken Elliott |
-| Assistant Scenic Design | Kacie Hultgren |
+| Assistant Scenic Design by | Kacie Hultgren |
 | Associate Scenic Designer | Kacie Hultgren |
-| Associate Sound Design | David Sanderson |
+| Associate Sound Design by | David Sanderson |
 | Associate Sound Designer | David Sanderson |
 | Costume Design | Catherine Zuber |
 | Costume Designer | Catherine Zuber |
 | Hair & Wig Design | Tom Watson |
-| Hair and Wig Design by | Tom Watson |
+| Hair and Wig Designer | Tom Watson |
 | Lighting Design | Ben Stanton |
 | Lighting Designer | Ben Stanton |
 | Make-Up Design | Angelina Avallone |
@@ -707,6 +713,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
+| Assistant Production Manager | Kevin Service |
+| Associate Production Manager | Bethany Weinstein |
 | Company Manager | Erin Moeller |
 | General Press Representative | Aperture Public Relations |
 | MTC Associate General Manager | Lindsey Brooks Sag, Lindsey Sag |

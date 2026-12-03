@@ -385,27 +385,27 @@ people:
       name: "Robert Charles Vallance"
       person_id: "95034"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "TJ Greenway"
       person_id: "pbp-tjgreenway"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Richard Jaris"
       person_id: "92854"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Nicky Tobolski"
       person_id: "84741"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Vivien Leone"
       person_id: "108228"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Drew Levy"
       person_id: "25825"
     - department: "design"
-      role: "Associate Projection Design"
+      role: "Associate Projection Design by"
       name: "Adam Casini"
       person_id: "762"
   producers:
@@ -472,18 +472,6 @@ people:
     - role: "Producer"
       name: "Arielle Tepper Madover"
       person_id: "6542"
-    - role: "Producer"
-      name: "Roger & William Berlind"
-      person_id: "ibdbp-rogerwilliamberlind"
-    - role: "Producer"
-      name: "Robert Cole & Frederick Zollo"
-      person_id: "ibdbp-robertcolefrederickzollo"
-    - role: "Producer"
-      name: "James D. Stern/Douglas L. Meyer"
-      person_id: "ibdbp-jamesdsterndouglaslmeyer"
-    - role: "Producer"
-      name: "Scott and Brian Zeilinger"
-      person_id: "ibdbp-scottandbrianzeilinger"
   crew:
     - role: "stage manager"
       name: "Cambra Overend"
@@ -557,7 +545,7 @@ people:
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
-    - role: "Website Design & Online Marketing"
+    - role: "Online Marketing"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
     - role: "Press Associate"
@@ -994,15 +982,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Costume Design | Nicky Tobolski |
+| Associate Costume Design by | Nicky Tobolski |
 | Associate Costume Designer | Nicole Tobolski |
-| Associate Lighting Design | Vivien Leone |
+| Associate Lighting Design by | Vivien Leone |
 | Associate Lighting Designer | Vivien Leone |
-| Associate Projection Design | Adam Casini |
+| Associate Projection Design by | Adam Casini |
 | Associate Projection Designer | Adam Casini |
-| Associate Scenic Design | Richard Jaris, TJ Greenway |
+| Associate Scenic Design by | Richard Jaris, TJ Greenway |
 | Associate Scenic Designer | Richard Jaris, TJ Greenway |
-| Associate Sound Design | Drew Levy |
+| Associate Sound Design by | Drew Levy |
 | Associate Sound Designer | Drew Levy |
 | Costume Design | Toni Leslie James |
 | Costume Designer | Toni Leslie James |
@@ -1031,7 +1019,7 @@ No music credits recorded.
 | --- | --- |
 | Associate Producer | Scott Huff, SenovvA |
 | Executive Producer | 101 Productions, Ltd. |
-| Producer | Arielle Tepper, Arielle Tepper Madover, Colin Callender, Daryl Roth, David Mirvish, Douglas L. Meyer, Frederick Zollo, James D Stern, James D. Stern/Douglas L. Meyer, Robert Cole, Robert Cole & Frederick Zollo, Roger & William Berlind, Roger Berlind, Roy Furman, Scott and Brian Zeilinger, Stacey Mindich, William Berlind, Zeilinger Productions |
+| Producer | Arielle Tepper, Arielle Tepper Madover, Colin Callender, Daryl Roth, David Mirvish, Douglas L. Meyer, Frederick Zollo, James D Stern, Robert Cole, Roger Berlind, Roy Furman, Stacey Mindich, William Berlind, Zeilinger Productions |
 | associate producer | Scott Huff |
 | executive producer | Ltd. 101 Productions |
 | producer | Frederick Zollo |
@@ -1047,6 +1035,7 @@ No music credits recorded.
 | Dialect Coach | Stephen Gabis |
 | Fight Captain | Dustyn Gulledge |
 | General Press Representative | Aperture Public Relations |
+| Online Marketing | SPOTCo, Inc. |
 | Press Associate | Christine Olver, Jim Byk |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Christine Olver, Jim Byk |
 | Production Photographer | Joan Marcus |
@@ -1054,7 +1043,7 @@ No music credits recorded.
 | Props Supervisor | Kathy FabianPropstar |
 | Stage Manager | Cambra Overend |
 | Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
-| Website Design & Online Marketing | SPOTCo, Inc., SpotCo |
+| Website Design & Online Marketing | SpotCo |
 | production manager | Peter Fulbright |
 | production stage manager | Jane Grey |
 | stage manager | Cambra Overend |

@@ -340,19 +340,19 @@ people:
       name: "Obadiah Eaves"
       person_id: "85640"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Patrick Tennant"
       person_id: "87262"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Suzanne Chesney"
       person_id: "102317"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Josh Epstein"
       person_id: "60299"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Ashley Hanson"
       person_id: "7479"
   producers:
@@ -432,6 +432,9 @@ people:
     - role: "Production Photographer"
       name: "Joan Marcus"
       person_id: "55972"
+    - role: "Associate Production Manager"
+      name: "Philip Naudé"
+      person_id: "89805"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -726,13 +729,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Suzanne Chesney |
+| Assistant Costume Design by | Suzanne Chesney |
 | Assistant Costume Designer | Suzanne Chesney |
-| Assistant Scenic Design | Patrick Tennant |
+| Assistant Scenic Design by | Patrick Tennant |
 | Assistant Scenic Designer | Patrick Tennant |
-| Associate Lighting Design | Josh Epstein |
+| Associate Lighting Design by | Josh Epstein |
 | Associate Lighting Designer | Josh Epstein |
-| Associate Sound Design | Ashley Hanson |
+| Associate Sound Design by | Ashley Hanson |
 | Associate Sound Designer | Ashley Hanson |
 | Costume Design | Jennifer Von+Mayrhauser |
 | Costume Designer | Jennifer Von+Mayrhauser |
@@ -762,6 +765,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
+| Associate Production Manager | Philip Naudé |
 | Casting | David Caparelliotis |
 | Company Manager | Seth Shepsle |
 | General Press Representative | Aperture Public Relations |

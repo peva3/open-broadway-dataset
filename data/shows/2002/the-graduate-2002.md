@@ -221,6 +221,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Mr. Robinson"
+      performer: "Robert Emmet Lunney"
+      person_id: "94057"
+      covers: null
+      start: null
+      end: null
     - character: "Elaine Robinson"
       performer: "Andrea Anders"
       person_id: "pbp-andreaanders"
@@ -361,11 +367,11 @@ people:
       name: "Naomi Donne"
       person_id: "83666"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Paul Weimer"
       person_id: "88082"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Kate Jones"
       person_id: "62059"
   producers:
@@ -869,6 +875,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Elaine Robinson; The Stripper | Kelly Overton | Understudy/Swing |
 | Mr. Braddock | John Hillner | Understudy/Swing |
 | Mr. Braddock; The Bartender, the Priest, the Motel Manager; The Bellhop, the Man in Bar; The Hotel Clerk, The Bar Patron, The Psychiatrist | Larry Cahn | Understudy/Swing |
+| Mr. Robinson | Robert Emmet Lunney | Understudy/Swing |
 | Mrs. Braddock; Mrs. Robinson | Susan Cella | Understudy/Swing |
 | Mrs. Braddock; Mrs. Robinson; The Assistant Desk Clerk; The Stripper | Jurian Hughes | Understudy/Swing |
 
@@ -904,12 +911,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Kate Jones |
+| Assistant Costume Design by | Kate Jones |
 | Associate Costume Designer (UK) | Lynette Mauro |
 | Associate Costume Designer (US) | Scott Traugott |
 | Associate Lighting Designer (UK) | David Holmes |
 | Associate Lighting Designer (US) | Philip S Rosenberg |
-| Associate Scenic Design | Paul Weimer |
+| Associate Scenic Design by | Paul Weimer |
 | Associate Scenic Designer | Paul Weimer |
 | Costume Design | Rob Howell |
 | Costume Designer | Rob Howell |

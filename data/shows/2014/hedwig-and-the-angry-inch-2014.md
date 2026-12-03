@@ -196,7 +196,7 @@ people:
       name: "Justin Craig"
       person_id: "61564"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Stephen Trask"
       person_id: "101421"
     - department: "music"
@@ -356,43 +356,43 @@ people:
       name: "59+Productions"
       person_id: "92"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Frank McCullough"
       person_id: "35747"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Valerie Marcus Ramshur"
       person_id: "106616"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Paul Toben"
       person_id: "88046"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Evan Adamson"
       person_id: "pbp-evanadamson"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Lauren Alvarez"
       person_id: "65057"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Amanda Seymour"
       person_id: "pbp-amandaseymour"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "James E. Lawlor III"
       person_id: "pbp-jameselawloriii"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Ken Goodwin"
       person_id: "pbp-kengoodwin"
     - department: "design"
-      role: "Assistant Wig Design"
+      role: "Assistant Wig Design by"
       name: "Nicole Bridgeford"
       person_id: "pbp-nicolebridgeford"
     - department: "design"
-      role: "Assistant Make-Up Design"
+      role: "Assistant Make-Up Design by"
       name: "Nicole Bridgeford"
       person_id: "pbp-nicolebridgeford"
   producers:
@@ -517,9 +517,18 @@ people:
     - role: "Assistant Company Manager"
       name: "Mike McLinden"
       person_id: "pbp-mikemclinden"
+    - role: "Moving Light Programmer"
+      name: "Benny Kirkham"
+      person_id: "ibdbp-bennykirkham"
+    - role: "Technical Supervisor"
+      name: "Aurora Productions"
+      person_id: "7773"
     - role: "Stage Manager"
       name: "Rachel A Wolff"
       person_id: "90822"
+    - role: "Musical Coordinator"
+      name: "Ethan Popp"
+      person_id: "31920"
     - role: "Casting"
       name: "Calleri Casting"
       person_id: "14007"
@@ -1343,10 +1352,10 @@ No guest appearances recorded.
 | Lyricist | Stephen Trask |
 | Music Director | Justin Craig |
 | Music Supervisor & Coordinator | Ethan Popp |
-| Music orchestrated by | Stephen Trask |
 | Musical Director | Justin Craig |
 | Musical Supervisor | Ethan Popp |
 | Orchestrations | Stephen Trask |
+| Orchestrator | Stephen Trask |
 | lyricist | Stephen Trask |
 | musical director | Justin Craig |
 | musical supervisor | Ethan Popp |
@@ -1367,22 +1376,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Amanda Seymour |
+| Assistant Costume Design by | Amanda Seymour |
 | Assistant Costume Designer | Amanda Seymour |
 | Assistant Hair & Make-up Designer | Nicole Bridgeford |
-| Assistant Lighting Design | James E. Lawlor III |
+| Assistant Lighting Design by | James E. Lawlor III |
 | Assistant Lighting Designer | James E. Lawlor III |
-| Assistant Make-Up Design | Nicole Bridgeford |
-| Assistant Scenic Design | Evan Adamson, Lauren Alvarez |
+| Assistant Make-Up Design by | Nicole Bridgeford |
+| Assistant Scenic Design by | Evan Adamson, Lauren Alvarez |
 | Assistant Scenic Designer | Evan Adamson, Lauren Alvarez |
-| Assistant Sound Design | Ken Goodwin |
+| Assistant Sound Design by | Ken Goodwin |
 | Assistant Sound Designer | Ken Goodwin |
-| Assistant Wig Design | Nicole Bridgeford |
-| Associate Costume Design | Valerie Marcus Ramshur |
+| Assistant Wig Design by | Nicole Bridgeford |
+| Associate Costume Design by | Valerie Marcus Ramshur |
 | Associate Costume Designer | Valerie Marcus Ramshur |
-| Associate Lighting Design | Paul Toben |
+| Associate Lighting Design by | Paul Toben |
 | Associate Lighting Designer | Paul Toben |
-| Associate Scenic Design | Frank McCullough |
+| Associate Scenic Design by | Frank McCullough |
 | Associate Scenic Designer | Frank McCullough |
 | Costume Design | Arianne Phillips |
 | Costume Designer | Arianne Phillips |
@@ -1425,11 +1434,14 @@ No guest appearances recorded.
 | Dialect Coach | Stephen Gabis |
 | General Press Representative | Aperture Public Relations |
 | Interactive Marketing | Situation Interactive |
+| Moving Light Programmer | Benny Kirkham |
+| Musical Coordinator | Ethan Popp |
 | Press Representative | Aaron Meier, Adrian Bryan Brown, Amy Kass, Boneau  Bryan Brown |
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | Lisa Iacucci, Rachel Wolff |
 | Rehearsal Stage Manager | Jeff Siebert, Megan Schneid, Shelley Miles |
 | Stage Manager | Megan Schneid, Rachel A Wolff, Rachel Wolff |
+| Technical Supervisor | Aurora Productions |
 | casting | James Calleri |
 | press representative | Boneau  Bryan Brown |
 

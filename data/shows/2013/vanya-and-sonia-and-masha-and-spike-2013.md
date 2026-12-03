@@ -295,23 +295,23 @@ people:
       name: "Mark Bennett"
       person_id: "74580"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Rod Lemmond"
       person_id: "95261"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Chris Thielking"
       person_id: "pbp-christhielking"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Josh Liebert"
       person_id: "60312"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Charles Coes"
       person_id: "16096"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Ren LaDassor"
       person_id: "pbp-renladassor"
   producers:
@@ -402,39 +402,6 @@ people:
     - role: "Producer"
       name: "John Johnson"
       person_id: "57844"
-    - role: "Producer"
-      name: "Joan Raffe & Jhett Tolentino"
-      person_id: "ibdbp-joanraffejhetttolentino"
-    - role: "Producer"
-      name: "Martin Platt & David Elliott"
-      person_id: "ibdbp-martinplattdavidelliott"
-    - role: "Producer"
-      name: "Pat Flicker Addiss"
-      person_id: "ibdbp-patflickeraddiss"
-    - role: "Producer"
-      name: "Jamie deRoy/Richard Winkler"
-      person_id: "ibdbp-jamiederoyrichardwinkler"
-    - role: "Producer"
-      name: "Cricket Hooper Jiranek/Michael Palitz"
-      person_id: "ibdbp-crickethooperjiranekmichaelpalitz"
-    - role: "Producer"
-      name: "Mark S. Golub & David S. Golub"
-      person_id: "ibdbp-marksgolubdavidsgolub"
-    - role: "Producer"
-      name: "Mary Cossette/Barbara Manocherian"
-      person_id: "ibdbp-marycossettebarbaramanocherian"
-    - role: "Producer"
-      name: "Megan Savage/Meredith Lynsey Schade"
-      person_id: "ibdbp-megansavagemeredithlynseyschade"
-    - role: "Producer"
-      name: "Hugh Hysell/Richard Jordan"
-      person_id: "ibdbp-hughhysellrichardjordan"
-    - role: "Producer"
-      name: "Cheryl Wiesenfeld/Ron Simons"
-      person_id: "ibdbp-cherylwiesenfeldronsimons"
-    - role: "Producer"
-      name: "SD Wagner"
-      person_id: "97695"
   crew:
     - role: "Production Stage Manager"
       name: "Denise Yaney"
@@ -466,9 +433,6 @@ people:
     - role: "General Manager"
       name: "Joey+Parnes+Productions"
       person_id: "56666"
-    - role: "Press Representative"
-      name: "O+M Co"
-      person_id: "85596"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
@@ -990,13 +954,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Ren LaDassor |
+| Assistant Costume Design by | Ren LaDassor |
 | Assistant Costume Designer | Ren LaDassor |
-| Associate Lighting Design | Chris Thielking |
+| Associate Lighting Design by | Chris Thielking |
 | Associate Lighting Designer | Chris Thielking |
-| Associate Scenic Design | Rod Lemmond |
+| Associate Scenic Design by | Rod Lemmond |
 | Associate Set Designer | Rod Lemmond |
-| Associate Sound Design | Charles Coes, Josh Liebert |
+| Associate Sound Design by | Charles Coes, Josh Liebert |
 | Associate Sound Designer | Charles Coes, Josh Liebert |
 | Costume Design | Emily Rebholz |
 | Costume Designer | Emily Rebholz |
@@ -1015,7 +979,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Barbara Manocherian, Catherine Adler, Cheryl Wiesenfeld, Cheryl Wiesenfeld/Ron Simons, Cricket Hooper Jiranek, Cricket Hooper Jiranek/Michael Palitz, David Elliott, Hugh Hysell, Hugh Hysell/Richard Jordan, Jamie deRoy, Jamie deRoy/Richard Winkler, Joan Raffe & Jhett Tolentino, Joan Raffe &amp; Jhett Tolentino, Joey Parnes, John Johnson, John O'Boyle, Joshua Goodman, Larry Hirschhorn, Mark S. Golub & David S. Golub, Mark S. Golub &amp; David S. Golub, Martin Platt, Martin Platt & David Elliott, Mary Cossette, Mary Cossette/Barbara Manocherian, Megan Savage, Megan Savage/Meredith Lynsey Schade, Meredith Lynsey Schade, Michael Palitz, Pat Flicker Addiss, Patricia Flicker Addiss, Radio Mouse Entertainment, Richard Jordan, Richard Winkler, SD Wagner, ShadowCatcher Entertainment, Simon Says Entertainment, Sue Wagner |
+| Producer | Barbara Manocherian, Catherine Adler, Cheryl Wiesenfeld, Cricket Hooper Jiranek, David Elliott, Hugh Hysell, Jamie deRoy, Joan Raffe &amp; Jhett Tolentino, Joey Parnes, John Johnson, John O'Boyle, Joshua Goodman, Larry Hirschhorn, Mark S. Golub &amp; David S. Golub, Martin Platt, Mary Cossette, Megan Savage, Meredith Lynsey Schade, Michael Palitz, Patricia Flicker Addiss, Radio Mouse Entertainment, Richard Jordan, Richard Winkler, ShadowCatcher Entertainment, Simon Says Entertainment, Sue Wagner |
 | producer | Richard Winkler |
 | producer (executive producer, lincoln center theater) | Bernard Gersten |
 | producer (in association with) | McCarter Theatre Center |
@@ -1031,7 +995,7 @@ No guest appearances recorded.
 | General Press Representative | DKC/O&amp;M |
 | Interactive Marketing | SPOTCo, Inc. |
 | Marketing | SPOTCo, Inc. |
-| Press Representative | Andy Snyder, Marie Pace, O+M Co, Rick Miramontez |
+| Press Representative | Andy Snyder, Marie Pace, Rick Miramontez |
 | Production Photographer | Carol Rosegg |
 | Production Stage Manager | Denise Yaney |
 | Stage Manager | M A Howard |

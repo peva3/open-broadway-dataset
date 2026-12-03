@@ -146,7 +146,7 @@ people:
       name: "William Finn"
       person_id: "110610"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Michael Starobin"
       person_id: "79203"
     - department: "music"
@@ -213,6 +213,10 @@ people:
       role: "Executive Director of Development & Planning, Lincoln Center Theater"
       name: "Hattie K Jutagir"
       person_id: "44641"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Ellenore Scott"
+      person_id: "pbp-ellenorescott"
     - department: "direction"
       role: "LCT Director of Marketing"
       name: "Linda Mason Ross"
@@ -298,39 +302,35 @@ people:
       name: "Dan Moses Schreier"
       person_id: "20711"
     - department: "design"
-      role: "Hair and Wig Design by"
-      name: "Tom Watson"
-      person_id: "105667"
-    - department: "design"
       role: "Make-up Designer"
       name: "Rachel Estabrook"
       person_id: "ibdbp-rachelestabrook"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Dick Jaris"
       person_id: "23481"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Kirk Fitzgerald"
       person_id: "pbp-kirkfitzgerald"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Joshua Reid"
       person_id: "60369"
     - department: "design"
-      role: "Associate Hair and Wig Design"
+      role: "Associate Hair and Wig Design by"
       name: "Tommy Kurzman"
       person_id: "105742"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "TJ Greenway"
       person_id: "pbp-tjgreenway"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Johanna Pan"
       person_id: "pbp-johannapan"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Christopher Lundahl"
       person_id: "pbp-christopherlundahl"
   producers:
@@ -382,7 +382,7 @@ people:
       person_id: "pbp-kevinorzechowski"
     - role: "Assistant Production Manager"
       name: "Polina Minchuk"
-      person_id: "pbp-polinaminchuk"
+      person_id: "ibdbp-polinaminchuk"
     - role: "Production Stage Manager"
       name: "Scott Taylor Rollison"
       person_id: "99072"
@@ -419,12 +419,21 @@ people:
     - role: "Production Photographer"
       name: "Joan Marcus"
       person_id: "55972"
-    - role: "Properties"
-      name: "Kathy Fabian"
-      person_id: "62715"
-    - role: "Properties"
-      name: "Propstar"
-      person_id: "ibdbp-propstar"
+    - role: "Moving Light Programmer"
+      name: "Victor Seastone"
+      person_id: "107234"
+    - role: "Technical Supervisor"
+      name: "William Nagle"
+      person_id: "pbp-williamnagle"
+    - role: "Technical Supervisor"
+      name: "Patrick Merryman"
+      person_id: "pbp-patrickmerryman"
+    - role: "Musical Coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
+    - role: "Synthesizer Programmer"
+      name: "Cohen Keyboards"
+      person_id: "ibdbp-cohenkeyboards"
     - role: "Casting"
       name: "Tara Rubin, C.S.A."
       person_id: "ibdbp-tararubincsa"
@@ -434,6 +443,12 @@ people:
     - role: "Advertising, Marketing, Digital"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
+    - role: "Properties"
+      name: "Kathy Fabian"
+      person_id: "62715"
+    - role: "Properties"
+      name: "Propstar"
+      person_id: "ibdbp-propstar"
   orchestra:
     - instrument: "Piano"
       performer: "Vadim Feichtner"
@@ -851,9 +866,9 @@ No guest appearances recorded.
 | Composer | William Finn |
 | Conductor | Vadim Feichtner |
 | Lyricist | William Finn |
-| Music orchestrated by | Michael Starobin |
 | Musical Director | Vadim Feichtner |
 | Orchestrations | Michael Starobin |
+| Orchestrator | Michael Starobin |
 | lyricist | William Finn |
 | musical director | Vadim Feichtner |
 | original orchestrator | Michael Starobin |
@@ -862,6 +877,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Ellenore Scott |
 | Assistant Choreographer | Ellenore Scott |
 | Associate Director | Eric Santagata |
 | Choreographer | Spencer Liff |
@@ -880,21 +896,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Johanna Pan |
+| Assistant Costume Design by | Johanna Pan |
 | Assistant Costume Designer | Johanna Pan |
-| Assistant Lighting Design | Christopher Lundahl |
+| Assistant Lighting Design by | Christopher Lundahl |
 | Assistant Lighting Designer | Christopher Lundahl |
-| Assistant Scenic Design | TJ Greenway |
-| Associate Hair and Wig Design | Tommy Kurzman |
+| Assistant Scenic Design by | TJ Greenway |
+| Associate Hair and Wig Design by | Tommy Kurzman |
 | Associate Hair and Wig Designer | Tommy Kurzman |
-| Associate Lighting Design | Kirk Fitzgerald |
+| Associate Lighting Design by | Kirk Fitzgerald |
 | Associate Lighting Designer | Kirk Fitzgerald |
-| Associate Scenic Design | Dick Jaris |
+| Associate Scenic Design by | Dick Jaris |
 | Associate Set Designer | Richard Jaris, TJ Greenway |
-| Associate Sound Design | Joshua Reid |
+| Associate Sound Design by | Joshua Reid |
 | Associate Sound Designer | Joshua Reid |
 | Costume Designer | Jennifer Caprio |
-| Hair and Wig Design by | Tom Watson |
 | Hair and Wig Designer | Tom Watson |
 | Lighting Designer | Jeff Croiter |
 | Make-up Designer | Rachel Estabrook, Rachel Roberts |
@@ -934,6 +949,8 @@ No guest appearances recorded.
 | Dance Captain | Tally Sessions |
 | General Manager | Jessica Niebanck |
 | General Press Agent | Philip Rinaldi |
+| Moving Light Programmer | Victor Seastone |
+| Musical Coordinator | Michael Keller |
 | Press Assistant | Ashley Downey |
 | Press Associate | Amanda Kaus |
 | Production Manager | Paul Smithyman |
@@ -941,7 +958,8 @@ No guest appearances recorded.
 | Production Stage Manager | Scott Taylor Rollison |
 | Properties | Kathy Fabian, Propstar |
 | Props Supervisor | Kathy FabianPropstar |
-| Synthesizer Programmer | Randy Cohen Keyboards, Taylor Williams |
+| Synthesizer Programmer | Cohen Keyboards, Randy Cohen Keyboards, Taylor Williams |
+| Technical Supervisor | Patrick Merryman, William Nagle |
 | casting | Eric Woodall |
 | production stage manager | Scott Rollison |
 

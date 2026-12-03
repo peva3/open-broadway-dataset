@@ -1830,6 +1830,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Broadway debut Young Nala Alternate - ?"
+      performer: "Camila Lockhart"
+      person_id: "ibdbp-camilalockhart"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Swing"
       performer: "Lindiwe Dlamini"
@@ -1957,6 +1964,954 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Young Simba"
+      performer: "Alberto Cruz Jr."
+      person_id: "2337"
+      covers: null
+      start: null
+      end: null
+    - character: "Simba"
+      performer: "Timothy Hunter"
+      person_id: "105066"
+      covers: null
+      start: null
+      end: null
+    - character: "Rafiki"
+      performer: "Sindisiwe Nxumalo"
+      person_id: "pbp-sindisiwenxumalo"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Andrew Arrington"
+      person_id: "4638"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jarred Bedgood"
+      person_id: "pbp-jarredbedgood"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Antwaun Holley"
+      person_id: "pbp-antwaunholley"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Alia Kaché"
+      person_id: "pbp-aliakache"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Youngsil Kent"
+      person_id: "pbp-youngsilkent"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Christopher L. McKenzie Jr."
+      person_id: "pbp-christopherlmckenziejr"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Willia-Noel Montague"
+      person_id: "pbp-willianoelmontague"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Phylicia Pearl Mpasi"
+      person_id: "pbp-phyliciapearlmpasi"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Derrick Spear"
+      person_id: "pbp-derrickspear"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jacqueline Tate"
+      person_id: "pbp-jacquelinetate"
+      covers: null
+      start: null
+      end: null
+    - character: "Zazu, Timon, Pumbaa"
+      performer: "Jim Ferris"
+      person_id: "pbp-jimferris"
+      covers: null
+      start: null
+      end: null
+    - character: "Zazu, Scar, Pumbaa"
+      performer: "Michael Hollick"
+      person_id: "78773"
+      covers: null
+      start: null
+      end: null
+    - character: "Shenzi"
+      performer: "Antonia Raye"
+      person_id: "pbp-antoniaraye"
+      covers: null
+      start: null
+      end: null
+    - character: "Mufasa"
+      performer: "Ezekiel Andrew"
+      person_id: "pbp-ezekielandrew"
+      covers: null
+      start: null
+      end: null
+    - character: "Rafiki, Sarabi"
+      performer: "Zinhle Dube"
+      person_id: "pbp-zinhledube"
+      covers: null
+      start: null
+      end: null
+    - character: "Banzai"
+      performer: "S'thembiso Gumbi"
+      person_id: "pbp-sthembisogumbi"
+      covers: null
+      start: null
+      end: null
+    - character: "Rafiki"
+      performer: "Bonita J. Hamilton"
+      person_id: "pbp-bonitajhamilton"
+      covers: null
+      start: null
+      end: null
+    - character: "Mufasa, Scar"
+      performer: "Michael Alexander Henry"
+      person_id: "pbp-michaelalexanderhenry"
+      covers: null
+      start: null
+      end: null
+    - character: "Nala, Rafiki"
+      performer: "Amanda Kunene"
+      person_id: "pbp-amandakunene"
+      covers: null
+      start: null
+      end: null
+    - character: "Sarabi"
+      performer: "Daphne Marcelle Lee"
+      person_id: "pbp-daphnemarcellelee"
+      covers: null
+      start: null
+      end: null
+    - character: "Mufasa"
+      performer: "Nhlanhla Ngobeni"
+      person_id: "pbp-nhlanhlangobeni"
+      covers: null
+      start: null
+      end: null
+    - character: "Rafiki"
+      performer: "Nteliseng Nkhela"
+      person_id: "pbp-ntelisengnkhela"
+      covers: null
+      start: null
+      end: null
+    - character: "Simba"
+      performer: "Jeremy Noel"
+      person_id: "pbp-jeremynoel"
+      covers: null
+      start: null
+      end: null
+    - character: "Zazu, Timon"
+      performer: "Robb Sapp"
+      person_id: "pbp-robbsapp"
+      covers: null
+      start: null
+      end: null
+    - character: "Sarabi, Nala, Shenzi"
+      performer: "Kaylin Seckel"
+      person_id: "pbp-kaylinseckel"
+      covers: null
+      start: null
+      end: null
+    - character: "Nala"
+      performer: "Sidney Nicole Wilson"
+      person_id: "pbp-sidneynicolewilson"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Kyle R. Banks"
+      person_id: "pbp-kylerbanks"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Samantha Barriento"
+      person_id: "pbp-samanthabarriento"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Sophina Brown"
+      person_id: "pbp-sophinabrown"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Garland Days"
+      person_id: "pbp-garlanddays"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Michelle Dorant"
+      person_id: "pbp-michelledorant"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "C. Ross Edwards"
+      person_id: "pbp-crossedwards"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Ross Edwards"
+      person_id: "pbp-rossedwards"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Angelica Edwards Patterson"
+      person_id: "ibdbp-angelicaedwardspatterson"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Christopher Freeman"
+      person_id: "18072"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Ian Yuri Gardner"
+      person_id: "pbp-ianyurigardner"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Rod Harrelson"
+      person_id: "95256"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jennifer Harrison Newman"
+      person_id: "pbp-jenniferharrisonnewman"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Dameka Hayes"
+      person_id: "pbp-damekahayes"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Duane Lee Holland"
+      person_id: "25863"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Christine Hollingsworth"
+      person_id: "pbp-christinehollingsworth"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Tony James"
+      person_id: "pbp-tonyjames"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Dennis Johnston"
+      person_id: "pbp-dennisjohnston"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Cornelius Jones Jr."
+      person_id: "19820"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Youngsil Kim"
+      person_id: "ibdbp-youngsilkim"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Erika LaVonn"
+      person_id: "pbp-erikalavonn"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Abdul Latif"
+      person_id: "pbp-abdullatif"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Gary Lewis"
+      person_id: "pbp-garylewis"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Brian M. Love"
+      person_id: "pbp-brianmlove"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Dennis Lue"
+      person_id: "pbp-dennislue"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Anthony Manough"
+      person_id: "6210"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Sinclair Mitchell"
+      person_id: "pbp-sinclairmitchell"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jacqueline Rene"
+      person_id: "ibdbp-jacquelinerene"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Leonora Stapleton"
+      person_id: "66535"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Sophia N. Stephens"
+      person_id: "ibdbp-sophianstephens"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Torya"
+      person_id: "pbp-torya"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Natalie Turner"
+      person_id: "pbp-natalieturner"
+      covers: null
+      start: null
+      end: null
+    - character: "Scar, Pumbaa"
+      performer: "Mark Deklin"
+      person_id: "74612"
+      covers: null
+      start: null
+      end: null
+    - character: "Mufasa"
+      performer: "Mel Johnson Jr."
+      person_id: "78013"
+      covers: null
+      start: null
+      end: null
+    - character: "Scar, Pumbaa"
+      performer: "Jack Koenig"
+      person_id: "50390"
+      covers: null
+      start: null
+      end: null
+    - character: "Scar, Timon, Zazu"
+      performer: "Thom Christopher Warren"
+      person_id: "pbp-thomchristopherwarren"
+      covers: null
+      start: null
+      end: null
+    - character: "Scar"
+      performer: "Jeff Binder"
+      person_id: "54141"
+      covers: null
+      start: null
+      end: null
+    - character: "Zazu, Timon, Pumbaa"
+      performer: "John E Brady"
+      person_id: "57339"
+      covers: null
+      start: null
+      end: null
+    - character: "Nala"
+      performer: "Kylin Brady"
+      person_id: "pbp-kylinbrady"
+      covers: null
+      start: null
+      end: null
+    - character: "Simba"
+      performer: "Terron Brooks"
+      person_id: "pbp-terronbrooks"
+      covers: null
+      start: null
+      end: null
+    - character: "Mufasa, Scar"
+      performer: "C.C. Brown"
+      person_id: "pbp-ccbrown"
+      covers: null
+      start: null
+      end: null
+    - character: "Simba"
+      performer: "Eric L Christian"
+      person_id: "31185"
+      covers: null
+      start: null
+      end: null
+    - character: "Nala"
+      performer: "Bashirrah Creswell"
+      person_id: "pbp-bashirrahcreswell"
+      covers: null
+      start: null
+      end: null
+    - character: "Rafiki"
+      performer: "Ntomb'khona Dlamini"
+      person_id: "85565"
+      covers: null
+      start: null
+      end: null
+    - character: "Scar"
+      performer: "Tony Freeman"
+      person_id: "pbp-tonyfreeman"
+      covers: null
+      start: null
+      end: null
+    - character: "Rafiki"
+      performer: "Andrea Frierson Toney"
+      person_id: "4578"
+      covers: null
+      start: null
+      end: null
+    - character: "Sarabi"
+      performer: "Jean Michelle Grier"
+      person_id: "pbp-jeanmichellegrier"
+      covers: null
+      start: null
+      end: null
+    - character: "Zazu, Timon"
+      performer: "Jeff Gurner"
+      person_id: "pbp-jeffgurner"
+      covers: null
+      start: null
+      end: null
+    - character: "Scar, Mufasa"
+      performer: "Michael A. Henry"
+      person_id: "ibdbp-michaelahenry"
+      covers: null
+      start: null
+      end: null
+    - character: "Rafiki"
+      performer: "Marva Hicks"
+      person_id: "75442"
+      covers: null
+      start: null
+      end: null
+    - character: "Scar"
+      performer: "Martin Kildare"
+      person_id: "75289"
+      covers: null
+      start: null
+      end: null
+    - character: "Simba"
+      performer: "Brandon Louis Matthieus"
+      person_id: "pbp-brandonlouismatthieus"
+      covers: null
+      start: null
+      end: null
+    - character: "Rafiki, Sarabi"
+      performer: "Sheryl McCallum"
+      person_id: "pbp-sherylmccallum"
+      covers: null
+      start: null
+      end: null
+    - character: "Mufasa, Scar"
+      performer: "Evan Dexter Parke"
+      person_id: "pbp-evandexterparke"
+      covers: null
+      start: null
+      end: null
+    - character: "Timon, Zazu"
+      performer: "Enrique Segura"
+      person_id: "pbp-enriquesegura"
+      covers: null
+      start: null
+      end: null
+    - character: "Rafiki"
+      performer: "Mpume Sikakane"
+      person_id: "pbp-mpumesikakane"
+      covers: null
+      start: null
+      end: null
+    - character: "Zazu, Timon"
+      performer: "Jeff Skowron"
+      person_id: "54226"
+      covers: null
+      start: null
+      end: null
+    - character: "Mufasa"
+      performer: "L. Steven Taylor"
+      person_id: "pbp-lsteventaylor"
+      covers: null
+      start: null
+      end: null
+    - character: "Zazu, Timon, Pumbaa"
+      performer: "Rick Wasserman"
+      person_id: "pbp-rickwasserman"
+      covers: null
+      start: null
+      end: null
+    - character: "Shenzi, Rafiki, Nala"
+      performer: "Rema Webb"
+      person_id: "92100"
+      covers: null
+      start: null
+      end: null
+    - character: "Banzai"
+      performer: "Kenny Redell Williams"
+      person_id: "pbp-kennyredellwilliams"
+      covers: null
+      start: null
+      end: null
+    - character: "Ed"
+      performer: "Leonard Wooldridge"
+      person_id: "pbp-leonardwooldridge"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Sandy Alvarez"
+      person_id: "pbp-sandyalvarez"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Cameron Amandus"
+      person_id: "ibdbp-cameronamandus"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "LaMar Baylor"
+      person_id: "pbp-lamarbaylor"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Izell O. Blunt"
+      person_id: "pbp-izelloblunt"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Sean Bradford"
+      person_id: "pbp-seanbradford"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "TyNia René Brandon"
+      person_id: "pbp-tyniarenebrandon"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Leroy Church"
+      person_id: "66587"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Keisha Laren Clarke Gray"
+      person_id: "pbp-keishalarenclarkegray"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Angelica Edwards"
+      person_id: "pbp-angelicaedwards"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Paige Fraser-Hoffman"
+      person_id: "pbp-paigefraserhoffman"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Deidrea Halley"
+      person_id: "pbp-deidreahalley"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "David Holbert"
+      person_id: "pbp-davidholbert"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Kenny Ingram"
+      person_id: "pbp-kennyingram"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "André Jackson"
+      person_id: "pbp-andrejackson"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jason Lewis"
+      person_id: "pbp-jasonlewis"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Sharron Lynn"
+      person_id: "pbp-sharronlynn"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Kyle Lamar Mitchell"
+      person_id: "pbp-kylelamarmitchell"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Matthew Morgan"
+      person_id: "pbp-matthewmorgan"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Sihle Ngema"
+      person_id: "pbp-sihlengema"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "James A. Pierce III"
+      person_id: "51136"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Devin Roberts"
+      person_id: "ibdbp-devinroberts"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Arbender J Robinson"
+      person_id: "6434"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Kellen Stancil"
+      person_id: "63044"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "T Shyvonne Stewart"
+      person_id: "102841"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Kevin Ricardo Tate"
+      person_id: "pbp-kevinricardotate"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jeremiah Tatum"
+      person_id: "pbp-jeremiahtatum"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Bravita Threatt"
+      person_id: "pbp-bravitathreatt"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Alan Wiggins"
+      person_id: "1959"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Lisa Nicole Wilkerson"
+      person_id: "68036"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Stephen Scott Wormley"
+      person_id: "pbp-stephenscottwormley"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Kyle Wrentz"
+      person_id: "pbp-kylewrentz"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Malcolm Miles Young"
+      person_id: "pbp-malcolmmilesyoung"
+      covers: null
+      start: null
+      end: null
+    - character: "Ed"
+      performer: "Robbie Swift"
+      person_id: "pbp-robbieswift"
+      covers: null
+      start: null
+      end: null
+    - character: "Scar, Pumbaa"
+      performer: "Rod Thomas"
+      person_id: "95272"
+      covers: null
+      start: null
+      end: null
+    - character: "Nala"
+      performer: "Chondra Profit-Ardrey"
+      person_id: "pbp-chondraprofitardrey"
+      covers: null
+      start: null
+      end: null
+    - character: "Mufasa"
+      performer: "Russell Joel Brown"
+      person_id: "ibdbp-russelljoelbrown"
+      covers: null
+      start: null
+      end: null
+    - character: "Mufasa"
+      performer: "Alvin Crawford"
+      person_id: "4091"
+      covers: null
+      start: null
+      end: null
+    - character: "Ed"
+      performer: "Gabriel A. Croom"
+      person_id: "ibdbp-gabrielacroom"
+      covers: null
+      start: null
+      end: null
+    - character: "Mufasa, Scar"
+      performer: "Derrick Davis"
+      person_id: "pbp-derrickdavis"
+      covers: null
+      start: null
+      end: null
+    - character: "Simba"
+      performer: "Gilbert Domally"
+      person_id: "pbp-gilbertdomally"
+      covers: null
+      start: null
+      end: null
+    - character: "Shenzi"
+      performer: "Alicia Fisher"
+      person_id: "pbp-aliciafisher"
+      covers: null
+      start: null
+      end: null
+    - character: "Rafiki"
+      performer: "Mukelisiwe Goba"
+      person_id: "pbp-mukelisiwegoba"
+      covers: null
+      start: null
+      end: null
+    - character: "Ed"
+      performer: "Daniel Harder"
+      person_id: "pbp-danielharder"
+      covers: null
+      start: null
+      end: null
+    - character: "Mufasa, Scar"
+      performer: "Jamal Lee Harris"
+      person_id: "pbp-jamalleeharris"
+      covers: null
+      start: null
+      end: null
+    - character: "Nala, Shenzi"
+      performer: "Nicole Adell Johnson"
+      person_id: "pbp-nicoleadelljohnson"
+      covers: null
+      start: null
+      end: null
+    - character: "Simba, Banzai"
+      performer: "Joel Karie"
+      person_id: "pbp-joelkarie"
+      covers: null
+      start: null
+      end: null
+    - character: "Nala"
+      performer: "Nokubonga Khuzwayo"
+      person_id: "pbp-nokubongakhuzwayo"
+      covers: null
+      start: null
+      end: null
+    - character: "Nala, Rafiki, Rafiki, Nala, Rafiki"
+      performer: "Pearl Khwezi"
+      person_id: "pbp-pearlkhwezi"
+      covers: null
+      start: null
+      end: null
+    - character: "Zazu, Timon"
+      performer: "Joshua Landay"
+      person_id: "pbp-joshualanday"
+      covers: null
+      start: null
+      end: null
+    - character: "Timon, Zazu"
+      performer: "Sam Linda"
+      person_id: "pbp-samlinda"
+      covers: null
+      start: null
+      end: null
+    - character: "Banzai, Simba, Banzai"
+      performer: "Mduduzi Madela"
+      person_id: "pbp-mduduzimadela"
+      covers: null
+      start: null
+      end: null
+    - character: "Shenzi, Sarabi, Nala"
+      performer: "Kimberly Marable"
+      person_id: "63858"
+      covers: null
+      start: null
+      end: null
+    - character: "Ed"
+      performer: "Jaysin McCollum"
+      person_id: "pbp-jaysinmccollum"
+      covers: null
+      start: null
+      end: null
+    - character: "Rafiki"
+      performer: "Brenda Mhlongo"
+      person_id: "pbp-brendamhlongo"
+      covers: null
+      start: null
+      end: null
+    - character: "Ed"
+      performer: "Matthew S. Morgan"
+      person_id: "ibdbp-matthewsmorgan"
+      covers: null
+      start: null
+      end: null
+    - character: "Rafiki"
+      performer: "Albertina Nkhela"
+      person_id: "pbp-albertinankhela"
+      covers: null
+      start: null
+      end: null
+    - character: "Rafiki, Nala"
+      performer: "Selloane A. Nkhela"
+      person_id: "pbp-selloaneankhela"
+      covers: null
+      start: null
+      end: null
+    - character: "Rafiki"
+      performer: "Yael Pineda-Hall"
+      person_id: "pbp-yaelpinedahall"
+      covers: null
+      start: null
+      end: null
+    - character: "Nala"
+      performer: "Chondra La-Tease Profit"
+      person_id: "ibdbp-chondralateaseprofit"
+      covers: null
+      start: null
+      end: null
+    - character: "Timon, Zazu"
+      performer: "Ben Roseberry"
+      person_id: "pbp-benroseberry"
+      covers: null
+      start: null
+      end: null
+    - character: "Nala, Nala"
+      performer: "Housso Sémon"
+      person_id: "pbp-houssosemon"
+      covers: null
+      start: null
+      end: null
+    - character: "Mufasa"
+      performer: "Vusi Sondiyazi"
+      person_id: "pbp-vusisondiyazi"
+      covers: null
+      start: null
+      end: null
+    - character: "Rafiki"
+      performer: "Thandazile A. Soni"
+      person_id: "pbp-thandazileasoni"
+      covers: null
+      start: null
+      end: null
+    - character: "Simba"
+      performer: "Michael Stiggers, Jr."
+      person_id: "pbp-michaelstiggersjr"
+      covers: null
+      start: null
+      end: null
+    - character: "Rafiki"
+      performer: "Thulisile Thusi"
+      person_id: "pbp-thulisilethusi"
+      covers: null
+      start: null
+      end: null
+    - character: "Shenzi"
+      performer: "Tryphena Wade"
+      person_id: "pbp-tryphenawade"
+      covers: null
+      start: null
+      end: null
+    - character: "Mufasa"
+      performer: "Nicholas Ward"
+      person_id: "84626"
+      covers: null
+      start: null
+      end: null
+    - character: "Scar, Pumbaa"
+      performer: "Jonathan Weir"
+      person_id: "pbp-jonathanweir"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -2076,6 +3031,22 @@ people:
       role: "Music Supervisor"
       name: "Sean Mayes"
       person_id: "pbp-seanmayes"
+    - department: "music"
+      role: "Composer"
+      name: "Elton John"
+      person_id: "30468"
+    - department: "music"
+      role: "Lyricist"
+      name: "Tim Rice"
+      person_id: "104990"
+    - department: "music"
+      role: "Musical Director"
+      name: "Joseph Church"
+      person_id: "59488"
+    - department: "music"
+      role: "Additional Vocal Score and Vocal Arrangements by"
+      name: "Lebo M"
+      person_id: "pbp-lebom"
     - department: "writing"
       role: "source material (based on screenplay)"
       name: "Linda Woolverton"
@@ -2084,6 +3055,14 @@ people:
       role: "Conceiver"
       name: "Julie Taymor"
       person_id: "61244"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Roger Allers"
+      person_id: "pbp-rogerallers"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Irene Mecchi"
+      person_id: "pbp-irenemecchi"
     - department: "direction"
       role: "resident director"
       name: "Brian Hill"
@@ -2372,6 +3351,66 @@ people:
       role: "Associate Mask & Puppet Designer"
       name: "Mike Grimm"
       person_id: "pbp-mikegrimm"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Richard Hudson"
+      person_id: "92832"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Julie Taymor"
+      person_id: "61244"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Michael Ward"
+      person_id: "79275"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Michael Ward"
+      person_id: "79275"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Geoff Puckett"
+      person_id: "38175"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Peter Eastman"
+      person_id: "89124"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Jonathan Fensom"
+      person_id: "59128"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Mary Nemecek Peterson"
+      person_id: "76142"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Jeanne Koenig"
+      person_id: "53990"
+    - department: "design"
+      role: "Scenic Design Assistant"
+      name: "Atkin Pace"
+      person_id: "7542"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Tracy Dorman"
+      person_id: "pbp-tracydorman"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Martin Vreeland"
+      person_id: "75385"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Kai Harada"
+      person_id: "61692"
   producers:
     - role: "executive music producer"
       name: "Chris Montan"
@@ -2821,6 +3860,21 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "New Amsterdam Theatre General Manager"
+      name: "Dana Amendola"
+      person_id: "ibdbp-danaamendola"
+    - role: "Automated Lighting Programmer"
+      name: "Aland Henderson"
+      person_id: "1974"
+    - role: "Musical Coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
+    - role: "Electronic Drum Programmer"
+      name: "Tommy Igoe"
+      person_id: "105734"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra:
     - instrument: "flute/clarinet/bass clarinet"
       performer: "Bob Keller"
@@ -3045,6 +4099,30 @@ people:
     - instrument: "Additional Percussion Arrangements"
       performer: "Valerie Dee Naranjo"
       person_id: "pbp-valeriedeenaranjo"
+      chair: null
+    - instrument: "Concertmaster"
+      performer: "Claudia Hafer Tondi"
+      person_id: "18840"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Katie Dennis"
+      person_id: "62748"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Kait Mahony"
+      person_id: "ibdbp-kaitmahony"
+      chair: null
+    - instrument: "Electric Basses"
+      performer: "Luico Hopper"
+      person_id: "70104"
+      chair: null
+    - instrument: "Keyboard Synthesizers"
+      performer: "Karl Jurman"
+      person_id: "61898"
+      chair: null
+    - instrument: "Keyboard Synthesizers"
+      performer: "Colin Welford"
+      person_id: "19342"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -11960,6 +13038,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Banzai | Stanley Wayne Mathis |
+| Broadway debut Young Nala Alternate - ? | Camila Lockhart |
 | Ed | Kevin Cahoon |
 | Ensemble | Ron Kunene |
 | Ensemble Dancer | Tim Hunter |
@@ -12224,24 +13303,182 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Banzai | Levensky Smith | Understudy/Swing |
+| Banzai | Kenny Redell Williams | Understudy/Swing |
+| Banzai | S'thembiso Gumbi | Understudy/Swing |
+| Banzai, Simba, Banzai | Mduduzi Madela | Understudy/Swing |
+| Ed | Gabriel A. Croom | Understudy/Swing |
+| Ed | Matthew S. Morgan | Understudy/Swing |
+| Ed | Daniel Harder | Understudy/Swing |
+| Ed | Jaysin McCollum | Understudy/Swing |
+| Ed | Leonard Wooldridge | Understudy/Swing |
+| Ed | Robbie Swift | Understudy/Swing |
 | Mufasa | Eugene Barry Hill | Understudy/Swing |
+| Mufasa | Alvin Crawford | Understudy/Swing |
+| Mufasa | Mel Johnson Jr. | Understudy/Swing |
+| Mufasa | Nicholas Ward | Understudy/Swing |
+| Mufasa | Russell Joel Brown | Understudy/Swing |
+| Mufasa | Ezekiel Andrew | Understudy/Swing |
+| Mufasa | L. Steven Taylor | Understudy/Swing |
+| Mufasa | Nhlanhla Ngobeni | Understudy/Swing |
+| Mufasa | Vusi Sondiyazi | Understudy/Swing |
+| Mufasa, Scar | C.C. Brown | Understudy/Swing |
+| Mufasa, Scar | Derrick Davis | Understudy/Swing |
+| Mufasa, Scar | Evan Dexter Parke | Understudy/Swing |
+| Mufasa, Scar | Jamal Lee Harris | Understudy/Swing |
+| Mufasa, Scar | Michael Alexander Henry | Understudy/Swing |
 | Mufasa; Banzai; Pumbaa | Philip Dorian McAdoo | Understudy/Swing |
+| Nala | Chondra La-Tease Profit | Understudy/Swing |
+| Nala | Bashirrah Creswell | Understudy/Swing |
+| Nala | Chondra Profit-Ardrey | Understudy/Swing |
+| Nala | Kylin Brady | Understudy/Swing |
+| Nala | Nokubonga Khuzwayo | Understudy/Swing |
+| Nala | Sidney Nicole Wilson | Understudy/Swing |
+| Nala, Nala | Housso Sémon | Understudy/Swing |
+| Nala, Rafiki | Amanda Kunene | Understudy/Swing |
+| Nala, Rafiki, Rafiki, Nala, Rafiki | Pearl Khwezi | Understudy/Swing |
+| Nala, Shenzi | Nicole Adell Johnson | Understudy/Swing |
+| Rafiki | Andrea Frierson Toney | Understudy/Swing |
+| Rafiki | Marva Hicks | Understudy/Swing |
+| Rafiki | Ntomb'khona Dlamini | Understudy/Swing |
 | Rafiki | Sheila Gibbs | Understudy/Swing |
+| Rafiki | Albertina Nkhela | Understudy/Swing |
+| Rafiki | Bonita J. Hamilton | Understudy/Swing |
+| Rafiki | Brenda Mhlongo | Understudy/Swing |
+| Rafiki | Mpume Sikakane | Understudy/Swing |
+| Rafiki | Mukelisiwe Goba | Understudy/Swing |
+| Rafiki | Nteliseng Nkhela | Understudy/Swing |
+| Rafiki | Sindisiwe Nxumalo | Understudy/Swing |
+| Rafiki | Thandazile A. Soni | Understudy/Swing |
+| Rafiki | Thulisile Thusi | Understudy/Swing |
+| Rafiki | Yael Pineda-Hall | Understudy/Swing |
+| Rafiki, Nala | Selloane A. Nkhela | Understudy/Swing |
+| Rafiki, Sarabi | Sheryl McCallum | Understudy/Swing |
+| Rafiki, Sarabi | Zinhle Dube | Understudy/Swing |
 | Rafiki; Nala | Lindiwe Hlengwa | Understudy/Swing |
 | Sarabi | Camille M Brown | Understudy/Swing |
+| Sarabi | Daphne Marcelle Lee | Understudy/Swing |
+| Sarabi | Jean Michelle Grier | Understudy/Swing |
+| Sarabi, Nala, Shenzi | Kaylin Seckel | Understudy/Swing |
 | Sarabi; Shenzi | Vanessa A Jones | Understudy/Swing |
+| Scar | Jeff Binder | Understudy/Swing |
 | Scar | Kevin Bailey | Understudy/Swing |
+| Scar | Martin Kildare | Understudy/Swing |
+| Scar | Tony Freeman | Understudy/Swing |
+| Scar, Mufasa | Michael A. Henry | Understudy/Swing |
+| Scar, Pumbaa | Jack Koenig | Understudy/Swing |
+| Scar, Pumbaa | Mark Deklin | Understudy/Swing |
+| Scar, Pumbaa | Rod Thomas | Understudy/Swing |
+| Scar, Pumbaa | Jonathan Weir | Understudy/Swing |
+| Scar, Timon, Zazu | Thom Christopher Warren | Understudy/Swing |
 | Shenzi | Lana Gordon | Understudy/Swing |
+| Shenzi | Alicia Fisher | Understudy/Swing |
+| Shenzi | Antonia Raye | Understudy/Swing |
+| Shenzi | Tryphena Wade | Understudy/Swing |
+| Shenzi, Rafiki, Nala | Rema Webb | Understudy/Swing |
+| Shenzi, Sarabi, Nala | Kimberly Marable | Understudy/Swing |
 | Simba | Tim Hunter | Understudy/Swing |
+| Simba | Timothy Hunter | Understudy/Swing |
 | Simba | Christopher Jackson | Understudy/Swing |
+| Simba | Eric L Christian | Understudy/Swing |
+| Simba | Brandon Louis Matthieus | Understudy/Swing |
+| Simba | Gilbert Domally | Understudy/Swing |
+| Simba | Jeremy Noel | Understudy/Swing |
+| Simba | Michael Stiggers, Jr. | Understudy/Swing |
+| Simba | Terron Brooks | Understudy/Swing |
+| Simba, Banzai | Joel Karie | Understudy/Swing |
 | Swing | Lindiwe Dlamini | Understudy/Swing |
 | Swing | Nhlanhla Ngema | Understudy/Swing |
 | Swing | Rachel Tecora Tucker | Understudy/Swing |
 | Swing | Peter Anthony Moore | Understudy/Swing |
 | Swing; Ed | Frank Wright II | Understudy/Swing |
 | Swing; Nala | Sonya Leslie | Understudy/Swing |
+| Timon, Zazu | Ben Roseberry | Understudy/Swing |
+| Timon, Zazu | Enrique Segura | Understudy/Swing |
+| Timon, Zazu | Sam Linda | Understudy/Swing |
+| Understudy/Swing | T Shyvonne Stewart | Understudy/Swing |
+| Understudy/Swing | Christopher Freeman | Understudy/Swing |
+| Understudy/Swing | Alan Wiggins | Understudy/Swing |
+| Understudy/Swing | Cornelius Jones Jr. | Understudy/Swing |
+| Understudy/Swing | Duane Lee Holland | Understudy/Swing |
+| Understudy/Swing | Andrew Arrington | Understudy/Swing |
+| Understudy/Swing | James A. Pierce III | Understudy/Swing |
+| Understudy/Swing | Anthony Manough | Understudy/Swing |
+| Understudy/Swing | Kellen Stancil | Understudy/Swing |
+| Understudy/Swing | Arbender J Robinson | Understudy/Swing |
+| Understudy/Swing | Leonora Stapleton | Understudy/Swing |
+| Understudy/Swing | Leroy Church | Understudy/Swing |
+| Understudy/Swing | Lisa Nicole Wilkerson | Understudy/Swing |
+| Understudy/Swing | Rod Harrelson | Understudy/Swing |
+| Understudy/Swing | Angelica Edwards Patterson | Understudy/Swing |
+| Understudy/Swing | Cameron Amandus | Understudy/Swing |
+| Understudy/Swing | Devin Roberts | Understudy/Swing |
+| Understudy/Swing | Jacqueline Rene | Understudy/Swing |
+| Understudy/Swing | Sophia N. Stephens | Understudy/Swing |
+| Understudy/Swing | Youngsil Kim | Understudy/Swing |
+| Understudy/Swing | Abdul Latif | Understudy/Swing |
+| Understudy/Swing | Alia Kaché | Understudy/Swing |
+| Understudy/Swing | André Jackson | Understudy/Swing |
+| Understudy/Swing | Angelica Edwards | Understudy/Swing |
+| Understudy/Swing | Antwaun Holley | Understudy/Swing |
+| Understudy/Swing | Bravita Threatt | Understudy/Swing |
+| Understudy/Swing | Brian M. Love | Understudy/Swing |
+| Understudy/Swing | Christine Hollingsworth | Understudy/Swing |
+| Understudy/Swing | Christopher L. McKenzie Jr. | Understudy/Swing |
+| Understudy/Swing | C. Ross Edwards | Understudy/Swing |
+| Understudy/Swing | Dameka Hayes | Understudy/Swing |
+| Understudy/Swing | David Holbert | Understudy/Swing |
+| Understudy/Swing | Deidrea Halley | Understudy/Swing |
+| Understudy/Swing | Dennis Johnston | Understudy/Swing |
+| Understudy/Swing | Dennis Lue | Understudy/Swing |
+| Understudy/Swing | Derrick Spear | Understudy/Swing |
+| Understudy/Swing | Erika LaVonn | Understudy/Swing |
+| Understudy/Swing | Garland Days | Understudy/Swing |
+| Understudy/Swing | Gary Lewis | Understudy/Swing |
+| Understudy/Swing | Ian Yuri Gardner | Understudy/Swing |
+| Understudy/Swing | Izell O. Blunt | Understudy/Swing |
+| Understudy/Swing | Jacqueline Tate | Understudy/Swing |
+| Understudy/Swing | Jarred Bedgood | Understudy/Swing |
+| Understudy/Swing | Jason Lewis | Understudy/Swing |
+| Understudy/Swing | Jennifer Harrison Newman | Understudy/Swing |
+| Understudy/Swing | Jeremiah Tatum | Understudy/Swing |
+| Understudy/Swing | Keisha Laren Clarke Gray | Understudy/Swing |
+| Understudy/Swing | Kenny Ingram | Understudy/Swing |
+| Understudy/Swing | Kevin Ricardo Tate | Understudy/Swing |
+| Understudy/Swing | Kyle Lamar Mitchell | Understudy/Swing |
+| Understudy/Swing | Kyle R. Banks | Understudy/Swing |
+| Understudy/Swing | Kyle Wrentz | Understudy/Swing |
+| Understudy/Swing | LaMar Baylor | Understudy/Swing |
+| Understudy/Swing | Malcolm Miles Young | Understudy/Swing |
+| Understudy/Swing | Matthew Morgan | Understudy/Swing |
+| Understudy/Swing | Michelle Dorant | Understudy/Swing |
+| Understudy/Swing | Natalie Turner | Understudy/Swing |
+| Understudy/Swing | Paige Fraser-Hoffman | Understudy/Swing |
+| Understudy/Swing | Phylicia Pearl Mpasi | Understudy/Swing |
+| Understudy/Swing | Ross Edwards | Understudy/Swing |
+| Understudy/Swing | Samantha Barriento | Understudy/Swing |
+| Understudy/Swing | Sandy Alvarez | Understudy/Swing |
+| Understudy/Swing | Sean Bradford | Understudy/Swing |
+| Understudy/Swing | Sharron Lynn | Understudy/Swing |
+| Understudy/Swing | Sihle Ngema | Understudy/Swing |
+| Understudy/Swing | Sinclair Mitchell | Understudy/Swing |
+| Understudy/Swing | Sophina Brown | Understudy/Swing |
+| Understudy/Swing | Stephen Scott Wormley | Understudy/Swing |
+| Understudy/Swing | Tony James | Understudy/Swing |
+| Understudy/Swing | Torya | Understudy/Swing |
+| Understudy/Swing | TyNia René Brandon | Understudy/Swing |
+| Understudy/Swing | Willia-Noel Montague | Understudy/Swing |
+| Understudy/Swing | Youngsil Kent | Understudy/Swing |
 | Young Nala | Jennifer Josephs | Understudy/Swing |
+| Young Simba | Alberto Cruz Jr. | Understudy/Swing |
 | Young Simba | Kai Braithwaite | Understudy/Swing |
+| Zazu, Scar, Pumbaa | Michael Hollick | Understudy/Swing |
+| Zazu, Timon | Jeff Skowron | Understudy/Swing |
+| Zazu, Timon | Jeff Gurner | Understudy/Swing |
+| Zazu, Timon | Joshua Landay | Understudy/Swing |
+| Zazu, Timon | Robb Sapp | Understudy/Swing |
+| Zazu, Timon, Pumbaa | John E Brady | Understudy/Swing |
+| Zazu, Timon, Pumbaa | Jim Ferris | Understudy/Swing |
+| Zazu, Timon, Pumbaa | Rick Wasserman | Understudy/Swing |
 | Zazu; Timon | Kevin Cahoon | Understudy/Swing |
 | Zazu; Timon; Pumbaa | Danny Rutigliano | Understudy/Swing |
 
@@ -12520,13 +13757,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Vocal Score and Vocal Arrangements by | Lebo M |
 | Assistant Conductor | Rolando Morales-Matos, Tommy Igoe |
 | Associate Conductor | Alvin Hough Jr., Cherie Rosen, Karl Jurman |
 | Associate Music Supervisor | David Kreppel, Kathleen E Purvis |
 | Choral Director | Lebo M |
+| Composer | Elton John |
 | Conductor | Alvin Hough Jr., Cherie Rosen, Joseph Church, Karl Jurman |
+| Lyricist | Tim Rice |
 | Music Director | Alvin Hough Jr., Cherie Rosen, Joseph Church, Karl Jurman |
 | Music Supervisor | Clement Ishmael, David Kreppel, Sean Mayes |
+| Musical Director | Joseph Church |
 | Orchestrator | Bruce Fowler, David Metzger, Robert Elhai |
 | Vocal Arrangements | Lebo M |
 | composer | Elton John |
@@ -12560,28 +13801,42 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design by | Tracy Dorman |
 | Assistant Costume Designer | Tracy Dorman |
 | Assistant Hair & Makeup Design | Emilien Hogge, Laura Garcia |
 | Assistant Hair & Makeup Designer | Cheryl V. Thomas, Rowena Hume, Ute Mai |
+| Assistant Lighting Design by | Martin Vreeland |
 | Assistant Lighting Designer | Martin Vreeland |
 | Assistant Scenic Designer | Justin Arienti, Michael Fagin |
+| Assistant Sound Design by | Kai Harada |
 | Assistant Sound Designer | Hugh Sweeney, Kai Harada, Kevin Kennedy |
+| Associate Costume Design by | Mary Nemecek Peterson |
 | Associate Costume Designer | Jack Galloway, Mary Nemecek Peterson |
 | Associate Costume Designer (US) | Stacey Stephens |
 | Associate Hair & Makeup Designer | Ashley Roller, Carole Hancock, Rowena Hume, Ute Mai |
+| Associate Lighting Design by | Jeanne Koenig |
 | Associate Lighting Designer | Carolyn Wong, Jeanne Koenig |
 | Associate Mask & Puppet Designer | Louis Troisi, Mike Grimm, Sophie Jones |
+| Associate Scenic Design by | Jonathan Fensom, Peter Eastman |
 | Associate Scenic Designer | Jonathan Fensom, Peter Eastman |
 | Associate Sound Designer | John Shivers |
 | Costume Design | Julie Taymor |
+| Costume Designer | Julie Taymor |
 | Hair Design | Michael Ward |
+| Hair Designer | Michael Ward |
 | Lighting Design | Donald Holder |
 | Lighting Design Assistant | Karen Spahn |
+| Lighting Designer | Donald Holder |
 | Make-Up Design | Michael Ward |
+| Make-up Designer | Michael Ward |
 | Projection Art | Caterina Bertolotto |
 | Projection Design | Geoff Puckett |
+| Projection Designer | Geoff Puckett |
 | Scenic Design | Richard Hudson |
+| Scenic Design Assistant | Atkin Pace |
+| Scenic Designer | Richard Hudson |
 | Sound Design | Steve Canyon Kennedy, Tony Meola |
+| Sound Designer | Tony Meola |
 | assistant lighting designer | Martin Vreeland |
 | assistant sound designer | Kai Harada |
 | associate scenic designer | Peter Eastman |
@@ -12620,17 +13875,21 @@ No guest appearances recorded.
 | Associate Company Manager | Andrew Hollenbeck, Annie Schroeder, Christopher A. Recker, Fred Hemminger, Grace Murray, Heather Losey |
 | Associate General Manager | Alex Reyes, Caitlyn Thomson, Carly DiFulvio Allen, Kerry McGrath, Margie McGlone, Michael Height |
 | Associate Production Supervisor | Charles Underhill |
+| Automated Lighting Programmer | Aland Henderson |
 | Casting | ARC, Jay Binder, Mark Brandon |
 | Company Manager | Christopher A. Recker, Dave Ehle, Kathryn Frawley, Kendra Moore, Marshall Jones, Sammy Ledbetter, Steven Chaikelson, Thomas Schlenk |
 | Dance Captain | Alia Kaché, Aubrey Lynch II, Bravita Threatt, Christopher L. McKenzie Jr., Derrick Spear, Garland Days, Jennifer Harrison Newman, Keisha Laren Clarke Gray, Kellen Stancil, Natalie Turner, Paige Fraser-Hoffman, Sandy Alvarez, Torya, Willia-Noel Montague |
+| Electronic Drum Programmer | Tommy Igoe |
 | Fight Captain | Ray Mercer, Ryan Brooke Taylor, Steven Evan Washington |
 | General Manager | Alan Levey, Anne Quart, Michael Bolgar, Thomas Schlenk |
 | General Press Representative | Aperture Public Relations |
 | Interactive Marketing | 87AM, Situation Interactive |
 | Music Preparation | Chelsea Music Services, Inc., Donald Oliver, Evan Morris |
+| Musical Coordinator | Michael Keller |
+| New Amsterdam Theatre General Manager | Dana Amendola |
 | Orchestral Synthesizer Programmer | Christopher Ward |
 | Press Associate | Christine Olver |
-| Press Representative | Adriana Douzos, Chris Boneau, Colleen Hughes, Jackie Green, Patty Onagan |
+| Press Representative | Adriana Douzos, Boneau  Bryan Brown, Chris Boneau, Colleen Hughes, Jackie Green, Patty Onagan |
 | Production Stage Manager | Antonia Gianino, Elizabeth Burgess, Jeff Lee, Jimmie Lee Smith, Kathleen E Purvis, Lisa Dawn Cave, Ron Vodicka, Sherry Cohen, Theresa Bailey |
 | Production Supervisor | Charles Underhill, Holly R. Coombs, Jason Trubitt, Lisa Dawn Cave, Steve "Doc" Zorthian |
 | Senior Production Supervisor | Kathleen E Purvis |
@@ -12661,13 +13920,14 @@ No guest appearances recorded.
 | Additional Percussion Arrangements | Valerie Dee Naranjo |
 | Bass Trombone/Tuba | George Flynn, Morris Kainuma |
 | Cello | Bruce Wang, Diane Barere, Eliana Mendoza |
-| Concertmaster | Francisca Mendoza, Sean Carney |
+| Concertmaster | Claudia Hafer Tondi, Francisca Mendoza, Sean Carney |
 | Drums | Carter McLean, Tommy Igoe |
+| Electric Basses | Luico Hopper |
 | Flute/Clarinet/Bass Clarinet | Bob Keller, Robert DeBellis |
-| French Horn | Alexandra Cook, Daniel Grabois, Greg Smith, Jeff Scott, Kaitilin Mahoney, Kate Dennis, Patrick Milando |
+| French Horn | Alexandra Cook, Daniel Grabois, Greg Smith, Jeff Scott, Kait Mahony, Kaitilin Mahoney, Kate Dennis, Katie Dennis, Patrick Milando |
 | Guitar | John Benthal, Kevin Kuhn |
 | Keyboard Synthesizer | Cherie Rosen, Cynthia Kortman Westphal, Karl Jurman, Ted Baker |
-| Keyboard Synthesizers | Alvin Hough Jr. |
+| Keyboard Synthesizers | Alvin Hough Jr., Colin Welford, Karl Jurman |
 | Mallets/Percussion | Tom Brett, Valerie Dee Naranjo |
 | Percussion | Junior "Gabu" Wedderburn, Rolando Morales-Matos |
 | Trombone | Keith O'Quinn, Rock Ciccarone |
@@ -12819,6 +14079,7 @@ The chorus, dressed in colorful clothes with ornate bird puppets and kites, begi
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Lion King (musical)](https://en.wikipedia.org/wiki/The_Lion_King_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-lion-king-4761): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

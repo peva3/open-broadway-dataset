@@ -399,27 +399,27 @@ people:
       name: "Judy Chin"
       person_id: "60770"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Sara Jean Tosetti"
       person_id: "98633"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Vivien Leone"
       person_id: "108228"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Alex Neumann"
       person_id: "2527"
     - department: "design"
-      role: "Associate Make-Up Design"
+      role: "Associate Make-Up Design by"
       name: "Angela L. Johnson"
       person_id: "ibdbp-angelaljohnson"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Blake Palmer"
       person_id: "pbp-blakepalmer"
     - department: "design"
-      role: "Assistant Hair and Wig Design"
+      role: "Assistant Hair and Wig Design by"
       name: "Bekah Carey"
       person_id: "pbp-bekahcarey"
   producers:
@@ -538,6 +538,18 @@ people:
     - role: "Production Photographer"
       name: "Matthew Murphy"
       person_id: "pbp-matthewmurphy"
+    - role: "Moving Light Programmer"
+      name: "Caroline Chao"
+      person_id: "14905"
+    - role: "Moving Light Programmer"
+      name: "Colin Scott"
+      person_id: "ibdbp-colinscott"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
+    - role: "Musical Coordinator"
+      name: "Antoine Silverman"
+      person_id: "6293"
     - role: "Casting"
       name: "Adam Caldwell, CSA"
       person_id: "ibdbp-adamcaldwellcsa"
@@ -547,9 +559,6 @@ people:
     - role: "Casting"
       name: "Karyn Casl, CSA"
       person_id: "ibdbp-karyncaslcsa"
-    - role: "Press Representative"
-      name: "Polk  Co"
-      person_id: "90270"
   orchestra:
     - instrument: "Percussionist and Accordionist"
       performer: "Jianpeng Feng"
@@ -764,17 +773,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Hair and Wig Design | Bekah Carey |
+| Assistant Hair and Wig Design by | Bekah Carey |
 | Assistant Hair/Wig Designer | Bekah Carey |
-| Assistant Scenic Design | Blake Palmer |
+| Assistant Scenic Design by | Blake Palmer |
 | Assistant Scenic Designer | Blake Palmer |
-| Associate Costume Design | Sara Jean Tosetti |
+| Associate Costume Design by | Sara Jean Tosetti |
 | Associate Costume Designer | Sara Jean Tosetti |
-| Associate Lighting Design | Vivien Leone |
+| Associate Lighting Design by | Vivien Leone |
 | Associate Lighting Designer | Vivien Leone |
-| Associate Make-Up Design | Angela L. Johnson |
+| Associate Make-Up Design by | Angela L. Johnson |
 | Associate Make-up Designer | Angela Johnson |
-| Associate Sound Design | Alex Neumann |
+| Associate Sound Design by | Alex Neumann |
 | Associate Sound Designer | Alex Neumann |
 | Clive Owen Hair Design | Suzy Mazzarese-Allison |
 | Costume Design | Constance Hoffman |
@@ -823,9 +832,12 @@ No music credits recorded.
 | Fitness & Nutrition Coach | Joe Rosko |
 | General Manager | RichardsCliman Inc |
 | General Press Representative | Polk &amp; Co. |
-| Press Representative | Lauren Murphy, Matt Polk, Polk  Co, Tom D'Ambrosio |
+| Moving Light Programmer | Caroline Chao, Colin Scott |
+| Musical Coordinator | Antoine Silverman |
+| Press Representative | Lauren Murphy, Matt Polk, Tom D'Ambrosio |
 | Production Photographer | Matthew Murphy |
 | Production Stage Manager | Robert Bennett |
+| Technical Supervisor | Hudson Theatrical Associates |
 | general manager | RichardsCliman Inc |
 | general manager richards / climan, inc. | Tamar Climan |
 

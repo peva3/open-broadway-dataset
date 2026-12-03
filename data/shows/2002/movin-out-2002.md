@@ -538,6 +538,12 @@ people:
       start: null
       end: null
     - character: "Understudy/Swing"
+      performer: "Charlie Hodges"
+      person_id: "ibdbp-charliehodges"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
       performer: "Charlie Neshyba Hodges"
       person_id: "17225"
       covers: null
@@ -612,6 +618,12 @@ people:
     - character: "James"
       performer: "Chris Body"
       person_id: "ibdbp-chrisbody"
+      covers: null
+      start: null
+      end: null
+    - character: "Judy"
+      performer: "Melissa Downey"
+      person_id: "78095"
       covers: null
       start: null
       end: null
@@ -706,6 +718,10 @@ people:
       role: "Assistant Choreographer"
       name: "Scott Wise"
       person_id: "99089"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Scott Wise"
+      person_id: "99089"
     - department: "design"
       role: "sound designer"
       name: "Brian Ruggles"
@@ -793,7 +809,7 @@ people:
     - department: "design"
       role: "Associate Set Designer"
       name: "David Swayze"
-      person_id: "pbp-davidswayze"
+      person_id: "ibdbp-davidswayze"
     - department: "design"
       role: "Associate Costume Designer"
       name: "Rory Powers"
@@ -867,15 +883,15 @@ people:
       name: "Paul Huntley"
       person_id: "87708"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "David Swayze"
-      person_id: "pbp-davidswayze"
+      person_id: "ibdbp-davidswayze"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Rory Powers"
       person_id: "95897"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Jeanne Koenig"
       person_id: "53990"
     - department: "design"
@@ -883,39 +899,39 @@ people:
       name: "Aland Henderson"
       person_id: "1974"
     - department: "design"
-      role: "Associate Hair Design"
+      role: "Associate Hair Design by"
       name: "Amy Solomon"
       person_id: "4438"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Emily Beck"
       person_id: "30667"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Mitchell Bloom"
       person_id: "81186"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Michelle Habeck"
       person_id: "79423"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Hilary Manners"
       person_id: "46961"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Karen Spahn"
       person_id: "61836"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Thomas Hague"
       person_id: "pbp-thomashague"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Keith Parham"
       person_id: "63009"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Janet Smith"
       person_id: "52948"
     - department: "design"
@@ -1084,6 +1100,9 @@ people:
     - role: "Production Stage Manager"
       name: "Tom Bartlett"
       person_id: "105289"
+    - role: "Casting"
+      name: "Jay Binder Casting"
+      person_id: "ibdbp-jaybindercasting"
     - role: "Press Representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
@@ -1096,9 +1115,6 @@ people:
     - role: "Dance Press Representation"
       name: "Ellen Jacobs Associates"
       person_id: "ibdbp-ellenjacobsassociates"
-    - role: "Casting"
-      name: "Binder Casting"
-      person_id: "ibdbp-bindercasting"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
@@ -2609,6 +2625,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | James | Alexander Brady | Understudy/Swing |
 | James | Scott Fowler | Understudy/Swing |
 | James | Chris Body | Understudy/Swing |
+| Judy | Melissa Downey | Understudy/Swing |
 | Lead Vocals | Darren Holden | Understudy/Swing |
 | Lead Vocals | Paul Castree | Understudy/Swing |
 | Lead Vocals | Henry Haid | Understudy/Swing |
@@ -2636,6 +2653,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Understudy/Swing | Lorin Latarro | Understudy/Swing |
 | Understudy/Swing | Marty Lawson | Understudy/Swing |
 | Understudy/Swing | Ron Todorowski | Understudy/Swing |
+| Understudy/Swing | Charlie Hodges | Understudy/Swing |
 | Understudy/Swing | Christopher Body | Understudy/Swing |
 | Understudy/Swing | Ian Carney | Understudy/Swing |
 | Understudy/Swing | Mabel Modrono | Understudy/Swing |
@@ -2706,6 +2724,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Scott Wise |
 | Assistant Choreographer | Scott Wise |
 | Assistant Director | Scott Wise |
 | Choreographer | Twyla Tharp |
@@ -2717,23 +2736,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Mitchell Bloom |
+| Assistant Costume Design by | Mitchell Bloom |
 | Assistant Costume Designer | Mitchell Bloom |
-| Assistant Lighting Design | Hilary Manners, Karen Spahn, Keith Parham, Michelle Habeck, Thomas Hague |
+| Assistant Lighting Design by | Hilary Manners, Karen Spahn, Keith Parham, Michelle Habeck, Thomas Hague |
 | Assistant Lighting Designer | Hilary Manners, Karen Spahn, Keith Parham, Michelle Habeck, Thomas Hague |
-| Assistant Scenic Design | Emily Beck |
+| Assistant Scenic Design by | Emily Beck |
 | Assistant Set Designer | Emily Beck |
-| Assistant Sound Design | Janet Smith |
+| Assistant Sound Design by | Janet Smith |
 | Assistant Sound Designer | Janet Smith |
-| Associate Costume Design | Rory Powers |
+| Associate Costume Design by | Rory Powers |
 | Associate Costume Designer | Rory Powers |
-| Associate Hair Design | Amy Solomon |
+| Associate Hair Design by | Amy Solomon |
 | Associate Hair Designer | Amy Solomon |
-| Associate Lighting Design | Jeanne Koenig |
+| Associate Lighting Design by | Jeanne Koenig |
 | Associate Lighting Designer | Jeanne Koenig |
 | Associate Lighting Designer / Automated Lighting | Aland Henderson |
 | Associate Lighting Designer/Automated Lighting | Aland Henderson |
-| Associate Scenic Design | David Swayze |
+| Associate Scenic Design by | David Swayze |
 | Associate Set Designer | David Swayze |
 | Costume Design | Suzy Benzinger |
 | Costume Designer | Suzy Benzinger |
@@ -2776,7 +2795,7 @@ No guest appearances recorded.
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Jason Ferguson, Shelley Ott |
 | Assistant Stage Manager | Gregory Victor |
-| Casting | Binder Casting, Jay Binder, Sarah Prosser |
+| Casting | Jay Binder, Jay Binder Casting, Sarah Prosser |
 | Company Manager | Sean Free |
 | Dance Captain | Meg Paul, Rod McCune |
 | Dance Press Representation | Ellen Jacobs, Ellen Jacobs Associates |

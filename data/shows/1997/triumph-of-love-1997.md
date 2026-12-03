@@ -223,7 +223,7 @@ people:
       name: "Susan Birkenhead"
       person_id: "102034"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Bruce Coughlin"
       person_id: "13145"
     - department: "music"
@@ -407,7 +407,7 @@ people:
       name: "Brian Ronan"
       person_id: "12938"
     - department: "design"
-      role: "Wig & Hair Design by"
+      role: "Hair Designer"
       name: "Paul Huntley"
       person_id: "87708"
     - department: "design"
@@ -419,23 +419,23 @@ people:
       name: "B.J. Giwan"
       person_id: "ibdbp-bjgiwan"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Richard Jaris"
       person_id: "92854"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "David Weiner"
       person_id: "22412"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Fabio Toblini"
       person_id: "33355"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Philip Rosenberg"
       person_id: "89833"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Emile LaFargue"
       person_id: "30612"
     - department: "design"
@@ -576,6 +576,21 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Moving Light Programmer"
+      name: "Kim Grethen"
+      person_id: "63796"
+    - role: "Assistant Company Manager"
+      name: "Laura Janik Cronin"
+      person_id: "64938"
+    - role: "Technical Supervisor"
+      name: "Elliot Bertoni"
+      person_id: "ibdbp-elliotbertoni"
+    - role: "Technical Supervisor"
+      name: "Robert Shuck"
+      person_id: "ibdbp-robertshuck"
+    - role: "Technical Supervisor"
+      name: "Mary Duffe"
+      person_id: "pbp-maryduffe"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -968,10 +983,10 @@ No guest appearances recorded.
 | Lyricist | Susan Birkenhead |
 | Music Arrangements | Michael Kosarin |
 | Music Supervisor | Michael Kosarin |
-| Music orchestrated by | Bruce Coughlin |
 | Musical Director | Patrick Brady |
 | Musical Supervisor | Michael Kosarin |
 | Orchestrations | Bruce Coughlin |
+| Orchestrator | Bruce Coughlin |
 | associate conductor | Larry Spivack |
 | composer | Jeffrey Stock |
 | lyricist | Susan Birkenhead |
@@ -1002,20 +1017,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Fabio Toblini |
+| Assistant Costume Design by | Fabio Toblini |
 | Assistant Costume Designer | Fabio Toblini |
-| Assistant Lighting Design | Philip Rosenberg |
+| Assistant Lighting Design by | Philip Rosenberg |
 | Assistant Lighting Designer | Philip S Rosenberg |
-| Assistant Sound Design | Emile LaFargue |
+| Assistant Sound Design by | Emile LaFargue |
 | Assistant Sound Designer | Emile LaFargue |
 | Assistant to the Lighting Designer | Michael Gottlieb |
-| Associate Lighting Design | David Weiner |
+| Associate Lighting Design by | David Weiner |
 | Associate Lighting Designer | David Weiner |
-| Associate Scenic Design | Richard Jaris |
+| Associate Scenic Design by | Richard Jaris |
 | Associate Scenic Designer | Richard Jaris |
 | Costume Design | Catherine Zuber |
 | Costume Designer | Catherine Zuber |
 | Hair Design | Paul Huntley |
+| Hair Designer | Paul Huntley |
 | Lighting Design | Paul Gallo |
 | Lighting Designer | Paul Gallo |
 | Make-up Design | Ruth Pongstaphone |
@@ -1025,7 +1041,6 @@ No guest appearances recorded.
 | Scenic Designer | Heidi Ettinger |
 | Sound Design | Brian Ronan |
 | Sound Designer | Brian Ronan |
-| Wig & Hair Design by | Paul Huntley |
 | Wig Design | Paul Huntley |
 | assistant costume designer | Fabio Toblini |
 | assistant lighting designer | Philip S Rosenberg |
@@ -1054,11 +1069,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Assistant Company Manager | Laura Janik Cronin |
 | Assistant Stage Manager | Cori Gardner |
 | Casting | Jay Binder |
 | Company Manager | David Auster |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Aperture Public Relations |
+| Moving Light Programmer | Kim Grethen |
 | Music Preparation | Emily Grishman Music Preparation |
 | Musical Coordinator | John Miller |
 | Press Associate | Amy Jacobs, Andy Shearer, Jackie Green, John Barlow |
@@ -1068,7 +1085,7 @@ No guest appearances recorded.
 | Production Stage Manager | Arturo E Porazzi |
 | Stage Manager | Gary Mickelson |
 | Synthesizer Programmer | Bruce Samuels |
-| Technical Supervisor | Tech Production Services, Inc. |
+| Technical Supervisor | Elliot Bertoni, Mary Duffe, Robert Shuck, Tech Production Services, Inc. |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Laura Janik Cronin |
 | assistant stage manager | Cori Gardner |

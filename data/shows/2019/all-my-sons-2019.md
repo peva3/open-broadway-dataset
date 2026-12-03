@@ -310,7 +310,7 @@ people:
       name: "John Gromada"
       person_id: "57599"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Tom Watson"
       person_id: "105667"
     - department: "design"
@@ -318,27 +318,27 @@ people:
       name: "Tommy Kurzman"
       person_id: "105742"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Robert John Andrusko"
       person_id: "94313"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Daniel Urlie"
       person_id: "21082"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Travis McHale"
       person_id: "pbp-travismchale"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Timothy Reed"
       person_id: "105094"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Joel Abbott"
       person_id: "pbp-joelabbott"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Simon Harding"
       person_id: "pbp-simonharding"
   producers:
@@ -400,6 +400,9 @@ people:
     - role: "General Manager, Roundabout Theatre Company"
       name: "Sydney Beers"
       person_id: "102516"
+    - role: "Moving Light Programmer"
+      name: "Alex Fogel"
+      person_id: "2486"
     - role: "'All My Sons' General Manager"
       name: "Denise Cooper"
       person_id: "22954"
@@ -412,9 +415,6 @@ people:
     - role: "Casting"
       name: "Carrie Gardner C.S.A."
       person_id: "15108"
-    - role: "Press Representative"
-      name: "Polk  Co"
-      person_id: "90270"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
@@ -818,20 +818,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Simon Harding |
+| Assistant Lighting Design by | Simon Harding |
 | Assistant Lighting Designer | Simon Harding |
-| Associate Costume Design | Daniel Urlie |
+| Associate Costume Design by | Daniel Urlie |
 | Associate Costume Designer | Daniel Urlie |
-| Associate Lighting Design | Timothy Reed, Travis McHale |
+| Associate Lighting Design by | Timothy Reed, Travis McHale |
 | Associate Lighting Designer | Timothy Reed, Travis McHale |
-| Associate Scenic Design | Robert John Andrusko |
+| Associate Scenic Design by | Robert John Andrusko |
 | Associate Scenic Designer | Robert John Andrusko |
-| Associate Sound Design | Joel Abbott |
+| Associate Sound Design by | Joel Abbott |
 | Associate Sound Designer | Joel Abbott |
 | Costume Design | Jane Greenwood |
 | Costume Designer | Jane Greenwood |
 | Hair and Wig Design | Tom Watson |
-| Hair and Wig Design by | Tom Watson |
+| Hair and Wig Designer | Tom Watson |
 | Lighting Design | Natasha Katz |
 | Lighting Designer | Natasha Katz |
 | Make-up Designer | Tommy Kurzman |
@@ -869,7 +869,8 @@ No music credits recorded.
 | General Manager | Denise Cooper |
 | General Manager, Roundabout Theatre Company | Sydney Beers |
 | General Press Representative | Polk &amp; Co. |
-| Press Representative | Jeffrey Fauver, Jessica Johnson, Maral Chouljian, Matt Polk, Polk  Co |
+| Moving Light Programmer | Alex Fogel |
+| Press Representative | Jeffrey Fauver, Jessica Johnson, Maral Chouljian, Matt Polk |
 | Production Manager | Aurora Productions |
 | Production Photographer | Joan Marcus |
 | Production Properties Supervisor | Kathy FabianPropstar |

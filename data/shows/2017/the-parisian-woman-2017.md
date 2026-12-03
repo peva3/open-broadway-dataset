@@ -245,31 +245,31 @@ people:
       name: "Tommy Kurzman"
       person_id: "105742"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Erica Hemminger"
       person_id: "31299"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Daniel Urlie"
       person_id: "21082"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Gina Scherr"
       person_id: "40603"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Ken Goodwin"
       person_id: "pbp-kengoodwin"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Tony DiBernardo"
       person_id: "pbp-tonydibernardo"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Genevieve Beller"
       person_id: "pbp-genevievebeller"
     - department: "design"
-      role: "Assistant Projection Design"
+      role: "Assistant Projection Design by"
       name: "Brian McMullen"
       person_id: "pbp-brianmcmullen"
   producers:
@@ -361,15 +361,15 @@ people:
     - role: "Production Photographer"
       name: "Matthew Murphy"
       person_id: "pbp-matthewmurphy"
+    - role: "Lighting Programmer"
+      name: "Chelsea Zalikowski"
+      person_id: "ibdbp-chelseazalikowski"
     - role: "General Manager"
-      name: "FGTM/Joe Watson"
+      name: "FGTM / Joe Watson"
       person_id: "ibdbp-fgtmjoewatson"
-    - role: "Props Supervisor"
-      name: "Kathy Fabian"
-      person_id: "62715"
-    - role: "Props Supervisor"
-      name: "Propstar"
-      person_id: "ibdbp-propstar"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
     - role: "Casting"
       name: "William Cantler CSA"
       person_id: "110357"
@@ -379,6 +379,15 @@ people:
     - role: "Interactive Marketing"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Vocal Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
+    - role: "Props Supervisor"
+      name: "Kathy Fabian"
+      person_id: "62715"
+    - role: "Props Supervisor"
+      name: "Propstar"
+      person_id: "ibdbp-propstar"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -601,19 +610,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Genevieve Beller |
+| Assistant Costume Design by | Genevieve Beller |
 | Assistant Costume Designer | Genevieve Beller |
-| Assistant Projection Design | Brian McMullen |
+| Assistant Projection Design by | Brian McMullen |
 | Assistant Projection Designer | Brian McMullen |
-| Assistant Scenic Design | Tony DiBernardo |
+| Assistant Scenic Design by | Tony DiBernardo |
 | Assistant Scenic Designer | Tony DiBernardo |
-| Associate Costume Design | Daniel Urlie |
+| Associate Costume Design by | Daniel Urlie |
 | Associate Costume Designer | Daniel Urlie |
-| Associate Lighting Design | Gina Scherr |
+| Associate Lighting Design by | Gina Scherr |
 | Associate Lighting Designer | Gina Scherr |
-| Associate Scenic Design | Erica Hemminger |
+| Associate Scenic Design by | Erica Hemminger |
 | Associate Scenic Designer | Erica Hemminger |
-| Associate Sound Design | Ken Goodwin |
+| Associate Sound Design by | Ken Goodwin |
 | Associate Sound Designer | Ken Goodwin |
 | Costume Design | Jane Greenwood |
 | Costume Designer | Jane Greenwood |
@@ -657,13 +666,16 @@ No music credits recorded.
 | Associate Props Supervisor | John Estep |
 | Casting | Telsey + Company, William Cantler, William Cantler CSA |
 | Company Manager | Sammy Ledbetter |
-| General Manager | FGTM/Joe Watson |
+| General Manager | FGTM / Joe Watson |
 | General Press Representative | Aperture Public Relations, Boneau  Bryan Brown, Chris Boneau, Jackie Green, Michelle Farabaugh |
 | Interactive Marketing | Serino Coyne |
+| Lighting Programmer | Chelsea Zalikowski |
 | Production Photographer | Matthew Murphy |
 | Production Stage Manager | Charles M. Turner III |
 | Props Supervisor | Kathy Fabian, Kathy FabianPropstar, Propstar |
 | Stage Manager | William H Lang |
+| Technical Supervisor | Hudson Theatrical Associates |
+| Vocal Coach | Kate Wilson |
 | Voice Coach | Kate Wilson |
 
 ## Orchestra

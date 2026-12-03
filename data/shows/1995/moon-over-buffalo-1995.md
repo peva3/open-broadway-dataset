@@ -154,8 +154,8 @@ people:
       start: null
       end: null
     - character: "Charlotte Hay, Ethel"
-      performer: "Jane Trese"
-      person_id: "52783"
+      performer: "Jane Sell Trese"
+      person_id: "ibdbp-janeselltrese"
       covers: null
       start: null
       end: null
@@ -278,6 +278,30 @@ people:
       role: "Ms. Burnett's Make-up Designed by"
       name: "Kate Best"
       person_id: "61989"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Joel Reynolds"
+      person_id: "56605"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Jason Kantrowitz"
+      person_id: "53142"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Scott Traugott"
+      person_id: "99074"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Jason P Krueger"
+      person_id: "53169"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Richard Jaris"
+      person_id: "92854"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Matthew Bliss"
+      person_id: "pbp-matthewbliss"
   producers:
     - role: "producer"
       name: "Elizabeth Williams"
@@ -312,9 +336,6 @@ people:
     - role: "Producer"
       name: "DLT Entertainment, Ltd"
       person_id: "ibdbp-dltentertainmentltd"
-    - role: "Associate Producer"
-      name: "James J Jundt"
-      person_id: "51693"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -397,6 +418,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
+    - role: "Promotions"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -767,7 +791,7 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
-| Charlotte Hay, Ethel | Jane Trese | Understudy/Swing |
+| Charlotte Hay, Ethel | Jane Sell Trese | Understudy/Swing |
 | Charlotte Hay; Ethel | Janie Sell | Understudy/Swing |
 | Eileen; Rosalind | Lannyl Stephens | Understudy/Swing |
 | George Hay; Richard Maynard | Richard Poe | Understudy/Swing |
@@ -802,11 +826,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Scott Traugott |
+| Assistant Costume Design by | Scott Traugott |
 | Assistant Lighting Designer | Benjamin Pearcy |
 | Assistant Scenic Design | Matthew Bliss, Richard Jaris |
+| Assistant Scenic Design by | Matthew Bliss, Richard Jaris |
 | Assistant Sound Design | Jason P Krueger |
+| Assistant Sound Design by | Jason P Krueger |
 | Associate Lighting Design | Jason Kantrowitz |
+| Associate Lighting Design by | Jason Kantrowitz |
 | Associate Scenic Design | Joel Reynolds |
+| Associate Scenic Design by | Joel Reynolds |
 | Costume Design | Bob Mackie |
 | Costume Designer | Bob Mackie |
 | Lighting Design | Ken Billington |
@@ -826,7 +855,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Jack Cullen, James J Jundt, James R. Jundt |
+| Associate Producer | Jack Cullen, James R. Jundt |
 | Producer | DLT Entertainment, DLT Entertainment, Ltd, Elizabeth Williams, Hal Luftig, Heidi Ettinger, Heidi Landesman, Jujamcyn Theaters |
 | associate producer | James J Jundt |
 | producer | Elizabeth Williams |
@@ -846,7 +875,7 @@ No guest appearances recorded.
 | Production Manager | Peter Fulbright |
 | Production Properties | Laura Koch |
 | Production Supervisor | Steven Beckler |
-| Promotions | Aperture Public Relations, Scott Walton |
+| Promotions | Aperture Public Relations, Boneau  Bryan Brown, Scott Walton |
 | Stage Manager | Tom Capps |
 | advertising | Inc. Serino Coyne |
 | company manager | Richard Biederman |

@@ -118,6 +118,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Arnold Burns"
+      performer: "Peter Van Wagner"
+      person_id: "pbp-petervanwagner"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -222,7 +228,7 @@ people:
       name: "Richard Dunning"
       person_id: "92677"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
   producers:
@@ -436,6 +442,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Albert Amundson; Leo Herman | Jason Huber | Understudy/Swing |
+| Arnold Burns | Peter Van Wagner | Understudy/Swing |
 | Murray Burns | John Procaccino | Understudy/Swing |
 | Nick Burns | Tré Roy | Understudy/Swing |
 | Sandra Markowitz | Jackie Apodaca | Understudy/Swing |
@@ -475,7 +482,7 @@ No music credits recorded.
 | Costume Design | Jennifer Von+Mayrhauser |
 | Costume Designer | Jennifer Von+Mayrhauser |
 | Hair and Wig Design | Paul Huntley |
-| Hair and Wig Design by | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Rui Rita |
 | Lighting Designer | Rui Rita |
 | Scenic Design | Ben Edwards, Henry Dunn |

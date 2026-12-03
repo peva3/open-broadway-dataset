@@ -254,6 +254,9 @@ people:
     - role: "Company Manager"
       name: "Sean Free"
       person_id: "99131"
+    - role: "Technical Supervisor"
+      name: "Unitech Productions, Inc."
+      person_id: "ibdbp-unitechproductionsinc"
     - role: "Assistant Stage Manager"
       name: "Tom Taylor"
       person_id: "105634"
@@ -694,6 +697,7 @@ No music credits recorded.
 | Production Manager | Patrick Molony |
 | Production Stage Manager | David O'Brien |
 | Stage Manager | Tom Taylor |
+| Technical Supervisor | Unitech Productions, Inc. |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Tom Taylor |
 | casting | Jay Binder |

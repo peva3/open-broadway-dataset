@@ -1120,27 +1120,27 @@ people:
       name: "Mat Eisenstein"
       person_id: "76504"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Wayne Barker"
       person_id: "109587"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Brad Haak"
       person_id: "12570"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Larry Hochman"
       person_id: "64720"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Laura Karpman"
       person_id: "pbp-laurakarpman"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "David Siegel"
       person_id: "22287"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Michael Starobin"
       person_id: "79203"
     - department: "music"
@@ -1176,7 +1176,7 @@ people:
       name: "Collette Simmons"
       person_id: "19370"
     - department: "direction"
-      role: "Assistant Choreographer"
+      role: "Assistant Choreographed by"
       name: "Collette Simmons"
       person_id: "19370"
     - department: "direction"
@@ -1189,6 +1189,10 @@ people:
       person_id: "15663"
     - department: "design"
       role: "Assistant Lighting Design"
+      name: "Cecilia Durbin"
+      person_id: "15663"
+    - department: "design"
+      role: "Assistant Lighting Design by"
       name: "Cecilia Durbin"
       person_id: "15663"
   producers:
@@ -1753,9 +1757,9 @@ No guest appearances recorded.
 | Composer | Stephen Sondheim |
 | Conductor | Kevin Stites |
 | Lyricist | Stephen Sondheim |
-| Music orchestrated by | Brad Haak, David Siegel, Larry Hochman, Laura Karpman, Michael Starobin, Wayne Barker |
 | Musical Director | Kevin Stites |
 | Orchestrations | Brad Haak, Dave Siegel, Larry Hochman, Laura Karpman, Michael Starobin, Wayne Barker |
+| Orchestrator | Brad Haak, David Siegel, Larry Hochman, Laura Karpman, Michael Starobin, Wayne Barker |
 | The Young People's Chorus of New York City Music Director | Francisco Nunez |
 | composer | Stephen Sondheim |
 | conductor | Kevin Stites |
@@ -1766,7 +1770,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Choreographer | Collette Simmons |
+| Assistant Choreographed by | Collette Simmons |
 | Associate Choreographer | Collette Simmons |
 | Associate Chorus Director | Annbritt duChateau |
 | Choreographic Advisor | Lisa Shriver |
@@ -1779,6 +1783,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Design | Cecilia Durbin |
+| Assistant Lighting Design by | Cecilia Durbin |
 | assistant lighting designer | Cecilia Durbin |
 
 ## Producing and Management

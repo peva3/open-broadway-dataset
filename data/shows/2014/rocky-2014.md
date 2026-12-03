@@ -618,6 +618,10 @@ people:
       role: "Choreographer"
       name: "Kelly Devine"
       person_id: "63080"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Marcos Santana"
+      person_id: "72215"
     - department: "design"
       role: "scenic designer"
       name: "Chris Barreca"
@@ -723,35 +727,35 @@ people:
       name: "Harold Mertens"
       person_id: "43372"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Mary Hamrick"
       person_id: "75835"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Jacob A Climer"
       person_id: "50861"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Caroline Chao"
       person_id: "14905"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Garth Helm"
       person_id: "37664"
     - department: "design"
-      role: "Associate Wig Design"
+      role: "Associate Wig Design by"
       name: "Rick Caroto"
       person_id: "pbp-rickcaroto"
     - department: "design"
-      role: "Associate Make-Up Design"
+      role: "Associate Make-Up Design by"
       name: "Rick Caroto"
       person_id: "pbp-rickcaroto"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Justin Hall"
       person_id: "61571"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Brandon Baker"
       person_id: "12644"
   producers:
@@ -848,15 +852,6 @@ people:
     - role: "Producer"
       name: "Metro-Goldwyn-Mayer"
       person_id: "ibdbp-metrogoldwynmayer"
-    - role: "Producer"
-      name: "James L. Nederlander/Terry Allen Kramer"
-      person_id: "ibdbp-jameslnederlanderterryallenkramer"
-    - role: "Producer"
-      name: "Scott Delman"
-      person_id: "98955"
-    - role: "Producer"
-      name: "JFL Theatricals/Judith Ann Abrams"
-      person_id: "ibdbp-jfltheatricalsjudithannabrams"
   crew:
     - role: "general manager"
       name: "Bespoke Theatricals"
@@ -923,7 +918,7 @@ people:
       person_id: "62142"
     - role: "Associate General Manager"
       name: "David Roth"
-      person_id: "pbp-davidroth"
+      person_id: "ibdbp-davidroth"
     - role: "Company Manager"
       name: "Kate Egan"
       person_id: "pbp-kateegan"
@@ -954,18 +949,27 @@ people:
     - role: "Production Photographer"
       name: "Matthew Murphy"
       person_id: "pbp-matthewmurphy"
+    - role: "Moving Lighting Programmer"
+      name: "Victor Seastone"
+      person_id: "107234"
     - role: "General Manager"
       name: "Bespoke Theatricals"
       person_id: "10137"
+    - role: "Production Supervisor"
+      name: "Jake Bell"
+      person_id: "51083"
+    - role: "Production Supervisor"
+      name: "Lily Twining"
+      person_id: "67674"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "Casting"
       name: "Jim Carnahan C.S.A."
       person_id: "55455"
     - role: "Casting"
       name: "Carrie Gardner C.S.A."
       person_id: "15108"
-    - role: "General Press Representative"
-      name: "Polk  Co"
-      person_id: "90270"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
@@ -975,6 +979,9 @@ people:
     - role: "Interactive Marketing"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
+    - role: "Assistant Dance Captain"
+      name: "Vince Oddo"
+      person_id: "107384"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -1794,6 +1801,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Lillian King |
+| Associate Choreographed by | Marcos Santana |
 | Associate Choreographer | Marcos Santana |
 | Associate Director | Ian Unterman |
 | Associate Fight Choreographer | Patrick McCollum |
@@ -1811,23 +1819,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Justin Hall |
+| Assistant Costume Design by | Justin Hall |
 | Assistant Costume Designer | Justin Hall |
-| Assistant Lighting Design | Brandon Baker |
+| Assistant Lighting Design by | Brandon Baker |
 | Assistant Lighting Designer | Brandon Baker |
 | Assistant Video Designer | C. Andrew Bauer |
-| Associate Costume Design | Jacob A Climer |
+| Associate Costume Design by | Jacob A Climer |
 | Associate Costume Designer | Jacob A Climer |
-| Associate Lighting Design | Caroline Chao |
+| Associate Lighting Design by | Caroline Chao |
 | Associate Lighting Designer | Caroline Chao |
-| Associate Make-Up Design | Rick Caroto |
-| Associate Scenic Design | Mary Hamrick |
+| Associate Make-Up Design by | Rick Caroto |
+| Associate Scenic Design by | Mary Hamrick |
 | Associate Scenic Designer | Mary Hamrick |
-| Associate Sound Design | Garth Helm |
+| Associate Sound Design by | Garth Helm |
 | Associate Sound Designer | Garth Helm |
 | Associate Special Effects Designer | Erin Kennedy Lunsford |
 | Associate Video Designer | Sarah Jakubasz |
-| Associate Wig Design | Rick Caroto |
+| Associate Wig Design by | Rick Caroto |
 | Associate Wig and Make-up Designer | Rick Caroto |
 | Costume Design | David Zinn |
 | Costume Designer | David Zinn |
@@ -1852,7 +1860,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Barbara Darwall, Michael Hildebrandt |
 | Executive Producer | Adam Silberman, Eric Cornell |
-| Producer | Anita Waxman, Bill Taylor, Cheryl Wiesenfeld, Chunsoo Shin, JFL Theatricals/Judith Ann Abrams, James L Nederlander, James L. Nederlander/Terry Allen Kramer, Jane Bergère, Joop Van+Den+Ende, Joshua Goodman, Judith Ann Abrams, Just+For+Laughs+Theatricals, Kevin King Templeton, Latitude Link, Lauren Stevens, Lucky Champions, Metro-Goldwyn-Mayer, Metro-Goldwyn-Mayer Inc., Roy Furman, Scott Delman, Scott M. Delman, Stage Entertainment, Stage Entertainment USA, Inc., Sylvester Stallone, Terry Allen Kramer, The Shubert Organization, Zane Tankel |
+| Producer | Anita Waxman, Bill Taylor, Cheryl Wiesenfeld, Chunsoo Shin, James L Nederlander, Jane Bergère, Joop Van+Den+Ende, Joshua Goodman, Judith Ann Abrams, Just+For+Laughs+Theatricals, Kevin King Templeton, Latitude Link, Lauren Stevens, Lucky Champions, Metro-Goldwyn-Mayer, Metro-Goldwyn-Mayer Inc., Roy Furman, Scott M. Delman, Stage Entertainment, Stage Entertainment USA, Inc., Sylvester Stallone, Terry Allen Kramer, The Shubert Organization, Zane Tankel |
 | associate producer | Michael Hildebrandt |
 | executive producer | Adam Silberman |
 | producer | Cheryl Wiesenfeld |
@@ -1863,6 +1871,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | SPOTCo, Inc. |
 | Advertising/Marketing | SpotCo |
+| Assistant Dance Captain | Vince Oddo |
 | Assistant Stage Manager | Kelly Stillwell, Kevin Bertolacci |
 | Assistant Synth Programmer | Taylor Williams, Tim Crook |
 | Assistant to John Miller | Jennifer Coolbaugh |
@@ -1874,13 +1883,16 @@ No guest appearances recorded.
 | Dialect Coach | Kate Wilson |
 | Fight Captain | Vince Oddo |
 | General Manager | Bespoke Theatricals |
-| General Press Representative | Polk  Co, Polk &amp; Co. |
+| General Press Representative | Polk &amp; Co. |
 | Interactive Marketing | SPOTCo, Inc. |
 | Marketing | SPOTCo, Inc. |
+| Moving Lighting Programmer | Victor Seastone |
 | Music Copyist | Emily Grishman |
+| Musical Coordinator | John Miller |
 | Press Representative | Frances White, Matt Polk, Sasha Pensanti, Tom D'Ambrosio |
 | Production Photographer | Matthew Murphy |
 | Production Stage Manager | Lisa Dawn Cave |
+| Production Supervisor | Jake Bell, Lily Twining |
 | Stage Manager | Charles Underhill |
 | Synthesizer Programmer | Randy Cohen |
 | VP Marketing & Communications | Michele Groner |

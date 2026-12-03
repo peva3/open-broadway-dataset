@@ -311,7 +311,7 @@ people:
       name: "Bryan Louiselle"
       person_id: "13304"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Dick Lieb"
       person_id: "23497"
     - department: "writing"
@@ -344,6 +344,14 @@ people:
       person_id: "106047"
     - department: "direction"
       role: "Assistant Choreographer"
+      name: "Aiko Nakasone"
+      person_id: "1444"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Tracey Langran"
+      person_id: "106047"
+    - department: "direction"
+      role: "Assistant Choreographed by"
       name: "Aiko Nakasone"
       person_id: "1444"
     - department: "design"
@@ -455,7 +463,15 @@ people:
       name: "Howard Werner"
       person_id: "47564"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Associate Scenic Design by"
+      name: "Andy Warfel"
+      person_id: "4917"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Zhanna Gurvich"
+      person_id: "112587"
+    - department: "design"
+      role: "Assistant Scenic Design by"
       name: "Deborah Griboff"
       person_id: "ibdbp-deborahgriboff"
   producers:
@@ -1008,10 +1024,10 @@ No guest appearances recorded.
 | Assistant Musical Supervisor | Jan Rosenberg |
 | Associate Conductor | Grant Sturiale |
 | Conductor | Bryan Louiselle |
-| Music orchestrated by | Dick Lieb |
 | Musical Director | Bryan Louiselle |
 | Musical Supervisor | Donald Pippin |
 | Orchestrations | Dick Lieb |
+| Orchestrator | Dick Lieb |
 | Vocal Arrangements | Bryan Louiselle, Donald Pippin |
 | Vocal arrangements by | Bryan Louiselle, Donald Pippin |
 | associate conductor | Grant Sturiale |
@@ -1024,6 +1040,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Aiko Nakasone, Tracey Langran |
 | Assistant Choreographer | Aiko Nakasone, Tracey Langran |
 | Assistant Director | Tripp Phillips |
 | Choreographer | Wayne Cilento |
@@ -1036,10 +1053,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Susan Ruddie, Thom Heyer |
-| Assistant Scenic Design | Deborah Griboff, Zhanna Gurvich |
+| Assistant Scenic Design | Zhanna Gurvich |
+| Assistant Scenic Design by | Deborah Griboff, Zhanna Gurvich |
 | Associate Costume Design | Marcia K McDonald |
 | Associate Lighting Design | Benjamin Pearcy |
 | Associate Scenic Design | Andy Warfel |
+| Associate Scenic Design by | Andy Warfel |
 | Associate Sound Design | Janet Smith |
 | Costume Design | Ann Hould Ward |
 | Costume Designer | Ann Hould Ward |

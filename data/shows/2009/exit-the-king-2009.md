@@ -238,9 +238,21 @@ people:
       name: "Russell Goldsmith"
       person_id: "96949"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Scenic Design by"
+      name: "Ted LeFevre"
+      person_id: "pbp-tedlefevre"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Barry Doss"
+      person_id: "8525"
+    - department: "design"
+      role: "Associate Lighting Design by"
       name: "Dan Walker"
       person_id: "20766"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Joanna Lynne Staub"
+      person_id: "56090"
   producers:
     - role: "producer"
       name: "Carole Winter"
@@ -294,17 +306,11 @@ people:
       name: "Ronnie Planalp"
       person_id: "pbp-ronnieplanalp"
     - role: "Producer"
-      name: "Tulchin/Bartner"
+      name: "Tulchin / Bartner"
       person_id: "ibdbp-tulchinbartner"
     - role: "Producer"
-      name: "The Weinstein Company/Norton Herrick"
+      name: "The Weinstein Company / Norton Herrick"
       person_id: "ibdbp-theweinsteincompanynortonherrick"
-    - role: "Producer"
-      name: "Michael Edwards & Carole Winter"
-      person_id: "ibdbp-michaeledwardscarolewinter"
-    - role: "Producer"
-      name: "Daniel Sparrow/Mike Walsh"
-      person_id: "ibdbp-danielsparrowmikewalsh"
   crew:
     - role: "company manager"
       name: "Adam Miller"
@@ -801,9 +807,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Costume Design | Barry Doss |
-| Associate Lighting Design | Dan Walker, Daniel L. Walker |
+| Associate Costume Design by | Barry Doss |
+| Associate Lighting Design | Daniel L. Walker |
+| Associate Lighting Design by | Dan Walker |
 | Associate Scenic Design | Ted LeFevre |
+| Associate Scenic Design by | Ted LeFevre |
 | Associate Sound Design | Joanna Lynne Staub |
+| Associate Sound Design by | Joanna Lynne Staub |
 | Costume Design | Dale Ferguson |
 | Costume Designer | Dale Ferguson |
 | Lighting Design | Damien Cooper |
@@ -825,7 +835,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Ronnie Planalp |
-| Producer | Carole Winter, Daniel Sparrow, Daniel Sparrow/Mike Walsh, Howard Panter, John Frost, Jon B Platt, Michael Edwards, Michael Edwards & Carole Winter, Mike Walsh, Norton Herrick, Robert Fox, Scott Rudin, Stuart Thompson, The Shubert Organization, The Weinstein Company/Norton Herrick, Tulchin/Bartner, TulchinBartner Productions, Weinstein Live Entertainment |
+| Producer | Carole Winter, Daniel Sparrow, Howard Panter, John Frost, Jon B Platt, Michael Edwards, Mike Walsh, Norton Herrick, Robert Fox, Scott Rudin, Stuart Thompson, The Shubert Organization, The Weinstein Company / Norton Herrick, Tulchin / Bartner, TulchinBartner Productions, Weinstein Live Entertainment |
 | producer | Carole Winter |
 | producer/commissioner (original) | Malthouse Melbourne |
 

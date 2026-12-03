@@ -30,42 +30,42 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Sganarelle brother to Ariste and guardian to Isabelle"
+    - character: "Sganarelle (brother to Ariste and guardian to Isabelle)"
       performer: "Brian Bedford"
       person_id: "12802"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Ergaste valet to Valère"
+    - character: "Ergaste (valet to Valère)"
       performer: "David Aaron Baker"
       person_id: "21471"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Lisette maid to Léonor"
+    - character: "Lisette (maid to Léonor)"
       performer: "Suzanne Bertish"
       person_id: "102304"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Isabelle Léonor's sister and Sganarelle's ward"
+    - character: "Isabelle (Léonor's sister and Sganarelle's ward)"
       performer: "Patricia Dunnock"
       person_id: "86972"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Léonor Isabelle's sister and Ariste's ward"
+    - character: "Léonor (Isabelle's sister and Ariste's ward)"
       performer: "Cheryl Gaysunas"
       person_id: "17501"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Valère Isabelle's lover"
+    - character: "Valère (Isabelle's lover)"
       performer: "Malcolm Gets"
       person_id: "71761"
       billing: null
@@ -79,7 +79,7 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ariste guardian to Léonor"
+    - character: "Ariste (guardian to Léonor)"
       performer: "Remak Ramsay"
       person_id: "92101"
       billing: null
@@ -144,6 +144,10 @@ people:
       role: "playwright"
       name: "Molière"
       person_id: "81485"
+    - department: "writing"
+      role: "Writer"
+      name: "Molière"
+      person_id: "81485"
     - department: "direction"
       role: "Director"
       name: "Michael Langham"
@@ -194,6 +198,9 @@ people:
     - role: "Production Stage Manager"
       name: "Lori M Doyle"
       person_id: "68648"
+    - role: "Production Supervisor"
+      name: "Jay Adler"
+      person_id: "53230"
     - role: "Stage Manager"
       name: "Jana Llynn"
       person_id: "ibdbp-janallynn"
@@ -203,6 +210,9 @@ people:
     - role: "General Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "Dialect Coach"
+      name: "Robert Neff Williams"
+      person_id: "pbp-robertneffwilliams"
     - role: "Advertising"
       name: "Nappi / Eliran Advertising, Ltd."
       person_id: "pbp-nappieliranadvertisingltd"
@@ -334,16 +344,16 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Ariste guardian to Léonor | Remak Ramsay |
+| Ariste (guardian to Léonor) | Remak Ramsay |
 | Attendant | Jeff Stafford |
-| Ergaste valet to Valère | David Aaron Baker |
-| Isabelle Léonor's sister and Sganarelle's ward | Patricia Dunnock |
-| Lisette maid to Léonor | Suzanne Bertish |
-| Léonor Isabelle's sister and Ariste's ward | Cheryl Gaysunas |
+| Ergaste (valet to Valère) | David Aaron Baker |
+| Isabelle (Léonor's sister and Sganarelle's ward) | Patricia Dunnock |
+| Lisette (maid to Léonor) | Suzanne Bertish |
+| Léonor (Isabelle's sister and Ariste's ward) | Cheryl Gaysunas |
 | Magistrate | Reg Rogers |
 | Notary | Denis Holmes |
-| Sganarelle brother to Ariste and guardian to Isabelle | Brian Bedford |
-| Valère Isabelle's lover | Malcolm Gets |
+| Sganarelle (brother to Ariste and guardian to Isabelle) | Brian Bedford |
+| Valère (Isabelle's lover) | Malcolm Gets |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -401,8 +411,10 @@ No music credits recorded.
 | Advertising | Nappi / Eliran Advertising, Ltd. |
 | Casting | Pat McCorkle |
 | Company Manager | Denys Baker |
+| Dialect Coach | Robert Neff Williams |
 | General Press Representative | Boneau  Bryan Brown |
 | Production Stage Manager | Lori M Doyle |
+| Production Supervisor | Jay Adler |
 | Roundabout General Manager | Ellen Richard |
 | Stage Manager | Jana Llynn |
 

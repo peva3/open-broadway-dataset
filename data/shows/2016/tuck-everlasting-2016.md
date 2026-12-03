@@ -393,10 +393,50 @@ people:
       role: "Orchestrations"
       name: "John Clancy"
       person_id: "57126"
+    - department: "music"
+      role: "Composer"
+      name: "Chris Miller"
+      person_id: "17742"
+    - department: "music"
+      role: "Lyricist"
+      name: "Nathan Tysen"
+      person_id: "83952"
+    - department: "music"
+      role: "Orchestrator"
+      name: "John Clancy"
+      person_id: "57126"
+    - department: "music"
+      role: "Musical Director"
+      name: "Mary Mitchell Campbell"
+      person_id: "76121"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Chris Miller"
+      person_id: "17742"
+    - department: "music"
+      role: "Dance music arrangements by"
+      name: "David Chase"
+      person_id: "21615"
+    - department: "music"
+      role: "Associate Musical Director"
+      name: "Nils-Petter Ankarblom"
+      person_id: "pbp-nilspetterankarblom"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Rob Berman"
+      person_id: "93584"
     - department: "writing"
       role: "bookwriter"
       name: "Claudia Shear"
       person_id: "18861"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Claudia Shear"
+      person_id: "18861"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Tim Federle"
+      person_id: "104943"
     - department: "direction"
       role: "director"
       name: "Casey Nicholaw"
@@ -425,6 +465,10 @@ people:
       role: "Fight Director"
       name: "David Anzuelo"
       person_id: "pbp-davidanzuelo"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Stacey Todd Holt"
+      person_id: "100750"
     - department: "design"
       role: "sound design"
       name: "Brian Ronan"
@@ -499,6 +543,66 @@ people:
       person_id: "pbp-robertsambrato"
     - department: "design"
       role: "Assistant Hair Designer"
+      name: "Sarah Levine"
+      person_id: "pbp-sarahlevine"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Walt Spangler"
+      person_id: "108898"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Gregg Barnes"
+      person_id: "41930"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Josh Marquette"
+      person_id: "60315"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Milagros Medina Cerdeira"
+      person_id: "79680"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Mary Hamrick"
+      person_id: "75835"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Sky Switser"
+      person_id: "100399"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Anthony Pearson"
+      person_id: "6235"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Cody Spencer"
+      person_id: "19254"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Alexander Cole Gottlieb"
+      person_id: "pbp-alexandercolegottlieb"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "James Nguyen"
+      person_id: "pbp-jamesnguyen"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Clare Wasserman"
+      person_id: "ibdbp-clarewasserman"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Robert Sambrato"
+      person_id: "pbp-robertsambrato"
+    - department: "design"
+      role: "Assistant Hair Design by"
       name: "Sarah Levine"
       person_id: "pbp-sarahlevine"
   producers:
@@ -629,6 +733,33 @@ people:
     - role: "Production Photographer"
       name: "Joan Marcus"
       person_id: "55972"
+    - role: "Moving Light Programmer"
+      name: "David Arch"
+      person_id: "21499"
+    - role: "General Manager"
+      name: "Foresight Theatrical"
+      person_id: "34423"
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Assistant Stage Manager"
+      name: "Andrea O Saraffian"
+      person_id: "4598"
+    - role: "Musical Coordinator"
+      name: "Antoine Silverman"
+      person_id: "6293"
+    - role: "Music Copyist"
+      name: "Kaye-Houston Music / Anne Kaye and Doug Houston"
+      person_id: "ibdbp-kayehoustonmusicannekayeanddoughouston"
+    - role: "Casting"
+      name: "Bethany Berg Knox, CSA"
+      person_id: "ibdbp-bethanybergknoxcsa"
+    - role: "Press Representative"
+      name: "Matt Ross Public Relations"
+      person_id: "ibdbp-mattrosspublicrelations"
+    - role: "Marketing, Content and Community"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "Keyboards"
       performer: "Nils-Petter Ankarblom"
@@ -673,6 +804,22 @@ people:
     - instrument: "Cello"
       performer: "Clarice Jensen"
       person_id: "pbp-claricejensen"
+      chair: null
+    - instrument: "Reeds"
+      performer: "David Noland"
+      person_id: "ibdbp-davidnoland"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Aaron Heich"
+      person_id: "ibdbp-aaronheich"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Anthony Kadleck"
+      person_id: "6193"
+      chair: null
+    - instrument: "Violin/Viola"
+      performer: "Chris Cardona"
+      person_id: "ibdbp-chriscardona"
       chair: null
   replacements: []
   guest_appearances: []
@@ -1000,12 +1147,19 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Music Director | Nils-Petter Ankarblom |
+| Associate Musical Director | Nils-Petter Ankarblom |
+| Composer | Chris Miller |
 | Conductor | Mary Mitchell Campbell |
 | Dance Music Arrangements | David Chase |
+| Dance music arrangements by | David Chase |
+| Lyricist | Nathan Tysen |
 | Music Director | Mary Mitchell Campbell |
-| Musical Supervisor | Mary Mitchell Campbell, Robert Berman |
+| Musical Director | Mary Mitchell Campbell |
+| Musical Supervisor | Mary Mitchell Campbell, Rob Berman, Robert Berman |
 | Orchestrations | John Clancy |
+| Orchestrator | John Clancy |
 | Vocal Arrangements | Chris Miller |
+| Vocal arrangements by | Chris Miller |
 | composer | Chris Miller |
 | lyricist | Nathan Tysen |
 | orchestrations | John Clancy |
@@ -1014,6 +1168,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Stacey Todd Holt |
 | Associate Choreographer | Stacey Todd Holt |
 | Associate Director | Patrick Wetzel |
 | Choreographer | Casey Nicholaw |
@@ -1025,19 +1180,32 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design by | Alexander Cole Gottlieb, Clare Wasserman, James Nguyen |
 | Assistant Costume Designer | Adrienne Clare Wasserman, Alexander Cole Gottlieb, James Nguyen |
+| Assistant Hair Design by | Sarah Levine |
 | Assistant Hair Designer | Sarah Levine |
+| Assistant Lighting Design by | Robert Sambrato |
 | Assistant Lighting Designer | Robert Sambrato |
+| Associate Costume Design by | Sky Switser |
 | Associate Costume Designer | Sky Switser |
+| Associate Lighting Design by | Anthony Pearson |
 | Associate Lighting Designer | Anthony Pearson |
+| Associate Scenic Design by | Mary Hamrick |
 | Associate Scenic Designer | Mary Hamrick |
+| Associate Sound Design by | Cody Spencer |
 | Associate Sound Designer | Cody Spencer |
 | Costume Design | Gregg Barnes |
+| Costume Designer | Gregg Barnes |
 | Hair Design | Josh Marquette |
+| Hair Designer | Josh Marquette |
 | Lighting Design | Kenneth Posner |
+| Lighting Designer | Kenneth Posner |
+| Make-up Designer | Milagros Medina Cerdeira |
 | Makeup Design | Milagros Medina Cerdeira |
 | Scenic Design | Walt Spangler |
+| Scenic Designer | Walt Spangler |
 | Sound Design | Brian Ronan |
+| Sound Designer | Brian Ronan |
 | costume design | Gregg Barnes |
 | lighting designer | Kenneth Posner |
 | scenic designer | Walt Spangler |
@@ -1059,15 +1227,20 @@ No guest appearances recorded.
 | Advertising | Serino Coyne |
 | Assistant Company Manager | Jason Haft |
 | Assistant Dance Captain | Matt Meigs |
-| Assistant Stage Manager | Andrea Saraffian |
+| Assistant Stage Manager | Andrea O Saraffian, Andrea Saraffian |
 | Associate General Manager | Jalaina Ross |
-| Casting | Bethany Knox, Telsey + Company |
+| Casting | Bethany Berg Knox, CSA, Bethany Knox, Telsey + Company |
 | Company Manager | Thom Clay |
 | Dance Captain | Callie Carter |
+| General Manager | Foresight Theatrical |
 | General Press Representative | Print Shop PR |
 | Marketing Direction | Type A Marketing |
-| Music Copyist | Anne Kaye, Doug Houston, Kaye Houston Music |
-| Press Representative | Claire Wojciechowski, Matt Ross, Nancy Alligood, Nicole Capatasto |
+| Marketing, Content and Community | Serino Coyne |
+| Moving Light Programmer | David Arch |
+| Music Copyist | Anne Kaye, Doug Houston, Kaye Houston Music, Kaye-Houston Music / Anne Kaye and Doug Houston |
+| Musical Coordinator | Antoine Silverman |
+| Press Representative | Claire Wojciechowski, Matt Ross, Matt Ross Public Relations, Nancy Alligood, Nicole Capatasto |
+| Production Manager | Juniper Street Productions |
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | Holly R. Coombs |
 | Stage Manager | McKenzie Murphy |
@@ -1084,9 +1257,9 @@ No guest appearances recorded.
 | Guitar | Alec Berlin |
 | Keyboards | Marco Paguia, Nils-Petter Ankarblom |
 | Percussion | Shane Shanahan |
-| Reeds | Aaron Heick, Dave Noland |
-| Trumpet | Tony Kadleck |
-| Violin/Viola | Christopher Cardona |
+| Reeds | Aaron Heich, Aaron Heick, Dave Noland, David Noland |
+| Trumpet | Anthony Kadleck, Tony Kadleck |
+| Violin/Viola | Chris Cardona, Christopher Cardona |
 
 ## Other Credits
 
@@ -1170,6 +1343,7 @@ The Man in the Yellow Suit blackmails the Fosters into signing over ownership of
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Tuck Everlasting (musical)](https://en.wikipedia.org/wiki/Tuck_Everlasting_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/tuck-everlasting-broadhurst-theatre-vault-0000014120): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/tuck-everlasting-501949): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

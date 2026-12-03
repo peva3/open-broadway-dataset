@@ -307,9 +307,25 @@ people:
       name: "Judy Chin"
       person_id: "60770"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Associate Sound Design by"
+      name: "Michael Creason"
+      person_id: "78555"
+    - department: "design"
+      role: "Assistant Scenic Design by"
       name: "Peter Cabuay"
       person_id: "pbp-petercabuay"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Karen Lim"
+      person_id: "pbp-karenlim"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Stephanie Kim"
+      person_id: "pbp-stephaniekim"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Ted Sullivan"
+      person_id: "103288"
   producers:
     - role: "associate producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -344,9 +360,6 @@ people:
     - role: "Producer"
       name: "Talia Shire Schwartzman"
       person_id: "ibdbp-taliashireschwartzman"
-    - role: "Associate Producer"
-      name: "The Singapore Repertory Theater"
-      person_id: "ibdbp-thesingaporerepertorytheater"
   crew:
     - role: "production stage manager"
       name: "Allison Sommers"
@@ -429,9 +442,6 @@ people:
     - role: "NYSF Casting"
       name: "Heidi Griffiths, C.S.A."
       person_id: "ibdbp-heidigriffithscsa"
-    - role: "Press Representative"
-      name: "Richard Kornberg +Associates"
-      person_id: "92888"
     - role: "Marketing"
       name: "The Richards Group"
       person_id: "103895"
@@ -734,9 +744,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Karen Lim, Stephanie Kim |
+| Assistant Costume Design by | Karen Lim, Stephanie Kim |
 | Assistant Lighting Design | Ted Sullivan |
-| Assistant Scenic Design | Peter Cabuay |
+| Assistant Lighting Design by | Ted Sullivan |
+| Assistant Scenic Design by | Peter Cabuay |
 | Associate Sound Design | Michael Creason |
+| Associate Sound Design by | Michael Creason |
 | Costume Design | Martin Pakledinaz |
 | Costume Designer | Martin Pakledinaz |
 | Hair and Wig Design | Judy Chin |
@@ -759,7 +772,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Singapore Repertory Theatre, The Singapore Repertory Theater |
+| Associate Producer | Singapore Repertory Theatre |
 | Original Producer | The Joseph Papp Public Theater / New York Shakespeare Festival |
 | Producer | Benjamin Mordecai, Dori Berinstein, John Kao, Talia Shire, Talia Shire Schwartzman, The John F. Kennedy Center for the Performing Arts |
 | associate producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -777,7 +790,7 @@ No guest appearances recorded.
 | General Manager | Kathryn Frawley |
 | Marketing | The Nancy Richards Group, The Richards Group |
 | NYSF Casting | Heidi Griffiths, Heidi Griffiths, C.S.A., Jordan Thaler |
-| Press Representative | Don Summa, Jim Byk, Richard Kornberg &amp; Associates, Richard Kornberg +Associates, Rick Miramontez |
+| Press Representative | Don Summa, Jim Byk, Richard Kornberg &amp; Associates, Rick Miramontez |
 | Production Stage Manager | Allison Sommers |
 | Stage Manager | Brendan Smith |
 | Technical Supervisor | Unitech II, Corp |

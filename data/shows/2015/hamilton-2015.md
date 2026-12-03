@@ -793,6 +793,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "King George - ?"
+      performer: "Jarrod Spector"
+      person_id: "53090"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Eliza Hamilton; Angelica Schuyler; Peggy Schuyler; Maria Reynolds"
       performer: "Alysha Deslorieux"
@@ -915,20 +922,20 @@ people:
       start: null
       end: null
     - character: "Understudy/Swing"
-      performer: "Karla Puno Garcia"
-      person_id: "61943"
+      performer: "Adam Ali-Perez"
+      person_id: "pbp-adamaliperez"
       covers: null
       start: null
       end: null
     - character: "Understudy/Swing"
-      performer: "Christina Glur"
-      person_id: "pbp-christinaglur"
+      performer: "Amanda Braun"
+      person_id: "pbp-amandabraun"
       covers: null
       start: null
       end: null
     - character: "Understudy/Swing"
-      performer: "Roddy Kennedy"
-      person_id: "pbp-roddykennedy"
+      performer: "Chloe Campbell"
+      person_id: "17644"
       covers: null
       start: null
       end: null
@@ -939,20 +946,8 @@ people:
       start: null
       end: null
     - character: "Understudy/Swing"
-      performer: "Mallory Michaellann"
-      person_id: "pbp-mallorymichaellann"
-      covers: null
-      start: null
-      end: null
-    - character: "Understudy/Swing"
-      performer: "Johanna Moise"
-      person_id: "pbp-johannamoise"
-      covers: null
-      start: null
-      end: null
-    - character: "Understudy/Swing"
-      performer: "Antuan Magic Raimone"
-      person_id: "pbp-antuanmagicraimone"
+      performer: "Desmond Nunn"
+      person_id: "pbp-desmondnunn"
       covers: null
       start: null
       end: null
@@ -963,74 +958,74 @@ people:
       start: null
       end: null
     - character: "Understudy/Swing"
-      performer: "Gabriella Sorrentino"
-      person_id: "pbp-gabriellasorrentino"
+      performer: "Kim Taylor"
+      person_id: "pbp-kimtaylor"
       covers: null
       start: null
       end: null
-    - character: "Understudy/Swing"
-      performer: "Robert Walters"
-      person_id: "pbp-robertwalters"
+    - character: "Aaron Burr, George Washington, Marquis de Lafayette / Thomas Jefferson, Hercules Mulligan / James Madison"
+      performer: "Colby Lewis"
+      person_id: "pbp-colbylewis"
       covers: null
       start: null
       end: null
-    - character: "Understudy/Swing"
-      performer: "Kyle Weiler"
-      person_id: "pbp-kyleweiler"
-      covers: null
-      start: null
-      end: null
-    - character: "Understudy/Swing"
-      performer: "Mikey Winslow"
-      person_id: "79660"
+    - character: "Eliza Hamilton, Angelica Schuyler, Peggy Schuyler / Maria Reynolds"
+      performer: "Candace Quarrels"
+      person_id: "pbp-candacequarrels"
       covers: null
       start: null
       end: null
     - character: "Angelica Schuyler, Eliza Hamilton, Peggy Schuyler / Maria Reynolds"
-      performer: "Jennie Harney"
-      person_id: "ibdbp-jennieharney"
+      performer: "Reanne Acasio"
+      person_id: "pbp-reanneacasio"
       covers: null
       start: null
       end: null
-    - character: "Peggy Schuyler / Maria Reynolds, Eliza Hamilton, Angelica Schuyler"
-      performer: "Elizabeth Judd"
-      person_id: "pbp-elizabethjudd"
-      covers: null
-      start: null
-      end: null
-    - character: "Alexander Hamilton, Marquis de Lafayette / Thomas Jefferson, Hercules Mulligan / James Madison, John Laurens / Philip Hamilton"
-      performer: "Jevon McFerrin"
-      person_id: "pbp-jevonmcferrin"
-      covers: null
-      start: null
-      end: null
-    - character: "Aaron Burr, George Washington, Marquis de Lafayette / Thomas Jefferson"
-      performer: "Gregory Treco"
-      person_id: "42014"
-      covers: null
-      start: null
-      end: null
-    - character: "Marquis de Lafayette / Thomas Jefferson, Aaron Burr, George Washington, Hercules Mulligan / James Madison, Alexander Hamilton"
-      performer: "Ryan Vasquez"
-      person_id: "97569"
+    - character: "George Washington, Aaron Burr, Hercules Mulligan / James Madison"
+      performer: "Jonathan Butler-Duplessis"
+      person_id: "pbp-jonathanbutlerduplessis"
       covers: null
       start: null
       end: null
     - character: "Peggy Schuyler / Maria Reynolds"
-      performer: "Lauren Boyd"
-      person_id: "pbp-laurenboyd"
+      performer: "Lauren Celentano"
+      person_id: "pbp-laurencelentano"
       covers: null
       start: null
       end: null
-    - character: "Alexander Hamilton, John Laurens / Philip Hamilton, King George"
-      performer: "Marc delaCruz"
-      person_id: "72071"
+    - character: "Eliza Hamilton"
+      performer: "Amina Faye"
+      person_id: "pbp-aminafaye"
       covers: null
       start: null
       end: null
-    - character: "Angelica Schuyler, Peggy Schuyler / Maria Reynolds, Eliza Hamilton"
-      performer: "Raven Thomas"
-      person_id: "pbp-raventhomas"
+    - character: "Peggy Schuyler / Maria Reynolds"
+      performer: "Jennifer Geller"
+      person_id: "pbp-jennifergeller"
+      covers: null
+      start: null
+      end: null
+    - character: "Alexander Hamilton"
+      performer: "David Guzman"
+      person_id: "pbp-davidguzman"
+      covers: null
+      start: null
+      end: null
+    - character: "Alexander Hamilton, Aaron Burr, Marquis de Lafayette / Thomas Jefferson, George Washington"
+      performer: "Chibueze Ihuoma"
+      person_id: "pbp-chibuezeihuoma"
+      covers: null
+      start: null
+      end: null
+    - character: "King George"
+      performer: "Will Jewett"
+      person_id: "pbp-willjewett"
+      covers: null
+      start: null
+      end: null
+    - character: "John Laurens / Philip Hamilton, Hercules Mulligan / James Madison"
+      performer: "Dharon Jones"
+      person_id: "pbp-dharonjones"
       covers: null
       start: null
       end: null
@@ -1047,20 +1042,68 @@ people:
       start: null
       end: null
     - character: "Understudy/Swing"
+      performer: "Kyla Bartholomeusz"
+      person_id: "pbp-kylabartholomeusz"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Taylor Broadard"
+      person_id: "pbp-taylorbroadard"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Yossi Chaikin"
+      person_id: "pbp-yossichaikin"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Eean S. Cochran"
+      person_id: "ibdbp-eeanscochran"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Phil Colgan"
+      person_id: "pbp-philcolgan"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
       performer: "Hope Endrenyi"
       person_id: "pbp-hopeendrenyi"
       covers: null
       start: null
       end: null
     - character: "Understudy/Swing"
-      performer: "Shonica Gooden"
-      person_id: "99990"
+      performer: "Julia Estrada"
+      person_id: "pbp-juliaestrada"
       covers: null
       start: null
       end: null
     - character: "Understudy/Swing"
-      performer: "David Guzman"
-      person_id: "pbp-davidguzman"
+      performer: "Lili Froehlich"
+      person_id: "67222"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Karla Puno Garcia"
+      person_id: "61943"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Christina Glur"
+      person_id: "pbp-christinaglur"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Shonica Gooden"
+      person_id: "99990"
       covers: null
       start: null
       end: null
@@ -1077,8 +1120,32 @@ people:
       start: null
       end: null
     - character: "Understudy/Swing"
+      performer: "Roddy Kennedy"
+      person_id: "pbp-roddykennedy"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
       performer: "Alex Larson"
       person_id: "pbp-alexlarson"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Tyler McKenzie"
+      person_id: "pbp-tylermckenzie"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Mallory Michaellann"
+      person_id: "pbp-mallorymichaellann"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Johanna Moise"
+      person_id: "pbp-johannamoise"
       covers: null
       start: null
       end: null
@@ -1089,14 +1156,62 @@ people:
       start: null
       end: null
     - character: "Understudy/Swing"
+      performer: "Samantha Pollino"
+      person_id: "98253"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Antuan Magic Raimone"
+      person_id: "pbp-antuanmagicraimone"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Bella Rusli"
+      person_id: "pbp-bellarusli"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Avery Sobczak"
+      person_id: "pbp-averysobczak"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Gabriella Sorrentino"
+      person_id: "pbp-gabriellasorrentino"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
       performer: "Kamille Upshaw"
       person_id: "61731"
       covers: null
       start: null
       end: null
     - character: "Understudy/Swing"
+      performer: "Robert Walters"
+      person_id: "pbp-robertwalters"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
       performer: "Daniel J Watts"
       person_id: "20953"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Kyle Weiler"
+      person_id: "pbp-kyleweiler"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Mikey Winslow"
+      person_id: "79660"
       covers: null
       start: null
       end: null
@@ -1112,9 +1227,69 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Angelica Schuyler, Eliza Hamilton, Peggy Schuyler / Maria Reynolds"
+      performer: "Erin Clemons"
+      person_id: "31371"
+      covers: null
+      start: null
+      end: null
+    - character: "Alexander Hamilton, John Laurens / Philip Hamilton, King George, Aaron Burr, Marquis de Lafayette / Thomas Jefferson"
+      performer: "Marc delaCruz"
+      person_id: "72071"
+      covers: null
+      start: null
+      end: null
+    - character: "Angelica Schuyler, Eliza Hamilton, Peggy Schuyler / Maria Reynolds"
+      performer: "Jennie Harney"
+      person_id: "ibdbp-jennieharney"
+      covers: null
+      start: null
+      end: null
+    - character: "Aaron Burr, Marquis de Lafayette / Thomas Jefferson, Alexander Hamilton"
+      performer: "Jimmie \"JJ\" Jeter"
+      person_id: "pbp-jimmiejjjeter"
+      covers: null
+      start: null
+      end: null
+    - character: "Peggy Schuyler / Maria Reynolds, Eliza Hamilton, Angelica Schuyler, Eliza Hamilton, Peggy Schuyler / Maria Reynolds, Angelica Schuyler"
+      performer: "Elizabeth Judd"
+      person_id: "pbp-elizabethjudd"
+      covers: null
+      start: null
+      end: null
     - character: "George Washington, Aaron Burr, Marquis de Lafayette / Thomas Jefferson"
       performer: "Carvens Lissaint"
       person_id: "pbp-carvenslissaint"
+      covers: null
+      start: null
+      end: null
+    - character: "Alexander Hamilton, Marquis de Lafayette / Thomas Jefferson, Hercules Mulligan / James Madison, John Laurens / Philip Hamilton"
+      performer: "Jevon McFerrin"
+      person_id: "pbp-jevonmcferrin"
+      covers: null
+      start: null
+      end: null
+    - character: "Eliza Hamilton, Angelica Schuyler, Peggy Schuyler / Maria Reynolds"
+      performer: "Stephanie Jae Park"
+      person_id: "101143"
+      covers: null
+      start: null
+      end: null
+    - character: "Eliza Hamilton, Angelica Schuyler, Peggy Schuyler / Maria Reynolds"
+      performer: "Jen Sese"
+      person_id: "54398"
+      covers: null
+      start: null
+      end: null
+    - character: "Aaron Burr, George Washington, Aaron Burr, George Washington, Marquis de Lafayette / Thomas Jefferson, Hercules Mulligan / James Madison"
+      performer: "Gregory Treco"
+      person_id: "42014"
+      covers: null
+      start: null
+      end: null
+    - character: "Marquis de Lafayette / Thomas Jefferson, Aaron Burr, George Washington, Hercules Mulligan / James Madison, Alexander Hamilton"
+      performer: "Ryan Vasquez"
+      person_id: "97569"
       covers: null
       start: null
       end: null
@@ -1130,15 +1305,87 @@ people:
       covers: null
       start: null
       end: null
-    - character: "Angelica Schuyler, Eliza Hamilton, Peggy Schuyler / Maria Reynolds"
-      performer: "Erin Clemons"
-      person_id: "31371"
+    - character: "King George"
+      performer: "Aaron J Albano"
+      person_id: "481"
+      covers: null
+      start: null
+      end: null
+    - character: "Peggy Schuyler / Maria Reynolds, Peggy Schuyler / Maria Reynolds"
+      performer: "Lauren Boyd"
+      person_id: "pbp-laurenboyd"
+      covers: null
+      start: null
+      end: null
+    - character: "Alexander Hamilton, Marquis de Lafayette / Thomas Jefferson, Hercules Mulligan / James Madison, John Laurens / Philip Hamilton"
+      performer: "Trey Curtis"
+      person_id: "pbp-treycurtis"
+      covers: null
+      start: null
+      end: null
+    - character: "Alexander Hamilton, Aaron Burr, John Laurens / Philip Hamilton, King George, Alexander Hamilton, Aaron Burr, John Laurens / Philip Hamilton, King George"
+      performer: "Alexander Ferguson"
+      person_id: "pbp-alexanderferguson"
+      covers: null
+      start: null
+      end: null
+    - character: "Aaron Burr, Hercules Mulligan / James Madison, George Washington"
+      performer: "Deon'te Goodman"
+      person_id: "pbp-deontegoodman"
+      covers: null
+      start: null
+      end: null
+    - character: "John Laurens / Philip Hamilton"
+      performer: "Malik Shabazz Kitchen"
+      person_id: "pbp-malikshabazzkitchen"
       covers: null
       start: null
       end: null
     - character: "Aaron Burr"
       performer: "Michael Luwoye"
       person_id: "pbp-michaelluwoye"
+      covers: null
+      start: null
+      end: null
+    - character: "Aaron Burr, King George, Hercules Mulligan / James Madison"
+      performer: "Alex Nicholson"
+      person_id: "pbp-alexnicholson"
+      covers: null
+      start: null
+      end: null
+    - character: "Angelica Schuyler"
+      performer: "Yana Perrault"
+      person_id: "112221"
+      covers: null
+      start: null
+      end: null
+    - character: "Angelica Schuyler, Eliza Hamilton, Peggy Schuyler / Maria Reynolds"
+      performer: "Erin Ramirez"
+      person_id: "pbp-erinramirez"
+      covers: null
+      start: null
+      end: null
+    - character: "Alexander Hamilton, Marquis de Lafayette / Thomas Jefferson, John Laurens / Philip Hamilton"
+      performer: "Nick Sanchez"
+      person_id: "84709"
+      covers: null
+      start: null
+      end: null
+    - character: "Angelica Schuyler, Peggy Schuyler / Maria Reynolds, Eliza Hamilton"
+      performer: "Raven Thomas"
+      person_id: "pbp-raventhomas"
+      covers: null
+      start: null
+      end: null
+    - character: "Alexander Hamilton, Aaron Burr, Marquis de Lafayette / Thomas Jefferson, King George"
+      performer: "Christian Thompson"
+      person_id: "17838"
+      covers: null
+      start: null
+      end: null
+    - character: "Angelica Schuyler, Eliza Hamilton, Peggy Schuyler / Maria Reynolds, Angelica Schuyler, Eliza Hamilton"
+      performer: "Cherry Torres"
+      person_id: "pbp-cherrytorres"
       covers: null
       start: null
       end: null
@@ -1151,6 +1398,18 @@ people:
     - character: "Aaron Burr, George Washington"
       performer: "Nik Walker"
       person_id: "84833"
+      covers: null
+      start: null
+      end: null
+    - character: "Eliza Hamilton, Angelica Schuyler, Peggy Schuyler / Maria Reynolds"
+      performer: "Ta-Tynsia Wilson"
+      person_id: "ibdbp-tatynsiawilson"
+      covers: null
+      start: null
+      end: null
+    - character: "Angelica Schuyler, Eliza Hamilton"
+      performer: "Aubin Wise"
+      person_id: "pbp-aubinwise"
       covers: null
       start: null
       end: null
@@ -1293,6 +1552,10 @@ people:
       role: "Choreography by"
       name: "Andy Blankenbuehler"
       person_id: "4859"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Stephanie Klemons"
+      person_id: "101147"
     - department: "design"
       role: "hair and wig designer"
       name: "Charles G LaPointe"
@@ -1394,45 +1657,45 @@ people:
       name: "Nevin Steinberg"
       person_id: "84483"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Charles G LaPointe"
       person_id: "16325"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Rod Lemmond"
       person_id: "95261"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Angela Kahler"
       person_id: "pbp-angelakahler"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Ryan O'Gara"
       person_id: "97551"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Jason Crystal"
       person_id: "53112"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Associate Hair and Wig Design by"
+      name: "Liz Printz"
+      person_id: "pbp-lizprintz"
+    - department: "design"
+      role: "Assistant Scenic Design by"
       name: "Amanda Stephens"
       person_id: "pbp-amandastephens"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Shawn McCulloch"
       person_id: "pbp-shawnmcculloch"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Jennifer Raskopf"
       person_id: "pbp-jenniferraskopf"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Amanda Zieve"
       person_id: "4210"
-    - department: "design"
-      role: "Associate Hair and Wig Design"
-      name: "Liz Printz"
-      person_id: "pbp-lizprintz"
   producers:
     - role: "producer"
       name: "The Public Theater"
@@ -1699,6 +1962,12 @@ people:
     - role: "House Manager"
       name: "Timothy Pettolina"
       person_id: "ibdbp-timothypettolina"
+    - role: "Light Programmer"
+      name: "David Arch"
+      person_id: "21499"
+    - role: "Ableton Programmer/Beatmaster"
+      name: "Scott Wasserman"
+      person_id: "pbp-scottwasserman"
     - role: "Casting"
       name: "Bethany Knox C.S.A."
       person_id: "10360"
@@ -1708,6 +1977,9 @@ people:
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
+    - role: "Assistant Dance Captain"
+      name: "Voltaire Wade-Green"
+      person_id: "ibdbp-voltairewadegreen"
   orchestra:
     - instrument: "Keyboard"
       performer: "Alex Lacamoire"
@@ -5777,6 +6049,7 @@ No pre-Broadway engagement recorded.
 | Hercules Mulligan; James Madison | Okieriete Onaodowan |
 | John Laurens; Philip Hamilton | Anthony Ramos |
 | King George | Jonathan Groff |
+| King George - ? | Jarrod Spector |
 | King George III | Jonathan Groff |
 | Maria Reynolds | Alysha Deslorieux |
 | Maria Reynolds | Jasmine Cephas Jones |
@@ -5872,38 +6145,66 @@ Roles are alphabetical; the source does not preserve billing order.
 | Aaron Burr | Bryson Bruce | Understudy/Swing |
 | Aaron Burr | Michael Luwoye | Understudy/Swing |
 | Aaron Burr, George Washington | Nik Walker | Understudy/Swing |
-| Aaron Burr, George Washington, Marquis de Lafayette / Thomas Jefferson | Gregory Treco | Understudy/Swing |
+| Aaron Burr, George Washington, Aaron Burr, George Washington, Marquis de Lafayette / Thomas Jefferson, Hercules Mulligan / James Madison | Gregory Treco | Understudy/Swing |
+| Aaron Burr, George Washington, Marquis de Lafayette / Thomas Jefferson, Hercules Mulligan / James Madison | Colby Lewis | Understudy/Swing |
+| Aaron Burr, Hercules Mulligan / James Madison, George Washington | Deon'te Goodman | Understudy/Swing |
+| Aaron Burr, King George, Hercules Mulligan / James Madison | Alex Nicholson | Understudy/Swing |
+| Aaron Burr, Marquis de Lafayette / Thomas Jefferson, Alexander Hamilton | Jimmie "JJ" Jeter | Understudy/Swing |
 | Aaron Burr; George Washington | Sydney James Harcourt | Understudy/Swing |
 | Aaron Burr; George Washington | Austin Smith | Understudy/Swing |
 | Alexander Hamilton | Javier Muñoz | Understudy/Swing |
 | Alexander Hamilton | Jon Rua | Understudy/Swing |
+| Alexander Hamilton | David Guzman | Understudy/Swing |
+| Alexander Hamilton, Aaron Burr, John Laurens / Philip Hamilton, King George, Alexander Hamilton, Aaron Burr, John Laurens / Philip Hamilton, King George | Alexander Ferguson | Understudy/Swing |
+| Alexander Hamilton, Aaron Burr, Marquis de Lafayette / Thomas Jefferson, George Washington | Chibueze Ihuoma | Understudy/Swing |
 | Alexander Hamilton, Aaron Burr, Marquis de Lafayette / Thomas Jefferson, John Laurens / Philip Hamilton | Donald Webber Jr. | Understudy/Swing |
-| Alexander Hamilton, John Laurens / Philip Hamilton, King George | Marc delaCruz | Understudy/Swing |
+| Alexander Hamilton, Aaron Burr, Marquis de Lafayette / Thomas Jefferson, King George | Christian Thompson | Understudy/Swing |
+| Alexander Hamilton, John Laurens / Philip Hamilton, King George, Aaron Burr, Marquis de Lafayette / Thomas Jefferson | Marc delaCruz | Understudy/Swing |
 | Alexander Hamilton, Marquis de Lafayette / Thomas Jefferson, Hercules Mulligan / James Madison, John Laurens / Philip Hamilton | Jevon McFerrin | Understudy/Swing |
+| Alexander Hamilton, Marquis de Lafayette / Thomas Jefferson, Hercules Mulligan / James Madison, John Laurens / Philip Hamilton | Trey Curtis | Understudy/Swing |
+| Alexander Hamilton, Marquis de Lafayette / Thomas Jefferson, John Laurens / Philip Hamilton | Nick Sanchez | Understudy/Swing |
 | Angelica Schuyler | Betsy Struxness | Understudy/Swing |
+| Angelica Schuyler | Yana Perrault | Understudy/Swing |
+| Angelica Schuyler, Eliza Hamilton | Aubin Wise | Understudy/Swing |
 | Angelica Schuyler, Eliza Hamilton, Peggy Schuyler / Maria Reynolds | Erin Clemons | Understudy/Swing |
 | Angelica Schuyler, Eliza Hamilton, Peggy Schuyler / Maria Reynolds | Jennie Harney | Understudy/Swing |
+| Angelica Schuyler, Eliza Hamilton, Peggy Schuyler / Maria Reynolds | Erin Ramirez | Understudy/Swing |
+| Angelica Schuyler, Eliza Hamilton, Peggy Schuyler / Maria Reynolds | Reanne Acasio | Understudy/Swing |
 | Angelica Schuyler, Eliza Hamilton, Peggy Schuyler / Maria Reynolds | Syndee Winters | Understudy/Swing |
+| Angelica Schuyler, Eliza Hamilton, Peggy Schuyler / Maria Reynolds, Angelica Schuyler, Eliza Hamilton | Cherry Torres | Understudy/Swing |
 | Angelica Schuyler, Peggy Schuyler / Maria Reynolds, Eliza Hamilton | Raven Thomas | Understudy/Swing |
 | Angelica Schuyler; Eliza Hamilton; Peggy Schuyler; Maria Reynolds | Emmy Raver Lampman | Understudy/Swing |
 | Eliza Hamilton | Carleigh Bettiol | Understudy/Swing |
+| Eliza Hamilton | Amina Faye | Understudy/Swing |
+| Eliza Hamilton, Angelica Schuyler, Peggy Schuyler / Maria Reynolds | Stephanie Jae Park | Understudy/Swing |
+| Eliza Hamilton, Angelica Schuyler, Peggy Schuyler / Maria Reynolds | Jen Sese | Understudy/Swing |
+| Eliza Hamilton, Angelica Schuyler, Peggy Schuyler / Maria Reynolds | Ta-Tynsia Wilson | Understudy/Swing |
+| Eliza Hamilton, Angelica Schuyler, Peggy Schuyler / Maria Reynolds | Candace Quarrels | Understudy/Swing |
 | Eliza Hamilton; Angelica Schuyler; Peggy Schuyler; Maria Reynolds | Alysha Deslorieux | Understudy/Swing |
 | George Washington | Nicholas Christopher | Understudy/Swing |
+| George Washington, Aaron Burr, Hercules Mulligan / James Madison | Jonathan Butler-Duplessis | Understudy/Swing |
 | George Washington, Aaron Burr, Marquis de Lafayette / Thomas Jefferson | Carvens Lissaint | Understudy/Swing |
 | Hercules Mulligan / James Madison, Aaron Burr, George Washington | Sean Green, Jr. | Understudy/Swing |
 | Hercules Mulligan; James Madison | Ephraim Sykes | Understudy/Swing |
+| John Laurens / Philip Hamilton | Malik Shabazz Kitchen | Understudy/Swing |
+| John Laurens / Philip Hamilton, Hercules Mulligan / James Madison | Dharon Jones | Understudy/Swing |
 | John Laurens; Philip Hamilton | Thayne Jasperson | Understudy/Swing |
+| King George | Aaron J Albano | Understudy/Swing |
+| King George | Will Jewett | Understudy/Swing |
 | Marquis de Lafayette / Thomas Jefferson, Aaron Burr, George Washington, Hercules Mulligan / James Madison, Alexander Hamilton | Ryan Vasquez | Understudy/Swing |
 | Marquis de Lafayette; Thomas Jefferson | Seth Stewart | Understudy/Swing |
 | Peggy Schuyler / Maria Reynolds | Tanairi Sade Vazquez | Understudy/Swing |
-| Peggy Schuyler / Maria Reynolds | Lauren Boyd | Understudy/Swing |
-| Peggy Schuyler / Maria Reynolds, Eliza Hamilton, Angelica Schuyler | Elizabeth Judd | Understudy/Swing |
+| Peggy Schuyler / Maria Reynolds | Jennifer Geller | Understudy/Swing |
+| Peggy Schuyler / Maria Reynolds | Lauren Celentano | Understudy/Swing |
+| Peggy Schuyler / Maria Reynolds, Eliza Hamilton, Angelica Schuyler, Eliza Hamilton, Peggy Schuyler / Maria Reynolds, Angelica Schuyler | Elizabeth Judd | Understudy/Swing |
+| Peggy Schuyler / Maria Reynolds, Peggy Schuyler / Maria Reynolds | Lauren Boyd | Understudy/Swing |
 | Peggy Schuyler; Maria Reynolds | Sasha Hutchings | Understudy/Swing |
 | Swing | Stephanie Klemons | Understudy/Swing |
 | Swing | Voltaire Wade Greene | Understudy/Swing |
 | Swing | Morgan Marcell | Understudy/Swing |
 | Swing | Neil Haskell | Understudy/Swing |
 | Swing; John Laurens; Philip Hamilton; Marquis de Lafayette; Thomas Jefferson; Hercules Mulligan; James Madison | Andrew Chappelle | Understudy/Swing |
+| Understudy/Swing | Chloe Campbell | Understudy/Swing |
 | Understudy/Swing | Daniel J Watts | Understudy/Swing |
 | Understudy/Swing | Eliza Ohman | Understudy/Swing |
 | Understudy/Swing | Gerald Avery | Understudy/Swing |
@@ -5911,24 +6212,38 @@ Roles are alphabetical; the source does not preserve billing order.
 | Understudy/Swing | Amber Ardolino | Understudy/Swing |
 | Understudy/Swing | Kamille Upshaw | Understudy/Swing |
 | Understudy/Swing | Karla Puno Garcia | Understudy/Swing |
+| Understudy/Swing | Lili Froehlich | Understudy/Swing |
 | Understudy/Swing | Mikey Winslow | Understudy/Swing |
 | Understudy/Swing | Ricardo A Zayas | Understudy/Swing |
+| Understudy/Swing | Samantha Pollino | Understudy/Swing |
 | Understudy/Swing | Shonica Gooden | Understudy/Swing |
+| Understudy/Swing | Eean S. Cochran | Understudy/Swing |
 | Understudy/Swing | Voltaire Wade-Green | Understudy/Swing |
+| Understudy/Swing | Adam Ali-Perez | Understudy/Swing |
 | Understudy/Swing | Alex Larson | Understudy/Swing |
+| Understudy/Swing | Amanda Braun | Understudy/Swing |
 | Understudy/Swing | Antuan Magic Raimone | Understudy/Swing |
+| Understudy/Swing | Avery Sobczak | Understudy/Swing |
+| Understudy/Swing | Bella Rusli | Understudy/Swing |
 | Understudy/Swing | Brandon Hudson | Understudy/Swing |
 | Understudy/Swing | Christina Glur | Understudy/Swing |
-| Understudy/Swing | David Guzman | Understudy/Swing |
+| Understudy/Swing | Desmond Nunn | Understudy/Swing |
 | Understudy/Swing | Eddy Lee | Understudy/Swing |
 | Understudy/Swing | Gabriella Sorrentino | Understudy/Swing |
 | Understudy/Swing | Hope Endrenyi | Understudy/Swing |
 | Understudy/Swing | Johanna Moise | Understudy/Swing |
+| Understudy/Swing | Julia Estrada | Understudy/Swing |
+| Understudy/Swing | Kim Taylor | Understudy/Swing |
+| Understudy/Swing | Kyla Bartholomeusz | Understudy/Swing |
 | Understudy/Swing | Kyle Weiler | Understudy/Swing |
 | Understudy/Swing | Mallory Michaellann | Understudy/Swing |
+| Understudy/Swing | Phil Colgan | Understudy/Swing |
 | Understudy/Swing | Robert Walters | Understudy/Swing |
 | Understudy/Swing | Roddy Kennedy | Understudy/Swing |
+| Understudy/Swing | Taylor Broadard | Understudy/Swing |
+| Understudy/Swing | Tyler McKenzie | Understudy/Swing |
 | Understudy/Swing | Willie Smith III | Understudy/Swing |
+| Understudy/Swing | Yossi Chaikin | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -6077,6 +6392,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Stephanie Klemons |
 | Associate Choreographer | Stephanie Klemons |
 | Associate Director | Patrick Vassel |
 | Associate Supervising Choreographer | Michael Balderrama |
@@ -6095,26 +6411,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Jennifer Raskopf, Shawn McCulloch |
+| Assistant Costume Design by | Jennifer Raskopf, Shawn McCulloch |
 | Assistant Costume Designer | Jennifer Raskopf, Shawn McCulloch |
-| Assistant Lighting Design | Amanda Zieve |
+| Assistant Lighting Design by | Amanda Zieve |
 | Assistant Lighting Designer | Amanda Zieve, Ryan J. Stofa |
-| Assistant Scenic Design | Amanda Stephens |
+| Assistant Scenic Design by | Amanda Stephens |
 | Assistant Scenic Designer | Amanda Stephens |
-| Associate Costume Design | Angela Kahler |
+| Associate Costume Design by | Angela Kahler |
 | Associate Costume Designer | Angela Kahler |
-| Associate Hair and Wig Design | Liz Printz |
-| Associate Lighting Design | Ryan O'Gara |
+| Associate Hair and Wig Design by | Liz Printz |
+| Associate Lighting Design by | Ryan O'Gara |
 | Associate Lighting Designer | Ryan O'Gara |
-| Associate Scenic Design | Rod Lemmond |
+| Associate Scenic Design by | Rod Lemmond |
 | Associate Scenic Designer | Rod Lemmond |
-| Associate Sound Design | Jason Crystal |
+| Associate Sound Design by | Jason Crystal |
 | Associate Sound Designer | Jason Crystal |
 | Associate Wig & Hair Designer | Liz Printz, Rachael Geier |
 | Costume Design | Paul Tazewell |
 | Costume Designer | Paul Tazewell |
 | Hair and Wig Design | Charles G LaPointe |
-| Hair and Wig Design by | Charles G LaPointe |
+| Hair and Wig Designer | Charles G LaPointe |
 | Lighting Design | Howell Binkley |
 | Lighting Designer | Howell Binkley |
 | Scenic Design | David Korins |
@@ -6140,9 +6456,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Ableton Programmer | Scott Wasserman |
+| Ableton Programmer/Beatmaster | Scott Wasserman |
 | Advertising | RPM, SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Kaitlin Fine, Nicole Parlamas |
-| Assistant Dance Captain | David Guzman, Eliza Ohman, Karla Puno Garcia, Roddy Kennedy, Voltaire Wade Greene, Willie Smith III |
+| Assistant Dance Captain | David Guzman, Eliza Ohman, Karla Puno Garcia, Roddy Kennedy, Voltaire Wade Greene, Voltaire Wade-Green, Willie Smith III |
 | Assistant General Manager | Dana Li |
 | Assistant Stage Manager | Amber White, Charlene Speyerer, Cody Renard Richard, Deanna Weiner, Janette Braggs, Josh Blye, Raynelle Wright, Tesia Childs, Trisha Henson |
 | Associate Company Manager | Anna Cortabitarte, Celina Lam, Holli Campbell, Joshua Grace, Justin Gleiberman, Nicole Parlamas |
@@ -6155,6 +6472,7 @@ No guest appearances recorded.
 | Dialect Coach | Dawn-Elin Fraser |
 | General Press Representative | Sam+Rudy+Media+Relations, The Press Room |
 | House Manager | Timothy Pettolina |
+| Light Programmer | David Arch |
 | Press Representative | Christian Heino, Diane Vadnal, Gerilyn Shur, Jim Byk, Joe Trentacosta, Kelly Guiod, Louisa Pancoast, Maddie Greenberg, Miguel Mendiola, Nathan Souza, Nina Ward, Sam Rudy, Sam+Rudy+Media+Relations, Shane Marshall Brown |
 | Production Manager | Bridget Van Dyke |
 | Production Photographer | Joan Marcus |

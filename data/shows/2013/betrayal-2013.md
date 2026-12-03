@@ -278,11 +278,11 @@ people:
       name: "Scott Lehrer"
       person_id: "99012"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Campbell Young"
       person_id: "14109"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Luc Verschueren"
       person_id: "69730"
     - department: "design"
@@ -294,43 +294,43 @@ people:
       name: "Luc Verschueren"
       person_id: "69730"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Matthew Pachtman"
       person_id: "76749"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Jennifer Schriever"
       person_id: "54603"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Drew Levy"
       person_id: "25825"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Alex Neumann"
       person_id: "2527"
     - department: "design"
-      role: "Associate Projection Design"
+      role: "Associate Projection Design by"
       name: "Brian Beasley"
       person_id: "12801"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Nick Francone"
       person_id: "84663"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Stephen Davan"
       person_id: "101239"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Jennifer Price Fick"
       person_id: "54586"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Joel Silver"
       person_id: "56617"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Peter Hoerburger"
       person_id: "89225"
   producers:
@@ -395,7 +395,7 @@ people:
       name: "John Johnson"
       person_id: "57844"
     - role: "Producer"
-      name: "Sonia Friedman/Tulchin Bartner"
+      name: "Sonia Friedman / Tulchin Bartner"
       person_id: "ibdbp-soniafriedmantulchinbartner"
     - role: "Executive Producer"
       name: "SD Wagner"
@@ -485,9 +485,6 @@ people:
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
-    - role: "Creative Advertising Design & Website"
-      name: "BLT Communications, Inc."
-      person_id: "ibdbp-bltcommunicationsinc"
     - role: "Press Associate"
       name: "Jim Byk"
       person_id: "55452"
@@ -698,21 +695,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Joel Silver, Peter Hoerburger |
+| Assistant Lighting Design by | Joel Silver, Peter Hoerburger |
 | Assistant Lighting Designer | Joel Silver, Peter Hoerburger |
-| Assistant Scenic Design | Jennifer Price Fick, Nick Francone, Stephen Davan |
+| Assistant Scenic Design by | Jennifer Price Fick, Nick Francone, Stephen Davan |
 | Assistant Scenic Designer | Jennifer Price Fick, Nick Francone, Stephen Davan |
-| Associate Costume Design | Matthew Pachtman |
+| Associate Costume Design by | Matthew Pachtman |
 | Associate Costume Designer | Matthew Pachtman |
-| Associate Lighting Design | Jennifer Schriever |
+| Associate Lighting Design by | Jennifer Schriever |
 | Associate Lighting Designer | Jen Schriever |
-| Associate Projection Design | Brian Beasley |
+| Associate Projection Design by | Brian Beasley |
 | Associate Projection Designer | Brian Beasley |
-| Associate Sound Design | Alex Neumann, Drew Levy |
+| Associate Sound Design by | Alex Neumann, Drew Levy |
 | Associate Sound Designer | Alex Neumann, Drew Levy |
 | Costume Design | Ann Roth |
 | Costume Designer | Ann Roth |
-| Hair and Wig Design by | Campbell Young, Luc Verschueren |
+| Hair and Wig Designer | Campbell Young, Luc Verschueren |
 | Hair, Wigs & Makeup Design | Campbell Young Associates, Luc Verschueren |
 | Lighting Design | Brian MacDevitt |
 | Lighting Designer | Brian MacDevitt |
@@ -741,7 +738,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Joey Parnes, John Johnson, SD Wagner, Sue Wagner |
-| Producer | Barry Diller, Daryl Roth, Eli Bush, Heni Koenigsberg, John Gore, Jon B Platt, Roger Berlind, Roy Furman, Ruth Hendel, Scott M. Delman, Scott Rudin, Sonia Friedman Productions, Sonia Friedman/Tulchin Bartner, Stephanie P McClelland, The Araca Group, TulchinBartner Productions |
+| Producer | Barry Diller, Daryl Roth, Eli Bush, Heni Koenigsberg, John Gore, Jon B Platt, Roger Berlind, Roy Furman, Ruth Hendel, Scott M. Delman, Scott Rudin, Sonia Friedman / Tulchin Bartner, Sonia Friedman Productions, Stephanie P McClelland, The Araca Group, TulchinBartner Productions |
 | executive producer | SD Wagner |
 | producer | Scott Rudin |
 
@@ -753,7 +750,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | Kathryn L McKee |
 | Assistant to Mr. MacDevitt | Jacob Chasman-Beck, Jane Chan |
 | Company Manager | Penelope Daulton |
-| Creative Advertising Design & Website | BLT Communications, BLT Communications, Inc. |
+| Creative Advertising Design & Website | BLT Communications |
 | General Press Representative | Aperture Public Relations |
 | Press Associate | Jim Byk |
 | Press Representative | Boneau  Bryan Brown, Chris Boneau, Jim Byk, Kelly Guiod |

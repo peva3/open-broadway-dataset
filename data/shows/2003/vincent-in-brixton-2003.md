@@ -261,6 +261,22 @@ people:
       name: "Wendall K Harrington"
       person_id: "109666"
     - department: "design"
+      role: "Associate Costume Design by"
+      name: "Ilona Somogyi"
+      person_id: "48154"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Bobby Harrell"
+      person_id: "12287"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Marc Salzberg"
+      person_id: "72053"
+    - department: "design"
+      role: "Assistant Projection Design by"
+      name: "Paul Vershbow"
+      person_id: "88064"
+    - department: "design"
       role: "Hair Supervisor"
       name: "Lazaro Arencibia"
       person_id: "65430"
@@ -344,12 +360,18 @@ people:
     - role: "Production Stage Manager"
       name: "Michael Brunner"
       person_id: "78496"
+    - role: "Technical Supervisor"
+      name: "Neil Mazzella"
+      person_id: "84144"
     - role: "Advertising"
       name: "rave!"
       person_id: "ibdbp-rave"
     - role: "Press Representative"
       name: "Philip+Rinaldi+Publicity"
       person_id: "89827"
+    - role: "Dialect and Vocal Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -710,9 +732,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Projection Design | Paul Vershbow |
+| Assistant Projection Design by | Paul Vershbow |
 | Associate Costume Design | Ilona Somogyi |
+| Associate Costume Design by | Ilona Somogyi |
 | Associate Lighting Design | Bobby Harrell |
+| Associate Lighting Design by | Bobby Harrell |
 | Associate Sound Design | Marc Salzberg |
+| Associate Sound Design by | Marc Salzberg |
 | Costume Design | Tim Hatley |
 | Costume Designer | Tim Hatley |
 | Hair Supervisor | Lazaro Arencibia |
@@ -751,6 +777,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | Megan Barry |
 | Company Manager | LA Glassburn |
 | Dialect Coach | Deborah Hecht |
+| Dialect and Vocal Coach | Deborah Hecht |
 | LCT Assistant General Manager | Melanie Weinraub |
 | LCT Assistant Production Manager | Paul Smithyman |
 | LCT General Manager | Adam Siegel |
@@ -759,7 +786,7 @@ No guest appearances recorded.
 | Press Representative | Philip+Rinaldi+Publicity |
 | Production Stage Manager | Michael Brunner |
 | Stage Manager | Michael Brunner |
-| Technical Supervisor | Neil A Mazzella |
+| Technical Supervisor | Neil A Mazzella, Neil Mazzella |
 | Vocal Coach | Deborah Hecht |
 | assistant stage manager | Megan Barry |
 | company manager | LA Glassburn |

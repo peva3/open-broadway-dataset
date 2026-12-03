@@ -107,14 +107,14 @@ people:
       start: null
       end: null
       note: null
-    - character: "Member of the Green Team at certain performances"
+    - character: "Member of the Green Team (at certain performances)"
       performer: "Johnson"
       person_id: "82766"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Member of the Green Team at certain performances"
+    - character: "Member of the Green Team (at certain performances)"
       performer: "Ivan Polunin"
       person_id: "ibdbp-ivanpolunin"
       billing: null
@@ -348,8 +348,8 @@ No pre-Broadway engagement recorded.
 | Member of the Green Team | Dmitry Khamzin |
 | Member of the Green Team | Fyodor Makarov |
 | Member of the Green Team | Tatiana Karamysheva |
-| Member of the Green Team at certain performances | Johnson |
-| Member of the Green Team at certain performances | Ivan Polunin |
+| Member of the Green Team (at certain performances) | Johnson |
+| Member of the Green Team (at certain performances) | Ivan Polunin |
 | Performer | Slava Polunin |
 | Yellow | Slava Polunin |
 | Yellow | Robert Saralp |

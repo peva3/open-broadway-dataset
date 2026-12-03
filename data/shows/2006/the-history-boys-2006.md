@@ -397,7 +397,7 @@ people:
       name: "Colin Pink"
       person_id: "19334"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Daniel Walker"
       person_id: "pbp-danielwalker"
   producers:
@@ -546,6 +546,9 @@ people:
     - role: "Stage Manager"
       name: "David M Beris"
       person_id: "22014"
+    - role: "Moving Light Programmer"
+      name: "Bobby Harrell"
+      person_id: "12287"
     - role: "General Manager"
       name: "101 Productions, Ltd."
       person_id: "pbp-101productionsltd"
@@ -1230,7 +1233,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Lighting Design | Daniel Walker |
+| Associate Lighting Design by | Daniel Walker |
 | Associate Lighting Designer | Daniel L. Walker |
 | Costume Design | Bob Crowley |
 | Designer | Bob Crowley |
@@ -1263,6 +1266,7 @@ No guest appearances recorded.
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Aperture Public Relations |
 | Marketing | HHC Marketing |
+| Moving Light Programmer | Bobby Harrell |
 | Press Assistant | Matt Ross |
 | Press Associate | Jim Byk, Juliana Hannett |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Jim Byk, Juliana Hannett |

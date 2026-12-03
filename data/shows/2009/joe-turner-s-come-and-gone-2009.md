@@ -383,15 +383,31 @@ people:
       name: "Leon Rothenberg"
       person_id: "66264"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Mikiko Suzuki MacAdams"
       person_id: "79669"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Assistant Costume Design by"
+      name: "Nicole Moody"
+      person_id: "84789"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "David Newell"
+      person_id: "22100"
+    - department: "design"
+      role: "Associate Lighting Design by"
       name: "Jennifer Schriever"
       person_id: "54603"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Lighting Design by"
+      name: "Rebecca Eichorn"
+      person_id: "91862"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Ashley Hanson"
+      person_id: "7479"
+    - department: "design"
+      role: "Assistant Sound Design by"
       name: "David Thomas"
       person_id: "pbp-davidthomas"
     - department: "design"
@@ -487,12 +503,18 @@ people:
     - role: "General Manager"
       name: "Adam Siegel"
       person_id: "824"
+    - role: "Associate General Manager"
+      name: "Jessica Niebanck"
+      person_id: "55188"
     - role: "Stage Manager"
       name: "Narda E Alcorn"
       person_id: "83700"
     - role: "Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "Associate Production Manager"
+      name: "Paul Smithyman"
+      person_id: "87999"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
@@ -842,10 +864,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | David Newell, Nicole Moody |
+| Assistant Costume Design by | David Newell, Nicole Moody |
 | Assistant Lighting Design | Rebecca Eichorn |
-| Assistant Sound Design | Ashley Hanson, David Thomas |
-| Associate Lighting Design | Jen Schriever, Jennifer Schriever |
-| Associate Scenic Design | Mikiko Suzuki MacAdams |
+| Assistant Lighting Design by | Rebecca Eichorn |
+| Assistant Sound Design | Ashley Hanson |
+| Assistant Sound Design by | Ashley Hanson, David Thomas |
+| Associate Lighting Design | Jen Schriever |
+| Associate Lighting Design by | Jennifer Schriever |
+| Associate Scenic Design by | Mikiko Suzuki MacAdams |
 | Associate Sound Design | David Thomas |
 | Costume Design | Catherine Zuber |
 | Costume Designer | Catherine Zuber |
@@ -883,6 +909,8 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Michael P Zaleski |
+| Associate General Manager | Jessica Niebanck |
+| Associate Production Manager | Paul Smithyman |
 | Company Manager | Matthew Markoff |
 | General Manager | Adam Siegel |
 | General Press Representative | Philip+Rinaldi+Publicity |

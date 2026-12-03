@@ -417,7 +417,7 @@ people:
       name: "David Zippel"
       person_id: "22452"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "David Cullen"
       person_id: "21650"
     - department: "music"
@@ -609,7 +609,7 @@ people:
       name: "Mick Potter"
       person_id: "79472"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Paul Weimer"
       person_id: "88082"
     - department: "design"
@@ -621,7 +621,7 @@ people:
       name: "David Howe"
       person_id: "21861"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Jared Sayeg"
       person_id: "53072"
     - department: "design"
@@ -633,15 +633,15 @@ people:
       name: "Margie Bailey"
       person_id: "72806"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Robert J Martin"
       person_id: "94291"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Paul Gatehouse"
       person_id: "87626"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Jeremy Lee"
       person_id: "54741"
     - department: "design"
@@ -1280,12 +1280,12 @@ No guest appearances recorded.
 | Composer | Andrew Lloyd+Webber |
 | Conductor | Kristen Allen Blodgette, Kristen Blodgette |
 | Lyricist | David Zippel |
-| Music orchestrated by | David Cullen |
 | Musical Director | Kristen Allen Blodgette, Kristen Blodgette |
 | Musical Supervisor | Simon Lee |
 | Orchestration Supervised by | Andrew Lloyd+Webber |
 | Orchestration Supervisor | Andrew Lloyd+Webber |
 | Orchestrations | David Cullen |
+| Orchestrator | David Cullen |
 | assistant conductor | Mat Eisenstein |
 | composer | Andrew Lloyd+Webber |
 | lyricist | David Zippel |
@@ -1312,15 +1312,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Robert J Martin |
+| Assistant Costume Design by | Robert J Martin |
 | Assistant Costume Designer | Robert J Martin |
-| Assistant Lighting Design | Jared Sayeg |
+| Assistant Lighting Design by | Jared Sayeg |
 | Assistant Lighting Designer | Jared Sayeg |
-| Assistant Sound Design | Jeremy Lee |
+| Assistant Sound Design by | Jeremy Lee |
 | Assistant Sound Designer | Jeremy Lee |
-| Associate Scenic Design | Paul Weimer |
+| Associate Scenic Design by | Paul Weimer |
 | Associate Scenic Designer | Paul Weimer |
-| Associate Sound Design | Paul Gatehouse |
+| Associate Sound Design by | Paul Gatehouse |
 | Associate Sound Designer | Paul Gatehouse |
 | Costume Design | William Dudley |
 | Costume Designer | William Dudley |

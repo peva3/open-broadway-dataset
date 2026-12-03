@@ -438,6 +438,10 @@ people:
       name: "John Weidman"
       person_id: "58806"
     - department: "writing"
+      role: "Additional Material by"
+      name: "Hugh Wheeler"
+      person_id: "47748"
+    - department: "writing"
       role: "Dramaturg to the Director"
       name: "Mariko Kojima"
       person_id: "73804"
@@ -530,7 +534,15 @@ people:
       name: "Gene Feist"
       person_id: "37932"
     - department: "direction"
-      role: "Assistant Fight Director"
+      role: "Associate Choreographed by"
+      name: "Darren Lee"
+      person_id: "21328"
+    - department: "direction"
+      role: "Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Assistant to the Fight Director"
       name: "Yoshihisa Kuwayama"
       person_id: "112315"
     - department: "design"
@@ -602,9 +614,21 @@ people:
       name: "Brian MacDevitt"
       person_id: "12901"
     - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Anne McMills"
+      person_id: "5871"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Rachel Eichorn"
+      person_id: "90838"
+    - department: "design"
       role: "Sound Designer"
       name: "Dan Moses Schreier"
       person_id: "20711"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "David Bullard"
+      person_id: "21571"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -700,6 +724,9 @@ people:
     - role: "Advertising"
       name: "Eliran Murphy Group"
       person_id: "pbp-eliranmurphygroup"
+    - role: "Moving Light Programmer"
+      name: "David Arch"
+      person_id: "21499"
     - role: "Stage Manager"
       name: "Kenneth McGee"
       person_id: "ibdbp-kennethmcgee"
@@ -709,6 +736,12 @@ people:
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "Production Assistant"
+      name: "Brendan Clifford"
+      person_id: "12735"
+    - role: "Production Assistant"
+      name: "Sara S Sahin"
+      person_id: "98659"
   orchestra:
     - instrument: "cello"
       performer: "Deborah Assael Migliore"
@@ -1120,7 +1153,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Scott Smith |
-| Assistant Fight Director | Yoshihisa Kuwayama |
+| Assistant to the Fight Director | Yoshihisa Kuwayama |
+| Associate Artistic Director | Scott Ellis |
+| Associate Choreographed by | Darren Lee |
 | Associate Choreographer | Darren Lee |
 | Choreographer | Amon Miyamoto |
 | Director | Amon Miyamoto |
@@ -1148,9 +1183,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Design | Rachel Eichorn |
+| Assistant Lighting Design by | Rachel Eichorn |
 | Associate Costume Design | Maiko Matsushima |
 | Associate Lighting Design | Anne McMills |
+| Associate Lighting Design by | Anne McMills |
 | Associate Sound Design | David Bullard |
+| Associate Sound Design by | David Bullard |
 | Costume Design | Junko Koshino |
 | Costume Designer | Junko Koshino |
 | Lighting Design | Brian MacDevitt |
@@ -1187,7 +1225,9 @@ No guest appearances recorded.
 | Dance Captain | Darren Lee |
 | General Press Representative | Aperture Public Relations |
 | House Manager | LaConya Robinson |
+| Moving Light Programmer | David Arch |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Jessica Johnson, Joe Perrotta, Matt Polk |
+| Production Assistant | Brendan Clifford, Sara S Sahin |
 | Production Stage Manager | Arthur Gaffin |
 | Roundabout General Manager | Sydney Beers |
 | Roundabout Technical Supervisor | Steve Beers |

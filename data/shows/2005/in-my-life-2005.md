@@ -236,13 +236,9 @@ people:
       name: "Henry Aronson"
       person_id: "45987"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Kinny Landrum"
       person_id: "63891"
-    - department: "music"
-      role: "Associate Conductor"
-      name: "Gregory Dlugos"
-      person_id: "41960"
     - department: "writing"
       role: "bookwriter"
       name: "Joseph Brooks"
@@ -424,19 +420,19 @@ people:
       name: "Wendall K Harrington"
       person_id: "109666"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Tom Watson"
       person_id: "105667"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Warren Karp"
       person_id: "109519"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Charles Calvert"
       person_id: "82666"
     - department: "design"
-      role: "Associate Projection Design"
+      role: "Associate Projection Design by"
       name: "Zachary Borovay"
       person_id: "pbp-zacharyborovay"
     - department: "design"
@@ -444,19 +440,19 @@ people:
       name: "Ruppert Bohle"
       person_id: "96892"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "David Newell"
       person_id: "22100"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Michael Zecker"
       person_id: "79311"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Michael J Spadaro"
       person_id: "78801"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "David Patridge"
       person_id: "22123"
     - department: "design"
@@ -567,12 +563,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
-    - role: "General Manager"
-      name: "Nina Lannan Associates"
-      person_id: "pbp-ninalannanassociates"
-    - role: "General Manager"
-      name: "Devin Keudell"
-      person_id: "23202"
+    - role: "Automated Lighting Programmer"
+      name: "Victor Seastone"
+      person_id: "107234"
     - role: "Company Manager"
       name: "Edward Nelson"
       person_id: "28171"
@@ -582,12 +575,12 @@ people:
     - role: "Production Stage Manager"
       name: "Jane Grey"
       person_id: "52593"
+    - role: "Musical Coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
     - role: "Casting"
       name: "Dave Clemmons Casting"
       person_id: "21396"
-    - role: "Press Agent"
-      name: "Richard Kornberg +Associates"
-      person_id: "92888"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
@@ -836,14 +829,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Conductor | Gregory Dlugos, Gregory J Dlugos |
+| Associate Conductor | Gregory J Dlugos |
 | Composer | Joseph Brooks |
 | Conductor | Henry Aronson |
 | Lyricist | Joseph Brooks |
 | Music Director | Henry Aronson |
-| Music orchestrated by | Kinny Landrum |
 | Musical Director | Henry Aronson |
 | Orchestrations | Kinny Landrum |
+| Orchestrator | Kinny Landrum |
 | conductor | Henry Aronson |
 | lyricist | Joseph Brooks |
 | orchestrator | Kinny Landrum |
@@ -865,24 +858,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Michael Zecker |
+| Assistant Costume Design by | Michael Zecker |
 | Assistant Costume Designer | Michael Zecker |
 | Assistant to the Costume Designer | Abby Taylor Redmond |
 | Assistant to the Lighting Designer | Kathleen Dobbins |
-| Associate Costume Design | David Newell |
+| Associate Costume Design by | David Newell |
 | Associate Costume Designer | David Newell |
-| Associate Lighting Design | Michael J Spadaro |
+| Associate Lighting Design by | Michael J Spadaro |
 | Associate Lighting Designer | Michael Spadaro |
-| Associate Projection Design | Zachary Borovay |
+| Associate Projection Design by | Zachary Borovay |
 | Associate Projection Designer | Zachary Borovay |
-| Associate Scenic Design | Charles Calvert, Warren Karp |
+| Associate Scenic Design by | Charles Calvert, Warren Karp |
 | Associate Scenic Designer | Charles Calvert, Warren Karp |
-| Associate Sound Design | David Patridge |
+| Associate Sound Design by | David Patridge |
 | Associate Sound Designer | David Patridge |
 | Costume Design | Catherine Zuber |
 | Costume Designer | Catherine Zuber |
 | Hair and Wig Design | Tom Watson |
-| Hair and Wig Design by | Tom Watson |
+| Hair and Wig Designer | Tom Watson |
 | Lighting Design | Christopher Akerlind |
 | Lighting Designer | Christopher Akerlind |
 | Make-Up Design | Angelina Avallone |
@@ -923,14 +916,14 @@ No guest appearances recorded.
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Jason J Carroll |
 | Associate Company Manager | Shaun Moorman |
+| Automated Lighting Programmer | Victor Seastone |
 | Casting | Dave Clemmons, Dave Clemmons Casting |
 | Company Manager | Edward J Nelson, Edward Nelson |
 | Dance Captain | Jonathan Groff |
-| General Manager | Devin Keudell, Nina Lannan Associates |
 | General Press Representative | Richard Kornberg &amp; Associates |
 | Marketing | HHC Marketing |
 | Music Copyist | Anne Kaye |
-| Press Agent | Richard Kornberg +Associates |
+| Musical Coordinator | Michael Keller |
 | Press Representative | Don Summa, Laura Kaplow-Goldman, Richard Kornberg |
 | Production Manager | Arthur P Siccardi, Arthur Siccardi |
 | Production Stage Manager | Jane Grey, Jane Grey-Jones |

@@ -278,6 +278,10 @@ people:
       name: "Sara Wordsworth"
       person_id: "98675"
     - department: "music"
+      role: "Assistant Musical Director"
+      name: "Daniel Green"
+      person_id: "pbp-danielgreen"
+    - department: "music"
       role: "Musical Supervisor"
       name: "Rick Hip Flores"
       person_id: "93329"
@@ -318,11 +322,7 @@ people:
       name: "David Eggers"
       person_id: "21695"
     - department: "direction"
-      role: "Associate Director"
-      name: "David Eggers"
-      person_id: "21695"
-    - department: "direction"
-      role: "Associate Choreographer"
+      role: "Associate Choreographed by"
       name: "David Eggers"
       person_id: "21695"
     - department: "design"
@@ -426,31 +426,27 @@ people:
       name: "Tommy Kurzman"
       person_id: "105742"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Craig Napoliello"
       person_id: "pbp-craignapoliello"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Michael Carnahan"
       person_id: "78522"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Dede Ayite"
       person_id: "22756"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Jeanne Koenig"
       person_id: "53990"
     - department: "design"
-      role: "Associate Sound Designer & Programmer"
-      name: "Alex Hawthorn"
-      person_id: "2495"
-    - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "A Ram Kim"
       person_id: "98"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Coby Chasman-Beck"
       person_id: "ibdbp-cobychasmanbeck"
   producers:
@@ -509,10 +505,10 @@ people:
       name: "Jeff Hecktman"
       person_id: "ibdbp-jeffhecktman"
     - role: "Producer"
-      name: "Frankel/Viertel/Baruch/Routh Group"
+      name: "Frankel / Viertel / Baruch / Routh Group"
       person_id: "ibdbp-frankelviertelbaruchrouthgroup"
     - role: "Producer"
-      name: "Hello Entertainment/David Garfinkle"
+      name: "Hello Entertainment / David Garfinkle"
       person_id: "ibdbp-helloentertainmentdavidgarfinkle"
   crew:
     - role: "general manager"
@@ -584,21 +580,27 @@ people:
     - role: "Company Manager"
       name: "Jim Brady"
       person_id: "pbp-jimbrady"
+    - role: "Programmer"
+      name: "Alex Hawthorn"
+      person_id: "2495"
+    - role: "Moving Light Programmer"
+      name: "Caroline Chao"
+      person_id: "14905"
     - role: "General Manager"
       name: "Alchemy Production Group"
       person_id: "2346"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
-    - role: "Press Representative"
-      name: "Polk  Co"
-      person_id: "90270"
     - role: "Advertising"
       name: "AKA"
       person_id: "pbp-aka"
     - role: "Marketing"
       name: "AKA"
       person_id: "pbp-aka"
+    - role: "Dance Captain"
+      name: "Arbender Robinson"
+      person_id: "6435"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -871,6 +873,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Music Director | Daniel Green |
+| Assistant Musical Director | Daniel Green |
 | Composer | James-Allen Ford, Kristen Anderson-Lopez, Russ Kaplan, Sara Wordsworth |
 | Conductor | Rick Hip Flores |
 | Lyricist | James-Allen Ford, Kristen Anderson-Lopez, Russ Kaplan, Sara Wordsworth |
@@ -881,8 +884,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Choreographer | David Eggers |
-| Associate Director | David Eggers |
+| Associate Choreographed by | David Eggers |
 | Associate Director/Associate Choreographer | David Eggers |
 | Choreographer | Kathleen Marshall |
 | Director | Kathleen Marshall |
@@ -892,18 +894,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Coby Chasman-Beck |
+| Assistant Lighting Design by | Coby Chasman-Beck |
 | Assistant Lighting Designer | Jacob Chasman-Beck |
-| Assistant Scenic Design | A Ram Kim |
+| Assistant Scenic Design by | A Ram Kim |
 | Assistant Scenic Designer | A Ram Kim |
-| Associate Costume Design | Dede Ayite |
+| Associate Costume Design by | Dede Ayite |
 | Associate Costume Designer | Dede Ayite |
-| Associate Lighting Design | Jeanne Koenig |
+| Associate Lighting Design by | Jeanne Koenig |
 | Associate Lighting Designer | Jeanne Koenig |
-| Associate Scenic Design | Craig Napoliello, Michael Carnahan |
+| Associate Scenic Design by | Craig Napoliello, Michael Carnahan |
 | Associate Scenic Designer | Craig Napoliello, Michael Carnahan |
 | Associate Sound Designer | Alex Hawthorn |
-| Associate Sound Designer & Programmer | Alex Hawthorn |
 | Costume Design | Clint Ramos |
 | Costume Designer | Clint Ramos |
 | Hair and Wig Design | Cookie Jordan |
@@ -927,7 +928,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Deke Sharon, Ed Rendell/Kenneth Jarin, Edgar Bronfman, Jr./Benjamin Bronfman, Frankel/Viertel/Baruch/Routh Group, Hello Entertainment, Hello Entertainment/David Garfinkle, Janet B. Rosen, Jeff Hecktman, Jeffrey B. Hecktman, Karen Mehiel, Manny Medina, Mark B. Davis/Yoly Davis, Marvin S. Rosen, Michael S. Falk/Annie Falk, Robert F Smith, Robert Sher/Sharon Azrieli, Sleep Tite Productions, Steven M. Goldman/Arlene L. Goldman, The RFBV Group |
+| Producer | Deke Sharon, Ed Rendell/Kenneth Jarin, Edgar Bronfman, Jr./Benjamin Bronfman, Frankel / Viertel / Baruch / Routh Group, Hello Entertainment, Hello Entertainment / David Garfinkle, Janet B. Rosen, Jeff Hecktman, Jeffrey B. Hecktman, Karen Mehiel, Manny Medina, Mark B. Davis/Yoly Davis, Marvin S. Rosen, Michael S. Falk/Annie Falk, Robert F Smith, Robert Sher/Sharon Azrieli, Sleep Tite Productions, Steven M. Goldman/Arlene L. Goldman, The RFBV Group |
 | producer | Robert F Smith |
 
 ## Stage Crew
@@ -940,14 +941,16 @@ No guest appearances recorded.
 | Assistant Stage Manager | Jeffrey Rodriguez, Samantha Preiss |
 | Casting | Binder Casting, Jay Binder, Mark Brandon |
 | Company Manager | Daniel Hoyos, Jim Brady |
-| Dance Captain | Arbender J Robinson |
+| Dance Captain | Arbender J Robinson, Arbender Robinson |
 | General Manager | Alchemy Production Group |
 | General Press Representative | Polk &amp; Co. |
 | Marketing | AKA |
-| Press Representative | Adriana Douzos, Colgan McNeil, Matt Polk, Molly Wyatt, Polk  Co |
+| Moving Light Programmer | Caroline Chao |
+| Press Representative | Adriana Douzos, Colgan McNeil, Matt Polk, Molly Wyatt |
 | Production Manager | Juniper Street Productions |
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | Kim Vernace, Megan Schneid |
+| Programmer | Alex Hawthorn |
 | Stage Manager | Megan Schneid, Samantha Preiss |
 | casting (binder casting) | Mark Brandon |
 | company manager | Daniel Hoyos |

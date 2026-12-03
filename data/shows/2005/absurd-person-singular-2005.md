@@ -305,23 +305,23 @@ people:
       name: "Bruce Ellman"
       person_id: "13162"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Eric Renschler"
       person_id: "31232"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Andrew Lu"
       person_id: "pbp-andrewlu"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Alixandra Englund"
       person_id: "3630"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Rachel Eichorn"
       person_id: "90838"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Erin Ballantine"
       person_id: "31369"
   producers:
@@ -425,6 +425,9 @@ people:
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "Production Assistant"
+      name: "Anne Michelson"
+      person_id: "5879"
     - role: "Press Associate"
       name: "Jim Byk"
       person_id: "55452"
@@ -638,15 +641,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Alixandra Englund |
+| Assistant Costume Design by | Alixandra Englund |
 | Assistant Costume Designer | Alixandra Englund |
-| Assistant Lighting Design | Rachel Eichorn |
+| Assistant Lighting Design by | Rachel Eichorn |
 | Assistant Lighting Designer | Rachel Eichorn |
-| Assistant Scenic Design | Andrew Lu |
+| Assistant Scenic Design by | Andrew Lu |
 | Assistant Scenic Designer | Andrew Lu |
-| Assistant Sound Design | Erin Ballantine |
+| Assistant Sound Design by | Erin Ballantine |
 | Assistant Sound Designer | Erin Ballantine |
-| Associate Scenic Design | Eric Renschler |
+| Associate Scenic Design by | Eric Renschler |
 | Associate Scenic Designer | Eric Renschler |
 | Costume Design | Jane Greenwood |
 | Costume Designer | Jane Greenwood |
@@ -688,6 +691,7 @@ No music credits recorded.
 | Marketing Consultant | TMG - The Marketing Group |
 | Press Associate | Aaron Meier, Jim Byk |
 | Press Representative | Aaron Meier, Boneau  Bryan Brown, Chris Boneau, Jim Byk |
+| Production Assistant | Anne Michelson |
 | Production Stage Manager | Diane DiVita |
 | Stage Manager | Neil Krasnow |
 | advertising | Inc. Spotco |

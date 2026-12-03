@@ -51,7 +51,7 @@ people:
       start: null
       end: null
       note: null
-    - character: "Brroadway debut Special Guest"
+    - character: "Special Guest Brroadway debut"
       performer: "Jamie Barton"
       person_id: "ibdbp-jamiebarton"
       billing: null
@@ -135,6 +135,18 @@ people:
       role: "Orchestrations"
       name: "Bobby Brader"
       person_id: "pbp-bobbybrader"
+    - department: "music"
+      role: "Associate Musical Director"
+      name: "Nicholas Connors"
+      person_id: "pbp-nicholasconnors"
+    - department: "music"
+      role: "Associate Musical Director"
+      name: "Benedict Braxton-Smith"
+      person_id: "pbp-benedictbraxtonsmith"
+    - department: "music"
+      role: "Assistant Musical Director"
+      name: "Mark Galinovsky"
+      person_id: "pbp-markgalinovsky"
     - department: "music"
       role: "Orchestrator"
       name: "Bobby Brader"
@@ -223,12 +235,15 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
-    - role: "General Manager"
-      name: "Live Wire Theatrical Management"
-      person_id: "ibdbp-livewiretheatricalmanagement"
     - role: "House Manager"
       name: "David R Calhoun"
       person_id: "22168"
+    - role: "Moving Light Programmer"
+      name: "Brendon Boyd"
+      person_id: "ibdbp-brendonboyd"
+    - role: "General Manager"
+      name: "Live Wire Theatrical Management"
+      person_id: "ibdbp-livewiretheatricalmanagement"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -355,10 +370,10 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Broadway debut Performer | MiMi Scardulla |
-| Brroadway debut Special Guest | Jamie Barton |
 | Performer | Tyler Hanes |
 | Performer | Kristin Chenoweth |
 | Special Guest | Brittney Johnson |
+| Special Guest Brroadway debut | Jamie Barton |
 | Vocalist | Crystal Monee Hall |
 | Vocalist | Marissa Rosen |
 
@@ -381,7 +396,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Music Director | Mark Galinovsky |
+| Assistant Musical Director | Mark Galinovsky |
 | Associate Music Director | Benedict Braxton-Smith, Nicholas Connors |
+| Associate Musical Director | Benedict Braxton-Smith, Nicholas Connors |
 | Musical Director | Mary Mitchell Campbell |
 | Orchestrations | Alan Broadbent, Ben Krauss, Benedict Braxton-Smith, Bobby Brader, Cam Moncur, Mark Galinovsky, Mary Mitchell Campbell, Nicholas Connors |
 | Orchestrator | Alan Broadbent, Ben Krauss, Benedict Braxton-Smith, Bobby Brader, Cam Moncur, Mark Galinovsky, Mary Mitchell Campbell, Nicholas Connors |
@@ -417,6 +434,7 @@ No guest appearances recorded.
 | Advertising | SPOTCo, Inc., SpotCo |
 | General Manager | Chris Aniello, Live Wire Theatrical, Live Wire Theatrical Management, Robert Ahrens |
 | House Manager | David R Calhoun |
+| Moving Light Programmer | Brendon Boyd |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | Rocky Noel |
 | Stage Manager | Matt Berman |

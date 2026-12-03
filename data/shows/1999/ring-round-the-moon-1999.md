@@ -220,6 +220,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Madame Desmermortes"
+      performer: "Barbara Caruso"
+      person_id: "8168"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -304,9 +310,9 @@ people:
       name: "Andre Bishop"
       person_id: "4519"
     - department: "direction"
-      role: "LCT Director of Marketing"
-      name: "Thomas Cott"
-      person_id: "104409"
+      role: "Associate Choreographed by"
+      name: "Rob Ashford"
+      person_id: "93578"
     - department: "design"
       role: "sound designer"
       name: "Aural Fixation"
@@ -384,9 +390,33 @@ people:
       name: "Aural Fixation"
       person_id: "7757"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Wade Laboissonniere"
+      person_id: "108752"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Shelley Barclay"
+      person_id: "99706"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Eric Renschler"
+      person_id: "31232"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Jeffrey Whitsett"
+      person_id: "54368"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Gail Malatesta"
+      person_id: "pbp-gailmalatesta"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -480,6 +510,14 @@ people:
     - instrument: "Violin"
       performer: "Kristina Musser Gitterman"
       person_id: "pbp-kristinamussergitterman"
+      chair: null
+    - instrument: "Violin"
+      performer: "Kristina Musser"
+      person_id: "64176"
+      chair: null
+    - instrument: "Clarinet"
+      performer: "John Moses"
+      person_id: "ibdbp-johnmoses"
       chair: null
   replacements: []
   guest_appearances: []
@@ -763,6 +801,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Footman | Lee Coleman | Understudy/Swing |
 | Frederic; Hugo | Josh Mosby | Understudy/Swing |
 | Joshua; Messerschmann | John Newton | Understudy/Swing |
+| Madame Desmermortes | Barbara Caruso | Understudy/Swing |
 | Patrice Bombelles; Romainville | Philip Hoffman | Understudy/Swing |
 
 ## Cast Replacements
@@ -785,6 +824,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Rob Ashford |
 | Associate Choreographer | Rob Ashford |
 | Choreographer | Kathleen Marshall |
 | Director | Gerald Gutierrez |
@@ -792,7 +832,6 @@ No guest appearances recorded.
 | LCT Artistic Director | Andre Bishop |
 | LCT Casting Director | Daniel Swee |
 | LCT Director of Development | Hattie K Jutagir |
-| LCT Director of Marketing | Thomas Cott |
 | LCT Director of Marketing and Special Projects | Thomas Cott |
 | associate choreographer | Rob Ashford |
 | choreographer | Kathleen Marshall |
@@ -805,16 +844,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design by | Jeffrey Whitsett |
 | Assistant Lighting Designer | Jeffrey Whitsett |
+| Assistant Scenic Design by | Eric Renschler, Shelley Barclay |
 | Assistant Scenic Designer | Eric Renschler, Shelley Barclay |
+| Assistant Sound Design by | Gail Malatesta |
 | Assistant Sound Designer | Gail Malatesta |
+| Associate Costume Design by | Wade Laboissonniere |
 | Associate Costume Designer | Wade Laboissonniere |
 | Costume Design | John David Ridge |
 | Costume Designer | John David Ridge |
-| Hair and Wig Design by | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Natasha Katz |
 | Lighting Designer | Natasha Katz |
 | Make-Up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
 | Scenic Designer | John Lee Beatty |
 | Sound Design | Aural Fixation |
 | Sound Designer | Aural Fixation |
@@ -864,9 +908,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Clarinet | John J Moses, Virgil Blackwell |
+| Clarinet | John J Moses, John Moses, Virgil Blackwell |
 | Piano | Tom Fay |
-| Violin | Kristina Musser Gitterman |
+| Violin | Kristina Musser, Kristina Musser Gitterman |
 
 ## Other Credits
 

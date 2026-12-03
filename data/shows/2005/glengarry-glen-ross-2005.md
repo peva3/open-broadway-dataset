@@ -220,15 +220,15 @@ people:
       name: "Robert Charles Vallance"
       person_id: "95034"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Antje Ellermann"
       person_id: "6288"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Bobby Tilley"
       person_id: "12345"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Aaron Spivey"
       person_id: "504"
   producers:
@@ -935,11 +935,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Aaron Spivey |
+| Assistant Lighting Design by | Aaron Spivey |
 | Assistant Lighting Designer | Aaron Spivey |
-| Associate Costume Design | Bobby Tilley |
+| Associate Costume Design by | Bobby Tilley |
 | Associate Costume Designer | Bobby Tilley |
-| Associate Scenic Design | Antje Ellermann |
+| Associate Scenic Design by | Antje Ellermann |
 | Associate Set Designer | Antje Ellermann |
 | Costume Design | Laura Bauer |
 | Costume Designer | Laura Bauer |

@@ -479,6 +479,10 @@ people:
       name: "David Lindsay Abaire"
       person_id: "21994"
     - department: "music"
+      role: "Associate Music orchestrated by"
+      name: "John Clancy"
+      person_id: "57126"
+    - department: "music"
       role: "Vocal arrangements by"
       name: "Jeanine Tesori"
       person_id: "53921"
@@ -530,6 +534,10 @@ people:
       role: "Director of Marketing"
       name: "Clint Bond Jr."
       person_id: "19141"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Sloan Just"
+      person_id: "100418"
     - department: "design"
       role: "lighting designer"
       name: "Hugh Vanstone"
@@ -647,11 +655,11 @@ people:
       name: "Naomi Donne"
       person_id: "83666"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Paul Weimer"
       person_id: "88082"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Jack Galloway"
       person_id: "pbp-jackgalloway"
     - department: "design"
@@ -663,39 +671,39 @@ people:
       name: "Brian J Bustos"
       person_id: "12878"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Philip Rosenberg"
       person_id: "89833"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Keith Caggiano"
       person_id: "62966"
     - department: "design"
-      role: "Associate Hair and Wig Design"
+      role: "Associate Hair and Wig Design by"
       name: "Susan Corrado"
       person_id: "pbp-susancorrado"
     - department: "design"
-      role: "Associate Make-Up Design"
+      role: "Associate Make-Up Design by"
       name: "Angela Johnson"
       person_id: "4961"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Derek Stenborg"
       person_id: "23131"
     - department: "design"
-      role: "Assistant Scenic Design"
-      name: "Zhanna Gervich"
-      person_id: "ibdbp-zhannagervich"
+      role: "Assistant Scenic Design by"
+      name: "Zhanna Gurvich"
+      person_id: "112587"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Jessica Wegener"
       person_id: "ibdbp-jessicawegener"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Sarah Laux"
       person_id: "98756"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Anthony Pearson"
       person_id: "6235"
   producers:
@@ -784,6 +792,9 @@ people:
     - role: "Associate Company Manager"
       name: "Doug Gaeta"
       person_id: "25579"
+    - role: "Moving Light Programmer"
+      name: "Sharon Huizinga"
+      person_id: "ibdbp-sharonhuizinga"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -1950,6 +1961,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Jason DeBord |
+| Associate Music orchestrated by | John Clancy |
 | Associate Orchestrator | John Clancy |
 | Composer | Jeanine Tesori |
 | Conductor | Eric Stern, Tim Weil |
@@ -1973,6 +1985,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Stephen Sposito |
+| Associate Choreographed by | Sloan Just |
 | Associate Choreographer | Sloan Just |
 | Associate Director | Peter Lawrence |
 | Choreographer | Josh Prince |
@@ -1985,24 +1998,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Jessica Wegener, Sarah Laux |
+| Assistant Costume Design by | Jessica Wegener, Sarah Laux |
 | Assistant Costume Designer | Jessica Wegener Shay, Sarah Laux |
-| Assistant Lighting Design | Anthony Pearson |
+| Assistant Lighting Design by | Anthony Pearson |
 | Assistant Lighting Designer | Anthony Pearson |
-| Assistant Scenic Design | Derek Stenborg, Zhanna Gervich |
+| Assistant Scenic Design by | Derek Stenborg, Zhanna Gurvich |
 | Assistant Scenic Designer | Derek Stenborg, Zhanna Gurvich |
-| Associate Costume Design | Jack Galloway |
+| Associate Costume Design by | Jack Galloway |
 | Associate Costume Designer | Jack Galloway |
-| Associate Hair and Wig Design | Susan Corrado |
+| Associate Hair and Wig Design by | Susan Corrado |
 | Associate Hair/Wig Designer | Susan Corrado |
-| Associate Lighting Design | Philip Rosenberg |
+| Associate Lighting Design by | Philip Rosenberg |
 | Associate Lighting Designer | Philip S Rosenberg |
-| Associate Make-Up Design | Angela Johnson |
+| Associate Make-Up Design by | Angela Johnson |
 | Associate Make-up Designer | Angela Johnson |
 | Associate Prosthetics Designer | Dave Presto |
-| Associate Scenic Design | Paul Weimer |
+| Associate Scenic Design by | Paul Weimer |
 | Associate Scenic Designer | Paul Weimer |
-| Associate Sound Design | Keith Caggiano |
+| Associate Sound Design by | Keith Caggiano |
 | Associate Sound Designer | Keith Caggiano |
 | Costume Design | Tim Hatley |
 | Costume Designer | Tim Hatley |
@@ -2043,6 +2056,7 @@ No guest appearances recorded.
 | Dance Captain | Justin Greer |
 | Dialect Coach | Stephen Gabis |
 | General Manager | James Triner, Stuart Thompson Productions |
+| Moving Light Programmer | Sharon Huizinga |
 | Musical Coordinator | Michael Keller |
 | Press Associate | Christine Olver |
 | Press Representative | Adrian Bryan Brown, Aperture Public Relations, Boneau  Bryan Brown, Christine Olver, Heath Schwartz, Matt Polk |

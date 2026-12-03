@@ -287,10 +287,6 @@ people:
       role: "Shanghai Marketing Director"
       name: "Wang Zaiping"
       person_id: "pbp-wangzaiping"
-    - department: "direction"
-      role: "Director & Stage Supervisor"
-      name: "Wang Zhenpeng"
-      person_id: "pbp-wangzhenpeng"
     - department: "design"
       role: "Scenic Design"
       name: "Xie Tongmiao"
@@ -362,9 +358,6 @@ people:
     - role: "Presenter"
       name: "China on Broadway"
       person_id: "pbp-chinaonbroadway"
-    - role: "Producer"
-      name: "Eastern Shanghai Cultural Film & Television Group"
-      person_id: "ibdbp-easternshanghaiculturalfilmtelevisiongroup"
   crew:
     - role: "Shanghai Production Manager"
       name: "Fang Yongnian"
@@ -620,7 +613,6 @@ No guest appearances recorded.
 | Chief Martial Arts Director | Jiao Hongbo |
 | Choreographer | Liu Tongbiao |
 | Director | Liu Tongbiao, Wang Zhenpeng |
-| Director & Stage Supervisor | Wang Zhenpeng |
 | Executive Director | Xue Weijun |
 | Martial Arts Director | Jiang Dongxu, Zhu Huayin |
 | Shanghai Marketing Director | Wang Zaiping |
@@ -647,7 +639,7 @@ No guest appearances recorded.
 | --- | --- |
 | Executive Producer | Fang Jun, Robert Nederlander, Jr. |
 | Presenter | China on Broadway |
-| Producer | Eastern Shanghai Cultural Film & Television Group, Eastern Shanghai International Culture Film &amp; Television Group, Nederlander Worldwide Productions |
+| Producer | Eastern Shanghai International Culture Film &amp; Television Group, Nederlander Worldwide Productions |
 | Shanghai Producer | Wang Jingbo |
 
 ## Stage Crew

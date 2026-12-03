@@ -325,11 +325,7 @@ people:
       name: "Mike Baldassari"
       person_id: "79566"
     - department: "design"
-      role: "Scenic Designer"
-      name: "Carl Toms"
-      person_id: "14402"
-    - department: "design"
-      role: "Costume Designer"
+      role: "Designer"
       name: "Carl Toms"
       person_id: "14402"
     - department: "design"
@@ -414,6 +410,9 @@ people:
     - role: "Advertising"
       name: "Jon Bierman"
       person_id: "59010"
+    - role: "General Manager"
+      name: "Stuart Thompson"
+      person_id: "101874"
     - role: "Stage Manager"
       name: "Greg Schanuel"
       person_id: "41908"
@@ -898,12 +897,11 @@ No music credits recorded.
 | --- | --- |
 | Associate Lighting Designer | Mike Baldassari |
 | Costume Design | Carl Toms |
-| Costume Designer | Carl Toms |
+| Designer | Carl Toms |
 | Lighting Design | Joe Atkins |
 | Lighting Design in association with | Mike Baldassari |
 | Lighting Designer | Joe Atkins |
 | Scenic Design | Carl Toms |
-| Scenic Designer | Carl Toms |
 | lighting designer | Joe Atkins |
 | scenic designer | Carl Toms |
 
@@ -922,7 +920,7 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Grey Entertainment, Inc., Jon Bierman |
 | Company Manager | Lisa M Poyer |
-| General Manager | Stuart Thompson Productions |
+| General Manager | Stuart Thompson, Stuart Thompson Productions |
 | General Press Representative | Philip+Rinaldi+Publicity |
 | Press Representative | Eugenie Hero, Philip Rinaldi |
 | Production Stage Manager | David Hyslop |

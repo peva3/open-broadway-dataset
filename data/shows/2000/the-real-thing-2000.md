@@ -240,13 +240,25 @@ people:
       name: "John A Leonard"
       person_id: "56723"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Nancy Thun"
       person_id: "83600"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Associate Costume Design by"
+      name: "Irene Bohan"
+      person_id: "48397"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Michael Jones"
+      person_id: "78820"
+    - department: "design"
+      role: "Assistant Lighting Design by"
       name: "Philip Rosenberg"
       person_id: "89833"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Duncan Edwards"
+      person_id: "25927"
   producers:
     - role: "producer"
       name: "Elizabeth Williams"
@@ -366,9 +378,18 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Technical Supervisor"
+      name: "Elliot Bertoni"
+      person_id: "ibdbp-elliotbertoni"
+    - role: "Technical Supervisor"
+      name: "Robert J. Pitiger"
+      person_id: "ibdbp-robertjpitiger"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "Internet Marketing"
+      name: "Theatre.com Inc."
+      person_id: "ibdbp-theatrecominc"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -828,10 +849,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Michael Jones, Philip Rosenberg, Philip S Rosenberg |
+| Assistant Lighting Design | Michael Jones, Philip S Rosenberg |
+| Assistant Lighting Design by | Michael Jones, Philip Rosenberg |
 | Associate Costume Design | Irene Bohan |
-| Associate Scenic Design | Nancy Thun |
+| Associate Costume Design by | Irene Bohan |
+| Associate Scenic Design by | Nancy Thun |
 | Associate Sound Design | Duncan Edwards |
+| Associate Sound Design by | Duncan Edwards |
 | Costume Design | Vicki Mortimer |
 | Costume Designer | Vicki Mortimer |
 | Lighting Design | David Weiner, Mark Henderson |
@@ -868,12 +892,13 @@ No music credits recorded.
 | Company Manager | Judith Drasner |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Aperture Public Relations |
+| Internet Marketing | Theatre.com Inc. |
 | Marketing | Pro-Marketing |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Brian Rubin, Jackie Green, Kila Packett |
 | Production Stage Manager | Bonnie L Becker |
 | Promotions | Pro-Marketing |
 | Stage Manager | Kimberly Russell |
-| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
+| Technical Supervisor | Elliot Bertoni, Peter Fulbright, Robert J. Pitiger, Tech Production Services, Inc. |
 | UK Casting | Anne McNulty |
 | UK Company Manager | Wyn Howard-Thomas |
 | US Casting | Jim Carnahan |

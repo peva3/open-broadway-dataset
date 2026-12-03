@@ -242,19 +242,19 @@ people:
       name: "Paul Charlier"
       person_id: "87511"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Michelle Matland"
       person_id: "79433"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Daniel Walker"
       person_id: "pbp-danielwalker"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Walter Trarbach"
       person_id: "109339"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Tony Smolenski IV"
       person_id: "105969"
   producers:
@@ -632,11 +632,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Costume Design | Michelle Matland |
+| Associate Costume Design by | Michelle Matland |
 | Associate Costume Designer | Michelle Matland |
-| Associate Lighting Design | Daniel Walker |
+| Associate Lighting Design by | Daniel Walker |
 | Associate Lighting Designer | Daniel L. Walker |
-| Associate Sound Design | Tony Smolenski IV, Walter Trarbach |
+| Associate Sound Design by | Tony Smolenski IV, Walter Trarbach |
 | Associate Sound Designer | Tony Smolenski IV, Walter Trarbach |
 | Costume Design | Ann Roth |
 | Costume Designer | Ann Roth |

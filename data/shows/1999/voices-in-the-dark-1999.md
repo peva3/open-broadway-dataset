@@ -310,6 +310,9 @@ people:
     - role: "Show Promotions"
       name: "Prism Production Services, LLC"
       person_id: "pbp-prismproductionservicesllc"
+    - role: "Technical Supervisor"
+      name: "Unitech II, Corp"
+      person_id: "pbp-unitechiicorp"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -535,6 +538,7 @@ No guest appearances recorded.
 | Production Stage Manager | John M Galo |
 | Show Promotions | Prism Production Services, LLC |
 | Stage Manager | Kate Broderick |
+| Technical Supervisor | Unitech II, Corp |
 | casting | Pat McCorkle |
 | general manager | Peter Bogyo |
 | production stage manager | John M Galo |

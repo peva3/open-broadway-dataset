@@ -797,6 +797,10 @@ people:
       name: "Sari Ketter"
       person_id: "pbp-sariketter"
     - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Mark Myars"
+      person_id: "74743"
+    - department: "direction"
       role: "LCT Director of Marketing"
       name: "Linda Mason Ross"
       person_id: "67793"
@@ -893,7 +897,7 @@ people:
       name: "Marc Salzberg"
       person_id: "72053"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Tom Watson"
       person_id: "105667"
     - department: "design"
@@ -901,51 +905,51 @@ people:
       name: "Tommy Kurzman"
       person_id: "105742"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Mikiko Suzuki MacAdams"
       person_id: "79669"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Karen Spahn"
       person_id: "61836"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Beth Lake"
       person_id: "pbp-bethlake"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Christopher Thompson"
       person_id: "pbp-christopherthompson"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Libby Stadstad"
       person_id: "pbp-libbystadstad"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "G. Warren Stiles"
       person_id: "pbp-gwarrenstiles"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Patrick Bevilacqua"
       person_id: "87147"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Wilberth Gonzalez"
       person_id: "pbp-wilberthgonzalez"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "AC Gottlieb"
       person_id: "pbp-acgottlieb"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Ryan Park"
       person_id: "97552"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Paige Seber"
       person_id: "pbp-paigeseber"
     - department: "design"
-      role: "Assistant Hair and Wig Design"
+      role: "Assistant Hair and Wig Design by"
       name: "Tommy Kurzman"
       person_id: "105742"
   producers:
@@ -1034,6 +1038,18 @@ people:
     - role: "Press Associate"
       name: "Rachael Singer"
       person_id: "pbp-rachaelsinger"
+    - role: "Moving Light Programmer"
+      name: "Victor Seastone"
+      person_id: "107234"
+    - role: "Associate Production Manager"
+      name: "Kevin Orzechowski"
+      person_id: "pbp-kevinorzechowski"
+    - role: "Assistant Production Manager"
+      name: "Polina Minchuk"
+      person_id: "ibdbp-polinaminchuk"
+    - role: "Musical Coordinator"
+      name: "David Lai"
+      person_id: "21949"
     - role: "General Press Agent"
       name: "Philip Rinaldi"
       person_id: "89826"
@@ -1172,6 +1188,10 @@ people:
     - instrument: "Viola"
       performer: "Bradley Bosenbeck"
       person_id: "pbp-bradleybosenbeck"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Belinda Whitney"
+      person_id: "9025"
       chair: null
     - instrument: "Bass"
       performer: "Lisa Stokes"
@@ -2284,6 +2304,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Sari Ketter |
+| Associate Choreographed by | Mark Myars |
 | Associate Choreographer | Mark Myars |
 | Associate Director | Maggie Burrows |
 | Choreographer | Christopher Gattelli |
@@ -2303,23 +2324,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | AC Gottlieb, Patrick Bevilacqua, Ryan Park, Wilberth Gonzalez |
+| Assistant Costume Design by | AC Gottlieb, Patrick Bevilacqua, Ryan Park, Wilberth Gonzalez |
 | Assistant Costume Designer | AC Gottlieb, Patrick Bevilacqua, Ryan Park, Wilberth Gonzalez |
-| Assistant Hair and Wig Design | Tommy Kurzman |
+| Assistant Hair and Wig Design by | Tommy Kurzman |
 | Assistant Hair and Wig Designer | Tommy Kurzman |
-| Assistant Lighting Design | Paige Seber |
+| Assistant Lighting Design by | Paige Seber |
 | Assistant Lighting Designer | Paige Seber |
-| Assistant Scenic Design | Christopher Thompson, G. Warren Stiles, Libby Stadstad |
+| Assistant Scenic Design by | Christopher Thompson, G. Warren Stiles, Libby Stadstad |
 | Assistant Set Designer | Christopher Thompson, G. Warren Stiles, Libby Stadstad |
-| Associate Lighting Design | Karen Spahn |
+| Associate Lighting Design by | Karen Spahn |
 | Associate Lighting Designer | Karen Spahn |
-| Associate Scenic Design | Mikiko Suzuki MacAdams |
+| Associate Scenic Design by | Mikiko Suzuki MacAdams |
 | Associate Set Designer | Mikiko Suzuki MacAdams |
-| Associate Sound Design | Beth Lake |
+| Associate Sound Design by | Beth Lake |
 | Associate Sound Designer | Beth Lake |
 | Costume Designer | Catherine Zuber |
 | Hair & Wigs | Tom Watson |
-| Hair and Wig Design by | Tom Watson |
+| Hair and Wig Designer | Tom Watson |
 | Lighting Designer | Donald Holder |
 | Make-up Designer | Tommy Kurzman |
 | Mindich Chair Musical Theater Associate Producer | Ira Weitzman |
@@ -2348,7 +2369,9 @@ No guest appearances recorded.
 | Advertising, Marketing, Digital | SPOTCo, Inc. |
 | Assistant Company Manager | Wes Haskell |
 | Assistant Dance Captain | Brian Shepard, Lauralyn Mcclelland, Minami Yusui |
+| Assistant Production Manager | Polina Minchuk |
 | Associate General Manager | Meghan Lantzy |
+| Associate Production Manager | Kevin Orzechowski |
 | Casting | Telsey + Company |
 | Company Manager | Matthew Markoff |
 | Dance Captain | Brian Shepard, Michael Williams, Minami Yusui |
@@ -2356,6 +2379,8 @@ No guest appearances recorded.
 | General Manager | Jessica Niebanck |
 | General Press Agent | Philip Rinaldi |
 | General Press Representative | Philip+Rinaldi+Publicity |
+| Moving Light Programmer | Victor Seastone |
+| Musical Coordinator | David Lai |
 | Press Assistant | Nicholas Buchholz |
 | Press Associate | Amanda Kaus, Rachael Singer |
 | Production Manager | Paul Smithyman |
@@ -2373,6 +2398,7 @@ No guest appearances recorded.
 | Cello | Mairi Dorman Phaneuf, Peter Sachon |
 | Clarinet | Shari Hoffman, Todd Palmer |
 | Clarinets | Shari Hoffman, Todd Palmer |
+| Concert Master | Belinda Whitney |
 | Drums/Percussion | Kory Grossman |
 | Flute/Piccolo | Elizabeth Mann, Liz Mann |
 | French Horn | Judy Lee, Zohar Schondorf |

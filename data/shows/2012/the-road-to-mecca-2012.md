@@ -152,6 +152,10 @@ people:
       name: "Thomas Mygatt"
       person_id: "pbp-thomasmygatt"
     - department: "direction"
+      role: "Associate Managing Director"
+      name: "Greg Backstrom"
+      person_id: "41875"
+    - department: "direction"
       role: "Adams Associate Artistic Director"
       name: "Scott Ellis"
       person_id: "98960"
@@ -228,31 +232,31 @@ people:
       name: "John Gromada"
       person_id: "57599"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Lauren Rockman"
       person_id: "pbp-laurenrockman"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Mikiko Suzuki MacAdams"
       person_id: "79669"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Marina Reti"
       person_id: "pbp-marinareti"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Peter Hoerburger"
       person_id: "89225"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Keri Thibodeau"
       person_id: "63548"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Matthew Walsh"
       person_id: "pbp-matthewwalsh"
   producers:
@@ -320,9 +324,6 @@ people:
     - role: "Production Photographer"
       name: "Joan Marcus"
       person_id: "55972"
-    - role: "General Manager, American Airlines Theatre"
-      name: "Denise Cooper"
-      person_id: "22954"
     - role: "Company Manager"
       name: "Carly DiFulvio"
       person_id: "14574"
@@ -553,6 +554,7 @@ No music credits recorded.
 | --- | --- |
 | Adams Associate Artistic Director | Scott Ellis |
 | Assistant Director | Alexander Greenfield |
+| Associate Managing Director | Greg Backstrom |
 | Director | Gordon Edelstein |
 | Roundabout Adams Associate Artistic Director | Scott Ellis |
 | Roundabout Artistic Director | Todd Haimes |
@@ -570,20 +572,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Marina Reti |
-| Assistant Lighting Design | Keri Thibodeau, Peter Hoerburger |
+| Assistant Costume Design by | Marina Reti |
+| Assistant Lighting Design by | Keri Thibodeau, Peter Hoerburger |
 | Assistant Lighting Designer | Keri Thibodeau, Peter Hoerburger |
-| Assistant Scenic Design | Mikiko Suzuki MacAdams |
+| Assistant Scenic Design by | Mikiko Suzuki MacAdams |
 | Assistant Scenic Designer | Mikiko Suzuki MacAdams |
-| Assistant Sound Design | Matthew Walsh |
+| Assistant Sound Design by | Matthew Walsh |
 | Assistant Sound Designer | Matthew Walsh |
 | Associate Costume Designer | Marina Reti |
-| Associate Scenic Design | Lauren Rockman |
+| Associate Scenic Design by | Lauren Rockman |
 | Associate Scenic Designer | Lauren Rockman |
 | Costume Design | Susan Hilferty |
 | Costume Designer | Susan Hilferty |
 | Hair and Wig Design | Paul Huntley |
-| Hair and Wig Design by | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Peter Kaczorowski |
 | Lighting Designer | Peter Kaczorowski |
 | Original Music and Sound Design | John Gromada |
@@ -611,7 +613,6 @@ No music credits recorded.
 | Company Manager | Carly DiFulvio, Carly DiFulvio Allen |
 | Dialect Coach | Barbara Rubin |
 | General Manager | Denise Cooper |
-| General Manager, American Airlines Theatre | Denise Cooper |
 | General Press Representative | Aperture Public Relations |
 | Interactive Marketing | Situation Interactive |
 | Press Representative | Adrian Bryan Brown, Amy Kass, Boneau  Bryan Brown, Jessica Johnson, Matt Polk |

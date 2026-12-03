@@ -500,6 +500,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Ruth Sherwood"
+      performer: "Kate Baldwin"
+      person_id: "61985"
+      covers: null
+      start: null
+      end: null
     - character: "Robert Baker"
       performer: "Ken Barnett"
       person_id: "63136"
@@ -573,6 +579,10 @@ people:
       role: "Original orchestrations by"
       name: "Don Walker"
       person_id: "24133"
+    - department: "music"
+      role: "Associate Musical Director"
+      name: "Rob Berman"
+      person_id: "93584"
     - department: "writing"
       role: "bookwriter"
       name: "Joseph A Fields"
@@ -629,6 +639,10 @@ people:
       role: "Assistant to the Choreographer"
       name: "Chase Brock"
       person_id: "17428"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Vince Pesce"
+      person_id: "107385"
     - department: "direction"
       role: "Assistant. to the Choreographer"
       name: "Chase Brock"
@@ -774,43 +788,43 @@ people:
       name: "Angelina Avallone"
       person_id: "5008"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Eric Renschler"
       person_id: "31232"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Chad Owens"
       person_id: "15775"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Tracy Christensen"
       person_id: "106065"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Janine McCabe"
       person_id: "53023"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Dennis Ballard"
       person_id: "22999"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Mick Smith"
       person_id: "79474"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "James Milkey"
       person_id: "51919"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Ed McCarthy"
       person_id: "26599"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Anthony Smolenski"
       person_id: "6266"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Sten Severson"
       person_id: "101103"
   producers:
@@ -838,9 +852,6 @@ people:
     - role: "Associate Producer"
       name: "Daniel M Posener"
       person_id: "20989"
-    - role: "Producer"
-      name: "Barry & Fran Weissler"
-      person_id: "ibdbp-barryfranweissler"
   crew:
     - role: "press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -935,6 +946,12 @@ people:
     - role: "Company Manager"
       name: "Bobby Driggers"
       person_id: "12271"
+    - role: "Moving Light Programmer"
+      name: "Josh Weitzman"
+      person_id: "60331"
+    - role: "Production Supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "Press Representative"
       name: "Pete Sanders"
       person_id: "88982"
@@ -944,6 +961,12 @@ people:
     - role: "VP Worldwide Marketing"
       name: "Scott Moore"
       person_id: "99028"
+    - role: "Production Assistant"
+      name: "Rachel Zack"
+      person_id: "90888"
+    - role: "Production Assistant"
+      name: "Brendan Clifford"
+      person_id: "12735"
   orchestra:
     - instrument: "Piano"
       performer: "Leslie Stifelman"
@@ -1049,7 +1072,7 @@ people:
       performer: "David Trigg"
       person_id: "22358"
       chair: null
-    - instrument: "Drums & Percussion"
+    - instrument: "Percussion"
       performer: "David Ratajczak"
       person_id: "22184"
       chair: null
@@ -1868,6 +1891,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Helen | Joyce Chittick | Understudy/Swing |
 | Mrs. Wade; Ruth Sherwood | Linda Mugleston | Understudy/Swing |
 | Robert Baker | Ken Barnett | Understudy/Swing |
+| Ruth Sherwood | Kate Baldwin | Understudy/Swing |
 | Swing | Stephanie Fredricks | Understudy/Swing |
 | Swing | Lisa A. Mayer | Understudy/Swing |
 | Swing; Officer Lonigan; Robert Baker; Wreck | Matthew Shepard | Understudy/Swing |
@@ -1904,7 +1928,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Leslie Stifelman |
-| Associate Musical Director | Robert Berman |
+| Associate Musical Director | Rob Berman, Robert Berman |
 | Composer | Leonard Bernstein |
 | Conductor | Rob Fisher |
 | Conductor [at certain performances] | Robert Berman |
@@ -1926,6 +1950,7 @@ No guest appearances recorded.
 | Assistant Director | Marc Bruni |
 | Assistant to the Choreographer | Chase Brock |
 | Assistant. to the Choreographer | Chase Brock |
+| Associate Choreographed by | Vince Pesce |
 | Associate Choreographer | Vince Pesce |
 | Choreographer | Kathleen Marshall |
 | Director | Kathleen Marshall |
@@ -1938,19 +1963,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Dennis Ballard, Janine McCabe |
+| Assistant Costume Design by | Dennis Ballard, Janine McCabe |
 | Assistant Costume Designer | Dennis Ballard, Janine McCabe |
-| Assistant Lighting Design | Ed McCarthy, James Milkey |
+| Assistant Lighting Design by | Ed McCarthy, James Milkey |
 | Assistant Lighting Designer | Ed McCarthy, James Milkey |
-| Assistant Scenic Design | Chad Owens |
+| Assistant Scenic Design by | Chad Owens |
 | Assistant Scenic Designer | Chad Owens |
-| Associate Costume Design | Tracy Christensen |
+| Associate Costume Design by | Tracy Christensen |
 | Associate Costume Designer | Tracy Christensen |
-| Associate Lighting Design | Mick Smith |
+| Associate Lighting Design by | Mick Smith |
 | Associate Lighting Designer | Mick Smith |
-| Associate Scenic Design | Eric Renschler |
+| Associate Scenic Design by | Eric Renschler |
 | Associate Scenic Designer | Eric Renschler |
-| Associate Sound Design | Anthony Smolenski, Sten Severson |
+| Associate Sound Design by | Anthony Smolenski, Sten Severson |
 | Associate Sound Designer | Sten Severson, Tony Smolenski IV |
 | Costume Design | Martin Pakledinaz |
 | Costume Designer | Martin Pakledinaz |
@@ -1984,7 +2009,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Daniel M Posener |
 | Executive Producer | Alecia Parker |
-| Producer | Barry & Fran Weissler, Barry &amp; Fran Weissler, Roger Berlind |
+| Producer | Barry &amp; Fran Weissler, Roger Berlind |
 | associate producer | Daniel M Posener |
 | executive producer | Alecia Parker |
 | producer | Roger Berlind |
@@ -1999,11 +2024,13 @@ No guest appearances recorded.
 | Company Manager | Bobby Driggers, Hilary Hamilton, Penelope Daulton |
 | Dance Captain | Vince Pesce |
 | General Manager | BJ Holt |
+| Moving Light Programmer | Josh Weitzman |
 | Musical Coordinator | Seymour Red Press |
 | Press Associate | Glenna Freedman, Jim Mannino |
 | Press Representative | Pete Sanders, The Pete Sanders Group |
+| Production Assistant | Brendan Clifford, Rachel Zack |
 | Production Stage Manager | Peter Hanson |
-| Production Supervisor | Arthur P Siccardi |
+| Production Supervisor | Arthur P Siccardi, Arthur Siccardi |
 | Stage Manager | Kimberly Russell, Maximo Torres, Valerie Lau Kee |
 | V.P. Worldwide Marketing | Scott A Moore |
 | VP Worldwide Marketing | Scott Moore |
@@ -2027,7 +2054,8 @@ No guest appearances recorded.
 | --- | --- |
 | Bass | Lou Bruno, Louis Bruno |
 | Cello | Diane Barere, Lanny Paykin |
-| Drums & Percussion | Dave Ratajczak, David Ratajczak |
+| Drums & Percussion | Dave Ratajczak |
+| Percussion | David Ratajczak |
 | Piano | Leslie Stifelman |
 | Trombone | Jack Gale, Jack Schatz, Jason Jackson |
 | Trumpet | Dave Trigg, David Gale, David Trigg, Ron Tooley, Stu Satalof |

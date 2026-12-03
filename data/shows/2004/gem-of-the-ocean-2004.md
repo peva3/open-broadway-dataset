@@ -328,51 +328,51 @@ people:
       name: "Dan Moses Schreier"
       person_id: "20711"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Charlie Smith"
       person_id: "17240"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Robert John Andrusko"
       person_id: "94313"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Emily Beck"
       person_id: "30667"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Asaki Oda"
       person_id: "7452"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Blair Mielnick"
       person_id: "pbp-blairmielnick"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "MaryAnn D Smith"
       person_id: "76366"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Vivien Leone"
       person_id: "108228"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Hilary Manners"
       person_id: "46961"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Michelle Habeck"
       person_id: "79423"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Carolyn Wong"
       person_id: "15072"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "David Bullard"
       person_id: "21571"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Tony Smolenski IV"
       person_id: "105969"
   producers:
@@ -479,6 +479,21 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Associate General Manager"
+      name: "Caroline Prugh"
+      person_id: "14952"
+    - role: "Assistant General Manager"
+      name: "Ryan Smith"
+      person_id: "97564"
+    - role: "Production Supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
+    - role: "Production Supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
+    - role: "Assistant to Mr. Wilson"
+      name: "Dana Levitin"
+      person_id: "20797"
     - role: "Press Representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
@@ -811,19 +826,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | MaryAnn D Smith |
+| Assistant Costume Design by | MaryAnn D Smith |
 | Assistant Costume Designer | MaryAnn D Smith |
-| Assistant Lighting Design | Carolyn Wong, Hilary Manners, Michelle Habeck |
+| Assistant Lighting Design by | Carolyn Wong, Hilary Manners, Michelle Habeck |
 | Assistant Lighting Designer | Carolyn Wong, Hilary Manners, Michelle Habeck |
-| Assistant Scenic Design | Asaki Oda, Blair Mielnick, Emily Beck |
+| Assistant Scenic Design by | Asaki Oda, Blair Mielnick, Emily Beck |
 | Assistant Scenic Designer | Asaki Oda, Blair Mielnick, Emily Beck |
-| Assistant Sound Design | Tony Smolenski IV |
+| Assistant Sound Design by | Tony Smolenski IV |
 | Assistant Sound Designer | Tony Smolenski IV |
-| Associate Lighting Design | Vivien Leone |
+| Associate Lighting Design by | Vivien Leone |
 | Associate Lighting Designer | Vivien Leone |
-| Associate Scenic Design | Charlie Smith, Robert John Andrusko |
+| Associate Scenic Design by | Charlie Smith, Robert John Andrusko |
 | Associate Scenic Designer | Charlie Smith, Robert John Andrusko |
-| Associate Sound Design | David Bullard |
+| Associate Sound Design by | David Bullard |
 | Associate Sound Designer | David Bullard |
 | Costume Design | Constanza Romero |
 | Costume Designer | Constanza Romero |
@@ -857,6 +872,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
+| Assistant General Manager | Ryan Smith |
+| Assistant to Mr. Wilson | Dana Levitin |
+| Associate General Manager | Caroline Prugh |
 | Casting | Harriet Bass |
 | Company Manager | Chris Morey |
 | General Manager | James Triner, Stuart Thompson Productions |
@@ -864,6 +882,7 @@ No guest appearances recorded.
 | Press Representative | Barlow Hartman Public Relations, Carol R Fineman, John Barlow, Leslie Papa, Michael Hartman |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Narda Alcorn |
+| Production Supervisor | Gene O'Donovan, Neil A Mazzella |
 | Stage Manager | Neveen Mahmoud |
 | Technical Supervisor | Aurora Productions, Gene O'Donovan, Neil A Mazzella |
 | advertising | Inc. Spotco |

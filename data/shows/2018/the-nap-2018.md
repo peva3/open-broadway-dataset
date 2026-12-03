@@ -334,23 +334,23 @@ people:
       name: "Anne Ford Coates"
       person_id: "5818"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Dick Jaris"
       person_id: "23481"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Brandon Bagwell"
       person_id: "pbp-brandonbagwell"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Sarah Johnston"
       person_id: "98747"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Patrick Calhoun"
       person_id: "pbp-patrickcalhoun"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Amanda Gladu"
       person_id: "pbp-amandagladu"
   producers:
@@ -433,6 +433,9 @@ people:
     - role: "Production Photographer"
       name: "Joan Marcus"
       person_id: "55972"
+    - role: "Lighting Programmer"
+      name: "Brad Gray"
+      person_id: "12568"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -633,13 +636,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Amanda Gladu |
+| Assistant Costume Design by | Amanda Gladu |
 | Assistant Costume Designer | Amanda Gladu |
-| Associate Lighting Design | Brandon Bagwell, Sarah Johnston |
+| Associate Lighting Design by | Brandon Bagwell, Sarah Johnston |
 | Associate Lighting Designer | Brandon Bagwell, Sarah Johnston |
-| Associate Scenic Design | Dick Jaris |
+| Associate Scenic Design by | Dick Jaris |
 | Associate Scenic Designer | Richard Jaris |
-| Associate Sound Design | Patrick Calhoun |
+| Associate Sound Design by | Patrick Calhoun |
 | Associate Sound Designer | Patrick Calhoun |
 | Costume Design | Kaye Voyce |
 | Costume Designer | Kaye Voyce |
@@ -681,6 +684,7 @@ No music credits recorded.
 | Dialect Coach | Ben Furey |
 | General Manager | Florie Seery |
 | General Press Representative | Aperture Public Relations |
+| Lighting Programmer | Brad Gray |
 | Press Representative | Amy Kass, Boneau  Bryan Brown, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | Kevin Bertolacci |

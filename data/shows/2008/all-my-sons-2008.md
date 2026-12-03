@@ -318,13 +318,25 @@ people:
       name: "Paul Huntley"
       person_id: "87708"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Frank McCullough"
       person_id: "35747"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Lauren Alvarez"
       person_id: "65057"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Lauren Phillips"
+      person_id: "65089"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Amy Clark"
+      person_id: "4349"
+    - department: "design"
+      role: "Associate Projection Design by"
+      name: "Brian Beasley"
+      person_id: "12801"
   producers:
     - role: "associate producer"
       name: "Adam Zotovich"
@@ -474,6 +486,9 @@ people:
     - role: "Production Photographer"
       name: "Joan Marcus"
       person_id: "55972"
+    - role: "Production Stage Manager"
+      name: "Andrea \"Spook\" Testani"
+      person_id: "ibdbp-andreaspooktestani"
     - role: "General Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -713,9 +728,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Costume Design | Amy Clark |
+| Associate Costume Design by | Amy Clark |
 | Associate Lighting Design | Lauren Phillips |
+| Associate Lighting Design by | Lauren Phillips |
 | Associate Projection Design | Brian Beasley |
-| Associate Scenic Design | Frank McCullough, Lauren Alvarez |
+| Associate Projection Design by | Brian Beasley |
+| Associate Scenic Design by | Frank McCullough, Lauren Alvarez |
 | Costume Design | Tom Pye |
 | Costume Designer | Tom Pye |
 | Hair and Wig Design | Paul Huntley |
@@ -763,7 +781,7 @@ No music credits recorded.
 | Press Representative | Adrian Bryan Brown, Aperture Public Relations, Jackie Green, Kelly Guiod |
 | Production Manager | Nick Schwartz Hall |
 | Production Photographer | Joan Marcus |
-| Production Stage Manager | Andrea J Testani |
+| Production Stage Manager | Andrea "Spook" Testani, Andrea J Testani |
 | Stage Manager | Alex Lyu Volckhausen, Dan Shaheen |
 | Technical Supervisor | Nick Schwartz Hall |
 | advertising | Inc. Spotco |

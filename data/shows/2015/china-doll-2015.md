@@ -138,15 +138,15 @@ people:
       name: "Russell H Champa"
       person_id: "96954"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Caleb Levengood"
       person_id: "13994"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Justin Partier"
       person_id: "61588"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "China Lee"
       person_id: "17620"
   producers:
@@ -222,18 +222,6 @@ people:
     - role: "Associate Producer"
       name: "Deborah Barrera"
       person_id: "pbp-deborahbarrera"
-    - role: "Producer"
-      name: "Gutterman  Winkler"
-      person_id: "42301"
-    - role: "Producer"
-      name: "Barbara Freitag & Company/Catherine Schreiber & Company"
-      person_id: "ibdbp-barbarafreitagcompanycatherineschreibercompany"
-    - role: "Producer"
-      name: "RD Theatricals"
-      person_id: "90612"
-    - role: "Associate Producer"
-      name: "Deborah Taylor"
-      person_id: "22715"
   crew:
     - role: "general manager"
       name: "RichardsCliman Inc"
@@ -298,12 +286,15 @@ people:
     - role: "Production Photographer"
       name: "Jeremy Daniel"
       person_id: "pbp-jeremydaniel"
+    - role: "Moving Light Programmer"
+      name: "Bridget Chervenka"
+      person_id: "ibdbp-bridgetchervenka"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
     - role: "Casting"
       name: "Will Cantler, CSA"
       person_id: "ibdbp-willcantlercsa"
-    - role: "Casting"
-      name: "Bialy/Thomas & Associates"
-      person_id: "ibdbp-bialythomasassociates"
     - role: "Press Representative"
       name: "Jeffrey Richards Associates"
       person_id: "54339"
@@ -511,11 +502,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | China Lee |
+| Assistant Costume Design by | China Lee |
 | Assistant Costume Designer | China Lee |
 | Assistant Lighting Designer | Justin Partier |
-| Associate Lighting Design | Justin Partier |
-| Associate Scenic Design | Caleb Levengood |
+| Associate Lighting Design by | Justin Partier |
+| Associate Scenic Design by | Caleb Levengood |
 | Associate Scenic Designer | Caleb Levengood |
 | Costume Design | Jess Goldstein |
 | Costume Designer | Jess Goldstein |
@@ -531,8 +522,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Deborah Barrera, Deborah Taylor, James Forbes Sheehan |
-| Producer | Barbara Freitag & Company/Catherine Schreiber & Company, Barbara Freitag &amp; Company/Catherine Schreiber &amp; Company, Caiola Productions, Dominion Pictures, Gabrielle Palitz, Greenleaf Productions, Gutterman  Winkler, Gutterman &amp; Winkler, JAM Theatricals, Jamie deRoy, Jeffrey Richards, Jerry Frankel, Jessica Genick, Kathleen K Johnson, Larry Magid, Meg Herman, Patty Baker, R&amp;D Theatricals, RD Theatricals, Rebecca Gold, Ronald Frankel, Stewart F. Lane/Bonnie Comley, Will Trice |
+| Associate Producer | Deborah Barrera, James Forbes Sheehan |
+| Producer | Barbara Freitag &amp; Company/Catherine Schreiber &amp; Company, Caiola Productions, Dominion Pictures, Gabrielle Palitz, Greenleaf Productions, Gutterman &amp; Winkler, JAM Theatricals, Jamie deRoy, Jeffrey Richards, Jerry Frankel, Jessica Genick, Kathleen K Johnson, Larry Magid, Meg Herman, Patty Baker, R&amp;D Theatricals, Rebecca Gold, Ronald Frankel, Stewart F. Lane/Bonnie Comley, Will Trice |
 | associate producer | Deborah Taylor |
 | producer | Gutterman  Winkler |
 
@@ -542,17 +533,19 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Serino Coyne |
 | Assistant Company Manager | Aaron Simms |
-| Casting | Bialy/Thomas & Associates, Bialy/Thomas &amp; Associates, Telsey + Company, Will Cantler, CSA, William Cantler |
+| Casting | Bialy/Thomas &amp; Associates, Telsey + Company, Will Cantler, CSA, William Cantler |
 | Company Manager | Bruce Klinger |
 | General Manager | RichardsCliman Inc |
 | General Press Representative | Jeffrey Richards Associates |
 | Marketing and Promotions | Jeffrey Richards Associates |
+| Moving Light Programmer | Bridget Chervenka |
 | Press Associate | Bill Coyle |
 | Press Representative | Alana Karpoff, Bill Coyle, Dan Fortune, Hayley Hall, Irene Gandy, Jeffrey Richards Associates, Rachael Singer |
 | Production Photographer | Jeremy Daniel |
 | Production Stage Manager | Matthew Farrell |
 | Props Supervisor | Kathy FabianPropstar |
 | Stage Manager | Kenneth J McGee |
+| Technical Supervisor | Hudson Theatrical Associates |
 | general manager | RichardsCliman Inc |
 | general manager richards / climan, inc. | Tamar Climan |
 

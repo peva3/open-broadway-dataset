@@ -81,6 +81,22 @@ people:
       role: "Assistant Lighting Design"
       name: "Benjamin Pearcy"
       person_id: "9435"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Nancy Thun"
+      person_id: "83600"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Lewis Mead"
+      person_id: "67042"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Benjamin Pearcy"
+      person_id: "9435"
   producers:
     - role: "producer"
       name: "Don Gregory"
@@ -158,6 +174,9 @@ people:
     - role: "Advertising"
       name: "Linda Lehman"
       person_id: "67783"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -304,9 +323,13 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Design | Benjamin Pearcy |
+| Assistant Lighting Design by | Benjamin Pearcy |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Scenic Design | Nancy Thun |
+| Scenic Designer | Nancy Thun |
 | Sound Design | Lewis Mead |
+| Sound Designer | Lewis Mead |
 | assistant lighting designer | Benjamin Pearcy |
 | lighting designer | Ken Billington |
 | scenic designer | Nancy Thun |
@@ -323,7 +346,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Linda Lehman, Serino Coyne |
+| Advertising | Linda Lehman, Serino Coyne, Serino Coyne, Inc. |
 | Company Manager | David Auster |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Bill Evans |
@@ -401,4 +424,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/buttons-on-broadway-4301): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

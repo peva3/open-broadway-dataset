@@ -559,6 +559,102 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Meredith Akins"
+      person_id: "78229"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jason Davies"
+      person_id: "pbp-jasondavies"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Michelle Kittrell"
+      person_id: "79426"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Ipsita Paul"
+      person_id: "48347"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Teresa Marie Sanchez"
+      person_id: "pbp-teresamariesanchez"
+      covers: null
+      start: null
+      end: null
+    - character: "Reverend Shaw Moore"
+      performer: "Robert Boles"
+      person_id: "pbp-robertboles"
+      covers: null
+      start: null
+      end: null
+    - character: "Willard Hewitt"
+      performer: "Bryant Carroll"
+      person_id: "13323"
+      covers: null
+      start: null
+      end: null
+    - character: "Willard Hewitt"
+      performer: "Luther Creek"
+      person_id: "70246"
+      covers: null
+      start: null
+      end: null
+    - character: "Garvin, Willard Hewitt"
+      performer: "Sean Dooley"
+      person_id: "pbp-seandooley"
+      covers: null
+      start: null
+      end: null
+    - character: "Ariel Moore"
+      performer: "Jennifer Gambatese"
+      person_id: "54525"
+      covers: null
+      start: null
+      end: null
+    - character: "Rusty, Wendy Jo, Urleen"
+      performer: "Asmeret Ghebremichael"
+      person_id: "7506"
+      covers: null
+      start: null
+      end: null
+    - character: "Chuck Cranston"
+      performer: "Casey Miles Good"
+      person_id: "15243"
+      covers: null
+      start: null
+      end: null
+    - character: "Chuck Cranston"
+      performer: "Matthew Morrison"
+      person_id: "76741"
+      covers: null
+      start: null
+      end: null
+    - character: "Ren McCormack, Willard Hewitt, Chuck Cranston"
+      performer: "Timothy Quinlan"
+      person_id: "105091"
+      covers: null
+      start: null
+      end: null
+    - character: "Ren McCormack"
+      performer: "Michael Seelbach"
+      person_id: "79158"
+      covers: null
+      start: null
+      end: null
+    - character: "Ren McCormack"
+      performer: "Jason Wooten"
+      person_id: "53211"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -618,6 +714,22 @@ people:
       role: "Dance Music Arrangements"
       name: "Joseph Baker"
       person_id: "59403"
+    - department: "music"
+      role: "Composer"
+      name: "Tom Snow"
+      person_id: "105621"
+    - department: "music"
+      role: "Lyricist"
+      name: "Dean Pitchford"
+      person_id: "22587"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Danny Troob"
+      person_id: "21214"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Doug Katsaros"
+      person_id: "25589"
     - department: "writing"
       role: "bookwriter"
       name: "Dean Pitchford"
@@ -628,6 +740,14 @@ people:
       person_id: "22587"
     - department: "writing"
       role: "Stage Adaptation"
+      name: "Walter Bobbie"
+      person_id: "108942"
+    - department: "writing"
+      role: "Stage adaptation by"
+      name: "Dean Pitchford"
+      person_id: "22587"
+    - department: "writing"
+      role: "Stage adaptation by"
       name: "Walter Bobbie"
       person_id: "108942"
     - department: "direction"
@@ -658,6 +778,10 @@ people:
       role: "Assistant Director"
       name: "Andrew Goldberg"
       person_id: "4706"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Paige Hinton"
+      person_id: "86567"
     - department: "design"
       role: "assistant lighting designer"
       name: "Brian Monahan"
@@ -742,6 +866,42 @@ people:
       role: "Assistant Sound Design"
       name: "Kai Harada"
       person_id: "61692"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Toni Leslie James"
+      person_id: "105802"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Ross Ringo"
+      person_id: "96416"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Eric Renschler"
+      person_id: "31232"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Veronica Worts"
+      person_id: "107047"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Brian Monahan"
+      person_id: "12916"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Kai Harada"
+      person_id: "61692"
   producers:
     - role: "associate producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -785,6 +945,12 @@ people:
     - role: "Associate Producer"
       name: "Radio City Music Hall Productions"
       person_id: "pbp-radiocitymusichallproductions"
+    - role: "Producer"
+      name: "Dodger Endemol Theatricals"
+      person_id: "23690"
+    - role: "Executive Producer"
+      name: "Dodger Management Group (Sally Campbell Morse, Robert C. Strickstein)"
+      person_id: "ibdbp-dodgermanagementgroupsallycampbellmorserobertcstrickstein"
   crew:
     - role: "casting"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -903,6 +1069,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Gregory Victor"
       person_id: "42015"
+    - role: "Technical Supervisor"
+      name: "Elliot Bertoni"
+      person_id: "ibdbp-elliotbertoni"
+    - role: "Technical Supervisor"
+      name: "Kimberly Parker"
+      person_id: "ibdbp-kimberlyparker"
+    - role: "Casting"
+      name: "Hughes / Moss Casting"
+      person_id: "pbp-hughesmosscasting"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Press Associate"
+      name: "Michael Hartman"
+      person_id: "78752"
   orchestra:
     - instrument: "guitar"
       performer: "Bob Rose"
@@ -975,6 +1159,22 @@ people:
     - instrument: "Violin"
       performer: "Kenny Kosek"
       person_id: "63498"
+      chair: null
+    - instrument: "Guitar"
+      performer: "John Benthal"
+      person_id: "56892"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Bob Rose"
+      person_id: "12137"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Doug Katsaros"
+      person_id: "25589"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Joseph Baker"
+      person_id: "59403"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1800,22 +2000,38 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Ariel Moore | Jennifer Gambatese | Understudy/Swing |
 | Ariel Moore; Urleen | Katharine Leonard | Understudy/Swing |
 | Betty Blast; Irene; Vi Moore | Donna Lee Marshall | Understudy/Swing |
+| Chuck Cranston | Casey Miles Good | Understudy/Swing |
+| Chuck Cranston | Matthew Morrison | Understudy/Swing |
 | Chuck Cranston; Coach Dunbar; Ren McCormack | Hunter Foster | Understudy/Swing |
 | Chuck Cranston; Ren McCormack | Jim Ambler | Understudy/Swing |
 | Coach Dunbar; Cop; Country Fiddler; Principal Clark; Reverend Shaw Moore; Saloon Keeper; Wes Warnicker | Rick Crom | Understudy/Swing |
 | Eleanor Dunbar; Ethel McCormack; Lulu Warnicker; Vi Moore | Susan Bigelow | Understudy/Swing |
+| Garvin, Willard Hewitt | Sean Dooley | Understudy/Swing |
 | Lyle; Travis | Jamie Gustis | Understudy/Swing |
 | Principal Clark; Saloon Keeper; Wes Warnicker | Nick Sullivan | Understudy/Swing |
+| Ren McCormack | Jason Wooten | Understudy/Swing |
+| Ren McCormack | Michael Seelbach | Understudy/Swing |
+| Ren McCormack, Willard Hewitt, Chuck Cranston | Timothy Quinlan | Understudy/Swing |
 | Reverend Shaw Moore | John Hillner | Understudy/Swing |
+| Reverend Shaw Moore | Robert Boles | Understudy/Swing |
 | Rusty | Lori Holmes | Understudy/Swing |
+| Rusty, Wendy Jo, Urleen | Asmeret Ghebremichael | Understudy/Swing |
 | Swing | Paige Hinton | Understudy/Swing |
 | Swing; Ariel Moore; Eleanor Dunbar; Ethel McCormack; Lulu Warnicker; Urleen | Jeanine Meyers | Understudy/Swing |
 | Swing; Betty Blast; Irene; Rusty; Wendy Jo | Orfeh + | Understudy/Swing |
 | Swing; Cop; Country Fiddler | Sean Haythe | Understudy/Swing |
 | Swing; Lyle; Travis | Ben Cameron | Understudy/Swing |
+| Understudy/Swing | Ipsita Paul | Understudy/Swing |
+| Understudy/Swing | Meredith Akins | Understudy/Swing |
+| Understudy/Swing | Michelle Kittrell | Understudy/Swing |
+| Understudy/Swing | Jason Davies | Understudy/Swing |
+| Understudy/Swing | Teresa Marie Sanchez | Understudy/Swing |
 | Wendy Jo | Kristen Leigh Gorski | Understudy/Swing |
+| Willard Hewitt | Bryant Carroll | Understudy/Swing |
+| Willard Hewitt | Luther Creek | Understudy/Swing |
 | Willard Hewitt | Artie Harris | Understudy/Swing |
 | Willard Hewitt | Paul Castree | Understudy/Swing |
 
@@ -1859,12 +2075,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Joseph Baker |
+| Composer | Tom Snow |
 | Conductor | Doug Katsaros, Lon Hoyt |
 | Dance Music Arrangements | Joseph Baker |
+| Lyricist | Dean Pitchford |
 | Music Director | Doug Katsaros |
 | Musical Supervisor | Doug Katsaros |
 | Orchestrations | Danny Troob |
+| Orchestrator | Danny Troob |
 | Vocal Arrangements | Doug Katsaros |
+| Vocal arrangements by | Doug Katsaros |
 | associate conductor | Joseph Baker |
 | composer | Tom Snow |
 | composer/lyricist (additional) | Jim Steinman |
@@ -1877,6 +2097,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Andrew Goldberg |
+| Assistant. to the Choreographer | Paige Hinton |
 | Choreographer | AC Ciulla |
 | Director | Walter Bobbie |
 | assistant director | Andrew Goldberg |
@@ -1889,15 +2110,24 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Bonnie McCoy, Michael Stein, Neno Russell |
+| Assistant Costume Design by | Veronica Worts |
 | Assistant Lighting Design | Jon Kusner |
+| Assistant Scenic Design by | Eric Renschler |
 | Assistant Sound Design | Kai Harada |
+| Assistant Sound Design by | Kai Harada |
 | Associate Costume Design | Veronica Worts |
 | Associate Lighting Design | Brian Monahan |
+| Associate Lighting Design by | Brian Monahan |
 | Costume Design | Toni Leslie James |
+| Costume Designer | Toni Leslie James |
 | Hair & Wig Design | Ross Ringo |
+| Hair Designer | Ross Ringo |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Tony Meola |
+| Sound Designer | Tony Meola |
 | assistant costume designer | Veronica Worts |
 | assistant lighting designer | Brian Monahan |
 | assistant scenic designer | Eric Renschler |
@@ -1914,8 +2144,8 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Radio City Music Hall Productions, The John F. Kennedy Center for the Performing Arts |
 | Dodger Endemol Theatricals Lead Producer | Matt Olin |
-| Executive Producer | Amy Blumberg, Diana A. Brown, Dodger Management Group, Robert C Strickstein, Sally Campbell Morse, Staci Levine, Tim Hawkins |
-| Producer | Endemol Theatre Productions |
+| Executive Producer | Amy Blumberg, Diana A. Brown, Dodger Management Group, Dodger Management Group (Sally Campbell Morse, Robert C. Strickstein), Robert C Strickstein, Sally Campbell Morse, Staci Levine, Tim Hawkins |
+| Producer | Dodger Endemol Theatricals, Endemol Theatre Productions |
 | associate producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Dodger Endemol Theatricals |
 | producer (in association with) | City Entertainment |
@@ -1924,11 +2154,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Marney Andersen |
 | Assistant Stage Manager | Gregory Victor, J Philip Bassett |
 | Automated Light Programmer | Warren Flynn |
-| Casting | Barry Moss, Julie Hughes |
+| Casting | Barry Moss, Hughes / Moss Casting, Julie Hughes |
 | Company Manager | Sandra Carlson |
 | Dance Captain | Paige Hinton |
 | General Press Representative | Aperture Public Relations |
@@ -1936,12 +2166,12 @@ No guest appearances recorded.
 | Marketing Consultant | Margery Singer |
 | Music Preparation | Miller Music Services |
 | Musical Coordinator | John Miller |
-| Press Associate | Amy Jacobs, Jackie Green, Susanne Tighe |
-| Press Representative | Adrian Bryan Brown, Amy Jacobs, Jackie Green, Michael Hartman, Susanne Tighe |
+| Press Associate | Amy Jacobs, Jackie Green, Michael Hartman, Susanne Tighe |
+| Press Representative | Adrian Bryan Brown, Amy Jacobs, Boneau  Bryan Brown, Jackie Green, Michael Hartman, Susanne Tighe |
 | Production Stage Manager | Steven Beckler |
 | Production Supervisor | Steven Beckler |
 | Stage Manager | Dale Kaufman |
-| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
+| Technical Supervisor | Elliot Bertoni, Kimberly Parker, Peter Fulbright, Tech Production Services, Inc. |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Marney Andersen |
 | assistant stage manager | J Philip Bassett |
@@ -1962,8 +2192,10 @@ No guest appearances recorded.
 | Bass | Vince Fay |
 | Cello | Stephanie Cummins |
 | Drums | Clint de Ganon |
+| Guitar | Bob Rose, John Benthal |
 | Guitar, Mandolin, Harmonica, Lap Steel Guitar | John Benthal |
 | Guitars | Bob Rose |
+| Keyboard | Doug Katsaros, Joseph Baker |
 | Keyboards | Doug Katsaros, Joseph Baker |
 | Percussion | Mark Sherman |
 | Reeds | Tim Ries |
@@ -2049,6 +2281,7 @@ After school the next day, Ariel, Rusty, Wendy Jo, and Urleen do their homework 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Footloose (musical)](https://en.wikipedia.org/wiki/Footloose_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/footloose-richard-rodgers-theatre-vault-0000003071): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/footloose-4877): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

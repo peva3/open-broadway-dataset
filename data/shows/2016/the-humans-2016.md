@@ -164,10 +164,6 @@ people:
       role: "Executive Director, Roundabout Theatre Company"
       name: "Julia C Levy"
       person_id: "60922"
-    - department: "direction"
-      role: "Associate Director"
-      name: "David Perlow"
-      person_id: "ibdbp-davidperlow"
     - department: "design"
       role: "scenic designer"
       name: "David Zinn"
@@ -237,15 +233,15 @@ people:
       name: "Fitz Patton"
       person_id: "33792"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Tim McMath"
       person_id: "pbp-timmcmath"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Sarah Johnston"
       person_id: "98747"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Shannon Slaton"
       person_id: "99500"
   producers:
@@ -330,9 +326,6 @@ people:
     - role: "Executive Producer"
       name: "John Johnson"
       person_id: "57844"
-    - role: "Producer"
-      name: "Jay Alix & Una Jackman"
-      person_id: "ibdbp-jayalixunajackman"
   crew:
     - role: "general manager"
       name: "Joey+Parnes+Productions"
@@ -385,15 +378,15 @@ people:
     - role: "Assistant Company Manager"
       name: "Kendall Booher"
       person_id: "63254"
+    - role: "Moving Light Programmer"
+      name: "Marc Polimeni"
+      person_id: "72042"
     - role: "General Manager"
       name: "Joey+Parnes+Productions"
       person_id: "56666"
     - role: "Casting"
       name: "Carrie Gardner C.S.A."
       person_id: "15108"
-    - role: "Press Representative"
-      name: "DKC/O&M"
-      person_id: "ibdbp-dkcom"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
@@ -1130,7 +1123,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Artistic Director, Roundabout Theatre Company | Todd Haimes |
-| Associate Director | David Nathan Perlow, David Perlow |
+| Associate Director | David Nathan Perlow |
 | Director | Joe Mantello |
 | Executive Director, Roundabout Theatre Company | Julia C Levy |
 | Managing Director, Roundabout Theatre Company | Harold Wolpert |
@@ -1143,11 +1136,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Lighting Design | Sarah Johnston |
+| Associate Lighting Design by | Sarah Johnston |
 | Associate Lighting Designer | Sarah Johnston |
-| Associate Scenic Design | Tim McMath |
+| Associate Scenic Design by | Tim McMath |
 | Associate Scenic Designer | Tim McMath |
-| Associate Sound Design | Shannon Slaton |
+| Associate Sound Design by | Shannon Slaton |
 | Associate Sound Designer | Shannon Slaton |
 | Costume Design | Sarah Laux |
 | Costume Designer | Sarah Laux |
@@ -1169,7 +1162,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
-| Producer | Amanda Lipitz, Barbara Whitman, Barry Diller, Broadway+Across+America, Daryl Roth, Eli Bush, Fox Theatricals, Jack Lane, James L Nederlander, Jay Alix & Una Jackman, Jay Alix &amp; Una Jackman, Jon B Platt, Lauren Stein, Peter May, Roundabout Theatre Company, Roy Furman, Scott M. Delman, Scott Rudin, Sonia Friedman, Stephanie P McClelland, Terry Allen Kramer, The Shubert Organization |
+| Producer | Amanda Lipitz, Barbara Whitman, Barry Diller, Broadway+Across+America, Daryl Roth, Eli Bush, Fox Theatricals, Jack Lane, James L Nederlander, Jay Alix &amp; Una Jackman, Jon B Platt, Lauren Stein, Peter May, Roundabout Theatre Company, Roy Furman, Scott M. Delman, Scott Rudin, Sonia Friedman, Stephanie P McClelland, Terry Allen Kramer, The Shubert Organization |
 | executive producer | Sue Wagner |
 | producer | Barbara Whitman |
 | producer (general manager, roundabout theatre company) | Sydney Beers |
@@ -1186,7 +1179,8 @@ No music credits recorded.
 | General Manager | Joey+Parnes+Productions |
 | General Manager, Roundabout Theatre Company | Sydney Beers |
 | General Press Representative | DKC/O&amp;M |
-| Press Representative | Andy Snyder, DKC/O&M, Matthew Troillett, Rick Miramontez |
+| Moving Light Programmer | Marc Polimeni |
+| Press Representative | Andy Snyder, Matthew Troillett, Rick Miramontez |
 | Production Manager | Aurora Productions |
 | Production Photographer | Brigitte Lacombe |
 | Production Stage Manager | Lisa Dawn Cave, William Joseph Barnes |

@@ -372,7 +372,7 @@ people:
       name: "Eddie Perfect"
       person_id: "26797"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Kris Kukul"
       person_id: "64116"
     - department: "music"
@@ -433,6 +433,10 @@ people:
       person_id: "pbp-alannahohagan"
     - department: "direction"
       role: "Associate Choreographer"
+      name: "Nancy Renee Braun"
+      person_id: "83577"
+    - department: "direction"
+      role: "Associate Choreographed by"
       name: "Nancy Renee Braun"
       person_id: "83577"
     - department: "design"
@@ -580,7 +584,7 @@ people:
       name: "Peter Nigrini"
       person_id: "89359"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Charles G LaPointe"
       person_id: "16325"
     - department: "design"
@@ -588,59 +592,59 @@ people:
       name: "Joe Dulude II"
       person_id: "56306"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Rod Lemmond"
       person_id: "95261"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Paul Spadone"
       person_id: "88006"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Anthony Pearson"
       person_id: "6235"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Justin Stasiw"
       person_id: "pbp-justinstasiw"
     - department: "design"
-      role: "Associate Projection Design"
+      role: "Associate Projection Design by"
       name: "David Bengali"
       person_id: "pbp-davidbengali"
     - department: "design"
-      role: "Associate Wig Design"
+      role: "Associate Wig Design by"
       name: "Ashley Rae Callahan"
       person_id: "pbp-ashleyraecallahan"
     - department: "design"
-      role: "Assistant Scenic Design"
-      name: "Javier Amerijerias"
-      person_id: "pbp-javieramerijerias"
+      role: "Assistant Scenic Design by"
+      name: "Javier Ameijeiras"
+      person_id: "ibdbp-javierameijeiras"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Amanda Stephens"
       person_id: "pbp-amandastephens"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Justin West"
       person_id: "pbp-justinwest"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Tina McCartney"
       person_id: "pbp-tinamccartney"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Amber Paul"
       person_id: "pbp-amberpaul"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Jeremy Cunningham"
       person_id: "54722"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Dan Miele"
       person_id: "ibdbp-danmiele"
     - department: "design"
-      role: "Assistant Projection Design"
+      role: "Assistant Projection Design by"
       name: "Kate Ducey"
       person_id: "pbp-kateducey"
     - department: "design"
@@ -850,22 +854,25 @@ people:
     - role: "Assistant Company Manager"
       name: "Jessica Morrow"
       person_id: "pbp-jessicamorrow"
-    - role: "General Manager"
-      name: "Bespoke Theatricals"
-      person_id: "10137"
     - role: "House Manager"
       name: "Patricia Berry"
       person_id: "86925"
+    - role: "Lighting Programmer"
+      name: "David John Arch"
+      person_id: "ibdbp-davidjohnarch"
+    - role: "General Manager"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
+    - role: "Musical Coordinator"
+      name: "Howard Joines"
+      person_id: "47447"
     - role: "Casting"
       name: "Rachel Hoffman CSA"
       person_id: "90847"
-    - role: "Press Representative"
-      name: "Polk  Co"
-      person_id: "90270"
-    - role: "Advertising & Marketing"
+    - role: "Marketing"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
     - role: "Digital Marketing"
@@ -948,6 +955,18 @@ people:
       performer: "Hidayat Honari"
       person_id: "pbp-hidayathonari"
       chair: null
+    - instrument: "Keyboard and Synthesizer Programmer"
+      performer: "Midiomatic LLC"
+      person_id: "pbp-midiomaticllc"
+      chair: null
+    - instrument: "Keyboard and Synthesizer Programmer"
+      performer: "Taylor Williams"
+      person_id: "103146"
+      chair: null
+    - instrument: "Keyboard and Synthesizer Programmer"
+      performer: "Dana Haynes"
+      person_id: "pbp-danahaynes"
+      chair: null
     - instrument: "Trumpets"
       performer: "Tony Kadleck"
       person_id: "105910"
@@ -971,18 +990,6 @@ people:
     - instrument: "Violin"
       performer: "Adda Kridler"
       person_id: "pbp-addakridler"
-      chair: null
-    - instrument: "Keyboard and Synthesizer Programmer"
-      performer: "Midiomatic LLC"
-      person_id: "pbp-midiomaticllc"
-      chair: null
-    - instrument: "Keyboard and Synthesizer Programmer"
-      performer: "Taylor Williams"
-      person_id: "103146"
-      chair: null
-    - instrument: "Keyboard and Synthesizer Programmer"
-      performer: "Dana Haynes"
-      person_id: "pbp-danahaynes"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1497,7 +1504,7 @@ awards:
     result: "nominated"
     recipient: "Michael Curry"
     recipient_type: "person"
-    person_id: "78569"
+    person_id: "78568"
     productions:
       - "Beetlejuice"
     production_ids:
@@ -1912,10 +1919,10 @@ No guest appearances recorded.
 | Incidental Music | Kris Kukul |
 | Incidental music by | Kris Kukul |
 | Lyricist | Eddie Perfect |
-| Music orchestrated by | Kris Kukul |
 | Musical Director | Kris Kukul |
 | Musical Supervisor | Kris Kukul |
 | Orchestrations | Kris Kukul |
+| Orchestrator | Kris Kukul |
 | composer & lyricist | Eddie Perfect |
 | dance arranger | David Dabbon |
 | music supervision, orchestrations and incidental music | Kris Kukul |
@@ -1925,6 +1932,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Alannah O'Hagan |
+| Associate Choreographed by | Nancy Renee Braun |
 | Associate Choreographer | Nancy Renee Braun |
 | Associate Director | Catie Davis |
 | Choreographer | Connor Gallagher |
@@ -1938,34 +1946,34 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Amber Paul, Tina McCartney |
+| Assistant Costume Design by | Amber Paul, Tina McCartney |
 | Assistant Costume Designer | Amber Paul, Tina McCartney |
-| Assistant Lighting Design | Jeremy Cunningham |
+| Assistant Lighting Design by | Jeremy Cunningham |
 | Assistant Lighting Designer | Jeremy Cunningham |
 | Assistant Makeup Design | Valeria Kole |
 | Assistant Makeup Designer | Valeria Kole |
-| Assistant Projection Design | Kate Ducey |
+| Assistant Projection Design by | Kate Ducey |
 | Assistant Projection Designer | Kate Ducey |
-| Assistant Scenic Design | Amanda Stephens, Javier Amerijerias, Justin West |
+| Assistant Scenic Design by | Amanda Stephens, Javier Ameijeiras, Justin West |
 | Assistant Scenic Designer | Amanda Stephens, Javier Amerijerias, Justin West |
-| Assistant Sound Design | Dan Miele |
+| Assistant Sound Design by | Dan Miele |
 | Assistant Sound Designer | Daniel Miele |
-| Associate Costume Design | Paul Spadone |
+| Associate Costume Design by | Paul Spadone |
 | Associate Costume Designer | Paul Spadone |
-| Associate Lighting Design | Anthony Pearson |
+| Associate Lighting Design by | Anthony Pearson |
 | Associate Lighting Designer | Anthony Pearson |
-| Associate Projection Design | David Bengali |
+| Associate Projection Design by | David Bengali |
 | Associate Projection Designer | David Bengali |
-| Associate Scenic Design | Rod Lemmond |
+| Associate Scenic Design by | Rod Lemmond |
 | Associate Scenic Designer | Rod Lemmond |
-| Associate Sound Design | Justin Stasiw |
+| Associate Sound Design by | Justin Stasiw |
 | Associate Sound Designer | Justin Stasiw |
-| Associate Wig Design | Ashley Rae Callahan |
+| Associate Wig Design by | Ashley Rae Callahan |
 | Associate Wig Designer | Ashley Rae Callahan |
 | Costume Design | William Ivey Long |
 | Costume Designer | William Ivey Long |
 | Hair and Wig Design | Charles G LaPointe |
-| Hair and Wig Design by | Charles G LaPointe |
+| Hair and Wig Designer | Charles G LaPointe |
 | Lighting Design | Kenneth Posner |
 | Lighting Designer | Kenneth Posner |
 | Make-Up Design | Joe Dulude II |
@@ -2002,7 +2010,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | SPOTCo, Inc. |
 | Advertising, Digital and Marketing | SpotCo |
 | Assistant Company Manager | Ali Zinman, Jessica Morrow |
 | Assistant General Manager | Michael Demniak |
@@ -2016,8 +2023,10 @@ No guest appearances recorded.
 | General Manager | Bespoke Theatricals |
 | General Press Representative | Polk &amp; Co. |
 | House Manager | Patricia Berry |
-| Marketing | Situation Interactive |
-| Press Representative | Lauren Duffy, Matt Polk, Molly Wyatt, Polk  Co, Wayne Wolfe |
+| Lighting Programmer | David John Arch |
+| Marketing | SPOTCo, Inc., Situation Interactive |
+| Musical Coordinator | Howard Joines |
+| Press Representative | Lauren Duffy, Matt Polk, Molly Wyatt, Wayne Wolfe |
 | Production Manager | Aurora Productions |
 | Production Photographer | Matthew Murphy |
 | Production Stage Manager | Matt DiCarlo, Rachel Bauder |

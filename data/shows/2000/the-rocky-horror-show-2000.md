@@ -360,6 +360,42 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Jim Osorno"
+      person_id: "55532"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Denise Summerford"
+      person_id: "22984"
+      covers: null
+      start: null
+      end: null
+    - character: "Magenta"
+      performer: "Yassmin Alers"
+      person_id: "112245"
+      covers: null
+      start: null
+      end: null
+    - character: "Magenta"
+      performer: "Rosa Curry"
+      person_id: "95904"
+      covers: null
+      start: null
+      end: null
+    - character: "Narrator, Frank 'N' Furter"
+      performer: "Asa Somers"
+      person_id: "7449"
+      covers: null
+      start: null
+      end: null
+    - character: "Riff Raff"
+      performer: "Jason Wooten"
+      person_id: "53211"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -395,8 +431,32 @@ people:
       role: "Vocal Arrangements"
       name: "Henry Aronson"
       person_id: "45987"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Henry Aronson"
+      person_id: "45987"
+    - department: "music"
+      role: "New orchestrations by"
+      name: "Doug Katsaros"
+      person_id: "25589"
+    - department: "music"
+      role: "Original orchestrations by"
+      name: "Richard Hartley"
+      person_id: "92801"
+    - department: "music"
+      role: "Lyricist"
+      name: "Richard O'Brien"
+      person_id: "93015"
+    - department: "music"
+      role: "Composer"
+      name: "Richard O'Brien"
+      person_id: "93015"
     - department: "writing"
       role: "bookwriter"
+      name: "Richard O'Brien"
+      person_id: "93015"
+    - department: "writing"
+      role: "Book Writer"
       name: "Richard O'Brien"
       person_id: "93015"
     - department: "direction"
@@ -429,6 +489,10 @@ people:
       person_id: "60880"
     - department: "direction"
       role: "Assistant Choreographer"
+      name: "Angie Schworer"
+      person_id: "5039"
+    - department: "direction"
+      role: "Assistant Choreographed by"
       name: "Angie Schworer"
       person_id: "5039"
     - department: "design"
@@ -523,6 +587,62 @@ people:
       role: "Make-Up Artist"
       name: "Milagros Medina Cerdeira"
       person_id: "79680"
+    - department: "design"
+      role: "Sound Designer"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Domonic Sack"
+      person_id: "23896"
+    - department: "design"
+      role: "Original Costume Design by"
+      name: "Sue Blane"
+      person_id: "101909"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David C Woolard"
+      person_id: "21586"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Rockwell"
+      person_id: "22204"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Milagros Medina Cerdeira"
+      person_id: "79680"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Michael Brown"
+      person_id: "78494"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Barry Richards"
+      person_id: "8587"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Philip Rosenberg"
+      person_id: "89833"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Daniel Ordower"
+      person_id: "21028"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Mick Smith"
+      person_id: "79474"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Jason Lyons"
+      person_id: "53155"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Christine Field"
+      person_id: "17921"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -536,6 +656,9 @@ people:
     - role: "Producer"
       name: "Jordan Roth"
       person_id: "59264"
+    - role: "Assistant to the Producer"
+      name: "Greg Raby"
+      person_id: "41901"
   crew:
     - role: "technical supervisor"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -645,6 +768,39 @@ people:
     - role: "Company Manager"
       name: "Penelope Daulton"
       person_id: "88750"
+    - role: "Automated Light Programmer"
+      name: "David Arch"
+      person_id: "21499"
+    - role: "Video Programmer"
+      name: "Paul Vershbow"
+      person_id: "88064"
+    - role: "Production Manager"
+      name: "Peter Fulbright"
+      person_id: "89162"
+    - role: "Technical Supervisor"
+      name: "Elliot Bertoni"
+      person_id: "ibdbp-elliotbertoni"
+    - role: "Technical Supervisor"
+      name: "Kelly McGrath"
+      person_id: "63099"
+    - role: "Synthesizer Programmer"
+      name: "Henry Aronson"
+      person_id: "45987"
+    - role: "Casting"
+      name: "Bernard Telsey Casting, Inc."
+      person_id: "ibdbp-bernardtelseycastinginc"
+    - role: "Marketing/Promotions"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Press Representative"
+      name: "The Jacksina Company"
+      person_id: "103802"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Assistant to Mr. Woolard"
+      name: "Andrea Varga"
+      person_id: "4603"
   orchestra:
     - instrument: "drums"
       performer: "Clint de Ganon"
@@ -1341,9 +1497,15 @@ Roles are alphabetical; the source does not preserve billing order.
 | Dr. Scott; Eddie; Frank 'N' Furter; Narrator | James Stovall | Understudy/Swing |
 | Dr. Scott; Eddie; Riff Raff | Mark Price | Understudy/Swing |
 | Frank 'N' Furter; Narrator | Kevin Cahoon | Understudy/Swing |
+| Magenta | Yassmin Alers | Understudy/Swing |
 | Magenta | Deidre Goodwin | Understudy/Swing |
+| Magenta | Rosa Curry | Understudy/Swing |
+| Narrator, Frank 'N' Furter | Asa Somers | Understudy/Swing |
+| Riff Raff | Jason Wooten | Understudy/Swing |
 | Swing; Brad Majors; Riff Raff; Rocky | John Jeffrey Martin | Understudy/Swing |
 | Swing; Columbia; Janet Weiss | Kristen Lee Kelly | Understudy/Swing |
+| Understudy/Swing | Denise Summerford | Understudy/Swing |
+| Understudy/Swing | Jim Osorno | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1367,17 +1529,23 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | John Korba |
+| Composer | Richard O'Brien |
 | Conductor | Henry Aronson, Lon Hoyt |
+| Lyricist | Richard O'Brien |
 | Musical Director | Henry Aronson |
 | New Orchestrations | Doug Katsaros |
+| New orchestrations by | Doug Katsaros |
 | Original Orchestrations | Richard Hartley |
+| Original orchestrations by | Richard Hartley |
 | Vocal Arrangements | Henry Aronson |
+| Vocal arrangements by | Henry Aronson |
 | conductor | Lon Hoyt |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Angie Schworer |
 | Assistant Choreographer | Angie Schworer |
 | Assistant Director | Jules Ochoa |
 | Choreographer | Jerry Mitchell |
@@ -1391,14 +1559,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design by | Christine Field |
+| Assistant Lighting Design by | Daniel Ordower, Jason Lyons, Mick Smith |
+| Assistant Scenic Design by | Barry Richards, Michael Brown |
 | Assistant Scenic Designer | Barry Richards, Michael Brown |
+| Associate Lighting Design by | Philip Rosenberg |
 | Associate Lighting Designer | Daniel Ordower, Philip S Rosenberg, Scott Davis |
 | Costume Design | David C Woolard |
+| Costume Designer | David C Woolard |
 | Lighting Design | Paul Gallo |
+| Lighting Designer | Paul Gallo |
 | Make-Up Artist | Milagros Medina Cerdeira |
+| Make-up Designer | Milagros Medina Cerdeira |
 | Original Costume Design | Sue Blane |
+| Original Costume Design by | Sue Blane |
 | Scenic Design | David Rockwell |
+| Scenic Designer | David Rockwell |
 | Sound Design | Domonic Sack, T Richard Fitzgerald |
+| Sound Designer | Domonic Sack, T Richard Fitzgerald |
 | Wig & Make-Up Design | Tom Watson |
 | assistant costume designer | Christine Field |
 | assistant lighting designer | Mick Smith |
@@ -1415,6 +1593,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Greg Raby |
 | Producer | Jordan Roth |
 | assistant to the producer | Greg Raby |
 | producer | Jordan Roth |
@@ -1424,21 +1603,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Assistant to Mr. Woolard | Andrea Varga |
 | Associate Company Manager | Jackie Newman |
-| Casting | Bernard Telsey |
+| Automated Light Programmer | David Arch |
+| Casting | Bernard Telsey, Bernard Telsey Casting, Inc. |
 | Company Manager | Eric Muratalla, Penelope Daulton |
 | Dance Captain | Mark Price |
 | General Manager | David W. Caldwell, Richard Frankel Productions |
 | General Press Representative | The Jacksina Company, Inc. |
+| Marketing/Promotions | TMG - The Marketing Group |
 | Music Preparation | Emily Grishman Music Preparation |
 | Musical Coordinator | John Miller |
-| Press Representative | Heather Prince, Judy Jacksina, Laura Williams |
+| Press Representative | Heather Prince, Judy Jacksina, Laura Williams, The Jacksina Company |
+| Production Manager | Peter Fulbright |
 | Production Stage Manager | Brian Meister, David Hyslop |
 | Promotions | Leanne Schanzer Promotions |
 | Promotions/Marketing | TMG - The Marketing Group |
 | Stage Manager | Brendan Smith, Marisha Ploski |
-| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
+| Synthesizer Programmer | Henry Aronson |
+| Technical Supervisor | Elliot Bertoni, Kelly McGrath, Peter Fulbright, Tech Production Services, Inc. |
+| Video Programmer | Paul Vershbow |
 | assistant to mr. woolard | Andrea Varga |
 | automated lighting programmer | David Arch |
 | casting | Inc. Bernard Telsey Casting |
@@ -1546,6 +1731,7 @@ Dr. Scott in a wheelchair is brought into the laboratory by Columbia, where Fran
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Rocky Horror Show](https://en.wikipedia.org/wiki/The_Rocky_Horror_Show) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-rocky-horror-show-circle-in-the-square-theatre-vault-0000003223): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-rocky-horror-show-12547): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

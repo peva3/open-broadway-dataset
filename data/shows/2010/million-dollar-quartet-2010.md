@@ -418,27 +418,27 @@ people:
       name: "Tom Watson"
       person_id: "105667"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Shoko Kambara"
       person_id: "99984"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Moria Clinton"
       person_id: "81821"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Ryan O'Gara"
       person_id: "97551"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Amanda Zieve"
       person_id: "4210"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Sean Beach"
       person_id: "99115"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Jana Hoglund"
       person_id: "52443"
   producers:
@@ -551,6 +551,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Erik Hayden"
       person_id: "31341"
+    - role: "Moving Light Programmer"
+      name: "David Arch"
+      person_id: "21499"
     - role: "General Manager"
       name: "Alan Wasser"
       person_id: "1953"
@@ -1211,14 +1214,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Amanda Zieve, Sean Beach |
+| Assistant Lighting Design by | Amanda Zieve, Sean Beach |
 | Assistant Lighting Designer | Amanda Zieve, Sean Beach |
-| Assistant Sound Design | Jana Hoglund |
-| Associate Costume Design | Moria Clinton |
+| Assistant Sound Design by | Jana Hoglund |
+| Associate Costume Design by | Moria Clinton |
 | Associate Costume Designer | Moria Clinton |
-| Associate Lighting Design | Ryan O'Gara |
+| Associate Lighting Design by | Ryan O'Gara |
 | Associate Lighting Designer | Ryan O'Gara |
-| Associate Scenic Design | Shoko Kambara |
+| Associate Scenic Design by | Shoko Kambara |
 | Associate Set Designer | Shoko Kambara |
 | Costume Design | Jane Greenwood |
 | Costume Designer | Jane Greenwood |
@@ -1264,6 +1267,7 @@ No guest appearances recorded.
 | General Manager | Alan Wasser, Allan Williams |
 | General Press Representative | Aperture Public Relations |
 | Marketing | Allied Live |
+| Moving Light Programmer | David Arch |
 | Music Contractor | Michael Keller |
 | Press Representative | Aaron Meier, Adrian Bryan Brown, Amy Kass, Boneau  Bryan Brown |
 | Production Manager | Juniper Street Productions |

@@ -629,10 +629,6 @@ people:
       name: "Michael Gacetta"
       person_id: "78682"
     - department: "music"
-      role: "Associate Music Arranger"
-      name: "Eldad Guetta"
-      person_id: "pbp-eldadguetta"
-    - department: "music"
       role: "Musical Director"
       name: "Michael Gacetta"
       person_id: "78682"
@@ -704,6 +700,10 @@ people:
       role: "Choreographer"
       name: "Drew McOnie"
       person_id: "25826"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Ellenore Scott"
+      person_id: "pbp-ellenorescott"
     - department: "direction"
       role: "Technical Director"
       name: "Fred Gallo"
@@ -825,63 +825,63 @@ people:
       name: "Peter England"
       person_id: "89130"
     - department: "design"
-      role: "Video & Projection Imaging Content by"
+      role: "Projection Imaging Content by"
       name: "Artists in Motion"
       person_id: "pbp-artistsinmotion"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Christine Peters"
       person_id: "17964"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Mary Hamrick"
       person_id: "75835"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Nancy Palmatier"
       person_id: "83559"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Dana Radmacher"
       person_id: "pbp-danaradmacher"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Victoria Brennan"
       person_id: "pbp-victoriabrennan"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Joel Shier"
       person_id: "56614"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Daniel Miele"
       person_id: "pbp-danielmiele"
     - department: "design"
-      role: "Associate Hair Design"
+      role: "Associate Hair Design by"
       name: "Tommy Kurzman"
       person_id: "105742"
     - department: "design"
-      role: "Associate Projection Design"
+      role: "Associate Projection Design by"
       name: "Ruey Horng Sun"
       person_id: "pbp-rueyhorngsun"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Michael Zecker"
       person_id: "79311"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Adrienne Wasserman"
       person_id: "pbp-adriennewasserman"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Kirk Fitzgerald"
       person_id: "pbp-kirkfitzgerald"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Jon Goldman"
       person_id: "59031"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Carolyn Wong"
       person_id: "15072"
   producers:
@@ -1003,23 +1003,8 @@ people:
       name: "Barbara Darwall"
       person_id: "8195"
     - role: "Producer"
-      name: "Bruce Robert Harris/Jack W. Batman"
+      name: "Bruce Robert Harris / Jack W. Batman"
       person_id: "ibdbp-brucerobertharrisjackwbatman"
-    - role: "Producer"
-      name: "Lynne & Marvin Garelick"
-      person_id: "ibdbp-lynnemarvingarelick"
-    - role: "Producer"
-      name: "Sandy Robertson"
-      person_id: "ibdbp-sandyrobertson"
-    - role: "Producer"
-      name: "Darren DeVerna"
-      person_id: "ibdbp-darrendeverna"
-    - role: "Producer"
-      name: "Jere Harris"
-      person_id: "ibdbp-jereharris"
-    - role: "Producer"
-      name: "The John Gore Organization"
-      person_id: "ibdbp-thejohngoreorganization"
   crew:
     - role: "general manager"
       name: "Foresight Theatrical"
@@ -1117,6 +1102,15 @@ people:
     - role: "Kong Onstage Company Captain"
       name: "Lauren Yalango Grant"
       person_id: "65107"
+    - role: "Moving Light Programmer"
+      name: "Victoria Brennan"
+      person_id: "pbp-victoriabrennan"
+    - role: "Musical Coordinator"
+      name: "David Lai"
+      person_id: "21949"
+    - role: "Music Preparation"
+      name: "Anixter+Rice+Music+Service"
+      person_id: "5172"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -1929,7 +1923,6 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Conductor | Isaac Hayward |
 | Associate Conductor | Andy Grobengieser |
-| Associate Music Arranger | Eldad Guetta |
 | Associate Musical Arranger | Eldad Guetta |
 | Conductor | Michael Gacetta |
 | Music Supervisor | David Caddick |
@@ -1950,6 +1943,7 @@ No guest appearances recorded.
 | Assistant Director | Machel Ross |
 | Associate Aerial & Puppetry Movement Director | Leigh Anne Vizer |
 | Associate Aerial Kong/Aerial Movement Director | Leigh Anne Vizer |
+| Associate Choreographed by | Ellenore Scott |
 | Associate Choreographer | Ellenore Scott |
 | Associate Director | Johanna McKeon |
 | Casting Director | Tara Rubin |
@@ -1967,32 +1961,32 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Adrienne Wasserman, Michael Zecker |
+| Assistant Costume Design by | Adrienne Wasserman, Michael Zecker |
 | Assistant Costume Designer | Adrienne Wasserman, Michael Zecker |
-| Assistant Lighting Design | Carolyn Wong, Jon Goldman, Kirk Fitzgerald |
+| Assistant Lighting Design by | Carolyn Wong, Jon Goldman, Kirk Fitzgerald |
 | Assistant Lighting Designer | Carolyn Wong, Jon Goldman, Kirk Fitzgerald |
-| Associate Costume Design | Dana Radmacher, Nancy Palmatier |
+| Associate Costume Design by | Dana Radmacher, Nancy Palmatier |
 | Associate Costume Designer | Dana Radmacher, Nancy Palmatier |
-| Associate Hair Design | Tommy Kurzman |
+| Associate Hair Design by | Tommy Kurzman |
 | Associate Hair Designer | Tommy Kurzman |
-| Associate Lighting Design | Joel Shier, Victoria Brennan |
+| Associate Lighting Design by | Joel Shier, Victoria Brennan |
 | Associate Lighting Designer | Joel Shier, Victoria Brennan |
-| Associate Projection Design | Ruey Horng Sun |
+| Associate Projection Design by | Ruey Horng Sun |
 | Associate Projection Designer | Ruey Horng Sun |
-| Associate Scenic Design | Christine Peters, Mary Hamrick |
+| Associate Scenic Design by | Christine Peters, Mary Hamrick |
 | Associate Scenic Designer | Christine Peters, Mary Hamrick |
-| Associate Sound Design | Daniel Miele |
+| Associate Sound Design by | Daniel Miele |
 | Associate Sound Designer | Daniel Miele |
 | Costume Designer | Roger Kirk |
 | Creature Designer | Sonny Tilders |
 | Hair Designer | Tom Watson |
 | Lighting Designer | Peter Mumford |
 | Projection Designer | Peter England |
+| Projection Imaging Content by | Artists in Motion |
 | Scenic & Projection Designer | Peter England |
 | Scenic Designer | Peter England |
 | Sound Designer | Peter Hylenski |
 | Video & Projection Imaging Content | Artists in Motion |
-| Video & Projection Imaging Content by | Artists in Motion |
 | costume designer | Roger Kirk |
 | creature designer | Sonny Tilders |
 | lighting designer | Peter Mumford |
@@ -2004,7 +1998,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Barbara Darwall |
-| Producer | 42nd.Club, Aleri Entertainment, Audrey Wilf, Benjamin Lowy, Bob Boyett, Bruce Robert Harris and Jack W. Batman, Bruce Robert Harris/Jack W. Batman, Carmen Pavlovic, Darren DeVerna, Darren P. Deverna, Edward Walson, Fantaci/Carusi/Lachowicz, Gerry Ryan, Global Creatures, Harmonia Holdings, Hello Entertainment, Independent Presenters Network, Iris Smith, Jennifer Fischer, Jere Harris, Jeremiah J Harris, John Gore Organization, Jujamcyn Theaters, Len Blavatnik, Liebowitz/Grossman/Shields Productions, Lynne & Marvin Garelick, Lynne &amp; Marvin Garelick, Peter Ivany, Peter May, Robert Appel, Roy Furman, Sandy Robertson, Sanford Robertson, The John Gore Organization, The Nederlander Organization, The Shubert Organization, Triptyk Studios |
+| Producer | 42nd.Club, Aleri Entertainment, Audrey Wilf, Benjamin Lowy, Bob Boyett, Bruce Robert Harris / Jack W. Batman, Bruce Robert Harris and Jack W. Batman, Carmen Pavlovic, Darren P. Deverna, Edward Walson, Fantaci/Carusi/Lachowicz, Gerry Ryan, Global Creatures, Harmonia Holdings, Hello Entertainment, Independent Presenters Network, Iris Smith, Jennifer Fischer, Jeremiah J Harris, John Gore Organization, Jujamcyn Theaters, Len Blavatnik, Liebowitz/Grossman/Shields Productions, Lynne &amp; Marvin Garelick, Peter Ivany, Peter May, Robert Appel, Roy Furman, Sanford Robertson, The Nederlander Organization, The Shubert Organization, Triptyk Studios |
 | executive producer | Barbara Darwall |
 | music producer | Marius de Vries |
 | producer | Audrey Wilf |
@@ -2029,7 +2023,9 @@ No guest appearances recorded.
 | Kong Captain | Jacob Williams |
 | Kong Onstage Company Captain | Lauren Yalango Grant |
 | Kong Voodoo Captain | Jacob Williams |
-| Music Preparation | Anixter Rice Music Services |
+| Moving Light Programmer | Victoria Brennan |
+| Music Preparation | Anixter Rice Music Services, Anixter+Rice+Music+Service |
+| Musical Coordinator | David Lai |
 | Performance Coach | Gigi Buffington |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Melissa Cohen, Susanne Tighe |
 | Production Manager | Juniper Street Productions |

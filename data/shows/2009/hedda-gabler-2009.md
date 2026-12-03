@@ -292,19 +292,23 @@ people:
       name: "Peter Owens"
       person_id: "89369"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Hair Designer"
+      name: "Ivana Primorac"
+      person_id: "49142"
+    - department: "design"
+      role: "Associate Scenic Design by"
       name: "Josh Zangen"
       person_id: "60336"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Michelle Matland"
       person_id: "79433"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Aaron Spivey"
       person_id: "504"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Ryan Rumery"
       person_id: "97556"
   producers:
@@ -609,17 +613,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Aaron Spivey |
+| Assistant Lighting Design by | Aaron Spivey |
 | Assistant Sound Designer | Alex Neumann |
-| Associate Costume Design | Michelle Matland |
+| Associate Costume Design by | Michelle Matland |
 | Associate Costume Designer | Michelle Matland |
 | Associate Lighting Designer | Aaron Spivey |
-| Associate Scenic Design | Josh Zangen |
+| Associate Scenic Design by | Josh Zangen |
 | Associate Scenic Designer | Josh Zangen |
-| Associate Sound Design | Ryan Rumery |
+| Associate Sound Design by | Ryan Rumery |
 | Associate Sound Designer | Ryan Rumery |
 | Costume Design | Ann Roth |
 | Costume Designer | Ann Roth |
+| Hair Designer | Ivana Primorac |
 | Lighting Design | Natasha Katz |
 | Lighting Designer | Natasha Katz |
 | Makeup & Hair Design | Ivana Primorac |

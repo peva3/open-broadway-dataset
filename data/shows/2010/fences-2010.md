@@ -304,39 +304,35 @@ people:
       name: "ACME Sound Partners"
       person_id: "444"
     - department: "design"
-      role: "Sound Designer"
-      name: "Nevin Steinberg"
-      person_id: "84483"
-    - department: "design"
       role: "Wig Designer"
       name: "Charles LaPointe"
       person_id: "16608"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Jenny B Sawyers"
       person_id: "54639"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Katie Irish"
       person_id: "62761"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Jennifer Schriever"
       person_id: "54603"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Nick Borisjuk"
       person_id: "84646"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Antje Ellermann"
       person_id: "6288"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Yoki Lai"
       person_id: "112282"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Aaron Parsekian"
       person_id: "494"
   producers:
@@ -955,17 +951,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Aaron Parsekian |
+| Assistant Lighting Design by | Aaron Parsekian |
 | Assistant Lighting Designer | Aaron Parsekian |
-| Assistant Scenic Design | Antje Ellermann, Yoki Lai |
+| Assistant Scenic Design by | Antje Ellermann, Yoki Lai |
 | Assistant Scenic Designer | Antje Ellermann, Yoki Lai |
-| Associate Costume Design | Katie Irish |
+| Associate Costume Design by | Katie Irish |
 | Associate Costume Designer | Katie Irish |
-| Associate Lighting Design | Jennifer Schriever |
+| Associate Lighting Design by | Jennifer Schriever |
 | Associate Lighting Designer | Jen Schriever |
-| Associate Scenic Design | Jenny B Sawyers |
+| Associate Scenic Design by | Jenny B Sawyers |
 | Associate Scenic Designer | Jenny Sawyers |
-| Associate Sound Design | Nick Borisjuk |
+| Associate Sound Design by | Nick Borisjuk |
 | Associate Sound Designer | Nick Borisjuk |
 | Costume Design | Constanza Romero |
 | Costume Designer | Constanza Romero |
@@ -973,7 +969,7 @@ No guest appearances recorded.
 | Lighting Designer | Brian MacDevitt |
 | Scenic Designer | Santo Loquasto |
 | Sound Design | ACME Sound Partners |
-| Sound Designer | ACME Sound Partners, Nevin Steinberg |
+| Sound Designer | ACME Sound Partners |
 | Wig Design | Charles G LaPointe |
 | Wig Designer | Charles LaPointe |
 | assistant lighting designer | Aaron Parsekian |

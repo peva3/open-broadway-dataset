@@ -116,6 +116,10 @@ people:
       role: "Music Arrangement"
       name: "Dan Moses Schreier"
       person_id: "20711"
+    - department: "music"
+      role: "Arranger"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
     - department: "writing"
       role: "playwright"
       name: "August Wilson"
@@ -221,19 +225,19 @@ people:
       name: "Donald Holder"
       person_id: "24273"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Charlie Smith"
       person_id: "17240"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Maiko Matsushima"
       person_id: "71700"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Hilary Manners"
       person_id: "46961"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "David Bullard"
       person_id: "21571"
   producers:
@@ -760,6 +764,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Arranger | Dan Moses Schreier |
 | Music Arrangement | Dan Moses Schreier |
 | composer (original music & arrangement) | Dan Moses Schreier |
 
@@ -776,13 +781,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Costume Design | Maiko Matsushima |
+| Associate Costume Design by | Maiko Matsushima |
 | Associate Costume Designer | Maiko Matsushima |
-| Associate Lighting Design | Hilary Manners |
+| Associate Lighting Design by | Hilary Manners |
 | Associate Lighting Designer | Hilary Manners |
-| Associate Scenic Design | Charlie Smith |
+| Associate Scenic Design by | Charlie Smith |
 | Associate Scenic Designer | Charlie Smith |
-| Associate Sound Design | David Bullard |
+| Associate Sound Design by | David Bullard |
 | Associate Sound Designer | David Bullard |
 | Costume Design | Susan Hilferty |
 | Costume Designer | Susan Hilferty |

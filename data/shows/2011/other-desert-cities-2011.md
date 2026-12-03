@@ -342,23 +342,23 @@ people:
       name: "Angelina Avallone"
       person_id: "5008"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Jacob A Climer"
       person_id: "50861"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Kacie Hultgren"
       person_id: "61681"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Anthony Pearson"
       person_id: "6235"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "brandon wolcott"
       person_id: "112665"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Dave Sanderson"
       person_id: "21446"
   producers:
@@ -435,6 +435,12 @@ people:
     - role: "Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "Technical Supervisor"
+      name: "William Nagle"
+      person_id: "pbp-williamnagle"
+    - role: "Technical Supervisor"
+      name: "Patrick Merryman"
+      person_id: "pbp-patrickmerryman"
     - role: "General Press Representative"
       name: "Philip Rinaldi"
       person_id: "89826"
@@ -918,12 +924,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Anthony Pearson |
+| Assistant Lighting Design by | Anthony Pearson |
 | Assistant Lighting Designer | Anthony Pearson |
-| Assistant Scenic Design | Kacie Hultgren |
+| Assistant Scenic Design by | Kacie Hultgren |
 | Assistant Set Designer | Kacie Hultgren |
-| Assistant Sound Design | Dave Sanderson, brandon wolcott |
-| Associate Costume Design | Jacob A Climer |
+| Assistant Sound Design by | Dave Sanderson, brandon wolcott |
+| Associate Costume Design by | Jacob A Climer |
 | Associate Costume Designer | Jacob A Climer |
 | Associate Sound Designer | David Sanderson |
 | Costume Design | David Zinn |
@@ -973,6 +979,7 @@ No guest appearances recorded.
 | LCT Production Manager | Jeff Hamlin |
 | Production Manager | Jeff Hamlin |
 | Production Stage Manager | James FitzSimmons |
+| Technical Supervisor | Patrick Merryman, William Nagle |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Jenn McNeil |
 | company manager | Matthew Markoff |

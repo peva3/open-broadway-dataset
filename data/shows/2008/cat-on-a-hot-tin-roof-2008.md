@@ -332,19 +332,19 @@ people:
       name: "Charles G LaPointe"
       person_id: "16325"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Randall Parsons"
       person_id: "91301"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "MaryAnn D Smith"
       person_id: "76366"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Temishia Johnson"
       person_id: "103385"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "David Patridge"
       person_id: "22123"
   producers:
@@ -475,9 +475,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
-    - role: "Casting"
-      name: "Peter Wise & Associates"
-      person_id: "ibdbp-peterwiseassociates"
+    - role: "Production Supervisor"
+      name: "Theatresmith Inc"
+      person_id: "103998"
     - role: "Press Representative"
       name: "Springer Associates, Inc."
       person_id: "ibdbp-springerassociatesinc"
@@ -763,13 +763,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Costume Design | MaryAnn D Smith |
+| Associate Costume Design by | MaryAnn D Smith |
 | Associate Costume Designer | MaryAnn D Smith |
-| Associate Lighting Design | Temishia Johnson |
+| Associate Lighting Design by | Temishia Johnson |
 | Associate Lighting Designer | Temishia Johnson |
-| Associate Scenic Design | Randall Parsons |
+| Associate Scenic Design by | Randall Parsons |
 | Associate Scenic Designer | Randall Parsons |
-| Associate Sound Design | David Patridge |
+| Associate Sound Design by | David Patridge |
 | Associate Sound Designer | David Patridge |
 | Costume Design | Jane Greenwood |
 | Costume Designer | Jane Greenwood |
@@ -808,7 +808,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Elizabeth M Talmadge |
-| Casting | Peter Wise, Peter Wise & Associates |
+| Casting | Peter Wise |
 | Company Manager | Paul Morer |
 | Dialect Coach | Barbara Montgomery |
 | General Manager | Devin Keudell, Nina Lannan Associates |
@@ -816,7 +816,7 @@ No guest appearances recorded.
 | Group Sales/Marketing | Marcia Pendelton, Walk Tall Girl Productions |
 | Press Representative | D'Arcy Drollinger, Ethnee Lea, Gary Springer, Jennifer Blum, Joe Trentacosta, Shane Marshall Brown, Springer Associates, Inc. |
 | Production Stage Manager | Gwendolyn M Gilliam |
-| Production Supervisor | Christopher C Smith, Full Stage Productions, LLC |
+| Production Supervisor | Christopher C Smith, Full Stage Productions, LLC, Theatresmith Inc |
 | Stage Manager | Charles Underhill |
 | advertising | Inc. Spotco |
 | assistant company manager | Elizabeth M Talmadge |

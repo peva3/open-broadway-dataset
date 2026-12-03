@@ -562,8 +562,20 @@ people:
       start: null
       end: null
     - character: "Understudy/Swing"
+      performer: "Dayna Jarae Dantzler"
+      person_id: "pbp-daynajaraedantzler"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
       performer: "Andrew Fitch"
       person_id: "4697"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Tiffany Denise Hobbs"
+      person_id: "pbp-tiffanydenisehobbs"
       covers: null
       start: null
       end: null
@@ -575,55 +587,13 @@ people:
       end: null
     - character: "Understudy/Swing"
       performer: "Molly Jobe"
-      person_id: "pbp-mollyjobe"
+      person_id: "ibdbp-mollyjobe"
       covers: null
       start: null
       end: null
     - character: "Understudy/Swing"
       performer: "Brandon Kalm"
       person_id: "12659"
-      covers: null
-      start: null
-      end: null
-    - character: "Becky"
-      performer: "Dayna Jarae Dantzler"
-      person_id: "pbp-daynajaraedantzler"
-      covers: null
-      start: null
-      end: null
-    - character: "Ogie"
-      performer: "Tyrone Davis, Jr."
-      person_id: "pbp-tyronedavisjr"
-      covers: null
-      start: null
-      end: null
-    - character: "Cal"
-      performer: "Law Terrell Dunford"
-      person_id: "pbp-lawterrelldunford"
-      covers: null
-      start: null
-      end: null
-    - character: "Joe"
-      performer: "Benny Elledge"
-      person_id: "9497"
-      covers: null
-      start: null
-      end: null
-    - character: "Dawn"
-      performer: "Jessie Hooker-Bailey"
-      person_id: "pbp-jessiehookerbailey"
-      covers: null
-      start: null
-      end: null
-    - character: "Dr. Pomatter, Earl"
-      performer: "Dan Tracy"
-      person_id: "pbp-dantracy"
-      covers: null
-      start: null
-      end: null
-    - character: "Understudy/Swing"
-      performer: "Tiffany Denise Hobbs"
-      person_id: "pbp-tiffanydenisehobbs"
       covers: null
       start: null
       end: null
@@ -639,6 +609,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Ricardo Ponce"
+      person_id: "ibdbp-ricardoponce"
+      covers: null
+      start: null
+      end: null
     - character: "Joe"
       performer: "Joe Cassidy"
       person_id: "56270"
@@ -651,15 +627,45 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Ogie"
+      performer: "Tyrone Davis, Jr."
+      person_id: "pbp-tyronedavisjr"
+      covers: null
+      start: null
+      end: null
     - character: "Dr. Pomatter, Earl"
       performer: "Matt DeAngelis"
       person_id: "76567"
       covers: null
       start: null
       end: null
+    - character: "Cal, Cal"
+      performer: "Law Terrell Dunford"
+      person_id: "pbp-lawterrelldunford"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe"
+      performer: "Benny Elledge"
+      person_id: "9497"
+      covers: null
+      start: null
+      end: null
     - character: "Jenna"
       performer: "Keri René Fuller"
       person_id: "pbp-kerirenefuller"
+      covers: null
+      start: null
+      end: null
+    - character: "Dawn"
+      performer: "Jessie Hooker-Bailey"
+      person_id: "pbp-jessiehookerbailey"
+      covers: null
+      start: null
+      end: null
+    - character: "Cal"
+      performer: "David Hughey"
+      person_id: "21868"
       covers: null
       start: null
       end: null
@@ -672,6 +678,12 @@ people:
     - character: "Becky"
       performer: "Anastacia McCleskey"
       person_id: "4481"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Pomatter, Earl"
+      performer: "Dan Tracy"
+      person_id: "pbp-dantracy"
       covers: null
       start: null
       end: null
@@ -719,11 +731,11 @@ people:
       name: "Sara Bareilles"
       person_id: "98603"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Sara Bareilles"
       person_id: "98603"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "The Waitress Band"
       person_id: "pbp-thewaitressband"
     - department: "music"
@@ -774,6 +786,10 @@ people:
       role: "Assistant Director"
       name: "Mia Walker"
       person_id: "78388"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Abbey O'Brien"
+      person_id: "518"
     - department: "design"
       role: "lighting designer"
       name: "Christopher Akerlind"
@@ -863,39 +879,39 @@ people:
       name: "Jonathan Deans"
       person_id: "59116"
     - department: "design"
-      role: "Wig & Make-up Design"
+      role: "Make-up Designer"
       name: "Rachel Padula Shufelt"
       person_id: "90862"
     - department: "design"
-      role: "Wig & Make-up Design"
+      role: "Make-up Designer"
       name: "Jason Allen"
       person_id: "53103"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Orit Jacoby Carroll"
       person_id: "86143"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Martin Schnellinger"
       person_id: "pbp-martinschnellinger"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Aaron Porter"
       person_id: "pbp-aaronporter"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Lauren Alvarez"
       person_id: "65057"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Jerome K. Martin"
       person_id: "ibdbp-jeromekmartin"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Elizabeth Donelan"
       person_id: "ibdbp-elizabethdonelan"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Jennifer Reiser"
       person_id: "pbp-jenniferreiser"
   producers:
@@ -956,15 +972,6 @@ people:
     - role: "Executive Producer"
       name: "Alecia Parker"
       person_id: "2406"
-    - role: "Producer"
-      name: "Barry & Fran Weissler"
-      person_id: "ibdbp-barryfranweissler"
-    - role: "Producer"
-      name: "Benjamin Simpson & Joseph Longthorne/Shira Friedman"
-      person_id: "ibdbp-benjaminsimpsonjosephlongthorneshirafriedman"
-    - role: "Producer"
-      name: "The American Repertory Theatre"
-      person_id: "ibdbp-theamericanrepertorytheatre"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -1077,6 +1084,9 @@ people:
     - role: "Advertising"
       name: "RPM"
       person_id: "pbp-rpm"
+    - role: "Moving Light Programmer"
+      name: "Caroline Chao"
+      person_id: "14905"
     - role: "Company Manager"
       name: "Eduardo M. Castro"
       person_id: "ibdbp-eduardomcastro"
@@ -1086,6 +1096,9 @@ people:
     - role: "Production Stage Manager"
       name: "Thomas J Gates"
       person_id: "104552"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
@@ -1130,6 +1143,10 @@ people:
     - instrument: "Keyboard"
       performer: "Adam Michael Kaufman"
       person_id: "806"
+      chair: null
+    - instrument: "Joseph Longthorne / Shira Friedman and"
+      performer: "American Repertory Theater"
+      person_id: "pbp-americanrepertorytheater"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1194,7 +1211,7 @@ people:
       character: "Francine"
     - role: "Replacement Performer"
       name: "Molly Jobe"
-      person_id: "pbp-mollyjobe"
+      person_id: "ibdbp-mollyjobe"
       character: "Francine; Swing; Dawn; Jenna"
     - role: "Replacement Performer"
       name: "Joseph Cassidy"
@@ -2763,9 +2780,9 @@ Roles are alphabetical; the source does not preserve billing order.
 | Becky | Charity Angel Dawson | Understudy/Swing |
 | Becky | Anastacia McCleskey | Understudy/Swing |
 | Becky | Molly Hager | Understudy/Swing |
-| Becky | Dayna Jarae Dantzler | Understudy/Swing |
-| Cal | Law Terrell Dunford | Understudy/Swing |
+| Cal | David Hughey | Understudy/Swing |
 | Cal | Thay Floyd | Understudy/Swing |
+| Cal, Cal | Law Terrell Dunford | Understudy/Swing |
 | Dawn | Kayla Davion | Understudy/Swing |
 | Dawn | Jessie Hooker-Bailey | Understudy/Swing |
 | Dr. Pomatter, Earl | Matt DeAngelis | Understudy/Swing |
@@ -2784,8 +2801,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Understudy/Swing | Andrew Fitch | Understudy/Swing |
 | Understudy/Swing | Arica Jackson | Understudy/Swing |
 | Understudy/Swing | Olivia Phillip | Understudy/Swing |
-| Understudy/Swing | Geoffrey Kidwell | Understudy/Swing |
 | Understudy/Swing | Molly Jobe | Understudy/Swing |
+| Understudy/Swing | Ricardo Ponce | Understudy/Swing |
+| Understudy/Swing | Dayna Jarae Dantzler | Understudy/Swing |
+| Understudy/Swing | Geoffrey Kidwell | Understudy/Swing |
 | Understudy/Swing | Tiffany Denise Hobbs | Understudy/Swing |
 
 ## Cast Replacements
@@ -2848,10 +2867,10 @@ No guest appearances recorded.
 | Composer | Sara Bareilles |
 | Conductor | Nadia DiGiallonardo |
 | Lyricist | Sara Bareilles |
-| Music orchestrated by | Sara Bareilles, The Waitress Band |
 | Musical Director | Nadia DiGiallonardo |
 | Musical Supervisor | Nadia DiGiallonardo |
 | Orchestrations | Sara Bareilles, The Waitress Band |
+| Orchestrator | Sara Bareilles, The Waitress Band |
 | music supervisor and arrangements | Nadia DiGiallonardo |
 | orchestrator | Sara Bareilles |
 
@@ -2860,6 +2879,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Mia Walker |
+| Associate Choreographed by | Abbey O'Brien |
 | Associate Choreographer | Abbey O'Brien |
 | Associate Director | Nancy Harrington |
 | Choreographer | Lorin Latarro |
@@ -2873,28 +2893,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Elizabeth Donelan |
+| Assistant Costume Design by | Elizabeth Donelan |
 | Assistant Costume Designer | Lizzie Donelan |
-| Assistant Lighting Design | Jennifer Reiser |
+| Assistant Lighting Design by | Jennifer Reiser |
 | Assistant Lighting Designer | Jennifer Reiser |
-| Assistant Scenic Design | Jerome K. Martin, Lauren Alvarez |
+| Assistant Scenic Design by | Jerome K. Martin, Lauren Alvarez |
 | Assistant Scenic Designer | Jerome Martin, Lauren Alvarez |
-| Associate Costume Design | Martin Schnellinger |
+| Associate Costume Design by | Martin Schnellinger |
 | Associate Costume Designer | Martin Schnellinger |
-| Associate Lighting Design | Aaron Porter |
+| Associate Lighting Design by | Aaron Porter |
 | Associate Lighting Designer | Aaron Porter |
-| Associate Scenic Design | Orit Jacoby Carroll |
+| Associate Scenic Design by | Orit Jacoby Carroll |
 | Associate Scenic Designer | Orit Jacoby Carroll |
 | Associate Sound Designer/Programmer | Drew Levy |
 | Costume Design | Suttirat Larlarb |
 | Costume Designer | Suttirat Anne Larlarb |
 | Lighting Design | Christopher Akerlind |
 | Lighting Designer | Christopher Akerlind |
+| Make-up Designer | Jason Allen, Rachel Padula Shufelt |
 | Scenic Designer | Scott Pask |
 | Sound Design | Jonathan Deans |
 | Sound Designer | Jonathan Deans |
 | Wig & Make Up Design | Jason Allen, Rachel Padula Shufelt |
-| Wig & Make-up Design | Jason Allen, Rachel Padula Shufelt |
 | costume designer | Suttirat Larlarb |
 | lighting designer | Christopher Akerlind |
 | set designer | Scott Pask |
@@ -2907,7 +2927,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Brett England, Daniel M Posener |
 | Executive Producer | Alecia Parker |
-| Producer | 42nd.club/Square 1 Theatrics, A.C. Orange International, American Repertory Theater, Barry & Fran Weissler, Barry &amp; Fran Weissler, Benjamin Simpson & Joseph Longthorne/Shira Friedman, Benjamin Simpson &amp; Joseph Longthorne/Shira Friedman, David I. Berley, Independent Presenters Network, JAM Theatricals, Ken Schur, Marisa Sechrest, Michael Roiff, Norton and Elayne Herrick, Peter May, The American Repertory Theatre |
+| Producer | 42nd.club/Square 1 Theatrics, A.C. Orange International, American Repertory Theater, Barry &amp; Fran Weissler, Benjamin Simpson &amp; Joseph Longthorne/Shira Friedman, David I. Berley, Independent Presenters Network, JAM Theatricals, Ken Schur, Marisa Sechrest, Michael Roiff, Norton and Elayne Herrick, Peter May |
 | associate producer | Daniel M Posener |
 | executive producer | Alecia Parker |
 | producer | Fran Weissler |
@@ -2927,8 +2947,10 @@ No guest appearances recorded.
 | General Manager | BJ Holt |
 | General Press Representative | Aperture Public Relations |
 | Interactive Marketing | ARTHOUSE |
+| Moving Light Programmer | Caroline Chao |
 | Music Copyist | Emily Grishman Music Preparation |
 | Music Copyist/Assistant | Madeline Smith |
+| Musical Coordinator | John Miller |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Jackie Green, Kelly Guiod, Lana Picciano |
 | Production Manager | Juniper Street Productions |
 | Production Photographer | Joan Marcus |
@@ -2950,6 +2972,7 @@ No guest appearances recorded.
 | Cello/Guitar | Yair Evnine |
 | Drums | Rich Mercurio |
 | Guitar | Meghan Toohey |
+| Joseph Longthorne / Shira Friedman and | American Repertory Theater |
 | Keyboard | Adam Michael Kaufman, Jamie Edwards |
 | Keyboard Programmer | Jamie Edwards |
 | Piano | Nadia DiGiallonardo |

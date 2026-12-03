@@ -447,27 +447,27 @@ people:
       name: "Luc Verschueren"
       person_id: "69730"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Chad Owens"
       person_id: "15775"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Matthew Pachtman"
       person_id: "76749"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Benjamin Travis"
       person_id: "9453"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Hidenori J. Nakajo"
       person_id: "ibdbp-hidenorijnakajo"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Robert Braun"
       person_id: "ibdbp-robertbraun"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Max Doolittle"
       person_id: "pbp-maxdoolittle"
   producers:
@@ -561,9 +561,6 @@ people:
     - role: "Producer"
       name: "The John Gore Organization"
       person_id: "ibdbp-thejohngoreorganization"
-    - role: "Producer"
-      name: "Jay Alix & Una Jackman"
-      person_id: "ibdbp-jayalixunajackman"
   crew:
     - role: "company manager"
       name: "Christopher Taggart"
@@ -628,9 +625,9 @@ people:
     - role: "Assistant Company Manager"
       name: "Tyler Siems"
       person_id: "pbp-tylersiems"
-    - role: "Press Representative"
-      name: "DKC/O&M"
-      person_id: "ibdbp-dkcom"
+    - role: "Moving Light Programmer"
+      name: "Michael Hill"
+      person_id: "ibdbp-michaelhill"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
@@ -1054,17 +1051,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Max Doolittle |
+| Assistant Lighting Design by | Max Doolittle |
 | Assistant Lighting Designer | Max Doolittle |
-| Assistant Scenic Design | Robert Braun |
+| Assistant Scenic Design by | Robert Braun |
 | Assistant Scenic Designer | Robert Jay Braun |
-| Associate Costume Design | Matthew Pachtman |
+| Associate Costume Design by | Matthew Pachtman |
 | Associate Costume Designer | Matthew Pachtman |
-| Associate Lighting Design | Benjamin Travis |
+| Associate Lighting Design by | Benjamin Travis |
 | Associate Lighting Designer | Benjamin Travis |
-| Associate Scenic Design | Chad Owens |
+| Associate Scenic Design by | Chad Owens |
 | Associate Scenic Designer | Chad Owens |
-| Associate Sound Design | Hidenori J. Nakajo |
+| Associate Sound Design by | Hidenori J. Nakajo |
 | Associate Sound Designer | Hidenori Nakajo |
 | Costume Design | Ann Roth |
 | Costume Designer | Ann Roth |
@@ -1091,7 +1088,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
-| Producer | Al Nocciolino, Anita Waxman, Daryl Roth, Eli Bush, Eric Falkenstein, Heni Koenigsberg, Jamie deRoy, Jane Bergère, Jay Alix & Una Jackman, Jay Alix &amp; Una Jackman, John Gore Organization, Jon B Platt, Len Blavatnik, Meredith Lynsey Schade, Peter May, Ruth Hendel, Scott M. Delman, Scott Rudin, Seth A. Goldstein, Spring Sirkin, Stephanie P McClelland, The Araca Group, The John Gore Organization, True Love Productions, TulchinBartner Productions, Wendy Federman |
+| Producer | Al Nocciolino, Anita Waxman, Daryl Roth, Eli Bush, Eric Falkenstein, Heni Koenigsberg, Jamie deRoy, Jane Bergère, Jay Alix &amp; Una Jackman, John Gore Organization, Jon B Platt, Len Blavatnik, Meredith Lynsey Schade, Peter May, Ruth Hendel, Scott M. Delman, Scott Rudin, Seth A. Goldstein, Spring Sirkin, Stephanie P McClelland, The Araca Group, The John Gore Organization, True Love Productions, TulchinBartner Productions, Wendy Federman |
 | executive producer | Sue Wagner |
 | producer | Anita Waxman |
 
@@ -1108,7 +1105,8 @@ No music credits recorded.
 | Fight Captain | Drew McVety |
 | General Manager | Joey+Parnes+Productions |
 | General Press Representative | DKC/O&amp;M |
-| Press Representative | Andy Snyder, DKC/O&M, Matthew Troillett, Rick Miramontez, Scott Braun |
+| Moving Light Programmer | Michael Hill |
+| Press Representative | Andy Snyder, Matthew Troillett, Rick Miramontez, Scott Braun |
 | Production Manager | Aurora Productions |
 | Production Photographer | Julieta Cervantes |
 | Production Stage Manager | Tripp Phillips |

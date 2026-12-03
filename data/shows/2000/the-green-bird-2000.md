@@ -542,61 +542,65 @@ people:
       name: "Elaine J McCarthy"
       person_id: "28888"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Todd Potter"
       person_id: "105247"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Evan Alexander"
       person_id: "pbp-evanalexander"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Larry Gruber"
       person_id: "64710"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Joanie Schaffer"
       person_id: "56070"
     - department: "design"
-      role: "Assistant to the Scenic Designer"
-      name: "Betsy Ayer"
-      person_id: "10376"
-    - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Marion Williams"
       person_id: "74245"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Jennifer Halpern"
       person_id: "54536"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Associate Lighting Design by"
+      name: "Traci Klainer"
+      person_id: "106052"
+    - department: "design"
+      role: "Assistant Lighting Design by"
       name: "Lara Bohon"
       person_id: "pbp-larabohon"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Michele Disco"
       person_id: "79377"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Douglas Cox"
       person_id: "25653"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Michelle Habeck"
       person_id: "79423"
     - department: "design"
-      role: "Assistant to the Lighting Designer"
-      name: "Hilary Manners"
-      person_id: "46961"
-    - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Jason Strengfeld"
       person_id: "53195"
     - department: "design"
       role: "Flying Designer"
       name: "Paul Rubin"
       person_id: "87955"
+    - department: "design"
+      role: "Assistant to the Scenic Designer"
+      name: "Betsy Ayer"
+      person_id: "10376"
+    - department: "design"
+      role: "Assistant to the Lighting Designer"
+      name: "Hilary Manners"
+      person_id: "46961"
   producers:
     - role: "producer"
       name: "Nina Lannan"
@@ -695,15 +699,15 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
-    - role: "General Manager"
-      name: "Devin M Keudell"
-      person_id: "23203"
     - role: "Production Manager"
       name: "Arthur Siccardi"
       person_id: "7303"
     - role: "Press Representative"
       name: "The Publicity Office"
       person_id: "103886"
+    - role: "Internet Marketing"
+      name: "Theatre.com Inc."
+      person_id: "ibdbp-theatrecominc"
   orchestra:
     - instrument: "violin"
       performer: "Antoine Silverman"
@@ -1027,20 +1031,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Jennifer Halpern |
+| Assistant Costume Design by | Jennifer Halpern |
 | Assistant Costume Designer | Jennifer Halpern |
-| Assistant Lighting Design | Douglas Cox, Lara Bohon, Michele Disco, Michelle Habeck |
+| Assistant Lighting Design by | Douglas Cox, Lara Bohon, Michele Disco, Michelle Habeck |
 | Assistant Lighting Designer | Douglas Cox, Lara Bohon, Michele Disco, Michelle Habeck |
-| Assistant Scenic Design | Evan Alexander, Joanie Schaffer, Larry Gruber |
+| Assistant Scenic Design by | Evan Alexander, Joanie Schaffer, Larry Gruber |
 | Assistant Scenic Designer | Evan Alexander, Joanie Schaffer, Larry Gruber |
-| Assistant Sound Design | Jason Strengfeld |
+| Assistant Sound Design by | Jason Strengfeld |
 | Assistant Sound Designer | Jason Strangfeld |
 | Assistant to the Lighting Designer | Hilary Manners |
 | Assistant to the Scenic Designer | Betsy Ayer |
-| Associate Costume Design | Marion Williams |
+| Associate Costume Design by | Marion Williams |
 | Associate Costume Designer | Marion Williams |
 | Associate Lighting Design | Traci Klainer |
-| Associate Scenic Design | Todd Potter |
+| Associate Lighting Design by | Traci Klainer |
+| Associate Scenic Design by | Todd Potter |
 | Associate Scenic Designer | Todd Potter |
 | Costume Design | Constance Hoffman |
 | Costume Designer | Constance Hoffman |
@@ -1091,8 +1096,9 @@ No guest appearances recorded.
 | Associate Company Manager | Maggie Edelman |
 | Casting | Deborah Brown |
 | Dance Captain | Tricia Paoluccio |
-| General Manager | Devin Keudell, Devin M Keudell, Nina Lannan Associates |
+| General Manager | Devin Keudell, Nina Lannan Associates |
 | General Press Representative | The Publicity Office |
+| Internet Marketing | Theatre.com Inc. |
 | Marketing | The Walton Group |
 | Press Representative | Bob Fennell, Brett Oberman, Marc Thibodeau, Michael S Borowski, The Publicity Office |
 | Production Manager | Arthur P Siccardi, Arthur Siccardi |

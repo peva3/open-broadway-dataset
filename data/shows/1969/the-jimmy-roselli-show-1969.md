@@ -99,6 +99,9 @@ people:
     - role: "Company Manager"
       name: "Elizabeth McCann"
       person_id: "29672"
+    - role: "Technical Supervisor"
+      name: "Creative Theatrical Services, Inc."
+      person_id: "ibdbp-creativetheatricalservicesinc"
     - role: "Advertising"
       name: "Sicilia Associates"
       person_id: "ibdbp-siciliaassociates"
@@ -240,6 +243,7 @@ No guest appearances recorded.
 | Mr. Roselli's Wardrobe | Al Certo |
 | Mr. Roselli's wardrobe by | Al Certo |
 | Press Representative | David Lipsky, Lisa Lipsky |
+| Technical Supervisor | Creative Theatrical Services, Inc. |
 
 ## Orchestra
 

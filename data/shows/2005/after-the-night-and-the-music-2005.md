@@ -214,6 +214,10 @@ people:
       name: "Michael Bush"
       person_id: "78508"
     - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Sara Brians"
+      person_id: "98609"
+    - department: "direction"
       role: "MTC Director of Marketing"
       name: "Debra A Waxman"
       person_id: "22722"
@@ -306,23 +310,23 @@ people:
       name: "Peter Kaczorowski"
       person_id: "89260"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Eric Renschler"
       person_id: "31232"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Yoshi Tanokura"
       person_id: "ibdbp-yoshitanokura"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Tracy Christensen"
       person_id: "106065"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "James Milkey"
       person_id: "51919"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Jeremy Lee"
       person_id: "54741"
   producers:
@@ -611,6 +615,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Sara Brians |
 | Assistant Choreographer | Sara Brians |
 | Assistant Director | Jeremy Lewit |
 | Choreographer | Randy Skinner |
@@ -634,15 +639,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Tracy Christensen |
+| Assistant Costume Design by | Tracy Christensen |
 | Assistant Costume Designer | Tracy Christensen |
-| Assistant Lighting Design | James Milkey |
+| Assistant Lighting Design by | James Milkey |
 | Assistant Lighting Designer | James Milkey |
-| Assistant Scenic Design | Yoshi Tanokura |
+| Assistant Scenic Design by | Yoshi Tanokura |
 | Assistant Scenic Designer | Yoshinori Tanokura |
-| Assistant Sound Design | Jeremy Lee |
+| Assistant Sound Design by | Jeremy Lee |
 | Assistant Sound Designer | Jeremy Lee |
-| Associate Scenic Design | Eric Renschler |
+| Associate Scenic Design by | Eric Renschler |
 | Associate Scenic Designer | Eric Renschler |
 | Costume Design | Michael Krass |
 | Costume Designer | Michael Krass |

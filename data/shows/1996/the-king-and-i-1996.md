@@ -945,7 +945,7 @@ people:
       name: "Oscar Hammerstein II"
       person_id: "86224"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Robert Russell Bennett"
       person_id: "94763"
     - department: "music"
@@ -1113,13 +1113,25 @@ people:
       name: "Lewis Mead"
       person_id: "67042"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "David H Lawrence"
       person_id: "21808"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Costume Design by"
+      name: "Nancy Palmatier"
+      person_id: "83559"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Patrick Fahey"
+      person_id: "87175"
+    - department: "design"
+      role: "Associate Lighting Design by"
       name: "Michael Baldassari"
       person_id: "78436"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Jason P Krueger"
+      person_id: "53169"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -1311,6 +1323,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Tripp Phillips"
       person_id: "106182"
+    - role: "Assistant Company Manager"
+      name: "Matthew Shepherd"
+      person_id: "76772"
     - role: "Assistant Stage Manager"
       name: "Kelly Martindale"
       person_id: "63094"
@@ -2775,9 +2790,9 @@ No guest appearances recorded.
 | Conductor | Michael Rafter |
 | Lyricist | Oscar Hammerstein II |
 | Music Orchestrator | Robert Russell Bennett |
-| Music orchestrated by | Robert Russell Bennett |
 | Musical Director | Michael Rafter |
 | Musical Supervisor | Eric Stern |
+| Orchestrator | Robert Russell Bennett |
 | composer | Richard Rodgers |
 | conductor | Michael Rafter |
 | lyricist | Oscar Hammerstein II |
@@ -2808,13 +2823,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Costume Design | Nancy Palmatier |
-| Associate Lighting Design | Michael Baldassari, Mike Baldassari |
+| Associate Costume Design by | Nancy Palmatier |
+| Associate Lighting Design | Mike Baldassari |
+| Associate Lighting Design by | Michael Baldassari |
 | Associate Scenic Design | Patrick Fahey |
+| Associate Scenic Design by | Patrick Fahey |
 | Associate Sound Design | Jason P Krueger |
+| Associate Sound Design by | Jason P Krueger |
 | Costume Design | Roger Kirk |
 | Costume Designer | Roger Kirk |
 | Hair and Wig Design | David H Lawrence |
-| Hair and Wig Design by | David H Lawrence |
+| Hair and Wig Designer | David H Lawrence |
 | Lighting Design | Nigel Levings |
 | Lighting Designer | Nigel Levings |
 | Scenic Design | Brian Thomson |
@@ -2848,7 +2867,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
-| Assistant Company Manager | Matthew Shepard |
+| Assistant Company Manager | Matthew Shepard, Matthew Shepherd |
 | Assistant Dance Captain | Shawn Ku |
 | Assistant Stage Manager | Donna A Drake, Kelly A Martindale, Kelly Martindale, Tripp Phillips |
 | Assistant to Mr. Lubovitch | Rebecca Rigert, Scott Rink |

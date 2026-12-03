@@ -298,15 +298,21 @@ people:
     - role: "Production Manager"
       name: "Ben Isaac"
       person_id: "ibdbp-benisaac"
-    - role: "Press Representative"
-      name: "O+M Co"
-      person_id: "85596"
     - role: "Marketing"
       name: "Live Nation"
       person_id: "68118"
-    - role: "Marketing & Promotion Agent"
-      name: "Artist Group International"
-      person_id: "ibdbp-artistgroupinternational"
+    - role: "Dance Captain"
+      name: "Tom Cunningham"
+      person_id: "pbp-tomcunningham"
+    - role: "Dance Captain"
+      name: "James Keegan"
+      person_id: "51741"
+    - role: "Dance Captain"
+      name: "Nikita Cassidy"
+      person_id: "ibdbp-nikitacassidy"
+    - role: "Costume Supervisor"
+      name: "Debbie Bennett"
+      person_id: "22626"
   orchestra:
     - instrument: "Flutes"
       performer: "Michael Flatley"
@@ -568,10 +574,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Supervisor | Debbie Bennett |
+| Dance Captain | James Keegan, Nikita Cassidy, Tom Cunningham |
 | General Manager | Giles Baxendale |
 | Marketing | Live Nation |
-| Marketing & Promotion Agent | Artist Group International |
-| Press Representative | Andy Snyder, O+M Co, Philip Carrubba, Rick Miramontez, Scott Braun |
+| Press Representative | Andy Snyder, Philip Carrubba, Rick Miramontez, Scott Braun |
 | Production Manager | Ben Isaac |
 | costume supervisor | Debbie Bennett |
 | general manager | Giles Baxendale |

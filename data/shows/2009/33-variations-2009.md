@@ -347,6 +347,10 @@ people:
       name: "David Lander"
       person_id: "21954"
     - department: "design"
+      role: "Sound Designer"
+      name: "André J Pluess"
+      person_id: "4842"
+    - department: "design"
       role: "Projection Designer"
       name: "Jeff Sugg"
       person_id: "54232"
@@ -355,27 +359,27 @@ people:
       name: "Charles LaPointe"
       person_id: "16608"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Shoko Kambara"
       person_id: "99984"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Amelia Dombrowski"
       person_id: "4252"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Justin Partier"
       person_id: "61588"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Nick Borisjuk"
       person_id: "84646"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "David Sanderson"
       person_id: "22248"
     - department: "design"
-      role: "Assistant Projection Design"
+      role: "Assistant Projection Design by"
       name: "Adam Larsen"
       person_id: "802"
   producers:
@@ -440,13 +444,13 @@ people:
       name: "Jeff LaHoste"
       person_id: "pbp-jefflahoste"
     - role: "Producer"
-      name: "Goldberg/Mills"
+      name: "Goldberg / Mills"
       person_id: "ibdbp-goldbergmills"
     - role: "Producer"
       name: "Arielle Tepper Madover"
       person_id: "6542"
     - role: "Producer"
-      name: "Willis/True Love Productions"
+      name: "Willis / True Love Productions"
       person_id: "ibdbp-willistrueloveproductions"
   crew:
     - role: "general manager"
@@ -527,6 +531,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
+    - role: "Assistant to Mr. Binder"
+      name: "Ryan H. Mackey"
+      person_id: "ibdbp-ryanhmackey"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -980,17 +987,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Projection Design | Adam Larsen |
+| Assistant Projection Design by | Adam Larsen |
 | Assistant Projection Designer | Adam Larsen, Jamie McElhinney |
-| Assistant Sound Design | David Sanderson |
+| Assistant Sound Design by | David Sanderson |
 | Assistant Sound Designer | David Sanderson |
-| Associate Costume Design | Amelia Dombrowski |
+| Associate Costume Design by | Amelia Dombrowski |
 | Associate Costume Designer | Amelia Dombrowski |
-| Associate Lighting Design | Justin Partier |
+| Associate Lighting Design by | Justin Partier |
 | Associate Lighting Designer | Justin Partier |
-| Associate Scenic Design | Shoko Kambara |
+| Associate Scenic Design by | Shoko Kambara |
 | Associate Set Designer | Shoko Kambara |
-| Associate Sound Design | Nick Borisjuk |
+| Associate Sound Design by | Nick Borisjuk |
 | Associate Sound Designer | Nick Borisjuk |
 | Costume Design | Janice Pytel |
 | Costume Designer | Janice Pytel |
@@ -1005,6 +1012,7 @@ No guest appearances recorded.
 | Scenic Design | Derek McLane |
 | Scenic Designer | Derek McLane |
 | Sound Design | André Pluess |
+| Sound Designer | André J Pluess |
 | assistant projection designer | Adam Larsen |
 | assistant sound designer | David Sanderson |
 | associate costume designer | Amelia Dombrowski |
@@ -1028,7 +1036,7 @@ No guest appearances recorded.
 | Associate Producer | Paula Herold |
 | Original Producer | Tectonic Theater Project |
 | Premiere Producer | Arena Stage |
-| Producer | Arielle Tepper, Arielle Tepper Madover, Barbara Whitman, Bill Resnick, David Binder, Eric Schnall, Goldberg/Mills, Hal Goldberg, Jayne Baron Sherman, Latitude Link, Marianne Mills, Richard Willis, Ruth Hendel, True Love Productions, Willis/True Love Productions |
+| Producer | Arielle Tepper, Arielle Tepper Madover, Barbara Whitman, Bill Resnick, David Binder, Eric Schnall, Goldberg / Mills, Hal Goldberg, Jayne Baron Sherman, Latitude Link, Marianne Mills, Richard Willis, Ruth Hendel, True Love Productions, Willis / True Love Productions |
 | Tectonic Theater Project Senior Producer | Jeff LaHoste |
 | producer | Barbara Whitman |
 | producer (original) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1041,6 +1049,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Melissa M Spengler |
+| Assistant to Mr. Binder | Ryan H. Mackey |
 | Casting | James Calleri |
 | Company Manager | Heidi Neven |
 | General Manager | 101 Productions, Ltd. |

@@ -201,6 +201,22 @@ people:
       role: "Make-up Designer"
       name: "Angelina Avallone"
       person_id: "5008"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Ilona Somogyi"
+      person_id: "48154"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Jim van Bergen"
+      person_id: "55598"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Antje Ellermann"
+      person_id: "6288"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Traci Klainer McDonnell"
+      person_id: "106053"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -278,6 +294,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Casting"
+      name: "Amy Schecter C.S.A"
+      person_id: "ibdbp-amyschectercsa"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
@@ -509,9 +528,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design by | Traci Klainer McDonnell |
 | Assistant Lighting Design | Traci Klainer |
+| Assistant Scenic Design by | Antje Ellermann |
 | Assistant Scenic Designer | Antje Ellermann |
+| Associate Costume Design by | Ilona Somogyi |
 | Associate Costume Designer | Ilona Somogyi |
+| Associate Sound Design by | Jim van Bergen |
 | Associate Sound Designer | Jim van Bergen |
 | Costume Design | Jane Greenwood |
 | Costume Designer | Jane Greenwood |
@@ -543,7 +566,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
-| Casting | Amy Schecter, Stuart Howard |
+| Casting | Amy Schecter, Amy Schecter C.S.A, Stuart Howard |
 | Company Manager | Nick Kaledin |
 | General Manager | Roy Gabay |
 | General Press Representative | Philip+Rinaldi+Publicity |

@@ -306,12 +306,6 @@ people:
     - role: "Advertising"
       name: "Matthew Serino &amp; Associates"
       person_id: "pbp-matthewserinoampassociates"
-    - role: "Advertising"
-      name: "Matthew Serino & Associates"
-      person_id: "ibdbp-matthewserinoassociates"
-    - role: "Casting"
-      name: "Feuer  Ritzer"
-      person_id: "33737"
   orchestra:
     - instrument: "Drums"
       performer: "Ted Sommer"
@@ -531,8 +525,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Matthew Serino & Associates, Matthew Serino &amp; Associates |
-| Casting | Feuer  Ritzer, Feuer &amp; Ritzer |
+| Advertising | Matthew Serino &amp; Associates |
+| Casting | Feuer &amp; Ritzer |
 | Company Manager | Gail Bell |
 | Dance Captain | Eric Weitz |
 | General Manager | Dorothy Olim Associates, Inc. |

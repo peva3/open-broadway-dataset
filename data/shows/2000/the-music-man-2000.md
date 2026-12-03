@@ -476,6 +476,60 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Eulalie Mackecknie Shinn"
+      performer: "Leslie Hendrix"
+      person_id: "66697"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Liam Burke"
+      person_id: "67104"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Carolyn Ockert Haythe"
+      person_id: "15052"
+      covers: null
+      start: null
+      end: null
+    - character: "Harold Hill, Marcellus Washburn, Charlie Cowell"
+      performer: "Dirk Lumbard"
+      person_id: "23641"
+      covers: null
+      start: null
+      end: null
+    - character: "Mayor Shinn"
+      performer: "Andrew Boyer"
+      person_id: "4652"
+      covers: null
+      start: null
+      end: null
+    - character: "Gracie Shinn"
+      performer: "Lindsay Dunn"
+      person_id: "67852"
+      covers: null
+      start: null
+      end: null
+    - character: "Tommy Djilas"
+      performer: "Mark Moreau"
+      person_id: "74737"
+      covers: null
+      start: null
+      end: null
+    - character: "Ethel Toffelmier"
+      performer: "Tina Ou"
+      person_id: "105141"
+      covers: null
+      start: null
+      end: null
+    - character: "Amaryllis"
+      performer: "Tiler Peck"
+      person_id: "pbp-tilerpeck"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -551,6 +605,34 @@ people:
       role: "Musical Supervisor"
       name: "David Chase"
       person_id: "21615"
+    - department: "music"
+      role: "Composer"
+      name: "Meredith Willson"
+      person_id: "78243"
+    - department: "music"
+      role: "Lyricist"
+      name: "Meredith Willson"
+      person_id: "78243"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Doug Besterman"
+      person_id: "25574"
+    - department: "music"
+      role: "Incidental musical arrangements by"
+      name: "David Krane"
+      person_id: "21932"
+    - department: "music"
+      role: "Associate Musical Director"
+      name: "Robert Berman"
+      person_id: "pbp-robertberman"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Larry Hochman"
+      person_id: "64720"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Meredith Willson"
+      person_id: "78243"
     - department: "direction"
       role: "associate director"
       name: "Ray Roderick"
@@ -587,6 +669,10 @@ people:
       role: "Assistant to the Director"
       name: "Scott Bishop"
       person_id: "98936"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Tara Young"
+      person_id: "103093"
     - department: "design"
       role: "assistant scenic designer"
       name: "Curtis Wallin"
@@ -679,6 +765,66 @@ people:
       role: "Assistant Lighting Design"
       name: "Paul Miller"
       person_id: "87847"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Thomas Lynch"
+      person_id: "104615"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jonathan Deans"
+      person_id: "59116"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Richard Jaris"
+      person_id: "92854"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Matthew Bliss"
+      person_id: "pbp-matthewbliss"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "James C. Feng"
+      person_id: "pbp-jamescfeng"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Jane Mancini"
+      person_id: "52672"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Thomas Peter Sarr"
+      person_id: "104702"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Curtis Wallin"
+      person_id: "20147"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Martha Bromelmeier"
+      person_id: "75048"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Philip Rosenberg"
+      person_id: "89833"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Paul Miller"
+      person_id: "87847"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Peter Hylenski"
+      person_id: "89234"
   producers:
     - role: "executive producer"
       name: "Dodger Management Group"
@@ -719,6 +865,15 @@ people:
     - role: "Executive Producer"
       name: "Matt Olin"
       person_id: "pbp-mattolin"
+    - role: "Producer"
+      name: "Dodger Theatricals"
+      person_id: "23694"
+    - role: "Producer"
+      name: "Kardana Swinsky Productions"
+      person_id: "61745"
+    - role: "Executive Producer"
+      name: "Dodger Management Group (Sally Campbell Morse, Robert C. Strickstein)"
+      person_id: "ibdbp-dodgermanagementgroupsallycampbellmorserobertcstrickstein"
   crew:
     - role: "press representative"
       name: "Boneau  Bryan Brown"
@@ -831,6 +986,12 @@ people:
     - role: "Assistant Company Manager"
       name: "Matthew Aibel"
       person_id: "76653"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra:
     - instrument: "trumpet"
       performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -1011,6 +1172,26 @@ people:
     - instrument: "Woodwinds"
       performer: "Eddie Matthews"
       person_id: "26782"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Dick Clark"
+      person_id: "23449"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Kenneth Finn"
+      person_id: "63335"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Danny Cahn"
+      person_id: "21152"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "John Dent"
+      person_id: "57263"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Wayne J. du Maine"
+      person_id: "ibdbp-waynejdumaine"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -2042,18 +2223,24 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Alma Hix; Eulalie Mackecknie Shinn; Maud Dunlop; Mrs. Paroo | Ellen Harvey | Understudy/Swing |
+| Amaryllis | Tiler Peck | Understudy/Swing |
 | Amaryllis; Gracie Shinn; Zaneeta Shinn | Sara Brenner | Understudy/Swing |
 | Amaryllis; Winthrop Paroo | Lauren Ullrich | Understudy/Swing |
 | Charlie Cowell; Harold Hill; Marcellus Washburn | Jim Walton | Understudy/Swing |
+| Ethel Toffelmier | Tina Ou | Understudy/Swing |
 | Ethel Toffelmier | Ipsita Paul | Understudy/Swing |
 | Ethel Toffelmier; Maud Dunlop; Mrs. Squires | Joy Lynn Matthews | Understudy/Swing |
 | Eulalie Mackecknie Shinn | Leslie C Hendrix | Understudy/Swing |
+| Eulalie Mackecknie Shinn | Leslie Hendrix | Understudy/Swing |
 | Ewart Dunlop; Jacey Squires | Michael Duran | Understudy/Swing |
 | Gracie Shinn | Cameron Adams | Understudy/Swing |
+| Gracie Shinn | Lindsay Dunn | Understudy/Swing |
 | Harold Hill | John Sloman | Understudy/Swing |
+| Harold Hill, Marcellus Washburn, Charlie Cowell | Dirk Lumbard | Understudy/Swing |
 | Jacey Squires | André Garner | Understudy/Swing |
 | Marcellus Washburn; Olin Britt | Kevin Bogue | Understudy/Swing |
 | Marian Paroo | Mary Illes | Understudy/Swing |
+| Mayor Shinn | Andrew Boyer | Understudy/Swing |
 | Mayor Shinn | Jack Doyle | Understudy/Swing |
 | Mayor Shinn | Ralph Byers | Understudy/Swing |
 | Mrs. Paroo | Martha Hawley | Understudy/Swing |
@@ -2063,7 +2250,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Charlie Cowell; Ewart Dunlop; Oliver Hix | Jeff Williams | Understudy/Swing |
 | Swing; Zaneeta Shinn | Jennie Ford | Understudy/Swing |
 | Tommy Djilas | Chase Brock | Understudy/Swing |
+| Tommy Djilas | Mark Moreau | Understudy/Swing |
 | Tommy Djilas | Michael McGurk | Understudy/Swing |
+| Understudy/Swing | Carolyn Ockert Haythe | Understudy/Swing |
+| Understudy/Swing | Liam Burke | Understudy/Swing |
 | Winthrop Paroo | Travis Wall | Understudy/Swing |
 
 ## Cast Replacements
@@ -2094,14 +2284,20 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestrations | Larry Hochman |
+| Additional orchestrations by | Larry Hochman |
 | Assistant Conductor | James Baker |
 | Associate Conductor | Joel Fram, Robert Berman |
 | Associate Music Director | Robert Berman |
+| Associate Musical Director | Robert Berman |
+| Composer | Meredith Willson |
 | Conductor | André Garner, David Chase |
 | Incidental Music Arrangements | David Krane |
+| Incidental musical arrangements by | David Krane |
+| Lyricist | Meredith Willson |
 | Music Orchestrator | Doug Besterman |
 | Musical Director | David Chase |
 | Musical Supervisor | David Chase |
+| Orchestrator | Doug Besterman |
 | assistant conductor | James Baker |
 | associate musical director | Rob Berman |
 | composer | Meredith Willson |
@@ -2115,6 +2311,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to the Director | Scott Bishop |
+| Associate Choreographed by | Tara Young |
 | Associate Choreographer | Tara Young |
 | Associate Director | Ray Roderick |
 | Choreographer | Susan Stroman |
@@ -2129,14 +2326,24 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Design | Paul Miller, Philip S Rosenberg |
+| Assistant Lighting Design by | Paul Miller, Philip Rosenberg |
+| Assistant Scenic Design by | Curtis Wallin, James C. Feng, Jane Mancini, Matthew Bliss, Thomas Peter Sarr |
 | Assistant to the Costume Designer | Heather Bair, Laura Oppenheimer, Thomas M Beall |
 | Associate Costume Design | Martha Bromelmeier |
+| Associate Costume Design by | Martha Bromelmeier |
+| Associate Scenic Design by | Richard Jaris |
 | Associate Sound Design | Peter Hylenski |
+| Associate Sound Design by | Peter Hylenski |
 | Costume Design | William Ivey Long |
+| Costume Designer | William Ivey Long |
 | Hair and Wig Design | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Peter Kaczorowski |
+| Lighting Designer | Peter Kaczorowski |
 | Scenic Design | Thomas Lynch |
+| Scenic Designer | Thomas Lynch |
 | Sound Design | Jonathan Deans |
+| Sound Designer | Jonathan Deans |
 | assistant lighting designer | Philip S Rosenberg |
 | assistant scenic designer | Curtis Wallin |
 | assistant to the costume designer | Laura Oppenheimer |
@@ -2154,8 +2361,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Chase Mishkin, Jack Cullen |
-| Executive Producer | Dodger Management Group, Matt Olin |
-| Producer | Anita Waxman, Dede Harris, Elizabeth Williams, Jeslo Productions, Kardana Productions, Lorie Cowen Levy, The John F. Kennedy Center for the Performing Arts |
+| Executive Producer | Dodger Management Group, Dodger Management Group (Sally Campbell Morse, Robert C. Strickstein), Matt Olin |
+| Producer | Anita Waxman, Dede Harris, Dodger Theatricals, Elizabeth Williams, Jeslo Productions, Kardana Productions, Kardana Swinsky Productions, Lorie Cowen Levy, The John F. Kennedy Center for the Performing Arts |
 | associate producer | Jack Cullen |
 | executive producer | Dodger Management Group |
 
@@ -2163,7 +2370,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Allison Rabenau, Matthew Aibel, Robert Pullen |
 | Assistant Stage Manager | Kari Thompson |
 | Automated Lighting Programmer | Josh Weitzman |
@@ -2175,7 +2382,7 @@ No guest appearances recorded.
 | Marketing Consultant | Margery Singer |
 | Music Preparation | Miller Music Services |
 | Musical Coordinator | John Miller |
-| Press Representative | Adrian Bryan Brown, Matt Polk, Susanne Tighe |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Matt Polk, Susanne Tighe |
 | Production Stage Manager | Steven Zweigbaum |
 | Production Supervisor | Steven Zweigbaum |
 | Stage Manager | Kim Vernace, Rolt Smith |
@@ -2207,7 +2414,9 @@ No guest appearances recorded.
 | Musician | Andrew Boyer, Bruce Dow, Christine Toy Johnson, Eric McCormack, Joel Blum, Kenneth Kimmins, Malika Samuel, Manuel Herrera, Nancy Johnston, Robert Sean Leonard, Ruth Gottschall, William Ullrich |
 | Percussion | James Baker |
 | Piano | Joel Fram, Robert Berman |
+| Trombone | Dick Clark, Kenneth Finn |
 | Trombones | Dick Clark, Kenneth Finn |
+| Trumpet | Danny Cahn, John Dent, Wayne J. du Maine |
 | Trumpets | Danny Cahn, John Dent, Wayne duMaine |
 | Violin | Paul Woodiel |
 | Woodwinds | Andrew Sterman, Chuck Wilson, Eddie Matthews, Jonathan Levine, Mark Thrasher, Rick Heckman, Tony Brackett |
@@ -2335,6 +2544,7 @@ The next day, Harold walks into the library to woo Marian in earnest ("Marian th
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Music Man](https://en.wikipedia.org/wiki/The_Music_Man) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-music-man-neil-simon-theatre-vault-0000000847): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-music-man-12495): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

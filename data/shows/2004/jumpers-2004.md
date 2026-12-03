@@ -227,7 +227,7 @@ people:
       name: "Corin Buckeridge"
       person_id: "19759"
     - department: "music"
-      role: "Incidental music by"
+      role: "Composer"
       name: "Corin Buckeridge"
       person_id: "19759"
     - department: "writing"
@@ -343,17 +343,17 @@ people:
       name: "Aura Sound Design, Ltd."
       person_id: "ibdbp-aurasounddesignltd"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Bryan Johnson"
       person_id: "13302"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Daniel Walker"
       person_id: "pbp-danielwalker"
     - department: "design"
-      role: "Associate Sound Designer / Production Sound Supervisor"
-      name: "Christopher Cronin"
-      person_id: "18047"
+      role: "Associate Sound Designer/Production Sound Supervisor"
+      name: "Chris Cronin"
+      person_id: "17689"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -485,6 +485,15 @@ people:
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
+    - role: "Production Assistant"
+      name: "Melanie T Morgan"
+      person_id: "78050"
+    - role: "Production Assistant"
+      name: "Justin Scribner"
+      person_id: "61599"
+    - role: "U.K. Costume Supervisor"
+      name: "Claire Murphy"
+      person_id: "18397"
   orchestra:
     - instrument: "drums"
       performer: "James Saporito"
@@ -835,9 +844,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Corin Buckeridge |
 | Conductor | Tim Weil |
 | Incidental Music | Corin Buckeridge |
-| Incidental music by | Corin Buckeridge |
 | composer (incidental music) | Corin Buckeridge |
 | conductor | Tim Weil |
 
@@ -856,12 +865,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Lighting Design | Daniel Walker |
+| Associate Lighting Design by | Daniel Walker |
 | Associate Lighting Designer | Daniel L. Walker |
-| Associate Scenic Design | Bryan Johnson |
+| Associate Scenic Design by | Bryan Johnson |
 | Associate Scenic Designer | Bryan Johnson |
-| Associate Sound Designer / Production Sound Supervisor | Christopher Cronin |
-| Associate Sound Designer/Production Sound Supervisor | Christopher Cronin |
+| Associate Sound Designer/Production Sound Supervisor | Chris Cronin, Christopher Cronin |
 | Costume Design | Nicky Gillibrand |
 | Costume Designer | Nicky Gillibrand |
 | Lighting Design | Paule Constable |
@@ -901,9 +909,11 @@ No guest appearances recorded.
 | Musical Coordinator | Michael Keller |
 | Press Associate | Jim Byk, Juliana Hannett |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown |
+| Production Assistant | Justin Scribner, Melanie T Morgan |
 | Production Stage Manager | Arthur Gaffin |
 | Stage Manager | Laurie Goldfeder |
 | Technical Supervisor | David Benken |
+| U.K. Costume Supervisor | Claire Murphy |
 | U.S. Casting | Jim Carnahan |
 | advertising | Inc. Spotco |
 | assistant company manager | Bonnie Burke |

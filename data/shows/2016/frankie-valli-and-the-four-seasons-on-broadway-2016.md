@@ -119,22 +119,22 @@ people:
     - role: "Tour Press Representative"
       name: "Victoria Varela"
       person_id: "pbp-victoriavarela"
+    - role: "Moving Light Programmer"
+      name: "Chris Herman"
+      person_id: "17716"
     - role: "General Manager"
       name: "Maximum Entertainment"
       person_id: "ibdbp-maximumentertainment"
     - role: "General Manager"
-      name: "Corker Group LLC"
-      person_id: "pbp-corkergroupllc"
+      name: "Corker Group, LLC"
+      person_id: "ibdbp-corkergroupllc"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
-    - role: "General Press Representative"
-      name: "Polk  Co"
-      person_id: "90270"
     - role: "Tour Press Representative"
       name: "Varela Media"
       person_id: "pbp-varelamedia"
-    - role: "Advertising & Marketing"
+    - role: "Marketing"
       name: "Live Nation"
       person_id: "68118"
   orchestra:
@@ -314,9 +314,10 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | Live Nation |
-| General Manager | Corker Group LLC, Maximum Entertainment |
-| General Press Representative | Polk  Co, Polk &amp; Co. |
+| General Manager | Corker Group, LLC, Maximum Entertainment |
+| General Press Representative | Polk &amp; Co. |
+| Marketing | Live Nation |
+| Moving Light Programmer | Chris Herman |
 | Press Representative | Kelly Stotmeister, Matt Polk, Wayne Wolfe |
 | Production Manager | Aurora Productions |
 | Tour Press Representative | Varela Media, Victoria Varela |
@@ -341,7 +342,7 @@ No design credits recorded.
 | --- | --- |
 | Associate Tour Manager | Allan Gaba |
 | Background Vocals | Brandon Brigham, Brian Brigham, Landon Beard, Todd Fournier |
-| General Management | Corker Group LLC, MEP |
+| General Management | Corker Group, LLC, MEP |
 | Movement and Video | Doriana Sanchez |
 | Production Management | Aurora Productions |
 | Sound | Jim Sanders, Mike O'Malley |

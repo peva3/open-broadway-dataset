@@ -147,6 +147,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Doctor Östermark, The Doctor, Nöjd"
+      performer: "Jonathan Bray"
+      person_id: "59101"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -156,6 +162,10 @@ people:
       person_id: "7676"
     - department: "writing"
       role: "Playwright"
+      name: "August Strindberg"
+      person_id: "7676"
+    - department: "writing"
+      role: "Writer"
       name: "August Strindberg"
       person_id: "7676"
     - department: "direction"
@@ -198,6 +208,10 @@ people:
       role: "Roundabout Founding Director"
       name: "Gene Feist"
       person_id: "37932"
+    - department: "direction"
+      role: "Director of Marketing"
+      name: "David B Steffen"
+      person_id: "21512"
     - department: "design"
       role: "sound designer"
       name: "John Gromada"
@@ -234,6 +248,22 @@ people:
       role: "Wigs / Hair"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Designer"
+      name: "John Gromada"
+      person_id: "57599"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -241,6 +271,9 @@ people:
     - role: "Producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
+    - role: "Producer"
+      name: "The Roundabout Theatre Company"
+      person_id: "ibdbp-theroundabouttheatrecompany"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -308,6 +341,9 @@ people:
     - role: "Production Photographer"
       name: "Joan Marcus"
       person_id: "55972"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -483,6 +519,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Bertha | Stephanie A Jones | Understudy/Swing |
+| Doctor Östermark, The Doctor, Nöjd | Jonathan Bray | Understudy/Swing |
 | Orderly; Nöjd; Doctor Ã–stermark | Kyle Fabel | Understudy/Swing |
 | The Captain; The Pastor | William Verderber | Understudy/Swing |
 
@@ -505,6 +542,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Director | Clifford Williams |
+| Director of Marketing | David B Steffen |
 | Roundabout Artistic Director | Todd Haimes |
 | Roundabout Director of Development and Public Affairs | Julia C Levy |
 | Roundabout Director of Marketing | David B Steffen |
@@ -520,9 +558,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Martin Pakledinaz |
+| Costume Designer | Martin Pakledinaz |
 | Lighting Design | Kenneth Posner |
+| Lighting Designer | Kenneth Posner |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | John Gromada |
+| Sound Designer | John Gromada |
 | Wigs / Hair | Paul Huntley |
 | costume designer | Martin Pakledinaz |
 | lighting designer | Kenneth Posner |
@@ -533,7 +575,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Roundabout Theatre Company |
+| Producer | Roundabout Theatre Company, The Roundabout Theatre Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -547,7 +589,7 @@ No music credits recorded.
 | Casting | Pat McCorkle |
 | Company Manager | Denys Baker |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Andy Shearer, Susanne Tighe |
+| Press Representative | Adrian Bryan Brown, Andy Shearer, Boneau  Bryan Brown, Susanne Tighe |
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | Jay Adler |
 | Roundabout Business Manager | Amy McPherson |
@@ -623,5 +665,6 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/the-father-criterion-center-stage-right-vault-0000003813): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-father-4320): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

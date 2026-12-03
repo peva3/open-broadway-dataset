@@ -92,6 +92,10 @@ people:
       role: "Playwright"
       name: "Lucy Kirkwood"
       person_id: "pbp-lucykirkwood"
+    - department: "writing"
+      role: "Writer"
+      name: "Lucy Kirkwood"
+      person_id: "pbp-lucykirkwood"
     - department: "direction"
       role: "director"
       name: "James Macdonald"
@@ -144,6 +148,26 @@ people:
       role: "Artistic Director, The Royal Court Theatre"
       name: "Vicky Featherstone"
       person_id: "107120"
+    - department: "direction"
+      role: "MTC Director of Production"
+      name: "Joshua Helman"
+      person_id: "60357"
+    - department: "direction"
+      role: "MTC Director of Artistic Operations"
+      name: "Amy Gilkes Loe"
+      person_id: "pbp-amygilkesloe"
+    - department: "direction"
+      role: "MTC Director of Marketing"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
+    - department: "direction"
+      role: "MTC Director of Play Development"
+      name: "Elizabeth Rothman"
+      person_id: "pbp-elizabethrothman"
+    - department: "direction"
+      role: "MTC Director of Development"
+      name: "Lynne Randall"
+      person_id: "70514"
     - department: "design"
       role: "sound design"
       name: "Max Pappenheim"
@@ -192,6 +216,46 @@ people:
       role: "Assistant Sound Designer"
       name: "Patrick LaChance"
       person_id: "87216"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Miriam Buether"
+      person_id: "80375"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Miriam Buether"
+      person_id: "80375"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Mumford"
+      person_id: "89348"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Max Pappenheim"
+      person_id: "77380"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Peter Mumford"
+      person_id: "89348"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Ann Beyersdorfer"
+      person_id: "5198"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Dale Knoth"
+      person_id: "20528"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Daryl Stone"
+      person_id: "21369"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Patrick LaChance"
+      person_id: "87216"
+    - department: "design"
+      role: "Assistant Projection Design by"
+      name: "Joey Frangieh"
+      person_id: "pbp-joeyfrangieh"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -214,6 +278,12 @@ people:
     - role: "Executive Producer, The Royal Court Theatre"
       name: "Lucy Davies"
       person_id: "70012"
+    - role: "MTC Associate Artistic Producer"
+      name: "Stephen M Kaus"
+      person_id: "101330"
+    - role: "MTC Line Producer"
+      name: "Nicki Hunter"
+      person_id: "pbp-nickihunter"
   crew:
     - role: "general manager"
       name: "Florie Seery"
@@ -257,6 +327,24 @@ people:
     - role: "Press Representative"
       name: "Adriana Douzos"
       person_id: "pbp-adrianadouzos"
+    - role: "Lighting Programmer"
+      name: "Marc Polimeni"
+      person_id: "72042"
+    - role: "Associate General Manager"
+      name: "Lindsey Sag"
+      person_id: "67871"
+    - role: "Associate Production Manager"
+      name: "Celeste Lagrotteria"
+      person_id: "pbp-celestelagrotteria"
+    - role: "Assistant Production Manager"
+      name: "Sarah Pier"
+      person_id: "ibdbp-sarahpier"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -470,6 +558,11 @@ No music credits recorded.
 | Director of Marketing, Manhattan Theatre Club | Debra Waxman Pilla |
 | Director of Play Development, Manhattan Theatre Club | Elizabeth Rothman |
 | Director of Production, Manhattan Theatre Club | Joshua Helman |
+| MTC Director of Artistic Operations | Amy Gilkes Loe |
+| MTC Director of Development | Lynne Randall |
+| MTC Director of Marketing | Debra Waxman Pilla |
+| MTC Director of Play Development | Elizabeth Rothman |
+| MTC Director of Production | Joshua Helman |
 | director | James Macdonald |
 | producer (artistic director, manhattan theatre club) | Lynne Meadow |
 | producer (artistic director, the royal court theatre) | Vicky Featherstone |
@@ -478,14 +571,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design by | Daryl Stone |
 | Assistant Costume Designer | Daryl A Stone |
+| Assistant Projection Design by | Joey Frangieh |
 | Assistant Projection Designer | Joey Frangieh |
+| Assistant Sound Design by | Patrick LaChance |
 | Assistant Sound Designer | Patrick LaChance |
+| Associate Lighting Design by | Dale Knoth |
 | Associate Lighting Designer | Dale Knoth |
+| Associate Scenic Design by | Ann Beyersdorfer |
 | Associate Scenic Designer | Ann Beyersdorfer |
+| Costume Designer | Miriam Buether |
+| Lighting Designer | Peter Mumford |
 | Lighting and Projection Design | Peter Mumford |
+| Projection Designer | Peter Mumford |
+| Scenic Designer | Miriam Buether |
 | Scenic and Costume Design | Miriam Buether |
 | Sound Design | Max Pappenheim |
+| Sound Designer | Max Pappenheim |
 | Wig Designer | Carole Hancock |
 | lighting design | Peter Mumford |
 | scenic design | Miriam Buether |
@@ -498,6 +601,8 @@ No music credits recorded.
 | Executive Producer, Manhattan Theatre Club | Barry Grove |
 | Executive Producer, The Royal Court Theatre | Lucy Davies |
 | Line Producer, Manhattan Theatre Club | Nicki Hunter |
+| MTC Associate Artistic Producer | Stephen M Kaus |
+| MTC Line Producer | Nicki Hunter |
 | Producer | Manhattan+Theatre+Club, The Royal Court Theatre |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (executive producer, manhattan theatre club) | Barry Grove |
@@ -507,12 +612,17 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Additional Casting | Nancy Piccione |
+| Advertising | Serino Coyne |
+| Assistant Production Manager | Sarah Pier |
+| Associate General Manager | Lindsey Sag |
+| Associate Production Manager | Celeste Lagrotteria |
 | Company Manager | Robert Carroll |
 | Dialect Coach | Ben Furey |
 | General Manager | Florie Seery |
 | General Press Representative | Aperture Public Relations |
+| Lighting Programmer | Marc Polimeni |
 | Original Casting | Amy Ball |
-| Press Representative | Adriana Douzos, Amy Kass, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
+| Press Representative | Adriana Douzos, Amy Kass, Boneau  Bryan Brown, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
 | Production Stage Manager | Martha Donaldson |
 | Stage Manager | Amanda Michaels |
 | general manager | Florie Seery |
@@ -576,5 +686,6 @@ The event that served as the inspiration for the play was the 2011 Fukushima nuc
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Children (play)](https://en.wikipedia.org/wiki/The_Children_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-children-514184): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -201,6 +201,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "John Worthing, J.P., Algernon Moncrieff, Servant"
+      performer: "Richard Gallagher"
+      person_id: "92748"
+      covers: null
+      start: null
+      end: null
+    - character: "Merriman, Reverend Canon Chasuble, D.D., Lane"
+      performer: "Jeffrey Hayenga"
+      person_id: "54301"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -214,6 +226,10 @@ people:
       person_id: "86278"
     - department: "writing"
       role: "Playwright"
+      name: "Oscar Wilde"
+      person_id: "86278"
+    - department: "writing"
+      role: "Writer"
       name: "Oscar Wilde"
       person_id: "86278"
     - department: "direction"
@@ -360,6 +376,54 @@ people:
       role: "Assistant Scenic Designer"
       name: "Shana Burns"
       person_id: "pbp-shanaburns"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Desmond Heeley"
+      person_id: "23182"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Desmond Heeley"
+      person_id: "23182"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Duane Schuler"
+      person_id: "25869"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Drew Levy"
+      person_id: "25825"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Michael Carnahan"
+      person_id: "78522"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Devon Painter"
+      person_id: "23208"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Justin Partier"
+      person_id: "61588"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Will Pickens"
+      person_id: "110030"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Rachel Nemec"
+      person_id: "90860"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Shana Burns"
+      person_id: "pbp-shanaburns"
   producers:
     - role: "producer (original)"
       name: "The+Stratford+Shakespeare+Festival"
@@ -452,6 +516,27 @@ people:
     - role: "Stage Manager"
       name: "Sara Cox Bradley"
       person_id: "pbp-saracoxbradley"
+    - role: "Company Manager"
+      name: "Carly DiFulvio"
+      person_id: "14574"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "Casting"
+      name: "Carrie Gardner C.S.A."
+      person_id: "15108"
+    - role: "Casting"
+      name: "Kate Boka, CSA"
+      person_id: "ibdbp-katebokacsa"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -890,8 +975,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Algernon Moncrieff; John Worthing | Sean Arbuckle | Understudy/Swing |
 | Cecily Cardew; Gwendolen Fairfax | Amanda Leigh Cobb | Understudy/Swing |
+| John Worthing, J.P., Algernon Moncrieff, Servant | Richard Gallagher | Understudy/Swing |
 | Lady Bracknell; Miss Prism | Sandra Shipley | Understudy/Swing |
 | Lane; Merriman; Servant | Colin McPhillamy | Understudy/Swing |
+| Merriman, Reverend Canon Chasuble, D.D., Lane | Jeffrey Hayenga | Understudy/Swing |
 | Rev. Canon Chasuble | Paul O’Brien | Understudy/Swing |
 
 ## Cast Replacements
@@ -935,16 +1022,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design by | Rachel Nemec, Shana Burns |
 | Assistant Scenic Designer | Rachel Nemec, Shana Burns |
+| Associate Costume Design by | Devon Painter |
 | Associate Costume Designer | Devon Painter |
+| Associate Lighting Design by | Justin Partier |
 | Associate Lighting Designer | Justin Partier |
+| Associate Scenic Design by | Michael Carnahan |
 | Associate Set Designer | Michael Carnahan |
+| Associate Sound Design by | Will Pickens |
 | Associate Sound Designer | Will Pickens |
 | Costume Design | Desmond Heeley |
+| Costume Designer | Desmond Heeley |
 | Hair and Wig Design | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Duane Schuler |
+| Lighting Designer | Duane Schuler |
 | Make-Up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
+| Scenic Designer | Desmond Heeley |
 | Sound Design | Drew Levy |
+| Sound Designer | Drew Levy |
 | assistant scenic designer | Rachel Nemec |
 | associate costume designer | Devon Painter |
 | associate lighting designer | Justin Partier |
@@ -968,13 +1066,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | Carrie Gardner, Jim Carnahan, Kate Boka |
-| Company Manager | Carly DiFulvio Allen |
+| Advertising | SPOTCo, Inc., SpotCo |
+| Casting | Carrie Gardner, Carrie Gardner C.S.A., Jim Carnahan, Jim Carnahan C.S.A., Kate Boka, Kate Boka, CSA |
+| Company Manager | Carly DiFulvio, Carly DiFulvio Allen |
 | General Manager | Rebecca Habel |
-| General Press Representative | Aperture Public Relations |
+| General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Interactive Marketing | Situation Interactive |
 | Press Representative | Adrian Bryan Brown, Amy Kass, Jessica Johnson, Matt Polk |
+| Production Manager | Aurora Productions |
 | Production Stage Manager | Bryce McDonald, Robyn Henry |
 | Roundabout General Manager | Sydney Beers |
 | Stage Manager | Bryce McDonald, Sara Cox Bradley |
@@ -1062,6 +1161,7 @@ The play is set in "The Present" (1895 at the time of the premiere).
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Importance of Being Earnest](https://en.wikipedia.org/wiki/The_Importance_of_Being_Earnest) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-importance-of-being-earnest-american-airlines-theatre-vault-0000013709): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-importance-of-being-earnest-488272): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

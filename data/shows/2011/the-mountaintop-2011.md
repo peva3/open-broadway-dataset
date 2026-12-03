@@ -223,31 +223,31 @@ people:
       name: "Dan Moses Schreier"
       person_id: "20711"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Charles G LaPointe"
       person_id: "16325"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Evan F Adamson"
       person_id: "32704"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Jennifer Schriever"
       person_id: "54603"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "David Bullard"
       person_id: "21571"
     - department: "design"
-      role: "Associate Projection Design"
+      role: "Associate Projection Design and Animation"
       name: "Steve Channon"
       person_id: "101496"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Angela M Kahler"
       person_id: "4966"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Peter Hoerburger"
       person_id: "89225"
   producers:
@@ -321,19 +321,19 @@ people:
       name: "Ambassador Theatre Group"
       person_id: "ibdbp-ambassadortheatregroup"
     - role: "Producer"
-      name: "Alhadeff Productions/Lauren Doll"
+      name: "Alhadeff Productions / Lauren Doll"
       person_id: "ibdbp-alhadeffproductionslaurendoll"
     - role: "Producer"
-      name: "B Square + 4 Productions/Broadway Across America"
+      name: "B Square + 4 Productions / Broadway Across America"
       person_id: "ibdbp-bsquare4productionsbroadwayacrossamerica"
     - role: "Producer"
-      name: "Jacki Barlia Florin/Cooper/Federman"
+      name: "Jacki Barlia Florin / Cooper / Federman"
       person_id: "ibdbp-jackibarliaflorincooperfederman"
     - role: "Producer"
-      name: "Ronnie Planalp/Moellenberg Taylor"
+      name: "Ronnie Planalp / Moellenberg Taylor"
       person_id: "ibdbp-ronnieplanalpmoellenbergtaylor"
     - role: "Producer"
-      name: "Marla Rubin Productions/Blumenthal Performing Arts"
+      name: "Marla Rubin Productions / Blumenthal Performing Arts"
       person_id: "ibdbp-marlarubinproductionsblumenthalperformingarts"
   crew:
     - role: "production manager"
@@ -420,9 +420,6 @@ people:
     - role: "Casting"
       name: "Jim Carnahan C.S.A."
       person_id: "55455"
-    - role: "Press Representative"
-      name: "O+M Co"
-      person_id: "85596"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
@@ -669,22 +666,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Angela M Kahler |
+| Assistant Costume Design by | Angela M Kahler |
 | Assistant Costume Designer | Angela Kahler |
-| Assistant Lighting Design | Peter Hoerburger |
+| Assistant Lighting Design by | Peter Hoerburger |
 | Assistant Lighting Designer | Peter Hoerburger |
-| Associate Lighting Design | Jennifer Schriever |
+| Associate Lighting Design by | Jennifer Schriever |
 | Associate Lighting Designer | Jen Schriever |
-| Associate Projection Design | Steve Channon |
+| Associate Projection Design and Animation | Steve Channon |
 | Associate Projection Design/Animation | Steve Channon |
-| Associate Scenic Design | Evan F Adamson |
+| Associate Scenic Design by | Evan F Adamson |
 | Associate Scenic Designer | Evan Adamson |
-| Associate Sound Design | David Bullard |
+| Associate Sound Design by | David Bullard |
 | Associate Sound Designer | David Bullard |
 | Costume Design | Constanza Romero |
 | Costume Designer | Constanza Romero |
 | Hair & Wig Design | Charles G LaPointe |
-| Hair and Wig Design by | Charles G LaPointe |
+| Hair and Wig Designer | Charles G LaPointe |
 | Lighting Design | Brian MacDevitt |
 | Lighting Designer | Brian MacDevitt |
 | Projection Design | David Gallo |
@@ -711,7 +708,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Patrick Daly |
-| Producer | ATG Entertainment, Alhadeff Productions, Alhadeff Productions/Lauren Doll, Ambassador Theatre Group, B Square + 4 Productions, B Square + 4 Productions/Broadway Across America, Blumenthal Performing Arts, Broadway+Across+America, Carl Moellenberg, Deborah Barrera, Jacki Barlia Florin, Jacki Barlia Florin/Cooper/Federman, Jean Doumanian, Lauren Doll, Marla Rubin, Marla Rubin Productions/Blumenthal Performing Arts, Max Cooper, Raise the Roof 7, Ronnie Planalp, Ronnie Planalp/Moellenberg Taylor, Sonia Friedman Productions, Ted Snowdon, Wendy Federman |
+| Producer | ATG Entertainment, Alhadeff Productions, Alhadeff Productions / Lauren Doll, Ambassador Theatre Group, B Square + 4 Productions, B Square + 4 Productions / Broadway Across America, Blumenthal Performing Arts, Broadway+Across+America, Carl Moellenberg, Deborah Barrera, Jacki Barlia Florin, Jacki Barlia Florin / Cooper / Federman, Jean Doumanian, Lauren Doll, Marla Rubin, Marla Rubin Productions / Blumenthal Performing Arts, Max Cooper, Raise the Roof 7, Ronnie Planalp, Ronnie Planalp / Moellenberg Taylor, Sonia Friedman Productions, Ted Snowdon, Wendy Federman |
 | Producer, ATG | Tali Pelman |
 | associate producer | Patrick Daly |
 | producer | Ted Snowdon |
@@ -727,7 +724,7 @@ No guest appearances recorded.
 | Dialect Coach | Kate Wilson |
 | General Manager | RichardsCliman Inc |
 | Marketing | SPOTCo, Inc., SpotCo |
-| Press Representative | Andy Snyder, DKC/O&amp;M, Molly Barnett, O+M Co, Philip Carrubba, Rick Miramontez, Sam Corbett |
+| Press Representative | Andy Snyder, DKC/O&amp;M, Molly Barnett, Philip Carrubba, Rick Miramontez, Sam Corbett |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Jimmie Lee Smith |
 | Stage Manager | Kenneth J McGee |

@@ -322,31 +322,31 @@ people:
       name: "Mark Bennett"
       person_id: "74580"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Charles G LaPointe"
       person_id: "16325"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Nick Francone"
       person_id: "84663"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Sara Jean Tosetti"
       person_id: "98633"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Jonathan Spencer"
       person_id: "59203"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Leon Rothenberg"
       person_id: "66264"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Danny Erdberg"
       person_id: "21166"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Sarah Cubbage"
       person_id: "98709"
   producers:
@@ -443,12 +443,6 @@ people:
     - role: "Producer"
       name: "Alia M Jones"
       person_id: "3114"
-    - role: "Associate Producer"
-      name: "Keisha & Troy Dixon"
-      person_id: "ibdbp-keishatroydixon"
-    - role: "Associate Producer"
-      name: "Stephen Johnson"
-      person_id: "ibdbp-stephenjohnson"
   crew:
     - role: "Production Stage Manager"
       name: "Lloyd Davis Jr."
@@ -492,9 +486,18 @@ people:
     - role: "Production Photographer"
       name: "Ken Howard"
       person_id: "63167"
+    - role: "Technical Supervisor"
+      name: "Jake Bell Production Services, LTD"
+      person_id: "ibdbp-jakebellproductionservicesltd"
     - role: "Casting"
       name: "Will Cantler, CSA"
       person_id: "ibdbp-willcantlercsa"
+    - role: "Vocal Coach"
+      name: "Beth McGuire"
+      person_id: "10317"
+    - role: "Dialect Coach"
+      name: "Beth McGuire"
+      person_id: "10317"
     - role: "Press Representative"
       name: "Springer Associates PR"
       person_id: "pbp-springerassociatespr"
@@ -798,20 +801,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Sarah Cubbage |
+| Assistant Costume Design by | Sarah Cubbage |
 | Assistant Costume Designer | Sarah Cubbage |
-| Associate Costume Design | Sara Jean Tosetti |
+| Associate Costume Design by | Sara Jean Tosetti |
 | Associate Costume Designer | Sara Jean Tosetti |
-| Associate Lighting Design | Jonathan Spencer |
+| Associate Lighting Design by | Jonathan Spencer |
 | Associate Lighting Designer | Jonathan Spencer |
-| Associate Scenic Design | Nick Francone |
+| Associate Scenic Design by | Nick Francone |
 | Associate Scenic Designer | Nick Francone |
-| Associate Sound Design | Danny Erdberg, Leon Rothenberg |
+| Associate Sound Design by | Danny Erdberg, Leon Rothenberg |
 | Associate Sound Designer | Danny Erdberg, Leon Rothenberg |
 | Costume Design | Paul Tazewell |
 | Costume Designer | Paul Tazewell |
 | Hair and Wig Design | Charles G LaPointe |
-| Hair and Wig Design by | Charles G LaPointe |
+| Hair and Wig Designer | Charles G LaPointe |
 | Lighting Design | Edward Pierce |
 | Lighting Designer | Edward Pierce |
 | Scenic Designer | Eugene Lee |
@@ -826,7 +829,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Antony Detre, Consortium Ventures, Daryl Roth, Ellen Krass, George Williams, Jacquie Lee, Jessica Isaacs, Keisha & Troy Dixon, Keisha &amp; Troy Dixon, Linden Rhoads, Paulette Martin-Carter, Randolph Sturrup, Renee Hunter, Socrates Marquez, Stephen G. Johnson, Stephen Johnson, Stephen Valentine, Walter White, William Nettles |
+| Associate Producer | Antony Detre, Consortium Ventures, Daryl Roth, Ellen Krass, George Williams, Jacquie Lee, Jessica Isaacs, Keisha &amp; Troy Dixon, Linden Rhoads, Paulette Martin-Carter, Randolph Sturrup, Renee Hunter, Socrates Marquez, Stephen G. Johnson, Stephen Valentine, Walter White, William Nettles |
 | Producer | Alia Jones-Harvey, Alia M Jones, Anthony Lacavera, BET Networks, Bonnie Comley, Dancap Productions, Inc., Henry G. Jarecki, Linda Davila, Patricia &amp; Thomas Bransford, Simon Says Entertainment, Stephen C. Byrd, Stewart F Lane |
 | associate producer | George Williams |
 | producer | BET Networks |
@@ -840,6 +843,7 @@ No music credits recorded.
 | Assistant Stage Manager | Hilary Austin |
 | Casting | Telsey + Company, Will Cantler, CSA, William Cantler |
 | Company Manager | Bruce Kagel |
+| Dialect Coach | Beth McGuire |
 | General Manager | Roy Gabay |
 | General Press Representative | Springer Associates PR |
 | Group Sales and Marketing | Donna Walker-Kuhne, Marcia Pendelton, Walk Tall Girl Productions, Walker International Communications Group |
@@ -848,6 +852,8 @@ No music credits recorded.
 | Press Representative | Gary Springer, Joe Trentacosta, Springer Associates PR |
 | Production Photographer | Ken Howard |
 | Production Stage Manager | Lloyd Davis Jr. |
+| Technical Supervisor | Jake Bell Production Services, LTD |
+| Vocal Coach | Beth McGuire |
 
 ## Orchestra
 

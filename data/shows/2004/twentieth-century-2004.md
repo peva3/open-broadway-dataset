@@ -385,17 +385,25 @@ people:
       name: "ACME Sound Partners"
       person_id: "444"
     - department: "design"
-      role: "Sound Designer"
-      name: "Nevin Steinberg"
-      person_id: "84483"
-    - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Eric Renschler"
       person_id: "31232"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Thomas M Beall"
+      person_id: "104618"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Mick Smith"
+      person_id: "79474"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Jeffrey Yoshi Lee"
+      person_id: "54371"
   producers:
     - role: "producer"
       name: "Roundabout Theatre Company"
@@ -470,6 +478,9 @@ people:
     - role: "Advertising"
       name: "Eliran Murphy Group"
       person_id: "pbp-eliranmurphygroup"
+    - role: "Moving Light Programmer"
+      name: "Josh Weitzman"
+      person_id: "60331"
     - role: "Roundabout General Manager"
       name: "Sydney Davolos"
       person_id: "102532"
@@ -773,20 +784,23 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Thomas M Beall |
-| Assistant Scenic Design | Eric Renschler |
+| Assistant Costume Design by | Thomas M Beall |
+| Assistant Scenic Design by | Eric Renschler |
 | Assistant Sound Design | Jeffrey Yoshi Lee |
+| Assistant Sound Design by | Jeffrey Yoshi Lee |
 | Associate Lighting Design | Mick Smith |
+| Associate Lighting Design by | Mick Smith |
 | Costume Design | William Ivey Long |
 | Costume Designer | William Ivey Long |
 | Hair Design | Paul Huntley |
-| Hair and Wig Design by | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Peter Kaczorowski |
 | Lighting Designer | Peter Kaczorowski |
 | Make-Up Design | Angelina Avallone |
 | Make-up Designer | Angelina Avallone |
 | Scenic Designer | John Lee Beatty |
 | Sound Design | ACME Sound Partners |
-| Sound Designer | ACME Sound Partners, Nevin Steinberg |
+| Sound Designer | ACME Sound Partners |
 | Wig Design | Paul Huntley |
 | assistant costume designer | Thomas M Beall |
 | assistant scenic designer | Eric Renschler |
@@ -814,6 +828,7 @@ No music credits recorded.
 | Company Manager | Denys Baker |
 | General Manager | Don Scott Cooper |
 | General Press Representative | Aperture Public Relations |
+| Moving Light Programmer | Josh Weitzman |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Jessica Johnson, Matt Polk |
 | Production Stage Manager | James Harker |
 | Roundabout General Manager | Sydney Beers, Sydney Davolos |

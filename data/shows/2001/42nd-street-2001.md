@@ -1065,7 +1065,7 @@ people:
       name: "Al Dubin"
       person_id: "1562"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Philip J Lang"
       person_id: "89751"
     - department: "music"
@@ -1128,6 +1128,10 @@ people:
       role: "Musical Staging and New Choreography by"
       name: "Randy Skinner"
       person_id: "91391"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Kelli Barclay"
+      person_id: "63053"
     - department: "design"
       role: "associate scenic designer"
       name: "Chad Owens"
@@ -1245,51 +1249,51 @@ people:
       name: "Peter Fitzgerald"
       person_id: "89144"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "David H Lawrence"
       person_id: "21808"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Chad Owens"
       person_id: "15775"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Nancy A. Palmatier"
       person_id: "ibdbp-nancyapalmatier"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Philip S Rosenberg"
       person_id: "89837"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Janet Smith"
       person_id: "52948"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Robert Bissinger"
       person_id: "93774"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Robert John Andrusko"
       person_id: "94313"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Robert Jay Braun"
       person_id: "94306"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Jesse Poleshuck"
       person_id: "55127"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Yank Frances"
       person_id: "ibdbp-yankfrances"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Daniel Ordower"
       person_id: "21028"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Jason Lyons"
       person_id: "53155"
   producers:
@@ -1477,6 +1481,15 @@ people:
     - role: "Assistant Company Manager"
       name: "Kelly Rach"
       person_id: "63104"
+    - role: "Technical Supervisor"
+      name: "Elliot Bertoni"
+      person_id: "ibdbp-elliotbertoni"
+    - role: "Technical Supervisor"
+      name: "Mary Duffe"
+      person_id: "pbp-maryduffe"
+    - role: "Technical Supervisor"
+      name: "Rich Cocchiara"
+      person_id: "ibdbp-richcocchiara"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -3562,8 +3575,8 @@ No guest appearances recorded.
 | Composer | Harry Warren |
 | Conductor | Todd Ellison |
 | Lyricist | Al Dubin |
-| Music orchestrated by | Philip J Lang |
 | Musical Director | Todd Ellison |
+| Orchestrator | Philip J Lang |
 | Original Orchestrations | Philip J Lang |
 | associate conductor | Matthew Sklar |
 | composer | Harry Warren |
@@ -3577,6 +3590,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Kelli Barclay |
 | Assistant Choreographer | Kelli Barclay |
 | Assistant Director | Valerie Gardner Rives |
 | Director | Mark Bramble |
@@ -3590,21 +3604,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Daniel Ordower, Jason Lyons |
+| Assistant Lighting Design by | Daniel Ordower, Jason Lyons |
 | Assistant Lighting Designer | Daniel Ordower, Jason Lyons |
-| Assistant Scenic Design | Jesse Poleshuck, Robert Bissinger, Robert Jay Braun, Robert John Andrusko, Yank Frances |
-| Associate Costume Design | Nancy A. Palmatier |
+| Assistant Scenic Design by | Jesse Poleshuck, Robert Bissinger, Robert Jay Braun, Robert John Andrusko, Yank Frances |
+| Associate Costume Design by | Nancy A. Palmatier |
 | Associate Costume Designer | Nancy Palmatier |
-| Associate Lighting Design | Philip S Rosenberg |
+| Associate Lighting Design by | Philip S Rosenberg |
 | Associate Lighting Designer | Philip S Rosenberg |
-| Associate Scenic Design | Chad Owens |
+| Associate Scenic Design by | Chad Owens |
 | Associate Scenic Designer | Chad Owens |
-| Associate Sound Design | Janet Smith |
+| Associate Sound Design by | Janet Smith |
 | Associate Sound Designer | Janet Smith |
 | Costume Design | Roger Kirk |
 | Costume Design Assistant | Angela Kahler, Jennifer Halpern, Johann A. Stegmeir |
 | Costume Designer | Roger Kirk |
-| Hair and Wig Design by | David H Lawrence |
+| Hair and Wig Designer | David H Lawrence |
 | Lighting Design | Paul Gallo |
 | Lighting Designer | Paul Gallo |
 | Scenic Design | Douglas W Schmidt |
@@ -3656,7 +3670,7 @@ No guest appearances recorded.
 | Press Representative | Adrian Bryan Brown, Adriana Douzos, Amy Jacobs, Boneau  Bryan Brown, Jim Byk, Susanne Tighe |
 | Production Stage Manager | Arturo E Porazzi, Frank Hartenstein, Karen Armstrong, Tripp Phillips |
 | Stage Manager | Karen Armstrong, Patty Lyons, Tripp Phillips |
-| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
+| Technical Supervisor | Elliot Bertoni, Mary Duffe, Peter Fulbright, Rich Cocchiara, Tech Production Services, Inc. |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Nathan Gehan |
 | assistant dance captain | Sara Brians |

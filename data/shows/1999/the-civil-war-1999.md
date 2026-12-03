@@ -507,6 +507,10 @@ people:
       role: "Alley Theatre Managing Director"
       name: "Paul. R. Tetreault"
       person_id: "pbp-paulrtetreault"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Maria Calabrese"
+      person_id: "73060"
     - department: "design"
       role: "associate costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -644,41 +648,89 @@ people:
       name: "Douglas W Schmidt"
       person_id: "25760"
     - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Chad Owens"
+      person_id: "15775"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Randall K Richards"
+      person_id: "91296"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Craig Edelblut"
+      person_id: "pbp-craigedelblut"
+    - department: "design"
       role: "Costume Designer"
       name: "William Ivey Long"
       person_id: "110901"
     - department: "design"
-      role: "Assistant to the Costume Designer"
-      name: "Kyle O'Connor"
-      person_id: "64274"
+      role: "Associate Costume Design by"
+      name: "Wallace G. Lane, Jr."
+      person_id: "pbp-wallaceglanejr"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Jennifer Arnold"
+      person_id: "pbp-jenniferarnold"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Patrick Chevillot"
+      person_id: "87157"
     - department: "design"
       role: "Lighting Designer"
       name: "Paul Gallo"
       person_id: "87618"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Philip Rosenberg"
       person_id: "89833"
     - department: "design"
-      role: "Assistant to the Lighting Designer"
-      name: "Mickey Smith"
-      person_id: "79500"
+      role: "Associate Moving Light Designer"
+      name: "Paul J Sonnleitner"
+      person_id: "87715"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Paul Miller"
+      person_id: "87847"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Daniel Ordower"
+      person_id: "21028"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Jeff Nellis"
+      person_id: "54208"
     - department: "design"
       role: "Sound Designer"
       name: "Karl Richardson"
       person_id: "61925"
     - department: "design"
+      role: "Associate Sound Design by"
+      name: "Cynthia J Hawkins"
+      person_id: "20209"
+    - department: "design"
       role: "Projection Designer"
       name: "Wendall K Harrington"
       person_id: "109666"
     - department: "design"
-      role: "Associate Projection Design"
+      role: "Associate Projection Design by"
+      name: "Chelsea Pennebaker"
+      person_id: "17462"
+    - department: "design"
+      role: "Projection Associate"
       name: "Michael Clark"
       person_id: "78539"
     - department: "design"
       role: "Projection Programmer"
       name: "Paul Vershbow"
       person_id: "88064"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Kyle O'Connor"
+      person_id: "64274"
+    - department: "design"
+      role: "Assistant to the Lighting Designer"
+      name: "Mickey Smith"
+      person_id: "79500"
   producers:
     - role: "executive producer"
       name: "Gary Gunas"
@@ -810,6 +862,18 @@ people:
     - role: "Promotions"
       name: "The Nancy Richards Group"
       person_id: "pbp-thenancyrichardsgroup"
+    - role: "Associate General Manager"
+      name: "David Auster"
+      person_id: "21510"
+    - role: "Promotions by"
+      name: "The Richards Group"
+      person_id: "103895"
+    - role: "Internet Marketing"
+      name: "BuyBroadway"
+      person_id: "ibdbp-buybroadway"
+    - role: "Internet Marketing"
+      name: "Toby Simkin"
+      person_id: "105198"
   orchestra:
     - instrument: "trumpet"
       performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -1415,6 +1479,7 @@ No guest appearances recorded.
 | --- | --- |
 | Alley Theatre Artistic Director | Gregory Boyd |
 | Alley Theatre Managing Director | Paul. R. Tetreault |
+| Assistant Choreographed by | Maria Calabrese |
 | Assistant Choreographer | Maria Calabrese |
 | Associate Director | BT McNicholl |
 | Director | Jerry Zaks |
@@ -1431,19 +1496,29 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Jennifer Arnold, Patrick Chevillot |
+| Assistant Costume Design by | Jennifer Arnold, Patrick Chevillot |
 | Assistant Lighting Design | Daniel Ordower, Jeff Nellis, Paul Miller |
+| Assistant Lighting Design by | Daniel Ordower, Jeff Nellis, Paul Miller |
 | Assistant Scenic Design | Craig Edelblut, Randall K Richards |
+| Assistant Scenic Design by | Craig Edelblut, Randall K Richards |
 | Assistant to the Costume Designer | Kyle O'Connor |
 | Assistant to the Lighting Designer | Mickey Smith |
 | Associate Costume Design | Wallace G. Lane, Jr. |
-| Associate Lighting Design | Philip Rosenberg, Philip S Rosenberg |
-| Associate Projection Design | Chelsea Pennebaker, Michael Clark |
+| Associate Costume Design by | Wallace G. Lane, Jr. |
+| Associate Lighting Design | Philip S Rosenberg |
+| Associate Lighting Design by | Philip Rosenberg |
+| Associate Moving Light Designer | Paul J Sonnleitner |
+| Associate Projection Design | Chelsea Pennebaker |
+| Associate Projection Design by | Chelsea Pennebaker |
 | Associate Scenic Design | Chad Owens |
+| Associate Scenic Design by | Chad Owens |
 | Associate Sound Design | Cynthia J Hawkins |
+| Associate Sound Design by | Cynthia J Hawkins |
 | Costume Design | William Ivey Long |
 | Costume Designer | William Ivey Long |
 | Lighting Design | Paul Gallo |
 | Lighting Designer | Paul Gallo |
+| Projection Associate | Michael Clark |
 | Projection Design | Wendall K Harrington |
 | Projection Designer | Wendall K Harrington |
 | Projection Programmer | Paul Vershbow |
@@ -1486,17 +1561,20 @@ No guest appearances recorded.
 | Advertising | Serino Coyne |
 | Assistant Stage Manager | Jason Brouillard |
 | Associate Company Manager | Elie Landau |
+| Associate General Manager | David Auster |
 | Casting | Dave Clemmons |
 | Company Manager | David Auster |
 | Dance Captain | Anthony Galde |
 | Fight Captain | Matt Bogart |
 | General Manager | 101 Productions, Ltd. |
+| Internet Marketing | BuyBroadway, Toby Simkin |
 | Marketing | Norman Zagier |
 | Musical Coordinator | John Miller |
 | Press Representative | Norman Zagier |
 | Production Manager | Peter Fulbright |
 | Production Supervisor | Bonnie Panson |
 | Promotions | The Nancy Richards Group |
+| Promotions by | The Richards Group |
 | Stage Manager | Rick Steiger |
 | Synthesizer Programmer | Brett Alan Sommer |
 | assistant stage manager | Jason Brouillard |

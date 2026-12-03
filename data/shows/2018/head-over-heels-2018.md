@@ -333,7 +333,7 @@ people:
       name: "Julie McBride"
       person_id: "61218"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Tom Kitt"
       person_id: "105470"
     - department: "music"
@@ -370,6 +370,10 @@ people:
       person_id: "pbp-nolandoran"
     - department: "direction"
       role: "Associate Choreographer"
+      name: "Ellenore Scott"
+      person_id: "pbp-ellenorescott"
+    - department: "direction"
+      role: "Associate Choreographed by"
       name: "Ellenore Scott"
       person_id: "pbp-ellenorescott"
     - department: "design"
@@ -477,19 +481,19 @@ people:
       name: "Andrew Lazarow"
       person_id: "4744"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Frank McCullough"
       person_id: "35747"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Wilburn Bonnell"
       person_id: "109849"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Josh Millican"
       person_id: "pbp-joshmillican"
     - department: "design"
-      role: "Associate Hair Design"
+      role: "Associate Hair Design by"
       name: "Susan Corrado"
       person_id: "pbp-susancorrado"
     - department: "design"
@@ -497,19 +501,19 @@ people:
       name: "Susan Corrado"
       person_id: "pbp-susancorrado"
     - department: "design"
-      role: "Associate Projection Design"
+      role: "Associate Projection Design by"
       name: "Lacey Erb"
       person_id: "pbp-laceyerb"
     - department: "design"
-      role: "Assistant Scenic Design"
-      name: "Tijana Bjelejac"
-      person_id: "ibdbp-tijanabjelejac"
+      role: "Assistant Scenic Design by"
+      name: "Tijana Bjelajac"
+      person_id: "pbp-tijanabjelajac"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Mark Koss"
       person_id: "pbp-markkoss"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "James E. Lawlor III"
       person_id: "pbp-jameselawloriii"
   producers:
@@ -648,18 +652,6 @@ people:
     - role: "Producer"
       name: "Paramount Pictures"
       person_id: "ibdbp-paramountpictures"
-    - role: "Producer"
-      name: "Jonathan & Nancy Glaser/Lucy Fato & Matthew Detmer"
-      person_id: "ibdbp-jonathannancyglaserlucyfatomatthewdetmer"
-    - role: "Producer"
-      name: "Heather Reid & Allison Milgard/NS HOH, LLC/Leslie Bourne & Lisa Martin"
-      person_id: "ibdbp-heatherreidallisonmilgardnshohllclesliebournelisamartin"
-    - role: "Producer"
-      name: "Franklin & Tracy Codel/Mike Singer/Taffy Stern"
-      person_id: "ibdbp-franklintracycodelmikesingertaffystern"
-    - role: "Producer"
-      name: "Oliver Roth/Kate Cannova/Anne & Larry Hambly"
-      person_id: "ibdbp-oliverrothkatecannovaannelarryhambly"
   crew:
     - role: "casting"
       name: "Jim Carnahan C.S.A."
@@ -733,6 +725,9 @@ people:
     - role: "Company Manager"
       name: "Jenny Peek"
       person_id: "pbp-jennypeek"
+    - role: "Moving Light Programmer"
+      name: "Tommy Hague"
+      person_id: "105728"
     - role: "Company Manager"
       name: "Michelle H Tamagawa"
       person_id: "79422"
@@ -742,12 +737,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Christopher R Munnell"
       person_id: "18137"
+    - role: "Musical Coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
+    - role: "Musical Coordinator"
+      name: "Michael Aarons"
+      person_id: "78404"
     - role: "Casting"
       name: "Jim Carnahan C.S.A."
       person_id: "55455"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "Keyboard"
       performer: "Kimberly Grigsby"
@@ -1233,10 +1237,10 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Conductor | Ben Moss, Cass Ball, Emily Marshall, Jane Cardona |
 | Conductor | Jane Cardona, Julie McBride, Kimberly Grigsby |
-| Music orchestrated by | Tom Kitt |
 | Musical Director | Jane Cardona, Julie McBride, Kimberly Grigsby |
 | Musical Supervisor | Tom Kitt |
 | Orchestrations | Tom Kitt |
+| Orchestrator | Tom Kitt |
 | musical director | Kimberly Grigsby |
 | musical supervisor | Tom Kitt |
 
@@ -1245,6 +1249,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Nolan Doran |
+| Associate Choreographed by | Ellenore Scott |
 | Associate Choreographer | Ellenore Scott |
 | Associate Director | Austin Regan |
 | Choreographer | Spencer Liff |
@@ -1256,22 +1261,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Mark Koss |
+| Assistant Costume Design by | Mark Koss |
 | Assistant Costume Designer | Mark Koss |
-| Assistant Lighting Design | James E. Lawlor III |
+| Assistant Lighting Design by | James E. Lawlor III |
 | Assistant Lighting Designer | James E. Lawlor III |
-| Assistant Scenic Design | Tijana Bjelejac |
+| Assistant Scenic Design by | Tijana Bjelajac |
 | Assistant Scenic Designer | Tijana Bjelajac |
-| Associate Hair Design | Susan Corrado |
+| Associate Hair Design by | Susan Corrado |
 | Associate Hair/Makeup Designer | Susan Corrado |
-| Associate Lighting Design | Wilburn Bonnell |
+| Associate Lighting Design by | Wilburn Bonnell |
 | Associate Lighting Designer | Wilburn Bonnell |
 | Associate Makeup Design | Susan Corrado |
-| Associate Projection Design | Lacey Erb |
+| Associate Projection Design by | Lacey Erb |
 | Associate Projection Designer | Lacey Erb |
-| Associate Scenic Design | Frank McCullough |
+| Associate Scenic Design by | Frank McCullough |
 | Associate Scenic Designer | Frank McCullough |
-| Associate Sound Design | Josh Millican |
+| Associate Sound Design by | Josh Millican |
 | Associate Sound Designer | Josh Millican |
 | Costume Design | Arianne Phillips |
 | Costume Designer | Arianne Phillips |
@@ -1299,7 +1304,7 @@ No guest appearances recorded.
 | Associate Producer | Julie Boardman |
 | Executive Producer | 101 Productions, Ltd., Nicole Kastrinos, Red Awning |
 | Originating Producer | Oregon+Shakespeare+Festival |
-| Producer | Adam Gorgoni, Art Lab, LLC, Brad Blume/Eric Gelb/Gary Nelson, Broadway Strategic Return Fund, Carole Shorenstein Hays, Carrie Clifford, Christine Russell, Donovan Leitch, Dr. Michael Mintz, Eric Cornell, Franklin & Tracy Codel/Mike Singer/Taffy Stern, Franklin &amp; Tracy Codel/Mike Singer/Taffy Stern, Gwyneth Paltrow, Heather Reid & Allison Milgard/NS HOH, LLC/Leslie Bourne & Lisa Martin, Heather Reid &amp; Allison Milgard/NS HOH, LLC/Leslie Bourne &amp; Lisa Martin, Hunter Arnold, Insurgent Media, John Gore Organization, Jonathan & Nancy Glaser/Lucy Fato & Matthew Detmer, Jonathan &amp; Nancy Glaser/Lucy Fato &amp; Matthew Detmer, Jordan Roth, Julie Boardman, Louise Gund, Louise L. Gund, Mara Burros Sandler, Marc Bell, Marguerite Hoffman, Marguerite Steed Hoffman, NETworks Presentations, LLC, Networks Presentations, Oliver Roth/Kate Cannova/Anne & Larry Hambly, Oliver Roth/Kate Cannova/Anne &amp; Larry Hambly, Paramount Pictures, Paramount Pictures Corporation, Rick Ferrari, Robert Kravis, Sandi Moran, Scott Sigman, The John Gore Organization, Tom Kirdahy, Van Horn Doran Group, Vikram Chatwal |
+| Producer | Adam Gorgoni, Art Lab, LLC, Brad Blume/Eric Gelb/Gary Nelson, Broadway Strategic Return Fund, Carole Shorenstein Hays, Carrie Clifford, Christine Russell, Donovan Leitch, Dr. Michael Mintz, Eric Cornell, Franklin &amp; Tracy Codel/Mike Singer/Taffy Stern, Gwyneth Paltrow, Heather Reid &amp; Allison Milgard/NS HOH, LLC/Leslie Bourne &amp; Lisa Martin, Hunter Arnold, Insurgent Media, John Gore Organization, Jonathan &amp; Nancy Glaser/Lucy Fato &amp; Matthew Detmer, Jordan Roth, Julie Boardman, Louise Gund, Louise L. Gund, Mara Burros Sandler, Marc Bell, Marguerite Hoffman, Marguerite Steed Hoffman, NETworks Presentations, LLC, Networks Presentations, Oliver Roth/Kate Cannova/Anne &amp; Larry Hambly, Paramount Pictures, Paramount Pictures Corporation, Rick Ferrari, Robert Kravis, Sandi Moran, Scott Sigman, The John Gore Organization, Tom Kirdahy, Van Horn Doran Group, Vikram Chatwal |
 | executive producer | Ltd. 101 Productions |
 | producer | Taffy Stern |
 
@@ -1317,6 +1322,9 @@ No guest appearances recorded.
 | Dance Captain | Lisa Finegold, Tanner Ray Wilson |
 | Fight Captain | Lisa Finegold, Tanner Ray Wilson |
 | General Press Representative | Aperture Public Relations |
+| Marketing | Serino Coyne |
+| Moving Light Programmer | Tommy Hague |
+| Musical Coordinator | Michael Aarons, Michael Keller |
 | Press Representative | Adriana Douzos, Angela Yamarone, Boneau  Bryan Brown, Chris Boneau |
 | Production Manager | Aurora Productions |
 | Production Photographer | Joan Marcus |

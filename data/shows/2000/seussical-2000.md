@@ -534,6 +534,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Horton the Elephant"
+      performer: "Michael J Farina"
+      person_id: "78789"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -646,9 +652,13 @@ people:
       name: "Frank Galati"
       person_id: "35473"
     - department: "direction"
-      role: "Associate Choreographer"
+      role: "Associate Choreographed by"
       name: "Robert Ashford"
       person_id: "93704"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Joey Pizzi"
+      person_id: "56667"
     - department: "design"
       role: "costume designer"
       name: "Catherine Zuber"
@@ -778,7 +788,35 @@ people:
       name: "Tony Walton"
       person_id: "105987"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Associate Scenic Design by"
+      name: "Larry Gruber"
+      person_id: "64710"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "N Joseph DeTullio"
+      person_id: "83257"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Scott Traugott"
+      person_id: "99074"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Catherine Carroll"
+      person_id: "pbp-catherinecarroll"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Cory Ching"
+      person_id: "19853"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Patrick Wiley"
+      person_id: "87278"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Jeffrey Whitsett"
+      person_id: "54368"
+    - department: "design"
+      role: "Assistant Lighting Design by"
       name: "Daniel Walker"
       person_id: "pbp-danielwalker"
     - department: "design"
@@ -820,12 +858,6 @@ people:
     - role: "Producer"
       name: "SFX Theatrical Group"
       person_id: "97725"
-    - role: "Producer"
-      name: "Barry & Fran Weissler"
-      person_id: "ibdbp-barryfranweissler"
-    - role: "Producer"
-      name: "Universal Studios"
-      person_id: "ibdbp-universalstudios"
   crew:
     - role: "general manager"
       name: "Alan Wasser Associates"
@@ -920,9 +952,18 @@ people:
     - role: "Associate Company Manager"
       name: "Thomas Schlenk"
       person_id: "104743"
+    - role: "Music Preparation"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
     - role: "Press Representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
+    - role: "Assistant to Mr. Long"
+      name: "Brian Russman"
+      person_id: "12943"
+    - role: "Assistant to Mr. Long"
+      name: "SeoHee Hong"
+      person_id: "ibdbp-seoheehong"
   orchestra:
     - instrument: "percussion"
       performer: "Charles Descarfino"
@@ -1430,6 +1471,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Cat's Helper | Darren Lee | Understudy/Swing |
 | General Genghis Kahn Schmitz | William Ryall | Understudy/Swing |
 | Gertrude McFuzz; Mrs. Mayor | Ann Harada | Understudy/Swing |
+| Horton the Elephant | Michael J Farina | Understudy/Swing |
 | Horton the Elephant; The Mayor of Whoville | Casey Nicholaw | Understudy/Swing |
 | Mayzie LaBird | Joyce Chittick | Understudy/Swing |
 | Mayzie LaBird | Sara Gettelfinger | Understudy/Swing |
@@ -1476,7 +1518,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Choreographer | Joey Pizzi, Rob Ashford, Robert Ashford |
+| Associate Choreographed by | Joey Pizzi, Robert Ashford |
+| Associate Choreographer | Joey Pizzi, Rob Ashford |
 | Associate Director | Stafford Arima |
 | Choreographer | Kathleen Marshall |
 | Director | Frank Galati |
@@ -1490,11 +1533,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Catherine Carroll, Cory Ching, Patrick Wiley |
-| Assistant Lighting Design | Daniel L. Walker, Daniel Walker, Jeffrey Whitsett |
+| Assistant Costume Design by | Catherine Carroll, Cory Ching, Patrick Wiley |
+| Assistant Lighting Design | Daniel L. Walker, Jeffrey Whitsett |
+| Assistant Lighting Design by | Daniel Walker, Jeffrey Whitsett |
 | Assistant Scenic Design | N Joseph DeTullio |
+| Assistant Scenic Design by | N Joseph DeTullio |
 | Assistant to the Lighting Designer | Richard Swan |
 | Associate Costume Design | Scott Traugott |
+| Associate Costume Design by | Scott Traugott |
 | Associate Scenic Design | Larry Gruber |
+| Associate Scenic Design by | Larry Gruber |
 | Associate Sound Design | Peter Hylenski |
 | Costume Design | William Ivey Long |
 | Costume Designer | William Ivey Long |
@@ -1527,7 +1575,7 @@ No guest appearances recorded.
 | --- | --- |
 | Executive Producer | Alecia Parker, Gary Gunas |
 | Presenter | Target Stores |
-| Producer | Barry & Fran Weissler, Barry &amp; Fran Weissler, Clear Channel Entertainment, SFX Theatrical Group, Universal Studios, Universal Theatrical Group |
+| Producer | Barry &amp; Fran Weissler, Clear Channel Entertainment, SFX Theatrical Group, Universal Theatrical Group |
 | executive producer | Alecia Parker |
 | producer | Fran Weissler |
 | producer (in association with) | Michael Watt |
@@ -1538,11 +1586,13 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | SpotCo |
 | Assistant Dance Captain | Darren Lee |
+| Assistant to Mr. Long | Brian Russman, SeoHee Hong |
 | Associate Company Manager | Dwayne Mann, Thomas Schlenk |
 | Casting | Jay Binder, Sherry Dayton |
 | Company Manager | Lizbeth Cone |
 | General Manager | Alan Wasser Associates |
 | General Press Representative | Barlow Hartman |
+| Music Preparation | Emily Grishman Music Preparation |
 | Musical Coordinator | John Miller |
 | Press Representative | Ash Curtis, Barlow Hartman Public Relations, John Barlow, Michael Hartman |
 | Production Manager | Hillary Blanken, John H. Paull, III, Juniper Street Productions |

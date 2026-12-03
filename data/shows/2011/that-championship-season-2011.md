@@ -151,6 +151,10 @@ people:
       role: "Casting Director"
       name: "Cindy Tolan"
       person_id: "18270"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Otoja Abit"
+      person_id: "ibdbp-otojaabit"
     - department: "design"
       role: "associate sound designer"
       name: "Drew Levy"
@@ -240,27 +244,27 @@ people:
       name: "Scott Lehrer"
       person_id: "99012"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Wade Laboissonniere"
       person_id: "108752"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Drew Levy"
       person_id: "25825"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Mikiko Suzuki MacAdams"
       person_id: "79669"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Wilson Chin"
       person_id: "111878"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Keri L Thibodeau"
       person_id: "63545"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Will Pickens"
       person_id: "110030"
   producers:
@@ -304,7 +308,7 @@ people:
       name: "The Weinstein Company"
       person_id: "103957"
     - role: "Producer"
-      name: "Scott M. Delman/Lucky VIII"
+      name: "Scott M. Delman / Lucky VIII"
       person_id: "ibdbp-scottmdelmanluckyviii"
   crew:
     - role: "production manager"
@@ -592,6 +596,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Otoja Abit |
 | Casting Director | Cindy Tolan |
 | Director | Gregory Mosher |
 | Fight Director | Rick Sordelet |
@@ -602,15 +607,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Keri L Thibodeau |
+| Assistant Lighting Design by | Keri L Thibodeau |
 | Assistant Lighting Designer | Keri Thibodeau |
-| Assistant Scenic Design | Mikiko Suzuki MacAdams, Wilson Chin |
+| Assistant Scenic Design by | Mikiko Suzuki MacAdams, Wilson Chin |
 | Assistant Scenic Designer | Mikiko Suzuki MacAdams, Wilson Chin |
-| Assistant Sound Design | Will Pickens |
+| Assistant Sound Design by | Will Pickens |
 | Assistant Sound Designer | Will Pickens |
-| Associate Costume Design | Wade Laboissonniere |
+| Associate Costume Design by | Wade Laboissonniere |
 | Associate Costume Designer | Wade Laboissonniere |
-| Associate Sound Design | Drew Levy |
+| Associate Sound Design by | Drew Levy |
 | Associate Sound Designer | Drew Levy |
 | Costume Design | Jane Greenwood |
 | Costume Designer | Jane Greenwood |
@@ -633,7 +638,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Brannon Wiles, Frederick Zollo, James P. MacGilvray, Lucky VIII, Orin Wolf, Robert Cole, Scott M. Delman, Scott M. Delman/Lucky VIII, Second Chance Productions, Shelter Island Enterprises, The Shubert Organization, The Weinstein Company, Weinstein Live Entertainment |
+| Producer | Brannon Wiles, Frederick Zollo, James P. MacGilvray, Lucky VIII, Orin Wolf, Robert Cole, Scott M. Delman, Scott M. Delman / Lucky VIII, Second Chance Productions, Shelter Island Enterprises, The Shubert Organization, The Weinstein Company, Weinstein Live Entertainment |
 | producer | Frederick Zollo |
 
 ## Stage Crew

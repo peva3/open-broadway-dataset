@@ -398,7 +398,7 @@ people:
       name: "Jack Murphy"
       person_id: "50521"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Kim Scharnberg"
       person_id: "63818"
     - department: "music"
@@ -407,6 +407,10 @@ people:
       person_id: "95652"
     - department: "music"
       role: "Vocal arrangements by"
+      name: "Jason Howland"
+      person_id: "53134"
+    - department: "music"
+      role: "Dance Music Arrangements"
       name: "Jason Howland"
       person_id: "53134"
     - department: "music"
@@ -461,6 +465,10 @@ people:
       role: "Assistant Fight Director"
       name: "Christian Kelly Sordelet"
       person_id: "17828"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Michelle Elkin"
+      person_id: "pbp-michelleelkin"
     - department: "design"
       role: "scenic designer"
       name: "Neil Patel"
@@ -570,47 +578,47 @@ people:
       name: "Sven Ortel"
       person_id: "102425"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Tom Watson"
       person_id: "105667"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Caleb Levengood"
       person_id: "13994"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Tricia Barsamian"
       person_id: "106162"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Becky Lasky"
       person_id: "pbp-beckylasky"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Marina Reti"
       person_id: "pbp-marinareti"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Mike Carnahan"
       person_id: "ibdbp-mikecarnahan"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Stephen Dobay"
       person_id: "pbp-stephendobay"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Craig Stelzenmuller"
       person_id: "19997"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Joel Shier"
       person_id: "56614"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Tony Smolenski IV"
       person_id: "105969"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Keith Caggiano"
       person_id: "62966"
   producers:
@@ -677,18 +685,6 @@ people:
     - role: "Producer"
       name: "The Knights of Tampa Bay (David Scher and Hinks Shimberg)"
       person_id: "ibdbp-theknightsoftampabaydavidscherandhinksshimberg"
-    - role: "Producer"
-      name: "Michael Speyer & Bernie Abrams"
-      person_id: "ibdbp-michaelspeyerbernieabrams"
-    - role: "Producer"
-      name: "Larry & Kay Payton"
-      person_id: "ibdbp-larrykaypayton"
-    - role: "Producer"
-      name: "June & Tom Simpson"
-      person_id: "ibdbp-junetomsimpson"
-    - role: "Associate Producer"
-      name: "Stageventures 2010 Limited Partnership"
-      person_id: "100778"
   crew:
     - role: "Synthesizer Programmer"
       name: "Randy Cohen"
@@ -753,6 +749,24 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Associate General Manager"
+      name: "Matthew Krawiec"
+      person_id: "ibdbp-matthewkrawiec"
+    - role: "Assistant General Manager"
+      name: "Regina Mancha"
+      person_id: "ibdbp-reginamancha"
+    - role: "Technical Supervisor"
+      name: "Chris \"Smitty\" Smith"
+      person_id: "ibdbp-chrissmittysmith"
+    - role: "Musical Coordinator"
+      name: "David Lai"
+      person_id: "21949"
+    - role: "Assistant Synthesizer Programmer"
+      name: "Bryan Crook"
+      person_id: "13292"
+    - role: "Assistant Synthesizer Programmer"
+      name: "Tim Crook"
+      person_id: "pbp-timcrook"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -763,7 +777,7 @@ people:
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
     - role: "Casting"
-      name: "Clemmons/Dewing Casting"
+      name: "Clemmons / Dewing Casting"
       person_id: "ibdbp-clemmonsdewingcasting"
   orchestra:
     - instrument: "Keyboards"
@@ -837,6 +851,10 @@ people:
     - instrument: "Woodwinds"
       performer: "Dan Willis"
       person_id: "20772"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Katherine Livolsi-Landau"
+      person_id: "pbp-katherinelivolsilandau"
       chair: null
     - instrument: "Violins"
       performer: "Lisa Matricardi"
@@ -1083,12 +1101,13 @@ No guest appearances recorded.
 | Associate Conductor | Jeff Lams |
 | Composer | Frank Wildhorn |
 | Conductor | Jason Howland |
+| Dance Music Arrangements | Jason Howland |
 | Incidental & Dance Music Arrangements | Jason Howland |
 | Lyricist | Jack Murphy |
-| Music orchestrated by | Kim Scharnberg |
 | Musical Director | Jason Howland |
 | Musical Supervisor | Kim Scharnberg |
 | Orchestrations | Kim Scharnberg |
+| Orchestrator | Kim Scharnberg |
 | Supervising Music Director | Jason Howland |
 | Vocal Music Arrangements | Jason Howland, Ron Melrose |
 | Vocal arrangements by | Jason Howland, Ron Melrose |
@@ -1099,6 +1118,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Fight Director | Christian Kelly Sordelet |
+| Associate Choreographed by | Michelle Elkin |
 | Associate Choreographer | Michelle Elkin |
 | Associate Director | Kenneth Ferrone |
 | Choreographer | Marguerite Derricks |
@@ -1111,26 +1131,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Becky Lasky, Marina Reti |
+| Assistant Costume Design by | Becky Lasky, Marina Reti |
 | Assistant Costume Designer | Becky Lasky, Marina Reti |
-| Assistant Lighting Design | Joel Shier |
+| Assistant Lighting Design by | Joel Shier |
 | Assistant Lighting Designer | Joel Shier |
-| Assistant Scenic Design | Mike Carnahan, Stephen Dobay |
+| Assistant Scenic Design by | Mike Carnahan, Stephen Dobay |
 | Assistant Set Designer | Michael Carnahan, Stephen Dobay |
 | Assistant Video Projection Designer | Lucy Mackinnon |
-| Associate Costume Design | Tricia Barsamian |
+| Associate Costume Design by | Tricia Barsamian |
 | Associate Costume Designer | Tricia Barsamian |
-| Associate Lighting Design | Craig Stelzenmuller |
+| Associate Lighting Design by | Craig Stelzenmuller |
 | Associate Lighting Designer | Craig Stelzenmuller |
-| Associate Scenic Design | Caleb Levengood |
+| Associate Scenic Design by | Caleb Levengood |
 | Associate Scenic Designer | Caleb Levengood |
-| Associate Sound Design | Keith Caggiano, Tony Smolenski IV |
+| Associate Sound Design by | Keith Caggiano, Tony Smolenski IV |
 | Associate Sound Designer | Keith Caggiano, Tony Smolenski IV |
 | Associate Video Projection Designer | S. Katy Tucker |
 | Costume Design | Susan Hilferty |
 | Costume Designer | Susan Hilferty |
 | Hair and Wig Design | Tom Watson |
-| Hair and Wig Design by | Tom Watson |
+| Hair and Wig Designer | Tom Watson |
 | Lighting Design | Paul Gallo |
 | Lighting Designer | Paul Gallo |
 | Scenic Designer | Neil Patel |
@@ -1148,9 +1168,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Judy Joseph, Stage Ventures, Stageventures 2010 Limited Partnership |
+| Associate Producer | Judy Joseph, Stage Ventures |
 | Executive Producer | William Franzblau |
-| Producer | Bernard Abrams, Broadway Genesis Project, David A. Straz Center for the Performing Arts, David A. Straz, Jr. Center for the Performing Arts (Judy Lisi, President and CEO), Franzblau Media Inc., Independent Presenters Network, Jay H. Harris, June & Tom Simpson, June &amp; Tom Simpson, Larry & Kay Payton, Larry &amp; Kay Payton, Michael Speyer, Michael Speyer & Bernie Abrams, Nederlander Presentations Inc, Sonny Everett Productions LLC, The Knights of Tampa Bay, The Knights of Tampa Bay (David Scher and Hinks Shimberg) |
+| Producer | Bernard Abrams, Broadway Genesis Project, David A. Straz Center for the Performing Arts, David A. Straz, Jr. Center for the Performing Arts (Judy Lisi, President and CEO), Franzblau Media Inc., Independent Presenters Network, Jay H. Harris, June &amp; Tom Simpson, Larry &amp; Kay Payton, Michael Speyer, Nederlander Presentations Inc, Sonny Everett Productions LLC, The Knights of Tampa Bay, The Knights of Tampa Bay (David Scher and Hinks Shimberg) |
 | associate producer | Stageventures 2010 Limited Partnership |
 | executive producer | William Franzblau |
 | producer | Michael Speyer |
@@ -1163,8 +1183,11 @@ No guest appearances recorded.
 | Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Sherra Johnston |
 | Assistant Dance Captain | Lauren Lim Jackson |
+| Assistant General Manager | Regina Mancha |
 | Assistant Stage Manager | Colleen Danaher |
-| Casting | Clemmons/Dewing Casting, Dave Clemmons, Joy Dewing |
+| Assistant Synthesizer Programmer | Bryan Crook, Tim Crook |
+| Associate General Manager | Matthew Krawiec |
+| Casting | Clemmons / Dewing Casting, Dave Clemmons, Joy Dewing |
 | Company Manager | Alexandra Agosta |
 | Dance Captain | Mallauri Esquibel |
 | Fight Captain | Stefan Raulston |
@@ -1173,11 +1196,12 @@ No guest appearances recorded.
 | Marketing | AKA |
 | Marketing & Sales Direction | AKA |
 | Music Preparation | Anixter Rice Music Services |
+| Musical Coordinator | David Lai |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Kelly Guiod, Susanne Tighe |
 | Production Stage Manager | David O'Brien |
 | Stage Manager | Stephen R Gruse |
 | Synthesizer Programmer | Randy Cohen |
-| Technical Supervisor | Christopher C Smith |
+| Technical Supervisor | Chris "Smitty" Smith, Christopher C Smith |
 | Website/Interactive Marketing | SpotCo |
 
 ## Orchestra
@@ -1186,6 +1210,7 @@ No guest appearances recorded.
 | --- | --- |
 | Acoustic/Electric Bass | Chris Lightcap |
 | Cello | Mairi Dorman Phaneuf |
+| Concert Master | Katherine Livolsi-Landau |
 | Concertmaster | Katherine Livolsi-Landau |
 | Drums | Adam Wolfe |
 | French Horn/Alto Horn | RJ Kelley |

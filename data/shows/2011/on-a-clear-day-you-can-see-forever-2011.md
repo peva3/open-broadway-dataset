@@ -378,6 +378,26 @@ people:
       role: "Vocal & Instrumental Music Arrangements"
       name: "Lawrence Yurman"
       person_id: "65415"
+    - department: "music"
+      role: "Composer"
+      name: "Burton Lane"
+      person_id: "13578"
+    - department: "music"
+      role: "Lyricist"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
+    - department: "music"
+      role: "Musical Director"
+      name: "Lawrence Yurman"
+      person_id: "65415"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Doug Besterman"
+      person_id: "25574"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Larry Blank"
+      person_id: "64649"
     - department: "writing"
       role: "bookwriter (new book)"
       name: "Peter Parnell"
@@ -414,6 +434,10 @@ people:
       role: "Assistant Choreographer"
       name: "Patrick O'Neill"
       person_id: "87243"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Scott Taylor"
+      person_id: "99071"
     - department: "design"
       role: "assistant scenic designer"
       name: "Brett J Banakis"
@@ -502,6 +526,74 @@ people:
       role: "Assistant Lighting Designer"
       name: "Paul Toben"
       person_id: "88046"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Christine Jones"
+      person_id: "17932"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kevin Adams"
+      person_id: "63579"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Edward Coco"
+      person_id: "27773"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Ryan Park"
+      person_id: "97552"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Joel Silver"
+      person_id: "56617"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Keith Caggiano"
+      person_id: "62966"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Ashley Ryan"
+      person_id: "7489"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Brett Banakis"
+      person_id: "ibdbp-brettbanakis"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Jonathan Collins"
+      person_id: "59113"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Michael Riha"
+      person_id: "pbp-michaelriha"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Patrick Bevilacqua"
+      person_id: "87147"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "David Newell"
+      person_id: "22100"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Paul Toben"
+      person_id: "88046"
+    - department: "design"
+      role: "Hair Supervisor"
+      name: "Joshua Gericke"
+      person_id: "ibdbp-joshuagericke"
   producers:
     - role: "producer"
       name: "Brannon Wiles"
@@ -642,6 +734,33 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Moving Light Programmer"
+      name: "Victor Seastone"
+      person_id: "107234"
+    - role: "Assistant Company Manager"
+      name: "Francesca De La Vega"
+      person_id: "ibdbp-francescadelavega"
+    - role: "Associate General Manager"
+      name: "Seth Marquette"
+      person_id: "99343"
+    - role: "Assistant General Manager"
+      name: "Regina Mancha"
+      person_id: "ibdbp-reginamancha"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Music Preparation"
+      name: "Anixter Rice Music Services"
+      person_id: "pbp-anixterricemusicservices"
+    - role: "Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "Press Representative"
+      name: "The Hartman Group"
+      person_id: "103794"
   orchestra:
     - instrument: "Keyboards"
       performer: "David J. Hahn"
@@ -718,6 +837,38 @@ people:
     - instrument: "Cello"
       performer: "Amy Ralske"
       person_id: "4419"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Geoff Burke"
+      person_id: "38167"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Charlie Pillow"
+      person_id: "17228"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Gregory L. Gisbert"
+      person_id: "ibdbp-gregorylgisbert"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Kevin Bryan"
+      person_id: "63602"
+      chair: null
+    - instrument: "Trombones"
+      performer: "Dion Tucker"
+      person_id: "23629"
+      chair: null
+    - instrument: "Trombones"
+      performer: "Joe Barati"
+      person_id: "56222"
+      chair: null
+    - instrument: "Violins"
+      performer: "Sylvia D'Avanzo"
+      person_id: "102628"
+      chair: null
+    - instrument: "Violins"
+      performer: "Louise Owen"
+      person_id: "69572"
       chair: null
   replacements: []
   guest_appearances: []
@@ -982,10 +1133,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestrations | Larry Blank |
+| Additional orchestrations by | Larry Blank |
 | Associate Conductor | David J. Hahn |
+| Composer | Burton Lane |
 | Conductor | Lawrence Yurman |
+| Lyricist | Alan Jay Lerner |
 | Music Director | Lawrence Yurman |
+| Musical Director | Lawrence Yurman |
 | Orchestrations | Doug Besterman |
+| Orchestrator | Doug Besterman |
 | Vocal & Instrumental Music Arrangements | Lawrence Yurman |
 | composer | Richard Rodgers |
 | lyricist | Alan Jay Lerner |
@@ -997,6 +1153,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Choreographer | Patrick O'Neill |
+| Associate Choreographed by | Scott Taylor |
 | Associate Choreographer | Scott Taylor |
 | Associate Director | Austin Regan |
 | Choreographer | JoAnn M Hunter |
@@ -1009,18 +1166,32 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design by | David Newell, Patrick Bevilacqua |
 | Assistant Costume Designer | David Newell, Patrick Bevilacqua |
+| Assistant Lighting Design by | Paul Toben |
 | Assistant Lighting Designer | Paul Toben |
+| Assistant Scenic Design by | Brett Banakis, Jonathan Collins, Michael Riha |
 | Assistant Set Designer | Brett J Banakis, Jonathan Collins, Michael Riha |
+| Associate Costume Design by | Ryan Park |
 | Associate Costume Designer | Ryan Park |
+| Associate Lighting Design by | Joel Silver |
 | Associate Lighting Designer | Joel Silver |
+| Associate Scenic Design by | Edward Coco |
 | Associate Set Designer | Edward Coco |
+| Associate Sound Design by | Keith Caggiano |
 | Associate Sound Designer | Keith Caggiano |
 | Costume Design | Catherine Zuber |
+| Costume Designer | Catherine Zuber |
+| Hair Supervisor | Joshua Gericke |
+| Hair and Wig Designer | Tom Watson |
 | Lighting Design | Kevin Adams |
+| Lighting Designer | Kevin Adams |
 | Make-Up Design | Ashley Ryan |
+| Make-up Designer | Ashley Ryan |
 | Scenic Design | Christine Jones |
+| Scenic Designer | Christine Jones |
 | Sound Design | Peter Hylenski |
+| Sound Designer | Peter Hylenski |
 | Wig & Hair Design | Tom Watson |
 | assistant scenic designer | Brett J Banakis |
 | costume designer | Catherine Zuber |
@@ -1044,20 +1215,25 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne |
-| Assistant Company Manager | Franki De La Vega |
+| Assistant Company Manager | Francesca De La Vega, Franki De La Vega |
+| Assistant General Manager | Regina Mancha |
 | Assistant Stage Manager | Steve Henry |
-| Casting | Jim Carnahan, Stephen Kopel |
+| Associate General Manager | Seth Marquette |
+| Casting | Jim Carnahan, Jim Carnahan C.S.A., Stephen Kopel |
 | Company Manager | James Lawson |
 | Dance Captain | Patrick O'Neill |
 | General Manager | The Charlotte Wilcox Company |
 | General Press Representative | The Hartman Group |
 | Marketing | Anne Rippey, Type A Marketing |
+| Moving Light Programmer | Victor Seastone |
+| Music Preparation | Anixter Rice Music Services |
 | Music Preparation Services | Anixter Rice Music Services |
-| Press Representative | Leslie Papa, Michael Hartman, Whitney Holden Gore |
+| Musical Coordinator | John Miller |
+| Press Representative | Leslie Papa, Michael Hartman, The Hartman Group, Whitney Holden Gore |
 | Production Stage Manager | Lisa Iacucci |
 | Properties Coordinator | Kathy FabianPropstar |
 | Stage Manager | Rachel Wolff |
-| Technical Supervisor | Sam Ellis |
+| Technical Supervisor | Hudson Theatrical Associates, Sam Ellis |
 | press representative | The Hartman Group |
 
 ## Orchestra
@@ -1074,9 +1250,12 @@ No guest appearances recorded.
 | Keyboards | David J. Hahn, Karl Mansfield |
 | Percussion | Javier Diaz |
 | Trombone | Dion Tucker, Joe Barati |
+| Trombones | Dion Tucker, Joe Barati |
 | Trumpet | Gregory Gisbert, Kevin Bryan |
+| Trumpets | Gregory L. Gisbert, Kevin Bryan |
 | Violin | Louise Owen, Sylvia D'Avanzo |
-| Woodwinds | Charles Pillow, Don McGeen, Tom Murray |
+| Violins | Louise Owen, Sylvia D'Avanzo |
+| Woodwinds | Charles Pillow, Charlie Pillow, Don McGeen, Geoff Burke, Tom Murray |
 
 ## Other Credits
 
@@ -1145,6 +1324,7 @@ Daisy goes to the airport, ready to return home. Her ESP powers warn her that th
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [On a Clear Day You Can See Forever](https://en.wikipedia.org/wiki/On_a_Clear_Day_You_Can_See_Forever) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/on-a-clear-day-you-can-see-forever-st-james-theatre-vault-0000013746): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/on-a-clear-day-you-can-see-forever-490538): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -300,10 +300,6 @@ people:
       name: "Gene Feist"
       person_id: "37932"
     - department: "direction"
-      role: "Assistant Director"
-      name: "Lori Wolter"
-      person_id: "68660"
-    - department: "direction"
       role: "Roundabout Director of Artistic Development/Casting"
       name: "Jim Carnahan"
       person_id: "55454"
@@ -392,11 +388,23 @@ people:
       name: "Gregory Clarke"
       person_id: "41954"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Richard Orton"
       person_id: "93027"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Scenic Design by"
+      name: "Chad Owens"
+      person_id: "15775"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Patrick Bevilacqua"
+      person_id: "87147"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Hilary Manners"
+      person_id: "46961"
+    - department: "design"
+      role: "Associate Sound Design by"
       name: "David Stephen Baker"
       person_id: "22315"
   producers:
@@ -473,6 +481,9 @@ people:
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "Voice Coach"
+      name: "Kate Maré"
+      person_id: "62080"
     - role: "Advertising"
       name: "The Eliran Murphy Group, Ltd."
       person_id: "ibdbp-theeliranmurphygroupltd"
@@ -684,7 +695,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Director | Lori Wolter, Lori Wolter Hudson |
+| Assistant Director | Lori Wolter Hudson |
 | Director | David Grindley |
 | Roundabout Artistic Director | Todd Haimes |
 | Roundabout Associate Artistic Director | Scott Ellis |
@@ -710,13 +721,17 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Costume Design | Patrick Bevilacqua |
+| Associate Costume Design by | Patrick Bevilacqua |
 | Associate Lighting Design | Hilary Manners |
+| Associate Lighting Design by | Hilary Manners |
 | Associate Scenic Design | Chad Owens |
-| Associate Sound Design | David S Baker, David Stephen Baker |
+| Associate Scenic Design by | Chad Owens |
+| Associate Sound Design | David S Baker |
+| Associate Sound Design by | David Stephen Baker |
 | Costume Design | Jonathan Fensom |
 | Costume Designer | Jonathan Fensom |
 | Hair Design | Richard Orton |
-| Hair and Wig Design by | Richard Orton |
+| Hair and Wig Designer | Richard Orton |
 | Lighting Design | Jason Taylor |
 | Lighting Designer | Jason Taylor |
 | Scenic Designer | Jonathan Fensom |
@@ -754,7 +769,7 @@ No music credits recorded.
 | Roundabout General Manager | Sydney Beers |
 | Roundabout Technical Supervisor | Steve Beers |
 | Stage Manager | David Sugarman |
-| Voice Coach | Kate Wilson |
+| Voice Coach | Kate Maré, Kate Wilson |
 | advertising | Inc. Spotco |
 | company manager | Nichole Jennino |
 | dialect coach | Majella Hurley |

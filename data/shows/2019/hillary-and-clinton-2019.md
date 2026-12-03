@@ -171,19 +171,19 @@ people:
       name: "Leon Rothenberg"
       person_id: "66264"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "David Arsenault"
       person_id: "ibdbp-davidarsenault"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Richard Schurkamp"
       person_id: "93127"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Craig Stelzenmuller"
       person_id: "19997"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Josh Millican"
       person_id: "pbp-joshmillican"
   producers:
@@ -278,12 +278,12 @@ people:
     - role: "Production Photographer"
       name: "Julieta Cervantes"
       person_id: "pbp-julietacervantes"
+    - role: "Moving Light Programmer"
+      name: "Marc Polimeni"
+      person_id: "72042"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
-    - role: "Press Representative"
-      name: "DKC/O&M"
-      person_id: "ibdbp-dkcom"
     - role: "Advertising"
       name: "BLT Communications, Inc."
       person_id: "ibdbp-bltcommunicationsinc"
@@ -544,13 +544,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Costume Design | Richard Schurkamp |
+| Associate Costume Design by | Richard Schurkamp |
 | Associate Costume Designer | Richard Schurkamp |
-| Associate Lighting Design | Craig Stelzenmuller |
+| Associate Lighting Design by | Craig Stelzenmuller |
 | Associate Lighting Designer | Craig Stelzenmuller |
-| Associate Scenic Design | David Arsenault |
+| Associate Scenic Design by | David Arsenault |
 | Associate Scenic Designer | David L. Arsenault |
-| Associate Sound Design | Josh Millican |
+| Associate Sound Design by | Josh Millican |
 | Associate Sound Designer | Josh Millican |
 | Costume Design | Rita Ryack |
 | Costume Designer | Rita Ryack |
@@ -584,7 +584,8 @@ No music credits recorded.
 | Company Manager | Christopher Taggart |
 | General Manager | Joey+Parnes+Productions |
 | General Press Representative | DKC/O&amp;M |
-| Press Representative | DKC/O&M, Marie Bshara, Rick Miramontez |
+| Moving Light Programmer | Marc Polimeni |
+| Press Representative | Marie Bshara, Rick Miramontez |
 | Production Manager | Aurora Productions |
 | Production Photographer | Julieta Cervantes |
 | Production Props Supervisor | Ray Wetmore |

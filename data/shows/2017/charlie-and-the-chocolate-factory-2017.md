@@ -534,7 +534,7 @@ people:
       name: "Marc Shaiman"
       person_id: "72057"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Doug Besterman"
       person_id: "25574"
     - department: "music"
@@ -587,6 +587,10 @@ people:
       person_id: "pbp-stephenkaliski"
     - department: "direction"
       role: "Associate Choreographer"
+      name: "Alison Solomon"
+      person_id: "3610"
+    - department: "direction"
+      role: "Associate Choreographed by"
       name: "Alison Solomon"
       person_id: "3610"
     - department: "direction"
@@ -698,7 +702,7 @@ people:
       name: "Andrew Keister"
       person_id: "4733"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Campbell Young Associates"
       person_id: "14111"
     - department: "design"
@@ -706,43 +710,43 @@ people:
       name: "Campbell Young Associates"
       person_id: "14111"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Nancy Thun"
       person_id: "83600"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Rory Powers"
       person_id: "95897"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Craig Stelzenmuller"
       person_id: "19997"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Josh Liebert"
       person_id: "60312"
     - department: "design"
-      role: "Associate Projection Design"
+      role: "Associate Projection Design by"
       name: "Simon Harding"
       person_id: "pbp-simonharding"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Rachel Attridge"
       person_id: "90824"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Ken Wills"
       person_id: "pbp-kenwills"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Ken Elliott"
       person_id: "63155"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Rob Sambrato"
       person_id: "93625"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Tracy Cowit"
       person_id: "pbp-tracycowit"
   producers:
@@ -867,15 +871,24 @@ people:
     - role: "Marketing Direction"
       name: "The GROner Group"
       person_id: "pbp-thegronergroup"
+    - role: "Lighting Programmer"
+      name: "Marc Polimeni"
+      person_id: "72042"
+    - role: "Video Programmer"
+      name: "Matt Houstle"
+      person_id: "ibdbp-matthoustle"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "Casting"
       name: "Rachel Hoffman CSA"
       person_id: "90847"
-    - role: "Press Representative"
-      name: "Polk  Co"
-      person_id: "90270"
+    - role: "Children's Vocal Coach"
+      name: "Chris York"
+      person_id: "pbp-chrisyork"
   orchestra:
     - instrument: "Keyboard"
       performer: "Nate Patten"
@@ -960,6 +973,10 @@ people:
     - instrument: "Trombone"
       performer: "Nate Mayland"
       person_id: "ibdbp-natemayland"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Cenovia Cummins"
+      person_id: "15747"
       chair: null
     - instrument: "Keyboards"
       performer: "Nate Patten"
@@ -1449,10 +1466,10 @@ No guest appearances recorded.
 | Composer | Marc Shaiman |
 | Conductor | Nate Patten, Nicholas Skilbeck |
 | Lyricist | Marc Shaiman, Scott Wittman |
-| Music orchestrated by | Doug Besterman |
 | Musical Director | Nicholas Skilbeck |
 | Musical Supervisor | Nicholas Skilbeck |
 | Orchestrations | Doug Besterman |
+| Orchestrator | Doug Besterman |
 | composer | Scott Wittman |
 | orchestrator | Doug Besterman |
 
@@ -1460,6 +1477,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Alison Solomon |
 | Associate Choreographer | Alison Solomon |
 | Associate Director | Matt Lenz |
 | Choreographer | Joshua Bergasse |
@@ -1473,24 +1491,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Rachel Attridge |
+| Assistant Costume Design by | Rachel Attridge |
 | Assistant Costume Designer | Rachel Attridge |
-| Assistant Lighting Design | Ken Elliott, Ken Wills, Rob Sambrato |
+| Assistant Lighting Design by | Ken Elliott, Ken Wills, Rob Sambrato |
 | Assistant Lighting Designer | Ken Elliott, Ken Wills, Robert Sambrato |
-| Assistant Sound Design | Tracy Cowit |
+| Assistant Sound Design by | Tracy Cowit |
 | Assistant Sound Designer | Tracy Cowit |
-| Associate Costume Design | Rory Powers |
+| Associate Costume Design by | Rory Powers |
 | Associate Costume Designer | Rory Powers |
-| Associate Lighting Design | Craig Stelzenmuller |
+| Associate Lighting Design by | Craig Stelzenmuller |
 | Associate Lighting Designer | Craig Stelzenmuller |
-| Associate Projection Design | Simon Harding |
+| Associate Projection Design by | Simon Harding |
 | Associate Projection Designer | Simon Harding |
-| Associate Scenic Design | Nancy Thun |
+| Associate Scenic Design by | Nancy Thun |
 | Associate Scenic Designer | Nancy Thun |
-| Associate Sound Design | Josh Liebert |
+| Associate Sound Design by | Josh Liebert |
 | Associate Sound Designer | Josh Liebert |
 | Costume Designer | Mark Thompson |
-| Hair and Wig Design by | Campbell Young Associates |
+| Hair and Wig Designer | Campbell Young Associates |
 | Hair, Wigs and Makeup | Campbell Young Associates |
 | Lighting Design | Japhy Weideman |
 | Lighting Designer | Japhy Weideman |
@@ -1527,19 +1545,23 @@ No guest appearances recorded.
 | Associate Company Manager | Jason Haft |
 | Associate General Manager | Jalaina Ross |
 | Casting | Rachel Hoffman, Rachel Hoffman CSA, Telsey + Company |
+| Children's Vocal Coach | Chris York |
 | Company Manager | Jason Haft, Marc Borsak |
 | Dance Captain | Kristin Piro |
 | Dialect Coach | Kate Wilson |
 | Digital Marketing | Situation Interactive |
 | General Manager | Foresight Theatrical, Mark Shacket |
 | General Press Representative | Polk &amp; Co. |
+| Lighting Programmer | Marc Polimeni |
 | Marketing Direction | On the Rialto, The GROner Group |
-| Press Representative | Colgan McNeil, Matt Polk, Molly Wyatt, Polk  Co, Wayne Wolfe |
+| Musical Coordinator | John Miller |
+| Press Representative | Colgan McNeil, Matt Polk, Molly Wyatt, Wayne Wolfe |
 | Production Manager | Juniper Street Productions |
 | Production Photographer | Joan Marcus |
 | Production Properties Supervisor | Buist Bickley |
 | Production Stage Manager | Michael J Passaro |
 | Stage Manager | Pat Sosnow |
+| Video Programmer | Matt Houstle |
 | casting | Telsey + Company |
 | production properties supervisor | Buist Bickley |
 
@@ -1549,6 +1571,7 @@ No guest appearances recorded.
 | --- | --- |
 | Bass | Steve Millhouse |
 | Cello | Stephanie Cummins |
+| Concert Master | Cenovia Cummins |
 | Concertmaster | Cenovia Cummins |
 | Drums | Warren Odze |
 | French Horn | Kyle Hoyt |

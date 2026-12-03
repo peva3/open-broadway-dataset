@@ -783,6 +783,14 @@ people:
       name: "Greg Backstrom"
       person_id: "41875"
     - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Vince Pesce"
+      person_id: "107385"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "David Eggers"
+      person_id: "21695"
+    - department: "direction"
       role: "Roundabout Director of Marketing and Sales Promotion"
       name: "David B Steffen"
       person_id: "21512"
@@ -895,7 +903,7 @@ people:
       name: "Brian Ronan"
       person_id: "12938"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
     - department: "design"
@@ -903,27 +911,27 @@ people:
       name: "Angelina Avallone"
       person_id: "5008"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Sara Jean Tosetti"
       person_id: "98633"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Paul Toben"
       person_id: "88046"
     - department: "design"
-      role: "Associate Hair and Wig Design"
+      role: "Associate Hair and Wig Design by"
       name: "Giovanna Calabretta"
       person_id: "40659"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Erica Hemminger"
       person_id: "31299"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "John Emmett O'Brien"
       person_id: "57391"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Gina Scherr"
       person_id: "40603"
   producers:
@@ -1060,6 +1068,18 @@ people:
     - role: "Company Manager"
       name: "Karl Baudendistel"
       person_id: "61878"
+    - role: "Moving Light Programmer"
+      name: "Josh Weitzman"
+      person_id: "60331"
+    - role: "Assistant Company Manager"
+      name: "David Solomon"
+      person_id: "22299"
+    - role: "Technical Supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
+    - role: "Music Preparation"
+      name: "Emily Grishman Music Preparation / Katharine Edmonds / Emily Grishman"
+      person_id: "ibdbp-emilygrishmanmusicpreparationkatharineedmondsemilygrishman"
     - role: "General Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -2365,7 +2385,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | David Eggers |
 | Assistant Choreographer | David Eggers |
+| Associate Choreographed by | Vince Pesce |
 | Associate Choreographer | Vince Pesce |
 | Associate Director | Marc Bruni |
 | Choreographer | Kathleen Marshall |
@@ -2392,22 +2414,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Gina Scherr |
+| Assistant Lighting Design by | Gina Scherr |
 | Assistant Lighting Designer | Gina Scherr |
-| Assistant Scenic Design | Erica Hemminger |
+| Assistant Scenic Design by | Erica Hemminger |
 | Assistant Set Designer | Erica Hemminger |
-| Assistant Sound Design | John Emmett O'Brien |
+| Assistant Sound Design by | John Emmett O'Brien |
 | Assistant Sound Designer | John Emmett O'Brien |
-| Associate Costume Design | Sara Jean Tosetti |
+| Associate Costume Design by | Sara Jean Tosetti |
 | Associate Costume Designer | Sara Jean Tosetti |
-| Associate Hair and Wig Design | Giovanna Calabretta |
-| Associate Lighting Design | Paul Toben |
+| Associate Hair and Wig Design by | Giovanna Calabretta |
+| Associate Lighting Design by | Paul Toben |
 | Associate Lighting Designer | Paul Toben |
 | Associate Wig and Hair Designer | Giovanna Calabretta |
 | Costume Design | Martin Pakledinaz |
 | Costume Designer | Martin Pakledinaz |
 | Hair & Wig Design | Paul Huntley |
-| Hair and Wig Design by | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Peter Kaczorowski |
 | Lighting Designer | Peter Kaczorowski |
 | Make-Up Design | Angelina Avallone |
@@ -2442,7 +2464,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
-| Assistant Company Manager | Dave Solomon |
+| Assistant Company Manager | Dave Solomon, David Solomon |
 | Assistant Dance Captain | Justin Greer |
 | Assistant Stage Manager | Rachel Bauder |
 | Casting | Jim Carnahan, Stephen Kopel |
@@ -2450,6 +2472,8 @@ No guest appearances recorded.
 | Dance Captain | Jennifer Savelli |
 | General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Interactive Marketing | Situation Interactive |
+| Moving Light Programmer | Josh Weitzman |
+| Music Preparation | Emily Grishman Music Preparation / Katharine Edmonds / Emily Grishman |
 | Musical Coordinator | Seymour Red Press |
 | Press Representative | Adrian Bryan Brown, Amanda De Souza, Amy Kass, Jessica Johnson, Matt Polk, Seena Hodges |
 | Production Stage Manager | Peter Hanson |
@@ -2458,6 +2482,7 @@ No guest appearances recorded.
 | Roundabout Technical Supervisor | Steve Beers |
 | Stage Manager | Jon Krause |
 | Synthesizer Programmer | Bruce Samuels |
+| Technical Supervisor | Steve Beers |
 | advertising | Inc. Spotco |
 | assistant company manager | David Solomon |
 | assistant dance captain | Justin Greer |

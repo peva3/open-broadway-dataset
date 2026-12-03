@@ -372,7 +372,7 @@ people:
       name: "Howard Ashman"
       person_id: "47350"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Danny Troob"
       person_id: "21214"
     - department: "music"
@@ -383,10 +383,6 @@ people:
       role: "Music Supervisor"
       name: "Michael Kosarin"
       person_id: "78859"
-    - department: "music"
-      role: "Assistant Conductor"
-      name: "Georgia Stitt"
-      person_id: "39759"
     - department: "writing"
       role: "source material (based on screenplay)"
       name: "Charles Griffith"
@@ -431,6 +427,10 @@ people:
       role: "Assistant Director"
       name: "Marc Bruni"
       person_id: "71986"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Vince Pesce"
+      person_id: "107385"
     - department: "design"
       role: "make-up designer"
       name: "Angelina Avallone"
@@ -576,7 +576,7 @@ people:
       name: "T Richard Fitzgerald"
       person_id: "102831"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Robert Charles Vallance"
       person_id: "95034"
     - department: "design"
@@ -584,55 +584,55 @@ people:
       name: "Angelina Avallone"
       person_id: "5008"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Orit Jacoby Carroll"
       person_id: "86143"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Tobin Ost"
       person_id: "105186"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Nicholas Keslake"
       person_id: "pbp-nicholaskeslake"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Heesoo Kim"
       person_id: "44923"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Matt Schultz"
       person_id: "76627"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Tom Beall"
       person_id: "105292"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Patrick Chevillot"
       person_id: "87157"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Paul Spadone"
       person_id: "88006"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Vivien Leone"
       person_id: "108228"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Michael Jones"
       person_id: "78820"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Carolyn Wong"
       person_id: "15072"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Carl Casella"
       person_id: "14242"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Domonic Sack"
       person_id: "23896"
   producers:
@@ -723,21 +723,6 @@ people:
     - role: "Original Producer at the Orpheum Theatre, NYC"
       name: "The Shubert Organization"
       person_id: "103908"
-    - role: "Producer"
-      name: "Rick Steiner/John & Bonnie Osher"
-      person_id: "ibdbp-ricksteinerjohnbonnieosher"
-    - role: "Associate Producer"
-      name: "HoriPro/Tokyo Broadcasting System"
-      person_id: "ibdbp-horiprotokyobroadcastingsystem"
-    - role: "Associate Producer"
-      name: "Zemiro"
-      person_id: "ibdbp-zemiro"
-    - role: "Associate Producer"
-      name: "M. Swinsky/M. Fuchs"
-      person_id: "ibdbp-mswinskymfuchs"
-    - role: "Associate Producer"
-      name: "Judith Marinoff Cohn"
-      person_id: "ibdbp-judithmarinoffcohn"
   crew:
     - role: "stage manager"
       name: "Adam John Hunter"
@@ -835,6 +820,15 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Automated Light Programmer"
+      name: "Aland Henderson"
+      person_id: "1974"
+    - role: "Automated Light Programmer"
+      name: "William McLachlan"
+      person_id: "ibdbp-williammclachlan"
+    - role: "Synthesizer Programmer"
+      name: "Henry Aronson"
+      person_id: "45987"
     - role: "Casting"
       name: "Bernard Telsey Casting, Inc."
       person_id: "ibdbp-bernardtelseycastinginc"
@@ -847,6 +841,9 @@ people:
     - role: "Promotions / Marketing"
       name: "TMG - The Marketing Group"
       person_id: "pbp-tmgthemarketinggroup"
+    - role: "Production Assistant"
+      name: "Justin Scribner"
+      person_id: "61599"
   orchestra:
     - instrument: "musician"
       performer: "David Spier"
@@ -1449,16 +1446,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Conductor | Georgia Stitt |
 | Associate Conductor | John Samorian |
 | Composer | Alan Menken |
 | Conductor | Henry Aronson |
 | Lyricist | Howard Ashman |
 | Music Supervisor | Michael Kosarin |
-| Music orchestrated by | Danny Troob |
 | Musical Director | Henry Aronson |
 | Musical Supervisor | Michael Kosarin |
 | Orchestrations | Danny Troob |
+| Orchestrator | Danny Troob |
 | Original Orchestrations | Robby Merkin |
 | Original Orchestrations by | Robby Merkin |
 | Original Vocal Arrangements | Robert Billig |
@@ -1472,6 +1468,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Marc Bruni |
+| Associate Choreographed by | Vince Pesce |
 | Associate Choreographer | Vince Pesce |
 | Choreographer | Kathleen Marshall |
 | Director | Jerry Zaks |
@@ -1484,23 +1481,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Patrick Chevillot, Paul Spadone |
+| Assistant Costume Design by | Patrick Chevillot, Paul Spadone |
 | Assistant Costume Designer | Patrick Chevillot, Paul Spadone |
-| Assistant Lighting Design | Carolyn Wong, Michael Jones |
+| Assistant Lighting Design by | Carolyn Wong, Michael Jones |
 | Assistant Lighting Designer | Carolyn Wong, Michael Jones |
-| Assistant Scenic Design | Heesoo Kim, Matt Schultz, Nicholas Keslake, Tobin Ost |
+| Assistant Scenic Design by | Heesoo Kim, Matt Schultz, Nicholas Keslake, Tobin Ost |
 | Assistant Set Designer | Heesoo Kim, Matt Schultz, Nicholas Keslake, Tobin Ost |
-| Associate Costume Design | Tom Beall |
+| Associate Costume Design by | Tom Beall |
 | Associate Costume Designer | Thomas M Beall |
-| Associate Lighting Design | Vivien Leone |
+| Associate Lighting Design by | Vivien Leone |
 | Associate Lighting Designer | Vivien Leone |
-| Associate Scenic Design | Orit Jacoby Carroll |
+| Associate Scenic Design by | Orit Jacoby Carroll |
 | Associate Set Designer | Orit Jacoby Carroll |
-| Associate Sound Design | Carl Casella, Domonic Sack |
+| Associate Sound Design by | Carl Casella, Domonic Sack |
 | Associate Sound Designer | Carl Casella, Domonic Sack |
 | Costume Design | William Ivey Long |
 | Costume Designer | William Ivey Long |
-| Hair and Wig Design by | Robert Charles Vallance |
+| Hair and Wig Designer | Robert Charles Vallance |
 | Lighting Design | Donald Holder |
 | Lighting Designer | Donald Holder |
 | Make-Up Design | Angelina Avallone |
@@ -1528,10 +1525,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Clear Channel Entertainment, Endgame Entertainment, HoriPro, Inc., HoriPro/Tokyo Broadcasting System, Judith Marinoff, Judith Marinoff Cohn, M. Swinsky/M. Fuchs, Michael Fuchs, Morton Swinsky, Rhoda Mayerson, Tokyo Broadcasting System Intl., Inc., Zemiro, Zemiro/RiseOn Inc. |
+| Associate Producer | Clear Channel Entertainment, Endgame Entertainment, HoriPro, Inc., Judith Marinoff, Michael Fuchs, Morton Swinsky, Rhoda Mayerson, Tokyo Broadcasting System Intl., Inc., Zemiro/RiseOn Inc. |
 | Original Producer | WPA Theatre |
 | Original Producer at the Orpheum Theatre, NYC | Cameron Mackintosh, The Shubert Organization |
-| Producer | Amy Danis, Bonnie Osher, Douglas L. Meyer, Frederic H Mayerson, James D Stern, John Osher, Marc Routh, Mark Johannes, Richard Frankel, Rick Steiner, Rick Steiner/John & Bonnie Osher, Simone Genatt Haft, Steven Baruch, Tom Viertel |
+| Producer | Amy Danis, Bonnie Osher, Douglas L. Meyer, Frederic H Mayerson, James D Stern, John Osher, Marc Routh, Mark Johannes, Richard Frankel, Rick Steiner, Simone Genatt Haft, Steven Baruch, Tom Viertel |
 | associate producer | Morton Swinsky |
 | producer | Thomas Viertel |
 | producer (in association with) | Frederic H Mayerson |
@@ -1544,6 +1541,7 @@ No guest appearances recorded.
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Claudia Lynch |
 | Associate Company Manager | Grant A Rice |
+| Automated Light Programmer | Aland Henderson, William McLachlan |
 | Casting | Bernard Telsey, Bernard Telsey Casting, Inc. |
 | Company Manager | Sammy Ledbetter |
 | Dance Captain | Carla J Hargrove |
@@ -1552,11 +1550,13 @@ No guest appearances recorded.
 | Music Preparation | Miller Music Services |
 | Musical Coordinator | John Miller |
 | Press Representative | Barlow Hartman Public Relations, Jeremy Shaffer, John Barlow, Michael Hartman |
+| Production Assistant | Justin Scribner |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | Karen Armstrong |
 | Promotions / Marketing | TMG - The Marketing Group |
 | Promotions/Marketing | TMG - The Marketing Group |
 | Stage Manager | Adam John Hunter |
+| Synthesizer Programmer | Henry Aronson |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Claudia Lynch |
 | associate company manager | Grant A Rice |

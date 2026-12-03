@@ -599,21 +599,57 @@ people:
       name: "David Van+Tieghem"
       person_id: "22374"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Tom Watson"
       person_id: "105667"
     - department: "design"
-      role: "Make Up & Prosthetics Designer"
+      role: "Prosthetics Designer"
       name: "Todd Kleitsch"
       person_id: "105236"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Scenic Design by"
+      name: "Frank McCullough"
+      person_id: "35747"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Hilary Manners"
+      person_id: "46961"
+    - department: "design"
+      role: "Associate Lighting Design by"
       name: "Michael P Jones"
       person_id: "79038"
     - department: "design"
       role: "Associate Lighting Designer/ Moving Lights"
       name: "Warren Flynn"
       person_id: "109503"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Lauren Alvarez"
+      person_id: "65057"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Robert Jay Braun"
+      person_id: "94306"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Christine Peters"
+      person_id: "17964"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Colleen Kesterson"
+      person_id: "19359"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Sky Switser"
+      person_id: "100399"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Abby Taylor Redmond"
+      person_id: "pbp-abbytaylorredmond"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "David Stollings"
+      person_id: "22320"
   producers:
     - role: "producer"
       name: "Jon B Platt"
@@ -1075,19 +1111,24 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Abby Taylor Redmond, Colleen Kesterson, Sky Switser |
+| Assistant Costume Design by | Abby Taylor Redmond, Colleen Kesterson, Sky Switser |
 | Assistant Scenic Design | Christine Peters, Lauren Alvarez, Robert Jay Braun |
+| Assistant Scenic Design by | Christine Peters, Lauren Alvarez, Robert Jay Braun |
 | Assistant Sound Design | David Stollings |
-| Associate Lighting Design | Hilary Manners, Michael Jones, Michael P Jones |
+| Assistant Sound Design by | David Stollings |
+| Associate Lighting Design | Hilary Manners, Michael Jones |
+| Associate Lighting Design by | Hilary Manners, Michael P Jones |
 | Associate Lighting Design/Moving Lights | Warren Flynn |
 | Associate Lighting Designer/ Moving Lights | Warren Flynn |
 | Associate Scenic Design | Frank McCullough |
+| Associate Scenic Design by | Frank McCullough |
 | Costume Design | Gregory Gale |
 | Costume Designer | Gregory Gale |
 | Hair Design | Tom Watson |
-| Hair and Wig Design by | Tom Watson |
+| Hair and Wig Designer | Tom Watson |
 | Lighting Design | Donald Holder |
 | Lighting Designer | Donald Holder |
-| Make Up & Prosthetics Designer | Todd Kleitsch |
+| Prosthetics Designer | Todd Kleitsch |
 | Scenic Design | Tom Pye |
 | Scenic Designer | Tom Pye |
 | Sound Design | David Van+Tieghem |

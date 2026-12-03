@@ -305,27 +305,27 @@ people:
       name: "Rui Rita"
       person_id: "96857"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "David Barber"
       person_id: "21519"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Kevin Brainerd"
       person_id: "63598"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Ben Krall"
       person_id: "9236"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Christopher Cronin"
       person_id: "18047"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Bridget O'Connor"
       person_id: "12989"
   producers:
@@ -636,20 +636,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Sound Design | Bridget O'Connor |
+| Assistant Sound Design by | Bridget O'Connor |
 | Assistant Sound Designer | Bridget O'Connor |
-| Associate Costume Design | Kevin Brainerd |
+| Associate Costume Design by | Kevin Brainerd |
 | Associate Costume Designer | Kevin Brainerd |
-| Associate Lighting Design | Ben Krall |
+| Associate Lighting Design by | Ben Krall |
 | Associate Lighting Designer | Ben Krall |
-| Associate Scenic Design | David Barber |
+| Associate Scenic Design by | David Barber |
 | Associate Set Designer | David Barber |
-| Associate Sound Design | Christopher Cronin |
+| Associate Sound Design by | Christopher Cronin |
 | Associate Sound Designer | Christopher Cronin |
 | Costume Design | David C Woolard |
 | Costume Designer | David C Woolard |
 | Hair and Wig Design | Paul Huntley |
-| Hair and Wig Design by | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Rui Rita |
 | Lighting Designer | Rui Rita |
 | Scenic Design | Jeff Cowie |

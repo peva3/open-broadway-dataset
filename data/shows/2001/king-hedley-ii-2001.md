@@ -352,6 +352,9 @@ people:
     - role: "Promotions"
       name: "The Walton Group"
       person_id: "103955"
+    - role: "Technical Supervisor"
+      name: "Unitech"
+      person_id: "106378"
     - role: "Press Representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
@@ -812,6 +815,7 @@ No music credits recorded.
 | Production Stage Manager | Diane DiVita |
 | Promotions | The Walton Group |
 | Stage Manager | Cynthia Kocher |
+| Technical Supervisor | Unitech |
 | advertising | Inc. Serino Coyne |
 | casting | Barry Moss |
 | company manager | Chris Morey |

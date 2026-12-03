@@ -630,7 +630,7 @@ people:
       name: "Leslie Bricusse"
       person_id: "66657"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Billy Byers"
       person_id: "11476"
     - department: "music"
@@ -701,6 +701,14 @@ people:
       role: "Director of Promotions and Sponsorship"
       name: "Keith Hurd"
       person_id: "62987"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Cynthia Onrubia"
+      person_id: "20226"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Sarah Miles"
+      person_id: "98774"
     - department: "direction"
       role: "Fight Staging by"
       name: "BH Barry"
@@ -838,29 +846,45 @@ people:
       name: "Michael John"
       person_id: "78816"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Sound Design by"
+      name: "Janet Smith"
+      person_id: "52948"
+    - department: "design"
+      role: "Assistant Scenic Design by"
       name: "Thomas Peter Sarr"
       person_id: "104702"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "David Peterson"
       person_id: "22136"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Douglas Huszti"
       person_id: "25695"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Associate Costume Design by"
+      name: "Frank Krenz"
+      person_id: "35646"
+    - department: "design"
+      role: "Assistant Costume Design by"
       name: "Elizabeth Hope Clancy"
       person_id: "29609"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
+      name: "Daniele Hollywood"
+      person_id: "21107"
+    - department: "design"
+      role: "Assistant Costume Design by"
       name: "Emma Stevenson"
       person_id: "30909"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "David J. Lander"
       person_id: "ibdbp-davidjlander"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Jeffrey Whitsett"
+      person_id: "54368"
   producers:
     - role: "producer (co-producer)"
       name: "Jeff Rowland"
@@ -1028,9 +1052,9 @@ people:
     - role: "General Manager"
       name: "Niko Associates, Inc. (Manny Kladitis, Founder and President)"
       person_id: "ibdbp-nikoassociatesincmannykladitisfounderandpresident"
-    - role: "National Press Representative"
-      name: "Peter Cromarty & Company"
-      person_id: "ibdbp-petercromartycompany"
+    - role: "Production Supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "Press Account Representative"
       name: "Bill Klemm"
       person_id: "11179"
@@ -1128,6 +1152,10 @@ people:
     - instrument: "Woodwinds"
       performer: "John Campo"
       person_id: "57068"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Dale Stuckenbruck"
+      person_id: "20546"
       chair: null
     - instrument: "Violin"
       performer: "Karen M. Karlsrud"
@@ -2041,9 +2069,9 @@ No guest appearances recorded.
 | Incidental Music | David Krane |
 | Incidental music by | David Krane |
 | Lyricist | Leslie Bricusse |
-| Music orchestrated by | Billy Byers |
 | Musical Director | Ian Fraser |
 | Orchestrations | Bill Byers |
+| Orchestrator | Billy Byers |
 | Vocal Arrangements | Ian Fraser |
 | Vocal arrangements by | Ian Fraser |
 | associate conductor | Ethyl Will |
@@ -2059,6 +2087,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Cynthia Onrubia, Sarah Miles |
 | Assistant Choreographer | Cynthia Onrubia, Sarah Miles |
 | Assistant Director | Kirsten Sanderson |
 | Choreographer | Rob Marshall |
@@ -2076,12 +2105,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Daniele Hollywood, Elizabeth Hope Clancy, Emma Stevenson |
-| Assistant Lighting Design | David J. Lander, David Lander, Jeffrey Whitsett |
-| Assistant Scenic Design | Atkin Pace, David Peterson, Douglas Huszti, Thomas Peter Sarr |
+| Assistant Costume Design | Daniele Hollywood |
+| Assistant Costume Design by | Daniele Hollywood, Elizabeth Hope Clancy, Emma Stevenson |
+| Assistant Lighting Design | David Lander, Jeffrey Whitsett |
+| Assistant Lighting Design by | David J. Lander, Jeffrey Whitsett |
+| Assistant Scenic Design | Atkin Pace, David Peterson, Douglas Huszti |
+| Assistant Scenic Design by | Thomas Peter Sarr |
 | Assistant Sound Design | Janet Smith |
+| Assistant Sound Design by | Janet Smith |
 | Associate Costume Design | Frank Krenz |
-| Associate Scenic Design | David Peterson, Douglas Huszti |
+| Associate Costume Design by | Frank Krenz |
+| Associate Scenic Design by | David Peterson, Douglas Huszti |
 | Costume Design | Willa Kim |
 | Costume Designer | Willa Kim |
 | Hair Design | Michael John |
@@ -2132,12 +2166,12 @@ No guest appearances recorded.
 | Dance Captain | Mark S Hoebee, Rob Ashford |
 | General Manager | Niko Associates, Inc. (Manny Kladitis, Founder and President), Niko Companies, Ltd. |
 | Musical Coordinator | John Miller |
-| National Press Representative | Cromarty and Company, Peter Cromarty & Company |
+| National Press Representative | Cromarty and Company |
 | Press Account Representative | Bill Klemm, Hugh Hayes |
 | Press Representative | Bill Klemm, Hugh Hayes |
 | Production Company Manager | Alexander Holt |
 | Production Stage Manager | Arturo E Porazzi |
-| Production Supervisor | Arthur P Siccardi |
+| Production Supervisor | Arthur P Siccardi, Arthur Siccardi |
 | Stage Manager | Bonnie L Becker |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Carl Pasbjerg |
@@ -2160,6 +2194,7 @@ No guest appearances recorded.
 | Accordion | Charlie Giordano |
 | Bass | Richard Sarpola |
 | Cello | Diane Barere |
+| Concert Master | Dale Stuckenbruck |
 | Concertmaster | Dale Stuckenbruck |
 | Drums | Perry Cavari |
 | Guitar | Bob Rose |

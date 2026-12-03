@@ -288,15 +288,15 @@ people:
       name: "Michael Roth"
       person_id: "79129"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Stacey Galloway"
       person_id: "100740"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "John Demous"
       person_id: "57259"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Cricket S Myers"
       person_id: "20033"
   producers:
@@ -652,11 +652,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Stacey Galloway |
+| Assistant Costume Design by | Stacey Galloway |
 | Assistant Costume Designer | Stacey Galloway |
-| Assistant Lighting Design | John Demous |
+| Assistant Lighting Design by | John Demous |
 | Assistant Lighting Designer | John Demous |
-| Assistant Sound Design | Cricket S Myers |
+| Assistant Sound Design by | Cricket S Myers |
 | Assistant Sound Designer | Cricket S Myers |
 | Costume Design | Jess Goldstein |
 | Costume Designer | Jess Goldstein |

@@ -246,13 +246,29 @@ people:
       name: "Jon Weston"
       person_id: "59075"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "David Brian Brown"
       person_id: "21564"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Larry Gruber"
       person_id: "64710"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Brian J Bustos"
+      person_id: "12878"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Josh Epstein"
+      person_id: "60299"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Kristina Kloss"
+      person_id: "64173"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Jason Strangfeld"
+      person_id: "53194"
   producers:
     - role: "producer"
       name: "Bill Kenwright"
@@ -336,6 +352,9 @@ people:
     - role: "Press Representative"
       name: "Philip+Rinaldi+Publicity"
       person_id: "89827"
+    - role: "Dialect Coach"
+      name: "Kate Maré"
+      person_id: "62080"
     - role: "Advertising"
       name: "The Eliran Murphy Group, Ltd."
       person_id: "ibdbp-theeliranmurphygroupltd"
@@ -574,14 +593,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Scenic Design | Larry Gruber |
+| Assistant Scenic Design by | Larry Gruber |
 | Associate Costume Design | Brian J Bustos |
+| Associate Costume Design by | Brian J Bustos |
 | Associate Lighting Design | Josh Epstein, Kristina Kloss |
+| Associate Lighting Design by | Josh Epstein, Kristina Kloss |
 | Associate Sound Design | Jason Strangfeld |
+| Associate Sound Design by | Jason Strangfeld |
 | Costume Design | Tom Pye |
 | Costume Designer | Tom Pye |
 | Hair Design | David Brian Brown |
-| Hair and Wig Design by | David Brian Brown |
+| Hair and Wig Designer | David Brian Brown |
 | Lighting Design | Natasha Katz |
 | Lighting Designer | Natasha Katz |
 | Scenic Design | Tom Pye |
@@ -612,7 +634,7 @@ No guest appearances recorded.
 | Advertising | Eliran Murphy Group, Jon Bierman, The Eliran Murphy Group, Ltd. |
 | Casting | Bonnie Grisan, Pat McCorkle |
 | Company Manager | Kimberly Kelley |
-| Dialect Coach | Kate Wilson |
+| Dialect Coach | Kate Maré, Kate Wilson |
 | General Manager | RichardsCliman Inc |
 | General Press Representative | Philip Rinaldi |
 | Marketing | HHC Marketing, Hugh Hysell Communications |

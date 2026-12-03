@@ -119,6 +119,10 @@ people:
       role: "Dramaturg"
       name: "Sarah Lunnie"
       person_id: "pbp-sarahlunnie"
+    - department: "writing"
+      role: "Writer"
+      name: "Bess Wohl"
+      person_id: "10156"
     - department: "direction"
       role: "director"
       name: "Leigh Silverman"
@@ -155,6 +159,18 @@ people:
       role: "Developed In Association With, Artistic Director of The Williamstown Theatre Festival"
       name: "Mandy Greenfield"
       person_id: "71853"
+    - department: "direction"
+      role: "2ST Associate Artistic Director"
+      name: "Christie Evangelisto"
+      person_id: "pbp-christieevangelisto"
+    - department: "direction"
+      role: "2ST Director of Finance"
+      name: "Samuel J. Bellinger"
+      person_id: "pbp-samueljbellinger"
+    - department: "direction"
+      role: "2ST Director of Development"
+      name: "Anne McMillen"
+      person_id: "pbp-annemcmillen"
     - department: "design"
       role: "lighting design"
       name: "Jen Schriever"
@@ -203,10 +219,53 @@ people:
       role: "Assistant Sound Designer"
       name: "ien DeNio"
       person_id: "pbp-iendenio"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Clint Ramos"
+      person_id: "19145"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Linda Cho"
+      person_id: "67727"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jen Schriever"
+      person_id: "54397"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Palmer Hefferan"
+      person_id: "86579"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Bryce Cutler"
+      person_id: "pbp-brycecutler"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Diggle"
+      person_id: "pbp-diggle"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Amy Price"
+      person_id: "pbp-amyprice"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "David Shocket"
+      person_id: "pbp-davidshocket"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "ien DeNio"
+      person_id: "pbp-iendenio"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Andrew Rovner"
+      person_id: "pbp-andrewrovner"
   producers:
     - role: "Producer"
       name: "Second Stage Theater"
       person_id: "99201"
+    - role: "Producer"
+      name: "Second Stage Theater (Carole Rothman, President & Artistic Director)"
+      person_id: "ibdbp-secondstagetheatercarolerothmanpresidentartisticdirector"
   crew:
     - role: "casting"
       name: "Telsey + Company"
@@ -253,6 +312,18 @@ people:
     - role: "Production Photographer"
       name: "Joan Marcus"
       person_id: "55972"
+    - role: "House Manager"
+      name: "Richard Ponce"
+      person_id: "ibdbp-richardponce"
+    - role: "2ST General Manager"
+      name: "Sara Danielsen"
+      person_id: "pbp-saradanielsen"
+    - role: "Casting"
+      name: "William Cantler CSA"
+      person_id: "110357"
+    - role: "Casting"
+      name: "Karyn Casl, CSA"
+      person_id: "ibdbp-karyncaslcsa"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -499,6 +570,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| 2ST Associate Artistic Director | Christie Evangelisto |
+| 2ST Director of Development | Anne McMillen |
+| 2ST Director of Finance | Samuel J. Bellinger |
 | Assistant Director | Jenna Rossman |
 | Associate Artistic Director, Second Stage Theater | Christie Evangelisto |
 | Developed In Association With, Artistic Director of The Williamstown Theatre Festival | Mandy Greenfield |
@@ -513,15 +587,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design by | Amy Price |
 | Assistant Costume Designer | Amy Price |
+| Assistant Lighting Design by | David Shocket |
 | Assistant Lighting Designer | David Shocket |
+| Assistant Sound Design by | Andrew Rovner, ien DeNio |
 | Assistant Sound Designer | Andrew Rovner, ien DeNio |
+| Associate Scenic Design by | Diggle |
 | Associate Scenic Designer | Diggle |
 | Costume Design | Linda Cho |
+| Costume Designer | Linda Cho |
 | Lighting Design | Jen Schriever |
+| Lighting Designer | Jen Schriever |
 | Projection Design | Bryce Cutler |
+| Projection Designer | Bryce Cutler |
 | Scenic Design | Clint Ramos |
+| Scenic Designer | Clint Ramos |
 | Sound Design | Palmer Hefferan |
+| Sound Designer | Palmer Hefferan |
 | lighting design | Jen Schriever |
 | sound design | Palmer Hefferan |
 
@@ -529,18 +612,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Second Stage Theater |
+| Producer | Second Stage Theater, Second Stage Theater (Carole Rothman, President & Artistic Director) |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| 2ST General Manager | Sara Danielsen |
 | Advertising | RPM |
 | Associate General Manager, Second Stage Theater | Reed Wilkerson |
-| Casting | Telsey + Company |
+| Casting | Karyn Casl, CSA, Telsey + Company, William Cantler CSA |
 | Company Manager | Lee Poulin |
 | General Manager, Second Stage Theater | Sara Danielsen |
 | General Press Representative | Kelly Stotmeister, Lauren Murphy, Matt Polk, Polk &amp; Co., Tom D'Ambrosio |
+| House Manager | Richard Ponce |
 | Production Manager | Juniper Street Productions |
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | Melanie J. Lisby |
@@ -612,6 +697,7 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/grand-horizonshelen-hayes-theater-2019-2020): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/grand-horizons-522074): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

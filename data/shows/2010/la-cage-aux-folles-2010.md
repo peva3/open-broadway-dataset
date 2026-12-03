@@ -336,6 +336,36 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Caitlin Mundth"
+      person_id: "13980"
+      covers: null
+      start: null
+      end: null
+    - character: "Anne"
+      performer: "Ashley Kate Adams"
+      person_id: "pbp-ashleykateadams"
+      covers: null
+      start: null
+      end: null
+    - character: "Jean-Michel"
+      performer: "Logan Keslar"
+      person_id: "68279"
+      covers: null
+      start: null
+      end: null
+    - character: "Jean-Michel"
+      performer: "Michael Lowney"
+      person_id: "pbp-michaellowney"
+      covers: null
+      start: null
+      end: null
+    - character: "Georges, Edouard Dindon, M. Renaud"
+      performer: "Bruce Winant"
+      person_id: "13268"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -367,6 +397,26 @@ people:
       role: "Orchestrations"
       name: "Jason Carr"
       person_id: "53111"
+    - department: "music"
+      role: "Composer"
+      name: "Jerry Herman"
+      person_id: "54944"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jerry Herman"
+      person_id: "54944"
+    - department: "music"
+      role: "Musical Director"
+      name: "Todd Ellison"
+      person_id: "105223"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Jason Carr"
+      person_id: "53111"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Jason Carr"
+      person_id: "53111"
     - department: "writing"
       role: "bookwriter"
       name: "Harvey Fierstein"
@@ -375,6 +425,10 @@ people:
       role: "source material (based on play)"
       name: "Jean Poiret"
       person_id: "53708"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Harvey Fierstein"
+      person_id: "44564"
     - department: "direction"
       role: "choreographer"
       name: "Lynne Page"
@@ -419,6 +473,10 @@ people:
       role: "Director of Marketing"
       name: "Ken Sperr"
       person_id: "63234"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Nicholas Cunningham"
+      person_id: "84550"
     - department: "design"
       role: "assistant lighting designer"
       name: "Ben Hagen"
@@ -487,6 +545,42 @@ people:
       role: "Associate Costume Designer"
       name: "David Kaley"
       person_id: "21897"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tim Shortall"
+      person_id: "105000"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Matthew Wright"
+      person_id: "76795"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Nick Richings"
+      person_id: "84706"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jonathan Deans"
+      person_id: "59116"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Richard Mawbey"
+      person_id: "92966"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Richard Mawbey"
+      person_id: "92966"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Bryan Johnson"
+      person_id: "13302"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Vivien Leone"
+      person_id: "108228"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Ben Hagen"
+      person_id: "9199"
   producers:
     - role: "producer (original)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -690,6 +784,27 @@ people:
     - role: "Company Manager"
       name: "Hilary Hamilton"
       person_id: "46955"
+    - role: "Moving Lights Programmer"
+      name: "Michael Hill"
+      person_id: "ibdbp-michaelhill"
+    - role: "Assistant Company Manager"
+      name: "Dominic Schiach"
+      person_id: "23878"
+    - role: "Technical Supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
+    - role: "Casting"
+      name: "Duncan Stewart, C.S.A."
+      person_id: "ibdbp-duncanstewartcsa"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Press Associate"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "trumpet"
       performer: "Don Downs"
@@ -754,6 +869,10 @@ people:
     - instrument: "Woodwinds"
       performer: "Tom Christensen"
       person_id: "pbp-tomchristensen"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Steve Kenyon"
+      person_id: "101534"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1542,15 +1661,20 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Albin; Francis; M. Dindon; M. Renaud | Dale Hensley | Understudy/Swing |
 | Albin; Georges | Chris Hoch | Understudy/Swing |
+| Anne | Ashley Kate Adams | Understudy/Swing |
 | Anne; Jacqueline; Mme. Dindon; Mme. Renaud | Heather Lindell | Understudy/Swing |
+| Georges, Edouard Dindon, M. Renaud | Bruce Winant | Understudy/Swing |
 | Georges; M. Dindon; M. Renaud | Bill Nolte | Understudy/Swing |
 | Jacob | Sean Patrick Doyle | Understudy/Swing |
 | Jacqueline; Mme. Dindon; Mme. Renaud | Cheryl Stern | Understudy/Swing |
 | Jean-Michel | David Nathan Perlow | Understudy/Swing |
+| Jean-Michel | Logan Keslar | Understudy/Swing |
 | Jean-Michel | Nick Adams | Understudy/Swing |
+| Jean-Michel | Michael Lowney | Understudy/Swing |
 | Swing | Todd Lattimore | Understudy/Swing |
 | Swing; Anne | Caitlin Abraham | Understudy/Swing |
 | Swing; Francis; Jacob | Christophe Caballero | Understudy/Swing |
+| Understudy/Swing | Caitlin Mundth | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1573,9 +1697,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Antony Geralis |
+| Composer | Jerry Herman |
 | Conductor | Todd Ellison |
+| Lyricist | Jerry Herman |
 | Music Director | Todd Ellison |
+| Musical Director | Todd Ellison |
+| Musical Supervisor | Jason Carr |
 | Orchestrations | Jason Carr |
+| Orchestrator | Jason Carr |
 | associate conductor | Antony Geralis |
 | lyricist | Jerry Herman |
 | orchestrator | Jason Carr |
@@ -1585,6 +1714,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Casting Director | Benton Whitley |
+| Associate Choreographed by | Nicholas Cunningham |
 | Associate Choreographer | Nicholas Cunningham |
 | Casting Director | Duncan Stewart |
 | Choreographer | Lynne Page |
@@ -1600,15 +1730,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design by | Ben Hagen |
 | Assistant Lighting Designer | Ben Hagen |
 | Associate Costume Designer | David Kaley |
+| Associate Lighting Design by | Vivien Leone |
 | Associate Lighting Designer | Vivien Leone |
+| Associate Scenic Design by | Bryan Johnson |
 | Associate Scenic Designer | Bryan Johnson |
 | Costume Design | Matthew Wright |
+| Costume Designer | Matthew Wright |
 | Lighting Design | Nick Richings |
+| Lighting Designer | Nick Richings |
+| Make-up Designer | Richard Mawbey |
 | Scenic Design | Tim Shortall |
+| Scenic Designer | Tim Shortall |
 | Sound Design | Jonathan Deans |
+| Sound Designer | Jonathan Deans |
 | Wig & Make-Up Design | Richard Mawbey |
+| Wig Designer | Richard Mawbey |
 | assistant lighting designer | Ben Hagen |
 | associate lighting designer | Vivien Leone |
 | associate scenic designer | Bryan Johnson |
@@ -1634,21 +1773,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Company Manager | Dominic Shiach |
+| Advertising | SPOTCo, Inc., SpotCo |
+| Assistant Company Manager | Dominic Schiach, Dominic Shiach |
 | Assistant Dance Captain | Caitlin Abraham |
 | Assistant Stage Manager | Neveen Mahmoud |
 | Associate General Manager | Hilary Hamilton |
+| Casting | Duncan Stewart, C.S.A. |
 | Company Manager | Hilary Hamilton, Kimberly Kelley |
 | Dance Captain | Christophe Caballero, Nicholas Cunningham |
 | General Manager | BJ Holt |
 | General Press Representative | Aperture Public Relations |
+| Moving Lights Programmer | Michael Hill |
 | Musical Coordinator | John Miller |
-| Press Representative | Adrian Bryan Brown, Jim Byk, Michael Strassheim |
+| Press Associate | Jim Byk |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Jim Byk, Michael Strassheim |
 | Production Stage Manager | Kristen Harris |
 | Stage Manager | Glynn David Turner |
 | Synthesizer Programmer | Randy Cohen |
-| Technical Supervisor | Arthur P Siccardi, Patrick Sullivan |
+| Technical Supervisor | Arthur P Siccardi, Arthur Siccardi, Patrick Sullivan |
 | Website Design/Online Marketing Strategy | SpotCo |
 | advertising | Inc. Spotco |
 | assistant company manager | Dominic Schiach |
@@ -1676,7 +1818,7 @@ No guest appearances recorded.
 | Keyboards | Antony Geralis, Todd Ellison |
 | Tenor Trombone | Keith O'Quinn |
 | Trumpet | Don Downs, Robert Millikan |
-| Woodwinds | Roger Rosenberg, Steven Kenyon, Tom Christensen |
+| Woodwinds | Roger Rosenberg, Steve Kenyon, Steven Kenyon, Tom Christensen |
 | acoustic bass | Marc Schmied |
 | drums/percussion | Sean McDaniel |
 | tenor trombone | Keith O'Quinn |
@@ -1770,6 +1912,7 @@ Back at the apartment, the Dindons plead with their daughter to abandon her …
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [La Cage aux Folles (musical)](https://en.wikipedia.org/wiki/La_Cage_aux_Folles_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/la-cage-aux-folles-longacre-theatre-vault-0000006847): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/la-cage-aux-folles-484929): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

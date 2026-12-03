@@ -404,6 +404,10 @@ people:
       role: "Book Writer"
       name: "Rachel Sheinkin"
       person_id: "90876"
+    - department: "writing"
+      role: "Additional Material by"
+      name: "Jay Reiss"
+      person_id: "53342"
     - department: "direction"
       role: "choreographer"
       name: "Dan Knechtges"
@@ -430,6 +434,10 @@ people:
       person_id: "20677"
     - department: "direction"
       role: "Assistant Choreographer"
+      name: "DJ Gray"
+      person_id: "20404"
+    - department: "direction"
+      role: "Assistant Choreographed by"
       name: "DJ Gray"
       person_id: "20404"
     - department: "design"
@@ -529,23 +537,23 @@ people:
       name: "Marty Kopulsky"
       person_id: "75418"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Philip Rosenberg"
       person_id: "89833"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Jo Winiarski"
       person_id: "55792"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Brian Russman"
       person_id: "12943"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "David Bullard"
       person_id: "21571"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "John Viesta"
       person_id: "58736"
   producers:
@@ -670,9 +678,24 @@ people:
     - role: "Press Representative"
       name: "Ryan Ratelle"
       person_id: "pbp-ryanratelle"
+    - role: "Automated Lights Programmer"
+      name: "Laura Frank"
+      person_id: "64907"
+    - role: "Production Stage Manager"
+      name: "Andrea \"Spook\" Testani"
+      person_id: "ibdbp-andreaspooktestani"
     - role: "Production Manager"
       name: "Jason Block"
       person_id: "ibdbp-jasonblock"
+    - role: "Musical Coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
+    - role: "Synthesizer Programmer"
+      name: "Bruce Samuels"
+      person_id: "13243"
+    - role: "Music Preparation"
+      name: "Emily Grishman"
+      person_id: "30708"
     - role: "Press Representative"
       name: "The Publicity Office"
       person_id: "103886"
@@ -2045,6 +2068,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | DJ Gray |
 | Assistant Choreographer | DJ Gray |
 | Choreographer | Dan Knechtges |
 | Director | James Lapine |
@@ -2057,15 +2081,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Brian Russman |
+| Assistant Costume Design by | Brian Russman |
 | Assistant Costume Designer | Brian Russman |
-| Assistant Lighting Design | John Viesta |
+| Assistant Lighting Design by | John Viesta |
 | Assistant Lighting Designer | John Viesta |
-| Assistant Scenic Design | Jo Winiarski |
+| Assistant Scenic Design by | Jo Winiarski |
 | Assistant Set Designer | Jo Winiarski |
-| Associate Lighting Design | Philip Rosenberg |
+| Associate Lighting Design by | Philip Rosenberg |
 | Associate Lighting Designer | Philip S Rosenberg |
-| Associate Sound Design | David Bullard |
+| Associate Sound Design by | David Bullard |
 | Associate Sound Designer | David Bullard |
 | Costume Design | Jennifer Caprio |
 | Costume Designer | Jennifer Caprio |
@@ -2100,16 +2124,20 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Alex Lyu Volckhausen, Cathryn Basile, Charlene Speyerer, Lisa Yuen |
+| Automated Lights Programmer | Laura Frank |
 | Casting | Tara Rubin Casting, The TRC Company |
 | Company Manager | Lisa Koch Rao, Seth Marquette |
 | Dance Captain | Derrick Baskin |
 | General Manager | 321 Theatrical Management |
 | General Press Representative | The Publicity Office |
 | Marketing | The Araca Group |
+| Music Preparation | Emily Grishman |
+| Musical Coordinator | Michael Keller |
 | Press Representative | Bob Fennell, Marc Thibodeau, Michael S Borowski, Ryan Ratelle, The Publicity Office |
 | Production Manager | Jason Block, Kai Brothers |
-| Production Stage Manager | Andrea J Testani |
+| Production Stage Manager | Andrea "Spook" Testani, Andrea J Testani |
 | Stage Manager | Dan Shaheen, Kelly Hance |
+| Synthesizer Programmer | Bruce Samuels |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Lisa Yuen |
 | automated lights programmer | Laura Frank |

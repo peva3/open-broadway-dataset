@@ -90,7 +90,7 @@ people:
       name: "Peter Fitzgerald"
       person_id: "89144"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Anthony Pearson"
       person_id: "6235"
   producers:
@@ -115,9 +115,6 @@ people:
     - role: "Producer"
       name: "Larry A. Thompson"
       person_id: "pbp-larryathompson"
-    - role: "Producer"
-      name: "Innovation Arts & Entertainment"
-      person_id: "ibdbp-innovationartsentertainment"
   crew:
     - role: "Production Stage Manager"
       name: "Paul J Smith"
@@ -146,6 +143,9 @@ people:
     - role: "General Manager"
       name: "Bespoke Theatricals"
       person_id: "10137"
+    - role: "Technical Supervisor"
+      name: "Aurora Productions"
+      person_id: "7773"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
@@ -282,7 +282,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Lighting Design | Anthony Pearson |
+| Associate Lighting Design by | Anthony Pearson |
 | Associate Lighting Designer | Anthony Pearson |
 | Lighting Design | Ken Billington |
 | Lighting Designer | Ken Billington |
@@ -298,7 +298,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Adam Troy Epstein, Innovation Arts & Entertainment, Innovation Arts &amp; Entertainment, Josh Sherman, Larry A Thompson Organization, Larry A. Thompson, Seth Keyes |
+| Producer | Adam Troy Epstein, Innovation Arts &amp; Entertainment, Josh Sherman, Larry A Thompson Organization, Larry A. Thompson, Seth Keyes |
 | producer | Larry A Thompson Organization |
 
 ## Stage Crew
@@ -312,6 +312,7 @@ No music credits recorded.
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Jackie Green, Michael Strassheim |
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | Paul J Smith |
+| Technical Supervisor | Aurora Productions |
 
 ## Orchestra
 

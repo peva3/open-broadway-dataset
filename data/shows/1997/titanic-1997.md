@@ -906,7 +906,7 @@ people:
       name: "Maury Yeston"
       person_id: "77278"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Jonathan Tunick"
       person_id: "59210"
     - department: "writing"
@@ -943,6 +943,10 @@ people:
       person_id: "79164"
     - department: "direction"
       role: "Assistant Choreographer"
+      name: "Lisa Shriver"
+      person_id: "68054"
+    - department: "direction"
+      role: "Assistant Choreographed by"
       name: "Lisa Shriver"
       person_id: "68054"
     - department: "design"
@@ -1062,11 +1066,11 @@ people:
       name: "Stewart Laing"
       person_id: "101755"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Guy Nicholson"
       person_id: "42362"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "David Gallo"
       person_id: "21753"
     - department: "design"
@@ -1074,11 +1078,11 @@ people:
       name: "Stewart Laing"
       person_id: "101755"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Scott Traugott"
       person_id: "99074"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Laurie A Churba"
       person_id: "65171"
     - department: "design"
@@ -1086,23 +1090,23 @@ people:
       name: "Paul Gallo"
       person_id: "87618"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "David Weiner"
       person_id: "22412"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Vivien Leone"
       person_id: "108228"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Paul Miller"
       person_id: "87847"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Michael Baldassari"
       person_id: "78436"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Douglas Cox"
       person_id: "25653"
     - department: "design"
@@ -1110,7 +1114,7 @@ people:
       name: "Steve Canyon Kennedy"
       person_id: "101493"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "John Shivers"
       person_id: "58553"
     - department: "design"
@@ -1317,6 +1321,15 @@ people:
     - role: "General Manager"
       name: "Dodger Management Group (Sally Campbell Morse, Robert C. Strickstein)"
       person_id: "ibdbp-dodgermanagementgroupsallycampbellmorserobertcstrickstein"
+    - role: "Assistant Company Manager"
+      name: "Matthew Shepherd"
+      person_id: "76772"
+    - role: "Technical Supervisor"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Music Preparation"
+      name: "Peter R Miller"
+      person_id: "89390"
     - role: "Casting"
       name: "Hughes / Moss Casting"
       person_id: "pbp-hughesmosscasting"
@@ -1536,6 +1549,10 @@ people:
     - instrument: "On-Stage Trio (Cello/Double Bass)"
       performer: "Sean McCourt"
       person_id: "99152"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Joel Pitchon"
+      person_id: "56600"
       chair: null
     - instrument: "Trumpet"
       performer: "Wayne J. du Maine"
@@ -2700,10 +2717,10 @@ No guest appearances recorded.
 | Composer | Maury Yeston |
 | Conductor | Kevin Stites |
 | Lyricist | Maury Yeston |
-| Music orchestrated by | Jonathan Tunick |
 | Musical Director | David Holcenberg, Kevin Stites |
 | Musical Supervisor | Kevin Stites |
 | Orchestrations | Jonathan Tunick |
+| Orchestrator | Jonathan Tunick |
 | assistant conductor | Zina Goldrich |
 | associate conductor | Matthew Sklar |
 | composer | Maury Yeston |
@@ -2714,6 +2731,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Lisa Shriver |
 | Assistant Choreographer | Lisa Shriver |
 | Assistant Director | Michael Sexton |
 | Choreographer | Lynne Taylor Corbett |
@@ -2727,18 +2745,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Laurie A Churba |
+| Assistant Costume Design by | Laurie A Churba |
 | Assistant Costume Designer | Laurie A Churba |
-| Assistant Lighting Design | Douglas Cox, Michael Baldassari, Paul Miller |
+| Assistant Lighting Design by | Douglas Cox, Michael Baldassari, Paul Miller |
 | Assistant Lighting Designer | David Lander, Douglas Cox, Mike Baldassari, Paul Miller |
-| Assistant Scenic Design | David Gallo |
+| Assistant Scenic Design by | David Gallo |
 | Assistant Set Designer | David Gallo |
-| Assistant Sound Design | John Shivers |
-| Associate Costume Design | Scott Traugott |
+| Assistant Sound Design by | John Shivers |
+| Associate Costume Design by | Scott Traugott |
 | Associate Costume Designer | Scott Traugott |
-| Associate Lighting Design | David Weiner, Vivien Leone |
+| Associate Lighting Design by | David Weiner, Vivien Leone |
 | Associate Lighting Designer | David Weiner, Vivien Leone |
-| Associate Scenic Design | Guy Nicholson |
+| Associate Scenic Design by | Guy Nicholson |
 | Associate Set Designer | Guy Nicholson |
 | Associate Sound Design | John Shivers |
 | Costume Design | Stewart Laing |
@@ -2776,7 +2794,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
-| Assistant Company Manager | Matt Olin, Matthew Shepard |
+| Assistant Company Manager | Matt Olin, Matthew Shepard, Matthew Shepherd |
 | Assistant Stage Manager | Amy Marsico, Heather Cousens, Leigh Catlett, Richard Rauscher |
 | Assistant to Mr. Gallo | Maura Sheridan |
 | Assistant to Mr. Laing | Alan Smith, Beth Levine, Michael Zecker |
@@ -2789,6 +2807,7 @@ No guest appearances recorded.
 | General Press Representative | Aperture Public Relations |
 | Marketing Consultant | Margery Singer |
 | Moving Light Programmer | Paul J Sonnleitner |
+| Music Preparation | Peter R Miller |
 | Music Preparation Supervisor | Miller Music Services |
 | Musical Coordinator | John Miller |
 | Press Associate | Amy Jacobs, Susanne Tighe |
@@ -2798,6 +2817,7 @@ No guest appearances recorded.
 | Stage Manager | J P Elins, Richard Hester, Rick Steiger |
 | Substitute Stage Manager | Lynda J. Fox, R Wade Jackson, Tracy Crum |
 | Synthesizer Programmer | Bruce Samuels |
+| Technical Supervisor | Aurora Productions |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Matthew Shepherd |
 | assistant stage manager | Richard Rauscher |
@@ -2827,6 +2847,7 @@ No guest appearances recorded.
 | --- | --- |
 | Bass | Gregg August |
 | Cello | Eugene Briskin, Sarah Seiver |
+| Concert Master | Joel Pitchon |
 | Concertmaster | Joel Pitchon |
 | French Horn | Alexandra Cook, Michael Ishii, Theresa MacDonnell |
 | Keyboard | Matthew Sklar, Nicholas Archer |

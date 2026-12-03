@@ -177,12 +177,6 @@ people:
     - role: "Stage Manager"
       name: "Amber Martin"
       person_id: "ibdbp-ambermartin"
-    - role: "Press Representative"
-      name: "O+M Co"
-      person_id: "85596"
-    - role: "Press Representative"
-      name: "Varela Media"
-      person_id: "pbp-varelamedia"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
@@ -394,7 +388,7 @@ No guest appearances recorded.
 | General Press Representative | DKC/O&amp;M |
 | Marketing | SPOTCo, Inc., SpotCo |
 | NY Technical Supervisor | Neil A Mazzella |
-| Press Representative | Andy Snyder, Michael Jorgensen, O+M Co, Philip Carrubba, Rick Miramontez, Varela Media |
+| Press Representative | Andy Snyder, Michael Jorgensen, Philip Carrubba, Rick Miramontez |
 | Production Manager | Sacha Bambadji |
 | Stage Manager | Amber Jones, Amber Martin |
 | general manager | Bespoke Theatricals |

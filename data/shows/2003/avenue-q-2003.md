@@ -398,6 +398,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Princeton, Rod, Brian, Nicky, Trekkie Monster, Bear"
+      performer: "Steven Booth"
+      person_id: "101629"
+      covers: null
+      start: null
+      end: null
     - character: "Christmas Eve, Mrs. T, Bear"
       performer: "Minglie Chen"
       person_id: "pbp-mingliechen"
@@ -542,7 +548,7 @@ people:
       name: "Gary Adler"
       person_id: "37668"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Stephen Oremus"
       person_id: "101358"
     - department: "writing"
@@ -678,23 +684,19 @@ people:
       name: "ACME Sound Partners"
       person_id: "444"
     - department: "design"
-      role: "Sound Designer"
-      name: "Nevin Steinberg"
-      person_id: "84483"
-    - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Todd Potter"
       person_id: "105247"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Elizabeth Bourgeois"
       person_id: "29503"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Douglas Cox"
       person_id: "25653"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Charles Foster"
       person_id: "16295"
   producers:
@@ -933,11 +935,11 @@ people:
       performer: "Michael Croiter"
       person_id: "78559"
       chair: null
-    - instrument: "Acoustic & electric bass"
+    - instrument: "electric bass"
       performer: "Maryann McSweeney"
       person_id: "76376"
       chair: null
-    - instrument: "Acoustic & electric guitar/Banjo"
+    - instrument: "electric guitar/Banjo"
       performer: "Brian Koonin"
       person_id: "12891"
       chair: null
@@ -3056,6 +3058,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Nicky, Princeton, Rod, Trekkie Monster, Bear | Barrett Foa | Understudy/Swing |
 | Princeton, Brian, Rod, Trekkie Monster, Bear, Nicky | Matt Schreiber | Understudy/Swing |
 | Princeton, Rod, Brian, Nicky, Bear, Trekkie Monster | Jonathan Root | Understudy/Swing |
+| Princeton, Rod, Brian, Nicky, Trekkie Monster, Bear | Steven Booth | Understudy/Swing |
 | Princeton, Rod, Nicky, Trekkie Monster, Bear | Howie Michael Smith | Understudy/Swing |
 | Princeton, Rod, Trekkie Monster, Bear, Nicky | Benjamin Schrader | Understudy/Swing |
 | Understudy/Swing | Hazel Anne Raymundo | Understudy/Swing |
@@ -3104,9 +3107,9 @@ No guest appearances recorded.
 | Lyricist | Jeff Marx, Robert Lopez |
 | Music Arrangements | Stephen Oremus |
 | Music Orchestrations | Stephen Oremus |
-| Music orchestrated by | Stephen Oremus |
 | Musical Director | Gary Adler |
 | Musical Supervisor | Stephen Oremus |
+| Orchestrator | Stephen Oremus |
 | composer (incidental music) | Gary Adler |
 | lyricist | Jeff Marx |
 | musical supervisor | Stephen Oremus |
@@ -3127,11 +3130,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Elizabeth Bourgeois |
+| Assistant Costume Design by | Elizabeth Bourgeois |
 | Assistant Costume Designer | Elizabeth Bourgeois |
-| Assistant Lighting Design | Charles Foster, Douglas Cox |
+| Assistant Lighting Design by | Charles Foster, Douglas Cox |
 | Assistant Lighting Designer | Charles Foster, Douglas Cox, Ryan O'Gara |
-| Associate Scenic Design | Todd Potter |
+| Associate Scenic Design by | Todd Potter |
 | Associate Set Designer | Todd Potter |
 | Costume Design | Mirena Rada |
 | Costume Designer | Mirena Rada |
@@ -3139,7 +3142,7 @@ No guest appearances recorded.
 | Lighting Designer | Howell Binkley |
 | Scenic Designer | Anna Louizos |
 | Sound Design | ACME Sound Partners |
-| Sound Designer | ACME Sound Partners, Nevin Steinberg |
+| Sound Designer | ACME Sound Partners |
 | animation designer | Robert Lopez |
 | assistant costume designer | Elizabeth Bourgeois |
 | assistant lighting designer | Charles Foster |
@@ -3198,8 +3201,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Acoustic & electric bass | Maryann McSweeney |
-| Acoustic & electric guitar/Banjo | Brian Koonin |
 | Bass | Maryann McSweeney |
 | Drums | Michael Croiter |
 | Drums /Bongos | Michael Croiter |
@@ -3210,6 +3211,8 @@ No guest appearances recorded.
 | Tenor saxophone/Flute/Clarinet | Patience Higgins |
 | bass | Maryann McSweeney |
 | drums | Michael Croiter |
+| electric bass | Maryann McSweeney |
+| electric guitar/Banjo | Brian Koonin |
 | guitars | Brian Koonin |
 | keyboard | Michael Patrick Walker |
 | reeds | Patience Higgins |

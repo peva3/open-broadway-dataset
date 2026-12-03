@@ -531,7 +531,7 @@ people:
       name: "Steven Sater"
       person_id: "101704"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Duncan Sheik"
       person_id: "25938"
     - department: "music"
@@ -586,6 +586,10 @@ people:
       role: "Fight Director"
       name: "J David Brimmer"
       person_id: "49359"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Miguel Anaya Jr."
+      person_id: "79543"
     - department: "design"
       role: "associate lighting designer"
       name: "Aaron Sporer"
@@ -667,19 +671,19 @@ people:
       name: "Brian Ronan"
       person_id: "12938"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Edward Coco"
       person_id: "27773"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Maiko Matsushima"
       person_id: "71700"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Aaron Sporer"
       person_id: "505"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "David Stollings"
       person_id: "22320"
   producers:
@@ -809,9 +813,6 @@ people:
     - role: "Producer"
       name: "Jennifer Maloney/Tamara Tunie/Joe Cilibrasi/StyleFour Productions"
       person_id: "ibdbp-jennifermaloneytamaratuniejoecilibrasistylefourproductions"
-    - role: "Associate Producer"
-      name: "Joan Cullman Productions"
-      person_id: "55877"
   crew:
     - role: "general manager"
       name: "Abbie M Strassler"
@@ -984,6 +985,12 @@ people:
     - role: "National Press Consultant"
       name: "Patrick Paris"
       person_id: "pbp-patrickparis"
+    - role: "Moving Light Programmer"
+      name: "Bobby Harrell"
+      person_id: "12287"
+    - role: "Music Copyist"
+      name: "Steven Alper"
+      person_id: "101617"
     - role: "Marketing and Promotions, Website Design/Web Marketing"
       name: "Situation Marketing"
       person_id: "100363"
@@ -2358,9 +2365,9 @@ No guest appearances recorded.
 | Composer | Duncan Sheik |
 | Conductor | Adam Ben David, Kimberly Grigsby |
 | Lyricist | Steven Sater |
-| Music orchestrated by | Duncan Sheik |
 | Musical Director | Kimberly Grigsby |
 | Orchestrations | Duncan Sheik |
+| Orchestrator | Duncan Sheik |
 | Vocal Arrangements | AnnMarie Milazzo |
 | Vocal arrangements by | AnnMarie Milazzo |
 | arranger (additional arrangements) | Simon Hale |
@@ -2375,6 +2382,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Miguel Anaya Jr. |
 | Assistant Choreographer | Miguel Anaya Jr. |
 | Assistant Director | Beatrice Terry |
 | Choreographer | Bill T Jones |
@@ -2390,13 +2398,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Sound Design | David Stollings |
+| Assistant Sound Design by | David Stollings |
 | Assistant Sound Designer | David Stollings |
-| Associate Costume Design | Maiko Matsushima |
+| Associate Costume Design by | Maiko Matsushima |
 | Associate Costume Designer | Maiko Matsushima |
-| Associate Lighting Design | Aaron Sporer |
+| Associate Lighting Design by | Aaron Sporer |
 | Associate Lighting Designer | Aaron Sporer |
-| Associate Scenic Design | Edward Coco |
+| Associate Scenic Design by | Edward Coco |
 | Associate Set Designer | Edward Coco |
 | Costume Design | Susan Hilferty |
 | Costume Designer | Susan Hilferty |
@@ -2419,7 +2427,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Joan Cullman, Joan Cullman Productions, Patricia Flicker Addiss |
+| Associate Producer | Joan Cullman, Patricia Flicker Addiss |
 | Original Producer | Atlantic Theater Company |
 | Producer | Amanda Dubois, Aron Bergson Productions, Atlantic Theater Company, CarJac Productions, Cindy Gutterman, Cold Spring Productions, Elizabeth Eynon Wetherell, Freddy De Mann, Harold Thau, Ira Pittelman, Jay Gutterman, Jay and Cindy Gutterman, Jeffrey A. Sine, Jeffrey Richards, Jeffrey Sine, Jennifer Maloney-Prezioso, Jennifer Maloney/Tamara Tunie/Joe Cilibrasi/StyleFour Productions, Jennifer Manocherian, Jerry Frankel, Joe Cilibrasi, Joe McGinnis, Judith Ann Abrams, Lee Genick, Max Cooper, Mort Swinsky, Morton Swinsky, Robert Bailenson, Stefany Bergson, StylesFour Productions, Tamara Tunie, Ted Snowdon, Terry E Schnuck, Terry Schnuck, Tom Hulce, Tracy Aron, ZenDog Productions |
 | associate producer | Joan Cullman Productions |
@@ -2443,7 +2451,8 @@ No guest appearances recorded.
 | General Press Representative | Irene Gandy, Jeffrey Richards Associates, Michael Dressel |
 | Marketing and Promotions | Situation Interactive |
 | Marketing and Promotions, Website Design/Web Marketing | Damian Bazadona, Situation Marketing, Steve Tate |
-| Music Copyist | Steven M Alper |
+| Moving Light Programmer | Bobby Harrell |
+| Music Copyist | Steven Alper, Steven M Alper |
 | Musical Coordinator | Michael Keller |
 | National Press Consultant | Alice McGillion, Amy Jacobs, Andy Shearer, Cory Martin, Fifteen Minutes Public Relations, Patrick Paris, Pete Sanders, Rubenstein Communications, Rubenstein Communications, Inc. |
 | Press Associate | Elon Rutberg, Mark Barber |

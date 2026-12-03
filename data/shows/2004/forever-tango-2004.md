@@ -321,6 +321,58 @@ people:
       role: "Choreographer"
       name: "Carlos Vera"
       person_id: "14539"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Verónica Gardella"
+      person_id: "107054"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Natalia Hills"
+      person_id: "83772"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Francisco Forquera"
+      person_id: "35117"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Claudio Gonazalez"
+      person_id: "18875"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Marcelo Bernadaz"
+      person_id: "72136"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Marcela Durán"
+      person_id: "72100"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jorge Torres"
+      person_id: "59288"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Laura Marcarie"
+      person_id: "64965"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Melina Brufman"
+      person_id: "78072"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Gabriel Ortega"
+      person_id: "37443"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Sandra Bootz"
+      person_id: "98464"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Guillermina Quiroga"
+      person_id: "42152"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Juan Paulo Horvath"
+      person_id: "60594"
     - department: "design"
       role: "costume designer"
       name: "Argemira Affonso"
@@ -448,9 +500,6 @@ people:
     - role: "Marketing"
       name: "Renee Miller Mutchnik"
       person_id: "92212"
-    - role: "Press Representative"
-      name: "Richard Kornberg +Associates"
-      person_id: "92888"
   orchestra:
     - instrument: "viola"
       performer: "Alexander Sechkin"
@@ -718,7 +767,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Choreographer | Alejandra Gutty, Carlos Vera |
+| Choreographer | Alejandra Gutty, Carlos Vera, Claudio Gonazalez, Francisco Forquera, Gabriel Ortega, Guillermina Quiroga, Jorge Torres, Juan Paulo Horvath, Laura Marcarie, Marcela Durán, Marcelo Bernadaz, Melina Brufman, Natalia Hills, Sandra Bootz, Verónica Gardella |
 | Choreography | Claudio Gonazalez, Francisco Forquera, Gabriel Ortega, Guillermina Quiroga, Jorge Torres, Juan Paulo Horvath, Laura Marcarie, Marcela Durán, Marcelo Bernadaz, Melina Brufman, Natalia Hills, Sandra Bootz, Verónica Gardella |
 | Director | Luis Bravo |
 | Orchestra Director | Victor Lavallén |
@@ -761,7 +810,7 @@ No guest appearances recorded.
 | General Manager | Mary Evelyn Card |
 | General Press Representative | Richard Kornberg &amp; Associates |
 | Marketing | Renee Miller Mutchnik |
-| Press Representative | Carrie Friedman, Don Summa, Richard Kornberg +Associates, Rick Miramontez, Tom D'Ambrosio |
+| Press Representative | Carrie Friedman, Don Summa, Rick Miramontez, Tom D'Ambrosio |
 | Production Manager | Carlos Diaz |
 | Stage Manager | Jorge González |
 | company manager | Oscar Leguizamón |

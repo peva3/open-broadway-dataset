@@ -571,7 +571,7 @@ people:
       name: "Peter Ilyich Tchaikovsky"
       person_id: "89236"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "David Cullen"
       person_id: "21650"
     - department: "music"
@@ -695,11 +695,11 @@ people:
       name: "Colin Falconer"
       person_id: "ibdbp-colinfalconer"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Diane Williams"
       person_id: "23417"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Ted Mather"
       person_id: "103246"
   producers:
@@ -1404,9 +1404,9 @@ No guest appearances recorded.
 | Associate Conductor | Jack Buckhannan |
 | Composer | Peter Ilyich Tchaikovsky |
 | Conductor | David Frame |
-| Music orchestrated by | David Cullen |
 | Musical Director | David Frame |
 | Orchestrations | David Cullen |
+| Orchestrator | David Cullen |
 | associate conductor | Jack Buckhannan |
 | composer | Peter Ilyich Tchaikovsky |
 | conductor | David Frame |
@@ -1431,9 +1431,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Diane Williams |
+| Assistant Costume Design by | Diane Williams |
 | Assistant Costume Designer | Diane Williams |
-| Assistant Lighting Design | Ted Mather |
+| Assistant Lighting Design by | Ted Mather |
 | Assistant Lighting Designer | Ted Mather |
 | Assistant Scenic Designer | Paul Weimer |
 | Costume Design | Lez Brotherston |

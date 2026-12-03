@@ -197,7 +197,7 @@ people:
       name: "Michael McElroy"
       person_id: "78963"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Daryl Waters"
       person_id: "21371"
     - department: "music"
@@ -406,12 +406,15 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Technical Supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
+    - role: "Technical Supervisor"
+      name: "Neil Mazzella"
+      person_id: "84144"
     - role: "Assistant Stage Manager"
       name: "CJay Hardy"
       person_id: "13953"
-    - role: "Casting"
-      name: "Peter Wise & Associates"
-      person_id: "ibdbp-peterwiseassociates"
     - role: "Press Representative"
       name: "The Pete Sanders Group"
       person_id: "pbp-thepetesandersgroup"
@@ -636,10 +639,10 @@ No guest appearances recorded.
 | Associate Conductor | Ronald Metcalfe |
 | Conductor | Lon Hoyt |
 | Dance Music Arrangements | Daryl Waters |
-| Music orchestrated by | Daryl Waters |
 | Musical Director | Lon Hoyt |
 | Musical Supervisor | Daryl Waters |
 | Orchestrations | Daryl Waters |
+| Orchestrator | Daryl Waters |
 | Vocal Arrangements | Michael McElroy |
 | Vocal arrangements by | Michael McElroy |
 | associate conductor | Ronald Metcalfe |
@@ -697,7 +700,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | CJay Hardy, CJay Philip |
-| Casting | Peter Wise, Peter Wise & Associates |
+| Casting | Peter Wise |
 | Company Manager | Dave Harris |
 | Dance Captain | Debra Walton |
 | General Manager | The Charlotte Wilcox Company |
@@ -710,6 +713,7 @@ No guest appearances recorded.
 | Production Stage Manager | Robert Mark Kalfin |
 | Stage Manager | Jimmie Lee Smith |
 | Synthesizer Programmer | Zane Mark |
+| Technical Supervisor | Arthur Siccardi, Neil Mazzella |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | CJay Hardy |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

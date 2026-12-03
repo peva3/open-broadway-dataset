@@ -86,6 +86,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Voice of Chris Began as a regular cast member, during previews the director decided to use only her voice"
+      performer: "Rebecca I. Rice"
+      person_id: "ibdbp-rebeccairice"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Garn; Jack"
       performer: "Jim Abele"
@@ -204,9 +211,6 @@ people:
     - role: "Associate Producer"
       name: "Alecia Parker"
       person_id: "2406"
-    - role: "Producer"
-      name: "Barry & Fran Weissler"
-      person_id: "ibdbp-barryfranweissler"
   crew:
     - role: "press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -262,6 +266,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Technical Supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
@@ -377,6 +384,7 @@ No pre-Broadway engagement recorded.
 | Kelly | Jane Fleiss |
 | Unnamed role | Sheila Kelley |
 | Voice of Chris | Rebecca Rice |
+| Voice of Chris Began as a regular cast member, during previews the director decided to use only her voice | Rebecca I. Rice |
 | Voice of Kate | Erin Rice |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -434,7 +442,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Alecia Parker |
-| Producer | Barry & Fran Weissler, Barry &amp; Fran Weissler, Jujamcyn Theaters |
+| Producer | Barry &amp; Fran Weissler, Jujamcyn Theaters |
 | associate producer | Alecia Parker |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -450,7 +458,7 @@ No guest appearances recorded.
 | Press Associate | Glenna Freedman |
 | Press Representative | Pete Sanders, The Pete Sanders Group |
 | Production Stage Manager | Jane E Neufeld |
-| Technical Supervisor | Arthur P Siccardi |
+| Technical Supervisor | Arthur P Siccardi, Arthur Siccardi |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Terrence J Witter |
 | casting | Amy Schecter |

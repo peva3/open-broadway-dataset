@@ -607,7 +607,7 @@ people:
       name: "David Holcenberg"
       person_id: "21853"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Jonathan Tunick"
       person_id: "59210"
     - department: "music"
@@ -699,7 +699,11 @@ people:
       name: "Gene Feist"
       person_id: "37932"
     - department: "direction"
-      role: "Assistant Choreographer"
+      role: "Associate Choreographed by"
+      name: "Pamela Remler"
+      person_id: "86677"
+    - department: "direction"
+      role: "Assistant Choreographed by"
       name: "Chad Schiro"
       person_id: "15776"
     - department: "design"
@@ -831,15 +835,11 @@ people:
       name: "ACME Sound Partners"
       person_id: "444"
     - department: "design"
-      role: "Sound Designer"
-      name: "Nevin Steinberg"
-      person_id: "84483"
-    - department: "design"
       role: "Projection Designer"
       name: "Howard Werner"
       person_id: "47564"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "David Brian Brown"
       person_id: "21564"
     - department: "design"
@@ -847,39 +847,39 @@ people:
       name: "Angelina Avallone"
       person_id: "5008"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Melissa Shakun"
       person_id: "78116"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Matthew Pachtman"
       person_id: "76749"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Paul Toben"
       person_id: "88046"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Nick Borisjuk"
       person_id: "84646"
     - department: "design"
-      role: "Associate Projection Design"
+      role: "Associate Projection Design by"
       name: "Jason Lindahl"
       person_id: "53150"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Sia Balabanova"
       person_id: "pbp-siabalabanova"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Veronica Kimmel"
       person_id: "pbp-veronicakimmel"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Sean Tribble"
       person_id: "99177"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Anthony Pearson"
       person_id: "6235"
   producers:
@@ -986,9 +986,15 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Moving Light Programmer"
+      name: "Tim Rogers"
+      person_id: "ibdbp-timrogers"
     - role: "Assistant Stage Manager"
       name: "Rachel Bauder"
       person_id: "pbp-rachelbauder"
+    - role: "Musical Coordinator"
+      name: "Howard Joines"
+      person_id: "47447"
     - role: "Casting"
       name: "Jim Carnahan C.S.A."
       person_id: "55455"
@@ -1413,10 +1419,10 @@ No guest appearances recorded.
 | Lyricist | Lee Adams |
 | Music Director | David Holcenberg |
 | Music Supervisor | David Chase |
-| Music orchestrated by | Jonathan Tunick |
 | Musical Director | David Holcenberg |
 | Musical Supervisor | David Chase |
 | Orchestrations | Jonathan Tunick |
+| Orchestrator | Jonathan Tunick |
 | associate conductor | Mat Eisenstein |
 | composer | Charles Strouse |
 | dance music arranger | David Chase |
@@ -1427,7 +1433,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Choreographer | Chad L Schiro, Chad Schiro |
+| Assistant Choreographed by | Chad Schiro |
+| Assistant Choreographer | Chad L Schiro |
+| Associate Choreographed by | Pamela Remler |
 | Associate Choreographer | Pamela Remler |
 | Associate Director | Tom Kosis |
 | Choreographer | Robert Longbottom |
@@ -1451,24 +1459,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Anthony Pearson |
+| Assistant Lighting Design by | Anthony Pearson |
 | Assistant Lighting Designer | Anthony Pearson |
-| Assistant Scenic Design | Sean Tribble, Sia Balabanova, Veronica Kimmel |
+| Assistant Scenic Design by | Sean Tribble, Sia Balabanova, Veronica Kimmel |
 | Assistant Set Designer | Sean Tribble, Sia Balabanova, Veronica Kimmel |
-| Associate Costume Design | Matthew Pachtman |
+| Associate Costume Design by | Matthew Pachtman |
 | Associate Costume Designer | Matthew Pachtman |
-| Associate Lighting Design | Paul Toben |
+| Associate Lighting Design by | Paul Toben |
 | Associate Lighting Designer | Paul Toben |
-| Associate Projection Design | Jason Lindahl |
+| Associate Projection Design by | Jason Lindahl |
 | Associate Projection Designer | Jason Lindahl |
-| Associate Scenic Design | Melissa Shakun |
+| Associate Scenic Design by | Melissa Shakun |
 | Associate Set Designer | Melissa Shakun |
-| Associate Sound Design | Nick Borisjuk |
+| Associate Sound Design by | Nick Borisjuk |
 | Associate Sound Designer | Nick Borisjuk |
 | Costume Design | Gregg Barnes |
 | Costume Designer | Gregg Barnes |
 | Hair & Wig Design | David Brian Brown |
-| Hair and Wig Design by | David Brian Brown |
+| Hair and Wig Designer | David Brian Brown |
 | Lighting Design | Ken Billington |
 | Lighting Designer | Ken Billington |
 | Make-Up Design | Angelina Avallone |
@@ -1477,7 +1485,7 @@ No guest appearances recorded.
 | Projection Designer | Howard Werner |
 | Scenic Designer | Andrew Jackness |
 | Sound Design | ACME Sound Partners |
-| Sound Designer | ACME Sound Partners, Nevin Steinberg |
+| Sound Designer | ACME Sound Partners |
 | assistant lighting designer | Anthony Pearson |
 | associate costume designer | Matthew Pachtman |
 | associate lighting designer | Paul Toben |
@@ -1512,6 +1520,8 @@ No guest appearances recorded.
 | Dance Captain | Julia Knitel |
 | General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Interactive Marketing | Situation Interactive |
+| Moving Light Programmer | Tim Rogers |
+| Musical Coordinator | Howard Joines |
 | Press Representative | Adrian Bryan Brown, Amy Kass, Emily Meagher, Jessica Johnson, Matt Polk |
 | Production Stage Manager | Peter Hanson |
 | Properties Coordinator | Kathy FabianPropstar |

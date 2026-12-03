@@ -276,6 +276,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Trix"
+      performer: "Kecia Lewis-Evans"
+      person_id: "ibdbp-kecialewisevans"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Swing; Janet Van De Graaff; Kitty"
       performer: "Andrea Chamberlain"
@@ -325,6 +332,66 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Linda Gabler"
+      person_id: "67746"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Tripp Hanson"
+      person_id: "106181"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Dale Hensley"
+      person_id: "20521"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Stacey Todd Holt"
+      person_id: "100750"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Kate Loprest"
+      person_id: "62074"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Brian J Marcum"
+      person_id: "12879"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Mamie Parris"
+      person_id: "71837"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Bob Walton"
+      person_id: "12175"
+      covers: null
+      start: null
+      end: null
+    - character: "Robert Martin, George, Gangster #1, Gangster #2"
+      performer: "Matt Wall"
+      person_id: "76639"
+      covers: null
+      start: null
+      end: null
+    - character: "Janet Van De Graaff, Kitty"
+      performer: "Joanna Young"
+      person_id: "pbp-joannayoung"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -368,8 +435,44 @@ people:
       role: "Vocal Arrangements"
       name: "Phil Reno"
       person_id: "89615"
+    - department: "music"
+      role: "Composer"
+      name: "Lisa Lambert"
+      person_id: "pbp-lisalambert"
+    - department: "music"
+      role: "Composer"
+      name: "Greg Morrison"
+      person_id: "41897"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lisa Lambert"
+      person_id: "pbp-lisalambert"
+    - department: "music"
+      role: "Lyricist"
+      name: "Greg Morrison"
+      person_id: "41897"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Larry Blank"
+      person_id: "64649"
+    - department: "music"
+      role: "Dance and Incidental Music Arrangements by"
+      name: "Glen Kelly"
+      person_id: "40925"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Phil Reno"
+      person_id: "89615"
     - department: "writing"
       role: "bookwriter"
+      name: "Don McKellar"
+      person_id: "24044"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Bob Martin"
+      person_id: "12082"
+    - department: "writing"
+      role: "Book Writer"
       name: "Don McKellar"
       person_id: "24044"
     - department: "direction"
@@ -398,6 +501,10 @@ people:
       person_id: "15237"
     - department: "direction"
       role: "Assistant Choreographer"
+      name: "Josh Rhodes"
+      person_id: "60323"
+    - department: "direction"
+      role: "Assistant Choreographed by"
       name: "Josh Rhodes"
       person_id: "60323"
     - department: "design"
@@ -503,7 +610,7 @@ people:
     - department: "design"
       role: "Assistant Scenic Designer"
       name: "Gaetane Bertol"
-      person_id: "pbp-gaetanebertol"
+      person_id: "ibdbp-gaetanebertol"
     - department: "design"
       role: "Assistant Scenic Designer"
       name: "Bill Beilke"
@@ -526,6 +633,74 @@ people:
       person_id: "6235"
     - department: "design"
       role: "Assistant Sound Designer"
+      name: "Nick Borisjuk"
+      person_id: "84646"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Gregg Barnes"
+      person_id: "41930"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian Monahan"
+      person_id: "12916"
+    - department: "design"
+      role: "Sound Designer"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Josh Marquette"
+      person_id: "60315"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Justen M Brosnan"
+      person_id: "61554"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Charlie Smith"
+      person_id: "17240"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Sky Switser"
+      person_id: "100399"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Stephen Boulmetis"
+      person_id: "101207"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Zhanna Gurvich"
+      person_id: "112587"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Dustin O'Neill"
+      person_id: "25955"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Gaetane Bertol"
+      person_id: "ibdbp-gaetanebertol"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Bill Beilke"
+      person_id: "pbp-billbeilke"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Mary Hamrick"
+      person_id: "75835"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Anthony Pearson"
+      person_id: "6235"
+    - department: "design"
+      role: "Assistant Sound Design by"
       name: "Nick Borisjuk"
       person_id: "84646"
   producers:
@@ -565,6 +740,12 @@ people:
     - role: "Associate Producer"
       name: "Mariano Tolentino Jr."
       person_id: "73297"
+    - role: "Producer"
+      name: "Boyett Ostar Productions"
+      person_id: "12551"
+    - role: "Producer"
+      name: "Stephanie McClelland"
+      person_id: "ibdbp-stephaniemcclelland"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -692,6 +873,30 @@ people:
     - role: "Assistant Company Manager"
       name: "Elizabeth M Talmadge"
       person_id: "29663"
+    - role: "Moving Lights Programmer"
+      name: "Hillary Knox"
+      person_id: "47065"
+    - role: "Assistant Company Manager"
+      name: "Robert E Jones"
+      person_id: "94025"
+    - role: "Casting"
+      name: "Bernard Telsey Casting, Inc."
+      person_id: "ibdbp-bernardtelseycastinginc"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Press Associate"
+      name: "Heath Schwartz"
+      person_id: "44842"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Production Assistant"
+      name: "Rachel Zack"
+      person_id: "90888"
+    - role: "Production Assistant"
+      name: "Jeffrey Rodriguez"
+      person_id: "pbp-jeffreyrodriguez"
   orchestra:
     - instrument: "percussion"
       performer: "\"ii\" Bill Hayes"
@@ -792,6 +997,14 @@ people:
     - instrument: "Trumpet"
       performer: "Brian O'Flaherty"
       person_id: "12923"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Dave Stahl"
+      person_id: "21450"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Matt Perri"
+      person_id: "76617"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -2054,6 +2267,7 @@ No pre-Broadway engagement recorded.
 | Super; Ensemble | Joey Sorge |
 | The Drowsy Chaperone | Beth Leavel |
 | Trix | Kecia Lewis |
+| Trix | Kecia Lewis-Evans |
 | Underling | Edward Hibbert |
 | Unnamed role | Edward Hibbert |
 | Unnamed role | Gerry Vichi |
@@ -2077,12 +2291,22 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Aldolpho; Gangster #1; Gangster #2; Robert Martin | Joey Sorge | Understudy/Swing |
 | Feldzieg; George; Man in Chair; Underling | Patrick Wetzel | Understudy/Swing |
+| Janet Van De Graaff, Kitty | Joanna Young | Understudy/Swing |
 | Janet Van De Graaff; Kitty | Angela Pupello | Understudy/Swing |
 | Mrs. Tottendale; The Drowsy Chaperone; Trix | Linda Griffin | Understudy/Swing |
+| Robert Martin, George, Gangster #1, Gangster #2 | Matt Wall | Understudy/Swing |
 | Swing; Aldolpho; Feldzieg; Man in Chair; Robert Martin | Jay Douglas | Understudy/Swing |
 | Swing; Gangster #1; Gangster #2; George; Underling | Kilty Reidy | Understudy/Swing |
 | Swing; Janet Van De Graaff; Kitty | Andrea Chamberlain | Understudy/Swing |
 | Swing; Mrs. Tottendale; The Drowsy Chaperone; Trix | Stacia Fernandez | Understudy/Swing |
+| Understudy/Swing | Stacey Todd Holt | Understudy/Swing |
+| Understudy/Swing | Tripp Hanson | Understudy/Swing |
+| Understudy/Swing | Bob Walton | Understudy/Swing |
+| Understudy/Swing | Brian J Marcum | Understudy/Swing |
+| Understudy/Swing | Dale Hensley | Understudy/Swing |
+| Understudy/Swing | Kate Loprest | Understudy/Swing |
+| Understudy/Swing | Linda Gabler | Understudy/Swing |
+| Understudy/Swing | Mamie Parris | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -2113,11 +2337,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Lawrence Goldberg |
+| Composer | Greg Morrison, Lisa Lambert |
 | Conductor | Phil Reno |
 | Dance and Incidental Music Arrangements | Glen Kelly |
+| Dance and Incidental Music Arrangements by | Glen Kelly |
+| Lyricist | Greg Morrison, Lisa Lambert |
 | Music Orchestrations | Larry Blank |
 | Musical Director | Phil Reno |
+| Orchestrator | Larry Blank |
 | Vocal Arrangements | Phil Reno |
+| Vocal arrangements by | Phil Reno |
 | dance/incidental music arranger | Glen Kelly |
 | lyricist | Greg Morrison |
 | musical director | Phil Reno |
@@ -2127,6 +2356,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Josh Rhodes |
 | Assistant Choreographer | Josh Rhodes |
 | Assistant Director | Casey Hushion |
 | Choreographer | Casey Nicholaw |
@@ -2139,19 +2369,31 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design by | Anthony Pearson |
 | Assistant Lighting Designer | Anthony Pearson |
+| Assistant Scenic Design by | Bill Beilke, Dustin O'Neill, Gaetane Bertol, Mary Hamrick, Zhanna Gurvich |
 | Assistant Scenic Designer | Bill Beilke, Dustin O'Neill, Gaetane Bertol, Mary Hamrick, Zhanna Gurvich |
+| Assistant Sound Design by | Nick Borisjuk |
 | Assistant Sound Designer | Nick Borisjuk |
 | Assistant to Costume Designer | Cathy Parrott, Sarah Sophia Turner |
+| Associate Costume Design by | Sky Switser |
 | Associate Costume Designer | Sky Switser |
+| Associate Lighting Design by | Stephen Boulmetis |
 | Associate Lighting Designer | Stephen Boulmetis |
+| Associate Scenic Design by | Charlie Smith |
 | Associate Scenic Designer | Charlie Smith |
 | Costume Design | Gregg Barnes |
+| Costume Designer | Gregg Barnes |
 | Hair Design | Josh Marquette |
+| Hair Designer | Josh Marquette |
 | Lighting Design | Brian Monahan, Ken Billington |
+| Lighting Designer | Brian Monahan, Ken Billington |
 | Make-Up Design | Justen M Brosnan |
+| Make-up Designer | Justen M Brosnan |
 | Scenic Design | David Gallo |
+| Scenic Designer | David Gallo |
 | Sound Design | ACME Sound Partners |
+| Sound Designer | ACME Sound Partners |
 | assistant lighting designer | Anthony Pearson |
 | assistant scenic designer | Dustin O'Neill |
 | assistant sound designer | Nick Borisjuk |
@@ -2171,7 +2413,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Mariano Tolentino Jr., Sonny Everett |
-| Producer | Barbara Freitag, Bob Boyett, Jill Furman, Kevin McCollum, Ostar Productions, Roy Miller, Stephanie P McClelland |
+| Producer | Barbara Freitag, Bob Boyett, Boyett Ostar Productions, Jill Furman, Kevin McCollum, Ostar Productions, Roy Miller, Stephanie McClelland, Stephanie P McClelland |
 | associate producer | Mariano Tolentino Jr. |
 | producer | Boyett Ostar Productions |
 | producer (by special arrangement) | Paul Mack |
@@ -2180,19 +2422,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Company Manager | Elizabeth M Talmadge, Robert Jones |
+| Advertising | SPOTCo, Inc., SpotCo |
+| Assistant Company Manager | Elizabeth M Talmadge, Robert E Jones, Robert Jones |
 | Assistant Dance Captain | Jay Douglas |
 | Assistant Stage Manager | Rachel S McCutchen |
-| Casting | Telsey + Company |
+| Casting | Bernard Telsey Casting, Inc., Telsey + Company |
 | Company Manager | Bruce Kagel, Seth Marquette |
 | Dance Captain | Angela Pupello, Jay Douglas, Linda Romoff |
 | General Manager | The Charlotte Wilcox Company |
 | General Press Representation | Aperture Public Relations |
 | Marketing | TMG - The Marketing Group |
+| Moving Lights Programmer | Hillary Knox |
 | Music Preparation | Hotstave, Ltd. |
 | Musical Coordinator | John Miller |
-| Press Representative | Chris Boneau, Heath Schwartz, Joe Perrotta |
+| Press Associate | Heath Schwartz |
+| Press Representative | Boneau  Bryan Brown, Chris Boneau, Heath Schwartz, Joe Perrotta |
+| Production Assistant | Jeffrey Rodriguez, Rachel Zack |
 | Production Stage Manager | Karen Moore |
 | Production Supervisor | Brian Lynch, Chris Kluth |
 | Stage Manager | Joshua Halperin |
@@ -2223,11 +2468,11 @@ No guest appearances recorded.
 | Bass | Michael Kuennen |
 | Drums | Billy Miller, Perry Cavari |
 | Guitar | Ed Hamilton |
-| Keyboard | Lawrence Goldberg, Matthew Antonio Perri |
+| Keyboard | Lawrence Goldberg, Matt Perri, Matthew Antonio Perri |
 | Percussion | Bill Hayes |
 | Reeds | Edward Joffe, Ronald Jannelli, Tom Christensen, Tom Murray |
 | Trombone | Jeffrey Nelson, Steve Armour |
-| Trumpet | Brian O'Flaherty, David Stahl, Glenn Drewes, Jeremy Miloszewicz |
+| Trumpet | Brian O'Flaherty, Dave Stahl, David Stahl, Glenn Drewes, Jeremy Miloszewicz |
 | bass | Michael Kuennen |
 | drums | Billy Miller |
 | guitar | Ed Hamilton |
@@ -2343,6 +2588,7 @@ In Janet's room, Janet is having doubts about whether Robert really loves her, a
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Drowsy Chaperone](https://en.wikipedia.org/wiki/The_Drowsy_Chaperone) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-drowsy-chaperone-marquis-theatre-vault-0000008180): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-drowsy-chaperone-412775): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

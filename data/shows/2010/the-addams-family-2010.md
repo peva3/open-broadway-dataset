@@ -548,7 +548,7 @@ people:
       name: "Andrew Lippa"
       person_id: "4749"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Larry Hochman"
       person_id: "64720"
     - department: "music"
@@ -628,9 +628,9 @@ people:
       name: "Rick Sordelet"
       person_id: "93359"
     - department: "direction"
-      role: "Associate Director"
-      name: "Steven Bebout"
-      person_id: "ibdbp-stevenbebout"
+      role: "Associate Choreographed by"
+      name: "Dontee Kiehn"
+      person_id: "24509"
     - department: "design"
       role: "sound designer"
       name: "ACME Sound Partners"
@@ -772,10 +772,6 @@ people:
       name: "ACME Sound Partners"
       person_id: "444"
     - department: "design"
-      role: "Sound Designer"
-      name: "Nevin Steinberg"
-      person_id: "84483"
-    - department: "design"
       role: "Hair Designer"
       name: "Tom Watson"
       person_id: "105667"
@@ -784,51 +780,51 @@ people:
       name: "Angelina Avallone"
       person_id: "5008"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Frank McCullough"
       person_id: "35747"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "MaryAnn D Smith"
       person_id: "76366"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Yael Lubetzky"
       person_id: "112207"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Jason Crystal"
       person_id: "53112"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Lauren Alvarez"
       person_id: "65057"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Jeffrey Hinchee"
       person_id: "54304"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Christine Peters"
       person_id: "17964"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Rob Thirtle"
       person_id: "93630"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "David Kaley"
       person_id: "21897"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Sarah Laux"
       person_id: "98756"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Joel Shier"
       person_id: "56614"
     - department: "design"
-      role: "Assistant Make-Up Design"
+      role: "Assistant Make-Up Design by"
       name: "Jorge Vargas"
       person_id: "59289"
   producers:
@@ -923,19 +919,19 @@ people:
       name: "Stephen Schuler"
       person_id: "ibdbp-stephenschuler"
     - role: "Producer"
-      name: "Jam Theatricals/Mary Lu Roffe"
+      name: "Jam Theatricals / Mary Lu Roffe"
       person_id: "ibdbp-jamtheatricalsmaryluroffe"
     - role: "Producer"
-      name: "Pittsburgh CLO/Gutterman-Swinsky"
+      name: "Pittsburgh CLO / Gutterman-Swinsky"
       person_id: "ibdbp-pittsburghcloguttermanswinsky"
     - role: "Producer"
-      name: "Vivek Tiwary/Gary Kaplan"
+      name: "Vivek Tiwary / Gary Kaplan"
       person_id: "ibdbp-vivektiwarygarykaplan"
     - role: "Producer"
-      name: "The Weinstein Company/Clarence, LLC"
+      name: "The Weinstein Company / Clarence, LLC"
       person_id: "ibdbp-theweinsteincompanyclarencellc"
     - role: "Producer"
-      name: "Adam Zotovich/Tribe Theatricals"
+      name: "Adam Zotovich / Tribe Theatricals"
       person_id: "ibdbp-adamzotovichtribetheatricals"
   crew:
     - role: "general manager"
@@ -1091,6 +1087,12 @@ people:
     - role: "Associate Company Manager"
       name: "Ashley Berman"
       person_id: "7467"
+    - role: "Associate Company Manager"
+      name: "Chris D'Angelo"
+      person_id: "17691"
+    - role: "Musical Coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
@@ -1222,6 +1224,10 @@ people:
     - instrument: "Additional Drum & Percussion Arrangements"
       performer: "Damien Bassman"
       person_id: "20582"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Victoria Paterson"
+      person_id: "107309"
       chair: null
     - instrument: "Trombones/Tuba"
       performer: "Randy Andos"
@@ -2276,9 +2282,9 @@ No guest appearances recorded.
 | Conductor | Mary Mitchell Campbell |
 | Lyricist | Andrew Lippa |
 | Music Director | Mary Mitchell Campbell |
-| Music orchestrated by | Larry Hochman |
 | Musical Director | Mary Mitchell Campbell |
 | Orchestrations | Larry Hochman |
+| Orchestrator | Larry Hochman |
 | Vocal Arrangements & Incidental Music | Andrew Lippa |
 | Vocal Arrangements and Incidental Music by | Andrew Lippa |
 | associate conductor | Chris Fenwick |
@@ -2292,8 +2298,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Dontee Kiehn |
 | Associate Choreographer | Dontee Kiehn |
-| Associate Director | Heidi Miami Marshall, Steve Bebout, Steven Bebout |
+| Associate Director | Heidi Miami Marshall, Steve Bebout |
 | Choreographer | Sergio Trujillo |
 | Director | Julian Crouch, Phelim McDermott |
 | Fight Director | Rick Sordelet |
@@ -2306,22 +2313,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | David Kaley, Sarah Laux |
+| Assistant Costume Design by | David Kaley, Sarah Laux |
 | Assistant Costume Designer | Sarah Laux |
-| Assistant Lighting Design | Joel Shier |
+| Assistant Lighting Design by | Joel Shier |
 | Assistant Lighting Designer | Joel Shier |
-| Assistant Make-Up Design | Jorge Vargas |
+| Assistant Make-Up Design by | Jorge Vargas |
 | Assistant Make-Up Designer | Jorge Vargas |
-| Assistant Scenic Design | Christine Peters, Jeffrey Hinchee, Lauren Alvarez, Rob Thirtle |
+| Assistant Scenic Design by | Christine Peters, Jeffrey Hinchee, Lauren Alvarez, Rob Thirtle |
 | Assistant Scenic Designer | Christine Peters, Jeffrey Hinchee, Lauren Alvarez, Rob Thirtle |
-| Associate Costume Design | MaryAnn D Smith |
+| Associate Costume Design by | MaryAnn D Smith |
 | Associate Costume Designer | David Kaley, MaryAnn D Smith |
-| Associate Lighting Design | Yael Lubetzky |
+| Associate Lighting Design by | Yael Lubetzky |
 | Associate Lighting Designer | Yael Lubetzky |
 | Associate Puppetry Designer | Ceili Clemens |
-| Associate Scenic Design | Frank McCullough |
+| Associate Scenic Design by | Frank McCullough |
 | Associate Scenic Designer | Frank McCullough |
-| Associate Sound Design | Jason Crystal |
+| Associate Sound Design by | Jason Crystal |
 | Associate Sound Designer | Jason Crystal |
 | Associate Special Effects Designer | Jeremy Chernick |
 | Hair Designer | Tom Watson |
@@ -2331,7 +2338,7 @@ No guest appearances recorded.
 | Make-Up Design | Angelina Avallone |
 | Make-up Designer | Angelina Avallone |
 | Sound Design | ACME Sound Partners |
-| Sound Designer | ACME Sound Partners, Nevin Steinberg |
+| Sound Designer | ACME Sound Partners |
 | assistant costume designer | Sarah Laux |
 | assistant lighting designer | Joel Shier |
 | assistant make-up designer | Jorge Vargas |
@@ -2352,7 +2359,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Adam Zotovich, Adam Zotovich/Tribe Theatricals, Decca Theatricals, Eva Price, Five Cent Productions, Gary Kaplan, JAM Theatricals, Jam Theatricals/Mary Lu Roffe, James L Nederlander, Jay and Cindy Gutterman, MEP, Mary Lu Roffe, Michael Leavitt, Morton Swinsky, Pittsburgh CLO, Pittsburgh CLO/Gutterman-Swinsky, Roy Furman, Scott M. Delman, Stephanie P McClelland, Stephen Schuler, Stephen and Mary Jo Schuler, Stuart Ditsky, Stuart Oken, Terry Allen Kramer, The Weinstein Company/Clarence, LLC, Tribe Theatricals, Vivek J. Tiwary, Vivek Tiwary/Gary Kaplan, Weinstein Live Entertainment |
+| Producer | Adam Zotovich, Adam Zotovich / Tribe Theatricals, Decca Theatricals, Eva Price, Five Cent Productions, Gary Kaplan, JAM Theatricals, Jam Theatricals / Mary Lu Roffe, James L Nederlander, Jay and Cindy Gutterman, MEP, Mary Lu Roffe, Michael Leavitt, Morton Swinsky, Pittsburgh CLO, Pittsburgh CLO / Gutterman-Swinsky, Roy Furman, Scott M. Delman, Stephanie P McClelland, Stephen Schuler, Stephen and Mary Jo Schuler, Stuart Ditsky, Stuart Oken, Terry Allen Kramer, The Weinstein Company / Clarence, LLC, Tribe Theatricals, Vivek J. Tiwary, Vivek Tiwary / Gary Kaplan, Weinstein Live Entertainment |
 | Producer, Tribe Theatricals | Carl Moellenberg, Jamie deRoy, Larry Hirschhorn, Wendy Federman |
 | producer | Decca Theatricals |
 | producer (by special arrangement with) | Elephant Eye Theatrical |
@@ -2364,7 +2371,7 @@ No guest appearances recorded.
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Dance Captain | Colin Cunliffe, Mike Cannon, Samantha Sturm |
 | Assistant Stage Manager | Allison A Lee, Zac Chandler |
-| Associate Company Manager | Aaron Quintana, Ashley Berman, Christopher A. Recker, Christopher D'Angelo |
+| Associate Company Manager | Aaron Quintana, Ashley Berman, Chris D'Angelo, Christopher A. Recker, Christopher D'Angelo |
 | Casting | Telsey + Company |
 | Company Manager | Sean Free, Tracy Geltman |
 | Creative Consultant | Jerry Zaks |
@@ -2374,6 +2381,7 @@ No guest appearances recorded.
 | General Press Representative | The Publicity Office |
 | Interactive Marketing | Situation Interactive |
 | Marketing | Type A Marketing |
+| Musical Coordinator | Michael Keller |
 | Press Representative | Jeremy Shaffer, Marc Thibodeau, Matthew Fasano, Michael S Borowski |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Scott Taylor Rollison |
@@ -2406,6 +2414,7 @@ No guest appearances recorded.
 | Additional Drum & Percussion Arrangements | Damien Bassman |
 | Bass | Dave Kuhn, David Kuhn |
 | Cello | Allison Seidner |
+| Concert Master | Victoria Paterson |
 | Concertmaster | Victoria Paterson |
 | Drums | Damien Bassman |
 | French Horn | Zohar Schondorf |

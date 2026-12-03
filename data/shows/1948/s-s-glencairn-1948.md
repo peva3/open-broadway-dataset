@@ -30,28 +30,28 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Big Frank Crew of the British Tramp Steamer Glencairn"
+    - character: "Big Frank (Crew of the British Tramp Steamer Glencairn)"
       performer: "Stanley Carlson"
       person_id: "100851"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Smitty Crew of the British Tramp Steamer Glencairn"
+    - character: "Smitty (Crew of the British Tramp Steamer Glencairn)"
       performer: "Robert Carroll"
       person_id: "93858"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Paul Crew of the British Tramp Steamer Glencairn"
+    - character: "Paul (Crew of the British Tramp Steamer Glencairn)"
       performer: "Leonardo Cimino"
       person_id: "66476"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Yank Crew of the British Tramp Steamer Glencairn"
+    - character: "Yank (Crew of the British Tramp Steamer Glencairn)"
       performer: "Richard Coogan"
       person_id: "92612"
       billing: null
@@ -65,42 +65,42 @@ people:
       start: null
       end: null
       note: null
-    - character: "Driscoll Crew of the British Tramp Steamer Glencairn"
+    - character: "Driscoll (Crew of the British Tramp Steamer Glencairn)"
       performer: "George Mathews"
       person_id: "39098"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Olson Crew of the British Tramp Steamer Glencairn"
+    - character: "Olson (Crew of the British Tramp Steamer Glencairn)"
       performer: "Ralph Roberts"
       person_id: "91164"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Scotty Crew of the British Tramp Steamer Glencairn"
+    - character: "Scotty (Crew of the British Tramp Steamer Glencairn)"
       performer: "Winston Ross"
       person_id: "112046"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Ivan Crew of the British Tramp Steamer Glencairn"
+    - character: "Ivan (Crew of the British Tramp Steamer Glencairn)"
       performer: "Harold J Stone"
       person_id: "43327"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Cocky Crew of the British Tramp Steamer Glencairn"
+    - character: "Cocky (Crew of the British Tramp Steamer Glencairn)"
       performer: "Kenneth Treseder"
       person_id: "63462"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Davis Crew of the British Tramp Steamer Glencairn"
+    - character: "Davis (Crew of the British Tramp Steamer Glencairn)"
       performer: "Ray Walston"
       person_id: "91647"
       billing: null
@@ -119,6 +119,10 @@ people:
       role: "Writer"
       name: "Eugene O'Neill"
       person_id: "32404"
+    - department: "direction"
+      role: "Director"
+      name: "José Ferrer"
+      person_id: "60417"
     - department: "design"
       role: "Scenic Designer"
       name: "Herbert Brodkin"
@@ -221,17 +225,17 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Big Frank Crew of the British Tramp Steamer Glencairn | Stanley Carlson |
-| Cocky Crew of the British Tramp Steamer Glencairn | Kenneth Treseder |
-| Davis Crew of the British Tramp Steamer Glencairn | Ray Walston |
-| Driscoll Crew of the British Tramp Steamer Glencairn | George Mathews |
-| Ivan Crew of the British Tramp Steamer Glencairn | Harold J Stone |
-| Olson Crew of the British Tramp Steamer Glencairn | Ralph Roberts |
-| Paul Crew of the British Tramp Steamer Glencairn | Leonardo Cimino |
-| Scotty Crew of the British Tramp Steamer Glencairn | Winston Ross |
-| Smitty Crew of the British Tramp Steamer Glencairn | Robert Carroll |
+| Big Frank (Crew of the British Tramp Steamer Glencairn) | Stanley Carlson |
+| Cocky (Crew of the British Tramp Steamer Glencairn) | Kenneth Treseder |
+| Davis (Crew of the British Tramp Steamer Glencairn) | Ray Walston |
+| Driscoll (Crew of the British Tramp Steamer Glencairn) | George Mathews |
+| Ivan (Crew of the British Tramp Steamer Glencairn) | Harold J Stone |
+| Olson (Crew of the British Tramp Steamer Glencairn) | Ralph Roberts |
+| Paul (Crew of the British Tramp Steamer Glencairn) | Leonardo Cimino |
+| Scotty (Crew of the British Tramp Steamer Glencairn) | Winston Ross |
+| Smitty (Crew of the British Tramp Steamer Glencairn) | Robert Carroll |
 | The Donkey Man | George Coulouris |
-| Yank Crew of the British Tramp Steamer Glencairn | Richard Coogan |
+| Yank (Crew of the British Tramp Steamer Glencairn) | Richard Coogan |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -253,7 +257,9 @@ No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | José Ferrer |
 
 ## Design
 

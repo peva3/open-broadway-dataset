@@ -261,7 +261,7 @@ people:
       name: "Dan Moses Schreier"
       person_id: "20711"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Campbell Young Associates"
       person_id: "14111"
     - department: "design"
@@ -269,23 +269,23 @@ people:
       name: "Natalie Young"
       person_id: "83865"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Evan Adamson"
       person_id: "pbp-evanadamson"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Jisun Kim"
       person_id: "55734"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Matthew Pachtman"
       person_id: "76749"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Greg Solomon"
       person_id: "pbp-gregsolomon"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Phillip Peglow"
       person_id: "89928"
   producers:
@@ -367,12 +367,6 @@ people:
     - role: "Producer"
       name: "The John Gore Organization"
       person_id: "ibdbp-thejohngoreorganization"
-    - role: "Producer"
-      name: "Jay Alix & Una Jackman"
-      person_id: "ibdbp-jayalixunajackman"
-    - role: "Producer"
-      name: "Bruce Robert Harris/Jack W. Batman"
-      person_id: "ibdbp-brucerobertharrisjackwbatman"
   crew:
     - role: "Casting"
       name: "Telsey + Company"
@@ -419,15 +413,21 @@ people:
     - role: "Production Photographer"
       name: "Julieta Cervantes"
       person_id: "pbp-julietacervantes"
-    - role: "Press Representative"
-      name: "DKC/O&M"
-      person_id: "ibdbp-dkcom"
+    - role: "Moving Light Programmer"
+      name: "Jay Penfield"
+      person_id: "53334"
+    - role: "Moving Light Programmer"
+      name: "Colin Scott"
+      person_id: "ibdbp-colinscott"
     - role: "Advertising"
       name: "BLT Communications, Inc."
       person_id: "ibdbp-bltcommunicationsinc"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
+    - role: "Dance Captain"
+      name: "Collin Baja"
+      person_id: "19372"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -791,18 +791,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Costume Design | Matthew Pachtman |
+| Associate Costume Design by | Matthew Pachtman |
 | Associate Costume Designer | Matthew Pachtman |
-| Associate Lighting Design | Greg Solomon |
+| Associate Lighting Design by | Greg Solomon |
 | Associate Lighting Designer | Greg Solomon |
-| Associate Scenic Design | Evan Adamson, Jisun Kim |
+| Associate Scenic Design by | Evan Adamson, Jisun Kim |
 | Associate Scenic Designer | Evan Adamson, Jisun Kim |
-| Associate Sound Design | Phillip Peglow |
+| Associate Sound Design by | Phillip Peglow |
 | Associate Sound Designer | Phillip Peglow |
 | Costume Design | Ann Roth |
 | Costume Designer | Ann Roth |
 | Hair and Wig Design | Campbell Young Associates |
-| Hair and Wig Design by | Campbell Young Associates |
+| Hair and Wig Designer | Campbell Young Associates |
 | Lighting Design | Jules Fisher, Peggy Eisenhauer |
 | Lighting Designer | Jules Fisher, Peggy Eisenhauer |
 | Make-up Designer | Natalie Young |
@@ -824,7 +824,7 @@ No music credits recorded.
 | --- | --- |
 | Associate Producer | Jillian Robbins |
 | Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
-| Producer | Adam Rodner, Al Nocciolino, Barbara Manocherian, Barry Diller, Bruce Robert Harris and Jack W. Batman, Bruce Robert Harris/Jack W. Batman, Columbia Live Stage, Eli Bush, Eric Falkenstein, James L Nederlander, Jamie deRoy, Jay Alix & Una Jackman, Jay Alix &amp; Una Jackman, John Gore Organization, No Guarantees, No Guarantees Productions, Scott Rudin, Spring Sirkin, Suzanne Grant, The John Gore Organization, Universal Theatrical Group, Wendy Federman |
+| Producer | Adam Rodner, Al Nocciolino, Barbara Manocherian, Barry Diller, Bruce Robert Harris and Jack W. Batman, Columbia Live Stage, Eli Bush, Eric Falkenstein, James L Nederlander, Jamie deRoy, Jay Alix &amp; Una Jackman, John Gore Organization, No Guarantees, No Guarantees Productions, Scott Rudin, Spring Sirkin, Suzanne Grant, The John Gore Organization, Universal Theatrical Group, Wendy Federman |
 | associate producer | Jillian Robbins |
 | producer | Columbia Live Stage |
 
@@ -836,9 +836,11 @@ No music credits recorded.
 | Assistant Company Manager | Celina Lam |
 | Casting | Telsey + Company |
 | Company Manager | Jessica Fried |
+| Dance Captain | Collin Baja |
 | General Manager | Joey+Parnes+Productions |
 | General Press Representative | DKC/O&amp;M |
-| Press Representative | DKC/O&M, Marie Bshara, Rick Miramontez |
+| Moving Light Programmer | Colin Scott, Jay Penfield |
+| Press Representative | Marie Bshara, Rick Miramontez |
 | Production Manager | Aurora Productions |
 | Production Photographer | Julieta Cervantes |
 | Production Props Supervisor | Ray Wetmore |

@@ -226,9 +226,21 @@ people:
       name: "Mark Bennett"
       person_id: "74580"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Eric Renschler"
       person_id: "31232"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "MaryAnn D Smith"
+      person_id: "76366"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Mick Smith"
+      person_id: "79474"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Michael Creason"
+      person_id: "78555"
   producers:
     - role: "executive producer"
       name: "Joey Parnes"
@@ -336,6 +348,9 @@ people:
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
+    - role: "Assistant to Scott Rudin"
+      name: "Aaron Janus"
+      person_id: "482"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -727,9 +742,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Costume Design | MaryAnn D Smith |
+| Associate Costume Design by | MaryAnn D Smith |
 | Associate Lighting Design | Mick Smith |
-| Associate Scenic Design | Eric Renschler |
+| Associate Lighting Design by | Mick Smith |
+| Associate Scenic Design by | Eric Renschler |
 | Associate Sound Design | Michael Creason |
+| Associate Sound Design by | Michael Creason |
 | Costume Design | Jane Greenwood |
 | Costume Designer | Jane Greenwood |
 | Lighting Design | Peter Kaczorowski |
@@ -760,6 +778,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
+| Assistant to Scott Rudin | Aaron Janus |
 | Associate General Manager | Elizabeth M Blitzer |
 | Casting | Jack Bowdan, Jay Binder, Laura Stanczyk |
 | Company Manager | Elizabeth M Blitzer |

@@ -229,6 +229,14 @@ people:
       role: "Projection Designer"
       name: "Steve O'Hearn"
       person_id: "101560"
+    - department: "design"
+      role: "Associate Projection Design by"
+      name: "Casi Pacilio"
+      person_id: "15251"
+    - department: "design"
+      role: "Associate Projection Design by"
+      name: "Nick Fox-Geig"
+      person_id: "pbp-nickfoxgeig"
   producers:
     - role: "producer (in association with)"
       name: "Michael Stoller"
@@ -496,6 +504,7 @@ No guest appearances recorded.
 | Assistant Scenic Designer | Robert John Andrusko |
 | Assistant Sound Designer | Joe Castellon |
 | Associate Projection Design | Casi Pacilio, Nick Fox-Geig |
+| Associate Projection Design by | Casi Pacilio, Nick Fox-Geig |
 | Costume Design | Steve O'Hearn |
 | Costume Designer | Steve O'Hearn |
 | Lighting Design | Tim Saternow |

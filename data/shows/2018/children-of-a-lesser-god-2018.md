@@ -248,31 +248,31 @@ people:
       name: "Jill Bc Du Boff"
       person_id: "55367"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Erica Hemminger"
       person_id: "31299"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Gertjan Houben"
       person_id: "pbp-gertjanhouben"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Janie Bullard"
       person_id: "pbp-janiebullard"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Grace Laubacher"
       person_id: "pbp-gracelaubacher"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Brandon McNeel"
       person_id: "pbp-brandonmcneel"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Christina Cocchiara"
       person_id: "pbp-christinacocchiara"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Ben Truppin-Brown"
       person_id: "pbp-bentruppinbrown"
   producers:
@@ -342,21 +342,6 @@ people:
     - role: "Originating Producer"
       name: "Berkshire Theatre Festival"
       person_id: "pbp-berkshiretheatrefestival"
-    - role: "Producer"
-      name: "Craig Haffner & Sherry Wright"
-      person_id: "ibdbp-craighaffnersherrywright"
-    - role: "Producer"
-      name: "Albert Nocciolino/Independent Presenters Network"
-      person_id: "ibdbp-albertnocciolinoindependentpresentersnetwork"
-    - role: "Producer"
-      name: "Blue Fog Productions"
-      person_id: "ibdbp-bluefogproductions"
-    - role: "Producer"
-      name: "Steve & Paula Reynolds"
-      person_id: "ibdbp-stevepaulareynolds"
-    - role: "Producer"
-      name: "Roundabout Theatre Company"
-      person_id: "96436"
   crew:
     - role: "general manager"
       name: "RCI Theatricals"
@@ -406,18 +391,21 @@ people:
     - role: "Production Photographer"
       name: "Matthew Murphy"
       person_id: "pbp-matthewmurphy"
+    - role: "Moving Light Programmer"
+      name: "Jason Marin"
+      person_id: "53158"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
-    - role: "Press Representative"
-      name: "DKC/O&M"
-      person_id: "ibdbp-dkcom"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
-    - role: "Website & Interactive Marketing"
+    - role: "Interactive Marketing"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -755,17 +743,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Christina Cocchiara |
+| Assistant Costume Design by | Christina Cocchiara |
 | Assistant Costume Designer | Christina Cocchiara |
-| Assistant Scenic Design | Brandon McNeel, Grace Laubacher |
+| Assistant Scenic Design by | Brandon McNeel, Grace Laubacher |
 | Assistant Scenic Designer | Brandon McNeel, Grace Laubacher |
-| Assistant Sound Design | Ben Truppin-Brown |
+| Assistant Sound Design by | Ben Truppin-Brown |
 | Assistant Sound Designer | Ben Truppin-Brown |
-| Associate Lighting Design | Gertjan Houben |
+| Associate Lighting Design by | Gertjan Houben |
 | Associate Lighting Designer | Gertjan Houben |
-| Associate Scenic Design | Erica Hemminger |
+| Associate Scenic Design by | Erica Hemminger |
 | Associate Scenic Designer | Erica Hemminger |
-| Associate Sound Design | Janie Bullard |
+| Associate Sound Design by | Janie Bullard |
 | Associate Sound Designer | Janie Bullard |
 | Costume Design | Dede Ayite |
 | Costume Designer | Dede Ayite |
@@ -786,7 +774,7 @@ No music credits recorded.
 | Associate Producer | Sandy Block |
 | Executive Producer | Roundabout Theatre Company, Tamar Climan |
 | Originating Producer | Berkshire Theatre Festival |
-| Producer | Albert Nocciolino/Independent Presenters Network, Blue Fog Productions, Blue Frog Productions, Craig Haffner & Sherry Wright, Haffner-Wright Theatricals, Hal Luftig, Independent Presenters Network/Albert Nocciolino, James L Nederlander, Jhett Tolentino, LHC Theatrical Development, Nyle DiMarco, Rodney Rigby, Roundabout Theatre Company, Steve & Paula Reynolds, Steve &amp; Paula Reynolds, Suzanne L. Niedland, The Shubert Organization, Yasuhiro Kawana |
+| Producer | Blue Frog Productions, Haffner-Wright Theatricals, Hal Luftig, Independent Presenters Network/Albert Nocciolino, James L Nederlander, Jhett Tolentino, LHC Theatrical Development, Nyle DiMarco, Rodney Rigby, Steve &amp; Paula Reynolds, Suzanne L. Niedland, The Shubert Organization, Yasuhiro Kawana |
 | associate producer | Sandy Block |
 | executive producer | Tamar Climan |
 | producer | Sherry Wright |
@@ -801,15 +789,17 @@ No music credits recorded.
 | Assistant Company Manager | Kimberly Jack |
 | Casting | Telsey + Company |
 | Company Manager | Bruce Klinger |
+| Dialect Coach | Kate Wilson |
 | General Manager | RCI Theatricals |
 | General Press Representative | DKC/O&amp;M |
-| Press Representative | Aaron Meier, Collin Yarusso, DKC/O&M, Haley DeLuca, Rick Miramontez |
+| Interactive Marketing | SPOTCo, Inc. |
+| Moving Light Programmer | Jason Marin |
+| Press Representative | Aaron Meier, Collin Yarusso, Haley DeLuca, Rick Miramontez |
 | Production Manager | Aurora Productions |
 | Production Photographer | Matthew Murphy |
 | Production Stage Manager | Cambra Overend |
 | Stage Manager | Kamra A. Jacobs |
 | Voice Coach | Kate Wilson |
-| Website & Interactive Marketing | SPOTCo, Inc. |
 | casting | Telsey + Company |
 | general manager | RCI Theatricals |
 

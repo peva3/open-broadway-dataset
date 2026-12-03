@@ -912,9 +912,21 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Rema Webb"
+      person_id: "92100"
+      covers: null
+      start: null
+      end: null
     - character: "Evelyn Nesbit"
       performer: "Amy Bodnar"
       person_id: "4340"
+      covers: null
+      start: null
+      end: null
+    - character: "Sarah"
+      performer: "Tonya Dixon"
+      person_id: "pbp-tonyadixon"
       covers: null
       start: null
       end: null
@@ -933,6 +945,12 @@ people:
     - character: "Sarah"
       performer: "Lovena Fox"
       person_id: "pbp-lovenafox"
+      covers: null
+      start: null
+      end: null
+    - character: "The Little Girl"
+      performer: "Elizabeth Lundberg"
+      person_id: "pbp-elizabethlundberg"
       covers: null
       start: null
       end: null
@@ -1022,7 +1040,7 @@ people:
       name: "Lynn Ahrens"
       person_id: "70400"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "William David Brohn"
       person_id: "110475"
     - department: "music"
@@ -1101,6 +1119,10 @@ people:
       role: "Additional Fight Staging"
       name: "BH Barry"
       person_id: "7994"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Willie Rosario"
+      person_id: "111775"
     - department: "direction"
       role: "Additional fight staging by"
       name: "BH Barry"
@@ -1229,6 +1251,34 @@ people:
       role: "Projection Designer"
       name: "Wendall K Harrington"
       person_id: "109666"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Janet Grant"
+      person_id: "52870"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Mitchell Bloom"
+      person_id: "81186"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Edward Pierce"
+      person_id: "28208"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Hugh Hamrick"
+      person_id: "pbp-hughhamrick"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Hyun Joo Kim"
+      person_id: "47849"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Christopher Jordan"
+      person_id: "18100"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Peter Hylenski"
+      person_id: "89234"
     - department: "design"
       role: "Projection Programmer"
       name: "Paul Vershbow"
@@ -3192,6 +3242,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Sarah | Monica L Richards | Understudy/Swing |
 | Sarah | Orgena Rose | Understudy/Swing |
 | Sarah | Lovena Fox | Understudy/Swing |
+| Sarah | Tonya Dixon | Understudy/Swing |
 | Sarah's Friend | Sondra M Bonitto | Understudy/Swing |
 | Sarah's Friend | Darlene Bel Grayson | Understudy/Swing |
 | Swing | Dioni Michelle Collins | Understudy/Swing |
@@ -3205,7 +3256,9 @@ Roles are alphabetical; the source does not preserve billing order.
 | Tateh | Jim Corti | Understudy/Swing |
 | The Little Boy | Pierce Cravens | Understudy/Swing |
 | The Little Girl | Nicole Dos Santos | Understudy/Swing |
+| The Little Girl | Elizabeth Lundberg | Understudy/Swing |
 | Understudy/Swing | Michael Demby Cain | Understudy/Swing |
+| Understudy/Swing | Rema Webb | Understudy/Swing |
 | Understudy/Swing | Robert Barry Fleming | Understudy/Swing |
 | Understudy/Swing | Sherry Boone | Understudy/Swing |
 | Understudy/Swing | Janice Lorraine | Understudy/Swing |
@@ -3285,9 +3338,9 @@ No guest appearances recorded.
 | Dance music arranged by | David Krane |
 | Lyricist | Lynn Ahrens |
 | Music Orchestrator | William David Brohn |
-| Music orchestrated by | William David Brohn |
 | Musical Director | David Loud |
 | Musical Supervisor | Jeffrey Huard |
+| Orchestrator | William David Brohn |
 | Vocal Arrangements | Stephen Flaherty |
 | Vocal arrangements by | Stephen Flaherty |
 | associate conductor | "i" James Moore |
@@ -3304,6 +3357,7 @@ No guest appearances recorded.
 | --- | --- |
 | Additional Fight Staging | BH Barry |
 | Additional fight staging by | BH Barry |
+| Associate Choreographed by | Willie Rosario |
 | Associate Choreographer | Willie Rosario |
 | Associate Resident Director | Stafford Arima, Tara Young |
 | Director | Frank Galati |
@@ -3322,11 +3376,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Hugh Hamrick, Hyun Joo Kim, Melanie Huston, Nancy Granfield |
+| Assistant Costume Design by | Hugh Hamrick, Hyun Joo Kim |
 | Assistant Lighting Design | Edward Pierce |
+| Assistant Lighting Design by | Edward Pierce |
 | Assistant Scenic Design | Harry Matheu |
 | Associate Costume Design | Janet Grant, Mitchell Bloom |
+| Associate Costume Design by | Janet Grant, Mitchell Bloom |
 | Associate Scenic Design | Randi Savoy |
 | Associate Sound Design | Christopher Jordan, Peter Hylenski |
+| Associate Sound Design by | Christopher Jordan, Peter Hylenski |
 | Costume Design | Santo Loquasto |
 | Costume Designer | Santo Loquasto |
 | Lighting Design | Jules Fisher, Peggy Eisenhauer |

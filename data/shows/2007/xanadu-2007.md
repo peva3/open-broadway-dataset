@@ -331,6 +331,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Danny Maguire, Zeus"
+      performer: "Stuart Marland"
+      person_id: "101852"
+      covers: null
+      start: null
+      end: null
     - character: "Sonny"
       performer: "Kyle Dean Massey"
       person_id: "64261"
@@ -448,6 +454,14 @@ people:
       person_id: "20404"
     - department: "direction"
       role: "Assistant Choreographer"
+      name: "Allison Bibicoff"
+      person_id: "3858"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "DJ Gray"
+      person_id: "20404"
+    - department: "direction"
+      role: "Assistant Choreographed by"
       name: "Allison Bibicoff"
       person_id: "3858"
     - department: "design"
@@ -587,31 +601,31 @@ people:
       name: "Jon Carter"
       person_id: "59015"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Frank McCullough"
       person_id: "35747"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Amelia Dombrowski"
       person_id: "4252"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Sarah Laux"
       person_id: "98756"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Ryan O'Gara"
       person_id: "97551"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "David Bullard"
       person_id: "21571"
     - department: "design"
-      role: "Associate Projection Design"
+      role: "Associate Projection Design by"
       name: "Austin Switser"
       person_id: "7802"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Bradley King"
       person_id: "12615"
   producers:
@@ -655,10 +669,10 @@ people:
       name: "Eric Sanders"
       person_id: "31241"
     - role: "Producer"
-      name: "Tara Smith/B.Swibel"
+      name: "Tara Smith / B. Swibel"
       person_id: "ibdbp-tarasmithbswibel"
     - role: "Producer"
-      name: "Sarah Murchison/Dale Smith"
+      name: "Sarah Murchison / Dale Smith"
       person_id: "ibdbp-sarahmurchisondalesmith"
   crew:
     - role: "production stage manager"
@@ -754,6 +768,9 @@ people:
     - role: "Dance Captain"
       name: "Patti Murin"
       person_id: "87358"
+    - role: "Automated Lights Programmer"
+      name: "Hillary Knox"
+      person_id: "47065"
     - role: "Press Representative"
       name: "Blue Current Public Relations"
       person_id: "pbp-bluecurrentpublicrelations"
@@ -769,6 +786,9 @@ people:
     - role: "Casting Associate"
       name: "Adam Caldwell"
       person_id: "760"
+    - role: "Skating Coach/Dance Assistant/Specialty Skater"
+      name: "David Tankersley"
+      person_id: "22334"
   orchestra:
     - instrument: "guitar"
       performer: "Chris Biesterfeldt"
@@ -1485,6 +1505,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Calliope, Aphrodite; Melpomene, Medusa; Sonny | Andre Ward | Understudy/Swing |
 | Clio / Kira | Shannon Antalan | Understudy/Swing |
 | Clio/Kira | Kenita R Miller | Understudy/Swing |
+| Danny Maguire, Zeus | Stuart Marland | Understudy/Swing |
 | Danny Maguire, Zeus | Peter Samuel | Understudy/Swing |
 | Danny Maguire, Zeus | Stuart Morland | Understudy/Swing |
 | Sonny | Curtis Holbrook | Understudy/Swing |
@@ -1530,7 +1551,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Allison Bibicoff |
 | Assistant Choreographer | Allison Bibicoff |
+| Associate Choreographed by | DJ Gray |
 | Associate Choreographer | DJ Gray |
 | Associate Director | Dana Iris Harrel |
 | Choreographer | Dan Knechtges |
@@ -1546,17 +1569,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Bradley King |
+| Assistant Lighting Design by | Bradley King |
 | Assistant Lighting Designer | Bradley King |
-| Associate Costume Design | Amelia Dombrowski, Sarah Laux |
+| Associate Costume Design by | Amelia Dombrowski, Sarah Laux |
 | Associate Costume Designer | Amelia Dombrowski, Sarah Laux |
-| Associate Lighting Design | Ryan O'Gara |
+| Associate Lighting Design by | Ryan O'Gara |
 | Associate Lighting Designer | Ryan O'Gara |
-| Associate Projection Design | Austin Switser |
+| Associate Projection Design by | Austin Switser |
 | Associate Projection Designer | Austin Switser |
-| Associate Scenic Design | Frank McCullough |
+| Associate Scenic Design by | Frank McCullough |
 | Associate Scenic Designer | Frank McCullough |
-| Associate Sound Design | David Bullard |
+| Associate Sound Design by | David Bullard |
 | Associate Sound Designer | David Bullard |
 | Costume Design | David Zinn |
 | Costume Designer | David Zinn |
@@ -1590,7 +1613,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Allison Bibicoff, Cari Smulyan, Christopher R. Webster III/Maggie Fine, Marc Rubel |
 | Associate to Producer | Eric Sanders |
-| Producer | B. Swibel, Dale Smith, Dan Vickery, Robert Ahrens, Sarah Murchison, Sarah Murchison/Dale Smith, Tara Smith, Tara Smith/B.Swibel |
+| Producer | B. Swibel, Dale Smith, Dan Vickery, Robert Ahrens, Sarah Murchison, Sarah Murchison / Dale Smith, Tara Smith, Tara Smith / B. Swibel |
 | associate producer | Cari Smulyan |
 | producer | Dan Vickery |
 
@@ -1600,6 +1623,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Eliran Murphy Group, Jon Bierman, Sasha DeFazio, The Eliran Murphy Group, Ltd. |
 | Assistant Stage Manager | Peter Samuel |
+| Automated Lights Programmer | Hillary Knox |
 | Casting | Cindy Tolan |
 | Casting Associate | Adam Caldwell |
 | Company Manager | Jolie Gabler |
@@ -1612,6 +1636,7 @@ No guest appearances recorded.
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | Arturo E Porazzi |
 | Skating Coach | David Tankersley |
+| Skating Coach/Dance Assistant/Specialty Skater | David Tankersley |
 | Stage Manager | John M Atherlay |
 | Synthesizer Programmer | Karl Mansfield |
 | Technical Supervisor | Juniper Street Productions |

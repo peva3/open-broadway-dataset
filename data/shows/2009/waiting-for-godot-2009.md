@@ -311,23 +311,23 @@ people:
       name: "Dan Moses Schreier"
       person_id: "20711"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Tom Watson"
       person_id: "105667"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "MaryAnn Smith"
       person_id: "ibdbp-maryannsmith"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "David Bullard"
       person_id: "21571"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Jenny B Sawyers"
       person_id: "54639"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Keri Thibodeau"
       person_id: "63548"
   producers:
@@ -803,19 +803,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Keri Thibodeau |
+| Assistant Lighting Design by | Keri Thibodeau |
 | Assistant Lighting Designer | Keri Thibodeau |
-| Assistant Scenic Design | Jenny B Sawyers |
+| Assistant Scenic Design by | Jenny B Sawyers |
 | Assistant to the Costume Designer | Anya Klepikov |
-| Associate Costume Design | MaryAnn Smith |
+| Associate Costume Design by | MaryAnn Smith |
 | Associate Costume Designer | MaryAnn D Smith |
 | Associate Set Designer | Jenny Sawyers |
-| Associate Sound Design | David Bullard |
+| Associate Sound Design by | David Bullard |
 | Associate Sound Designer | David Bullard |
 | Costume Design | Jane Greenwood |
 | Costume Designer | Jane Greenwood |
 | Hair Design | Tom Watson |
-| Hair and Wig Design by | Tom Watson |
+| Hair and Wig Designer | Tom Watson |
 | Lighting Design | Peter Kaczorowski |
 | Lighting Designer | Peter Kaczorowski |
 | Make-Up Design | Angelina Avallone |

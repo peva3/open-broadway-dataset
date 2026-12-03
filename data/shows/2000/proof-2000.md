@@ -161,12 +161,6 @@ people:
       covers: null
       start: null
       end: null
-    - character: "Hal"
-      performer: "Brian Hutchison"
-      person_id: "12876"
-      covers: null
-      start: null
-      end: null
     - character: "Catherine, Claire"
       performer: "Andrea Anders"
       person_id: "pbp-andreaanders"
@@ -174,8 +168,20 @@ people:
       start: null
       end: null
     - character: "Hal"
+      performer: "Brian Hutchison"
+      person_id: "12876"
+      covers: null
+      start: null
+      end: null
+    - character: "Hal"
       performer: "Stephen Kunken"
       person_id: "101317"
+      covers: null
+      start: null
+      end: null
+    - character: "Robert"
+      performer: "Terry Layman"
+      person_id: "103566"
       covers: null
       start: null
       end: null
@@ -329,19 +335,19 @@ people:
       name: "John Gromada"
       person_id: "57599"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Eric Renschler"
       person_id: "31232"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Daryl Stone"
       person_id: "21369"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "D M Wood"
       person_id: "20355"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Michael Creason"
       person_id: "78555"
   producers:
@@ -475,12 +481,15 @@ people:
     - role: "Advertising"
       name: "The Eliran Murphy Group, Ltd."
       person_id: "ibdbp-theeliranmurphygroupltd"
-    - role: "Marketing Consultants"
+    - role: "Marketing Consultant"
       name: "The Marketing Group"
       person_id: "ibdbp-themarketinggroup"
-    - role: "Marketing Consultants"
-      name: "Leanne Schanzer Promotions"
-      person_id: "65526"
+    - role: "Marketing Consultant"
+      name: "Keith Hurd"
+      person_id: "62987"
+    - role: "Internet/Marketing"
+      name: "Theatre.com Inc."
+      person_id: "ibdbp-theatrecominc"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1445,6 +1454,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Hal | Brian Hutchison | Understudy/Swing |
 | Hal | Adam Dannheisser | Understudy/Swing |
 | Hal | Baylen Thomas | Understudy/Swing |
+| Robert | Terry Layman | Understudy/Swing |
 | Robert | Ron Parady | Understudy/Swing |
 
 ## Cast Replacements
@@ -1487,13 +1497,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Daryl Stone |
+| Assistant Costume Design by | Daryl Stone |
 | Assistant Costume Designer | Daryl A Stone |
-| Assistant Scenic Design | Eric Renschler |
+| Assistant Scenic Design by | Eric Renschler |
 | Assistant Set Designer | Eric Renschler |
-| Assistant Sound Design | Michael Creason |
+| Assistant Sound Design by | Michael Creason |
 | Assistant Sound Designer | Michael Creason |
-| Associate Lighting Design | D M Wood |
+| Associate Lighting Design by | D M Wood |
 | Associate Lighting Designer | D M Wood |
 | Costume Design | Jess Goldstein |
 | Costume Designer | Jess Goldstein |
@@ -1528,11 +1538,11 @@ No guest appearances recorded.
 | Company Manager | James Triner |
 | General Manager | Stuart Thompson Productions |
 | General Press Representative | Aperture Public Relations |
+| Internet/Marketing | Theatre.com Inc. |
 | MTC Associate General Manager | Gilbert Medina |
 | MTC General Manager | Harold Wolpert |
 | MTC Production Manager | Michael R Moody |
-| Marketing Consultant | Leanne Schanzer Promotions, TMG - The Marketing Group |
-| Marketing Consultants | Leanne Schanzer Promotions, The Marketing Group |
+| Marketing Consultant | Keith Hurd, Leanne Schanzer Promotions, TMG - The Marketing Group, The Marketing Group |
 | Press Associate | Jim Byk, Martine Sainvil |
 | Press Representative | Boneau  Bryan Brown, Chris Boneau, Rachel Applegate, Steven Padla |
 | Production Stage Manager | James Harker |

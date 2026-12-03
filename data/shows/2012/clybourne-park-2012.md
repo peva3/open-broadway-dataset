@@ -272,27 +272,27 @@ people:
       name: "John Gromada"
       person_id: "57599"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Charles LaPointe"
       person_id: "16608"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Jessica Wegener Shay"
       person_id: "55212"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Xavier Pierce"
       person_id: "pbp-xavierpierce"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Chris Cronin"
       person_id: "17689"
     - department: "design"
-      role: "Associate Hair Design"
+      role: "Associate Hair Design by"
       name: "Leah Loukas"
       person_id: "65503"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Miriam Crowe"
       person_id: "80386"
   producers:
@@ -338,6 +338,15 @@ people:
     - role: "Executive Producer"
       name: "Red Awning"
       person_id: "91923"
+    - role: "Producer"
+      name: "Roger Berlind / Quintet Productions"
+      person_id: "ibdbp-rogerberlindquintetproductions"
+    - role: "Producer"
+      name: "Eric Falkenstein / Dan Frishwasser"
+      person_id: "ibdbp-ericfalkensteindanfrishwasser"
+    - role: "Producer"
+      name: "Ruth Hendel / Harris Karma Productions"
+      person_id: "ibdbp-ruthhendelharriskarmaproductions"
   crew:
     - role: "production stage manager"
       name: "CA Clark"
@@ -384,12 +393,12 @@ people:
     - role: "Company Manager"
       name: "Carol M. Oune"
       person_id: "pbp-carolmoune"
+    - role: "Moving Light Programmer"
+      name: "Jeremy Wahlers"
+      person_id: "ibdbp-jeremywahlers"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
-    - role: "Press Representative"
-      name: "O+M Co"
-      person_id: "85596"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -757,20 +766,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Miriam Crowe |
+| Assistant Lighting Design by | Miriam Crowe |
 | Assistant Lighting Designer | Miriam Crowe |
-| Associate Costume Design | Jessica Wegener Shay |
+| Associate Costume Design by | Jessica Wegener Shay |
 | Associate Costume Designer | Jessica Wegener Shay |
-| Associate Hair Design | Leah Loukas |
+| Associate Hair Design by | Leah Loukas |
 | Associate Hair Designer | Leah J Loukas |
-| Associate Lighting Design | Xavier Pierce |
+| Associate Lighting Design by | Xavier Pierce |
 | Associate Lighting Designer | Xavier Pierce |
-| Associate Sound Design | Chris Cronin |
+| Associate Sound Design by | Chris Cronin |
 | Associate Sound Designer | Christopher Cronin |
 | Costume Design | Ilona Somogyi |
 | Costume Designer | Ilona Somogyi |
 | Hair and Wig Design | Charles G LaPointe |
-| Hair and Wig Design by | Charles LaPointe |
+| Hair and Wig Designer | Charles LaPointe |
 | Lighting Design | Allen Lee Hughes |
 | Lighting Designer | Allen Lee Hughes |
 | Scenic Design | Daniel Ostling |
@@ -787,7 +796,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Red Awning |
-| Producer | Center Theatre Group, Dan Frishwasser, Daryl Roth, Eric Falkenstein, Harris Karma Productions, JTG Theatricals, Jane Bergère, Jon B Platt, Jujamcyn Theaters, Quintet Productions, Roger Berlind, Ruth Hendel |
+| Producer | Center Theatre Group, Dan Frishwasser, Daryl Roth, Eric Falkenstein, Eric Falkenstein / Dan Frishwasser, Harris Karma Productions, JTG Theatricals, Jane Bergère, Jon B Platt, Jujamcyn Theaters, Quintet Productions, Roger Berlind, Roger Berlind / Quintet Productions, Ruth Hendel, Ruth Hendel / Harris Karma Productions |
 | producer | JTG Theatricals |
 
 ## Stage Crew
@@ -799,7 +808,8 @@ No music credits recorded.
 | Company Manager | Carol M. Oune, Heidi Neven |
 | General Manager | Bespoke Theatricals |
 | Marketing | Serino Coyne |
-| Press Representative | Andy Snyder, DKC/O&amp;M, Joyce Friedmann, Michael Jorgensen, O+M Co, Rick Miramontez, Ryan Ratelle |
+| Moving Light Programmer | Jeremy Wahlers |
+| Press Representative | Andy Snyder, DKC/O&amp;M, Joyce Friedmann, Michael Jorgensen, Rick Miramontez, Ryan Ratelle |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | CA Clark |
 | Stage Manager | James Latus |

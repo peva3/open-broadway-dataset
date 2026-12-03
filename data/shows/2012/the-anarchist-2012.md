@@ -135,15 +135,15 @@ people:
       name: "Jeff Croiter"
       person_id: "54159"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Fredda Slavin"
       person_id: "36744"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Aileen Abercrombie"
       person_id: "1445"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Wilburn Bonnell"
       person_id: "109849"
     - department: "design"
@@ -208,21 +208,6 @@ people:
     - role: "Assistant Producer"
       name: "PJ Miller"
       person_id: "86525"
-    - role: "Producer"
-      name: "Howard & Janet Kagan"
-      person_id: "ibdbp-howardjanetkagan"
-    - role: "Producer"
-      name: "Luigi & Rose Caiola"
-      person_id: "ibdbp-luigirosecaiola"
-    - role: "Producer"
-      name: "Gutterman Chernoff MXKC"
-      person_id: "ibdbp-guttermanchernoffmxkc"
-    - role: "Producer"
-      name: "Amy & Phil Mickelson"
-      person_id: "ibdbp-amyphilmickelson"
-    - role: "Producer"
-      name: "Carlos Arana/Bard Theatricals"
-      person_id: "ibdbp-carlosaranabardtheatricals"
   crew:
     - role: "general manager richards / climan, inc."
       name: "Tamar Climan"
@@ -284,12 +269,12 @@ people:
     - role: "Production Photographer"
       name: "Joan Marcus"
       person_id: "55972"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
     - role: "Casting"
       name: "Will Cantler, CSA"
       person_id: "ibdbp-willcantlercsa"
-    - role: "Casting"
-      name: "Sharon Bialy & Sherry Thomas, C.S.A."
-      person_id: "ibdbp-sharonbialysherrythomascsa"
     - role: "Advertising"
       name: "AKA"
       person_id: "pbp-aka"
@@ -460,10 +445,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Aileen Abercrombie |
+| Assistant Costume Design by | Aileen Abercrombie |
 | Assistant Costume Designer | Aileen Abercrombie |
-| Assistant Lighting Design | Wilburn Bonnell |
-| Assistant Scenic Design | Fredda Slavin |
+| Assistant Lighting Design by | Wilburn Bonnell |
+| Assistant Scenic Design by | Fredda Slavin |
 | Assistant Scenic Designer | Fredda Slavin |
 | Assistant to the Lighting Designer | Ken Wills |
 | Associate Lighting Designer | Wilburn Bonnell |
@@ -484,7 +469,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Producer | Michael Crea, PJ Miller |
-| Producer | Amy & Phil Mickelson, Amy &amp; Phil Mickelson, Bard Theatricals, Broadway+Across+America, Caiola Productions, Carlos Arana, Carlos Arana/Bard Theatricals, Catherine Schreiber, Cathy Chernoff, Gutterman Chernoff MXKC, Howard & Janet Kagan, Howard &amp; Janet Kagan, JAM Theatricals, James Fuld Jr., Jay and Cindy Gutterman, Jeffrey Richards, Jerry Frankel, Kit Seidel, Luigi & Rose Caiola, Max's Kansas City Co., Will Trice |
+| Producer | Amy &amp; Phil Mickelson, Bard Theatricals, Broadway+Across+America, Caiola Productions, Carlos Arana, Catherine Schreiber, Cathy Chernoff, Howard &amp; Janet Kagan, JAM Theatricals, James Fuld Jr., Jay and Cindy Gutterman, Jeffrey Richards, Jerry Frankel, Kit Seidel, Max's Kansas City Co., Will Trice |
 | producer | Will Trice |
 
 ## Stage Crew
@@ -493,7 +478,7 @@ No music credits recorded.
 | --- | --- |
 | Advertising | AKA |
 | Advertising & Marketing | AKA |
-| Casting | Sharon Bialy, Sharon Bialy & Sherry Thomas, C.S.A., Sherry Thomas, Telsey + Company, Will Cantler, CSA, William Cantler |
+| Casting | Sharon Bialy, Sherry Thomas, Telsey + Company, Will Cantler, CSA, William Cantler |
 | Company Manager | Jennifer Hindman Kemp |
 | General Manager | RichardsCliman Inc |
 | General Press Representative | Jeffrey Richards Associates |
@@ -506,6 +491,7 @@ No music credits recorded.
 | Production Stage Manager | William Joseph Barnes |
 | Props Coordinator | Kathy FabianPropstar |
 | Stage Manager | Chris Zaccardi |
+| Technical Supervisor | Hudson Theatrical Associates |
 | general manager richards / climan, inc. | Tamar Climan |
 
 ## Orchestra

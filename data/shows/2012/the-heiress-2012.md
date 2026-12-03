@@ -257,7 +257,7 @@ people:
       name: "Leon Rothenberg"
       person_id: "66264"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
     - department: "design"
@@ -265,19 +265,19 @@ people:
       name: "Ashley Ryan"
       person_id: "7489"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Erica Hemminger"
       person_id: "31299"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Marina Reti"
       person_id: "pbp-marinareti"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Travis McHale"
       person_id: "pbp-travismchale"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Danny Erdberg"
       person_id: "21166"
   producers:
@@ -342,10 +342,10 @@ people:
       name: "Jujamcyn Theaters"
       person_id: "pbp-jujamcyntheaters"
     - role: "Producer"
-      name: "Luigi Caiola/Rose Caiola"
+      name: "Luigi Caiola / Rose Caiola"
       person_id: "ibdbp-luigicaiolarosecaiola"
     - role: "Producer"
-      name: "Margo Lion/Rachel Weinstein"
+      name: "Margo Lion / Rachel Weinstein"
       person_id: "ibdbp-margolionrachelweinstein"
   crew:
     - role: "Production Manager"
@@ -396,6 +396,12 @@ people:
     - role: "Company Manager"
       name: "Bobby Driggers"
       person_id: "12271"
+    - role: "Technical Supervisor"
+      name: "Peter Fulbright"
+      person_id: "89162"
+    - role: "Technical Supervisor"
+      name: "Shaminda Amarakoon"
+      person_id: "ibdbp-shamindaamarakoon"
     - role: "Casting"
       name: "Tara Rubin Casting"
       person_id: "103089"
@@ -688,18 +694,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Costume Design | Marina Reti |
+| Associate Costume Design by | Marina Reti |
 | Associate Costume Designer | Marina Reti |
-| Associate Lighting Design | Travis McHale |
+| Associate Lighting Design by | Travis McHale |
 | Associate Lighting Designer | Travis McHale |
-| Associate Scenic Design | Erica Hemminger |
+| Associate Scenic Design by | Erica Hemminger |
 | Associate Scenic Designer | Erica Hemminger |
-| Associate Sound Design | Danny Erdberg |
+| Associate Sound Design by | Danny Erdberg |
 | Associate Sound Designer | Danny Erdberg |
 | Costume Design | Albert Wolsky |
 | Costume Designer | Albert Wolsky |
 | Hair & Wig Design | Paul Huntley |
-| Hair and Wig Design by | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | David Lander |
 | Lighting Designer | David Lander |
 | Make-Up Design | Ashley Ryan |
@@ -718,7 +724,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | 101 Productions, Ltd. |
-| Producer | Caiola Productions, Eric Schmidt, Jill Furman, Jim Herbert, Jon B Platt, Jujamcyn Theaters, Luigi Caiola/Rose Caiola, Margo Lion, Margo Lion/Rachel Weinstein, Paula Wagner, Rachel Weinstein, Ricardo Hornos, Roy Furman, Stacey Mindich, Stephanie P McClelland, Ted Liebowitz |
+| Producer | Caiola Productions, Eric Schmidt, Jill Furman, Jim Herbert, Jon B Platt, Jujamcyn Theaters, Luigi Caiola / Rose Caiola, Margo Lion, Margo Lion / Rachel Weinstein, Paula Wagner, Rachel Weinstein, Ricardo Hornos, Roy Furman, Stacey Mindich, Stephanie P McClelland, Ted Liebowitz |
 | executive producer | Ltd. 101 Productions |
 | producer | Rachel Weinstein |
 | producer (executive vice president, jujamcyn theaters) | Paul Libin |
@@ -740,6 +746,7 @@ No guest appearances recorded.
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | Arthur Gaffin |
 | Stage Manager | Jamie Greathouse |
+| Technical Supervisor | Peter Fulbright, Shaminda Amarakoon |
 
 ## Orchestra
 

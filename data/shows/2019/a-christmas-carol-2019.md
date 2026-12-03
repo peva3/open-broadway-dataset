@@ -250,6 +250,18 @@ people:
       role: "Associate Musical Supervisor"
       name: "Will Stuart"
       person_id: "pbp-willstuart"
+    - department: "music"
+      role: "Composer"
+      name: "Christopher Nightingale"
+      person_id: "18125"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Christopher Nightingale"
+      person_id: "18125"
+    - department: "music"
+      role: "Musical Director"
+      name: "Michael Gacetta"
+      person_id: "78682"
     - department: "direction"
       role: "movement director"
       name: "Lizzi Gee"
@@ -278,6 +290,18 @@ people:
       role: "Director of Marketing"
       name: "Victoria Cairl"
       person_id: "pbp-victoriacairl"
+    - department: "direction"
+      role: "US Associate Director"
+      name: "Thomas Caruso"
+      person_id: "104391"
+    - department: "direction"
+      role: "UK Associate Director"
+      name: "Jamie Manton"
+      person_id: "pbp-jamiemanton"
+    - department: "direction"
+      role: "Director of Marketing"
+      name: "Victoria Cairl, LLC"
+      person_id: "ibdbp-victoriacairlllc"
     - department: "design"
       role: "lighting designer"
       name: "Hugh Vanstone"
@@ -342,6 +366,34 @@ people:
       role: "Assistant Lighting Designer"
       name: "Jessica Creager"
       person_id: "pbp-jessicacreager"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Rob Howell"
+      person_id: "93602"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Rob Howell"
+      person_id: "93602"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Hugh Vanstone"
+      person_id: "47745"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Simon Baker"
+      person_id: "100271"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Maria Kenny"
+      person_id: "pbp-mariakenny"
   producers:
     - role: "Producer"
       name: "Nathan Gehan"
@@ -418,6 +470,24 @@ people:
     - role: "Co-Producer"
       name: "CHK Productions/Louise H. Beard &amp; Seriff Productions"
       person_id: "pbp-chkproductionslouisehbeardampseriffproductions"
+    - role: "Producer"
+      name: "Peter Stern"
+      person_id: "89438"
+    - role: "Producer"
+      name: "Cornice Productions"
+      person_id: "pbp-corniceproductions"
+    - role: "Producer"
+      name: "Xin Wen"
+      person_id: "pbp-xinwen"
+    - role: "Producer"
+      name: "Jack Lane"
+      person_id: "pbp-jacklane"
+    - role: "Producer"
+      name: "InStone Productions"
+      person_id: "pbp-instoneproductions"
+    - role: "Producer"
+      name: "Nancy Gibbs/Joseph Longthorne"
+      person_id: "pbp-nancygibbsjosephlongthorne"
   crew:
     - role: "Music Copyist"
       name: "Emily Grishman Music Preparation"
@@ -473,6 +543,33 @@ people:
     - role: "Production Photographer"
       name: "Joan Marcus"
       person_id: "55972"
+    - role: "Moving Light Programmer"
+      name: "Scott Tusing"
+      person_id: "ibdbp-scotttusing"
+    - role: "General Manager"
+      name: "5EE"
+      person_id: "pbp-5ee"
+    - role: "General Manager"
+      name: "Nathan Gehan"
+      person_id: "83920"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Musical Coordinator"
+      name: "Howard Joines"
+      person_id: "47447"
+    - role: "Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "Casting"
+      name: "Jillian Cimini, C.S.A."
+      person_id: "ibdbp-jillianciminicsa"
+    - role: "Press Representative"
+      name: "Rubenstein"
+      person_id: "pbp-rubenstein"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "Keyboard"
       performer: "Michael Gacetta"
@@ -497,6 +594,10 @@ people:
     - instrument: "Violin"
       performer: "Chelsea Starbuck Smith"
       person_id: "pbp-chelseastarbucksmith"
+      chair: null
+    - instrument: "Whistles/Accordion"
+      performer: "Matthew Labanca"
+      person_id: "76721"
       chair: null
   replacements: []
   guest_appearances: []
@@ -808,18 +909,23 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Conductor | Paul Staroba |
 | Associate Musical Supervisor | Will Stuart |
+| Composer | Christopher Nightingale |
 | Composer/Orchestrator/Arranger | Chris Nightingale |
 | Conductor | Michael Gacetta |
 | Music Director | Michael Gacetta |
+| Musical Director | Michael Gacetta |
+| Orchestrator | Christopher Nightingale |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
 | Director | Matthew Warchus |
-| Director of Marketing | Victoria Cairl |
+| Director of Marketing | Victoria Cairl, Victoria Cairl, LLC |
 | U.K. Associate Director | Jamie Manton |
 | U.S. Associate Director | Thomas Caruso |
+| UK Associate Director | Jamie Manton |
+| US Associate Director | Thomas Caruso |
 | Voice and Dialect Director | Andrew Wade |
 | director | Matthew Warchus |
 | movement director | Lizzi Gee |
@@ -828,12 +934,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design by | Maria Kenny |
 | Assistant Costume Designer | Maria Kenny |
 | Assistant Lighting Designer | Jessica Creager |
 | Costume Design | Rob Howell |
+| Costume Designer | Rob Howell |
+| Hair and Wig Designer | Campbell Young Associates |
 | Lighting Design | Hugh Vanstone |
+| Lighting Designer | Hugh Vanstone |
+| Make-up Designer | Campbell Young Associates |
 | Scenic Design | Rob Howell |
+| Scenic Designer | Rob Howell |
 | Sound Design | Simon Baker |
+| Sound Designer | Simon Baker |
 | U.K. Associate Costume Designer | Irene Bohan |
 | U.K. Associate Lighting Designer | Sam Waddington |
 | U.K. Associate Scenic Designer | Ben Davies |
@@ -851,21 +964,25 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Chase Thomas |
 | Co-Producer | Alexandra Weinstein &amp; Tobi Pilavin Weinstein, Beth Lenke/Wolfstone Productions, Brian Mutert &amp; Derek Perrigo/Gary &amp; Reenie Heath, CHK Productions/Louise H. Beard &amp; Seriff Productions, CHKL Productions/Louise H. Beard &amp; Seriff Productions, Cornice Productions, David Lambert/Shawn Arani, Fiona Howe Rudin/Sammy Lopez, InStone Productions, J. Scott &amp; Sylvia G. Bechtel, Jack Lane, Mark Lippman, Mark Lonow &amp; JoAnne Astrow, Nancy Gibbs/Joseph Longthorne, Peter Stern, Propaganda Productions/42nd.Club, Walport Productions, Xin Wen |
-| Producer | Catherine Schreiber, Heather Shields, Jamison Scott, Nathan Gehan, The Old Vic Theatre, Tom Smedes |
+| Producer | Catherine Schreiber, Cornice Productions, Heather Shields, InStone Productions, Jack Lane, Jamison Scott, Nancy Gibbs/Joseph Longthorne, Nathan Gehan, Peter Stern, The Old Vic Theatre, Tom Smedes, Xin Wen |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant General Manager | Samuel Dallas |
 | Assistant Stage Manager | Joan Wyatt |
-| Casting | Jillian Cimini, Jim Carnahan |
+| Casting | Jillian Cimini, Jillian Cimini, C.S.A., Jim Carnahan, Jim Carnahan C.S.A. |
 | Company Manager | Deirdre Murphy |
 | Dance Captain | Celia Mei Rubin |
+| General Manager | 5EE, Nathan Gehan |
 | General Press Representative | Rubenstein |
+| Moving Light Programmer | Scott Tusing |
 | Music Copyist | Adriana Grace, Alden Terry, Emily Grishman Music Preparation |
-| Press Representative | Alexis Reynolds, Amy Jacobs, Juliana Hannett, Nicole Suder |
+| Musical Coordinator | Howard Joines |
+| Press Representative | Alexis Reynolds, Amy Jacobs, Juliana Hannett, Nicole Suder, Rubenstein |
+| Production Manager | Aurora Productions |
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | David Lober |
 | Stage Manager | Melissa M Spengler |
@@ -880,6 +997,7 @@ No guest appearances recorded.
 | Keyboard | Michael Gacetta |
 | Mandolin | Hannah Elless |
 | Violin | Chelsea Starbuck Smith |
+| Whistles/Accordion | Matthew Labanca |
 
 ## Other Credits
 
@@ -951,6 +1069,7 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/a-christmas-carollyceum-theatre-2019-2020): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-christmas-carol-523701): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

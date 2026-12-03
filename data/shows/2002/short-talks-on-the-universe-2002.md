@@ -410,6 +410,9 @@ people:
     - role: "General Manager"
       name: "EGS"
       person_id: "ibdbp-egs"
+    - role: "Technical Supervisor"
+      name: "Tony Melchior"
+      person_id: "105934"
     - role: "General Press Representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
@@ -587,6 +590,7 @@ No guest appearances recorded.
 | General Manager | 321 Theatrical Management, EGS |
 | General Press Representative | Barlow Hartman, Barlow Hartman Public Relations |
 | Production Stage Manager | David O'Brien |
+| Technical Supervisor | Tony Melchior |
 | company manager | Jim Brandeberry |
 | general press representative | Barlow Hartman Public Relations |
 | production stage manager | David O'Brien |

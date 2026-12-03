@@ -842,17 +842,13 @@ people:
       name: "Oscar Hammerstein II"
       person_id: "86224"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Robert Russell Bennett"
       person_id: "94763"
     - department: "music"
       role: "Dance and incidental music arrangements by"
       name: "Trude Rittman"
       person_id: "106238"
-    - department: "music"
-      role: "Associate Conductor"
-      name: "Charles duChateau"
-      person_id: "17185"
     - department: "writing"
       role: "source material (based on book \"tales of the south pacific\")"
       name: "James A Michener"
@@ -929,6 +925,10 @@ people:
       role: "LCT Artistic Director"
       name: "Andre Bishop"
       person_id: "4519"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Joe Langworth"
+      person_id: "56375"
     - department: "design"
       role: "assistant sound designer"
       name: "Bridget O'Connor"
@@ -1050,7 +1050,7 @@ people:
       name: "Scott Lehrer"
       person_id: "99012"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Tom Watson"
       person_id: "105667"
     - department: "design"
@@ -1058,39 +1058,39 @@ people:
       name: "Cookie Jordan"
       person_id: "19665"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Lawrence King"
       person_id: "65331"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Karen Spahn"
       person_id: "61836"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Leon Rothenberg"
       person_id: "66264"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Mikiko Suzuki"
       person_id: "79668"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Holly Cain"
       person_id: "47139"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "David Newell"
       person_id: "22100"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Court Watson"
       person_id: "19887"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Caroline Chao"
       person_id: "14905"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Bridget O'Connor"
       person_id: "12989"
   producers:
@@ -1236,9 +1236,15 @@ people:
     - role: "Assistant Company Manager"
       name: "Daniel Hoyos"
       person_id: "20949"
+    - role: "Automated Lighting Programmer"
+      name: "Victor Seastone"
+      person_id: "107234"
     - role: "General Manager"
       name: "Adam Siegel"
       person_id: "824"
+    - role: "Music Copyist"
+      name: "Emily Grishman Music Preparation / Emily Grishman, Katharine Edmonds"
+      person_id: "ibdbp-emilygrishmanmusicpreparationemilygrishmankatharineedmonds"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
@@ -1449,6 +1455,10 @@ people:
     - instrument: "Violin"
       performer: "Louise Owen"
       person_id: "69572"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Belinda Whitney"
+      person_id: "9025"
       chair: null
     - instrument: "Violin"
       performer: "James Tsao"
@@ -2787,15 +2797,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Charles duChateau |
-| Associate Conductor | Charles duChateau, Fred Lassen |
+| Associate Conductor | Fred Lassen |
 | Composer | Richard Rodgers |
 | Conductor | Fred Lassen, James Moore, Ted Sperling |
 | Dance and Incidental Music Arrangements | Trude Rittman |
 | Dance and incidental music arrangements by | Trude Rittman |
 | Lyricist | Oscar Hammerstein II |
-| Music orchestrated by | Robert Russell Bennett |
 | Musical Director | Ted Sperling |
 | Orchestrations | Robert Russell Bennett |
+| Orchestrator | Robert Russell Bennett |
 | assistant conductor | Charles duChateau |
 | composer | Richard Rodgers |
 | conductor | Ted Sperling |
@@ -2808,6 +2818,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Sarna Lapine |
+| Associate Choreographed by | Joe Langworth |
 | Associate Choreographer | Joe Langworth |
 | Director | Bartlett Sher |
 | LCT Artistic Director | Andre Bishop |
@@ -2827,23 +2838,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Court Watson, David Newell, Holly Cain |
+| Assistant Costume Design by | Court Watson, David Newell, Holly Cain |
 | Assistant Costume Designer | Court Watson, David Newell, Holly Cain |
-| Assistant Lighting Design | Caroline Chao |
+| Assistant Lighting Design by | Caroline Chao |
 | Assistant Lighting Designer | Caroline Chao |
-| Assistant Scenic Design | Mikiko Suzuki |
+| Assistant Scenic Design by | Mikiko Suzuki |
 | Assistant Set Designer | Mikiko Suzuki MacAdams |
-| Assistant Sound Design | Bridget O'Connor |
+| Assistant Sound Design by | Bridget O'Connor |
 | Assistant Sound Designer | Bridget O'Connor |
-| Associate Lighting Design | Karen Spahn |
+| Associate Lighting Design by | Karen Spahn |
 | Associate Lighting Designer | Karen Spahn |
-| Associate Scenic Design | Lawrence King |
+| Associate Scenic Design by | Lawrence King |
 | Associate Set Designer | Lawrence S King |
-| Associate Sound Design | Leon Rothenberg |
+| Associate Sound Design by | Leon Rothenberg |
 | Associate Sound Designer | Leon Rothenberg |
 | Costume Design | Catherine Zuber |
 | Costume Designer | Catherine Zuber |
-| Hair and Wig Design by | Tom Watson |
+| Hair and Wig Designer | Tom Watson |
 | Lighting Design | Donald Holder |
 | Lighting Designer | Donald Holder |
 | Make-Up Design | Cookie Jordan |
@@ -2886,6 +2897,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | Dana Williams, David Sugarman, Samantha Greene |
 | Associate General Manager | Jessica Niebanck |
 | Associate Production Manager | Paul Smithyman |
+| Automated Lighting Programmer | Victor Seastone |
 | Casting | Telsey + Company |
 | Company Manager | Jessica Perlmeter Cochrane, Josh Lowenthal, Matthew Markoff |
 | Dance Captain | George Psomas, Wendi Bergamini |
@@ -2894,7 +2906,7 @@ No guest appearances recorded.
 | LCT General Press Agent | Philip Rinaldi |
 | LCT Press Associate | Barbara Carroll |
 | LCT Production Manager | Jeff Hamlin |
-| Music Copyist | Emily Grishman Music Preparation |
+| Music Copyist | Emily Grishman Music Preparation, Emily Grishman Music Preparation / Emily Grishman, Katharine Edmonds |
 | Musical Coordinator | David Lai |
 | Press Representative | Philip+Rinaldi+Publicity |
 | Production Stage Manager | Michael Brunner, Rolt Smith |
@@ -2924,6 +2936,7 @@ No guest appearances recorded.
 | Bassoon | Damian Primis |
 | Cello | Caryl Paisner, Charles duChateau, Peter Sachon |
 | Clarinet | Shari Hoffman, Todd Palmer |
+| Concert Master | Belinda Whitney |
 | Concertmaster | Belinda Whitney |
 | Drums/Percussion | Bill Lanham |
 | Flute/Piccolo | Liz Mann |

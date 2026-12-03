@@ -208,11 +208,11 @@ people:
       name: "Robert Kaplowitz"
       person_id: "94328"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Ben Stanton"
       person_id: "9304"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Brad Lowery"
       person_id: "pbp-bradlowery"
   producers:
@@ -274,6 +274,9 @@ people:
     - role: "Roundabout General Manager"
       name: "Sydney Davolos"
       person_id: "102532"
+    - role: "Technical Supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
     - role: "Advertising"
       name: "The Eliran Murphy Group, Ltd."
       person_id: "ibdbp-theeliranmurphygroupltd"
@@ -487,7 +490,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Ben Stanton, Brad Lowery |
+| Assistant Lighting Design by | Ben Stanton, Brad Lowery |
 | Assistant Lighting Designer | Ben Stanton, Brad Lowery |
 | Costume Design | Michael Krass |
 | Costume Designer | Michael Krass |
@@ -522,6 +525,7 @@ No guest appearances recorded.
 | Roundabout General Manager | Sydney Beers, Sydney Davolos |
 | Roundabout Technical Supervisor | Steve Beers |
 | Stage Manager | Kimberly Russell |
+| Technical Supervisor | Steve Beers |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Jean Haring |
 | press representative | Boneau  Bryan Brown |

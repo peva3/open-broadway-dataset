@@ -69,7 +69,7 @@ people:
       name: "Ernie Scott"
       person_id: "31653"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Eva C Brooks"
       person_id: "32580"
     - department: "writing"
@@ -200,11 +200,7 @@ people:
     - role: "Advertising"
       name: "Kelrom Agency"
       person_id: "63118"
-  orchestra:
-    - instrument: "Piano courtesy of"
-      performer: "Steinway & Sons"
-      person_id: "ibdbp-steinwaysons"
-      chair: null
+  orchestra: []
   replacements: []
   guest_appearances: []
 box_office:
@@ -253,6 +249,7 @@ flags:
   - "no-understudies"
 gaps:
   - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -330,8 +327,8 @@ No guest appearances recorded.
 | --- | --- |
 | Music Arrangements | Ernie Scott |
 | Music Orchestrations / Special Arrangements | Eva C Brooks |
-| Music orchestrated by | Eva C Brooks |
 | Musical Director | Ernie Scott |
+| Orchestrator | Eva C Brooks |
 | music arranger | Ernie Scott |
 | orchestrator | Eva C Brooks |
 
@@ -384,9 +381,7 @@ No guest appearances recorded.
 
 ## Orchestra
 
-| Role | Person |
-| --- | --- |
-| Piano courtesy of | Steinway & Sons |
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -434,6 +429,7 @@ No plot summary recorded.
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
+- No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

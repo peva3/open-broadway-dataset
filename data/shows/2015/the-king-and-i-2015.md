@@ -1014,7 +1014,7 @@ people:
       name: "Oscar Hammerstein II"
       person_id: "86224"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Robert Russell Bennett"
       person_id: "94763"
     - department: "music"
@@ -1097,6 +1097,10 @@ people:
       role: "Based on the Original Choreography by"
       name: "Jerome Robbins"
       person_id: "54836"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Greg Zane"
+      person_id: "41924"
     - department: "direction"
       role: "LCT Director of Marketing"
       name: "Linda Mason Ross"
@@ -1194,7 +1198,7 @@ people:
       name: "Scott Lehrer"
       person_id: "99012"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Tom Watson"
       person_id: "105667"
     - department: "design"
@@ -1202,51 +1206,51 @@ people:
       name: "Jon Carter"
       person_id: "59015"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Mikiko Suzuki MacAdams"
       person_id: "79669"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Karen Spahn"
       person_id: "61836"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Alex Neumann"
       person_id: "2527"
     - department: "design"
-      role: "Associate Make-Up Design"
+      role: "Associate Make-Up Design by"
       name: "Fiona Mifsud"
       person_id: "pbp-fionamifsud"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Reid Thompson"
       person_id: "pbp-reidthompson"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Ryan Park"
       person_id: "97552"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Shawn McCulloch"
       person_id: "pbp-shawnmcculloch"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Wilberth Gonzalez"
       person_id: "pbp-wilberthgonzalez"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Rachel K. Levy"
       person_id: "pbp-rachelklevy"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Caroline Chao"
       person_id: "14905"
     - department: "design"
-      role: "Assistant Hair and Wig Design"
+      role: "Assistant Hair and Wig Design by"
       name: "Tommy Kurzman"
       person_id: "105742"
     - department: "design"
-      role: "Assistant Make-Up Design"
+      role: "Assistant Make-Up Design by"
       name: "Genavieve White"
       person_id: "pbp-genavievewhite"
   producers:
@@ -1338,6 +1342,18 @@ people:
     - role: "2nd Assistant Stage Manager"
       name: "Howard Tilkin"
       person_id: "pbp-howardtilkin"
+    - role: "Moving Light Programmer"
+      name: "Victor Seastone"
+      person_id: "107234"
+    - role: "Associate Production Manager"
+      name: "Shaminda Amarakoon"
+      person_id: "ibdbp-shamindaamarakoon"
+    - role: "Assistant Production Manager"
+      name: "Polina Minchuk"
+      person_id: "ibdbp-polinaminchuk"
+    - role: "Musical Coordinator"
+      name: "David Lai"
+      person_id: "21949"
     - role: "Casting"
       name: "Abbie Brady-Dalton, CSA"
       person_id: "ibdbp-abbiebradydaltoncsa"
@@ -1350,6 +1366,9 @@ people:
     - role: "Marketing"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
   orchestra:
     - instrument: "Cello"
       performer: "Charles duChateau"
@@ -1470,6 +1489,10 @@ people:
     - instrument: "Viola"
       performer: "Mark Holloway"
       person_id: "pbp-markholloway"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Belinda Whitney"
+      person_id: "9025"
       chair: null
     - instrument: "Viola"
       performer: "Debbie Shufelt-Dine"
@@ -2589,9 +2612,9 @@ No guest appearances recorded.
 | Dance & Incidental Music Arranged by | Trude Rittman |
 | Incidental Music Arranged by | Trude Rittman |
 | Lyricist | Oscar Hammerstein II |
-| Music orchestrated by | Robert Russell Bennett |
 | Musical Director | Ted Sperling |
 | Orchestrations | Robert Russell Bennett |
+| Orchestrator | Robert Russell Bennett |
 | composer | Richard Rodgers |
 | dance and incidental music arrangements | Trude Rittmann |
 | lyricist | Oscar Hammerstein II |
@@ -2601,6 +2624,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Greg Zane |
 | Associate Choreographer | Greg Zane |
 | Associate Director | Tyne Rafaeli |
 | Based on the Original Choreography by | Jerome Robbins |
@@ -2623,27 +2647,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Ryan Park, Shawn McCulloch, Wilberth Gonzalez |
+| Assistant Costume Design by | Ryan Park, Shawn McCulloch, Wilberth Gonzalez |
 | Assistant Costume Designer | Ryan Park, Shawn McCulloch, Wilberth Gonzalez |
-| Assistant Hair and Wig Design | Tommy Kurzman |
+| Assistant Hair and Wig Design by | Tommy Kurzman |
 | Assistant Hair and Wig Designer | Tommy Kurzman |
-| Assistant Lighting Design | Caroline Chao, Rachel K. Levy |
+| Assistant Lighting Design by | Caroline Chao, Rachel K. Levy |
 | Assistant Lighting Designer | Caroline Chao, Rachel K. Levy |
-| Assistant Make-Up Design | Genavieve White |
+| Assistant Make-Up Design by | Genavieve White |
 | Assistant Make-up Designer | Genavieve White |
-| Assistant Scenic Design | Reid Thompson |
+| Assistant Scenic Design by | Reid Thompson |
 | Assistant Set Designer | Reid Thompson |
-| Associate Lighting Design | Karen Spahn |
+| Associate Lighting Design by | Karen Spahn |
 | Associate Lighting Designer | Karen Spahn |
-| Associate Make-Up Design | Fiona Mifsud |
+| Associate Make-Up Design by | Fiona Mifsud |
 | Associate Make-up Designer | Fiona Mifsud |
-| Associate Scenic Design | Mikiko Suzuki MacAdams |
+| Associate Scenic Design by | Mikiko Suzuki MacAdams |
 | Associate Set Designer | Mikiko Suzuki MacAdams |
-| Associate Sound Design | Alex Neumann |
+| Associate Sound Design by | Alex Neumann |
 | Associate Sound Designer | Alex Neumann |
 | Costume Designer | Catherine Zuber |
 | Hair & Wigs | Tom Watson |
-| Hair and Wig Design by | Tom Watson |
+| Hair and Wig Designer | Tom Watson |
 | Lighting Designer | Donald Holder |
 | Make-up | Jon Carter |
 | Make-up Designer | Jon Carter |
@@ -2672,17 +2696,22 @@ No guest appearances recorded.
 | Advertising, Marketing, Digital | SpotCo |
 | Assistant Company Manager | Jessica Fried |
 | Assistant Dance Captain | Aaron J Albano, Christopher Vo |
+| Assistant Production Manager | Polina Minchuk |
 | Assistant Props Supervisor | Eric Reynolds |
 | Associate General Manager | Meghan Lantzy |
+| Associate Production Manager | Shaminda Amarakoon |
 | Associate Props Supervisor | John Estep |
 | Casting | Abbie Brady-Dalton, Abbie Brady-Dalton, CSA, Telsey + Company |
 | Company Manager | Matthew Markoff |
 | Dance Captain | Yuki Ozeki |
+| Dialect Coach | Deborah Hecht |
 | Fight Captain | Brian Rivera |
 | General Manager | Jessica Niebanck |
 | General Press Agent | Philip Rinaldi |
 | General Press Representative | Philip Rinaldi |
 | Marketing | SPOTCo, Inc. |
+| Moving Light Programmer | Victor Seastone |
+| Musical Coordinator | David Lai |
 | Press Assistant | Alex Hawkins |
 | Press Associate | Amanda Kaus |
 | Production Manager | Paul Smithyman |
@@ -2702,6 +2731,7 @@ No guest appearances recorded.
 | Cello | Charles duChateau, Peter Sachon |
 | Clarinet | Shari Hoffman, Todd Palmer |
 | Clarinet/Bass Clarinet | Christopher Cullen |
+| Concert Master | Belinda Whitney |
 | Flute | Elizabeth Mann, Liz Mann |
 | Flute/Piccolo | Diva Goodfriend Koven |
 | French Horn | Adam Krauthamer, Lawrence DiBello, Steven Sherts |

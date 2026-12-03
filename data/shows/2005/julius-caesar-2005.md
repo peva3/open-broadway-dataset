@@ -487,6 +487,10 @@ people:
       role: "composer (incidental music)"
       name: "Dan Moses Schreier"
       person_id: "20711"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
     - department: "writing"
       role: "dramaturg"
       name: "Dakin Matthews"
@@ -519,6 +523,10 @@ people:
       role: "Fight Director"
       name: "Robin H McFarquhar"
       person_id: "95133"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Tre Garrett"
+      person_id: "106113"
     - department: "design"
       role: "associate costume designer"
       name: "Alejo Vietti"
@@ -623,6 +631,62 @@ people:
       role: "Assistant Sound Designer"
       name: "Phillip Peglow"
       person_id: "89928"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ralph Funicello"
+      person_id: "91065"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Mimi Jordan Sherin"
+      person_id: "80178"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Charles LaPointe"
+      person_id: "16608"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Randall K Richards"
+      person_id: "91296"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Alejo Vietti"
+      person_id: "2417"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Elizabeth Flauto"
+      person_id: "pbp-elizabethflauto"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "China Lee"
+      person_id: "17620"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "D M Wood"
+      person_id: "20355"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Ruth Pitzer"
+      person_id: "97358"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Fitz Patton"
+      person_id: "33792"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Phillip Peglow"
+      person_id: "89928"
   producers:
     - role: "producer"
       name: "Freddy De Mann"
@@ -724,6 +788,30 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Company Manager"
+      name: "Edward Nelson"
+      person_id: "28171"
+    - role: "Assistant Company Manager"
+      name: "Laura Penney"
+      person_id: "64990"
+    - role: "Assistant to Stuart Thompson"
+      name: "Caroline Prugh"
+      person_id: "14952"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Website Design/Online Marketing"
+      name: "Situation Marketing"
+      person_id: "100363"
+    - role: "Website Design/Online Marketing"
+      name: "Damian Bazadona"
+      person_id: "ibdbp-damianbazadona"
+    - role: "Website Design/Online Marketing"
+      name: "Ian Bennett"
+      person_id: "ibdbp-ianbennett"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -971,12 +1059,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Incidental music by | Dan Moses Schreier |
 | composer (incidental music) | Dan Moses Schreier |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Tre Garrett |
 | Director | Daniel Sullivan |
 | Fight Director | Robin H McFarquhar |
 | assistant to the director | Tre Garrett |
@@ -986,17 +1076,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design by | China Lee, Elizabeth Flauto |
 | Assistant Costume Designer | China Lee, Elizabeth Flauto |
+| Assistant Lighting Design by | Ruth Pitzer |
 | Assistant Lighting Designer | Ruth Pitzer |
+| Assistant Scenic Design by | Randall K Richards |
 | Assistant Set Designer | Randall K Richards |
+| Assistant Sound Design by | Fitz Patton, Phillip Peglow |
 | Assistant Sound Designer | Fitz Patton, Phillip Peglow |
+| Associate Costume Design by | Alejo Vietti |
 | Associate Costume Designer | Alejo Vietti |
+| Associate Lighting Design by | D M Wood |
 | Associate Lighting Designer | D M Wood |
 | Costume Design | Jess Goldstein |
+| Costume Designer | Jess Goldstein |
 | Hair Design | Charles G LaPointe |
+| Hair and Wig Designer | Charles LaPointe |
 | Lighting Design | Mimi Jordan Sherin |
+| Lighting Designer | Mimi Jordan Sherin |
 | Make-Up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
+| Scenic Designer | Ralph Funicello |
 | Sound Design | Dan Moses Schreier |
+| Sound Designer | Dan Moses Schreier |
 | Wig Design | Charles G LaPointe |
 | assistant costume designer | China Lee |
 | assistant lighting designer | Ruth Pitzer |
@@ -1024,18 +1126,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
+| Assistant Company Manager | Laura Penney |
 | Assistant Stage Manager | Kevin Bertolacci |
+| Assistant to Stuart Thompson | Caroline Prugh |
 | Casting | Daniel Swee |
-| Company Manager | Edward J Nelson |
+| Company Manager | Edward J Nelson, Edward Nelson |
 | Fight Captain | Mark Mineart |
 | General Manager | James Triner, Stuart Thompson Productions |
 | Marketing | Eric Schnall |
-| Press Representative | Aperture Public Relations |
+| Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Lisa Dawn Cave |
 | Stage Manager | Brian Meister |
-| Website Design/Online Marketing | Situation Interactive |
+| Website Design/Online Marketing | Damian Bazadona, Ian Bennett, Situation Interactive, Situation Marketing |
 | advertising | Inc. Spotco |
 | assistant company manager | Laura Penney |
 | assistant stage manager | Kevin Bertolacci |
@@ -1116,4 +1220,5 @@ At the Battle of Philippi, Cassius and Brutus, knowing that they will probably �
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Julius Caesar (play)](https://en.wikipedia.org/wiki/Julius_Caesar_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/julius-caesar-belasco-theatre-vault-0000010753): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/julius-caesar-391569): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

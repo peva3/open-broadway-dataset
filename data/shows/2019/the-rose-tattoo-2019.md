@@ -198,6 +198,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Flora"
+      performer: "Portia"
+      person_id: "ibdbp-portia"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Serafina Delle Rose"
       performer: "Andrea Burns"
@@ -259,11 +266,25 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Serafina Delle Rose"
+      performer: "Tina Benko"
+      person_id: "105120"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "Associate Music Director"
+      name: "Jacinth Greywoode"
+      person_id: "pbp-jacinthgreywoode"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jason Michael Webb"
+      person_id: "53163"
+    - department: "music"
+      role: "Associate Musical Director"
       name: "Jacinth Greywoode"
       person_id: "pbp-jacinthgreywoode"
     - department: "writing"
@@ -278,6 +299,10 @@ people:
       role: "Italian Dramaturg"
       name: "Marco Calvani"
       person_id: "pbp-marcocalvani"
+    - department: "writing"
+      role: "Writer"
+      name: "Tennessee Williams"
+      person_id: "103405"
     - department: "direction"
       role: "director"
       name: "Trip Cullman"
@@ -322,6 +347,26 @@ people:
       role: "Executive Director, Roundabout Theatre Company"
       name: "Julia C Levy"
       person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "Elizabeth Kandel"
+      person_id: "pbp-elizabethkandel"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Christopher Nave, CFRE"
+      person_id: "ibdbp-christophernavecfre"
+    - department: "direction"
+      role: "Roundabout Associate Artistic Director"
+      name: "Jill Rafson"
+      person_id: "pbp-jillrafson"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
+    - department: "direction"
+      role: "Roundabout Adams Deputy Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
     - department: "design"
       role: "projections"
       name: "Lucy Mackinnon"
@@ -390,6 +435,70 @@ people:
       role: "Associate Make-up Designer"
       name: "La Sonya Gunter"
       person_id: "pbp-lasonyagunter"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Mark Wendland"
+      person_id: "74837"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Clint Ramos"
+      person_id: "19145"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ben Stanton"
+      person_id: "9304"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Fitz Patton"
+      person_id: "33792"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Lucy Mackinnon"
+      person_id: "70034"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Joe Dulude II"
+      person_id: "56306"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Michelle Ridley"
+      person_id: "79447"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Brandon Bagwell"
+      person_id: "pbp-brandonbagwell"
+    - department: "design"
+      role: "Associate Make-Up Design by"
+      name: "La Sonya Gunter"
+      person_id: "pbp-lasonyagunter"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "A Ram Kim"
+      person_id: "98"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Rachel Nemec"
+      person_id: "90860"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Theron Wineinger"
+      person_id: "pbp-theronwineinger"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Brad Ward"
+      person_id: "pbp-bradward"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Sun Hee Kil"
+      person_id: "pbp-sunheekil"
+    - department: "design"
+      role: "Assistant Projection Design by"
+      name: "Stivo Arnoczy"
+      person_id: "pbp-stivoarnoczy"
   producers:
     - role: "Producer"
       name: "Roundabout Theatre Company"
@@ -449,6 +558,33 @@ people:
     - role: "General Manager, Roundabout Theatre Company"
       name: "Sydney Beers"
       person_id: "102516"
+    - role: "House Manager"
+      name: "Bobby Wolf"
+      person_id: "ibdbp-bobbywolf"
+    - role: "Associate House Manager"
+      name: "Zipporah Aguasvivas"
+      person_id: "ibdbp-zipporahaguasvivas"
+    - role: "Moving Light Programmer"
+      name: "Ben Fichthorn"
+      person_id: "ibdbp-benfichthorn"
+    - role: "'The Rose Tattoo' General Manager"
+      name: "Denise Cooper"
+      person_id: "22954"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "Casting"
+      name: "Carrie Gardner C.S.A."
+      person_id: "15108"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Video Programmer"
+      name: "Ted Charles Brown"
+      person_id: "ibdbp-tedcharlesbrown"
   orchestra:
     - instrument: "Guitar"
       performer: "Jonathan Linden"
@@ -679,6 +815,7 @@ No pre-Broadway engagement recorded.
 | Bruno | Jacob Michael Laval |
 | Estelle Hoehengarten | Tina Benko |
 | Flora | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Flora | Portia |
 | Giuseppina | Susan Cella |
 | Giuseppino | Susan Cella |
 | Jack | Burke Swanson |
@@ -709,6 +846,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Giuseppina; Mariella; Peppina; Violetta | Florrie Bagel | Understudy/Swing |
 | Rosa | Katerina McCrimmon | Understudy/Swing |
 | Salvatore; Vivi | Jacob Michael Laval | Understudy/Swing |
+| Serafina Delle Rose | Tina Benko | Understudy/Swing |
 | Serafina Delle Rose | Andrea Burns | Understudy/Swing |
 | The Salesman; Jack; Alvaro Mangiacavallo | Michelangelo Milano | Understudy/Swing |
 | Vivi; Billy | Alexander Bello | Understudy/Swing |
@@ -728,6 +866,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Music Director | Jacinth Greywoode |
+| Associate Musical Director | Jacinth Greywoode |
+| Musical Director | Jason Michael Webb |
 
 ## Direction and Choreography
 
@@ -743,25 +883,43 @@ No guest appearances recorded.
 | Executive Director, Roundabout Theatre Company | Julia C Levy |
 | Fight Choreographer | Thomas Schall |
 | Founding Director, Roundabout Theatre Company | Gene Feist |
+| Roundabout Adams Deputy Artistic Director | Scott Ellis |
+| Roundabout Associate Artistic Director | Jill Rafson |
+| Roundabout Director of Development | Christopher Nave, CFRE |
+| Roundabout Director of Marketing | Elizabeth Kandel |
+| Roundabout Founding Director | Gene Feist |
 | director | Trip Cullman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Projection Design by | Stivo Arnoczy |
 | Assistant Projection Designer | Stivo Arnoczy |
+| Assistant Scenic Design by | A Ram Kim, Rachel Nemec, Theron Wineinger |
 | Assistant Scenic Designer | A Ram Kim, Rachel Nemec, Theron Wineinger |
+| Assistant Sound Design by | Brad Ward, Sun Hee Kil |
 | Assistant Sound Designer | Brad Ward, Sun Hee Kil |
+| Associate Costume Design by | Michelle Ridley |
 | Associate Costume Designer | Michelle Ridley |
+| Associate Lighting Design by | Brandon Bagwell |
 | Associate Lighting Designer | Brandon Bagwell |
+| Associate Make-Up Design by | La Sonya Gunter |
 | Associate Make-up Designer | La Sonya Gunter |
 | Costume Design | Clint Ramos |
+| Costume Designer | Clint Ramos |
 | Hair & Wig Design | Tom Watson |
+| Hair and Wig Designer | Tom Watson |
 | Lighting Design | Ben Stanton |
+| Lighting Designer | Ben Stanton |
 | Make-up Design | Joe Dulude II |
+| Make-up Designer | Joe Dulude II |
 | Original Music & Sound Design | Fitz Patton |
 | Projection Design | Lucy Mackinnon |
+| Projection Designer | Lucy Mackinnon |
 | Scenic Design | Mark Wendland |
+| Scenic Designer | Mark Wendland |
+| Sound Designer | Fitz Patton |
 | projections | Lucy Mackinnon |
 
 ## Producing and Management
@@ -774,20 +932,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| 'The Rose Tattoo' General Manager | Denise Cooper |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Stage Manager | Benjamin E.C. Pfister |
-| Casting | Carrie Gardner, Jim Carnahan |
+| Associate House Manager | Zipporah Aguasvivas |
+| Casting | Carrie Gardner, Carrie Gardner C.S.A., Jim Carnahan, Jim Carnahan C.S.A. |
 | Company Manager | Kathryn McCumber |
 | Dialect Coach | Charlotte Fleck |
 | Fight Captain | Burke Swanson |
 | General Manager | Denise Cooper |
 | General Manager, Roundabout Theatre Company | Sydney Beers |
 | General Press Representative | Polk &amp; Co. |
+| House Manager | Bobby Wolf |
 | Interactive Marketing | Situation Interactive |
+| Moving Light Programmer | Ben Fichthorn |
 | Press Representative | Jeffrey Fauver, Jessica Johnson, Maral Chouljian, Matt Polk |
+| Production Manager | Aurora Productions |
 | Production Photographer | Joan Marcus |
 | Production Properties Supervisor | Kathy FabianPropstar |
 | Production Stage Manager | Arabella Powell |
+| Video Programmer | Ted Charles Brown |
 
 ## Orchestra
 
@@ -858,6 +1022,7 @@ A Sicilian seamstress mourning her husband's death finds love again with a passi
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Rose Tattoo](https://en.wikipedia.org/wiki/The_Rose_Tattoo) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-rose-tattooamerican-airlines-theatre-2019-2020): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-rose-tattoo-522730): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

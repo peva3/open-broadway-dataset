@@ -459,7 +459,7 @@ people:
       name: "Phil Reno"
       person_id: "89615"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Jonathan Tunick"
       person_id: "59210"
     - department: "writing"
@@ -519,13 +519,13 @@ people:
       name: "Fred Gallo Jr."
       person_id: "36409"
     - department: "direction"
-      role: "Associate Director"
+      role: "Associate Choreographed by"
       name: "Christopher Bailey"
       person_id: "18008"
     - department: "direction"
-      role: "Associate Choreographer"
-      name: "Christopher Bailey"
-      person_id: "18008"
+      role: "Technical Director"
+      name: "Fred Gallo"
+      person_id: "pbp-fredgallo"
     - department: "design"
       role: "sound designer"
       name: "Brian Ronan"
@@ -643,39 +643,39 @@ people:
       name: "Brian Ronan"
       person_id: "12938"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Tom Watson"
       person_id: "105667"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Orit Carroll"
       person_id: "ibdbp-oritcarroll"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Lauren Alvarez"
       person_id: "65057"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Matthew Pachtman"
       person_id: "76749"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Katie Irish"
       person_id: "62761"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Jessica Pabst"
       person_id: "55189"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Karen Spahn"
       person_id: "61836"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Carolyn Wong"
       person_id: "15072"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Joanna Lynne Staub"
       person_id: "56090"
   producers:
@@ -743,23 +743,11 @@ people:
       name: "Stage Ventures"
       person_id: "pbp-stageventures"
     - role: "Producer"
-      name: "The Weinstein Company/Terry Allen Kramer"
+      name: "The Weinstein Company / Terry Allen Kramer"
       person_id: "ibdbp-theweinsteincompanyterryallenkramer"
     - role: "Producer"
       name: "Pat Addiss"
       person_id: "ibdbp-pataddiss"
-    - role: "Producer"
-      name: "Michael Speyer & Bernie Abrams"
-      person_id: "ibdbp-michaelspeyerbernieabrams"
-    - role: "Producer"
-      name: "Takonkiet Viravan/Scenario Thailand"
-      person_id: "ibdbp-takonkietviravanscenariothailand"
-    - role: "Producer"
-      name: "Norton Herrick/Barry & Fran Weissler/TBS Service/Laurel Oztemel"
-      person_id: "ibdbp-nortonherrickbarryfranweisslertbsservicelaureloztemel"
-    - role: "Associate Producer"
-      name: "StageVentures 2009 No. 2 Limited Partnership"
-      person_id: "ibdbp-stageventures2009no2limitedpartnership"
   crew:
     - role: "assistant stage manager"
       name: "Alex Lyu Volckhausen"
@@ -881,6 +869,9 @@ people:
     - role: "General Manager"
       name: "Mark D Shacket"
       person_id: "74606"
+    - role: "Musical Coordinator"
+      name: "Howard Joines"
+      person_id: "47447"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
@@ -1029,6 +1020,10 @@ people:
     - instrument: "Trumpets"
       performer: "Dan Urness"
       person_id: "20761"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Rick Dolan"
+      person_id: "93315"
       chair: null
     - instrument: "Keyboard 1"
       performer: "Matthew Perri"
@@ -1664,9 +1659,9 @@ No guest appearances recorded.
 | Dance Music Arranger | David Chase |
 | Lyricist | Hal David |
 | Music Director | Phil Reno |
-| Music orchestrated by | Jonathan Tunick |
 | Musical Director | Phil Reno |
 | Orchestrations | Jonathan Tunick |
+| Orchestrator | Jonathan Tunick |
 | composer | Burt Bacharach |
 | conductor | Phil Reno |
 | dance music arranger | David Chase |
@@ -1678,12 +1673,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Stephen Sposito |
-| Associate Choreographer | Chris Bailey, Christopher Bailey |
-| Associate Director | Chris Bailey, Christopher Bailey |
+| Associate Choreographed by | Christopher Bailey |
+| Associate Choreographer | Chris Bailey |
+| Associate Director | Chris Bailey |
 | Choreographer | Rob Ashford |
 | Director | Rob Ashford |
 | Fight Director | Thomas Schall |
-| Technical Director | Fred Gallo Jr. |
+| Technical Director | Fred Gallo, Fred Gallo Jr. |
 | assistant director | Stephen Sposito |
 | associate director | Christopher Bailey |
 | director | Rob Ashford |
@@ -1693,22 +1689,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Jessica Pabst, Katie Irish |
+| Assistant Costume Design by | Jessica Pabst, Katie Irish |
 | Assistant Costume Designer | Jessica Pabst, Katie Irish |
-| Assistant Scenic Design | Lauren Alvarez |
+| Assistant Scenic Design by | Lauren Alvarez |
 | Assistant Scenic Designer | Lauren Alvarez |
-| Associate Costume Design | Matthew Pachtman |
+| Associate Costume Design by | Matthew Pachtman |
 | Associate Costume Designer | Matthew Pachtman |
-| Associate Lighting Design | Carolyn Wong, Karen Spahn |
+| Associate Lighting Design by | Carolyn Wong, Karen Spahn |
 | Associate Lighting Designer | Carolyn Wong, Karen Spahn |
-| Associate Scenic Design | Orit Carroll |
+| Associate Scenic Design by | Orit Carroll |
 | Associate Scenic Designer | Orit Jacoby Carroll |
-| Associate Sound Design | Joanna Lynne Staub |
+| Associate Sound Design by | Joanna Lynne Staub |
 | Associate Sound Designer | Joanna Lynne Staub |
 | Costume Design | Bruce Pask |
 | Costume Designer | Bruce Pask |
 | Hair and Wig Design | Tom Watson |
-| Hair and Wig Design by | Tom Watson |
+| Hair and Wig Designer | Tom Watson |
 | Lighting Design | Donald Holder |
 | Lighting Designer | Donald Holder |
 | Make-Up Design | Ashley Ryan |
@@ -1732,9 +1728,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Michael McCabeJoseph Smith, Stage Ventures, StageVentures 2009 No. 2 Limited Partnership |
+| Associate Producer | Michael McCabeJoseph Smith, Stage Ventures |
 | Executive Producer | Beth Williams |
-| Producer | Barry &amp; Fran Weissler, Bernard Abrams, Broadway+Across+America, Candy Spelling, Craig Zadan, Laurel Oztemel, Michael Speyer, Michael Speyer & Bernie Abrams, Neil Meron, Norton Herrick, Norton Herrick/Barry & Fran Weissler/TBS Service/Laurel Oztemel, Pat Addiss, Patricia Flicker Addiss, TBS Services, Inc., Takonkiet Viravan, Takonkiet Viravan/Scenario Thailand, Terry Allen Kramer, The Weinstein Company/Terry Allen Kramer, Weinstein Live Entertainment |
+| Producer | Barry &amp; Fran Weissler, Bernard Abrams, Broadway+Across+America, Candy Spelling, Craig Zadan, Laurel Oztemel, Michael Speyer, Neil Meron, Norton Herrick, Pat Addiss, Patricia Flicker Addiss, TBS Services, Inc., Takonkiet Viravan, Terry Allen Kramer, The Weinstein Company / Terry Allen Kramer, Weinstein Live Entertainment |
 | associate producer | Michael McCabeJoseph Smith |
 | executive producer | Beth Williams |
 | producer | Craig Zadan |
@@ -1755,6 +1751,7 @@ No guest appearances recorded.
 | General Press Representative | The Hartman Group |
 | Interactive Marketing | Art Meets Commerce |
 | Marketing | Allied Live, Anne Rippey, Type A Marketing |
+| Musical Coordinator | Howard Joines |
 | Press Representative | Matt Ross, Michael Hartman, Wayne Wolfe |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | Michael J Passaro |
@@ -1786,6 +1783,7 @@ No guest appearances recorded.
 | --- | --- |
 | Bass | Michael Kuennen |
 | Cello | Laura Bontrager |
+| Concert Master | Rick Dolan |
 | Concertmaster | Rick Dolan |
 | Drums | Perry Cavari |
 | Guitar | Ed Hamilton |

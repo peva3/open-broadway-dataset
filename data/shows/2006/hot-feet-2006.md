@@ -469,10 +469,6 @@ people:
       role: "Conductor"
       name: "Jeffrey Klitz"
       person_id: "54313"
-    - department: "music"
-      role: "Associate Conductor"
-      name: "Andy Ezrin"
-      person_id: "4863"
     - department: "writing"
       role: "bookwriter"
       name: "Heru Ptah"
@@ -506,15 +502,11 @@ people:
       name: "Maurice Hines"
       person_id: "77164"
     - department: "direction"
-      role: "Assistant Director"
-      name: "Ricardo Khan"
-      person_id: "92419"
-    - department: "direction"
-      role: "Assistant Choreographer"
+      role: "Assistant Choreographed by"
       name: "Duane Lee Holland"
       person_id: "25863"
     - department: "direction"
-      role: "Assistant Choreographer"
+      role: "Assistant Choreographed by"
       name: "Danita Salamida"
       person_id: "21135"
     - department: "design"
@@ -578,39 +570,35 @@ people:
       name: "ACME Sound Partners"
       person_id: "444"
     - department: "design"
-      role: "Sound Designer"
-      name: "Nevin Steinberg"
-      person_id: "84483"
-    - department: "design"
       role: "Hair Designer"
       name: "Qodi Armstrong"
       person_id: "90560"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Jon Savage"
       person_id: "59063"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Dennis Ballard"
       person_id: "22999"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Stacey Galloway"
       person_id: "100740"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Michael McAleer"
       person_id: "78950"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Ed McCarthy"
       person_id: "26599"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Greg Guarnaccia"
       person_id: "41884"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Michael Creason"
       person_id: "78555"
   producers:
@@ -663,6 +651,9 @@ people:
     - role: "music copyist"
       name: "Robert Newman and"
       person_id: "94593"
+    - role: "Automated Lighting Programmer"
+      name: "Paul J Sonnleitner"
+      person_id: "87715"
     - role: "General Manager"
       name: "Leonard Soloway"
       person_id: "66452"
@@ -684,6 +675,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Frances W Falcone"
       person_id: "34862"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Synthesizer Programmer"
+      name: "Kenny Seymour"
+      person_id: "63510"
+    - role: "Music Copyist"
+      name: "Robert Nowak and Associates, Inc."
+      person_id: "ibdbp-robertnowakandassociatesinc"
     - role: "Casting"
       name: "Stuart Howard"
       person_id: "101838"
@@ -1008,7 +1008,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestrations | Michael Rubino, Ray Brown |
-| Associate Conductor | Andy Ezrin |
 | Composer | Maurice White |
 | Conductor | Jeffrey Klitz |
 | Lyricist | Maurice White |
@@ -1025,8 +1024,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Choreographer | Danita Salamida, Duane Lee Holland |
-| Assistant Director | Ricardo Khan |
+| Assistant Choreographed by | Danita Salamida, Duane Lee Holland |
 | Choreographer | Maurice Hines |
 | Director | Maurice Hines |
 | assistant choreographer | Danita Salamida |
@@ -1037,17 +1035,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Michael McAleer, Stacey Galloway |
-| Assistant Lighting Design | Greg Guarnaccia |
-| Assistant Scenic Design | Jon Savage |
-| Assistant Sound Design | Michael Creason |
-| Associate Costume Design | Dennis Ballard |
-| Associate Lighting Design | Ed McCarthy |
+| Assistant Costume Design by | Michael McAleer, Stacey Galloway |
+| Assistant Lighting Design by | Greg Guarnaccia |
+| Assistant Scenic Design by | Jon Savage |
+| Assistant Sound Design by | Michael Creason |
+| Associate Costume Design by | Dennis Ballard |
+| Associate Lighting Design by | Ed McCarthy |
 | Costume Designer | Paul Tazewell |
 | Hair Designer | Qodi Armstrong |
 | Lighting Designer | Clifton Taylor |
 | Scenic Designer | James Noone |
-| Sound Designer | ACME Sound Partners, Nevin Steinberg |
+| Sound Designer | ACME Sound Partners |
 | assistant costume designer | Michael McAleer |
 | assistant lighting designer | Greg Guarnaccia |
 | assistant scenic designer | Jon Savage |
@@ -1074,14 +1072,18 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | The Eliran Murphy Group, Ltd. |
 | Assistant Stage Manager | Frances W Falcone |
+| Automated Lighting Programmer | Paul J Sonnleitner |
 | Casting | Amy Schecter, Paul Hardt, Stuart Howard |
 | Company Manager | Alexandra Gushin |
 | General Manager | Leonard Soloway, Steven M Levy |
 | Marketing | HHC Marketing, Marketing On Demand |
+| Music Copyist | Robert Nowak and Associates, Inc. |
+| Musical Coordinator | John Miller |
 | Press Representative | Joe Trentacosta, Springer Associates, Inc. |
 | Production Manager | Arthur Siccardi |
 | Production Stage Manager | Michael E. Harrod |
 | Stage Manager | Dan Shaheen |
+| Synthesizer Programmer | Kenny Seymour |
 | assistant stage manager | Frances W Falcone |
 | automated lighting programmer | Paul J Sonnleitner |
 | casting | Amy Schecter |

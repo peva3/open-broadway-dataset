@@ -98,10 +98,6 @@ people:
       name: "Nancy Piccione"
       person_id: "83565"
     - department: "direction"
-      role: "MTC Director of Artistic Operations & Communication"
-      name: "Amy Gilkes Loe"
-      person_id: "pbp-amygilkesloe"
-    - department: "direction"
       role: "MTC Director of Artistic Producing"
       name: "Stephen M Kaus"
       person_id: "101330"
@@ -178,11 +174,11 @@ people:
       name: "John Leonard"
       person_id: "57972"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Dale Knoth"
       person_id: "20528"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Andy Leviss"
       person_id: "pbp-andyleviss"
   producers:
@@ -262,6 +258,12 @@ people:
     - role: "Assistant House Manager"
       name: "Emily Jeppesen"
       person_id: "ibdbp-emilyjeppesen"
+    - role: "Lighting Programmer"
+      name: "Marc Polimeni"
+      person_id: "72042"
+    - role: "Assistant Production Manager"
+      name: "Brandi Ude"
+      person_id: "ibdbp-brandiude"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -463,7 +465,6 @@ No music credits recorded.
 | Director of Marketing, Manhattan Theatre Club | Debra Waxman Pilla |
 | Director of Production, Manhattan Theatre Club | Joshua Helman |
 | LTC Director of Productions | Katrina Gilroy |
-| MTC Director of Artistic Operations & Communication | Amy Gilkes Loe |
 | MTC Director of Artistic Producing | Stephen M Kaus |
 | MTC Director of Casting | Nancy Piccione |
 | MTC Director of Development | Lynne Randall |
@@ -476,9 +477,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Lighting Design | Dale Knoth |
+| Associate Lighting Design by | Dale Knoth |
 | Associate Lighting Designer | Dale Knoth |
-| Associate Sound Design | Andy Leviss |
+| Associate Sound Design by | Andy Leviss |
 | Associate Sound Designer | Andy Leviss |
 | Associate Video Designer | Lianne Arnold |
 | Costume Design | Bob Crowley |
@@ -510,9 +511,11 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Serino Coyne |
 | Assistant House Manager | Emily Jeppesen |
+| Assistant Production Manager | Brandi Ude |
 | Company Manager | Robert Carroll |
 | General Manager | Florie Seery |
 | General Press Representative | Aperture Public Relations |
+| Lighting Programmer | Marc Polimeni |
 | Press Representative | Amy Kass, Boneau  Bryan Brown, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
 | Production Manager | Celeste Lagrotteria |
 | Production Photographer | Matthew Murphy |

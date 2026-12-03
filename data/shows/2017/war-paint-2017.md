@@ -358,7 +358,7 @@ people:
       name: "Michael Korie"
       person_id: "78858"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Bruce Coughlin"
       person_id: "13145"
     - department: "music"
@@ -395,6 +395,10 @@ people:
       person_id: "56696"
     - department: "direction"
       role: "Associate Choreographer"
+      name: "Mark Myars"
+      person_id: "74743"
+    - department: "direction"
+      role: "Associate Choreographed by"
       name: "Mark Myars"
       person_id: "74743"
     - department: "design"
@@ -502,35 +506,35 @@ people:
       name: "Angelina Avallone"
       person_id: "5008"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Rod Lemmond"
       person_id: "95261"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Ryan Park"
       person_id: "97552"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Paul Toben"
       person_id: "88046"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Timothy Reed"
       person_id: "105094"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Cody Spencer"
       person_id: "19254"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Amanda Stephens"
       person_id: "pbp-amandastephens"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Wilberth Gonzalez"
       person_id: "pbp-wilberthgonzalez"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Travis McHale"
       person_id: "pbp-travismchale"
   producers:
@@ -634,18 +638,30 @@ people:
     - role: "Assistant Company Manager"
       name: "Tyler Siems"
       person_id: "pbp-tylersiems"
+    - role: "Lighting Programmer"
+      name: "David Arch"
+      person_id: "21499"
+    - role: "Lighting Programmer"
+      name: "Victor Seastone"
+      person_id: "107234"
     - role: "General Manager"
       name: "321 Theatrical Management"
       person_id: "88"
+    - role: "Associate Company Manager"
+      name: "Adam Jackson"
+      person_id: "789"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
+    - role: "Musical Coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
+    - role: "Musical Coordinator"
+      name: "Michael Aarons"
+      person_id: "78404"
     - role: "Casting"
       name: "Craig Burns CSA"
       person_id: "19956"
-    - role: "Press Representative"
-      name: "Polk  Co"
-      person_id: "90270"
   orchestra:
     - instrument: "Keyboard 2"
       performer: "Paul Staroba"
@@ -1294,9 +1310,9 @@ No guest appearances recorded.
 | Conductor | Lawrence Yurman |
 | Lyricist | Michael Korie |
 | Music Director | Lawrence Yurman |
-| Music orchestrated by | Bruce Coughlin |
 | Musical Director | Lawrence Yurman |
 | Orchestrations | Bruce Coughlin |
+| Orchestrator | Bruce Coughlin |
 | composer | Scott Frankel |
 | music director | Lawrence Yurman |
 | orchestrator | Bruce Coughlin |
@@ -1305,6 +1321,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Mark Myars |
 | Associate Choreographer | Mark Myars |
 | Associate Director | Johanna McKeon |
 | Choreographer | Christopher Gattelli |
@@ -1317,19 +1334,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Wilberth Gonzalez |
+| Assistant Costume Design by | Wilberth Gonzalez |
 | Assistant Costume Designer | Wilberth Gonzalez |
-| Assistant Lighting Design | Travis McHale |
+| Assistant Lighting Design by | Travis McHale |
 | Assistant Lighting Designer | Travis McHale |
-| Assistant Scenic Design | Amanda Stephens |
+| Assistant Scenic Design by | Amanda Stephens |
 | Assistant Scenic Designer | Amanda Stephens |
-| Associate Costume Design | Ryan Park |
+| Associate Costume Design by | Ryan Park |
 | Associate Costume Designer | Ryan Park |
-| Associate Lighting Design | Paul Toben, Timothy Reed |
+| Associate Lighting Design by | Paul Toben, Timothy Reed |
 | Associate Lighting Designer | Paul Tobin, Timothy Reed |
-| Associate Scenic Design | Rod Lemmond |
+| Associate Scenic Design by | Rod Lemmond |
 | Associate Scenic Designer | Rod Lemmond |
-| Associate Sound Design | Cody Spencer |
+| Associate Sound Design by | Cody Spencer |
 | Associate Sound Designer | Cody Spencer |
 | Costume Design | Catherine Zuber |
 | Costume Designer | Catherine Zuber |
@@ -1366,6 +1383,7 @@ No guest appearances recorded.
 | Advertising/Marketing | Serino Coyne |
 | Assistant Company Manager | Tyler Siems |
 | Assistant Stage Manager | Rachel Zack |
+| Associate Company Manager | Adam Jackson |
 | Casting | Craig Burns CSA, Telsey + Company |
 | Company Manager | Adam Jackson, Rina L Saltzman, Tracy Geltman |
 | Dance Captain | Barbara Jo Bednarczuk |
@@ -1373,8 +1391,10 @@ No guest appearances recorded.
 | Digital Marketing | Situation Interactive |
 | General Manager | 321 Theatrical Management |
 | General Press Representative | Polk &amp; Co. |
+| Lighting Programmer | David Arch, Victor Seastone |
 | Music Preparation | Emily Grishman Music Preparation |
-| Press Representative | Kelly Stotmeister, Lauren Murphy, Matt Polk, Polk  Co, Tom D'Ambrosio |
+| Musical Coordinator | Michael Aarons, Michael Keller |
+| Press Representative | Kelly Stotmeister, Lauren Murphy, Matt Polk, Tom D'Ambrosio |
 | Production Manager | Juniper Street Productions |
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | Tripp Phillips |

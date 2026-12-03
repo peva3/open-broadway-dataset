@@ -86,6 +86,10 @@ people:
       role: "Playwright"
       name: "Keith Huff"
       person_id: "62986"
+    - department: "writing"
+      role: "Writer"
+      name: "Keith Huff"
+      person_id: "62986"
     - department: "direction"
       role: "director"
       name: "John Crowley"
@@ -178,6 +182,54 @@ people:
       role: "Assistant Scenic Designer"
       name: "Lauren Alvarez"
       person_id: "65057"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Hugh Vanstone"
+      person_id: "47745"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Mark Bennett"
+      person_id: "74580"
+    - department: "design"
+      role: "Hair Designer"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Naomi Donne"
+      person_id: "83666"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Orit Carroll"
+      person_id: "ibdbp-oritcarroll"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Daryl A Stone"
+      person_id: "21358"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Philip S Rosenberg"
+      person_id: "89837"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Tony Smolenski IV"
+      person_id: "105969"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Frank McCullough"
+      person_id: "35747"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Lauren Alvarez"
+      person_id: "65057"
   producers:
     - role: "producer (subsequent production)"
       name: "Chicago Dramatists"
@@ -224,6 +276,15 @@ people:
     - role: "Original Presenter"
       name: "Powerhouse Theater"
       person_id: "pbp-powerhousetheater"
+    - role: "Producer"
+      name: "Raymond L. Gaspard"
+      person_id: "ibdbp-raymondlgaspard"
+    - role: "Producer"
+      name: "Jeffrey Sine"
+      person_id: "54351"
+    - role: "Producer"
+      name: "Michael Rose Ltd"
+      person_id: "ibdbp-michaelroseltd"
   crew:
     - role: "production manager"
       name: "Aurora Productions"
@@ -294,12 +355,28 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "General Manager"
+      name: "Cole Productions LLC"
+      person_id: "19272"
+    - role: "General Press Representative"
+      name: "The Hartman Group"
+      person_id: "103794"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "NY Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
   orchestra:
     - instrument: "guitar"
       performer: "Brien Brannigan"
       person_id: "12995"
       chair: null
     - instrument: "Guitarist"
+      performer: "Brien Brannigan"
+      person_id: "12995"
+      chair: null
+    - instrument: "Guitar"
       performer: "Brien Brannigan"
       person_id: "12995"
       chair: null
@@ -495,17 +572,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design by | Frank McCullough, Lauren Alvarez |
 | Assistant Scenic Designer | Frank McCullough, Lauren Alvarez |
+| Associate Costume Design by | Daryl A Stone |
 | Associate Costume Designer | Daryl A Stone |
+| Associate Lighting Design by | Philip S Rosenberg |
 | Associate Lighting Designer | Philip S Rosenberg |
+| Associate Scenic Design by | Orit Carroll |
 | Associate Scenic Designer | Orit Jacoby Carroll |
+| Associate Sound Design by | Tony Smolenski IV |
 | Associate Sound Designer | Tony Smolenski IV |
 | Costume Design | Scott Pask |
+| Costume Designer | Scott Pask |
 | Hair Design | David Brian Brown |
+| Hair Designer | David Brian Brown |
 | Lighting Design | Hugh Vanstone |
+| Lighting Designer | Hugh Vanstone |
 | Make-Up Design | Naomi Donne |
+| Make-up Designer | Naomi Donne |
 | Scenic Design | Scott Pask |
+| Scenic Designer | Scott Pask |
 | Sound Design | Mark Bennett |
+| Sound Designer | Mark Bennett |
 | assistant scenic designer | Frank McCullough |
 | associate costume designer | Daryl A Stone |
 | associate lighting designer | Philip S Rosenberg |
@@ -521,7 +609,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Original Presenter | New York Stage and Film Company, Powerhouse Theater |
-| Producer | Barbara Broccoli, Cheryl Wiesenfeld, Frank Gero, Frederick Zollo, Jeffrey A. Sine, Michael G. Wilson, Michael Rose Limited, Ray Gaspard, Robert Cole, The Shubert Organization |
+| Producer | Barbara Broccoli, Cheryl Wiesenfeld, Frank Gero, Frederick Zollo, Jeffrey A. Sine, Jeffrey Sine, Michael G. Wilson, Michael Rose Limited, Michael Rose Ltd, Ray Gaspard, Raymond L. Gaspard, Robert Cole, The Shubert Organization |
 | producer | Frederick Zollo |
 | producer (original) | Powerhouse Theatre |
 | producer (subsequent production) | Chicago Dramatists |
@@ -530,11 +618,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Kyle Christopher |
 | Company Manager | Lisa M Poyer |
 | Dialect Coach | Jess Platt |
-| General Manager | Robert Cole Productions, Inc. |
+| General Manager | Cole Productions LLC, Robert Cole Productions, Inc. |
+| General Press Representative | The Hartman Group |
+| NY Casting | Jim Carnahan C.S.A. |
 | New York Casting | Jim Carnahan |
 | Press Representative | Matt Ross, Michael Hartman, The Hartman Group, Wayne Wolfe |
 | Production Manager | Aurora Productions |
@@ -555,6 +645,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Guitar | Brien Brannigan |
 | Guitarist | Brien Brannigan |
 | guitar | Brien Brannigan |
 
@@ -608,4 +699,5 @@ The two men offer contrasting descriptions to Internal Affairs interrogators of 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Steady Rain](https://en.wikipedia.org/wiki/A_Steady_Rain) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/a-steady-rain-gerald-schoenfeld-theatre-vault-0000009537): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-steady-rain-484365): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

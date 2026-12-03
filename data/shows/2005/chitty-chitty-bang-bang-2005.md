@@ -704,6 +704,10 @@ people:
       role: "Additional Material"
       name: "Ivan Menchell"
       person_id: "49120"
+    - department: "writing"
+      role: "Additional Material by"
+      name: "Ivan Menchell"
+      person_id: "49120"
     - department: "direction"
       role: "director"
       name: "Adrian Noble"
@@ -760,6 +764,10 @@ people:
       role: "Associate Director"
       name: "Johanne Davies"
       person_id: "pbp-johannedavies"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Tara Young"
+      person_id: "103093"
     - department: "direction"
       role: "Associate Choreographer"
       name: "Frank Thompson"
@@ -885,11 +893,11 @@ people:
       name: "Andrew Bruce"
       person_id: "4658"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Paul Weimer"
       person_id: "88082"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Raul Abrego"
       person_id: "91442"
     - department: "design"
@@ -905,15 +913,15 @@ people:
       name: "Mitchell Bloom"
       person_id: "81186"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Rick Kelly"
       person_id: "93334"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Daniel Walker"
       person_id: "pbp-danielwalker"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Kristina Kloss"
       person_id: "64173"
     - department: "design"
@@ -1088,9 +1096,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jack McLeod"
       person_id: "pbp-jackmcleod"
+    - role: "Moving Lights Programmer"
+      name: "Stuart Porter"
+      person_id: "101863"
+    - role: "Associate Company Manager"
+      name: "Adam Miller"
+      person_id: "807"
+    - role: "Technical Supervisor"
+      name: "David Benken"
+      person_id: "21536"
+    - role: "Musical Coordinator"
+      name: "Sam Lutfiyya"
+      person_id: "98150"
     - role: "Press Representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
+    - role: "Assistant Dance and Fight Captain"
+      name: "Jeff Siebert"
+      person_id: "54224"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
@@ -2000,6 +2023,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to Fight Director | Brad Lemons, Dan Renkin |
+| Associate Choreographed by | Tara Young |
 | Associate Choreographer | Frank Thompson, Tara Young |
 | Associate Choreographer (UK) | Frank Thompson |
 | Associate Director | Johanne Davies, Peter von+Mayrhauser |
@@ -2018,18 +2042,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Rick Kelly |
+| Assistant Costume Design by | Rick Kelly |
 | Assistant Costume Designer | Rick Kelly |
-| Assistant Lighting Design | Kristina Kloss |
+| Assistant Lighting Design by | Kristina Kloss |
 | Assistant Lighting Designer | Kristina Kloss |
-| Assistant Scenic Design | Raul Abrego |
+| Assistant Scenic Design by | Raul Abrego |
 | Assistant Scenic Designer | Raul Abrego |
 | Associate Costume Designer | Christine Rowland, Mitchell Bloom, Patrick Chevillot |
 | Associate Costume Designer (UK) | Christine Rowland |
 | Associate Costume Designer (US) | Mitchell Bloom, Patrick Chevillot |
-| Associate Lighting Design | Daniel Walker |
+| Associate Lighting Design by | Daniel Walker |
 | Associate Lighting Designer | Daniel L. Walker |
-| Associate Scenic Design | Paul Weimer |
+| Associate Scenic Design by | Paul Weimer |
 | Associate Scenic Designer | Paul Weimer |
 | Associate Sound Designer | Mark Menard, Simon Baker |
 | Associate Sound Designer (UK) | Simon Baker |
@@ -2071,8 +2095,9 @@ No guest appearances recorded.
 | Advertising (UK) | Dewynters, Limited |
 | Advertising (US) | Serino Coyne |
 | Assistant Dance Captain | Jeff Siebert |
+| Assistant Dance and Fight Captain | Jeff Siebert |
 | Assistant Stage Manager | Charles Underhill, Jack McLeod, Seth Sklar Heyn |
-| Associate Company Manager | Adam J Miller |
+| Associate Company Manager | Adam J Miller, Adam Miller |
 | Casting | Jim Carnahan |
 | Company Manager | Thomas Schlenk |
 | Dance Captain | Joanne Manning |
@@ -2080,11 +2105,14 @@ No guest appearances recorded.
 | Fight Captain | Jeff Siebert |
 | General Manager | Alan Wasser Associates |
 | General Press Representative | Barlow Hartman |
+| Moving Lights Programmer | Stuart Porter |
+| Musical Coordinator | Sam Lutfiyya |
 | Press Representative | Barlow Hartman Public Relations, Carol R Fineman, John Barlow, Leslie Papa, Michael Hartman |
 | Production Manager | David Benken, Jake Bell |
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | Michael J Passaro, Peter von+Mayrhauser |
 | Stage Manager | Charles Underhill, Michael J Passaro |
+| Technical Supervisor | David Benken |
 | advertising | Inc. Serino Coyne |
 | assistant dance and fight captain | Jeff Siebert |
 | assistant stage manager | Charles Underhill |

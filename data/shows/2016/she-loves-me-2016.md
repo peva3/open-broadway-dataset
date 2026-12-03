@@ -388,7 +388,7 @@ people:
       name: "Sheldon Harnick"
       person_id: "99680"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Larry Hochman"
       person_id: "64720"
     - department: "music"
@@ -476,7 +476,7 @@ people:
       name: "Julia C Levy"
       person_id: "60922"
     - department: "direction"
-      role: "Assistant Choreographer"
+      role: "Assistant Choreographed by"
       name: "Jason Sparks"
       person_id: "53191"
     - department: "direction"
@@ -495,10 +495,6 @@ people:
       role: "Roundabout Adams Associate Artistic Director"
       name: "Scott Ellis"
       person_id: "98960"
-    - department: "direction"
-      role: "Roundabout Director of Marketing & Audience Development"
-      name: "Robert Sweibel"
-      person_id: "pbp-robertsweibel"
     - department: "design"
       role: "lighting design"
       name: "Don Holder"
@@ -576,7 +572,7 @@ people:
       name: "Jon Weston"
       person_id: "59075"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "David Brian Brown"
       person_id: "21564"
     - department: "design"
@@ -584,31 +580,31 @@ people:
       name: "Christian McCulloch"
       person_id: "pbp-christianmcculloch"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Dick Jaris"
       person_id: "23481"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "TJ Greenway"
       person_id: "pbp-tjgreenway"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Mike Riggs"
       person_id: "pbp-mikeriggs"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Jason Strangfeld"
       person_id: "53194"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Jennifer Jacob"
       person_id: "ibdbp-jenniferjacob"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Coby Chasman-Beck"
       person_id: "ibdbp-cobychasmanbeck"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Josh Millican"
       person_id: "pbp-joshmillican"
   producers:
@@ -670,15 +666,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Alexandra Hall"
       person_id: "2750"
+    - role: "Moving Light Programmer"
+      name: "Caroline Chao"
+      person_id: "14905"
+    - role: "Moving Light Programmer"
+      name: "Alex Fogel"
+      person_id: "2486"
     - role: "Casting"
       name: "Jim Carnahan C.S.A."
       person_id: "55455"
     - role: "Casting"
       name: "Stephen Kopel C.S.A."
       person_id: "101316"
-    - role: "Press Representative"
-      name: "Polk  Co"
-      person_id: "90270"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
@@ -1620,9 +1619,9 @@ No guest appearances recorded.
 | Dance Arrangements and Incidental Music | David Krane |
 | Incidental music by | David Krane |
 | Lyricist | Sheldon Harnick |
-| Music orchestrated by | Larry Hochman |
 | Musical Director | Paul Gemignani |
 | Orchestrations | Larry Hochman |
+| Orchestrator | Larry Hochman |
 | composer | Jerry Bock |
 | dance arrangements and incidental music | David Krane |
 | lyricist | Sheldon Harnick |
@@ -1634,7 +1633,8 @@ No guest appearances recorded.
 | --- | --- |
 | Adams Associate Artistic Director, Roundabout Theatre Company | Scott Ellis |
 | Artistic Director, Roundabout Theatre Company | Todd Haimes |
-| Assistant Choreographer | Jason A. Sparks, Jason Sparks |
+| Assistant Choreographed by | Jason Sparks |
+| Assistant Choreographer | Jason A. Sparks |
 | Associate Director | Stephen Nachamie |
 | Associate Managing Director | Steve Dow |
 | Choreographer | Warren Carlyle |
@@ -1647,7 +1647,6 @@ No guest appearances recorded.
 | Roundabout Adams Associate Artistic Director | Scott Ellis |
 | Roundabout Associate Managing Director | Steve Dow |
 | Roundabout Director of Development | Lynne Gugenheim Gregory |
-| Roundabout Director of Marketing & Audience Development | Robert Sweibel |
 | Roundabout Founding Director | Gene Feist |
 | choreographer | Warren Carlyle |
 | director | Scott Ellis |
@@ -1659,22 +1658,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Jennifer Jacob |
+| Assistant Costume Design by | Jennifer Jacob |
 | Assistant Costume Designer | Jennifer A. Jacob |
-| Assistant Lighting Design | Coby Chasman-Beck |
+| Assistant Lighting Design by | Coby Chasman-Beck |
 | Assistant Lighting Designer | Jacob Chasman-Beck |
-| Assistant Sound Design | Josh Millican |
+| Assistant Sound Design by | Josh Millican |
 | Assistant Sound Designer | Josh Millican |
-| Associate Lighting Design | Mike Riggs |
+| Associate Lighting Design by | Mike Riggs |
 | Associate Lighting Designer | Mike Riggs |
-| Associate Scenic Design | Dick Jaris, TJ Greenway |
+| Associate Scenic Design by | Dick Jaris, TJ Greenway |
 | Associate Set Designer | Richard Jaris, TJ Greenway |
-| Associate Sound Design | Jason Strangfeld |
+| Associate Sound Design by | Jason Strangfeld |
 | Associate Sound Designer | Jason Strangfeld |
 | Costume Design | Jeff Mahshie |
 | Costume Designer | Jeff Mahshie |
 | Hair and Wig Design | David Brian Brown |
-| Hair and Wig Design by | David Brian Brown |
+| Hair and Wig Designer | David Brian Brown |
 | Lighting Design | Donald Holder |
 | Lighting Designer | Donald Holder |
 | Make-up Design | Christian McCulloch |
@@ -1707,7 +1706,8 @@ No guest appearances recorded.
 | General Manager, Roundabout Theatre Company | Sydney Beers |
 | General Press Representative | Polk &amp; Co. |
 | Interactive Marketing | Situation Interactive |
-| Press Representative | Alexandra Cutler, Jeffrey Fauver, Jessica Johnson, Matt Polk, Polk  Co |
+| Moving Light Programmer | Alex Fogel, Caroline Chao |
+| Press Representative | Alexandra Cutler, Jeffrey Fauver, Jessica Johnson, Matt Polk |
 | Production Props | Denise J. Grillo |
 | Production Stage Manager | Scott Taylor Rollison |
 | Stage Manager | Zac Chandler |

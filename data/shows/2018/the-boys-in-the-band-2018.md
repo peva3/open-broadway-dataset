@@ -212,19 +212,19 @@ people:
       name: "Leon Rothenberg"
       person_id: "66264"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Tim McMath"
       person_id: "pbp-timmcmath"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Jacob A Climer"
       person_id: "50861"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Craig Stelzenmuller"
       person_id: "19997"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Alex Neumann"
       person_id: "2527"
   producers:
@@ -283,6 +283,9 @@ people:
     - role: "Advertising/Interactive Marketing"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Moving Lights Programmer"
+      name: "Alex Fogel"
+      person_id: "2486"
     - role: "General Manager"
       name: "Bespoke Theatricals"
       person_id: "10137"
@@ -292,9 +295,6 @@ people:
     - role: "Stage Manager"
       name: "Morgan Holbrook"
       person_id: "ibdbp-morganholbrook"
-    - role: "Press Representative"
-      name: "Polk  Co"
-      person_id: "90270"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -545,13 +545,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Costume Design | Jacob A Climer |
+| Associate Costume Design by | Jacob A Climer |
 | Associate Costume Designer | Jacob A Climer |
-| Associate Lighting Design | Craig Stelzenmuller |
+| Associate Lighting Design by | Craig Stelzenmuller |
 | Associate Lighting Designer | Craig Stelzenmuller |
-| Associate Scenic Design | Tim McMath |
+| Associate Scenic Design by | Tim McMath |
 | Associate Scenic Designer | Tim McMath |
-| Associate Sound Design | Alex Neumann |
+| Associate Sound Design by | Alex Neumann |
 | Associate Sound Designer | Alex Neumann |
 | Costume Designer | David Zinn |
 | Lighting Design | Hugh Vanstone |
@@ -580,7 +580,8 @@ No music credits recorded.
 | Company Manager | Eduardo Castro |
 | General Manager | Bespoke Theatricals |
 | General Press Representative | Polk &amp; Co. |
-| Press Representative | Kelly Stotmeister, Lauren Murphy, Matt Polk, Polk  Co, Tom D'Ambrosio |
+| Moving Lights Programmer | Alex Fogel |
+| Press Representative | Kelly Stotmeister, Lauren Murphy, Matt Polk, Tom D'Ambrosio |
 | Production Manager | Aurora Productions |
 | Production Properties | Ray Wetmore |
 | Production Stage Manager | James FitzSimmons |

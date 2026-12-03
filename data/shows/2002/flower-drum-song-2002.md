@@ -375,7 +375,7 @@ people:
       name: "Oscar Hammerstein II"
       person_id: "86224"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Don Sebesky"
       person_id: "24103"
     - department: "music"
@@ -434,6 +434,14 @@ people:
       role: "Marketing Director"
       name: "Lauren Doll"
       person_id: "65066"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Darlene Wilson"
+      person_id: "21300"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Marc Oka"
+      person_id: "72035"
     - department: "design"
       role: "sound designer"
       name: "ACME Sound Partners"
@@ -563,10 +571,6 @@ people:
       name: "ACME Sound Partners"
       person_id: "444"
     - department: "design"
-      role: "Sound Designer"
-      name: "Nevin Steinberg"
-      person_id: "84483"
-    - department: "design"
       role: "Hair Designer"
       name: "David Brian Brown"
       person_id: "21564"
@@ -575,39 +579,39 @@ people:
       name: "Randy Houston Mercer"
       person_id: "91372"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Atkin Pace"
       person_id: "7542"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Robert F Wolin"
       person_id: "94082"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Scott Traugott"
       person_id: "99074"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Philip Heckman"
       person_id: "89741"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Robert J Martin"
       person_id: "94291"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Mario Martines"
       person_id: "73931"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Jeffrey Whitsett"
       person_id: "54368"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Daniel L. Walker"
       person_id: "pbp-daniellwalker"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Brad Gyorgak"
       person_id: "12569"
   producers:
@@ -707,9 +711,6 @@ people:
     - role: "Producer"
       name: "Dramatic Forces (Dori Berinstein, Jennifer Manocherian, Barrie Loeks, Jim Loeks)"
       person_id: "ibdbp-dramaticforcesdoriberinsteinjennifermanocherianbarrieloeksji"
-    - role: "Associate Producer"
-      name: "Dallas Summer Musicals, Inc."
-      person_id: "ibdbp-dallassummermusicalsinc"
   crew:
     - role: "marketing consultant"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -855,6 +856,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
+    - role: "Assistant to Mr Hwang"
+      name: "Cheryl Matson"
+      person_id: "17508"
+    - role: "Assistant Dance Captain"
+      name: "Susan Ancheta"
+      person_id: "102022"
     - role: "Press Associate"
       name: "Jim Byk"
       person_id: "55452"
@@ -864,6 +871,9 @@ people:
     - role: "Press Associate"
       name: "Martine Sainvil"
       person_id: "75400"
+    - role: "Assistant to Mr. Barnes"
+      name: "Sky Switser"
+      person_id: "100399"
   orchestra:
     - instrument: "guitar/pipa"
       performer: "Andrew Schwartz"
@@ -1386,9 +1396,9 @@ No guest appearances recorded.
 | Conductor | David Chase |
 | Lyricist | Oscar Hammerstein II |
 | Music Director | David Evans |
-| Music orchestrated by | Don Sebesky |
 | Musical Director | David Chase |
 | Orchestrations | Don Sebesky |
+| Orchestrator | Don Sebesky |
 | Vocal Arrangements | David Chase |
 | associate conductor | David Evans |
 | composer | Richard Rodgers |
@@ -1400,7 +1410,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Marc Oka |
 | Assistant Choreographer | Marc Oka |
+| Associate Choreographed by | Darlene Wilson |
 | Associate Choreographer | Darlene Wilson |
 | Associate Director | Tom Kosis |
 | Choreographer | Robert Longbottom |
@@ -1414,18 +1426,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Mario Martines, Philip Heckman, Robert J Martin |
+| Assistant Costume Design by | Mario Martines, Philip Heckman, Robert J Martin |
 | Assistant Costume Designer | Mario Martines, Philip Heckman, Robert J Martin |
-| Assistant Lighting Design | Daniel L. Walker, Jeffrey Whitsett |
+| Assistant Lighting Design by | Daniel L. Walker, Jeffrey Whitsett |
 | Assistant Lighting Designer | Daniel L. Walker, Jeffrey Whitsett |
-| Assistant Scenic Design | Robert F Wolin |
+| Assistant Scenic Design by | Robert F Wolin |
 | Assistant Scenic Designer | Robert F Wolin |
-| Assistant Sound Design | Brad Gyorgak |
+| Assistant Sound Design by | Brad Gyorgak |
 | Assistant Sound Designer | Brad Gyorgak |
 | Assistant Wig Designer | Richard Orton |
-| Associate Costume Design | Scott Traugott |
+| Associate Costume Design by | Scott Traugott |
 | Associate Costume Designer | Scott Traugott |
-| Associate Scenic Design | Atkin Pace |
+| Associate Scenic Design by | Atkin Pace |
 | Associate Scenic Designer | Atkin Pace |
 | Costume Design | Gregg Barnes |
 | Costume Designer | Gregg Barnes |
@@ -1438,7 +1450,7 @@ No guest appearances recorded.
 | Scenic Design | Robin Wagner |
 | Scenic Designer | Robin Wagner |
 | Sound Design | ACME Sound Partners |
-| Sound Designer | ACME Sound Partners, Nevin Steinberg |
+| Sound Designer | ACME Sound Partners |
 | assistant costume designer | Mario Martines |
 | assistant lighting designer | Jeffrey Whitsett |
 | assistant scenic designer | Robert F Wolin |
@@ -1456,7 +1468,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Alice Chebba Walsh, Brian Brolly, Dallas Summer Musicals, Dallas Summer Musicals, Inc., Ernest De Leon Escaler |
+| Associate Producer | Alice Chebba Walsh, Brian Brolly, Dallas Summer Musicals, Ernest De Leon Escaler |
 | Co-Producer | Dramatic Forces, Judith Resnick, Kelpie Arts, Marcia Roberts, Robert Dragotta, Robert G Bartner, Stephanie P McClelland, Temple Gill |
 | Producer | Benjamin Mordecai, Center Theatre Group, Center Theatre Group / Mark Taper Forum, Charles Dillingham, Dramatic Forces (Dori Berinstein, Jennifer Manocherian, Barrie Loeks, Jim Loeks), Gordon Davidson, Judith Resnick, Kelpie Arts, Marcia Roberts, Michael A. Jenkins, Michael Jenkins, Robert Dragotta, Robert G Bartner, Stephanie McClelland, Temple Gill, Waxman Williams Entertainment |
 | associate producer | Alice Chebba Walsh |
@@ -1469,7 +1481,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Assistant Dance Captain | Susan Ancheta |
 | Assistant Stage Manager | Tom Kosis |
+| Assistant to Mr Hwang | Cheryl Matson |
+| Assistant to Mr. Barnes | Sky Switser |
 | Associate Company Manager | Rachel M Tischler |
 | Casting | Amy Lieberman, Tara Rubin Casting, The TRC Company |
 | Company Manager | David Calhoun |

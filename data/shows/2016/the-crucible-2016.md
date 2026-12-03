@@ -366,39 +366,43 @@ people:
       name: "Tom Gibbons"
       person_id: "105402"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Makeup Designer"
+      name: "Luc Verschueren"
+      person_id: "69730"
+    - department: "design"
+      role: "Associate Scenic Design by"
       name: "Jason Ardizzone-West"
       person_id: "pbp-jasonardizzonewest"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Marina Reti"
       person_id: "pbp-marinareti"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Joel E. Silver"
       person_id: "ibdbp-joelesilver"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Christopher Cronin"
       person_id: "18047"
     - department: "design"
-      role: "Associate Projection Design"
+      role: "Associate Projection Design by"
       name: "Christopher Ash"
       person_id: "18004"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Daniel Soule"
       person_id: "pbp-danielsoule"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Kara Harmon"
       person_id: "pbp-karaharmon"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Alexander Fabozzi"
       person_id: "pbp-alexanderfabozzi"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Josh Liebert"
       person_id: "60312"
   producers:
@@ -477,12 +481,6 @@ people:
     - role: "Executive Producer"
       name: "John Johnson"
       person_id: "57844"
-    - role: "Producer"
-      name: "Jay Alix & Una Jackman"
-      person_id: "ibdbp-jayalixunajackman"
-    - role: "Producer"
-      name: "JFL Theatricals"
-      person_id: "50026"
   crew:
     - role: "general manager"
       name: "Joey+Parnes+Productions"
@@ -559,6 +557,9 @@ people:
     - role: "Press Representative"
       name: "Rick Miramontez"
       person_id: "93343"
+    - role: "Moving Light Programmer"
+      name: "Sean Beach"
+      person_id: "99115"
     - role: "General Manager"
       name: "Joey+Parnes+Productions"
       person_id: "56666"
@@ -1003,28 +1004,29 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Kara Harmon |
+| Assistant Costume Design by | Kara Harmon |
 | Assistant Costume Designer | Kara Harmon |
-| Assistant Lighting Design | Alexander Fabozzi |
+| Assistant Lighting Design by | Alexander Fabozzi |
 | Assistant Lighting Designer | Alexander Fabozzi |
-| Assistant Scenic Design | Daniel Soule |
+| Assistant Scenic Design by | Daniel Soule |
 | Assistant Scenic Designer | Daniel Soule |
-| Assistant Sound Design | Josh Liebert |
+| Assistant Sound Design by | Josh Liebert |
 | Assistant Sound Designer | Josh Liebert |
-| Associate Costume Design | Marina Reti |
+| Associate Costume Design by | Marina Reti |
 | Associate Costume Designer | Marina Reti |
-| Associate Lighting Design | Joel E. Silver |
+| Associate Lighting Design by | Joel E. Silver |
 | Associate Lighting Designer | Joel Silver |
-| Associate Projection Design | Christopher Ash |
+| Associate Projection Design by | Christopher Ash |
 | Associate Projections Designer | Christopher Ash |
-| Associate Scenic Design | Jason Ardizzone-West |
+| Associate Scenic Design by | Jason Ardizzone-West |
 | Associate Scenic Designer | Jason Ardizzone-West |
-| Associate Sound Design | Christopher Cronin |
+| Associate Sound Design by | Christopher Cronin |
 | Associate Sound Designer | Christopher Cronin |
 | Costume Design | Wojciech Dziedzic |
 | Costume Designer | Wojciech Dziedzic |
 | Hair & Makeup Designer | Luc Verschueren |
 | Lighting Designer | Jan Versweyveld |
+| Makeup Designer | Luc Verschueren |
 | Scenic & Lighting Design | Jan Versweyveld |
 | Scenic Designer | Jan Versweyveld |
 | Sound Design | Tom Gibbons |
@@ -1040,7 +1042,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
-| Producer | Daryl Roth, Eli Bush, Heni Koenigsberg, JFL Theatricals, Jane Bergère, Jay Alix & Una Jackman, Jay Alix &amp; Una Jackman, Jon B Platt, Just+For+Laughs+Theatricals, Len Blavatnik, Megan Savage, Peter May, Roger Berlind, Roy Furman, Ruth Hendel, Scott M. Delman, Scott Rudin, Sonia Friedman Productions, Spring Sirkin, Stacey Mindich, TulchinBartner Productions, William Berlind |
+| Producer | Daryl Roth, Eli Bush, Heni Koenigsberg, Jane Bergère, Jay Alix &amp; Una Jackman, Jon B Platt, Just+For+Laughs+Theatricals, Len Blavatnik, Megan Savage, Peter May, Roger Berlind, Roy Furman, Ruth Hendel, Scott M. Delman, Scott Rudin, Sonia Friedman Productions, Spring Sirkin, Stacey Mindich, TulchinBartner Productions, William Berlind |
 | executive producer | Sue Wagner |
 | producer | JFL Theatricals |
 
@@ -1056,6 +1058,7 @@ No music credits recorded.
 | Fight Captain | Michael Braun |
 | General Manager | Joey+Parnes+Productions |
 | General Press Representative | DKC/O&amp;M, Philip+Rinaldi+Publicity |
+| Moving Light Programmer | Sean Beach |
 | Press Representative | Amanda Kaus, Andy Snyder, Ashley Downey, Chris Pineda, Christopher Pineda, Jim Byk, Juliana Hannett, Maddy Ransom, Meghan Keating, Philip Rinaldi, Philip+Rinaldi+Publicity, Rick Miramontez, Scott Braun, Thomas Raynor |
 | Production Manager | Aurora Productions |
 | Production Photographer | Jan Versweyveld |

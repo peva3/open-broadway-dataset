@@ -545,7 +545,7 @@ people:
       name: "Peter Allen"
       person_id: "88997"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Michael Gibson"
       person_id: "78695"
     - department: "music"
@@ -592,6 +592,10 @@ people:
       role: "Director"
       name: "Philip William McKinley"
       person_id: "89874"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Jessica Hartman"
+      person_id: "55165"
     - department: "design"
       role: "sound designer"
       name: "ACME Sound Partners"
@@ -729,15 +733,63 @@ people:
       name: "ACME Sound Partners"
       person_id: "444"
     - department: "design"
-      role: "Sound Designer"
-      name: "Nevin Steinberg"
-      person_id: "84483"
-    - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Associate Scenic Design by"
+      name: "David Peterson"
+      person_id: "22136"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Evan Alexander"
+      person_id: "pbp-evanalexander"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Atkin Pace"
+      person_id: "7542"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Thomas Peter Sarr"
+      person_id: "104702"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Scott Traugott"
+      person_id: "99074"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Rachel Attridge"
+      person_id: "90824"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Kevin Draves"
+      person_id: "pbp-kevindraves"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Philip Heckman"
+      person_id: "89741"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Brian Russman"
+      person_id: "12943"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Michelle Habeck"
+      person_id: "79423"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Michael Jones"
+      person_id: "78820"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Traci Klainer"
+      person_id: "106052"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Hilary Manners"
+      person_id: "46961"
+    - department: "design"
+      role: "Assistant Lighting Design by"
       name: "Michael Patterson"
       person_id: "79053"
   producers:
@@ -868,15 +920,27 @@ people:
     - role: "Company Manager"
       name: "Mark Shacket"
       person_id: "pbp-markshacket"
+    - role: "Technical Supervisor"
+      name: "David Benken"
+      person_id: "21536"
+    - role: "Assistant to Mr. McKinley"
+      name: "Ryan H. Mackey"
+      person_id: "ibdbp-ryanhmackey"
     - role: "Casting"
       name: "Dave Clemmons Casting"
       person_id: "21396"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "Promotions"
+      name: "Hugh Hysell Communications"
+      person_id: "47681"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
+    - role: "Assistant to Mr. Long"
+      name: "Donald Sanders"
+      person_id: "24366"
   orchestra:
     - instrument: "drums"
       performer: "Brian Brake"
@@ -1790,9 +1854,9 @@ No guest appearances recorded.
 | Incidental Music and Vocal Arrangements | Patrick Vaccariello |
 | Incidental music and vocal arranger | Patrick Vaccariello |
 | Lyricist | Peter Allen |
-| Music orchestrated by | Michael Gibson |
 | Musical Director | Patrick Vaccariello |
 | Orchestrations | Michael Gibson |
+| Orchestrator | Michael Gibson |
 | associate conductor | Jim Laev |
 | composer (additional music) | Marsha Malamet |
 | composer (additional) | Tom Keane |
@@ -1806,6 +1870,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Jessica Hartman |
 | Assistant Choreographer | Jessica Hartman |
 | Choreographer | Joey McKneely |
 | Director | Philip William McKinley, Philip Wm. McKinley |
@@ -1819,21 +1884,27 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Brian Russman, Kevin Draves, Philip Heckman, Rachel Attridge |
-| Assistant Lighting Design | Hilary Manners, Michael Jones, Michael Patterson, Traci Klainer |
+| Assistant Costume Design by | Brian Russman, Kevin Draves, Philip Heckman, Rachel Attridge |
+| Assistant Lighting Design | Hilary Manners, Michael Jones, Traci Klainer |
+| Assistant Lighting Design by | Hilary Manners, Michael Jones, Michael Patterson, Traci Klainer |
 | Assistant Scenic Design | Atkin Pace, Evan Alexander, Thomas Peter Sarr |
+| Assistant Scenic Design by | Atkin Pace, Evan Alexander, Thomas Peter Sarr |
 | Associate Costume Design | Scott Traugott |
+| Associate Costume Design by | Scott Traugott |
 | Associate Lighting Design | Michelle Habeck |
+| Associate Lighting Design by | Michelle Habeck |
 | Associate Scenic Design | David Peterson |
+| Associate Scenic Design by | David Peterson |
 | Costume Design | William Ivey Long |
 | Costume Designer | William Ivey Long |
 | Hair Design | Paul Huntley |
-| Hair and Wig Design by | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Donald Holder |
 | Lighting Designer | Donald Holder |
 | Scenic Design | Robin Wagner |
 | Scenic Designer | Robin Wagner |
 | Sound Design | ACME Sound Partners |
-| Sound Designer | ACME Sound Partners, Nevin Steinberg |
+| Sound Designer | ACME Sound Partners |
 | Wig Design | Paul Huntley |
 | assistant costume designer | Brian Russman |
 | assistant lighting designer | Michael Patterson |
@@ -1861,6 +1932,8 @@ No guest appearances recorded.
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Dance Captain | Todd Anderson |
 | Assistant Stage Manager | Tina M Newhauser |
+| Assistant to Mr. Long | Donald Sanders |
+| Assistant to Mr. McKinley | Ryan H. Mackey |
 | Associate Company Manager | Connie Yung |
 | Casting | Dave Clemmons, Dave Clemmons Casting, Joseph McConnell |
 | Company Manager | Lane Marsh, Mark Shacket |
@@ -1872,9 +1945,10 @@ No guest appearances recorded.
 | Musical Coordinator | Michael Keller |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Jackie Green, Joe Perrotta |
 | Production Stage Manager | Eileen F Haggerty |
+| Promotions | Hugh Hysell Communications |
 | Stage Manager | Richard Rauscher |
 | Synthesizer Programmer | Jim Abbott |
-| Technical Supervisor | Neil A Mazzella |
+| Technical Supervisor | David Benken, Neil A Mazzella |
 | advertising | Inc. Serino Coyne |
 | assistant dance captain | Todd Anderson |
 | assistant stage manager | Tina M Newhauser |

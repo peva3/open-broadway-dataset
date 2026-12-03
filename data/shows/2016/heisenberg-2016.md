@@ -135,6 +135,10 @@ people:
       name: "Lynne Randall"
       person_id: "70514"
     - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Chloe Treat"
+      person_id: "pbp-chloetreat"
+    - department: "direction"
       role: "MTC Director of Production"
       name: "Joshua Helman"
       person_id: "60357"
@@ -203,19 +207,19 @@ people:
       name: "David Van+Tieghem"
       person_id: "22374"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Emma Wilk"
       person_id: "30924"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "A Ram Kim"
       person_id: "98"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Heather Lockard"
       person_id: "pbp-heatherlockard"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Daisy Long"
       person_id: "pbp-daisylong"
   producers:
@@ -283,9 +287,21 @@ people:
     - role: "Production Photographer"
       name: "Joan Marcus"
       person_id: "55972"
+    - role: "Programmer"
+      name: "John Wilson"
+      person_id: "58843"
+    - role: "Associate Production Manager"
+      name: "Celeste Lagrotteria"
+      person_id: "pbp-celestelagrotteria"
+    - role: "Assistant Production Manager"
+      name: "Sadie Alisa"
+      person_id: "pbp-sadiealisa"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "Marketing Manager, Sales and Promotions"
+      name: "Tony Lance"
+      person_id: "105916"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -484,6 +500,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Chloe Treat |
 | Assistant Choreographer | Chloe Treat |
 | Assistant Director | Amy Taylor Rosenblum |
 | Choreographer | Sam Pinkleton |
@@ -503,13 +520,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Heather Lockard |
+| Assistant Costume Design by | Heather Lockard |
 | Assistant Costume Designer | Heather Lockard |
-| Assistant Lighting Design | Daisy Long |
+| Assistant Lighting Design by | Daisy Long |
 | Assistant Lighting Designer | Daisy Long |
-| Assistant Scenic Design | A Ram Kim |
+| Assistant Scenic Design by | A Ram Kim |
 | Assistant Scenic Designer | A Ram Kim |
-| Associate Sound Design | Emma Wilk |
+| Associate Sound Design by | Emma Wilk |
 | Associate Sound Designer | Emma Wilk |
 | Costume Design | Michael Krass |
 | Costume Designer | Michael Krass |
@@ -540,14 +557,18 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne |
+| Assistant Production Manager | Sadie Alisa |
 | Associate General Manager | Lindsey Sag |
+| Associate Production Manager | Celeste Lagrotteria |
 | Casting | Nancy Piccione |
 | Company Manager | Robert Carroll |
 | General Manager | Florie Seery |
 | General Press Representative | Aperture Public Relations |
+| Marketing Manager, Sales and Promotions | Tony Lance |
 | Press Representative | Aaron Meier, Boneau  Bryan Brown, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | James FitzSimmons |
+| Programmer | John Wilson |
 | Stage Manager | Jeff Brancato |
 | production stage manager | James FitzSimmons |
 | stage manager | Jeff Brancato |

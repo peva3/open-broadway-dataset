@@ -222,7 +222,7 @@ people:
       name: "Michael Weiner"
       person_id: "pbp-michaelweiner"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "August Eriksmoen"
       person_id: "7666"
     - department: "music"
@@ -277,6 +277,10 @@ people:
       role: "Assistant Director"
       name: "Brandon Ivie"
       person_id: "12653"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Lee A Wilkins"
+      person_id: "65545"
     - department: "design"
       role: "associate video designer"
       name: "Brad Peterson"
@@ -382,23 +386,23 @@ people:
       name: "Josh Marquette"
       person_id: "60315"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Steven C Kemp"
       person_id: "101634"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Hana Kim"
       person_id: "ibdbp-hanakim"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Jana Hoglund"
       person_id: "52443"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Karen Spahn"
       person_id: "61836"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Justin Hall"
       person_id: "61571"
     - department: "design"
@@ -533,9 +537,21 @@ people:
     - role: "Advertising and Marketing"
       name: "AKA"
       person_id: "pbp-aka"
+    - role: "Moving Light Programmer"
+      name: "Jason Marin"
+      person_id: "53158"
+    - role: "Assistant Company Manager"
+      name: "Amanda S Coleman"
+      person_id: "4200"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
+    - role: "Musical Coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
+    - role: "Music Copyist"
+      name: "Ryan Driscoll"
+      person_id: "97527"
     - role: "Casting"
       name: "Rachel Hoffman CSA"
       person_id: "90847"
@@ -887,9 +903,9 @@ No guest appearances recorded.
 | Incidental Music arrangements by | Dominick Amendum |
 | Lyricist | Alan Zachary, Michael Weiner |
 | Music Director | Dominick Amendum |
-| Music orchestrated by | August Eriksmoen |
 | Musical Supervisor | Dominick Amendum |
 | Orchestrations | August Eriksmoen |
+| Orchestrator | August Eriksmoen |
 | Vocal and Incidental Music Arrangements | Dominick Amendum |
 | Vocal arrangements by | Dominick Amendum |
 | lyricist | Alan Zachary |
@@ -900,6 +916,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Brandon Ivie |
+| Associate Choreographed by | Lee A Wilkins |
 | Associate Choreographer | Lee A Wilkins |
 | Director | Bill Berry |
 | Musical Staging | Josh Rhodes |
@@ -912,16 +929,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Justin Hall |
+| Assistant Costume Design by | Justin Hall |
 | Assistant Costume Designer | Justin Hall |
-| Assistant Lighting Design | Karen Spahn |
+| Assistant Lighting Design by | Karen Spahn |
 | Assistant Lighting Designer | Karen Spahn |
-| Assistant Scenic Design | Hana Kim |
+| Assistant Scenic Design by | Hana Kim |
 | Assistant Scenic and Video Designer | Hana S. Kim |
 | Assistant to the Costume Designer | Kara Harmon |
-| Associate Scenic Design | Steven C Kemp |
+| Associate Scenic Design by | Steven C Kemp |
 | Associate Scenic Designer | Steven Kemp |
-| Associate Sound Design | Jana Hoglund |
+| Associate Sound Design by | Jana Hoglund |
 | Associate Sound Designer | Jana Hoglund |
 | Associate Video Designer | Brad Peterson |
 | Costume Design | David C Woolard |
@@ -961,7 +978,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | AKA |
 | Advertising and Marketing | AKA |
-| Assistant Company Manager | Amanda Coleman |
+| Assistant Company Manager | Amanda Coleman, Amanda S Coleman |
 | Assistant Stage Manager | Laura Wilson |
 | Casting | Rachel Hoffman, Rachel Hoffman CSA, Telsey + Company |
 | Company Manager | Jim Brandeberry |
@@ -969,7 +986,10 @@ No guest appearances recorded.
 | General Manager | Alchemy Production Group LLC, Carl Pasbjerg, Frank Scardino |
 | General Press Representative | The Hartman Group |
 | Marketing | AKA |
+| Moving Light Programmer | Jason Marin |
+| Music Copyist | Ryan Driscoll |
 | Music Preparation | Ryan Driscoll, Zach Redler |
+| Musical Coordinator | Michael Keller |
 | Press Representative | Emily McGill, Michael Hartman, Wayne Wolfe |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | Arturo E Porazzi |

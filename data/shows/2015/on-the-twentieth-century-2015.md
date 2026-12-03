@@ -501,6 +501,10 @@ people:
       role: "Book Writer"
       name: "Adolph Green"
       person_id: "1121"
+    - department: "writing"
+      role: "Additional Material by"
+      name: "Marco Pennette"
+      person_id: "72207"
     - department: "direction"
       role: "producer (managing director, roundabout theatre company)"
       name: "Harold Wolpert"
@@ -569,6 +573,10 @@ people:
       role: "Roundabout Founding Director"
       name: "Gene Feist"
       person_id: "37932"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Angie Canuel"
+      person_id: "5035"
     - department: "direction"
       role: "Associate Managing Director"
       name: "Steve Dow"
@@ -678,39 +686,39 @@ people:
       name: "Anne Ford Coates"
       person_id: "5818"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Richard M. Jaris"
       person_id: "ibdbp-richardmjaris"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "TJ Greenway"
       person_id: "pbp-tjgreenway"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Cathy Parrott"
       person_id: "15524"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Carolyn Wong"
       person_id: "15072"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Jason Strangfeld"
       person_id: "53194"
     - department: "design"
-      role: "Associate Wig Design"
+      role: "Associate Wig Design by"
       name: "Giovanna Calabretta"
       person_id: "40659"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Jennifer Raskopf"
       person_id: "pbp-jenniferraskopf"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Aaron Porter"
       person_id: "pbp-aaronporter"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Daniel Lundberg"
       person_id: "pbp-daniellundberg"
   producers:
@@ -796,12 +804,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Samantha Fremer"
       person_id: "pbp-samanthafremer"
+    - role: "Moving Light Programmer"
+      name: "Jay Penfield"
+      person_id: "53334"
     - role: "\"On The Twentieth Century\" General Manager"
       name: "Denise Cooper"
       person_id: "22954"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Synthesizer Programmer"
+      name: "James Abbott"
+      person_id: "51145"
     - role: "Casting"
       name: "Jim Carnahan C.S.A."
       person_id: "55455"
@@ -814,9 +831,6 @@ people:
     - role: "Interactive Marketing"
       name: "Situation Interactive"
       person_id: "100362"
-    - role: "General Press Representative"
-      name: "Polk  Co"
-      person_id: "90270"
   orchestra:
     - instrument: "Keyboard I"
       performer: "Kevin Stites"
@@ -1581,6 +1595,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Angie Canuel |
 | Associate Choreographer | Angie Canuel |
 | Associate Director | Kasey RT Graham |
 | Associate Managing Director | Steve Dow |
@@ -1604,21 +1619,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Jennifer Raskopf |
+| Assistant Costume Design by | Jennifer Raskopf |
 | Assistant Costume Designer | Jennifer Raskopf |
-| Assistant Lighting Design | Aaron Porter |
+| Assistant Lighting Design by | Aaron Porter |
 | Assistant Lighting Designer | Aaron Porter |
-| Assistant Sound Design | Daniel Lundberg |
+| Assistant Sound Design by | Daniel Lundberg |
 | Assistant Sound Designer | Daniel Lundberg |
-| Associate Costume Design | Cathy Parrott |
+| Associate Costume Design by | Cathy Parrott |
 | Associate Costume Designer | Cathy Parrott |
-| Associate Lighting Design | Carolyn Wong |
+| Associate Lighting Design by | Carolyn Wong |
 | Associate Lighting Designer | Carolyn Wong |
-| Associate Scenic Design | Richard M. Jaris, TJ Greenway |
+| Associate Scenic Design by | Richard M. Jaris, TJ Greenway |
 | Associate Set Designer | Richard Jaris, TJ Greenway |
-| Associate Sound Design | Jason Strangfeld |
+| Associate Sound Design by | Jason Strangfeld |
 | Associate Sound Designer | Jason Strangfeld, Josh Staines |
-| Associate Wig Design | Giovanna Calabretta |
+| Associate Wig Design by | Giovanna Calabretta |
 | Associate Wig Designer | Giovanna Calabretta |
 | Costume Design | William Ivey Long |
 | Costume Designer | William Ivey Long |
@@ -1657,16 +1672,18 @@ No guest appearances recorded.
 | Company Manager | Carly DiFulvio Allen |
 | Dance Captain | Jenifer Foote |
 | General Manager | Denise Cooper |
-| General Press Representative | Polk  Co, Polk &amp; Co. |
+| General Press Representative | Polk &amp; Co. |
 | Interactive Marketing | Situation Interactive |
+| Moving Light Programmer | Jay Penfield |
 | Music Preparation | Emily Grishman, Katharine Edmonds |
+| Musical Coordinator | John Miller |
 | Press Representative | Alexandra Cutler, Jeffrey Fauver, Jessica Johnson, Matt Polk |
 | Production Manager | Aurora Productions |
 | Production Properties Supervisor | Peter Safarin |
 | Production Stage Manager | Scott Taylor Rollison |
 | Roundabout General Manager | Sydney Beers |
 | Stage Manager | Matthew Lacey |
-| Synthesizer Programmer | Jim Abbott |
+| Synthesizer Programmer | James Abbott, Jim Abbott |
 | general manager | Denise Cooper |
 | production manager | Aurora Productions |
 | production stage manager | Scott Taylor Rollison |

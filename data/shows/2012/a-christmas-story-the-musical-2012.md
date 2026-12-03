@@ -121,6 +121,118 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ralphie Alternate at certain performances"
+      performer: "Joe West"
+      person_id: "pbp-joewest"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grover Dill"
+      performer: "John Babbo"
+      person_id: "pbp-johnbabbo"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Charissa Bertels"
+      person_id: "pbp-charissabertels"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Grace Capeless"
+      person_id: "pbp-gracecapeless"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chief Elf"
+      performer: "Andrew Cristi"
+      person_id: "pbp-andrewcristi"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Delivery Man"
+      performer: "Thay Floyd"
+      person_id: "pbp-thayfloyd"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fantasy Villain"
+      performer: "Mark Ledbetter"
+      person_id: "74704"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bumpus Hound"
+      performer: "Lily"
+      person_id: "ibdbp-lily"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jose Luaces"
+      person_id: "pbp-joseluaces"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Sarah Min-Kyung Park"
+      person_id: "pbp-sarahminkyungpark"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bumpus Hound"
+      performer: "Pete"
+      person_id: "ibdbp-pete"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lara Seibert"
+      person_id: "64613"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flick"
+      performer: "Jeremy Shinder"
+      person_id: "pbp-jeremyshinder"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Luke Spring"
+      person_id: "pbp-lukespring"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Beth"
+      performer: "Beatrice Tulchin"
+      person_id: "8906"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurse"
+      performer: "Kirsten Wyatt"
+      person_id: "63947"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Swing"
       performer: "Zoe Considine"
@@ -173,6 +285,12 @@ people:
     - character: "Miss Shields"
       performer: "Charissa Bertels"
       person_id: "pbp-charissabertels"
+      covers: null
+      start: null
+      end: null
+    - character: "Ralphie"
+      performer: "Joe West"
+      person_id: "pbp-joewest"
       covers: null
       start: null
       end: null
@@ -231,6 +349,46 @@ people:
       role: "Dance Music Arrangements"
       name: "Glen Kelly"
       person_id: "40925"
+    - department: "music"
+      role: "Composer"
+      name: "Benj Pasek"
+      person_id: "pbp-benjpasek"
+    - department: "music"
+      role: "Composer"
+      name: "Justin Paul"
+      person_id: "61590"
+    - department: "music"
+      role: "Lyricist"
+      name: "Benj Pasek"
+      person_id: "pbp-benjpasek"
+    - department: "music"
+      role: "Lyricist"
+      name: "Justin Paul"
+      person_id: "61590"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Larry Blank"
+      person_id: "64649"
+    - department: "music"
+      role: "Dance Music Arrangements by"
+      name: "Glen Kelly"
+      person_id: "40925"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Justin Paul"
+      person_id: "61590"
+    - department: "music"
+      role: "Musical Director"
+      name: "Ian Eisendrath"
+      person_id: "47911"
+    - department: "music"
+      role: "Associate Musical Director"
+      name: "Cynthia Kortman Westphal"
+      person_id: "pbp-cynthiakortmanwestphal"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Ian Eisendrath"
+      person_id: "47911"
     - department: "writing"
       role: "source material (based on screenplay)"
       name: "Jean Shepherd"
@@ -255,6 +413,10 @@ people:
       role: "Motion Picture Co-Screenwriter"
       name: "Leigh Brown"
       person_id: "pbp-leighbrown"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Joseph Robinette"
+      person_id: "59967"
     - department: "direction"
       role: "director"
       name: "John Rando"
@@ -279,6 +441,10 @@ people:
       role: "Assistant Director"
       name: "Brandon Ivie"
       person_id: "12653"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "James Gray"
+      person_id: "51578"
     - department: "design"
       role: "costume designer"
       name: "Elizabeth Hope Clancy"
@@ -333,6 +499,46 @@ people:
       person_id: "68067"
     - department: "design"
       role: "Assistant Lighting Designer"
+      name: "Amanda Zieve"
+      person_id: "4210"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Walt Spangler"
+      person_id: "108898"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Elizabeth Hope Clancy"
+      person_id: "29609"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Ken Travis"
+      person_id: "63239"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Ryan O'Gara"
+      person_id: "97551"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Alex Hawthorn"
+      person_id: "2495"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Jisun Kim"
+      person_id: "55734"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Lisa Zinni"
+      person_id: "68067"
+    - department: "design"
+      role: "Assistant Lighting Design by"
       name: "Amanda Zieve"
       person_id: "4210"
   producers:
@@ -405,6 +611,12 @@ people:
     - role: "Associate Producer"
       name: "Ric Zivic"
       person_id: "92408"
+    - role: "Producer"
+      name: "Pat Flicker Addiss"
+      person_id: "ibdbp-patflickeraddiss"
+    - role: "Producer"
+      name: "Bob Bartner"
+      person_id: "ibdbp-bobbartner"
   crew:
     - role: "casting"
       name: "Stephanie Klapper Casting"
@@ -467,6 +679,33 @@ people:
       name: "Chuck Mirarchi"
       person_id: "18223"
     - role: "Advertising & Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Moving Light Programmer"
+      name: "Chris Herman"
+      person_id: "17716"
+    - role: "General Manager"
+      name: "Corker Group, LLC"
+      person_id: "ibdbp-corkergroupllc"
+    - role: "General Manager"
+      name: "John S Corker"
+      person_id: "58481"
+    - role: "Technical Supervisor"
+      name: "Fred Gallo"
+      person_id: "pbp-fredgallo"
+    - role: "Musical Coordinator"
+      name: "Talitha Fehr"
+      person_id: "pbp-talithafehr"
+    - role: "Musical Coordinator"
+      name: "TL Music International"
+      person_id: "ibdbp-tlmusicinternational"
+    - role: "Casting"
+      name: "Stephanie Klapper, CSA"
+      person_id: "ibdbp-stephanieklappercsa"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Marketing"
       name: "AKA"
       person_id: "pbp-aka"
   orchestra:
@@ -537,6 +776,42 @@ people:
     - instrument: "Keyboard Programmer"
       performer: "Synthlink LLC"
       person_id: "pbp-synthlinkllc"
+      chair: null
+    - instrument: "Associate Conductor/Keyboard 2"
+      performer: "Cynthia Kortman Westphal"
+      person_id: "pbp-cynthiakortmanwestphal"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Jim Ercole"
+      person_id: "ibdbp-jimercole"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "John Chudoba"
+      person_id: "57121"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "James de+la+Garza"
+      person_id: "52324"
+      chair: null
+    - instrument: "Trombones"
+      performer: "Alan Ferber"
+      person_id: "1811"
+      chair: null
+    - instrument: "Trombones"
+      performer: "Marc Donatelle"
+      person_id: "71996"
+      chair: null
+    - instrument: "Trombones"
+      performer: "Vinny Fanuele"
+      person_id: "ibdbp-vinnyfanuele"
+      chair: null
+    - instrument: "Bass/Acoustic"
+      performer: "Joe Bongiorno"
+      person_id: "pbp-joebongiorno"
+      chair: null
+    - instrument: "Guitar/Banjo"
+      performer: "Andy Schwartz"
+      person_id: "4902"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -860,15 +1135,31 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Bumpus Hound | Lily |
+| Bumpus Hound | Pete |
+| Chief Elf | Andrew Cristi |
+| Child | Grace Capeless |
+| Child | Luke Spring |
+| Child | Sarah Min-Kyung Park |
+| Delivery Man | Thay Floyd |
 | Ensemble | Jack Mastrianni |
+| Ensemble | Lara Seibert |
 | Ensemble | Lindsay O'Neil |
 | Ensemble | Nick Gaswirth |
+| Ensemble | Charissa Bertels |
+| Ensemble | Jose Luaces |
 | Esther Jane | Analise Scarpaci |
+| Fantasy Villain | Mark Ledbetter |
+| Flick | Jeremy Shinder |
+| Grover Dill | John Babbo |
 | Jean Shepherd | Dan Lauria |
+| Mary Beth | Beatrice Tulchin |
 | Miss Shields | Caroline O’Connor |
 | Mother | Erin Dilly |
+| Nurse | Kirsten Wyatt |
 | Performer | Tia Altinay |
 | Ralphie | Johnny Rabe |
+| Ralphie Alternate at certain performances | Joe West |
 | Randy | Zac Ballard |
 | Santa Claus | Eddie Korbich |
 | Schwartz | JD Rodriguez |
@@ -883,6 +1174,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Jean Shepherd | Mark Ledbetter | Understudy/Swing |
 | Miss Shields | Charissa Bertels | Understudy/Swing |
 | Mother | Lindsay O'Neil | Understudy/Swing |
+| Ralphie | Joe West | Understudy/Swing |
 | Randy | John Babbo | Understudy/Swing |
 | Swing | George Franklin | Understudy/Swing |
 | Swing | Mathew de Guzman | Understudy/Swing |
@@ -908,12 +1200,20 @@ No guest appearances recorded.
 | Assistant Music Director | Michael Gacetta |
 | Associate Conductor | Cynthia Kortman Westphal |
 | Associate Music Director | Cynthia Kortman Westphal |
+| Associate Musical Director | Cynthia Kortman Westphal |
+| Composer | Benj Pasek, Justin Paul |
 | Conductor | Ian Eisendrath |
 | Dance Music Arrangements | Glen Kelly |
+| Dance Music Arrangements by | Glen Kelly |
+| Lyricist | Benj Pasek, Justin Paul |
 | Music Director | Ian Eisendrath |
 | Music Supervisor | Ian Eisendrath |
+| Musical Director | Ian Eisendrath |
+| Musical Supervisor | Ian Eisendrath |
 | Orchestrations | Larry Blank |
+| Orchestrator | Larry Blank |
 | Vocal Arrangements | Justin Paul |
+| Vocal arrangements by | Justin Paul |
 | composer | Justin Paul |
 | dance arranger | Glen Kelly |
 | music supervisor | Ian Eisendrath |
@@ -924,6 +1224,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Brandon Ivie |
+| Associate Choreographed by | James Gray |
 | Associate Choreographer | James Gray |
 | Choreographer | Warren Carlyle |
 | Director | John Rando |
@@ -934,16 +1235,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design by | Lisa Zinni |
 | Assistant Costume Designer | Lisa Zinni |
+| Assistant Lighting Design by | Amanda Zieve |
 | Assistant Lighting Designer | Amanda Zieve |
+| Assistant Scenic Design by | Jisun Kim |
 | Assistant Set Designer | Jisun Kim |
+| Associate Lighting Design by | Ryan O'Gara |
 | Associate Lighting Designer | Ryan O'Gara |
+| Associate Sound Design by | Alex Hawthorn |
 | Associate Sound Designer | Alex Hawthorn |
 | Costume Design | Elizabeth Hope Clancy |
+| Costume Designer | Elizabeth Hope Clancy |
 | Hair and Wig Design | Tom Watson |
+| Hair and Wig Designer | Tom Watson |
 | Lighting Design | Howell Binkley |
+| Lighting Designer | Howell Binkley |
 | Scenic Design | Walt Spangler |
+| Scenic Designer | Walt Spangler |
 | Sound Design | Ken Travis |
+| Sound Designer | Ken Travis |
 | costume designer | Elizabeth Hope Clancy |
 | lighting designer | Howell Binkley |
 | scenic designer | Walt Spangler |
@@ -954,7 +1265,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Dancap Productions, Inc., Doug Wert, Jeffrey Jackson, Kate Shindle, Ric Zivic, Vincent G Palumbo |
-| Producer | Alison Eckert, Angela Milonas, Bradford W. Smith, Gerald Goehring, Louise H. Beard, Mariano Tolentino Jr., Michael F. Mitri, Michael Filerman, Michael Jenkins, Patricia Flicker Addiss, Peter Billingsley, Robert G Bartner, Roy Miller, Scott Hart, Timothy Laczynski |
+| Producer | Alison Eckert, Angela Milonas, Bob Bartner, Bradford W. Smith, Gerald Goehring, Louise H. Beard, Mariano Tolentino Jr., Michael F. Mitri, Michael Filerman, Michael Jenkins, Pat Flicker Addiss, Patricia Flicker Addiss, Peter Billingsley, Robert G Bartner, Roy Miller, Scott Hart, Timothy Laczynski |
 | associate producer | Ric Zivic |
 | producer | Mariano Tolentino Jr. |
 
@@ -962,37 +1273,46 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
 | Advertising & Marketing | AKA |
 | Assistant Company Manager | Jim Brady |
 | Assistant Dance Captain | Mathew de Guzman |
 | Assistant Stage Manager | Jenn McNeil |
 | Associate Technical Supervisor | Chad Woerner |
-| Casting | Stephanie Klapper |
+| Casting | Stephanie Klapper, Stephanie Klapper, CSA |
 | Company Manager | Barbara Crompton |
 | Dance Captain | Mara Newbery |
 | Fight Captain | Mathew de Guzman |
+| General Manager | Corker Group, LLC, John S Corker |
 | General Press Representative | Keith Sherman &amp; Associates |
+| Marketing | AKA |
+| Moving Light Programmer | Chris Herman |
 | Music Preparation | Chelsea Music Services, Inc., Donald Oliver, Paul Holderbaum |
+| Musical Coordinator | TL Music International, Talitha Fehr |
 | Press Representative | Brett Oberman, Chuck Mirarchi, Logan Metzler, Scott Klein |
 | Production Stage Manager | Peter Wolf |
 | Stage Manager | Amy Gornet |
-| Technical Supervisor | Fred Gallo Jr. |
+| Technical Supervisor | Fred Gallo, Fred Gallo Jr. |
 | casting | Stephanie Klapper Casting |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor/Keyboard 2 | Cynthia Kortman Westphal |
 | Bass, Acoustic | Joe Bongiorno |
+| Bass/Acoustic | Joe Bongiorno |
 | Drums | Larry Lelli |
-| Guitar/Banjo | Andrew Schwartz |
+| Guitar/Banjo | Andrew Schwartz, Andy Schwartz |
 | Harp | Lynette Wardle |
 | Keyboard II | Cynthia Kortman Westphal |
 | Keyboard Programmer | Synthlink LLC |
 | Percussion | Paul Hansen |
-| Reeds | Braden Toan, Chad Smith, Charles Pillow, Dane Andersen, James Ercole |
+| Reeds | Braden Toan, Chad Smith, Charles Pillow, Dane Andersen, James Ercole, Jim Ercole |
 | Trombone | Alan Ferber, Marc Donatelle, Vincent Fanuele |
+| Trombones | Alan Ferber, Marc Donatelle, Vinny Fanuele |
 | Trumpet | James de+la+Garza, John Chudoba |
+| Trumpets | James de+la+Garza, John Chudoba |
 
 ## Other Credits
 
@@ -1114,6 +1434,7 @@ When the neighbor's dogs eat the family's Christmas turkey, they go to a Chinese
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Christmas Story: The Musical](https://en.wikipedia.org/wiki/A_Christmas_Story%3A_The_Musical) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/a-christmas-story-the-musical-lunt-fontanne-theatre-vault-0000013957): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-christmas-story-the-musical-493218): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

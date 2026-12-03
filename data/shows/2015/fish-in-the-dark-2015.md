@@ -444,35 +444,35 @@ people:
       name: "Alan D'Angerio"
       person_id: "1795"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Courtney O’Neill"
       person_id: "pbp-courtneyoneill"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Irma Brainard"
       person_id: "pbp-irmabrainard"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Sarah Cubbage"
       person_id: "98709"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Benjamin Travis"
       person_id: "9453"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Christopher Cronin"
       person_id: "18047"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Josh Liebert"
       person_id: "60312"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Scott Davis"
       person_id: "98954"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Reuben Lucas"
       person_id: "pbp-reubenlucas"
     - department: "design"
@@ -559,12 +559,6 @@ people:
     - role: "Associate Producer"
       name: "Jason Sack"
       person_id: "53185"
-    - role: "Producer"
-      name: "Catherine & Fred Adler"
-      person_id: "ibdbp-catherinefredadler"
-    - role: "Producer"
-      name: "Jay Alix & Una Jackman"
-      person_id: "ibdbp-jayalixunajackman"
   crew:
     - role: "Production Stage Manager"
       name: "Rolt Smith"
@@ -608,12 +602,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Joe Bowerman"
       person_id: "56246"
+    - role: "Moving Light Programmer"
+      name: "Michael Hill"
+      person_id: "ibdbp-michaelhill"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -941,15 +941,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Scenic Design | Reuben Lucas, Scott Davis |
+| Assistant Scenic Design by | Reuben Lucas, Scott Davis |
 | Assistant Scenic Designer | Reuben Lucas, Scott Adam Davis |
-| Associate Costume Design | Irma Brainard, Sarah Cubbage |
+| Associate Costume Design by | Irma Brainard, Sarah Cubbage |
 | Associate Costume Designer | Irma Brainard, Sarah Cubbage |
-| Associate Lighting Design | Benjamin Travis |
+| Associate Lighting Design by | Benjamin Travis |
 | Associate Lighting Designer | Benjamin Travis |
-| Associate Scenic Design | Courtney O’Neill |
+| Associate Scenic Design by | Courtney O’Neill |
 | Associate Scenic Designer | Courtney O’Neill, Mike Kaukl |
-| Associate Sound Design | Christopher Cronin, Josh Liebert |
+| Associate Sound Design by | Christopher Cronin, Josh Liebert |
 | Associate Sound Designer | Christopher Cronin, Josh Liebert |
 | Costume Design | Ann Roth |
 | Costume Designer | Ann Roth |
@@ -975,7 +975,7 @@ No music credits recorded.
 | --- | --- |
 | Associate Producer | Jason Sack |
 | Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
-| Producer | Catherine & Fred Adler, Catherine &amp; Fred Adler, Daryl Roth, Eli Bush, Heni Koenigsberg, Jay Alix & Una Jackman, Jay Alix &amp; Una Jackman, Jean Doumanian, Jon B Platt, Lloyd Braun, Roger Berlind, Roy Furman, Ruth Hendel, Scott M. Delman, Scott Rudin, Sonia Friedman, The Shubert Organization, True Love Productions, TulchinBartner Productions, William Berlind |
+| Producer | Catherine &amp; Fred Adler, Daryl Roth, Eli Bush, Heni Koenigsberg, Jay Alix &amp; Una Jackman, Jean Doumanian, Jon B Platt, Lloyd Braun, Roger Berlind, Roy Furman, Ruth Hendel, Scott M. Delman, Scott Rudin, Sonia Friedman, The Shubert Organization, True Love Productions, TulchinBartner Productions, William Berlind |
 | associate producer | Jason Sack |
 | executive producer | Sue Wagner |
 | producer | Scott Rudin |
@@ -990,8 +990,10 @@ No music credits recorded.
 | Casting | Caparelliotis Casting |
 | Company Manager | Penelope Daulton |
 | General Press Representative | Philip+Rinaldi+Publicity |
+| Moving Light Programmer | Michael Hill |
 | Press Representative | Alex Hawkins, Amanda Kaus, Juliana Hannett, Philip Rinaldi |
 | Production Manager | Aurora Productions |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Julia P Jones, Rolt Smith |
 | Stage Manager | Julia P Jones |
 | Voice Coach | Kate Wilson |

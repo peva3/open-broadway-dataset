@@ -576,7 +576,7 @@ people:
       name: "Oscar Hammerstein II"
       person_id: "86224"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Jonathan Tunick"
       person_id: "59210"
     - department: "music"
@@ -635,6 +635,10 @@ people:
       role: "Fight Director"
       name: "Steve Rankin"
       person_id: "101574"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Zoe Zien"
+      person_id: "pbp-zoezien"
     - department: "direction"
       role: "The original Broadway production of 'Carousel' was choreographed by"
       name: "Agnes de+Mille"
@@ -728,7 +732,7 @@ people:
       name: "Scott Lehrer"
       person_id: "99012"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Campbell Young Associates"
       person_id: "14111"
     - department: "design"
@@ -736,39 +740,39 @@ people:
       name: "Campbell Young Associates"
       person_id: "14111"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Evan Adamson"
       person_id: "pbp-evanadamson"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Matthew Pachtman"
       person_id: "76749"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Joel Silver"
       person_id: "56617"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Benjamin C. Travis"
       person_id: "ibdbp-benjaminctravis"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Alex Neumann"
       person_id: "2527"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Jisun Kim"
       person_id: "55734"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Amanda Jenks"
       person_id: "pbp-amandajenks"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Clare Wasserman"
       person_id: "ibdbp-clarewasserman"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Catherine Girardi"
       person_id: "pbp-catherinegirardi"
   producers:
@@ -895,30 +899,6 @@ people:
     - role: "Producer"
       name: "Ronnie Lee"
       person_id: "95868"
-    - role: "Producer"
-      name: "Sid & Ruth Lapidus"
-      person_id: "ibdbp-sidruthlapidus"
-    - role: "Producer"
-      name: "Sandy Robertson"
-      person_id: "ibdbp-sandyrobertson"
-    - role: "Producer"
-      name: "Julie Boardman & Marc David Levine"
-      person_id: "ibdbp-julieboardmanmarcdavidlevine"
-    - role: "Producer"
-      name: "Jennifer Fischer & Olympus Theatricals"
-      person_id: "ibdbp-jenniferfischerolympustheatricals"
-    - role: "Producer"
-      name: "Candia Fisher & Allen L. Stevens"
-      person_id: "ibdbp-candiafisherallenlstevens"
-    - role: "Producer"
-      name: "Jon Jashni & Matthew Baer"
-      person_id: "ibdbp-jonjashnimatthewbaer"
-    - role: "Producer"
-      name: "Thomas S. Perakos & Jim Fantaci"
-      person_id: "ibdbp-thomassperakosjimfantaci"
-    - role: "Producer"
-      name: "Wendy Federman & Heni Koenigsberg"
-      person_id: "ibdbp-wendyfedermanhenikoenigsberg"
   crew:
     - role: "general manager"
       name: "Joey+Parnes+Productions"
@@ -998,15 +978,21 @@ people:
     - role: "Assistant Company Manager"
       name: "Dylan Glen"
       person_id: "pbp-dylanglen"
+    - role: "Moving Light Programmer"
+      name: "Marc Polimeni"
+      person_id: "72042"
     - role: "General Manager"
       name: "Joey+Parnes+Productions"
       person_id: "56666"
+    - role: "Musical Coordinator"
+      name: "Seymour Red Press"
+      person_id: "99389"
+    - role: "Associate Musical Coordinator"
+      name: "Kimberlee Wertz"
+      person_id: "63836"
     - role: "Casting"
       name: "Craig Burns CSA"
       person_id: "19956"
-    - role: "Press Representative"
-      name: "DKC/O&M"
-      person_id: "ibdbp-dkcom"
     - role: "Advertising"
       name: "BLT Communications, Inc."
       person_id: "ibdbp-bltcommunicationsinc"
@@ -1929,10 +1915,10 @@ No guest appearances recorded.
 | Composer | Richard Rodgers |
 | Conductor | Andy Einhorn |
 | Lyricist | Oscar Hammerstein II |
-| Music orchestrated by | Jonathan Tunick |
 | Musical Director | Andy Einhorn |
 | Musical Supervisor | Andy Einhorn |
 | Orchestrations | Jonathan Tunick |
+| Orchestrator | Jonathan Tunick |
 | Original Orchestrations | Don Walker |
 | Vocal Arrangements | Andy Einhorn |
 | Vocal arrangements by | Andy Einhorn |
@@ -1944,6 +1930,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Zoe Zien |
 | Associate Choreographer | Zoe Zien |
 | Associate Director | Benjamin Endsley Klein |
 | Choreographer | Justin Peck |
@@ -1958,23 +1945,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Amanda Jenks, Clare Wasserman |
+| Assistant Costume Design by | Amanda Jenks, Clare Wasserman |
 | Assistant Costume Designer | Adrienne Clare Wasserman, Amanda Jenks |
-| Assistant Lighting Design | Catherine Girardi |
+| Assistant Lighting Design by | Catherine Girardi |
 | Assistant Lighting Designer | Catherine Girardi |
-| Assistant Scenic Design | Jisun Kim |
+| Assistant Scenic Design by | Jisun Kim |
 | Assistant Scenic Designer | Jisun Kim |
-| Associate Costume Design | Matthew Pachtman |
+| Associate Costume Design by | Matthew Pachtman |
 | Associate Costume Designer | Matthew Pachtman |
-| Associate Lighting Design | Benjamin C. Travis, Joel Silver |
+| Associate Lighting Design by | Benjamin C. Travis, Joel Silver |
 | Associate Lighting Designer | Benjamin Travis, Joel Silver |
-| Associate Scenic Design | Evan Adamson |
+| Associate Scenic Design by | Evan Adamson |
 | Associate Scenic Designer | Evan Adamson |
-| Associate Sound Design | Alex Neumann |
+| Associate Sound Design by | Alex Neumann |
 | Associate Sound Designer | Alex Neumann |
 | Costume Design | Ann Roth |
 | Costume Designer | Ann Roth |
-| Hair and Wig Design by | Campbell Young Associates |
+| Hair and Wig Designer | Campbell Young Associates |
 | Hair, Wigs & Makeup Design | Campbell Young Associates |
 | Lighting Design | Brian MacDevitt |
 | Lighting Designer | Brian MacDevitt |
@@ -1994,7 +1981,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Jillian Robbins, Tom Ishizuka |
 | Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
-| Producer | Al Nocciolino, Barry Diller, Benjamin Lowy, Bruce Robert Harris and Jack W. Batman, Caiola Productions, Candia Fisher & Allen L. Stevens, Candia Fisher &amp; Allen L. Stevens, Candy Spelling, Darlene Marcos Shiley, Dominion Ventures, Edward Walson, Eli Bush, James L Nederlander, Jennifer Fischer & Olympus Theatricals, Jennifer Fischer &amp; Olympus Theatricals, John Gore Organization, John Thomas, Jon Jashni & Matthew Baer, Jon Jashni &amp; Matthew Baer, Julie Boardman & Marc David Levine, Julie Boardman &amp; Marc David Levine, Len Blavatnik, Patty Baker, Peter May, Ronald S Lee, Ronnie Lee, Roy Furman, SHN Theatres, Sandy Robertson, Sanford Robertson, Scott Rudin, Sid & Ruth Lapidus, Sid &amp; Ruth Lapidus, Stephanie P McClelland, The Araca Group, The John Gore Organization, Thomas S. Perakos & Jim Fantaci, Thomas S. Perakos &amp; Jim Fantaci, Universal Theatrical Group, Wendy Federman & Heni Koenigsberg, Wendy Federman &amp; Heni Koenigsberg |
+| Producer | Al Nocciolino, Barry Diller, Benjamin Lowy, Bruce Robert Harris and Jack W. Batman, Caiola Productions, Candia Fisher &amp; Allen L. Stevens, Candy Spelling, Darlene Marcos Shiley, Dominion Ventures, Edward Walson, Eli Bush, James L Nederlander, Jennifer Fischer &amp; Olympus Theatricals, John Gore Organization, John Thomas, Jon Jashni &amp; Matthew Baer, Julie Boardman &amp; Marc David Levine, Len Blavatnik, Patty Baker, Peter May, Ronald S Lee, Ronnie Lee, Roy Furman, SHN Theatres, Sanford Robertson, Scott Rudin, Sid &amp; Ruth Lapidus, Stephanie P McClelland, The Araca Group, The John Gore Organization, Thomas S. Perakos &amp; Jim Fantaci, Universal Theatrical Group, Wendy Federman &amp; Heni Koenigsberg |
 | associate producer | Jillian Robbins |
 | executive producer | Sue Wagner |
 | producer | Edward Walson |
@@ -2007,6 +1994,7 @@ No guest appearances recorded.
 | Assistant Company Manager | Dylan Glen |
 | Assistant Stage Manager | Benjamin E.C. Pfister, Rachel Zack |
 | Associate Company Manager | Kendall Booher |
+| Associate Musical Coordinator | Kimberlee Wertz |
 | Casting | Craig Burns CSA, Telsey + Company |
 | Company Manager | Christopher Taggart, Kendall Booher |
 | Dance Captain | Corey John Snide, Craig Salstein |
@@ -2014,8 +2002,10 @@ No guest appearances recorded.
 | Fight Captain | Sam Strasfeld |
 | General Manager | Joey+Parnes+Productions |
 | General Press Representative | DKC/O&amp;M |
+| Moving Light Programmer | Marc Polimeni |
 | Music Copyist | Emily Grishman Music Preparation, Katharine Edmonds |
-| Press Representative | Bill Coyle, DKC/O&M, Marie Bshara, Matthew Troillett, Rick Miramontez |
+| Musical Coordinator | Seymour Red Press |
+| Press Representative | Bill Coyle, Marie Bshara, Matthew Troillett, Rick Miramontez |
 | Production Manager | Aurora Productions |
 | Production Photographer | Julieta Cervantes |
 | Production Properties | Ray Wetmore |

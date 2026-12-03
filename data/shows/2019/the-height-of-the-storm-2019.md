@@ -203,10 +203,6 @@ people:
       name: "Joshua Helman"
       person_id: "60357"
     - department: "direction"
-      role: "MTC Director of Artistic Operations & Communication"
-      name: "Amy Gilkes Loe"
-      person_id: "pbp-amygilkesloe"
-    - department: "direction"
       role: "MTC Director of Artistic Development"
       name: "Elizabeth Rothman"
       person_id: "pbp-elizabethrothman"
@@ -287,23 +283,23 @@ people:
       name: "Paul Groothuis"
       person_id: "87653"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Andi Davis"
       person_id: "4509"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Ken Wills"
       person_id: "pbp-kenwills"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Andy Leviss"
       person_id: "pbp-andyleviss"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Mike Kaukl"
       person_id: "pbp-mikekaukl"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Daniel Urlie"
       person_id: "21082"
   producers:
@@ -374,9 +370,18 @@ people:
     - role: "Production Photographer"
       name: "Joan Marcus"
       person_id: "55972"
+    - role: "Assistant House Manager"
+      name: "Emily Jeppesen"
+      person_id: "ibdbp-emilyjeppesen"
+    - role: "Lighting Programmer"
+      name: "John Wilson"
+      person_id: "58843"
     - role: "General Manager"
       name: "Florie Seery"
       person_id: "34349"
+    - role: "Assistant Production Manager"
+      name: "Danielle Campbell"
+      person_id: "ibdbp-daniellecampbell"
     - role: "Original Casting by"
       name: "Gabrielle Dawes"
       person_id: "37460"
@@ -606,7 +611,6 @@ No guest appearances recorded.
 | Director of Marketing, Manhattan Theatre Club | Debra Waxman Pilla |
 | Director of Production, Manhattan Theatre Club | Joshua Helman |
 | MTC Director of Artistic Development | Elizabeth Rothman |
-| MTC Director of Artistic Operations & Communication | Amy Gilkes Loe |
 | MTC Director of Artistic Producing | Stephen M Kaus |
 | MTC Director of Development | Lynne Randall |
 | MTC Director of Marketing | Debra Waxman Pilla |
@@ -617,13 +621,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Daniel Urlie |
+| Assistant Costume Design by | Daniel Urlie |
 | Assistant Costume Designer | Daniel Urlie |
-| Assistant Scenic Design | Mike Kaukl |
+| Assistant Scenic Design by | Mike Kaukl |
 | Assistant Scenic Designer | Mike Kaukl |
-| Associate Lighting Design | Andi Davis, Ken Wills |
+| Associate Lighting Design by | Andi Davis, Ken Wills |
 | Associate Lighting Designer | Andi Davis, Ken Wills |
-| Associate Sound Design | Andy Leviss |
+| Associate Sound Design by | Andy Leviss |
 | Associate Sound Designer | Andy Leviss |
 | Costume Design | Anthony Ward |
 | Costume Designer | Anthony Ward |
@@ -654,9 +658,12 @@ No guest appearances recorded.
 | Additional Casting | Caparelliotis Casting, Nancy Piccione |
 | Additional Casting by | Caparelliotis Casting, Nancy Piccione |
 | Advertising | Serino Coyne |
+| Assistant House Manager | Emily Jeppesen |
+| Assistant Production Manager | Danielle Campbell |
 | Company Manager | Robert Carroll |
 | General Manager | Florie Seery |
 | General Press Representative | Aperture Public Relations |
+| Lighting Programmer | John Wilson |
 | Original Casting | Gabrielle Dawes |
 | Original Casting by | Gabrielle Dawes |
 | Press Representative | Amy Kass, Boneau  Bryan Brown, Chris Boneau, Melissa Cohen, Michelle Farabaugh |

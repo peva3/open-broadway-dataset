@@ -302,30 +302,26 @@ people:
       person_id: "444"
     - department: "design"
       role: "Sound Designer"
-      name: "Nevin Steinberg"
-      person_id: "84483"
-    - department: "design"
-      role: "Sound Designer"
       name: "Cricket S Myers"
       person_id: "20033"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Jacob A Climer"
       person_id: "50861"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Heather Graff"
       person_id: "44858"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Brett Banakis"
       person_id: "ibdbp-brettbanakis"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Jason Crystal"
       person_id: "53112"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Ben Pilat"
       person_id: "9271"
   producers:
@@ -363,13 +359,13 @@ people:
       name: "Walter Grossman"
       person_id: "pbp-waltergrossman"
     - role: "Producer"
-      name: "Ruth Hendel/Burnt Umber"
+      name: "Ruth Hendel / Burnt Umber"
       person_id: "ibdbp-ruthhendelburntumber"
     - role: "Producer"
       name: "Scott and Brian Zeilinger"
       person_id: "ibdbp-scottandbrianzeilinger"
     - role: "Producer"
-      name: "Stephen Kocis/Walt Grossman"
+      name: "Stephen Kocis / Walt Grossman"
       person_id: "ibdbp-stephenkociswaltgrossman"
   crew:
     - role: "stage manager"
@@ -441,6 +437,9 @@ people:
     - role: "General Manager"
       name: "RichardsCliman Inc"
       person_id: "93289"
+    - role: "Technical Supervisor"
+      name: "Brian Lynch"
+      person_id: "12898"
     - role: "Casting"
       name: "Bonnie Grisan"
       person_id: "12420"
@@ -909,15 +908,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Ben Pilat |
+| Assistant Lighting Design by | Ben Pilat |
 | Assistant Lighting Designer | Ben Pilat |
-| Associate Costume Design | Jacob A Climer |
+| Associate Costume Design by | Jacob A Climer |
 | Associate Costume Designer | Jacob A Climer |
-| Associate Lighting Design | Heather Graff |
+| Associate Lighting Design by | Heather Graff |
 | Associate Lighting Designer | Heather Graff |
-| Associate Scenic Design | Brett Banakis |
+| Associate Scenic Design by | Brett Banakis |
 | Associate Scenic Designer | Brett J Banakis |
-| Associate Sound Design | Jason Crystal |
+| Associate Sound Design by | Jason Crystal |
 | Associate Sound Designer | Jason Crystal |
 | Costume Design | David Zinn |
 | Costume Designer | David Zinn |
@@ -927,7 +926,7 @@ No guest appearances recorded.
 | Scenic Design | Derek McLane |
 | Scenic Designer | Derek McLane |
 | Sound Design | ACME Sound Partners, Cricket S Myers |
-| Sound Designer | ACME Sound Partners, Cricket S Myers, Nevin Steinberg |
+| Sound Designer | ACME Sound Partners, Cricket S Myers |
 | assistant lighting designer | Ben Pilat |
 | assistant scenic designer | Brett J Banakis |
 | associate costume designer | Jacob A Climer |
@@ -942,7 +941,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Burnt Umber Productions, Center Theatre Group, Jeffrey Seller, Kevin McCollum, Robyn Goodman, Ruth Hendel, Ruth Hendel/Burnt Umber, Sander Jacobs, Scott and Brian Zeilinger, Stephen Kocis, Stephen Kocis/Walt Grossman, Walter Grossman, Zeilinger Productions |
+| Producer | Burnt Umber Productions, Center Theatre Group, Jeffrey Seller, Kevin McCollum, Robyn Goodman, Ruth Hendel, Ruth Hendel / Burnt Umber, Sander Jacobs, Scott and Brian Zeilinger, Stephen Kocis, Stephen Kocis / Walt Grossman, Walter Grossman, Zeilinger Productions |
 | producer | Brian Zeilinger |
 
 ## Stage Crew
@@ -960,6 +959,7 @@ No guest appearances recorded.
 | Production Stage Manager | Beverly Jenkins |
 | Production/Technical Supervisor | Brian Lynch, Theatretech, Inc. |
 | Stage Manager | Alex Lyu Volckhausen |
+| Technical Supervisor | Brian Lynch |
 | advertising | Inc. Spotco |
 | casting | Bonnie Grisan |
 | company manager | Lizbeth Cone |

@@ -601,10 +601,22 @@ people:
       role: "Musical Supervisor"
       name: "Jeffrey Saver"
       person_id: "54344"
+    - department: "music"
+      role: "Lyricist"
+      name: "Sheldon Harnick"
+      person_id: "99680"
+    - department: "music"
+      role: "Composer"
+      name: "Joe Raposo"
+      person_id: "56476"
     - department: "writing"
       role: "source material (based on film)"
       name: "Frank Capra"
       person_id: "35280"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Sheldon Harnick"
+      person_id: "99680"
     - department: "direction"
       role: "director"
       name: "Carl Andress"
@@ -669,6 +681,22 @@ people:
       role: "Associate Lighting Designer"
       name: "Steve O'Shea"
       person_id: "101561"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Steven Capone"
+      person_id: "101636"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kirk Bookman"
+      person_id: "63921"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Bones Malone"
+      person_id: "12375"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Make Up For Ever"
+      person_id: "pbp-makeupforever"
   producers:
     - role: "producer"
       name: "Steven Yuhasz"
@@ -682,6 +710,9 @@ people:
     - role: "Producer"
       name: "Steven Yuhasz"
       person_id: "101733"
+    - role: "Producer"
+      name: "The Actors'+Fund of+America"
+      person_id: "103664"
   crew:
     - role: "press representative"
       name: "Apollo Public Relations"
@@ -746,6 +777,9 @@ people:
     - role: "Advertising"
       name: "Frank Verlizzo"
       person_id: "36044"
+    - role: "Advertising"
+      name: "The Eliran Murphy Group, Ltd."
+      person_id: "ibdbp-theeliranmurphygroupltd"
   orchestra:
     - instrument: "Trombone"
       performer: "Charles Gordon"
@@ -994,6 +1028,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Joe Raposo |
+| Lyricist | Sheldon Harnick |
 | Musical Director | Lawrence Yurman |
 | Musical Supervisor | Jeffrey Saver |
 | composer | Joe Raposo |
@@ -1019,9 +1055,13 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Lighting Designer | Steve O'Shea |
 | Lighting Design | Kirk Bookman |
+| Lighting Designer | Kirk Bookman |
 | Make-up Design | Make Up For Ever |
+| Make-up Designer | Make Up For Ever |
 | Scenic Design | Steven Capone |
+| Scenic Designer | Steven Capone |
 | Sound Design | Bones Malone |
+| Sound Designer | Bones Malone |
 | lighting designer | Kirk Bookman |
 | make-up designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | poster designer | Frank Verlizzo |
@@ -1032,14 +1072,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Steven Yuhasz, The Entertainment Community Fund, Tim Pinckney |
+| Producer | Steven Yuhasz, The Actors'+Fund of+America, The Entertainment Community Fund, Tim Pinckney |
 | producer | Steven Yuhasz |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group, Frank Verlizzo, Jeff Matisoff |
+| Advertising | Eliran Murphy Group, Frank Verlizzo, Jeff Matisoff, The Eliran Murphy Group, Ltd. |
 | Assistant Stage Manager | Kelly A Martindale, Rhonda Picou |
 | Casting | Mark Simon |
 | Event Marketing | Adam Jay |
@@ -1115,3 +1155,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Wonderful Life (musical)](https://en.wikipedia.org/wiki/A_Wonderful_Life_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-wonderful-life-415074): opening-night credits, orchestra and understudies.

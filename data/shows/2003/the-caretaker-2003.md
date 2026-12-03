@@ -250,17 +250,37 @@ people:
       name: "Scott Lehrer"
       person_id: "99012"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Matthew Myhrum"
       person_id: "76744"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Eric Renschler"
       person_id: "31232"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Junghyun Georgia Lee"
+      person_id: "61530"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Wade Laboissonniere"
+      person_id: "108752"
     - department: "design"
       role: "Make-up Designer"
       name: "Angelina Avallone"
       person_id: "5008"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Scott Davis"
+      person_id: "98954"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "John Viesta"
+      person_id: "58736"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Charlie Grieco"
+      person_id: "17215"
   producers:
     - role: "producer"
       name: "Roundabout Theatre Company"
@@ -611,10 +631,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Wade Laboissonniere |
+| Assistant Costume Design by | Wade Laboissonniere |
 | Assistant Lighting Design | John Viesta, Scott Davis |
-| Assistant Scenic Design | Eric Renschler, Matthew Myhrum |
+| Assistant Lighting Design by | John Viesta, Scott Davis |
+| Assistant Scenic Design by | Eric Renschler, Matthew Myhrum |
 | Assistant Sound Design | Charlie Grieco |
+| Assistant Sound Design by | Charlie Grieco |
 | Associate Costume Design | Junghyun Georgia Lee |
+| Associate Costume Design by | Junghyun Georgia Lee |
 | Costume Design | Jane Greenwood |
 | Costume Designer | Jane Greenwood |
 | Lighting Design | Peter Kaczorowski |

@@ -382,7 +382,7 @@ people:
       name: "Carolyn Leigh"
       person_id: "15036"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Harold Wheeler"
       person_id: "43476"
     - department: "writing"
@@ -477,6 +477,10 @@ people:
       role: "Roundabout Founding Director"
       name: "Gene Feist"
       person_id: "37932"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Cynthia Onrubia"
+      person_id: "20226"
     - department: "direction"
       role: "Roundabout Administrative Director"
       name: "Sydney Davolos"
@@ -578,7 +582,11 @@ people:
       name: "David Brian Brown"
       person_id: "21564"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Scenic Design by"
+      name: "Robert Bissinger"
+      person_id: "93774"
+    - department: "design"
+      role: "Associate Lighting Design by"
       name: "Jeanne Koenig Rubin"
       person_id: "ibdbp-jeannekoenigrubin"
     - department: "design"
@@ -586,7 +594,15 @@ people:
       name: "Josh Weitzman"
       person_id: "60331"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Costume Design by"
+      name: "Susan Ruddie"
+      person_id: "pbp-susanruddie"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Michael O'Connor"
+      person_id: "79019"
+    - department: "design"
+      role: "Assistant Sound Design by"
       name: "Simon Matthews"
       person_id: "100289"
   producers:
@@ -1118,8 +1134,8 @@ No guest appearances recorded.
 | Conductor | David Chase |
 | Lyricist | Carolyn Leigh |
 | Music Orchestrator | Harold Wheeler |
-| Music orchestrated by | Harold Wheeler |
 | Musical Director | David Chase |
+| Orchestrator | Harold Wheeler |
 | composer | Cy Coleman |
 | conductor | David Chase |
 | dance music arranger | David Krane |
@@ -1130,6 +1146,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | JV Mercanti |
+| Associate Choreographed by | Cynthia Onrubia |
 | Associate Choreographer | Cynthia Onrubia |
 | Associate Director | Cynthia Onrubia |
 | Choreographer | Rob Marshall |
@@ -1156,11 +1173,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Susan Ruddie |
+| Assistant Costume Design by | Susan Ruddie |
 | Assistant Lighting Design | Michael O'Connor |
-| Assistant Sound Design | Simon Mathews, Simon Matthews |
-| Associate Lighting Design | Jeanne Koenig, Jeanne Koenig Rubin |
+| Assistant Lighting Design by | Michael O'Connor |
+| Assistant Sound Design | Simon Mathews |
+| Assistant Sound Design by | Simon Matthews |
+| Associate Lighting Design | Jeanne Koenig |
+| Associate Lighting Design by | Jeanne Koenig Rubin |
 | Associate Moving Lights Designer | Josh Weitzman |
 | Associate Scenic Design | Robert Bissinger |
+| Associate Scenic Design by | Robert Bissinger |
 | Costume Design | Ann Hould Ward |
 | Costume Designer | Ann Hould Ward |
 | Hair Design | David Brian Brown |

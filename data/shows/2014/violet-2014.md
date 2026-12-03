@@ -265,15 +265,15 @@ people:
       name: "Michael Rafter"
       person_id: "79089"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Rick Bassett"
       person_id: "93309"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Joseph Joubert"
       person_id: "59705"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Buryl Red"
       person_id: "13588"
     - department: "writing"
@@ -449,7 +449,7 @@ people:
       name: "Leon Rothenberg"
       person_id: "66264"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Charles G LaPointe"
       person_id: "16325"
     - department: "design"
@@ -457,27 +457,27 @@ people:
       name: "Dave Bova"
       person_id: "21389"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Abigail Hahn"
       person_id: "ibdbp-abigailhahn"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Tess James"
       person_id: "pbp-tessjames"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Danny Erdberg"
       person_id: "21166"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Christopher Heilman"
       person_id: "pbp-christopherheilman"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Andrew Mannion"
       person_id: "pbp-andrewmannion"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Timothy McMath"
       person_id: "ibdbp-timothymcmath"
   producers:
@@ -569,18 +569,24 @@ people:
     - role: "Stage Manager"
       name: "Shelley Miles"
       person_id: "pbp-shelleymiles"
+    - role: "Moving Light Programmer"
+      name: "Jay Penfield"
+      person_id: "53334"
     - role: "\"Violet\" General Manager"
       name: "Denise Cooper"
       person_id: "22954"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
+    - role: "Musical Coordinator"
+      name: "Seymour Red Press"
+      person_id: "99389"
+    - role: "Music Preparation"
+      name: "Emily Grishman Music Preparation / Katharine Edmonds / Emily Grishman"
+      person_id: "ibdbp-emilygrishmanmusicpreparationkatharineedmondsemilygrishman"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
-    - role: "Press Representative"
-      name: "Polk  Co"
-      person_id: "90270"
     - role: "Casting"
       name: "Jim Carnahan C.S.A."
       person_id: "55455"
@@ -1080,8 +1086,8 @@ No guest appearances recorded.
 | Conductor | Michael Rafter |
 | Lyricist | Brian Crawley |
 | Music Director | Michael Rafter |
-| Music orchestrated by | Buryl Red, Joseph Joubert, Rick Bassett |
 | Musical Director | Michael Rafter |
+| Orchestrator | Buryl Red, Joseph Joubert, Rick Bassett |
 | composer | Jeanine Tesori |
 | musical director | Michael Rafter |
 | orchestrator (original) | Buryl Red |
@@ -1114,18 +1120,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Scenic Design | Andrew Mannion, Christopher Heilman, Timothy McMath |
+| Assistant Scenic Design by | Andrew Mannion, Christopher Heilman, Timothy McMath |
 | Assistant Set Designer | Andrew Mannion, Christopher Heilman, Tim McMath |
-| Associate Costume Design | Abigail Hahn |
+| Associate Costume Design by | Abigail Hahn |
 | Associate Costume Designer | Abby Hahn |
-| Associate Lighting Design | Tess James |
+| Associate Lighting Design by | Tess James |
 | Associate Lighting Designer | Tess James |
-| Associate Sound Design | Danny Erdberg |
+| Associate Sound Design by | Danny Erdberg |
 | Associate Sound Designer | Danny Erdberg |
 | Costume Design | Clint Ramos |
 | Costume Designer | Clint Ramos |
 | Hair & Wig Design | Charles G LaPointe |
-| Hair and Wig Design by | Charles G LaPointe |
+| Hair and Wig Designer | Charles G LaPointe |
 | Lighting Design | Mark Barton |
 | Lighting Designer | Mark Barton |
 | Make-up Design | Dave Bova |
@@ -1161,7 +1167,10 @@ No guest appearances recorded.
 | Dialect Coach | Kate Wilson |
 | General Press Representative | Polk &amp; Co. |
 | Interactive Marketing | Situation Interactive |
-| Press Representative | Jessica Johnson, Layne McNish, Matt Polk, Michelle Bergmann, Polk  Co |
+| Moving Light Programmer | Jay Penfield |
+| Music Preparation | Emily Grishman Music Preparation / Katharine Edmonds / Emily Grishman |
+| Musical Coordinator | Seymour Red Press |
+| Press Representative | Jessica Johnson, Layne McNish, Matt Polk, Michelle Bergmann |
 | Production Manager | Aurora Productions |
 | Production Photographer | Joan Marcus |
 | Production Props | Julie Sandy |

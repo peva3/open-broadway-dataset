@@ -87,12 +87,12 @@ people:
     - role: "Production Stage Manager"
       name: "Dino De Maio"
       person_id: "ibdbp-dinodemaio"
+    - role: "Technical Supervisor"
+      name: "Jeremiah J. Harris Associates, Inc."
+      person_id: "ibdbp-jeremiahjharrisassociatesinc"
     - role: "General Press Representative"
       name: "Jeffrey Richards Associates"
       person_id: "54339"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -317,11 +317,11 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi |
 | Company Manager | Larry Kapust |
 | General Manager | Joseph Harris Associates, Inc. |
 | General Press Representative | Jeffrey Richards Associates |
 | Production Stage Manager | Dino De Maio |
+| Technical Supervisor | Jeremiah J. Harris Associates, Inc. |
 
 ## Orchestra
 

@@ -385,7 +385,7 @@ people:
       name: "Dan Moses Schreier"
       person_id: "20711"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Mia M Neal"
       person_id: "78377"
     - department: "design"
@@ -393,23 +393,23 @@ people:
       name: "Kathleen Brown"
       person_id: "62445"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Jisun Kim"
       person_id: "55734"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Evan Adamson"
       person_id: "pbp-evanadamson"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Matthew Pachtman"
       person_id: "76749"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Vivien Leone"
       person_id: "108228"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Joshua D. Reid"
       person_id: "ibdbp-joshuadreid"
   producers:
@@ -500,15 +500,6 @@ people:
     - role: "Producer"
       name: "The John Gore Organization"
       person_id: "ibdbp-thejohngoreorganization"
-    - role: "Producer"
-      name: "Stephen C. Byrd & Alia Jones-Harvey"
-      person_id: "ibdbp-stephencbyrdaliajonesharvey"
-    - role: "Producer"
-      name: "Wendy Federman & Heni Koenigsberg"
-      person_id: "ibdbp-wendyfedermanhenikoenigsberg"
-    - role: "Producer"
-      name: "Benjamin Lowy & Adrian Salpeter"
-      person_id: "ibdbp-benjaminlowyadriansalpeter"
   crew:
     - role: "general manager"
       name: "Joey+Parnes+Productions"
@@ -564,6 +555,9 @@ people:
     - role: "Production Photographer"
       name: "Brigitte Lacombe"
       person_id: "13003"
+    - role: "Moving Light Programmer"
+      name: "Colin Scott"
+      person_id: "ibdbp-colinscott"
     - role: "General Manager"
       name: "Joey+Parnes+Productions"
       person_id: "56666"
@@ -576,9 +570,6 @@ people:
     - role: "Casting"
       name: "Heidi Griffiths, C.S.A."
       person_id: "ibdbp-heidigriffithscsa"
-    - role: "Press Representative"
-      name: "DKC/O&M"
-      person_id: "ibdbp-dkcom"
     - role: "Advertising"
       name: "BLT Communications, Inc."
       person_id: "ibdbp-bltcommunicationsinc"
@@ -898,19 +889,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Costume Design | Matthew Pachtman |
+| Associate Costume Design by | Matthew Pachtman |
 | Associate Costumer Designer | Matthew Pachtman |
-| Associate Lighting Design | Vivien Leone |
+| Associate Lighting Design by | Vivien Leone |
 | Associate Lighting Designer | Vivien Leone |
-| Associate Scenic Design | Evan Adamson, Jisun Kim |
+| Associate Scenic Design by | Evan Adamson, Jisun Kim |
 | Associate Scenic Designer | Evan Adamson, Jisun Kim |
-| Associate Sound Design | Joshua D. Reid |
+| Associate Sound Design by | Joshua D. Reid |
 | Associate Sound Designer | Joshua Reid |
 | Co-Lighting Design | Jules Fisher, Peggy Eisenhauer |
 | Costume Design | Ann Roth |
 | Costume Designer | Ann Roth |
 | Hair and Wig Design | Mia Neal |
-| Hair and Wig Design by | Mia M Neal |
+| Hair and Wig Designer | Mia M Neal |
 | Lighting Designer | Jules Fisher, Peggy Eisenhauer |
 | Make-up Designer | Kathleen Brown |
 | Makeup Design | Kathleen Brown |
@@ -930,7 +921,7 @@ No music credits recorded.
 | --- | --- |
 | Associate Producer | Jillian Robbins, Tom Ishizuka |
 | Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
-| Producer | Barry Diller, Benjamin Lowy & Adrian Salpeter, Benjamin Lowy &amp; Adrian Salpeter, Caiola Productions, Candy Spelling, Dan Frishwasser, David Mirvish, Diana DiMenna, Eli Bush, Eric Falkenstein, Gavin Kalin Productions, James L Nederlander, Jason Blum, John Gore Organization, Patty Baker, Peter May, Scott Rudin, Stephanie P McClelland, Stephen C. Byrd & Alia Jones-Harvey, Stephen C. Byrd &amp; Alia Jones-Harvey, The John Gore Organization, Universal Theatrical Group, Wendy Federman & Heni Koenigsberg, Wendy Federman &amp; Heni Koenigsberg |
+| Producer | Barry Diller, Benjamin Lowy &amp; Adrian Salpeter, Caiola Productions, Candy Spelling, Dan Frishwasser, David Mirvish, Diana DiMenna, Eli Bush, Eric Falkenstein, Gavin Kalin Productions, James L Nederlander, Jason Blum, John Gore Organization, Patty Baker, Peter May, Scott Rudin, Stephanie P McClelland, Stephen C. Byrd &amp; Alia Jones-Harvey, The John Gore Organization, Universal Theatrical Group, Wendy Federman &amp; Heni Koenigsberg |
 | associate producer | Jillian Robbins |
 | executive producer | Sue Wagner |
 | producer | Candy Spelling |
@@ -947,7 +938,8 @@ No music credits recorded.
 | Dialect Coach | Kate Wilson |
 | General Manager | Joey+Parnes+Productions |
 | General Press Representative | DKC/O&amp;M |
-| Press Representative | Bill Coyle, DKC/O&M, Marie Bshara, Matthew Troillett, Rick Miramontez |
+| Moving Light Programmer | Colin Scott |
+| Press Representative | Bill Coyle, Marie Bshara, Matthew Troillett, Rick Miramontez |
 | Production Manager | Aurora Productions |
 | Production Photographer | Brigitte Lacombe |
 | Production Stage Manager | Narda Alcorn, Narda E Alcorn |

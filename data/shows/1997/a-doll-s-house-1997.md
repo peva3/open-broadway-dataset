@@ -126,6 +126,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Dr. Rank, The Messenger"
+      performer: "Robert Emmet"
+      person_id: "pbp-robertemmet"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -135,10 +141,6 @@ people:
       person_id: "53111"
     - department: "music"
       role: "Composer"
-      name: "Jason Carr"
-      person_id: "53111"
-    - department: "music"
-      role: "Incidental music by"
       name: "Jason Carr"
       person_id: "53111"
     - department: "writing"
@@ -218,11 +220,7 @@ people:
       name: "David Lander"
       person_id: "21954"
     - department: "design"
-      role: "Scenic Designer"
-      name: "Deirdre Clancy"
-      person_id: "22799"
-    - department: "design"
-      role: "Costume Designer"
+      role: "Designer"
       name: "Deirdre Clancy"
       person_id: "22799"
     - department: "design"
@@ -238,15 +236,15 @@ people:
       name: "John Owens"
       person_id: "58275"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Henry Dunn"
       person_id: "46101"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Mitchell Bloom"
       person_id: "81186"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "David J. Lander"
       person_id: "ibdbp-davidjlander"
   producers:
@@ -317,9 +315,15 @@ people:
     - role: "Production Stage Manager"
       name: "Sally J Jacobs"
       person_id: "97938"
+    - role: "Production Supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - role: "Advertising"
       name: "Jon Bierman"
       person_id: "59010"
+    - role: "Dialect Coach"
+      name: "Liz Smith"
+      person_id: "68145"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -730,6 +734,7 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Dr. Rank, The Messenger | Robert Emmet | Understudy/Swing |
 | Dr. Rank; The Messenger | Kent Broadhurst | Understudy/Swing |
 | Kristine Linde; Nora Helmer | Rose Stockton | Understudy/Swing |
 | Nils Krogstad; Torvald Helmer | John Ottavino | Understudy/Swing |
@@ -747,7 +752,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | Jason Carr |
-| Incidental music by | Jason Carr |
 | composer (incidental music) | Jason Carr |
 
 ## Direction and Choreography
@@ -761,18 +765,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Costume Design | Mitchell Bloom |
+| Associate Costume Design by | Mitchell Bloom |
 | Associate Costume Designer | Mitchell Bloom |
-| Associate Lighting Design | David J. Lander |
+| Associate Lighting Design by | David J. Lander |
 | Associate Lighting Designer | David Lander |
-| Associate Scenic Design | Henry Dunn |
+| Associate Scenic Design by | Henry Dunn |
 | Associate Scenic Designer | Henry Dunn |
 | Costume Design | Deirdre Clancy |
-| Costume Designer | Deirdre Clancy |
+| Designer | Deirdre Clancy |
 | Lighting Design | Peter Mumford |
 | Lighting Designer | Peter Mumford |
 | Scenic Design | Deirdre Clancy |
-| Scenic Designer | Deirdre Clancy |
 | Sound Design | John Owens, Scott Myers |
 | Sound Designer | John Owens, Scott Myers |
 | associate costume designer | Mitchell Bloom |
@@ -798,10 +801,11 @@ No guest appearances recorded.
 | Advertising | Grey Entertainment, Inc., Jon Bierman |
 | Associate Company Manager | Eric Muratalla |
 | Casting | Tim Sutton |
-| Dialect Coach | Elizabeth Smith, Stephen Gabis |
+| Dialect Coach | Elizabeth Smith, Liz Smith, Stephen Gabis |
 | General Manager | Stuart Thompson Productions |
 | General Press Representative | Philip+Rinaldi+Publicity |
 | Production Stage Manager | Sally J Jacobs, Sally Jacobs |
+| Production Supervisor | Gene O'Donovan |
 | Stage Manager | Tom Santopietro |
 | U. S. Casting | Pat McCorkle |
 | advertising | Grey Entertainment & Media |

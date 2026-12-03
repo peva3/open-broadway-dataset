@@ -631,15 +631,213 @@ people:
       covers: null
       start: null
       end: null
-    - character: "Orpheus, Hermes"
+    - character: "Understudy/Swing"
+      performer: "Aryn Bohannon"
+      person_id: "pbp-arynbohannon"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Brandon Cameron"
+      person_id: "pbp-brandoncameron"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Tara Jackson"
+      person_id: "pbp-tarajackson"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Max Kumangai"
+      person_id: "77359"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Alex Lugo"
+      person_id: "pbp-alexlugo"
+      covers: null
+      start: null
+      end: null
+    - character: "Fate"
+      performer: "Emily Afton"
+      person_id: "30661"
+      covers: null
+      start: null
+      end: null
+    - character: "Orpheus"
+      performer: "Jeffrey Cornelius"
+      person_id: "pbp-jeffreycornelius"
+      covers: null
+      start: null
+      end: null
+    - character: "Eurydice"
+      performer: "KC Dela Cruz"
+      person_id: "pbp-kcdelacruz"
+      covers: null
+      start: null
+      end: null
+    - character: "Eurydice, Fate"
+      performer: "Sydney Parra"
+      person_id: "pbp-sydneyparra"
+      covers: null
+      start: null
+      end: null
+    - character: "Persephone"
+      performer: "Khori Michelle Petinaud"
+      person_id: "63749"
+      covers: null
+      start: null
+      end: null
+    - character: "Hades"
+      performer: "Alex Puette"
+      person_id: "pbp-alexpuette"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Sojourner Brown"
+      person_id: "pbp-sojournerbrown"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
       performer: "Anthony Chatmon II"
       person_id: "6145"
       covers: null
       start: null
       end: null
     - character: "Understudy/Swing"
+      performer: "Ayla Ciccone-Burton"
+      person_id: "pbp-aylacicconeburton"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
       performer: "Adam Hyndman"
       person_id: "pbp-adamhyndman"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Sayo Oni"
+      person_id: "pbp-sayooni"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Yael \"YaYa\" Reich"
+      person_id: "pbp-yaelyayareich"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Eddie Noel Rodríguez"
+      person_id: "pbp-eddienoelrodriguez"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Allysa Shorte"
+      person_id: "3906"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Gregory Treco"
+      person_id: "42014"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Damani Van Rensalier"
+      person_id: "pbp-damanivanrensalier"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Davis Wayne"
+      person_id: "pbp-daviswayne"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Tanner Ray Wilson"
+      person_id: "103052"
+      covers: null
+      start: null
+      end: null
+    - character: "Persephone"
+      performer: "Jewelle Blackman"
+      person_id: "55351"
+      covers: null
+      start: null
+      end: null
+    - character: "Persephone"
+      performer: "Lindsey Hailes"
+      person_id: "pbp-lindseyhailes"
+      covers: null
+      start: null
+      end: null
+    - character: "Orpheus, Orpheus"
+      performer: "Chibueze Ihuoma"
+      person_id: "pbp-chibuezeihuoma"
+      covers: null
+      start: null
+      end: null
+    - character: "Orpheus"
+      performer: "Timothy H. Lee"
+      person_id: "pbp-timothyhlee"
+      covers: null
+      start: null
+      end: null
+    - character: "Persephone"
+      performer: "Marla Louissaint"
+      person_id: "pbp-marlalouissaint"
+      covers: null
+      start: null
+      end: null
+    - character: "Eurydice, Eurydice"
+      performer: "Belén Moyano"
+      person_id: "pbp-belenmoyano"
+      covers: null
+      start: null
+      end: null
+    - character: "Persephone, Persephone"
+      performer: "Shea Renne"
+      person_id: "pbp-shearenne"
+      covers: null
+      start: null
+      end: null
+    - character: "Persephone"
+      performer: "Soara Joye Ross"
+      person_id: "100444"
+      covers: null
+      start: null
+      end: null
+    - character: "Orpheus, Hermes, Orpheus, Hermes"
+      performer: "Trent Saunders"
+      person_id: "106120"
+      covers: null
+      start: null
+      end: null
+    - character: "Persephone"
+      performer: "Kim Steele"
+      person_id: "63826"
+      covers: null
+      start: null
+      end: null
+    - character: "Persephone, Persephone"
+      performer: "Brit West"
+      person_id: "pbp-britwest"
+      covers: null
+      start: null
+      end: null
+    - character: "Eurydice, Fate, Eurydice, Fate, Eurydice, Fate"
+      performer: "Grace Yoo"
+      person_id: "pbp-graceyoo"
       covers: null
       start: null
       end: null
@@ -691,11 +889,19 @@ people:
       name: "Sean Mayes"
       person_id: "pbp-seanmayes"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Composer"
+      name: "Anais Mitchell"
+      person_id: "4475"
+    - department: "music"
+      role: "Lyricist"
+      name: "Anais Mitchell"
+      person_id: "4475"
+    - department: "music"
+      role: "Orchestrator"
       name: "Michael Chorney"
       person_id: "pbp-michaelchorney"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Todd Sickafoose"
       person_id: "105253"
     - department: "music"
@@ -716,6 +922,14 @@ people:
       person_id: "63147"
     - department: "writing"
       role: "Dramaturgy"
+      name: "Ken Cerniglia"
+      person_id: "63147"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Anais Mitchell"
+      person_id: "4475"
+    - department: "writing"
+      role: "Dramaturg"
       name: "Ken Cerniglia"
       person_id: "63147"
     - department: "direction"
@@ -770,6 +984,10 @@ people:
       role: "Director"
       name: "Rachel Chavkin"
       person_id: "90832"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Katie Rose McLaughlin"
+      person_id: "pbp-katierosemclaughlin"
     - department: "design"
       role: "lighting designer"
       name: "Bradley King"
@@ -891,47 +1109,47 @@ people:
       name: "Jessica Paz"
       person_id: "55191"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Meredith B. Ries"
       person_id: "pbp-meredithbries"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Heather Lockard"
       person_id: "pbp-heatherlockard"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "John Viesta"
       person_id: "58736"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Alex Swann"
       person_id: "pbp-alexswann"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Jessica Bonaventure"
       person_id: "pbp-jessicabonaventure"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Susannah Hyde"
       person_id: "pbp-susannahhyde"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Ryan Howell"
       person_id: "pbp-ryanhowell"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Lawrence E. Moten III"
       person_id: "pbp-lawrenceemoteniii"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Brooke Henderson"
       person_id: "pbp-brookehenderson"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Alex Mannix"
       person_id: "pbp-alexmannix"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Connor Wang"
       person_id: "pbp-connorwang"
   producers:
@@ -1076,39 +1294,6 @@ people:
     - role: "Producer"
       name: "JAS Theatricals Limited"
       person_id: "pbp-jastheatricalslimited"
-    - role: "Producer"
-      name: "Willette & Manny Klausner"
-      person_id: "ibdbp-willettemannyklausner"
-    - role: "Producer"
-      name: "No Guarantees"
-      person_id: "ibdbp-noguarantees"
-    - role: "Producer"
-      name: "Benjamin Lowy & Adrian Salpeter"
-      person_id: "ibdbp-benjaminlowyadriansalpeter"
-    - role: "Producer"
-      name: "Marguerite Hoffman"
-      person_id: "ibdbp-margueritehoffman"
-    - role: "Producer"
-      name: "Phil & Claire Kenny"
-      person_id: "ibdbp-philclairekenny"
-    - role: "Producer"
-      name: "Tom Neff"
-      person_id: "ibdbp-tomneff"
-    - role: "Producer"
-      name: "MWM Live"
-      person_id: "ibdbp-mwmlive"
-    - role: "Producer"
-      name: "Patti Sanford Roberts & Michael Roberts"
-      person_id: "ibdbp-pattisanfordrobertsmichaelroberts"
-    - role: "Producer"
-      name: "Seriff Productions"
-      person_id: "ibdbp-seriffproductions"
-    - role: "Producer"
-      name: "Kenneth & Rosemary Willman"
-      person_id: "ibdbp-kennethrosemarywillman"
-    - role: "Producer"
-      name: "The National Theatre"
-      person_id: "ibdbp-thenationaltheatre"
   crew:
     - role: "casting"
       name: "StewartWhitley"
@@ -1269,12 +1454,18 @@ people:
     - role: "Press Representative"
       name: "Briana Sanchez"
       person_id: "pbp-brianasanchez"
+    - role: "Moving Light Programmer"
+      name: "Bridget Chervenka"
+      person_id: "ibdbp-bridgetchervenka"
     - role: "General Manager"
       name: "RCI Theatricals"
       person_id: "90812"
-    - role: "Press Representative"
-      name: "DKC/O&M"
-      person_id: "ibdbp-dkcom"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
+    - role: "Musical Coordinator"
+      name: "David Lai"
+      person_id: "21949"
     - role: "Advertising/Marketing"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
@@ -3897,17 +4088,50 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Eurydice | KC Dela Cruz | Understudy/Swing |
+| Eurydice, Eurydice | Belén Moyano | Understudy/Swing |
+| Eurydice, Fate | Sydney Parra | Understudy/Swing |
+| Eurydice, Fate, Eurydice, Fate, Eurydice, Fate | Grace Yoo | Understudy/Swing |
+| Fate | Emily Afton | Understudy/Swing |
 | Hades | Timothy Hughes | Understudy/Swing |
+| Hades | Alex Puette | Understudy/Swing |
 | Orpheus | John Krause | Understudy/Swing |
-| Orpheus, Hermes | Anthony Chatmon II | Understudy/Swing |
+| Orpheus | Jeffrey Cornelius | Understudy/Swing |
+| Orpheus | Timothy H. Lee | Understudy/Swing |
+| Orpheus, Hermes, Orpheus, Hermes | Trent Saunders | Understudy/Swing |
+| Orpheus, Orpheus | Chibueze Ihuoma | Understudy/Swing |
 | Orpheus; Hermes | Ahmad Simmons | Understudy/Swing |
+| Persephone | Soara Joye Ross | Understudy/Swing |
 | Persephone | Afra Hines | Understudy/Swing |
+| Persephone | Jewelle Blackman | Understudy/Swing |
+| Persephone | Khori Michelle Petinaud | Understudy/Swing |
+| Persephone | Kim Steele | Understudy/Swing |
+| Persephone | Lindsey Hailes | Understudy/Swing |
+| Persephone | Marla Louissaint | Understudy/Swing |
+| Persephone, Persephone | Brit West | Understudy/Swing |
+| Persephone, Persephone | Shea Renne | Understudy/Swing |
 | Persephone; Fates | Kimberly Marable | Understudy/Swing |
 | Swing | Malcolm Armwood | Understudy/Swing |
 | Swing; Eurydice; Fates | Jessie Shelton | Understudy/Swing |
 | Swing; Eurydice; Fates | Khaila Wilcoxon | Understudy/Swing |
 | Swing; Hades; Hermes | T+Oliver Reid | Understudy/Swing |
+| Understudy/Swing | Tanner Ray Wilson | Understudy/Swing |
+| Understudy/Swing | Allysa Shorte | Understudy/Swing |
+| Understudy/Swing | Gregory Treco | Understudy/Swing |
+| Understudy/Swing | Anthony Chatmon II | Understudy/Swing |
+| Understudy/Swing | Max Kumangai | Understudy/Swing |
 | Understudy/Swing | Adam Hyndman | Understudy/Swing |
+| Understudy/Swing | Alex Lugo | Understudy/Swing |
+| Understudy/Swing | Aryn Bohannon | Understudy/Swing |
+| Understudy/Swing | Ayla Ciccone-Burton | Understudy/Swing |
+| Understudy/Swing | Brandon Cameron | Understudy/Swing |
+| Understudy/Swing | Damani Van Rensalier | Understudy/Swing |
+| Understudy/Swing | Davis Wayne | Understudy/Swing |
+| Understudy/Swing | Eddie Noel Rodríguez | Understudy/Swing |
+| Understudy/Swing | Sayo Oni | Understudy/Swing |
+| Understudy/Swing | Sojourner Brown | Understudy/Swing |
+| Understudy/Swing | Tara Jackson | Understudy/Swing |
+| Understudy/Swing | Yael "YaYa" Reich | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -3962,11 +4186,13 @@ No guest appearances recorded.
 | --- | --- |
 | Arrangements & Orchestrations | Michael Chorney, Todd Sickafoose |
 | Associate Musical Director | Cody Owen Stine, Nathan Koci, Sean Mayes |
+| Composer | Anais Mitchell |
 | Conductor | Liam Robinson |
+| Lyricist | Anais Mitchell |
 | Music Director | Liam Robinson |
 | Music Supervisor | Liam Robinson |
-| Music orchestrated by | Michael Chorney, Todd Sickafoose |
 | Musical Director | Liam Robinson |
+| Orchestrator | Michael Chorney, Todd Sickafoose |
 | Vocal Arrangements | Liam Robinson |
 | Vocal arrangements by | Liam Robinson |
 | arrangements and orchestrations | Todd Sickafoose |
@@ -3977,6 +4203,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Fight Director | Malcolm Armwood |
+| Associate Choreographed by | Katie Rose McLaughlin |
 | Associate Choreographer | Katie Rose McLaughlin, T+Oliver Reid |
 | Associate Director | Chika V. Ike, Emilio Ramos, Keenan Tyler Oliphant, Tamilla Woodard, Tiffani Swalley, abigail jean-baptiste |
 | Choreographer | David Neumann |
@@ -3988,21 +4215,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Brooke Henderson |
+| Assistant Costume Design by | Brooke Henderson |
 | Assistant Costume Designer | Brooke Henderson, Siena Zoë Allen |
-| Assistant Lighting Design | Alex Mannix |
+| Assistant Lighting Design by | Alex Mannix |
 | Assistant Lighting Designer | Alex Mannix |
-| Assistant Scenic Design | Jessica Bonaventure, Lawrence E. Moten III, Ryan Howell, Susannah Hyde |
+| Assistant Scenic Design by | Jessica Bonaventure, Lawrence E. Moten III, Ryan Howell, Susannah Hyde |
 | Assistant Scenic Designer | Jessica Bonaventure, Lawrence E. Moten III, Ryan Howell, Susannah Hyde |
-| Assistant Sound Design | Connor Wang |
+| Assistant Sound Design by | Connor Wang |
 | Assistant Sound Designer | Connor Wang |
-| Associate Costume Design | Heather Lockard |
+| Associate Costume Design by | Heather Lockard |
 | Associate Costume Designer | Heather Lockard, Justin Hall, Orla Long, Siena Zoë Allen |
-| Associate Lighting Design | John Viesta |
+| Associate Lighting Design by | John Viesta |
 | Associate Lighting Designer | John Viesta |
-| Associate Scenic Design | Meredith B. Ries |
+| Associate Scenic Design by | Meredith B. Ries |
 | Associate Scenic Designer | Meredith B. Ries |
-| Associate Sound Design | Alex Swann |
+| Associate Sound Design by | Alex Swann |
 | Associate Sound Designer | Alex Swann |
 | Costume Design | Michael Krass |
 | Costume Designer | Michael Krass |
@@ -4022,7 +4249,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | 42nd.Club, Benjamin Lowy & Adrian Salpeter, Benjamin Lowy &amp; Adrian Salpeter, Broadway Strategic Return Fund, Carl Daikeler, Concord Theatricals, Craig Balsam, Dale Franzen, Deborah Green, Demar Moritz Gang, Five Fates, Getter Entertainment, Harris Rubin Productions, Hornos • Moellenberg, Hunter Arnold, Independent Presenters Network, JAM Theatricals, JAS Theatricals Limited, Jujamcyn Theaters, Kalin Levine Dohr Productions, Kaylavlex Theatricals, Kenneth & Rosemary Willman, Kenneth &amp; Rosemary Willman, Kilimanjaro Theatricals, LD Entertainment, Lady Capital, Laurie David, MWM Live, Madison Wells Live, Mara Isaacs, Marguerite Hoffman, Marguerite Steed Hoffman, Meredith Lynsey Schade, Mike Karns, National Theatre, New York Theatre Workshop, No Guarantees, No Guarantees Productions, Patti Sanford Roberts & Michael Roberts, Patti Sanford Roberts &amp; Michael Roberts, Phil & Claire Kenny, Phil &amp; Claire Kenny, Sally Cade Holmes, Sandi Moran, Schroeder Shapiro Productions, Seriff Productions, Seriff Productions LLC, Sing Out, Louise! Productions, Stage Entertainment, Stone Arch Theatricals, The National Theatre, Thomas M. Neff, Tom Kirdahy, Tom Neff, Tyler Mount, Willette & Manny Klausner, Willette &amp; Manny Klausner |
+| Producer | 42nd.Club, Benjamin Lowy &amp; Adrian Salpeter, Broadway Strategic Return Fund, Carl Daikeler, Concord Theatricals, Craig Balsam, Dale Franzen, Deborah Green, Demar Moritz Gang, Five Fates, Getter Entertainment, Harris Rubin Productions, Hornos • Moellenberg, Hunter Arnold, Independent Presenters Network, JAM Theatricals, JAS Theatricals Limited, Jujamcyn Theaters, Kalin Levine Dohr Productions, Kaylavlex Theatricals, Kenneth &amp; Rosemary Willman, Kilimanjaro Theatricals, LD Entertainment, Lady Capital, Laurie David, Madison Wells Live, Mara Isaacs, Marguerite Steed Hoffman, Meredith Lynsey Schade, Mike Karns, National Theatre, New York Theatre Workshop, No Guarantees Productions, Patti Sanford Roberts &amp; Michael Roberts, Phil &amp; Claire Kenny, Sally Cade Holmes, Sandi Moran, Schroeder Shapiro Productions, Seriff Productions LLC, Sing Out, Louise! Productions, Stage Entertainment, Stone Arch Theatricals, Thomas M. Neff, Tom Kirdahy, Tyler Mount, Willette &amp; Manny Klausner |
 | producer | Kenneth Willman |
 
 ## Stage Crew
@@ -4043,11 +4270,14 @@ No guest appearances recorded.
 | Fight Captain | Malcolm Armwood, T+Oliver Reid |
 | General Manager | RCI Theatricals |
 | General Press Representative | DKC/O&amp;M |
+| Moving Light Programmer | Bridget Chervenka |
 | Music Copyist | Jon Gingell |
-| Press Representative | Aaron Meier, Bailey Everett, Briana Sanchez, DKC/O&M, Ellie Detweiler, Kendall Edwards, Marie Bshara, Michael Jorgensen, Morgan Zysman, Rick Miramontez, Sammy Wolfin, Timmy Boyko |
+| Musical Coordinator | David Lai |
+| Press Representative | Aaron Meier, Bailey Everett, Briana Sanchez, Ellie Detweiler, Kendall Edwards, Marie Bshara, Michael Jorgensen, Morgan Zysman, Rick Miramontez, Sammy Wolfin, Timmy Boyko |
 | Production Photographer | Matthew Murphy |
 | Production Stage Manager | Beverly Jenkins, Kevin Bertolacci, Paul J Smith |
 | Stage Manager | Paul J Smith, Stacey Zaloga |
+| Technical Supervisor | Hudson Theatrical Associates |
 | casting | StewartWhitley |
 
 ## Orchestra

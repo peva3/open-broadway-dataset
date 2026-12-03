@@ -213,19 +213,19 @@ people:
       name: "Carl Casella"
       person_id: "14242"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Dustin O'Neill"
       person_id: "25955"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Angrette McCloskey"
       person_id: "pbp-angrettemccloskey"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Daniel Meeker"
       person_id: "21006"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Cory Pattak"
       person_id: "19858"
   producers:
@@ -299,6 +299,12 @@ people:
     - role: "Production Photographer"
       name: "Aaron Epstein"
       person_id: "467"
+    - role: "Production Supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "General Press Representative"
       name: "Keith Sherman Associates"
       person_id: "63023"
@@ -573,11 +579,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Scenic Design | Angrette McCloskey, Daniel Meeker, Dustin O'Neill |
+| Assistant Scenic Design by | Angrette McCloskey, Daniel Meeker, Dustin O'Neill |
 | Assistant Scenic Designer | Angrette McCloskey, Daniel Meeker, Dustin O'Neill |
 | Assistant to the Costume Designer | MaryAnn D Smith |
 | Assistant to the Lighting Designer | James Milkey |
-| Associate Lighting Design | Cory Pattak |
+| Associate Lighting Design by | Cory Pattak |
 | Associate Lighting Designer | Cory Pattak |
 | Costume Design | Wade Laboissonniere |
 | Costume Designer | Wade Laboissonniere |
@@ -607,9 +613,10 @@ No guest appearances recorded.
 | General Manager | Leonard Soloway |
 | General Press Representative | Brett Oberman, Glenna Freedman, Keith Sherman &amp; Associates, Keith Sherman Associates, Matt Ross, Scott Klein |
 | Marketing | Type A Marketing |
+| Musical Coordinator | John Miller |
 | Production Photographer | Aaron Epstein |
 | Production Stage Manager | Bess Marie Glorioso |
-| Production Supervisor | Arthur P Siccardi, Patrick Sullivan |
+| Production Supervisor | Arthur P Siccardi, Arthur Siccardi, Patrick Sullivan |
 | Stage Manager | Ana M Garcia |
 | general press representative | Glenna Freedman |
 

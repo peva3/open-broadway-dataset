@@ -241,6 +241,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Janey, Alice, Army Sergeant"
+      performer: "Britta Ollman"
+      person_id: "13020"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -280,6 +286,18 @@ people:
       role: "Music Arrangements"
       name: "Constantine Kitsopoulos"
       person_id: "19631"
+    - department: "music"
+      role: "Composer"
+      name: "John Bucchino"
+      person_id: "56985"
+    - department: "music"
+      role: "Lyricist"
+      name: "John Bucchino"
+      person_id: "56985"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Jonathan Tunick"
+      person_id: "59210"
     - department: "writing"
       role: "source material (based on motion picture)"
       name: "Gore Vidal"
@@ -292,6 +310,10 @@ people:
       role: "source material (original teleplay)"
       name: "Paddy Chayefsky"
       person_id: "86543"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Harvey Fierstein"
+      person_id: "44564"
     - department: "direction"
       role: "Director"
       name: "John Doyle"
@@ -412,6 +434,62 @@ people:
       role: "Assistant Hair Design"
       name: "Jeannette Harrington"
       person_id: "54083"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Hould Ward"
+      person_id: "5304"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Zachary Borovay"
+      person_id: "pbp-zacharyborovay"
+    - department: "design"
+      role: "Hair Designer"
+      name: "David H Lawrence"
+      person_id: "21808"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Josh Zangen"
+      person_id: "60336"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Sidney Shannon"
+      person_id: "100167"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Jennifer Schriever"
+      person_id: "54603"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "David Bullard"
+      person_id: "21571"
+    - department: "design"
+      role: "Associate Projection Design by"
+      name: "Austin Switser"
+      person_id: "7802"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Peter Hoerburger"
+      person_id: "89225"
+    - department: "design"
+      role: "Assistant Hair Design by"
+      name: "Jeannette Harrington"
+      person_id: "54083"
   producers:
     - role: "producer (in association with)"
       name: "Rick Steiner"
@@ -461,6 +539,15 @@ people:
     - role: "Associate Producer"
       name: "Rhoda Mayerson"
       person_id: "92386"
+    - role: "Producer"
+      name: "Harvey Entertainment / Ron Fierstein"
+      person_id: "ibdbp-harveyentertainmentronfierstein"
+    - role: "Producer"
+      name: "John O'Boyle / Ricky Stevens / Davis-Tolentino"
+      person_id: "ibdbp-johnoboylerickystevensdavistolentino"
+    - role: "Producer"
+      name: "Barbra Russell / Ron Sharpe"
+      person_id: "ibdbp-barbrarussellronsharpe"
   crew:
     - role: "associate general manager"
       name: "Aaron Lustbader"
@@ -570,6 +657,18 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Automated Lighting Programmer"
+      name: "Timothy F Rogers"
+      person_id: "105052"
+    - role: "General Manager"
+      name: "Alan Wasser"
+      person_id: "1953"
+    - role: "General Manager"
+      name: "Allan Williams"
+      person_id: "3730"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra:
     - instrument: "violin 1/concertmaster"
       performer: "Dale Stuckenbruck"
@@ -638,6 +737,22 @@ people:
     - instrument: "Woodwinds"
       performer: "Don McGeen"
       person_id: "24038"
+      chair: null
+    - instrument: "Violin 1/Concertmaster"
+      performer: "Dale Stuckenbruck"
+      person_id: "20546"
+      chair: null
+    - instrument: "Violin 2"
+      performer: "Elizabeth Lim Dutton"
+      person_id: "29655"
+      chair: null
+    - instrument: "Acoustic bass"
+      performer: "John Arbo"
+      person_id: "56780"
+      chair: null
+    - instrument: "Timpani/Drum set/Mallet/Toys"
+      performer: "Dean Witten"
+      person_id: "22605"
       chair: null
   replacements: []
   guest_appearances: []
@@ -1143,6 +1258,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Aggie; Caterer; Dolores; Mrs. Halloran; Myra; Pasha; Wedding Dress Saleswoman | Jennifer Allen | Understudy/Swing |
 | Alice; Army Sergeant; Janey | Britta Ollmann | Understudy/Swing |
 | Janey | Katie Klaus | Understudy/Swing |
+| Janey, Alice, Army Sergeant | Britta Ollman | Understudy/Swing |
 | Mr. Halloran; Sam; Tom; Winston | Mark Zimmerman | Understudy/Swing |
 | Ralph | Matthew Scott | Understudy/Swing |
 | Tom | Philip Hoffman | Understudy/Swing |
@@ -1160,10 +1276,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Ethyl Will |
+| Composer | John Bucchino |
 | Conductor | Constantine Kitsopoulos |
+| Lyricist | John Bucchino |
 | Music Arrangements | Constantine Kitsopoulos |
 | Musical Director | Constantine Kitsopoulos |
 | Orchestrations | Jonathan Tunick |
+| Orchestrator | Jonathan Tunick |
 | associate conductor | Ethyl Will |
 | composer | John Bucchino |
 | music arranger | Constantine Kitsopoulos |
@@ -1181,19 +1300,33 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Hair Design | Jeannette Harrington |
+| Assistant Hair Design by | Jeannette Harrington |
 | Assistant Lighting Design | Peter Hoerburger |
+| Assistant Lighting Design by | Peter Hoerburger |
 | Associate Costume Design | Sidney Shannon |
+| Associate Costume Design by | Sidney Shannon |
 | Associate Lighting Design | Jen Schriever |
+| Associate Lighting Design by | Jennifer Schriever |
 | Associate Projection Design | Austin Switser |
+| Associate Projection Design by | Austin Switser |
 | Associate Scenic Design | Josh Zangen |
+| Associate Scenic Design by | Josh Zangen |
 | Associate Sound Design | David Bullard |
+| Associate Sound Design by | David Bullard |
 | Costume Design | Ann Hould Ward |
+| Costume Designer | Ann Hould Ward |
 | Hair Design | David H Lawrence |
+| Hair Designer | David H Lawrence |
 | Lighting Design | Brian MacDevitt |
+| Lighting Designer | Brian MacDevitt |
 | Make-Up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
 | Projection Design | Zachary Borovay |
+| Projection Designer | Zachary Borovay |
 | Scenic Design | David Gallo |
+| Scenic Designer | David Gallo |
 | Sound Design | Dan Moses Schreier |
+| Sound Designer | Dan Moses Schreier |
 | assistant hair designer | Jeannette Harrington |
 | assistant lighting designer | Peter Hoerburger |
 | associate costume designer | Sidney Shannon |
@@ -1214,7 +1347,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Rhoda Mayerson, Stacey Mindich |
-| Producer | Barbra Russell, Daryl Roth, Davis-Tolentino, Harvey Entertainment, John O'Boyle, Jordan Roth, Jujamcyn Theaters, Richie Jackson, Ricky Stevens, Ron Fierstein, Ron Sharpe |
+| Producer | Barbra Russell, Barbra Russell / Ron Sharpe, Daryl Roth, Davis-Tolentino, Harvey Entertainment, Harvey Entertainment / Ron Fierstein, John O'Boyle, John O'Boyle / Ricky Stevens / Davis-Tolentino, Jordan Roth, Jujamcyn Theaters, Richie Jackson, Ricky Stevens, Ron Fierstein, Ron Sharpe |
 | associate producer | Stacey Mindich |
 | producer | Ricky Stevens |
 | producer (in association with) | Rick Steiner |
@@ -1223,15 +1356,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Ashley Berman |
 | Assistant General Manager | Jake Hirzel |
 | Assistant Stage Manager | Heather Weiss |
 | Associate General Manager | Aaron Lustbader |
+| Automated Lighting Programmer | Timothy F Rogers |
 | Casting | Telsey + Company |
 | Company Manager | Penelope Daulton |
 | Dialect Coach | Deborah Hecht |
-| General Manager | Alan Wasser Associates |
+| General Manager | Alan Wasser, Alan Wasser Associates, Allan Williams |
 | General Press Representative | DKC/O&amp;M |
 | Marketing | Type A Marketing |
 | Music Preparation | Kaye Houston Music |
@@ -1261,14 +1395,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Acoustic bass | John Arbo |
 | Bass | John Arbo |
 | Cello | Susannah Chapman |
 | Concertmaster | Dale Stuckenbruck |
 | Percussion | Dean Witten |
 | Piano | Ethyl Will |
+| Timpani/Drum set/Mallet/Toys | Dean Witten |
 | Trumpet/Flugelhorn | Neil Balm |
 | Viola | Kenneth Burward Hoy |
 | Violin | Elizabeth Lim Dutton |
+| Violin 1/Concertmaster | Dale Stuckenbruck |
+| Violin 2 | Elizabeth Lim Dutton |
 | Woodwinds | Don McGeen, James Ercole |
 | acoustic bass | John Arbo |
 | cello | Susannah Chapman |
@@ -1362,6 +1500,7 @@ Jane and Ralph decide to marry in a simple City Hall ceremony. But Jane's mother
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Catered Affair](https://en.wikipedia.org/wiki/A_Catered_Affair) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/a-catered-affair-walter-kerr-theatre-vault-0000010034): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-catered-affair-466360): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

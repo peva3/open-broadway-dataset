@@ -596,6 +596,14 @@ people:
       role: "Assistant Choreographer"
       name: "Jeff Whiting"
       person_id: "54241"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Chris Peterson"
+      person_id: "17758"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Jeff Whiting"
+      person_id: "54241"
     - department: "design"
       role: "make-up designer"
       name: "Angelina Avallone"
@@ -769,43 +777,43 @@ people:
       name: "Angelina Avallone"
       person_id: "5008"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "David Peterson"
       person_id: "22136"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Scott Traugott"
       person_id: "99074"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "John Viesta"
       person_id: "58736"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Atkin Pace"
       person_id: "7542"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Thomas Peter Sarr"
       person_id: "104702"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Robert F Wolin"
       person_id: "94082"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Robert Martin"
       person_id: "94502"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Joel Silver"
       person_id: "56617"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Chris Reay"
       person_id: "ibdbp-chrisreay"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Keri Thibodeau"
       person_id: "63548"
   producers:
@@ -972,6 +980,12 @@ people:
     - role: "Press Representative"
       name: "Leslie Papa"
       person_id: "pbp-lesliepapa"
+    - role: "Moving Light Programmer"
+      name: "Josh Weitzman"
+      person_id: "60331"
+    - role: "Technical Supervisor"
+      name: "Neil Mazzella"
+      person_id: "84144"
     - role: "Casting"
       name: "Tara Rubin Casting"
       person_id: "103089"
@@ -1108,7 +1122,7 @@ people:
       chair: null
     - instrument: "Violins"
       performer: "Ashley Horne"
-      person_id: "pbp-ashleyhorne"
+      person_id: "ibdbp-ashleyhorne"
       chair: null
     - instrument: "Violins"
       performer: "Helen Kim"
@@ -2102,8 +2116,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Jeff Whiting |
 | Assistant Choreographer | Jeff Whiting |
 | Assistant Director | Scott Bishop |
+| Associate Choreographed by | Chris Peterson |
 | Associate Choreographer | Chris Peterson |
 | Associate Director | Steven Zweigbaum |
 | Choreographer | Susan Stroman |
@@ -2119,20 +2135,20 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Animations Designer | Joshua Frankel |
-| Assistant Costume Design | Robert Martin |
+| Assistant Costume Design by | Robert Martin |
 | Assistant Costume Designer | Robert J Martin |
-| Assistant Lighting Design | Chris Reay, Joel Silver, Keri Thibodeau |
+| Assistant Lighting Design by | Chris Reay, Joel Silver, Keri Thibodeau |
 | Assistant Lighting Designer | Christopher Reay, Joel Silver, Keri Thibodeau |
-| Assistant Scenic Design | Atkin Pace, Robert F Wolin, Thomas Peter Sarr |
+| Assistant Scenic Design by | Atkin Pace, Robert F Wolin, Thomas Peter Sarr |
 | Assistant Set Designer | Atkin Pace, Robert F Wolin, Thomas Peter Sarr |
 | Assistant Sound Designer/Programmer | Brian Hsieh |
 | Assistant to Wig Designer | Giovanna Calabretta |
 | Assistant to the Costume Designer | Brenda Abbandandolo, Cathy Parrott |
-| Associate Costume Design | Scott Traugott |
+| Associate Costume Design by | Scott Traugott |
 | Associate Costume Designer | Scott Traugott |
-| Associate Lighting Design | John Viesta |
+| Associate Lighting Design by | John Viesta |
 | Associate Lighting Designer | John Viesta |
-| Associate Scenic Design | David Peterson |
+| Associate Scenic Design by | David Peterson |
 | Associate Set Designer | David Peterson |
 | Costume Design | William Ivey Long |
 | Costume Designer | William Ivey Long |
@@ -2188,6 +2204,7 @@ No guest appearances recorded.
 | Dialect Coach | Deborah Hecht |
 | General Manager | Laura Green, Richard Frankel Productions |
 | General Press Representative | Barlow Hartman |
+| Moving Light Programmer | Josh Weitzman |
 | Music Preparation | Anixter Rice Music Services |
 | Musical Coordinator | John Miller |
 | Press Representative | Barlow Hartman Public Relations, Dennis Crowley, John Barlow, Leslie Papa, Michael Hartman, Michelle Bergmann |
@@ -2196,7 +2213,7 @@ No guest appearances recorded.
 | Promotions/Marketing | Broadway Print And+Mail |
 | Stage Manager | Ira Mont, Àra Marx |
 | Synthesizer Programmer | Randy Cohen |
-| Technical Supervisor | Hudson Theatrical Associates, Neil A Mazzella |
+| Technical Supervisor | Hudson Theatrical Associates, Neil A Mazzella, Neil Mazzella |
 | advertising | Inc. Spotco |
 | assistant stage manager | Àra Marx |
 | associate company manager | Bobby Driggers |

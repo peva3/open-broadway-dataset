@@ -370,7 +370,7 @@ people:
       name: "Kathie Lee Gifford"
       person_id: "62429"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Bruce Coughlin"
       person_id: "13145"
     - department: "music"
@@ -389,10 +389,6 @@ people:
       role: "Musical Director"
       name: "Joel Fram"
       person_id: "56577"
-    - department: "music"
-      role: "Associate Conductor"
-      name: "Alvin Hough"
-      person_id: "4096"
     - department: "writing"
       role: "bookwriter"
       name: "Kathie Lee Gifford"
@@ -437,6 +433,10 @@ people:
       role: "Marketing Director"
       name: "Thomas Mygatt"
       person_id: "pbp-thomasmygatt"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Barrett Martin"
+      person_id: "8494"
     - department: "design"
       role: "costume designer"
       name: "Gregory A Poplyk"
@@ -550,47 +550,47 @@ people:
       name: "Angelina Avallone"
       person_id: "5008"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Sara Jean Tosetti"
       person_id: "98633"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Peter Hoerburger"
       person_id: "89225"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Aaron Spivey"
       person_id: "504"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Tony Smolenski IV"
       person_id: "105969"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Melissa Shakun"
       person_id: "78116"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Sarah Cubbage"
       person_id: "98709"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Justin Hall"
       person_id: "61571"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Katie Irish"
       person_id: "62761"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Aaron Mastin"
       person_id: "pbp-aaronmastin"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Craig Stelzenmuller"
       person_id: "19997"
     - department: "design"
-      role: "Assistant Hair Design"
+      role: "Assistant Hair Design by"
       name: "Edward J Wilson"
       person_id: "28014"
   producers:
@@ -618,9 +618,6 @@ people:
     - role: "Executive Producer"
       name: "Jeffrey Finn"
       person_id: "54293"
-    - role: "Producer"
-      name: "Betsy & Dick DeVos"
-      person_id: "ibdbp-betsydickdevos"
   crew:
     - role: "Production Stage Manager"
       name: "Amber White"
@@ -682,6 +679,9 @@ people:
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
+    - role: "Musical Coordinator"
+      name: "Howard Joines"
+      person_id: "47447"
     - role: "Casting"
       name: "Tara Rubin Casting"
       person_id: "103089"
@@ -745,6 +745,10 @@ people:
     - instrument: "Keyboard Programming"
       performer: "Synthlink LLC"
       person_id: "pbp-synthlinkllc"
+      chair: null
+    - instrument: "Associate Conductor/Keyboard 1"
+      performer: "Alvin Hough"
+      person_id: "4096"
       chair: null
     - instrument: "Assistant Conductor/Keyboard 2"
       performer: "Matt Perri"
@@ -995,15 +999,15 @@ No guest appearances recorded.
 | Additional Vocal Arrangements | Paul Raiman |
 | Additional Vocal Arrangements by | Paul Raiman |
 | Assistant Conductor | Matthew Antonio Perri |
-| Associate Conductor | Alvin Hough, Alvin Hough Jr. |
+| Associate Conductor | Alvin Hough Jr. |
 | Composer | David Friedman, David Pomeranz |
 | Conductor | Joel Fram |
 | Dance and Incidental Music Arrangements | Sam Davis |
 | Incidental music arrangements by | Sam Davis |
 | Lyricist | Kathie Lee Gifford |
-| Music orchestrated by | Bruce Coughlin |
 | Musical Director | Joel Fram |
 | Orchestrations | Bruce Coughlin |
+| Orchestrator | Bruce Coughlin |
 | Vocal Arrangements | Joel Fram |
 | Vocal arrangements by | Joel Fram |
 | composer | David Pomeranz |
@@ -1015,6 +1019,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to the Choreographer | Paul McGill |
+| Associate Choreographed by | Barrett Martin |
 | Associate Choreographer | Barrett Martin |
 | Associate Director | Stephen Sposito |
 | Choreographer | Lorin Latarro |
@@ -1028,20 +1033,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Aaron Mastin, Justin Hall, Katie Irish, Sarah Cubbage |
+| Assistant Costume Design by | Aaron Mastin, Justin Hall, Katie Irish, Sarah Cubbage |
 | Assistant Costume Designer | Aaron Mastin, Justin Hall, Katie Irish, Sarah Cubbage |
-| Assistant Hair Design | Edward J Wilson |
-| Assistant Lighting Design | Craig Stelzenmuller |
+| Assistant Hair Design by | Edward J Wilson |
+| Assistant Lighting Design by | Craig Stelzenmuller |
 | Assistant Lighting Designer | Craig Stelzenmuller |
 | Assistant Make-up Designer | Robert Amodeo |
-| Assistant Scenic Design | Melissa Shakun |
+| Assistant Scenic Design by | Melissa Shakun |
 | Assistant Scenic Designer | Melissa Shakun |
 | Assistant Wig Designer | Edward J Wilson |
-| Associate Costume Design | Sara Jean Tosetti |
+| Associate Costume Design by | Sara Jean Tosetti |
 | Associate Costume Designer | Sara Jean Tosetti |
-| Associate Lighting Design | Aaron Spivey, Peter Hoerburger |
+| Associate Lighting Design by | Aaron Spivey, Peter Hoerburger |
 | Associate Lighting Designer | Aaron Spivey, Peter Hoerburger |
-| Associate Sound Design | Tony Smolenski IV |
+| Associate Sound Design by | Tony Smolenski IV |
 | Associate Sound Designer | Tony Smolenski IV |
 | Costume Design | Gregory A Poplyk |
 | Costume Designer | Gregory A Poplyk |
@@ -1065,7 +1070,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Jeffrey Finn |
-| Producer | Betsy & Dick DeVos, Betsy &amp; Dick DeVos, Cantinas Ranch Foundation, Foursquare Foundation, The Stand Up Group |
+| Producer | Betsy &amp; Dick DeVos, Cantinas Ranch Foundation, Foursquare Foundation, The Stand Up Group |
 | executive producer | Jeffrey Finn |
 | producer | The Stand Up Group |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1083,6 +1088,7 @@ No guest appearances recorded.
 | Dialect Coach | Stephen Gabis |
 | General Manager | Alan Wasser, Allan Williams, Mark D Shacket |
 | Marketing | Anne Rippey, Type A Marketing |
+| Musical Coordinator | Howard Joines |
 | Press Representative | Jeremy Shaffer, Marc Thibodeau, Michael S Borowski, The Publicity Office |
 | Production Manager | Juniper Street Productions |
 | Production Photographer | Jeremy Daniel |
@@ -1094,6 +1100,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor/Keyboard 2 | Matt Perri |
+| Associate Conductor/Keyboard 1 | Alvin Hough |
 | Bass | Brian Hamm |
 | Bass Trombone | Jennifer Wharton |
 | Cello | Summer Boggess |

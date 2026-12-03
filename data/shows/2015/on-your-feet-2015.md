@@ -467,6 +467,84 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Hector Maisonet"
+      person_id: "44907"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Michelle Alves"
+      person_id: "pbp-michellealves"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "José-Luis Lopez"
+      person_id: "pbp-joseluislopez"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Julio Monge"
+      person_id: "61321"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Christie Prades"
+      person_id: "pbp-christieprades"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jeremey Adam Rey"
+      person_id: "pbp-jeremeyadamrey"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Arianna Rosario"
+      person_id: "6526"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Julius Anthony Rubio"
+      person_id: "61325"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Gabriella Sorrentino"
+      person_id: "pbp-gabriellasorrentino"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Shani Talmor"
+      person_id: "pbp-shanitalmor"
+      covers: null
+      start: null
+      end: null
+    - character: "Emilio"
+      performer: "Danny Burgos"
+      person_id: "ibdbp-dannyburgos"
+      covers: null
+      start: null
+      end: null
+    - character: "Gloria Fajardo, Consuelo"
+      performer: "Yassmin Alers"
+      person_id: "112245"
+      covers: null
+      start: null
+      end: null
+    - character: "Emilio"
+      performer: "Jose Rosario, Jr."
+      person_id: "pbp-joserosariojr"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -534,6 +612,22 @@ people:
       role: "Additional Orchestrations"
       name: "Clay Ostwald"
       person_id: "18907"
+    - department: "music"
+      role: "Musical Director"
+      name: "Lon Hoyt"
+      person_id: "68464"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Gloria Estefan"
+      person_id: "41055"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Emilio Estefan"
+      person_id: "30657"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Alexander Dinelaris"
+      person_id: "2607"
     - department: "direction"
       role: "associate director"
       name: "Andy Senor Jr"
@@ -568,6 +662,14 @@ people:
       person_id: "73162"
     - department: "direction"
       role: "Associate Choreographer"
+      name: "Marcos Santana"
+      person_id: "72215"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Maria Torres"
+      person_id: "73162"
+    - department: "direction"
+      role: "Associate Choreographed by"
       name: "Marcos Santana"
       person_id: "72215"
     - department: "design"
@@ -649,7 +751,7 @@ people:
     - department: "design"
       role: "Assistant Set Designer"
       name: "Gaetane Bertol"
-      person_id: "pbp-gaetanebertol"
+      person_id: "ibdbp-gaetanebertol"
     - department: "design"
       role: "Assistant Costume Designer"
       name: "Tina McCartney"
@@ -670,6 +772,82 @@ people:
       role: "Assistant Sound Designer"
       name: "Josh Liebert"
       person_id: "60312"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Rockwell"
+      person_id: "22204"
+    - department: "design"
+      role: "Costume Designer"
+      name: "ESosa"
+      person_id: "26331"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Designer"
+      name: "SCK Sound Design"
+      person_id: "97722"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Darrel Maloney"
+      person_id: "21308"
+    - department: "design"
+      role: "Wig and Hair Design by"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Anne Ford Coates"
+      person_id: "5818"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Dick Jaris"
+      person_id: "23481"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Cathy Parrott"
+      person_id: "15524"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Anthony Pearson"
+      person_id: "6235"
+    - department: "design"
+      role: "Associate Projection Design by"
+      name: "Nicholas Hussong"
+      person_id: "pbp-nicholashussong"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "TJ Greenway"
+      person_id: "pbp-tjgreenway"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Gaetane Bertol"
+      person_id: "ibdbp-gaetanebertol"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Tina McCartney"
+      person_id: "pbp-tinamccartney"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Jessa-Raye Court"
+      person_id: "pbp-jessarayecourt"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Timothy Reed"
+      person_id: "105094"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Josh Liebert"
+      person_id: "60312"
+    - department: "design"
+      role: "Assistant Projection Design by"
+      name: "Joey Frangieh"
+      person_id: "pbp-joeyfrangieh"
+    - department: "design"
+      role: "Assistant Wig and Hair"
+      name: "Gretchen Androsavich"
+      person_id: "42058"
   producers:
     - role: "producer"
       name: "Bernie Yuman"
@@ -725,6 +903,12 @@ people:
     - role: "Producer"
       name: "Stella La Rue/Lawrence S. Toppall"
       person_id: "pbp-stellalaruelawrencestoppall"
+    - role: "Producer"
+      name: "REG • Grove"
+      person_id: "ibdbp-reggrove"
+    - role: "Producer"
+      name: "IPN / Albert Nocciolino"
+      person_id: "ibdbp-ipnalbertnocciolino"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -825,6 +1009,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Anthony CeFala"
       person_id: "pbp-anthonycefala"
+    - role: "Moving Light Programmer"
+      name: "David Arch"
+      person_id: "21499"
+    - role: "Production Supervisor"
+      name: "Theatersmith Associates LLC"
+      person_id: "103978"
+    - role: "Musical Coordinator"
+      name: "Patrick Vaccariello"
+      person_id: "87266"
+    - role: "Casting"
+      name: "Justin Huff, C.S.A."
+      person_id: "ibdbp-justinhuffcsa"
+    - role: "Press Representative"
+      name: "Vivacity Media Group"
+      person_id: "pbp-vivacitymediagroup"
+    - role: "Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Assistant Dance Captain"
+      name: "Hector Maisonet"
+      person_id: "44907"
   orchestra:
     - instrument: "Keyboard"
       performer: "Lon Hoyt"
@@ -877,6 +1082,18 @@ people:
     - instrument: "Guitar"
       performer: "JJ McGeehan"
       person_id: "49935"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Teddy Mullet"
+      person_id: "ibdbp-teddymullet"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Lon Hoyt"
+      person_id: "68464"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Clay Ostwald"
+      person_id: "18907"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -2105,10 +2322,13 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Emilio | Omar Lopez Cepero | Understudy/Swing |
+| Emilio | Danny Burgos | Understudy/Swing |
+| Emilio | Jose Rosario, Jr. | Understudy/Swing |
 | Emilio; Emilio | Eric Ulloa | Understudy/Swing |
 | Gloria | Genny Lis Padilla | Understudy/Swing |
 | Gloria | Linedy Genao | Understudy/Swing |
 | Gloria Fajardo | Doreen Montalvo | Understudy/Swing |
+| Gloria Fajardo, Consuelo | Yassmin Alers | Understudy/Swing |
 | Gloria Fajardo; Consuelo | Jennifer Sanchez | Understudy/Swing |
 | Little Gloria | Fabi Aguirre | Understudy/Swing |
 | Nayib; Young Emilio | Kevin Tellez | Understudy/Swing |
@@ -2116,6 +2336,16 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Natalie Caruncho | Understudy/Swing |
 | Swing | Héctor Juan Maisonet | Understudy/Swing |
 | Swing; Consuelo | Karmine Alers | Understudy/Swing |
+| Understudy/Swing | Hector Maisonet | Understudy/Swing |
+| Understudy/Swing | Julio Monge | Understudy/Swing |
+| Understudy/Swing | Julius Anthony Rubio | Understudy/Swing |
+| Understudy/Swing | Arianna Rosario | Understudy/Swing |
+| Understudy/Swing | Christie Prades | Understudy/Swing |
+| Understudy/Swing | Gabriella Sorrentino | Understudy/Swing |
+| Understudy/Swing | Jeremey Adam Rey | Understudy/Swing |
+| Understudy/Swing | José-Luis Lopez | Understudy/Swing |
+| Understudy/Swing | Michelle Alves | Understudy/Swing |
+| Understudy/Swing | Shani Talmor | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -2163,7 +2393,9 @@ No guest appearances recorded.
 | Dance Music Arrangements and Dance Orchestrations | Oscar Hernandez |
 | Music Director | Lon Hoyt |
 | Music Director of Miami Sound Machine | Jorge Casas |
+| Musical Director | Lon Hoyt |
 | Orchestrations | Emilio Estefan, Gloria Estefan |
+| Orchestrator | Emilio Estefan, Gloria Estefan |
 | additional orchestrations | Clay Ostwald |
 | dance arrangements and orchestrations | Oscar Hernandez |
 | music director | Lon Hoyt |
@@ -2174,6 +2406,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Marcos Santana, Maria Torres |
 | Associate Choreographer | Marcos Santana, Maria Torres |
 | Associate Director | Andy Señor |
 | Choreographer | Sergio Trujillo |
@@ -2187,23 +2420,40 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design by | Jessa-Raye Court, Tina McCartney |
 | Assistant Costume Designer | Jessa-Raye Court, Tina McCartney |
+| Assistant Lighting Design by | Timothy Reed |
 | Assistant Lighting Designer | Timothy Reed |
+| Assistant Projection Design by | Joey Frangieh |
 | Assistant Projection Designer | Joey Frangieh |
+| Assistant Scenic Design by | Gaetane Bertol, TJ Greenway |
 | Assistant Set Designer | Gaetane Bertol, TJ Greenway |
+| Assistant Sound Design by | Josh Liebert |
 | Assistant Sound Designer | Josh Liebert |
+| Assistant Wig and Hair | Gretchen Androsavich |
+| Associate Costume Design by | Cathy Parrott |
 | Associate Costume Designer | Cathy Parrott |
+| Associate Lighting Design by | Anthony Pearson |
 | Associate Lighting Designer | Anthony Pearson |
+| Associate Projection Design by | Nicholas Hussong |
 | Associate Projection Designer | Nicholas Hussong |
+| Associate Scenic Design by | Dick Jaris |
 | Associate Set Designer | Richard Jaris |
 | Associate Wig and Hair Designer | Liz Printz |
 | Co-Sound Designer | Andrew Keister |
 | Costume Design | Emilio Sosa |
+| Costume Designer | ESosa |
 | Lighting Design | Kenneth Posner |
+| Lighting Designer | Kenneth Posner |
+| Make-up Designer | Anne Ford Coates |
 | Projection Design | Darrel Maloney |
+| Projection Designer | Darrel Maloney |
 | Scenic Design | David Rockwell |
+| Scenic Designer | David Rockwell |
 | Sound Design | SCK Sound Design |
+| Sound Designer | SCK Sound Design |
 | Wig and Hair Design | Charles G LaPointe |
+| Wig and Hair Design by | Charles G LaPointe |
 | costume design | ESosa |
 | hair and wig design | Charles G LaPointe |
 | lighting design | Kenneth Posner |
@@ -2215,7 +2465,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Bernie Yuman, Broadway+Across+America, Caiola Productions, Catherine Adler, Estefan Enterprises, Inc., Eva Price, Grove • Reg, Independent Presenters Network/Albert Nocciolino, Iris Smith, James L Nederlander, Larry Hirschhorn/Double Gemini Productions, Marc David Levine/Burnt Umber Productions, Pittsburgh CLO, Roy Furman, Stella La Rue/Lawrence S. Toppall, Stewart F. Lane/Bonnie Comley, Terry Allen Kramer |
+| Producer | Bernie Yuman, Broadway+Across+America, Caiola Productions, Catherine Adler, Estefan Enterprises, Inc., Eva Price, Grove • Reg, IPN / Albert Nocciolino, Independent Presenters Network/Albert Nocciolino, Iris Smith, James L Nederlander, Larry Hirschhorn/Double Gemini Productions, Marc David Levine/Burnt Umber Productions, Pittsburgh CLO, REG • Grove, Roy Furman, Stella La Rue/Lawrence S. Toppall, Stewart F. Lane/Bonnie Comley, Terry Allen Kramer |
 | producer | Bernie Yuman |
 
 ## Stage Crew
@@ -2223,22 +2473,25 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne |
-| Assistant Dance Captain | Héctor Juan Maisonet |
+| Assistant Dance Captain | Hector Maisonet, Héctor Juan Maisonet |
 | Assistant Stage Manager | Anthony CeFala, Shannon Hammons |
 | Assistant Synthesizer Programmer | Jeremy King |
 | Associate Company Manager | Mandy Tate |
 | Associate Synthesizer Programmer | Taylor Williams |
-| Casting | Justin Huff, Telsey + Company |
+| Casting | Justin Huff, Justin Huff, C.S.A., Telsey + Company |
 | Company Manager | Bobby Driggers |
 | Dance Captain | Natalie Caruncho |
 | Digital Marketing | Situation Interactive |
 | General Manager | The Charlotte Wilcox Company |
 | General Press Representative | Vivacity Media Group |
+| Marketing | Serino Coyne |
+| Moving Light Programmer | David Arch |
 | Music Preparation | JoAnn Kane Music Service, Mark Graham, Russell Bartmus |
-| Press Representative | Brittnee Walker, Leslie Papa, Whitney Holden Gore |
+| Musical Coordinator | Patrick Vaccariello |
+| Press Representative | Brittnee Walker, Leslie Papa, Vivacity Media Group, Whitney Holden Gore |
 | Production Photographer | Matthew Murphy |
 | Production Stage Manager | Thomas Recktenwald |
-| Production Supervisor | Full Stage Productions, LLC |
+| Production Supervisor | Full Stage Productions, LLC, Theatersmith Associates LLC |
 | Stage Manager | Mary Macleod |
 | Synthesizer Programmer | Randy Cohen, Randy Cohen Keyboards |
 | assistant stage manager | Shannon Hammons |
@@ -2257,9 +2510,10 @@ No guest appearances recorded.
 | Drums | Olbin Burgos |
 | Guitar | JJ McGeehan, Paul Livant |
 | Keyboard | Clay Ostwald, Lon Hoyt |
+| Keyboards | Clay Ostwald, Lon Hoyt |
 | Percussion | Edwin Bonilla, Javier Diaz |
 | Reeds | David Fernandez, Tom Timko |
-| Trombone | Teddy Mulet |
+| Trombone | Teddy Mulet, Teddy Mullet |
 | Trumpet | Barry Danielian, Manuel Ruiz |
 
 ## Other Credits
@@ -2356,6 +2610,7 @@ Get in the groove with this smash-hit Broadway musical fiesta! Infused with the 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [On Your Feet](https://en.wikipedia.org/wiki/On_Your_Feet) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/on-your-feet-497820): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

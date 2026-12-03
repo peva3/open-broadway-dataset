@@ -359,13 +359,29 @@ people:
       name: "Campbell Young"
       person_id: "14109"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Scenic Design by"
+      name: "Christine Peters"
+      person_id: "17964"
+    - department: "design"
+      role: "Associate Costume Design by"
       name: "Daryl Stone"
       person_id: "21369"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Philip Rosenberg"
       person_id: "89833"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Jake DeGroot"
+      person_id: "51086"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Jeremy Lee"
+      person_id: "54741"
+    - department: "design"
+      role: "Associate Hair Design by"
+      name: "Luc Verschueren"
+      person_id: "69730"
   producers:
     - role: "producer"
       name: "Barbara Whitman"
@@ -422,16 +438,16 @@ people:
       name: "Arielle Tepper Madover"
       person_id: "6542"
     - role: "Producer"
-      name: "Neal Street Productions/Matthew Byam Shaw"
+      name: "Neal Street Productions / Matthew Byam Shaw"
       person_id: "ibdbp-nealstreetproductionsmatthewbyamshaw"
     - role: "Producer"
-      name: "Jean Doumanian/Ruth Hendel"
+      name: "Jean Doumanian / Ruth Hendel"
       person_id: "ibdbp-jeandoumanianruthhendel"
     - role: "Producer"
-      name: "David Binder/CarlWend Productions/Spring Sirkin"
+      name: "David Binder / CarlWend Productions / Spring Sirkin"
       person_id: "ibdbp-davidbindercarlwendproductionsspringsirkin"
     - role: "Producer"
-      name: "Daryl Roth/James L. Nederlander/Chase Mishkin"
+      name: "Daryl Roth / James L. Nederlander / Chase Mishkin"
       person_id: "ibdbp-darylrothjameslnederlanderchasemishkin"
   crew:
     - role: "general manager"
@@ -985,11 +1001,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Costume Design | Daryl A Stone, Daryl Stone |
+| Associate Costume Design | Daryl A Stone |
+| Associate Costume Design by | Daryl Stone |
 | Associate Hair Design | Luc Verschueren |
-| Associate Lighting Design | Jake DeGroot, Philip Rosenberg, Philip S Rosenberg |
+| Associate Hair Design by | Luc Verschueren |
+| Associate Lighting Design | Jake DeGroot, Philip S Rosenberg |
+| Associate Lighting Design by | Jake DeGroot, Philip Rosenberg |
 | Associate Scenic Design | Christine Peters |
+| Associate Scenic Design by | Christine Peters |
 | Associate Sound Design | Jeremy Lee |
+| Associate Sound Design by | Jeremy Lee |
 | Costume Design | Anthony Ward |
 | Hair Design | Campbell Young Associates |
 | Hair Designer | Campbell Young |
@@ -1012,7 +1033,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Arielle Tepper, Arielle Tepper Madover, Barbara Whitman, CarlWend Productions, Caro Newling, Chase Mishkin, Daryl Roth, Daryl Roth/James L. Nederlander/Chase Mishkin, David Binder, David Binder/CarlWend Productions/Spring Sirkin, Debra Black, James L Nederlander, Jean Doumanian, Jean Doumanian/Ruth Hendel, Matthew Byam Shaw, Neal Street Productions, Neal Street Productions/Matthew Byam Shaw, Ruth Hendel, Scott M. Delman, Spring Sirkin |
+| Producer | Arielle Tepper, Arielle Tepper Madover, Barbara Whitman, CarlWend Productions, Caro Newling, Chase Mishkin, Daryl Roth, Daryl Roth / James L. Nederlander / Chase Mishkin, David Binder, David Binder / CarlWend Productions / Spring Sirkin, Debra Black, James L Nederlander, Jean Doumanian, Jean Doumanian / Ruth Hendel, Matthew Byam Shaw, Neal Street Productions, Neal Street Productions / Matthew Byam Shaw, Ruth Hendel, Scott M. Delman, Spring Sirkin |
 | producer | Barbara Whitman |
 | producer (original) | The Donmar Warehouse |
 

@@ -280,19 +280,19 @@ people:
       name: "Darron L West"
       person_id: "21339"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Kacie Hultgren"
       person_id: "61681"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Richard Schurkamp"
       person_id: "93127"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Jake DeGroot"
       person_id: "51086"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Charles Coes"
       person_id: "16096"
   producers:
@@ -702,13 +702,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Richard Schurkamp |
+| Assistant Costume Design by | Richard Schurkamp |
 | Assistant Costume Designer | Richard Schurkamp |
-| Assistant Lighting Design | Jake DeGroot |
+| Assistant Lighting Design by | Jake DeGroot |
 | Assistant Lighting Designer | Jake DeGroot |
-| Assistant Scenic Design | Kacie Hultgren |
+| Assistant Scenic Design by | Kacie Hultgren |
 | Assistant Scenic Designer | Kacie Hultgren |
-| Assistant Sound Design | Charles Coes |
+| Assistant Sound Design by | Charles Coes |
 | Assistant Sound Designer | Charles Coes |
 | Costume Design | Rita Ryack |
 | Costume Designer | Rita Ryack |

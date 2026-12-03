@@ -467,6 +467,10 @@ people:
       name: "Andrew Lippa"
       person_id: "4749"
     - department: "music"
+      role: "Associate Musical Director"
+      name: "Shawn Gough"
+      person_id: "99588"
+    - department: "music"
       role: "Additional orchestrations by"
       name: "Bruce Coughlin"
       person_id: "13145"
@@ -526,6 +530,14 @@ people:
       role: "Fight Director"
       name: "Thomas Schall"
       person_id: "104739"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Chris Peterson"
+      person_id: "17758"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Jeff Whiting"
+      person_id: "54241"
     - department: "design"
       role: "make-up designer"
       name: "Angelina Avallone"
@@ -715,55 +727,55 @@ people:
       name: "Angelina Avallone"
       person_id: "5008"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Frank McCullough"
       person_id: "35747"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "David Kaley"
       person_id: "21897"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Caroline Chao"
       person_id: "14905"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Jason Strangfeld"
       person_id: "53194"
     - department: "design"
-      role: "Associate Hair and Wig Design"
+      role: "Associate Hair and Wig Design by"
       name: "Edward J Wilson"
       person_id: "28014"
     - department: "design"
-      role: "Associate Hair and Wig Design"
+      role: "Associate Hair and Wig Design by"
       name: "Giovanna Calabretta"
       person_id: "40659"
     - department: "design"
-      role: "Associate Make-Up Design"
+      role: "Associate Make-Up Design by"
       name: "Jorge Vargas"
       person_id: "59289"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Lauren Alvarez"
       person_id: "65057"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Stephen Davan"
       person_id: "101239"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Sarah Cubbage"
       person_id: "98709"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Heather Graff"
       person_id: "44858"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Sean Foote"
       person_id: "99129"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Joshua Millican"
       person_id: "ibdbp-joshuamillican"
   producers:
@@ -804,7 +816,7 @@ people:
       name: "Stage Entertainment USA, Inc."
       person_id: "ibdbp-stageentertainmentusainc"
     - role: "Producer"
-      name: "Broadway Across America/Rich Entertainment Group"
+      name: "Broadway Across America / Rich Entertainment Group"
       person_id: "ibdbp-broadwayacrossamericarichentertainmentgroup"
   crew:
     - role: "general manager"
@@ -915,6 +927,12 @@ people:
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
+    - role: "Musical Coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
+    - role: "Synthesizer Programmer"
+      name: "James Abbott"
+      person_id: "51145"
     - role: "Press Representative"
       name: "The Hartman Group"
       person_id: "103794"
@@ -1361,6 +1379,7 @@ No guest appearances recorded.
 | Additional orchestrations by | Bruce Coughlin |
 | Associate Conductor | Shawn Gough |
 | Associate Music Director | Shawn Gough |
+| Associate Musical Director | Shawn Gough |
 | Composer | Andrew Lippa |
 | Conductor | Mary Mitchell Campbell |
 | Dance Music Arrangements | Sam Davis |
@@ -1385,7 +1404,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Jeff Whiting |
 | Assistant Choreographer | Jeff Whiting |
+| Associate Choreographed by | Chris Peterson |
 | Associate Choreographer | Chris Peterson |
 | Associate Director | Jeff Whiting |
 | Choreographer | Susan Stroman |
@@ -1401,24 +1422,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Sarah Cubbage |
+| Assistant Costume Design by | Sarah Cubbage |
 | Assistant Costume Designer | Sarah Cubbage |
-| Assistant Lighting Design | Heather Graff |
+| Assistant Lighting Design by | Heather Graff |
 | Assistant Lighting Designer | Heather Graff |
-| Assistant Scenic Design | Lauren Alvarez, Stephen Davan |
+| Assistant Scenic Design by | Lauren Alvarez, Stephen Davan |
 | Assistant Scenic Designer | Lauren Alvarez, Stephen Davan |
-| Assistant Sound Design | Joshua Millican, Sean Foote |
+| Assistant Sound Design by | Joshua Millican, Sean Foote |
 | Assistant Sound Designer | Josh Millican, Sean Foote |
-| Associate Costume Design | David Kaley |
+| Associate Costume Design by | David Kaley |
 | Associate Costume Designer | David Kaley |
-| Associate Hair and Wig Design | Edward J Wilson, Giovanna Calabretta |
-| Associate Lighting Design | Caroline Chao |
+| Associate Hair and Wig Design by | Edward J Wilson, Giovanna Calabretta |
+| Associate Lighting Design by | Caroline Chao |
 | Associate Lighting Designer | Caroline Chao |
-| Associate Make-Up Design | Jorge Vargas |
+| Associate Make-Up Design by | Jorge Vargas |
 | Associate Make-up Designer | Jorge Vargas |
-| Associate Scenic Design | Frank McCullough |
+| Associate Scenic Design by | Frank McCullough |
 | Associate Scenic Designer | Frank McCullough |
-| Associate Sound Design | Jason Strangfeld |
+| Associate Sound Design by | Jason Strangfeld |
 | Associate Sound Designer | Jason Strangfeld |
 | Associate Wig & Hair Designer | Edward J Wilson, Giovanna Calabretta |
 | Costume Design | William Ivey Long |
@@ -1458,7 +1479,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Broadway Across America/Rich Entertainment Group, Broadway+Across+America, Bruce Cohen, Dan Jinks, Edward Walson, James L Nederlander, John Domo, Rich Entertainment Group, Roy Furman, Stage Entertainment, Stage Entertainment USA, Inc. |
+| Producer | Broadway Across America / Rich Entertainment Group, Broadway+Across+America, Bruce Cohen, Dan Jinks, Edward Walson, James L Nederlander, John Domo, Rich Entertainment Group, Roy Furman, Stage Entertainment, Stage Entertainment USA, Inc. |
 | producer | Harvey Weinstein |
 | producer (in association with) | Columbia Pictures |
 
@@ -1480,12 +1501,13 @@ No guest appearances recorded.
 | Interactive Marketing | SPOTCo, Inc. |
 | Marketing | SPOTCo, Inc. |
 | Music Preparation | Kaye Houston Music |
+| Musical Coordinator | Michael Keller |
 | Press Representative | Colgan McNeil, Michael Hartman, The Hartman Group, Wayne Wolfe |
 | Production Manager | Aurora Productions |
 | Production Photographer | Paul Kolnik |
 | Production Supervisor | Joshua Halperin |
 | Stage Manager | Jason Brouillard |
-| Synthesizer Programmer | Jim Abbott |
+| Synthesizer Programmer | James Abbott, Jim Abbott |
 | assistant company manager | Katie Pope |
 | assistant stage manager | Rachel Miller Davis |
 | casting | Tara Rubin Casting C.S.A. |

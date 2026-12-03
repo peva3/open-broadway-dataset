@@ -277,7 +277,7 @@ people:
     - department: "design"
       role: "Associate Scenic Designer"
       name: "David Swayze"
-      person_id: "pbp-davidswayze"
+      person_id: "ibdbp-davidswayze"
     - department: "design"
       role: "Associate Costume Designer"
       name: "Cherie Trotter"
@@ -315,15 +315,15 @@ people:
       name: "Michael Clark"
       person_id: "78539"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "David Swayze"
-      person_id: "pbp-davidswayze"
+      person_id: "ibdbp-davidswayze"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Cherie Trotter"
       person_id: "17478"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Robert Charles Vallance"
       person_id: "95034"
     - department: "design"
@@ -367,9 +367,6 @@ people:
     - role: "Associate Producer"
       name: "Alexander Fraser"
       person_id: "2620"
-    - role: "Associate Producer"
-      name: "Ken Denison"
-      person_id: "pbp-kendenison"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -458,12 +455,24 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Technical Supervisor"
+      name: "Elliot Bertoni"
+      person_id: "ibdbp-elliotbertoni"
+    - role: "Technical Supervisor"
+      name: "Jarid Sumner"
+      person_id: "ibdbp-jaridsumner"
+    - role: "Assistant to Mr. Aukin"
+      name: "Kelly McGrath"
+      person_id: "63099"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
     - role: "Casting"
       name: "Ilene Starger C.S.A."
       person_id: "48134"
+    - role: "Dialect Coach"
+      name: "Elizabeth A Smith"
+      person_id: "29475"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
@@ -747,14 +756,14 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Lighting Designer | Penny Jacobus |
 | Assistant Sound Designer | Duncan Edwards |
-| Associate Costume Design | Cherie Trotter |
+| Associate Costume Design by | Cherie Trotter |
 | Associate Costume Designer | Cherie Trotter |
-| Associate Scenic Design | David Swayze |
+| Associate Scenic Design by | David Swayze |
 | Associate Scenic Designer | David Swayze |
 | Costume Design | Santo Loquasto |
 | Costume Designer | Santo Loquasto |
 | Hair and Wig Design | Robert Charles Vallance |
-| Hair and Wig Design by | Robert Charles Vallance |
+| Hair and Wig Designer | Robert Charles Vallance |
 | Lighting Design | James F Ingalls |
 | Lighting Designer | James F Ingalls |
 | Projection Design | Michael Clark |
@@ -776,7 +785,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Alexander Fraser, Ken Denison |
+| Associate Producer | Alexander Fraser |
 | MTC Executive Producer | Barry Grove |
 | Producer | ACT Productions, Bob Boyett, David Aukin, Joan Stein, Manhattan+Theatre+Club, Steve Martin, Waxman Williams Entertainment |
 | associate producer | Alexander Fraser |
@@ -789,17 +798,18 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Stuart Levy |
+| Assistant to Mr. Aukin | Kelly McGrath |
 | Associate Company Manager | Heidi Neven |
 | Associate General Manager | David Auster |
 | Casting | Ilene Starger, Ilene Starger C.S.A. |
 | Company Manager | Elie Landau |
-| Dialect Coach | Elizabeth Smith |
+| Dialect Coach | Elizabeth A Smith, Elizabeth Smith |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Aperture Public Relations |
 | Press Representative | Adrian Bryan Brown, Adriana Douzos, Boneau  Bryan Brown, Susanne Tighe |
 | Production Stage Manager | Arthur Gaffin |
 | Stage Manager | David Sugarman |
-| Technical Supervisor | Tech Production Services, Inc. |
+| Technical Supervisor | Elliot Bertoni, Jarid Sumner, Tech Production Services, Inc. |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Stuart Levy |
 | assistant to mr. aukin | Kelly McGrath |

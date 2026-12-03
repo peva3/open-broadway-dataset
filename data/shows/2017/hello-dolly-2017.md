@@ -627,7 +627,7 @@ people:
       name: "Jerry Herman"
       person_id: "54944"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Larry Hochman"
       person_id: "64720"
     - department: "music"
@@ -687,13 +687,17 @@ people:
       name: "Jason A. Sparks"
       person_id: "pbp-jasonasparks"
     - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Sara Edwards"
+      person_id: "98621"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Jason Sparks"
+      person_id: "53191"
+    - department: "direction"
       role: "Original Production Directed and Choreographed by"
       name: "Gower Champion"
       person_id: "41384"
-    - department: "direction"
-      role: "Assistant Choreographer"
-      name: "Jason Sparks"
-      person_id: "53191"
     - department: "design"
       role: "hair, wigs and makeup design"
       name: "Campbell Young Associates"
@@ -775,7 +779,7 @@ people:
       name: "Scott Lehrer"
       person_id: "99012"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Campbell Young Associates"
       person_id: "14111"
     - department: "design"
@@ -783,31 +787,31 @@ people:
       name: "Campbell Young Associates"
       person_id: "14111"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Evan Adamson"
       person_id: "pbp-evanadamson"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Jisun Kim"
       person_id: "55734"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Matthew Pachtman"
       person_id: "76749"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Anthony Pearson"
       person_id: "6235"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Alex Neumann"
       person_id: "2527"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Antje Ellermann"
       person_id: "6288"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Coby Chasman-Beck"
       person_id: "ibdbp-cobychasmanbeck"
   producers:
@@ -919,9 +923,6 @@ people:
     - role: "Producer"
       name: "The John Gore Organization"
       person_id: "ibdbp-thejohngoreorganization"
-    - role: "Producer"
-      name: "Jay Alix & Una Jackman"
-      person_id: "ibdbp-jayalixunajackman"
   crew:
     - role: "casting"
       name: "Telsey + Company"
@@ -1004,15 +1005,18 @@ people:
     - role: "Press Representative"
       name: "Aaron Meier"
       person_id: "491"
+    - role: "Moving Light Programmer"
+      name: "Alex Fogel"
+      person_id: "2486"
     - role: "General Manager"
       name: "Joey+Parnes+Productions"
       person_id: "56666"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "Casting"
       name: "Craig Burns CSA"
       person_id: "19956"
-    - role: "Press Representative"
-      name: "DKC/O&M"
-      person_id: "ibdbp-dkcom"
     - role: "Advertising"
       name: "BLT Communications, Inc."
       person_id: "ibdbp-bltcommunicationsinc"
@@ -1147,6 +1151,10 @@ people:
     - instrument: "Trombone"
       performer: "Joseph Barati"
       person_id: "ibdbp-josephbarati"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Philip Payton"
+      person_id: "pbp-philippayton"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -2369,10 +2377,10 @@ No guest appearances recorded.
 | Composer | Jerry Herman |
 | Conductor | Andy Einhorn, Justin Hornback |
 | Lyricist | Jerry Herman |
-| Music orchestrated by | Larry Hochman |
 | Musical Director | Andy Einhorn |
 | Musical Supervisor | Andy Einhorn |
 | Orchestration | Larry Hochman |
+| Orchestrator | Larry Hochman |
 | Vocal arrangements by | Don Pippin |
 | composer/lyricist (additional) | Charles Strouse |
 | dance arranger | Glen Kelly |
@@ -2385,7 +2393,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Choreographer | Jason A. Sparks, Jason Sparks |
+| Assistant Choreographed by | Jason Sparks |
+| Assistant Choreographer | Jason A. Sparks |
+| Associate Choreographed by | Sara Edwards |
 | Associate Choreographer | Sara Edwards |
 | Associate Director | Stephen Edlund |
 | Choreographer | Warren Carlyle |
@@ -2399,20 +2409,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Coby Chasman-Beck |
+| Assistant Lighting Design by | Coby Chasman-Beck |
 | Assistant Lighting Designer | Jacob Chasman-Beck |
-| Assistant Scenic Design | Antje Ellermann |
+| Assistant Scenic Design by | Antje Ellermann |
 | Assistant Scenic Designer | Antje Ellermann |
-| Associate Costume Design | Matthew Pachtman |
+| Associate Costume Design by | Matthew Pachtman |
 | Associate Costume Designer | Matthew Pachtman |
-| Associate Lighting Design | Anthony Pearson |
+| Associate Lighting Design by | Anthony Pearson |
 | Associate Lighting Designer | Anthony Pearson |
-| Associate Scenic Design | Evan Adamson, Jisun Kim |
+| Associate Scenic Design by | Evan Adamson, Jisun Kim |
 | Associate Scenic Designer | Evan Adamson, Jisun Kim |
-| Associate Sound Design | Alex Neumann |
+| Associate Sound Design by | Alex Neumann |
 | Associate Sound Designer | Alex Neumann |
 | Costume Designer | Santo Loquasto |
-| Hair and Wig Design by | Campbell Young Associates |
+| Hair and Wig Designer | Campbell Young Associates |
 | Hair, Wigs & Make Up Design | Campbell Young Associates |
 | Lighting Design | Natasha Katz |
 | Lighting Designer | Natasha Katz |
@@ -2433,7 +2443,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Jillian Robbins, Tom Ishizuka |
 | Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
-| Producer | Al Nocciolino, Anita Waxman, Barbara Freitag, Daryl Roth, Eli Bush, Eric Falkenstein, Heni Koenigsberg, Independent Presenters Network, James L Nederlander, Jane Bergère, Jay Alix & Una Jackman, Jay Alix &amp; Una Jackman, John Gore Organization, John Mara, Jr. &amp; Benjamin Simpson, Len Blavatnik, Peter May, Roger Berlind, Roy Furman, Ruth Hendel, Scott M. Delman, Scott Rudin, Seth A. Goldstein, Spring Sirkin, Stephanie P McClelland, Terry Allen Kramer, The Araca Group, The John Gore Organization, Universal Stage Productions, Universal Theatrical Group, Wendy Federman, William Berlind |
+| Producer | Al Nocciolino, Anita Waxman, Barbara Freitag, Daryl Roth, Eli Bush, Eric Falkenstein, Heni Koenigsberg, Independent Presenters Network, James L Nederlander, Jane Bergère, Jay Alix &amp; Una Jackman, John Gore Organization, John Mara, Jr. &amp; Benjamin Simpson, Len Blavatnik, Peter May, Roger Berlind, Roy Furman, Ruth Hendel, Scott M. Delman, Scott Rudin, Seth A. Goldstein, Spring Sirkin, Stephanie P McClelland, Terry Allen Kramer, The Araca Group, The John Gore Organization, Universal Stage Productions, Universal Theatrical Group, Wendy Federman, William Berlind |
 | producer | Anita Waxman |
 
 ## Stage Crew
@@ -2450,7 +2460,9 @@ No guest appearances recorded.
 | Dance Captain | Elizabeth Earley, Michaeljon Slinger |
 | General Manager | Joey+Parnes+Productions |
 | General Press Representative | DKC/O&amp;M |
-| Press Representative | Aaron Meier, Andy Snyder, Bill Coyle, DKC/O&M, Marie Bshara, Matthew Troillett, Rick Miramontez, Scott Braun |
+| Moving Light Programmer | Alex Fogel |
+| Musical Coordinator | John Miller |
+| Press Representative | Aaron Meier, Andy Snyder, Bill Coyle, Marie Bshara, Matthew Troillett, Rick Miramontez, Scott Braun |
 | Production Manager | Aurora Productions |
 | Production Photographer | Julieta Cervantes |
 | Production Stage Manager | Laurie Goldfeder, William Joseph Barnes |
@@ -2463,6 +2475,7 @@ No guest appearances recorded.
 | --- | --- |
 | Acoustic Bass | Mark Vanderpoel |
 | Cello | Michael Haas, Sarah Seiver, Summer Boggess |
+| Concert Master | Philip Payton |
 | Concertmaster | Philip Payton, Sarah Zun |
 | Drums | Buddy Williams |
 | Guitar/Banjo | Scott Kuney |

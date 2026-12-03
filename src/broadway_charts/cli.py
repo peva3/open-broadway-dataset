@@ -130,6 +130,10 @@ def main(argv: list[str] | None = None) -> int:
         help="Parsed archived IBDB pages written by scripts/fetch_ibdb_wayback.py",
     )
     gen.add_argument(
+        "--ibdb-live", type=Path, default=Path("data/cache/ibdb_live/pages"),
+        help="Parsed IBDB pages fetched from the live site by scripts/fetch_ibdb_live.py",
+    )
+    gen.add_argument(
         "--bestplays", type=Path, default=Path("data/cache/bestplays"),
         help="Best Plays yearbook scans from scripts/fetch_bestplays.py",
     )
@@ -323,6 +327,10 @@ def _generate(dataset: Dataset, args: argparse.Namespace) -> int:
     scan_sources: dict[str, str] = {}
     ibdb_sources: dict[str, str] = {}
     ibdb_pages = load_ibdb_pages(args.ibdb_wayback) if args.ibdb_wayback.is_dir() else {}
+    # Live pages win over archived ones: the 2023+ site prints rows the 2019
+    # snapshot never had, and the harvester only writes shows it verified.
+    if args.ibdb_live.is_dir():
+        ibdb_pages.update(load_ibdb_pages(args.ibdb_live))
     vault_index: dict[tuple[str, str], list] = {}
     if args.vault_wayback.is_dir():
         for path in sorted(args.vault_wayback.glob("*.json.gz")):

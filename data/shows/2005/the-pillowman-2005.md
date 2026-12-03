@@ -288,9 +288,13 @@ people:
       name: "Paul Arditti"
       person_id: "87427"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Orit Carroll"
       person_id: "ibdbp-oritcarroll"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Nancy Thun"
+      person_id: "83600"
     - department: "design"
       role: "Scenic Design Assistant"
       name: "Tobin Ost"
@@ -303,6 +307,18 @@ people:
       role: "Associate Costume Design"
       name: "Irene Bohan"
       person_id: "48397"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Jason Lyons"
+      person_id: "53155"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Rachel Eichorn"
+      person_id: "90838"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Christopher Cronin"
+      person_id: "18047"
     - department: "design"
       role: "Make-up Designer"
       name: "Angelina Avallone"
@@ -420,9 +436,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
-    - role: "General Manager"
-      name: "Nina Lannan Associates"
-      person_id: "pbp-ninalannanassociates"
+    - role: "Associate General Manager"
+      name: "Maggie Edelman"
+      person_id: "71623"
     - role: "Company Manager"
       name: "Leslie A Glassburn"
       person_id: "66634"
@@ -987,13 +1003,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Design | Rachel Eichorn |
+| Assistant Lighting Design by | Rachel Eichorn |
 | Assistant Scenic Design | Tobin Ost |
 | Associate Costume Design | Brian Russman, Irene Bohan |
 | Associate Costume Design (UK) | Irene Bohan |
 | Associate Costume Design (US) | Brian Russman |
 | Associate Lighting Design | Jason Lyons |
-| Associate Scenic Design | Nancy Thun, Orit Carroll, Orit Jacoby Carroll |
+| Associate Lighting Design by | Jason Lyons |
+| Associate Scenic Design | Nancy Thun, Orit Jacoby Carroll |
+| Associate Scenic Design by | Nancy Thun, Orit Carroll |
 | Associate Sound Design | Christopher Cronin |
+| Associate Sound Design by | Christopher Cronin |
 | Costume Design | Scott Pask |
 | Costume Designer | Scott Pask |
 | Lighting Design | Brian MacDevitt |
@@ -1034,10 +1054,11 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Stage Manager | Thea Bradshaw Gillies, Thea Bradshaw Scott |
+| Associate General Manager | Maggie Edelman |
 | Casting | Jim Carnahan |
 | Company Manager | Leslie A Glassburn |
 | Fight Captain | Rick Holmes |
-| General Manager | Nina Lannan, Nina Lannan Associates |
+| General Manager | Nina Lannan |
 | General Press Representative | Barlow Hartman |
 | Marketing | HHC Marketing |
 | Press Representative | Barlow Hartman Public Relations, Dennis Crowley |

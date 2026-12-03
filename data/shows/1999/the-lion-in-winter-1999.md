@@ -306,9 +306,21 @@ people:
       name: "Mark Bennett"
       person_id: "74580"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Tracy Christensen"
+      person_id: "106065"
+    - department: "design"
+      role: "Assistant to the Lighting Designer"
+      name: "Alexandra Pontone"
+      person_id: "2762"
+    - department: "design"
+      role: "Assistant to the Sound Designer"
+      name: "Michael Creason"
+      person_id: "78555"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -374,6 +386,9 @@ people:
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -620,10 +635,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Costume Designer | Tracy Christensen |
+| Assistant to the Lighting Designer | Alexandra Pontone |
+| Assistant to the Sound Designer | Michael Creason |
 | Costume Design | Michael Krass |
 | Costume Designer | Michael Krass |
 | Hair Design | Paul Huntley |
-| Hair and Wig Design by | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Kenneth Posner |
 | Lighting Designer | Kenneth Posner |
 | Scenic Designer | David Gallo |
@@ -652,6 +670,7 @@ No music credits recorded.
 | General Press Representative | Aperture Public Relations |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Chris Boneau, Erin Dunn, Jackie Green, Johnny Woodnal |
 | Production Manager | Michael Curry |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Gary Mickelson |
 | Stage Manager | Becky Garrett |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

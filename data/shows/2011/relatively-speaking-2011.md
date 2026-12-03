@@ -277,19 +277,19 @@ people:
       name: "Carl Casella"
       person_id: "14242"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Jenny B Sawyers"
       person_id: "54639"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "John Viesta"
       person_id: "58736"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Erika Ingrid Lilienthal"
       person_id: "ibdbp-erikaingridlilienthal"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Josh Liebert"
       person_id: "60312"
   producers:
@@ -323,9 +323,6 @@ people:
     - role: "Producer"
       name: "Roy Furman"
       person_id: "96532"
-    - role: "Associate Producer"
-      name: "The Weinstein Company"
-      person_id: "103957"
   crew:
     - role: "production manager"
       name: "Aurora Productions"
@@ -630,10 +627,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Erika Ingrid Lilienthal |
-| Assistant Sound Design | Josh Liebert |
-| Associate Lighting Design | John Viesta |
-| Associate Scenic Design | Jenny B Sawyers |
+| Assistant Costume Design by | Erika Ingrid Lilienthal |
+| Assistant Sound Design by | Josh Liebert |
+| Associate Lighting Design by | John Viesta |
+| Associate Scenic Design by | Jenny B Sawyers |
 | Costume Designer | Donna Zakowska |
 | Lighting Designer | Kenneth Posner |
 | Scenic Designer | Santo Loquasto |
@@ -651,7 +648,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | The Weinstein Company |
 | Producer | Daveed D. Frazier, Edward Walson, Julian Schlossberg, LeRoy Schecter, Letty Aronson, Roy Furman, Tom Sherak |
 | associate producer | The Weinstein Company |
 | producer | Julian Schlossberg |

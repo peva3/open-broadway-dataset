@@ -274,11 +274,11 @@ people:
       name: "Sue Wilmington"
       person_id: "101954"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Scott Traugott"
       person_id: "99074"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Philip Heckman"
       person_id: "89741"
     - department: "design"
@@ -286,7 +286,7 @@ people:
       name: "Mark Henderson"
       person_id: "74662"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Daniel Walker"
       person_id: "pbp-danielwalker"
     - department: "design"
@@ -294,7 +294,7 @@ people:
       name: "Neil Alexander"
       person_id: "84095"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Christopher Cronin"
       person_id: "18047"
   producers:
@@ -737,13 +737,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Philip Heckman |
+| Assistant Costume Design by | Philip Heckman |
 | Assistant Costume Designer | Philip Heckman |
-| Associate Costume Design | Scott Traugott |
+| Associate Costume Design by | Scott Traugott |
 | Associate Costume Designer | Scott Traugott |
-| Associate Lighting Design | Daniel Walker |
+| Associate Lighting Design by | Daniel Walker |
 | Associate Lighting Designer | Daniel L. Walker |
-| Associate Sound Design | Christopher Cronin |
+| Associate Sound Design by | Christopher Cronin |
 | Associate Sound Designer | Christopher Cronin |
 | Costume Design | Sue Wilmington |
 | Costume Designer | Sue Wilmington |

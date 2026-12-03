@@ -93,6 +93,12 @@ people:
     - role: "General Manager"
       name: "Dodger Management Group (Sally Campbell Morse, Robert C. Strickstein)"
       person_id: "ibdbp-dodgermanagementgroupsallycampbellmorserobertcstrickstein"
+    - role: "Technical Supervisor"
+      name: "Tech Production Services, Inc."
+      person_id: "pbp-techproductionservicesinc"
+    - role: "Production Coordinator"
+      name: "Staci Levine"
+      person_id: "100754"
     - role: "General Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -240,6 +246,8 @@ No producing and management credits recorded.
 | General Manager | Dodger Management Group (Sally Campbell Morse, Robert C. Strickstein) |
 | General Press Representative | Boneau  Bryan Brown |
 | Marketing | Dodger Marketing |
+| Production Coordinator | Staci Levine |
+| Technical Supervisor | Tech Production Services, Inc. |
 | production coordinator | Staci Levine |
 
 ## Orchestra

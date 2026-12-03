@@ -106,9 +106,17 @@ people:
       name: "Jill Bc Du Boff"
       person_id: "55367"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Michael Matthews"
       person_id: "78945"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Michael Matthews"
+      person_id: "78945"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "John Petrafesa"
+      person_id: "58335"
   producers:
     - role: "producer"
       name: "Anne Strickland Squadron"
@@ -136,10 +144,10 @@ people:
       person_id: "79261"
     - role: "Associate Producer"
       name: "David Friedson"
-      person_id: "ibdbp-davidfriedson"
+      person_id: "pbp-davidfriedson"
     - role: "Associate Producer"
       name: "Adam Friedson"
-      person_id: "ibdbp-adamfriedson"
+      person_id: "pbp-adamfriedson"
     - role: "Associate Producer"
       name: "Allen Spivak"
       person_id: "3817"
@@ -210,9 +218,6 @@ people:
     - role: "Advertising"
       name: "rave!"
       person_id: "ibdbp-rave"
-    - role: "General Press Representative"
-      name: "Bill Evans +Associates"
-      person_id: "11121"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -343,8 +348,10 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Design | Michael Matthews |
-| Assistant Scenic Design | Michael Matthews |
+| Assistant Lighting Design by | Michael Matthews |
+| Assistant Scenic Design by | Michael Matthews |
 | Assistant Sound Design | John Petrafesa |
+| Assistant Sound Design by | John Petrafesa |
 | Lighting Design | Peter R Feuchtwanger |
 | Lighting Designer | Peter R Feuchtwanger |
 | Scenic Design | Peter R Feuchtwanger |
@@ -377,7 +384,7 @@ No music credits recorded.
 | Assistant Production Supervisor | Michael Matthews |
 | Company Manager | Jonathan Shulman |
 | General Manager | Eric Krebs, Eric Krebs Theatrical Management, Inc., Jonathan Shulman |
-| General Press Representative | Bill Evans, Bill Evans +Associates |
+| General Press Representative | Bill Evans |
 | Press Representative | Jim Randolph |
 | Production Coordinator | David Hatton |
 | Production Supervisor | PRF Productions, Peter R Feuchtwanger |

@@ -287,7 +287,7 @@ people:
       name: "Adam Cork"
       person_id: "766"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "David Brian Brown"
       person_id: "21564"
     - department: "design"
@@ -295,23 +295,23 @@ people:
       name: "Brian Strumwasser"
       person_id: "12957"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Ross Edwards"
       person_id: "pbp-rossedwards"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Leon Dobkowski"
       person_id: "66196"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Ken Elliott"
       person_id: "63155"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Ed Chapman"
       person_id: "pbp-edchapman"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Chris Cronin"
       person_id: "17689"
   producers:
@@ -397,6 +397,9 @@ people:
     - role: "General Manager, Roundabout Theatre Company"
       name: "Sydney Beers"
       person_id: "102516"
+    - role: "Moving Light Programmer"
+      name: "Kevin Wilson"
+      person_id: "63728"
     - role: "\"Travesties\" General Manager"
       name: "Denise Cooper"
       person_id: "22954"
@@ -409,9 +412,6 @@ people:
     - role: "Casting"
       name: "Jillian Cimini, C.S.A."
       person_id: "ibdbp-jillianciminicsa"
-    - role: "Press Representative"
-      name: "Polk  Co"
-      person_id: "90270"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
@@ -810,17 +810,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Costume Design | Leon Dobkowski |
+| Associate Costume Design by | Leon Dobkowski |
 | Associate Costume Designer | Leon Dobkowski |
-| Associate Lighting Design | Ken Elliott |
+| Associate Lighting Design by | Ken Elliott |
 | Associate Lighting Designer | Ken Elliott |
-| Associate Scenic Design | Ross Edwards |
+| Associate Scenic Design by | Ross Edwards |
 | Associate Scenic Designer | Ross Edwards |
-| Associate Sound Design | Chris Cronin, Ed Chapman |
+| Associate Sound Design by | Chris Cronin, Ed Chapman |
 | Associate Sound Designer | Christopher Cronin, Ed Chapman |
 | Costume Designer | Tim Hatley |
 | Hair & Wig Design | David Brian Brown |
-| Hair and Wig Design by | David Brian Brown |
+| Hair and Wig Designer | David Brian Brown |
 | Lighting Design | Neil Austin |
 | Lighting Designer | Neil Austin |
 | Make-up Designer | Brian Strumwasser |
@@ -858,7 +858,8 @@ No music credits recorded.
 | General Manager, Roundabout Theatre Company | Sydney Beers |
 | General Press Representative | Polk &amp; Co. |
 | Interactive Marketing | Situation Interactive |
-| Press Representative | Jeffrey Fauver, Jessica Johnson, Maral Chouljian, Matt Polk, Polk  Co |
+| Moving Light Programmer | Kevin Wilson |
+| Press Representative | Jeffrey Fauver, Jessica Johnson, Maral Chouljian, Matt Polk |
 | Production Manager | Aurora Productions |
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | Bess Marie Glorioso |

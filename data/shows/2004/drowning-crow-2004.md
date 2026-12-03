@@ -412,31 +412,31 @@ people:
       name: "Dan Moses Schreier"
       person_id: "20711"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Ken Larson"
       person_id: "pbp-kenlarson"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Dan Kucher"
       person_id: "pbp-dankucher"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Josh Zangen"
       person_id: "60336"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Michael McAleer"
       person_id: "78950"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "John McKernon"
       person_id: "58124"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Tony Smolenski IV"
       person_id: "105969"
     - department: "design"
-      role: "Assistant Wig Design"
+      role: "Assistant Wig Design by"
       name: "Tom Watson"
       person_id: "105667"
     - department: "design"
@@ -744,17 +744,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Michael McAleer |
+| Assistant Costume Design by | Michael McAleer |
 | Assistant Costume Designer | Michael McAleer |
-| Assistant Lighting Design | John McKernon |
+| Assistant Lighting Design by | John McKernon |
 | Assistant Lighting Designer | John McKernon |
-| Assistant Scenic Design | Dan Kucher, Josh Zangen, Ken Larson |
+| Assistant Scenic Design by | Dan Kucher, Josh Zangen, Ken Larson |
 | Assistant Set Designer | Josh Zangen, Ken Larson |
 | Assistant Set Designers | Dan Kucher |
-| Assistant Sound Design | Tony Smolenski IV |
+| Assistant Sound Design by | Tony Smolenski IV |
 | Assistant Sound Designer | Tony Smolenski IV |
 | Assistant Video Designer | Miranda Hardy |
-| Assistant Wig Design | Tom Watson |
+| Assistant Wig Design by | Tom Watson |
 | Costume Design | Paul Tazewell |
 | Costume Designer | Paul Tazewell |
 | Lighting Design | Ken Billington |

@@ -413,7 +413,7 @@ people:
       name: "Ann Duquesnay"
       person_id: "5255"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Daryl Waters"
       person_id: "21371"
     - department: "music"
@@ -432,6 +432,10 @@ people:
       role: "Book Writer"
       name: "Reg E. Gaines"
       person_id: "pbp-regegaines"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Shelby Jiggetts"
+      person_id: "99672"
     - department: "direction"
       role: "director"
       name: "George C Wolfe"
@@ -529,6 +533,10 @@ people:
       name: "Andrew Keister"
       person_id: "4733"
     - department: "design"
+      role: "Scenic Designer"
+      name: "Riccardo Hernandez"
+      person_id: "92430"
+    - department: "design"
       role: "Costume Designer"
       name: "Paul Tazewell"
       person_id: "88040"
@@ -552,6 +560,10 @@ people:
       role: "Additional Sound Design"
       name: "Jon Weston"
       person_id: "59075"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Edward Pierce"
+      person_id: "28208"
     - department: "design"
       role: "Projection Programmer"
       name: "Paul Vershbow"
@@ -681,6 +693,9 @@ people:
     - role: "Company Manager"
       name: "Judith Drasner"
       person_id: "60687"
+    - role: "Assistant Company Manager"
+      name: "Percy Gibson"
+      person_id: "88855"
     - role: "NYSF Casting"
       name: "Heidi Griffiths, C.S.A."
       person_id: "ibdbp-heidigriffithscsa"
@@ -718,6 +733,10 @@ people:
     - instrument: "Trumpet"
       performer: "David Rogers"
       person_id: "22205"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Zane Paul"
+      person_id: "112517"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1904,9 +1923,9 @@ No guest appearances recorded.
 | Conductor | Zane Mark |
 | Lyricist | Ann Duquesnay, George C Wolfe, Reg E. Gaines |
 | Music Orchestrator | Daryl Waters |
-| Music orchestrated by | Daryl Waters |
 | Musical Director | Zane Mark |
 | Musical Supervisor | Daryl Waters |
+| Orchestrator | Daryl Waters |
 | Vocal Arrangements | Ann Duquesnay |
 | Vocal arrangements by | Ann Duquesnay |
 | composer | Daryl Waters |
@@ -1936,6 +1955,7 @@ No guest appearances recorded.
 | Assistant Sound Design | Andrew Keister |
 | Assistant to Scenic Designer | Paula Sjoblom |
 | Associate Scenic Design | Edward Pierce |
+| Associate Scenic Design by | Edward Pierce |
 | Costume Design | Paul Tazewell |
 | Costume Designer | Paul Tazewell |
 | Lighting Design | Jules Fisher, Peggy Eisenhauer |
@@ -1944,6 +1964,7 @@ No guest appearances recorded.
 | Projection Designer | Batwin & Robin Productions, Inc. |
 | Projection Programmer | Paul Vershbow |
 | Scenic Design | Riccardo Hernandez |
+| Scenic Designer | Riccardo Hernandez |
 | Sound Design | Dan Moses Schreier |
 | Sound Designer | Dan Moses Schreier |
 | Wig Design | Bettie Rogers |
@@ -1971,7 +1992,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
-| Assistant Company Manager | James King |
+| Assistant Company Manager | James King, Percy Gibson |
 | Assistant Dance Captain | Jason Samuels, Marshall L. Davis Jr. |
 | Company Manager | Judith Drasner, Kim Sellon |
 | Dance Captain | Baakari Wilder, Derick K Grant |
@@ -2004,7 +2025,7 @@ No guest appearances recorded.
 | Drums | Leroy Clouden |
 | Guitar/Harmonica | Vince Henry |
 | Keyboards | Lafayette Harris, Zane Mark |
-| Reeds | Zane Paul Zacharoff |
+| Reeds | Zane Paul, Zane Paul Zacharoff |
 | Trumpet | David Rogers |
 
 ## Other Credits

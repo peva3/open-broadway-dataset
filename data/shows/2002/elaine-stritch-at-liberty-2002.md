@@ -62,7 +62,7 @@ people:
       name: "Jonathan Tunick"
       person_id: "59210"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Jonathan Tunick"
       person_id: "59210"
     - department: "writing"
@@ -149,6 +149,10 @@ people:
       role: "Associate Lighting Designer"
       name: "Scott Davis"
       person_id: "98954"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Riccardo Hernandez"
+      person_id: "92430"
     - department: "design"
       role: "Costume Designer"
       name: "Paul Tazewell"
@@ -288,6 +292,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "James D Latus"
       person_id: "51382"
+    - role: "Music Contractor"
+      name: "Seymour Red Press"
+      person_id: "99389"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
@@ -356,13 +363,9 @@ people:
       performer: "Richard Heckman"
       person_id: "ibdbp-richardheckman"
       chair: null
-    - instrument: "Drums & Percussion"
+    - instrument: "Percussion"
       performer: "Willard Miller"
       person_id: "110114"
-      chair: null
-    - instrument: "Piano provided by"
-      performer: "Steinway & Sons"
-      person_id: "ibdbp-steinwaysons"
       chair: null
   replacements: []
   guest_appearances: []
@@ -676,9 +679,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Conductor | Rob Bowman |
-| Music orchestrated by | Jonathan Tunick |
 | Musical Director | Rob Bowman |
 | Orchestrations | Jonathan Tunick |
+| Orchestrator | Jonathan Tunick |
 | lyricist | Richard A Whiting |
 | orchestrator | Jonathan Tunick |
 
@@ -705,6 +708,7 @@ No guest appearances recorded.
 | Make-Up Design | Bella Botier |
 | Make-up Designer | Bella Botier |
 | Scenic Design | Riccardo Hernandez |
+| Scenic Designer | Riccardo Hernandez |
 | Sound Design | ACME Sound Partners |
 | Sound Designer | ACME Sound Partners |
 | costume designer | Paul Tazewell |
@@ -737,6 +741,7 @@ No guest appearances recorded.
 | Creative Consultant | Larry Grossman |
 | General Manager | Snug Harbor Productions, Steven Chaikelson |
 | Marketing | The Walton Group |
+| Music Contractor | Seymour Red Press |
 | Musical Coordinator | Seymour Red Press |
 | Press Representative | Carol R Fineman |
 | Production Stage Manager | Rick Steiger |
@@ -759,10 +764,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Bass | Louis Bruno |
-| Drums & Percussion | Willard Miller |
 | Drums/Percussion | Billy Miller |
+| Percussion | Willard Miller |
 | Piano | Rob Bowman |
-| Piano provided by | Steinway & Sons |
 | Trombone | John Gale |
 | Trumpet | Kamau Adilifu, Stu Satalof |
 | Woodwinds | John Campo, Les Scott, Richard Heckman, Rick Heckman |

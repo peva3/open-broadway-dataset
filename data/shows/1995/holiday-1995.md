@@ -339,9 +339,6 @@ people:
     - role: "Press Representative"
       name: "Jeffrey Richards Associates"
       person_id: "54339"
-    - role: "Advertising"
-      name: "LeDonne, Wilner, & Weiner, Inc."
-      person_id: "ibdbp-ledonnewilnerweinerinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -594,7 +591,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
 | Assistant to Mr. Holder | Karen Spahn |
 | Assistant to Mr. McLane | Blake Burba |
 | Assistant to Mr. Pakledinaz | Michael Zecker, Michelle Sampson |

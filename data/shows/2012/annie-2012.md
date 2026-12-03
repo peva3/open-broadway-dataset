@@ -650,7 +650,7 @@ people:
       name: "Martin Charnin"
       person_id: "75230"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Michael Starobin"
       person_id: "79203"
     - department: "music"
@@ -729,6 +729,10 @@ people:
       role: "Associate Director"
       name: "Wes Grantom"
       person_id: "109733"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Rachel Bress"
+      person_id: "90831"
     - department: "design"
       role: "make-up designer"
       name: "Ashley Ryan"
@@ -894,43 +898,43 @@ people:
       name: "Wendall K Harrington"
       person_id: "109666"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Rod Lemmond"
       person_id: "95261"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Tricia Barsamian"
       person_id: "106162"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Michael P Jones"
       person_id: "79038"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Cody Spencer"
       person_id: "19254"
     - department: "design"
-      role: "Associate Projection Design"
+      role: "Associate Projection Design by"
       name: "Daniel Brodie"
       person_id: "20870"
     - department: "design"
-      role: "Associate Projection Design"
+      role: "Associate Projection Design by"
       name: "Michael Clark"
       person_id: "78539"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Rebecca Lasky"
       person_id: "91878"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Anna Lacivita"
       person_id: "pbp-annalacivita"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Carolyn Wong"
       person_id: "15072"
     - department: "design"
-      role: "Assistant Make-Up Design"
+      role: "Assistant Make-Up Design by"
       name: "Eli Aguirre"
       person_id: "29295"
     - department: "design"
@@ -983,6 +987,12 @@ people:
     - role: "Producer"
       name: "Arielle Tepper Madover"
       person_id: "6542"
+    - role: "Producer"
+      name: "Jane Bergère / Daryl Roth"
+      person_id: "ibdbp-janebergeredarylroth"
+    - role: "Producer"
+      name: "Eva Price / Christina Papagjika"
+      person_id: "ibdbp-evapricechristinapapagjika"
     - role: "Executive Producer"
       name: "101 Productions, Ltd."
       person_id: "pbp-101productionsltd"
@@ -1116,9 +1126,21 @@ people:
     - role: "Press Representative"
       name: "Michelle Farabaugh"
       person_id: "pbp-michellefarabaugh"
+    - role: "Moving Light Programmer"
+      name: "Richard Tyndall"
+      person_id: "93215"
+    - role: "Associate Company Manager"
+      name: "Roseanna M Sharrow"
+      person_id: "96254"
     - role: "Production Manager"
       name: "David Benken"
       person_id: "21536"
+    - role: "Musical Coordinator"
+      name: "Patrick Vaccariello"
+      person_id: "87266"
+    - role: "Music Preparation"
+      name: "Emily Grishman Music Preparation / Katharine Edmonds / Emily Grishman"
+      person_id: "ibdbp-emilygrishmanmusicpreparationkatharineedmondsemilygrishman"
     - role: "Casting"
       name: "Patrick Goodwin C.S.A."
       person_id: "87185"
@@ -1937,9 +1959,9 @@ No guest appearances recorded.
 | Dance Music Arrangements | Alex Lacamoire |
 | Lyricist | Martin Charnin |
 | Music Director | Todd Ellison |
-| Music orchestrated by | Michael Starobin |
 | Musical Director | Todd Ellison |
 | Orchestrations | Michael Starobin |
+| Orchestrator | Michael Starobin |
 | Vocal Arrangements | Todd Ellison |
 | Vocal arrangements by | Todd Ellison |
 | composer | Charles Strouse |
@@ -1952,6 +1974,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Rachel Bress |
 | Associate Choreographer | Rachel Bress |
 | Associate Director | Mark Schneider, Wes Grantom |
 | Choreographer | Andy Blankenbuehler |
@@ -1967,22 +1990,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Anna Lacivita, Rebecca Lasky |
+| Assistant Costume Design by | Anna Lacivita, Rebecca Lasky |
 | Assistant Costume Designer | Anna Lacivita, Becky Lasky |
-| Assistant Lighting Design | Carolyn Wong |
+| Assistant Lighting Design by | Carolyn Wong |
 | Assistant Lighting Designer | Carolyn Wong |
-| Assistant Make-Up Design | Eli Aguirre |
+| Assistant Make-Up Design by | Eli Aguirre |
 | Assistant Make-Up Designer | Elias Aguirre |
 | Assistant Scenic Designer | Amanda Stephens |
-| Associate Costume Design | Tricia Barsamian |
+| Associate Costume Design by | Tricia Barsamian |
 | Associate Costume Designer | Tricia Barsamian |
-| Associate Lighting Design | Michael P Jones |
+| Associate Lighting Design by | Michael P Jones |
 | Associate Lighting Designer | Michael Jones |
-| Associate Projection Design | Daniel Brodie, Michael Clark |
+| Associate Projection Design by | Daniel Brodie, Michael Clark |
 | Associate Projection Designer | Daniel Brodie, Michael Clark |
-| Associate Scenic Design | Rod Lemmond |
+| Associate Scenic Design by | Rod Lemmond |
 | Associate Scenic Designer | Rod Lemmond |
-| Associate Sound Design | Cody Spencer |
+| Associate Sound Design by | Cody Spencer |
 | Associate Sound Designer | Cody Spencer |
 | Costume Design | Susan Hilferty |
 | Costume Designer | Susan Hilferty |
@@ -2021,7 +2044,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | 101 Productions, Ltd. |
-| Producer | Arielle Tepper, Arielle Tepper Madover, Christina Papagjika, Daryl Roth, Debbie Bisno, Eva Price, James M Nederlander, Jane Bergère, Roger Berlind, Roger Horchow, Roy Furman, Sally Horchow, Stacey Mindich |
+| Producer | Arielle Tepper, Arielle Tepper Madover, Christina Papagjika, Daryl Roth, Debbie Bisno, Eva Price, Eva Price / Christina Papagjika, James M Nederlander, Jane Bergère, Jane Bergère / Daryl Roth, Roger Berlind, Roger Horchow, Roy Furman, Sally Horchow, Stacey Mindich |
 | executive producer | Ltd. 101 Productions |
 | producer | Daryl Roth |
 
@@ -2032,7 +2055,7 @@ No guest appearances recorded.
 | Advertising | Serino Coyne |
 | Assistant Company Manager | Mike McLinden |
 | Assistant Stage Manager | Derric Nolte, Mary Kathryn Flynt, Scott Rowen |
-| Associate Company Manager | Roseanna Sharrow |
+| Associate Company Manager | Roseanna M Sharrow, Roseanna Sharrow |
 | Casting | Patrick Goodwin, Patrick Goodwin C.S.A., Telsey + Company |
 | Company Manager | Heidi Neven |
 | Dance Captain | David Rossetti |
@@ -2040,6 +2063,9 @@ No guest appearances recorded.
 | General Press Representative | Aperture Public Relations |
 | Interactive Marketing | Situation Interactive |
 | Marketing | bdb+marketing |
+| Moving Light Programmer | Richard Tyndall |
+| Music Preparation | Emily Grishman Music Preparation / Katharine Edmonds / Emily Grishman |
+| Musical Coordinator | Patrick Vaccariello |
 | Press Associate | Christine Olver, Jim Byk |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Christine Olver, Emily Meagher, Jim Byk, Michelle Farabaugh |
 | Production Manager | David Benken |

@@ -169,6 +169,10 @@ people:
       role: "Musical Director"
       name: "Jason Michael Webb"
       person_id: "53163"
+    - department: "music"
+      role: "Associate Musical Director"
+      name: "Justin Hornback"
+      person_id: "pbp-justinhornback"
     - department: "writing"
       role: "playwright"
       name: "Tarell Alvin McCraney"
@@ -241,6 +245,10 @@ people:
       role: "Choreographer"
       name: "Camille A Brown"
       person_id: "14073"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Rickey Tripp"
+      person_id: "93371"
     - department: "direction"
       role: "MTC Director of Production"
       name: "Joshua Helman"
@@ -338,23 +346,23 @@ people:
       name: "Cookie Jordan"
       person_id: "19665"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Tim McMath"
       person_id: "pbp-timmcmath"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Evan Prizant"
       person_id: "pbp-evanprizant"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Sun Hee Kil"
       person_id: "pbp-sunheekil"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Bradlee Ward"
       person_id: "ibdbp-bradleeward"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Ethan Steimel"
       person_id: "pbp-ethansteimel"
   producers:
@@ -431,6 +439,12 @@ people:
     - role: "Production Photographer"
       name: "Matthew Murphy"
       person_id: "pbp-matthewmurphy"
+    - role: "Lighting Programmer"
+      name: "John Wilson"
+      person_id: "58843"
+    - role: "Assistant Production Manager"
+      name: "Danielle Campbell"
+      person_id: "ibdbp-daniellecampbell"
     - role: "Production Stage Manager"
       name: "Narda E Alcorn"
       person_id: "83700"
@@ -837,6 +851,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Music Director | Justin Hornback |
+| Associate Musical Director | Justin Hornback |
 | Musical Director | Jason Michael Webb |
 
 ## Direction and Choreography
@@ -844,6 +859,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Artistic Director, Manhattan Theatre Club | Lynne Meadow |
+| Associate Choreographed by | Rickey Tripp |
 | Associate Choreographer | Rickey Tripp |
 | Associate Director | Susanna Wolk |
 | Choreographer | Camille A Brown |
@@ -868,13 +884,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Ethan Steimel |
+| Assistant Lighting Design by | Ethan Steimel |
 | Assistant Lighting Designer | Ethan Steimel |
-| Associate Costume Design | Evan Prizant |
+| Associate Costume Design by | Evan Prizant |
 | Associate Costume Designer | Evan Prizant |
-| Associate Scenic Design | Tim McMath |
+| Associate Scenic Design by | Tim McMath |
 | Associate Scenic Designer | Tim McMath |
-| Associate Sound Design | Bradlee Ward, Sun Hee Kil |
+| Associate Sound Design by | Bradlee Ward, Sun Hee Kil |
 | Associate Sound Designer | Brad Ward, Sun Hee Kil |
 | Costume Designer | David Zinn |
 | Hair & Make-Up Design | Cookie Jordan |
@@ -908,12 +924,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne |
+| Assistant Production Manager | Danielle Campbell |
 | Associate General Manager | Lindsey Sag |
 | Casting | Kelly Gillespie, Nancy Piccione |
 | Company Manager | Robert Carroll |
 | Dance Captain | Jonathan Burke |
 | General Manager | Florie Seery |
 | General Press Representative | Amy Kass, Aperture Public Relations, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
+| Lighting Programmer | John Wilson |
 | Press Representative | Boneau  Bryan Brown |
 | Production Manager | Celeste Lagrotteria |
 | Production Photographer | Matthew Murphy |

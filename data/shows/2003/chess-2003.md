@@ -1210,6 +1210,10 @@ people:
       name: "Benny Andersson"
       person_id: "pbp-bennyandersson"
     - department: "music"
+      role: "Composer"
+      name: "Björn Ulvaeus"
+      person_id: "pbp-bjornulvaeus"
+    - department: "music"
       role: "Lyricist"
       name: "Tim Rice"
       person_id: "104990"
@@ -1417,6 +1421,9 @@ people:
     - role: "Stage Manager"
       name: "Kenneth McGee"
       person_id: "ibdbp-kennethmcgee"
+    - role: "Musical Coordinator"
+      name: "Charles Gordon"
+      person_id: "16364"
     - role: "General Press Representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
@@ -1518,7 +1525,7 @@ people:
       chair: null
     - instrument: "Violin"
       performer: "Ashley Horne"
-      person_id: "pbp-ashleyhorne"
+      person_id: "ibdbp-ashleyhorne"
       chair: null
     - instrument: "Violin"
       performer: "Blair Lawhead"
@@ -1798,7 +1805,7 @@ No guest appearances recorded.
 | Additional Orchestrations | Jesse C Vargas |
 | Assistant Musical Director | Jesse C Vargas |
 | Associate Musical Director | Steve Marzullo |
-| Composer | Benny Andersson |
+| Composer | Benny Andersson, Björn Ulvaeus |
 | Conductor | Seth Rudetsky |
 | Lyricist | Tim Rice |
 | Music Director | Seth Rudetsky |
@@ -1862,6 +1869,7 @@ No guest appearances recorded.
 | Assistant to Costume Coordinator | Derek Moreno |
 | General Press Representative | Barlow Hartman, Barlow Hartman Public Relations |
 | Music Preparation | Jesse C Vargas |
+| Musical Coordinator | Charles Gordon |
 | Press Representative | John Barlow, Michael Hartman |
 | Production Stage Manager | Sherry Cohen |
 | Stage Manager | Beverly Jenkins, James Valletti, Jenny Dewar, Kenneth J McGee, Kenneth McGee, Mahlon Kruse, Marci Glotzer, Stephen Gruse, Stephen R Gruse |

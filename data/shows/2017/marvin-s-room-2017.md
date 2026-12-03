@@ -283,7 +283,7 @@ people:
       name: "Daniel Kluger"
       person_id: "20970"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Leah J Loukas"
       person_id: "65498"
     - department: "design"
@@ -291,27 +291,27 @@ people:
       name: "Leah J Loukas"
       person_id: "65498"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Daniel C. Soule"
       person_id: "ibdbp-danielcsoule"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Matthew Pachtman"
       person_id: "76749"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Jon Goldman"
       person_id: "59031"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Lee Kinney"
       person_id: "pbp-leekinney"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Grace Laubacher"
       person_id: "pbp-gracelaubacher"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "You-Shin Chen"
       person_id: "pbp-youshinchen"
   producers:
@@ -376,6 +376,9 @@ people:
     - role: "General Manager, Roundabout Theatre Company"
       name: "Sydney Beers"
       person_id: "102516"
+    - role: "Lighting Programmer"
+      name: "Marc Polimeni"
+      person_id: "72042"
     - role: "\"Marvin's Room\" General Manager"
       name: "Denise Cooper"
       person_id: "22954"
@@ -388,9 +391,6 @@ people:
     - role: "Casting"
       name: "Carrie Gardner C.S.A."
       person_id: "15108"
-    - role: "Press Representative"
-      name: "Polk  Co"
-      person_id: "90270"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
@@ -606,20 +606,20 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Hair and Makeup Designer | Dana Ferger |
-| Assistant Scenic Design | Grace Laubacher, You-Shin Chen |
+| Assistant Scenic Design by | Grace Laubacher, You-Shin Chen |
 | Assistant Set Designer | Grace Laubacher, You-Shin Chen |
-| Associate Costume Design | Matthew Pachtman |
+| Associate Costume Design by | Matthew Pachtman |
 | Associate Costume Designer | Matthew Pachtman |
-| Associate Lighting Design | Jon Goldman |
+| Associate Lighting Design by | Jon Goldman |
 | Associate Lighting Designer | Jon Goldman |
-| Associate Scenic Design | Daniel C. Soule |
+| Associate Scenic Design by | Daniel C. Soule |
 | Associate Set Designer | Daniel Soule |
-| Associate Sound Design | Lee Kinney |
+| Associate Sound Design by | Lee Kinney |
 | Associate Sound Designer | Lee Kinney |
 | Costume Design | Jessica Pabst |
 | Costume Designer | Jessica Pabst |
 | Hair and Wig Design | Leah J Loukas |
-| Hair and Wig Design by | Leah J Loukas |
+| Hair and Wig Designer | Leah J Loukas |
 | Lighting Design | Japhy Weideman |
 | Lighting Designer | Japhy Weideman |
 | Make-up Designer | Leah J Loukas |
@@ -654,7 +654,8 @@ No music credits recorded.
 | General Manager, Roundabout Theatre Company | Sydney Beers |
 | General Press Representative | Polk &amp; Co. |
 | Interactive Marketing | Situation Interactive |
-| Press Representative | Jeffrey Fauver, Jessica Johnson, Maral Chouljian, Matt Polk, Polk  Co |
+| Lighting Programmer | Marc Polimeni |
+| Press Representative | Jeffrey Fauver, Jessica Johnson, Maral Chouljian, Matt Polk |
 | Production Manager | Aurora Productions |
 | Production Photographer | Joan Marcus |
 | Production Properties Supervisor | Matthew Hodges |

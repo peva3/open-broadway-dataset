@@ -433,12 +433,21 @@ people:
     - role: "Promotions"
       name: "Scott Walton Communications"
       person_id: "99079"
+    - role: "Technical Supervisor"
+      name: "Tech Production Services, Inc."
+      person_id: "pbp-techproductionservicesinc"
+    - role: "Technical Supervisor"
+      name: "Elliot Bertoni"
+      person_id: "ibdbp-elliotbertoni"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
+    - role: "Publicity and"
+      name: "Scott Walton Communications"
+      person_id: "99079"
   orchestra:
     - instrument: "cello"
       performer: "Dino Quarleri"
@@ -1041,7 +1050,9 @@ No guest appearances recorded.
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Chris Boneau, Jackie Green, John Wimbs, Stephen Pitalo |
 | Production Manager | Mark Gilmore |
 | Promotions | Scott Walton Communications, TMG - The Marketing Group |
+| Publicity and | Scott Walton Communications |
 | Stage Manager | Jorge González |
+| Technical Supervisor | Elliot Bertoni, Tech Production Services, Inc. |
 | advertising | Inc. Serino Coyne |
 | company manager | Miguel Barreiro |
 | general manager | Richard Frankel Productions |

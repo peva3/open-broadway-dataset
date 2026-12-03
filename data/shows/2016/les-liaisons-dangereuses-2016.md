@@ -255,10 +255,6 @@ people:
       name: "Ian Rose"
       person_id: "pbp-ianrose"
     - department: "direction"
-      role: "Associate Director"
-      name: "Jordan Fein"
-      person_id: "pbp-jordanfein"
-    - department: "direction"
       role: "Original Donmar Production Movement Director"
       name: "Arthur Pita"
       person_id: "7239"
@@ -347,11 +343,11 @@ people:
       name: "Daryl Stone"
       person_id: "21369"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Travis McHale"
       person_id: "pbp-travismchale"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Chris Cronin"
       person_id: "17689"
   producers:
@@ -421,18 +417,6 @@ people:
     - role: "Producer"
       name: "Arielle Tepper Madover"
       person_id: "6542"
-    - role: "Producer"
-      name: "Jay & Cindy Gutterman/Caiola Productions"
-      person_id: "ibdbp-jaycindyguttermancaiolaproductions"
-    - role: "Producer"
-      name: "Marc David Levine/AWLG"
-      person_id: "ibdbp-marcdavidlevineawlg"
-    - role: "Producer"
-      name: "Big Beach Stage Productions"
-      person_id: "ibdbp-bigbeachstageproductions"
-    - role: "Producer"
-      name: "Darren DeVerna"
-      person_id: "ibdbp-darrendeverna"
     - role: "Donmar Executive Producer"
       name: "Kate Pakenham"
       person_id: "62102"
@@ -491,21 +475,24 @@ people:
     - role: "Production Photographer"
       name: "Joan Marcus"
       person_id: "55972"
+    - role: "Lighting Programmer"
+      name: "Bridget Chervenka"
+      person_id: "ibdbp-bridgetchervenka"
     - role: "Production Stage Manager"
       name: "Jane Grey"
       person_id: "52593"
     - role: "Stage Manager"
       name: "Chris De+Camillis"
       person_id: "17695"
+    - role: "Musical Coordinator"
+      name: "Antoine Silverman"
+      person_id: "6293"
     - role: "Original Donmar Production Casting"
       name: "Alastair Coomer+CDG"
       person_id: "1978"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
-    - role: "Marketing, Insights and Content & Community"
-      name: "Serino Coyne"
-      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -727,7 +714,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Jordan Fein |
-| Associate Director | Jordan Fein |
 | Associate Fight Director | Ian Rose |
 | Director | Josie Rourke |
 | Fight Director | Richard Ryan |
@@ -742,12 +728,12 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Costume Designer U.S | Daryl Stone |
 | Associate Costume Designer US | Daryl A Stone |
-| Associate Lighting Design | Travis McHale |
+| Associate Lighting Design by | Travis McHale |
 | Associate Lighting Designer | Travis McHale |
 | Associate Scenic Designer U.S | David L. Arsenault |
 | Associate Scenic Designer UK | David Allen |
 | Associate Scenic Designer US | David L. Arsenault |
-| Associate Sound Design | Chris Cronin |
+| Associate Sound Design by | Chris Cronin |
 | Associate Sound Designer | Christopher Cronin |
 | Costume Designer | Tom Scutt |
 | Hair and Wig Designer | Campbell Young Associates |
@@ -772,7 +758,7 @@ No guest appearances recorded.
 | Donmar Executive Producer | Kate Pakenham |
 | Executive Producer, Donmar | Kate Pakenham |
 | Original Producer | The Donmar Warehouse |
-| Producer | Arielle Tepper, Arielle Tepper Madover, Big Beach, Big Beach Stage Productions, Bob Boyett, Darren DeVerna, Darren P. Deverna, Eric and Marsi Gardiner, Jay & Cindy Gutterman/Caiola Productions, Jay &amp; Cindy Gutterman/Caiola Productions, Jenna Segal, Marc David Levine/AWLG, Marc David Levine/Anita Waxman, Once Upon a Time Productions, Patty Baker, Scott M. Delman/Kenneth Wirth, Starry Night Entertainment, Susan Edelstein/Eric Falkenstein, The Shubert Organization |
+| Producer | Arielle Tepper, Arielle Tepper Madover, Big Beach, Bob Boyett, Darren P. Deverna, Eric and Marsi Gardiner, Jay &amp; Cindy Gutterman/Caiola Productions, Jenna Segal, Marc David Levine/Anita Waxman, Once Upon a Time Productions, Patty Baker, Scott M. Delman/Kenneth Wirth, Starry Night Entertainment, Susan Edelstein/Eric Falkenstein, The Shubert Organization |
 | associate producer | Holly Ferguson |
 | donmar executive producer | Kate Pakenham |
 | producer | Kenneth Wirth |
@@ -792,7 +778,8 @@ No guest appearances recorded.
 | Dialect/Vocal Coach | Kate Wilson |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Aperture Public Relations |
-| Marketing, Insights and Content & Community | Serino Coyne |
+| Lighting Programmer | Bridget Chervenka |
+| Musical Coordinator | Antoine Silverman |
 | Original Donmar Production Casting | Alastair Coomer+CDG |
 | Press Representative | Adrian Bryan Brown, Amy Kass, Boneau  Bryan Brown, Heath Schwartz |
 | Production Photographer | Joan Marcus |

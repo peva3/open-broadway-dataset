@@ -394,17 +394,25 @@ people:
       name: "Peter Hylenski"
       person_id: "89234"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Tobin Ost"
       person_id: "105186"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Randall Parsons"
       person_id: "91301"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Mark Erbaugh"
       person_id: "pbp-markerbaugh"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Katherine Hampton Noland"
+      person_id: "62270"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "John Viesta"
+      person_id: "58736"
     - department: "design"
       role: "Hair and Makeup Design"
       name: "Justen M Brosnan"
@@ -598,6 +606,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Thomas Gates"
       person_id: "104480"
+    - role: "Technical Supervisor"
+      name: "Theatersmith, Inc."
+      person_id: "ibdbp-theatersmithinc"
     - role: "Casting"
       name: "Dave Clemmons Casting"
       person_id: "21396"
@@ -1078,12 +1089,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Katherine Hampton Noland |
+| Assistant Costume Design by | Katherine Hampton Noland |
 | Assistant Lighting Design | John Viesta |
-| Assistant Scenic Design | Mark Erbaugh, Randall Parsons |
+| Assistant Lighting Design by | John Viesta |
+| Assistant Scenic Design by | Mark Erbaugh, Randall Parsons |
 | Assistant Set Designer | Mark Erbaugh, Randall Parsons |
 | Associate Lighting Design | Warren Flynn |
 | Associate Lighting Designer / Automated Lights | Warren Flynn |
-| Associate Scenic Design | Tobin Ost |
+| Associate Scenic Design by | Tobin Ost |
 | Costume Design | Tobin Ost |
 | Costume Designer | Tobin Ost |
 | Hair & Makeup Design | Justen M Brosnan |
@@ -1137,7 +1150,7 @@ No guest appearances recorded.
 | Production Stage Manager | Kimberly Russell |
 | Stage Manager | Jason Trubitt, Jennifer Marik |
 | Synthesizer Programmer | Justin A Malakhow |
-| Technical Supervisor | Full Stage Productions, LLC |
+| Technical Supervisor | Full Stage Productions, LLC, Theatersmith, Inc. |
 | Web Design/Internet Marketing | Damian Bazadona, Ian Bennett, Situation Marketing |
 | advertising | Inc. Spotco |
 | assistant stage manager | Thomas Gates |

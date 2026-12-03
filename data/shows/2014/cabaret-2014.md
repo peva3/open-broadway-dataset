@@ -400,7 +400,7 @@ people:
       name: "Patrick Vaccariello"
       person_id: "87266"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Michael Gibson"
       person_id: "78695"
     - department: "music"
@@ -515,10 +515,6 @@ people:
       role: "Roundabout Founding Director"
       name: "Gene Feist"
       person_id: "37932"
-    - department: "direction"
-      role: "Director"
-      name: "Rob Marshall"
-      person_id: "93609"
     - department: "direction"
       role: "Associate Choreographer/Choreography Re-created By"
       name: "Cynthia Onrubia"
@@ -640,7 +636,7 @@ people:
       name: "Brian Ronan"
       person_id: "12938"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
     - department: "design"
@@ -648,43 +644,43 @@ people:
       name: "Angelina Avallone"
       person_id: "5008"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Steven C Kemp"
       person_id: "101634"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "David Kaley"
       person_id: "21897"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Kristina Kloss"
       person_id: "64173"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Keith Caggiano"
       person_id: "62966"
     - department: "design"
-      role: "Associate Make-Up Design"
+      role: "Associate Make-Up Design by"
       name: "Robert Amodeo"
       person_id: "93692"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Julia Lee"
       person_id: "pbp-julialee"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Tina McCartney"
       person_id: "pbp-tinamccartney"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Jonathan Spencer"
       person_id: "59203"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Mike Tracey"
       person_id: "pbp-miketracey"
     - department: "design"
-      role: "Assistant Make-Up Design"
+      role: "Assistant Make-Up Design by"
       name: "Benedetta Celada"
       person_id: "pbp-benedettacelada"
   producers:
@@ -773,12 +769,15 @@ people:
     - role: "Press Representative"
       name: "Alexandra Cutler"
       person_id: "pbp-alexandracutler"
+    - role: "Moving Light Programmer"
+      name: "Timothy F Rogers"
+      person_id: "105052"
     - role: "Company Manager"
       name: "Roseanna M Sharrow"
       person_id: "96254"
-    - role: "Press Representative"
-      name: "Polk  Co"
-      person_id: "90270"
+    - role: "Technical Supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
@@ -1505,9 +1504,9 @@ No guest appearances recorded.
 | Dance and Incidental Music | David Krane |
 | Dance and Incidental Music arranged by | David Krane |
 | Lyricist | Fred Ebb |
-| Music orchestrated by | Michael Gibson |
 | Musical Director | Patrick Vaccariello |
 | Orchestrations | Michael Gibson |
+| Orchestrator | Michael Gibson |
 | Vocal Arranger | Patrick Vaccariello |
 | Vocal arrangements by | Patrick Vaccariello |
 | composer | John Kander |
@@ -1527,7 +1526,7 @@ No guest appearances recorded.
 | Choreographer | Rob Marshall |
 | Choreography Re-created By | Cynthia Onrubia |
 | Co-Director | Rob Marshall |
-| Director | Rob Marshall, Sam Mendes |
+| Director | Sam Mendes |
 | Founding Director | Gene Feist |
 | Roundabout Adams Associate Artistic Director | Scott Ellis |
 | Roundabout Artistic Director | Todd Haimes |
@@ -1550,31 +1549,31 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Tina McCartney |
+| Assistant Costume Design by | Tina McCartney |
 | Assistant Costume Designer | Tina McCartney |
-| Assistant Lighting Design | Jonathan Spencer |
+| Assistant Lighting Design by | Jonathan Spencer |
 | Assistant Lighting Designer | Jonathan Spencer |
-| Assistant Make-Up Design | Benedetta Celada |
+| Assistant Make-Up Design by | Benedetta Celada |
 | Assistant Make-up Designer | Benedetta Celada |
-| Assistant Scenic Design | Julia Lee |
+| Assistant Scenic Design by | Julia Lee |
 | Assistant Set Designer | Julia Lee |
-| Assistant Sound Design | Mike Tracey |
+| Assistant Sound Design by | Mike Tracey |
 | Assistant Sound Designer | Mike Tracey |
-| Associate Costume Design | David Kaley |
+| Associate Costume Design by | David Kaley |
 | Associate Costume Designer | David Kaley |
 | Associate Hair and Wig Designer | Carrie Rohm, Giovanna Calabretta |
-| Associate Lighting Design | Kristina Kloss |
+| Associate Lighting Design by | Kristina Kloss |
 | Associate Lighting Designer | Kristina Kloss |
-| Associate Make-Up Design | Robert Amodeo |
+| Associate Make-Up Design by | Robert Amodeo |
 | Associate Make-up Designer | Robert Amodeo |
-| Associate Scenic Design | Steven C Kemp |
+| Associate Scenic Design by | Steven C Kemp |
 | Associate Set Designer | Steven Kemp |
-| Associate Sound Design | Keith Caggiano |
+| Associate Sound Design by | Keith Caggiano |
 | Associate Sound Designer | Keith Caggiano |
 | Costume Design | William Ivey Long |
 | Costume Designer | William Ivey Long |
 | Hair & Wig Design | Paul Huntley |
-| Hair and Wig Design by | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Mike Baldassari, Peggy Eisenhauer |
 | Lighting Designer | Mike Baldassari, Peggy Eisenhauer |
 | Make-up Design | Angelina Avallone |
@@ -1610,14 +1609,16 @@ No guest appearances recorded.
 | Dialect Coach | Deborah Hecht |
 | General Press Representative | Polk &amp; Co. |
 | Interactive Marketing | Situation Interactive |
+| Moving Light Programmer | Timothy F Rogers |
 | Music Copyist | Anne Kaye, Doug Houston |
 | Original Musical Coordinator | John Monaco |
-| Press Representative | Alexandra Cutler, Jeffrey Fauver, Jessica Johnson, Layne McNish, Matt Polk, Michelle Bergmann, Polk  Co |
+| Press Representative | Alexandra Cutler, Jeffrey Fauver, Jessica Johnson, Layne McNish, Matt Polk, Michelle Bergmann |
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | Arthur Gaffin |
 | Roundabout General Manager | Sydney Beers |
 | Roundabout Technical Supervisor | Steve Beers |
 | Stage Manager | Lee Micklin |
+| Technical Supervisor | Steve Beers |
 | dialect coach | Deborah Hecht |
 
 ## Orchestra

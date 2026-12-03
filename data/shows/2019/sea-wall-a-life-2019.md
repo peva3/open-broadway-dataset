@@ -187,23 +187,23 @@ people:
       name: "Luke Halls"
       person_id: "70164"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Catherine A. McCrea"
       person_id: "pbp-catherineamccrea"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Grace Laubacher"
       person_id: "pbp-gracelaubacher"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Daniel Walker"
       person_id: "pbp-danielwalker"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Alex Neumann"
       person_id: "2527"
     - department: "design"
-      role: "Associate Projection Design"
+      role: "Associate Projection Design by"
       name: "Blake Manns"
       person_id: "pbp-blakemanns"
   producers:
@@ -292,8 +292,8 @@ people:
       name: "Salman Vienn Al-Rashid Friends"
       person_id: "pbp-salmanviennalrashidfriends"
     - role: "Producer"
-      name: "SLS Theatricals"
-      person_id: "ibdbp-slstheatricals"
+      name: "SLSM Theatricals"
+      person_id: "pbp-slsmtheatricals"
     - role: "Producer"
       name: "Teresa Tsai"
       person_id: "pbp-teresatsai"
@@ -328,6 +328,12 @@ people:
     - role: "Production Photographer"
       name: "Richard Hubert Smith"
       person_id: "pbp-richardhubertsmith"
+    - role: "Hudson Theatre General Manager"
+      name: "Eric Paris"
+      person_id: "pbp-ericparis"
+    - role: "Moving Light Programmer"
+      name: "David Arch"
+      person_id: "21499"
     - role: "General Manager"
       name: "Foresight Theatrical"
       person_id: "34423"
@@ -337,9 +343,6 @@ people:
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
-    - role: "Press Representative"
-      name: "DKC/O&M"
-      person_id: "ibdbp-dkcom"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -637,13 +640,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Lighting Design | Daniel Walker |
+| Associate Lighting Design by | Daniel Walker |
 | Associate Lighting Designer | Daniel L. Walker |
-| Associate Projection Design | Blake Manns |
+| Associate Projection Design by | Blake Manns |
 | Associate Projection Designer | Blake Manns |
-| Associate Scenic Design | Catherine A. McCrea, Grace Laubacher |
+| Associate Scenic Design by | Catherine A. McCrea, Grace Laubacher |
 | Associate Scenic Designer | Catherine A. McCrea, Grace Laubacher |
-| Associate Sound Design | Alex Neumann |
+| Associate Sound Design by | Alex Neumann |
 | Associate Sound Designer | Alex Neumann |
 | Costume Design | Christopher Peterson, Kaye Voyce |
 | Costume Designer | Christopher Peterson, Kaye Voyce |
@@ -665,7 +668,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Co-Producer | Audible, Brian Anthony Moreland, Dunetz Restieri Productions, Gavin Kalin Productions, Glass Half Full Productions, Jacob Langfelder, Jane and Mark Wilf, LFG Theatrical, Morwin Schmookler, Roth-Manella Productions, SLSM Theatricals, Salman Vienn Al-Rashid Friends, Teresa Tsai |
-| Producer | ATG Entertainment, Ambassador Theatre Group, Audible, Benjamin Lowy Productions, Brian Moreland, Gavin Kalin Productions, Glass Half Full Productions, Jacob Langfelder, LFG Theatrical, Nine Stories, Roth-Manella Productions, SLS Theatricals, Salman Vienn Al-Rashid Friends, Seaview, Seaview Productions, Teresa Tsai, The Public Theater |
+| Producer | ATG Entertainment, Ambassador Theatre Group, Audible, Benjamin Lowy Productions, Brian Moreland, Gavin Kalin Productions, Glass Half Full Productions, Jacob Langfelder, LFG Theatrical, Nine Stories, Roth-Manella Productions, SLSM Theatricals, Salman Vienn Al-Rashid Friends, Seaview, Seaview Productions, Teresa Tsai, The Public Theater |
 
 ## Stage Crew
 
@@ -675,7 +678,9 @@ No music credits recorded.
 | Company Manager | Katie Pope |
 | General Manager | Aaron Lustbader, Foresight Theatrical |
 | General Press Representative | DKC/O&amp;M |
-| Press Representative | Aaron Meier, Alana Karpoff, Briana Sanchez, DKC/O&M, Rick Miramontez |
+| Hudson Theatre General Manager | Eric Paris |
+| Moving Light Programmer | David Arch |
+| Press Representative | Aaron Meier, Alana Karpoff, Briana Sanchez, Rick Miramontez |
 | Production Manager | Aurora Productions |
 | Production Photographer | Richard Hubert Smith |
 | Production Stage Manager | Peter Lawrence |

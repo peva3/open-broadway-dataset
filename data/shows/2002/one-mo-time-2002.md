@@ -250,27 +250,27 @@ people:
       name: "Bettie O Rogers"
       person_id: "10434"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Bonnie McCoy"
       person_id: "12435"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "David Evans Morris"
       person_id: "pbp-davidevansmorris"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Julie Doyle"
       person_id: "pbp-juliedoyle"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "John Demous"
       person_id: "57259"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Christopher Akins"
       person_id: "ibdbp-christopherakins"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Sunil Rajan"
       person_id: "pbp-sunilrajan"
   producers:
@@ -386,6 +386,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Technical Supervisor"
+      name: "Neil Mazzella"
+      person_id: "84144"
     - role: "Press Representative"
       name: "The Pete Sanders Group"
       person_id: "pbp-thepetesandersgroup"
@@ -431,6 +434,10 @@ people:
     - instrument: "Tuba"
       performer: "Walter Payton"
       person_id: "pbp-walterpayton"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Kenneth Sara"
+      person_id: "63443"
       chair: null
   replacements: []
   guest_appearances: []
@@ -595,14 +602,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Julie Doyle |
+| Assistant Costume Design by | Julie Doyle |
 | Assistant Costume Designer | Julie Doyle |
-| Assistant Lighting Design | Christopher Akins, John Demous |
+| Assistant Lighting Design by | Christopher Akins, John Demous |
 | Assistant Lighting Designer | Chris Akins, John Demous |
-| Assistant Scenic Design | David Evans Morris |
+| Assistant Scenic Design by | David Evans Morris |
 | Assistant Scenic Designer | David Evans Morris |
-| Assistant Sound Design | Sunil Rajan |
-| Associate Costume Design | Bonnie McCoy |
+| Assistant Sound Design by | Sunil Rajan |
+| Associate Costume Design by | Bonnie McCoy |
 | Associate Costume Designer | Bonnie McCoy |
 | Costume Design | Toni Leslie James |
 | Costume Designer | Toni Leslie James |
@@ -650,7 +657,7 @@ No guest appearances recorded.
 | Production Stage Manager | Grayson Meritt |
 | Special Marketing | Irene Gandy |
 | Stage Manager | Leila Knox |
-| Technical Supervisor | Neil A Mazzella |
+| Technical Supervisor | Neil A Mazzella, Neil Mazzella |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | John Ahlin |
 | casting | Amy Christopher |
@@ -671,6 +678,7 @@ No guest appearances recorded.
 | --- | --- |
 | Clarinet | Orange Kellin |
 | Drums & Percussion | Kenneth Sara |
+| Percussion | Kenneth Sara |
 | Piano | Conal Fowkes |
 | Trumpet | Mark Braud |
 | Tuba | Walter Payton |

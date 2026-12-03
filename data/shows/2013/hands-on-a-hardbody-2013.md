@@ -355,11 +355,11 @@ people:
       name: "Carmel Dean"
       person_id: "14595"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Trey Anastasio"
       person_id: "106152"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Don Hart"
       person_id: "pbp-donhart"
     - department: "music"
@@ -398,6 +398,10 @@ people:
       role: "Assistant Director"
       name: "Akeem Baisden Folkes"
       person_id: "pbp-akeembaisdenfolkes"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Lorin Latarro"
+      person_id: "68668"
     - department: "design"
       role: "scenic designer"
       name: "Christine Jones"
@@ -487,31 +491,31 @@ people:
       name: "Steve Canyon Kennedy"
       person_id: "101493"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Brett Banakis"
       person_id: "ibdbp-brettbanakis"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Tricia Barsamian"
       person_id: "106162"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Paul Toben"
       person_id: "88046"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Walter Trarbach"
       person_id: "109339"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Marina Reti"
       person_id: "pbp-marinareti"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Brandon Baker"
       person_id: "12644"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Jana Hoglund"
       person_id: "52443"
   producers:
@@ -582,26 +586,11 @@ people:
       name: "Jennifer Costello"
       person_id: "54511"
     - role: "Producer"
-      name: "Barbara Whitman/Latitude Link"
+      name: "Barbara Whitman / Latitude Link"
       person_id: "ibdbp-barbarawhitmanlatitudelink"
     - role: "Producer"
-      name: "Dede Harris/Sharon Karmazin"
+      name: "Dede Harris / Sharon Karmazin"
       person_id: "ibdbp-dedeharrissharonkarmazin"
-    - role: "Producer"
-      name: "Howard & Janet Kagan"
-      person_id: "ibdbp-howardjanetkagan"
-    - role: "Producer"
-      name: "John & Claire Caudwell"
-      person_id: "ibdbp-johnclairecaudwell"
-    - role: "Producer"
-      name: "Joyce Primm Schweickert"
-      person_id: "ibdbp-joyceprimmschweickert"
-    - role: "Producer"
-      name: "Paula Black/Bruce Long"
-      person_id: "ibdbp-paulablackbrucelong"
-    - role: "Producer"
-      name: "Off The Aisle Productions/Freitag-Mishkin"
-      person_id: "ibdbp-offtheaisleproductionsfreitagmishkin"
   crew:
     - role: "general manager"
       name: "Allan Williams"
@@ -660,6 +649,9 @@ people:
     - role: "Production Photographer"
       name: "Chad Batka"
       person_id: "pbp-chadbatka"
+    - role: "Moving Lights Programmer"
+      name: "Jay Penfield"
+      person_id: "53334"
     - role: "General Manager"
       name: "Foresight Theatrical"
       person_id: "34423"
@@ -672,6 +664,9 @@ people:
     - role: "Stage Manager"
       name: "Matthew Stern"
       person_id: "ibdbp-matthewstern"
+    - role: "Musical Coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
     - role: "Casting"
       name: "Rachel Hoffman CSA"
       person_id: "90847"
@@ -1220,9 +1215,9 @@ No guest appearances recorded.
 | Composer | Amanda Green, Trey Anastasio |
 | Conductor | Carmel Dean |
 | Lyricist | Amanda Green |
-| Music orchestrated by | Don Hart, Trey Anastasio |
 | Musical Director | Carmel Dean |
 | Orchestrations | Don Hart, Trey Anastasio |
+| Orchestrator | Don Hart, Trey Anastasio |
 | Vocal Arrangements | Carmel Dean |
 | Vocal arrangements by | Carmel Dean |
 | composer | Amanda Green |
@@ -1234,6 +1229,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Akeem Baisden Folkes |
+| Associate Choreographed by | Lorin Latarro |
 | Associate Choreographer | Lorin Latarro |
 | Director | Neil Pepe |
 | Musical Staging | Sergio Trujillo |
@@ -1244,20 +1240,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Marina Reti |
+| Assistant Costume Design by | Marina Reti |
 | Assistant Costume Designer | Marina Reti |
-| Assistant Lighting Design | Brandon Baker |
+| Assistant Lighting Design by | Brandon Baker |
 | Assistant Lighting Designer | Brandon Baker |
-| Assistant Sound Design | Jana Hoglund |
+| Assistant Sound Design by | Jana Hoglund |
 | Assistant Sound Designer | Jana Hoglund |
 | Assistant to the Sound Designer | Stephanie Celustka |
-| Associate Costume Design | Tricia Barsamian |
+| Associate Costume Design by | Tricia Barsamian |
 | Associate Costume Designer | Tricia Barsamian |
-| Associate Lighting Design | Paul Toben |
+| Associate Lighting Design by | Paul Toben |
 | Associate Lighting Designer | Paul Toben |
-| Associate Scenic Design | Brett Banakis |
+| Associate Scenic Design by | Brett Banakis |
 | Associate Scenic Designer | Brett J Banakis |
-| Associate Sound Design | Walter Trarbach |
+| Associate Sound Design by | Walter Trarbach |
 | Associate Sound Designer | Walter Trarbach |
 | Costume Design | Susan Hilferty |
 | Costume Designer | Susan Hilferty |
@@ -1281,7 +1277,7 @@ No guest appearances recorded.
 | Associate Producer | David Carpenter |
 | Creator/Producer of Original Documentary | S.R. Bindler |
 | Executive Producer | Jennifer Costello |
-| Producer | Barbara Freitag, Barbara Whitman, Barbara Whitman/Latitude Link, Beth Williams, Broadway+Across+America, Bruce D. Long, Chase Mishkin, Dede Harris, Dede Harris/Sharon Karmazin, Howard & Janet Kagan, Howard &amp; Janet Kagan, John & Claire Caudwell, John &amp; Claire Caudwell, Joyce Primm Schweickert, Joyce Schweickert, Latitude Link, Off The Aisle Productions/Freitag-Mishkin, Off the Aisle Productions, Paula Black/Bruce Long, Paula Marie Black, Rough Edged Souls, Sharon Karmazin |
+| Producer | Barbara Freitag, Barbara Whitman, Barbara Whitman / Latitude Link, Beth Williams, Broadway+Across+America, Bruce D. Long, Chase Mishkin, Dede Harris, Dede Harris / Sharon Karmazin, Howard &amp; Janet Kagan, John &amp; Claire Caudwell, Joyce Schweickert, Latitude Link, Off the Aisle Productions, Paula Marie Black, Rough Edged Souls, Sharon Karmazin |
 | Producer of Original Documentary | Kevin Morris |
 | associate producer | David Carpenter |
 | executive producer | Jennifer Costello |
@@ -1301,7 +1297,9 @@ No guest appearances recorded.
 | General Manager | Allan Williams, Foresight Theatrical |
 | General Press Representative | The Hartman Group |
 | Marketing | Type A Marketing |
+| Moving Lights Programmer | Jay Penfield |
 | Music Copyist | Stephen Lamb |
+| Musical Coordinator | Michael Keller |
 | Press Representative | Matt Ross, Michael Hartman, Nicole Capatasto, The Hartman Group |
 | Production Manager | Juniper Street Productions |
 | Production Photographer | Chad Batka |

@@ -116,6 +116,10 @@ people:
       role: "Playwright"
       name: "Craig Wright"
       person_id: "20010"
+    - department: "writing"
+      role: "Writer"
+      name: "Craig Wright"
+      person_id: "20010"
     - department: "direction"
       role: "director"
       name: "Dexter Bullard"
@@ -194,6 +198,46 @@ people:
       person_id: "16096"
     - department: "design"
       role: "Assistant Set Designer"
+      name: "Caite Hevner"
+      person_id: "13967"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Beowulf Boritt"
+      person_id: "9520"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Tif Bullard"
+      person_id: "104883"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David Weiner"
+      person_id: "22412"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Darron L West"
+      person_id: "21339"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Nan Zabriskie"
+      person_id: "83385"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Alexis Distler"
+      person_id: "2804"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "David Kaley"
+      person_id: "21897"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Rob Ross"
+      person_id: "93623"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Charles Coes"
+      person_id: "16096"
+    - department: "design"
+      role: "Assistant Scenic Design by"
       name: "Caite Hevner"
       person_id: "13967"
   producers:
@@ -291,6 +335,18 @@ people:
     - role: "Production Photographer"
       name: "Joan Marcus"
       person_id: "55972"
+    - role: "Moving Light Programmer"
+      name: "Alex Fogel"
+      person_id: "2486"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Marketing"
+      name: "Above The Title"
+      person_id: "ibdbp-abovethetitle"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -527,16 +583,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design by | Caite Hevner |
 | Assistant Set Designer | Caite Hevner |
+| Associate Costume Design by | David Kaley |
 | Associate Costume Designer | David Kaley |
+| Associate Lighting Design by | Rob Ross |
 | Associate Lighting Designer | Rob Ross |
+| Associate Scenic Design by | Alexis Distler |
 | Associate Set Designer | Alexis Distler |
+| Associate Sound Design by | Charles Coes |
 | Associate Sound Designer | Charles Coes |
 | Costume Design | Tif Bullard |
+| Costume Designer | Tif Bullard |
 | Lighting Design | David Weiner |
+| Lighting Designer | David Weiner |
 | Make-up Design | Nan Zabriskie |
+| Make-up Designer | Nan Zabriskie |
 | Scenic Design | Beowulf Boritt |
+| Scenic Designer | Beowulf Boritt |
 | Sound Design | Darron L West |
+| Sound Designer | Darron L West |
 | costume designer | Tif Bullard |
 | lighting designer | David Weiner |
 | makeup designer | Nan Zabriskie |
@@ -557,11 +623,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Casting | Caparelliotis Casting |
 | Company Manager | Bobby Driggers |
+| General Manager | 101 Productions, Ltd. |
 | General Press Representative | DKC/O&amp;M |
-| Marketing | Above+The+Title+Entertainment |
+| Marketing | Above The Title, Above+The+Title+Entertainment |
+| Moving Light Programmer | Alex Fogel |
 | Press Representative | Molly Barnett, Rick Miramontez, Sarah Babin, Scott Braun |
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | James Harker |
@@ -632,5 +700,6 @@ After the funeral, Grace begins to have visions of Tom through her helmet. She b
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Grace (play)](https://en.wikipedia.org/wiki/Grace_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/grace-cort-theatre-vault-0000013959): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/grace-493112): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

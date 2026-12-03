@@ -358,7 +358,7 @@ people:
       name: "Luther Henderson"
       person_id: "70250"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Luther Henderson"
       person_id: "70250"
     - department: "music"
@@ -409,6 +409,10 @@ people:
       role: "Marketing Director"
       name: "Lesley Mazzotta"
       person_id: "66624"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Delphine T Mantz"
+      person_id: "22904"
     - department: "direction"
       role: "Director of Marketing"
       name: "Lesley Mazzotta"
@@ -490,13 +494,17 @@ people:
       name: "Alexis Kelley"
       person_id: "2810"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Todd Ivins"
       person_id: "ibdbp-toddivins"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Nikita Polyansky"
       person_id: "ibdbp-nikitapolyansky"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Peter Yesair"
+      person_id: "89492"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -655,18 +663,6 @@ people:
     - role: "Advertising"
       name: "Russek Advertising"
       person_id: "96911"
-    - role: "Press Representative"
-      name: "Richard Kornberg +Associates"
-      person_id: "92888"
-    - role: "Press Representative"
-      name: "Rick Miramontez"
-      person_id: "93343"
-    - role: "Press Representative"
-      name: "Jim Byk"
-      person_id: "55452"
-    - role: "Press Representative"
-      name: "Don Summa"
-      person_id: "24116"
   orchestra:
     - instrument: "Piano"
       performer: "George Caldwell"
@@ -998,10 +994,10 @@ No guest appearances recorded.
 | Composer | Duke Ellington |
 | Conductor | J Leonard Oxley |
 | Music Arrangements | Luther Henderson |
-| Music orchestrated by | Luther Henderson |
 | Musical Director | J Leonard Oxley |
 | Musical Supervisor | Luther Henderson |
 | Orchestrations | Luther Henderson |
+| Orchestrator | Luther Henderson |
 | assistant conductor | George Caldwell |
 | composer | Ellington |
 | conductor | J Leonard Oxley |
@@ -1011,6 +1007,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Delphine T Mantz |
 | Assistant Choreographer | Delphine T Mantz |
 | Choreographer | Mercedes Ellington |
 | Director | Sheldon Epps |
@@ -1027,7 +1024,8 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Costume Design | Dione H. Lebhar |
 | Assistant Lighting Design | Christopher Reay |
-| Assistant Scenic Design | Nikita Polyansky, Peter Yesair, Todd Ivins |
+| Assistant Scenic Design | Peter Yesair |
+| Assistant Scenic Design by | Nikita Polyansky, Peter Yesair, Todd Ivins |
 | Costume Design | Marianna Elliot |
 | Costume Designer | Marianna Elliott |
 | Hair Design | Alexis Kelley |
@@ -1071,7 +1069,7 @@ No guest appearances recorded.
 | Music Preparation | Duane H. Grant |
 | Musical Coordinator | William Meade |
 | Press Associate | Jim Byk |
-| Press Representative | Don Summa, Jim Byk, Richard Kornberg &amp; Associates, Richard Kornberg +Associates, Rick Miramontez |
+| Press Representative | Richard Kornberg &amp; Associates |
 | Production Manager | John H. Paull, III, Rhys Williams |
 | Production Stage Manager | Robert Mark Kalfin |
 | Production Supervisor | Technical Theater Services, Ltd. |

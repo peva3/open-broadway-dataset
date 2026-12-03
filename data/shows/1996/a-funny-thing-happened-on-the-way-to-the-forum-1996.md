@@ -503,6 +503,10 @@ people:
       role: "Assistant Director"
       name: "BT McNicholl"
       person_id: "8013"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Sarah Miles"
+      person_id: "98774"
     - department: "design"
       role: "hair designer"
       name: "David H Lawrence"
@@ -604,7 +608,11 @@ people:
       name: "Tony Walton"
       person_id: "105987"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Associate Scenic Design by"
+      name: "Larry Gruber"
+      person_id: "64710"
+    - department: "design"
+      role: "Assistant Scenic Design by"
       name: "Mike Fagin"
       person_id: "79590"
     - department: "design"
@@ -612,13 +620,37 @@ people:
       name: "Tony Walton"
       person_id: "105987"
     - department: "design"
+      role: "Associate Costume Design by"
+      name: "Sharon Sprague"
+      person_id: "99550"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Mirena Rada"
+      person_id: "80366"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Nan Young"
+      person_id: "83384"
+    - department: "design"
       role: "Lighting Designer"
       name: "Paul Gallo"
       person_id: "87618"
     - department: "design"
+      role: "Associate Lighting Design by"
+      name: "David Weiner"
+      person_id: "22412"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Julie Duro"
+      person_id: "61166"
+    - department: "design"
       role: "Sound Designer"
       name: "Tony Meola"
       person_id: "105935"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Marie Renee Foucher"
+      person_id: "73672"
     - department: "design"
       role: "Hair Designer"
       name: "David H Lawrence"
@@ -793,6 +825,9 @@ people:
     - role: "Press Associate"
       name: "Stefanie Kastel"
       person_id: "pbp-stefaniekastel"
+    - role: "Assistant to Mr. Walton"
+      name: "Ann Keehbaugh"
+      person_id: "5315"
   orchestra:
     - instrument: "violin"
       performer: "Alexander Vselensky"
@@ -925,10 +960,6 @@ people:
     - instrument: "Woodwind"
       performer: "Les Scott"
       person_id: "66611"
-      chair: null
-    - instrument: "Woodwind"
-      performer: "Seymour"
-      person_id: "81021"
       chair: null
     - instrument: "Percussion"
       performer: "Rick Kivnick"
@@ -1795,6 +1826,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | BT McNicholl |
+| Associate Choreographed by | Sarah Miles |
 | Associate Choreographer | Sarah Miles |
 | Choreographer | Rob Marshall |
 | Director | Jerry Zaks |
@@ -1808,12 +1840,19 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Mirena Rada, Nan Young |
+| Assistant Costume Design by | Mirena Rada, Nan Young |
 | Assistant Lighting Design | Julie Duro |
-| Assistant Scenic Design | Michael Fagin, Mike Fagin |
+| Assistant Lighting Design by | Julie Duro |
+| Assistant Scenic Design | Michael Fagin |
+| Assistant Scenic Design by | Mike Fagin |
 | Associate Costume Design | Sharon Sprague |
+| Associate Costume Design by | Sharon Sprague |
 | Associate Lighting Design | David Weiner |
+| Associate Lighting Design by | David Weiner |
 | Associate Scenic Design | Larry Gruber |
+| Associate Scenic Design by | Larry Gruber |
 | Associate Sound Design | Marie Renee Foucher |
+| Associate Sound Design by | Marie Renee Foucher |
 | Costume Design | Tony Walton |
 | Costume Designer | Tony Walton |
 | Hair Design | David H Lawrence |
@@ -1852,7 +1891,7 @@ No guest appearances recorded.
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Kimberly Kelley |
 | Assistant Stage Manager | John F Sullivan |
-| Assistant to Mr. Walton | Ann Keehbauch |
+| Assistant to Mr. Walton | Ann Keehbauch, Ann Keehbaugh |
 | Associate General Manager | Joshua Rosenblum |
 | Casting | Johnson Liff Associates |
 | Company Manager | Marcia Goldberg |
@@ -1895,7 +1934,7 @@ No guest appearances recorded.
 | Trombone | Bruce Bonvissuto, Jack Schatz |
 | Trumpet | Kamau Adilifu, Larry Lunetta, Stu Satalof |
 | Violin | Alexander Vselensky, Katsuko Esaki, Maura Giannini, Melanie Baker, Ron Oakland, Ronald Oakland, Sasha Vselensky |
-| Woodwind | Edward Zuhlke, John Winder, Les Scott, Seymour, Seymour Red Press, Virgil Blackwell |
+| Woodwind | Edward Zuhlke, John Winder, Les Scott, Seymour Red Press, Virgil Blackwell |
 | bass | Lou Bruno |
 | cello | Jeffrey Szabo |
 | french horn | Paul Riggio |

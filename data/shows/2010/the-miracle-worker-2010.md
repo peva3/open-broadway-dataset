@@ -348,11 +348,11 @@ people:
       name: "Kenneth Posner"
       person_id: "63422"
     - department: "design"
-      role: "Original Music & Sound Design by"
+      role: "Sound Designer"
       name: "Rob Milburn"
       person_id: "93612"
     - department: "design"
-      role: "Original Music & Sound Design by"
+      role: "Sound Designer"
       name: "Michael Bodeen"
       person_id: "pbp-michaelbodeen"
     - department: "design"
@@ -364,27 +364,27 @@ people:
       name: "Cookie Jordan"
       person_id: "19665"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Shoko Kambara"
       person_id: "99984"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Daryl Stone"
       person_id: "21369"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Philip Rosenberg"
       person_id: "89833"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Christopher Cronin"
       person_id: "18047"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Erica Hemminger"
       person_id: "31299"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Valerie Spradling"
       person_id: "106627"
   producers:
@@ -454,18 +454,6 @@ people:
     - role: "Associate Producer"
       name: "Goode Productions"
       person_id: "pbp-goodeproductions"
-    - role: "Producer"
-      name: "Barbara & Buddy Freitag/Dan Frishwasser"
-      person_id: "ibdbp-barbarabuddyfreitagdanfrishwasser"
-    - role: "Producer"
-      name: "Joseph J. Grano, Jr."
-      person_id: "ibdbp-josephjgranojr"
-    - role: "Producer"
-      name: "Susan Altamore Carusi"
-      person_id: "ibdbp-susanaltamorecarusi"
-    - role: "Producer"
-      name: "David & Sheila Lehrer"
-      person_id: "ibdbp-davidsheilalehrer"
   crew:
     - role: "general manager"
       name: "Allan Williams"
@@ -578,10 +566,10 @@ people:
     - role: "Marketing Direction"
       name: "Type A Marketing"
       person_id: "106356"
-    - role: "Web Design & Internet Marketing"
+    - role: "Internet Marketing"
       name: "Art Meets Commerce"
       person_id: "6792"
-    - role: "Web Design & Internet Marketing"
+    - role: "Internet Marketing"
       name: "Crystal Chase"
       person_id: "ibdbp-crystalchase"
   orchestra: []
@@ -773,17 +761,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Scenic Design | Erica Hemminger |
+| Assistant Scenic Design by | Erica Hemminger |
 | Assistant Scenic Designer | Erica Hemminger |
-| Assistant Sound Design | Valerie Spradling |
+| Assistant Sound Design by | Valerie Spradling |
 | Assistant Sound Designer | Valerie Spradling |
-| Associate Costume Design | Daryl Stone |
+| Associate Costume Design by | Daryl Stone |
 | Associate Costume Designer | Daryl A Stone |
-| Associate Lighting Design | Philip Rosenberg |
+| Associate Lighting Design by | Philip Rosenberg |
 | Associate Lighting Designer | Philip S Rosenberg |
-| Associate Scenic Design | Shoko Kambara |
+| Associate Scenic Design by | Shoko Kambara |
 | Associate Scenic Designer | Shoko Kambara |
-| Associate Sound Design | Christopher Cronin |
+| Associate Sound Design by | Christopher Cronin |
 | Associate Sound Designer | Christopher Cronin |
 | Costume Design | Paul Tazewell |
 | Costume Designer | Paul Tazewell |
@@ -794,9 +782,9 @@ No music credits recorded.
 | Make-Up Design | Cookie Jordan |
 | Make-up Designer | Cookie Jordan |
 | Original Music & Sound Design | Michael Bodeen, Rob Milburn |
-| Original Music & Sound Design by | Michael Bodeen, Rob Milburn |
 | Scenic Design | Derek McLane |
 | Scenic Designer | Derek McLane |
+| Sound Designer | Michael Bodeen, Rob Milburn |
 | assistant scenic designer | Erica Hemminger |
 | assistant sound designer | Valerie Spradling |
 | associate costume designer | Daryl Stone |
@@ -816,7 +804,7 @@ No music credits recorded.
 | --- | --- |
 | Associate Producer | Anna Czekaj, Goode Productions, Patty Baker, Rosalind Productions, Inc. |
 | Executive Producer | Red Awning |
-| Producer | Barbara & Buddy Freitag/Dan Frishwasser, Barbara &amp; Buddy Freitag, Bruce J. Carusi, Cheryl Lachowicz, Dan Frishwasser, David & Sheila Lehrer, David &amp; Sheila Lehrer, David Richenthal, Eric Falkenstein, Joe &amp; Kathy Grano, Joseph J. Grano, Jr., Lynn Shaw, Mallory Factor, Martha Falkenberg, Randall L Wreghitt, Susan Altamore Carusi, Susan Carusi |
+| Producer | Barbara &amp; Buddy Freitag, Bruce J. Carusi, Cheryl Lachowicz, Dan Frishwasser, David &amp; Sheila Lehrer, David Richenthal, Eric Falkenstein, Joe &amp; Kathy Grano, Lynn Shaw, Mallory Factor, Martha Falkenberg, Randall L Wreghitt, Susan Carusi |
 | associate producer | Inc. Rosalind Productions |
 | executive producer | Red Awning |
 | producer | Randall L Wreghitt |
@@ -833,6 +821,7 @@ No music credits recorded.
 | Fight Captain | Michael Izquierdo |
 | General Manager | Aaron Lustbader, Alan Wasser, Allan Williams |
 | General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
+| Internet Marketing | Art Meets Commerce, Crystal Chase |
 | Marketing | Type A Marketing |
 | Marketing Direction | Type A Marketing |
 | Physical Coaching & Movement | Lee Sher |
@@ -840,7 +829,6 @@ No music credits recorded.
 | Production Manager | Juniper Street Productions, Kevin Broomell |
 | Production Stage Manager | J Philip Bassett |
 | Stage Manager | Amber Wedin, Amber White |
-| Web Design & Internet Marketing | Art Meets Commerce, Crystal Chase |
 | Website Design & Internet Marketing | Art Meets Commerce |
 | advertising | Inc. Spotco |
 | casting | Jack Bowdan |

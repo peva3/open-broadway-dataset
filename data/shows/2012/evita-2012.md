@@ -528,11 +528,11 @@ people:
       name: "Andrew Lloyd+Webber"
       person_id: "4750"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Andrew Lloyd+Webber"
       person_id: "4750"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "David Cullen"
       person_id: "21650"
     - department: "music"
@@ -576,7 +576,7 @@ people:
       name: "Harold Prince"
       person_id: "43400"
     - department: "direction"
-      role: "Associate Choreographer"
+      role: "Associate Choreographed by"
       name: "Christopher Bailey"
       person_id: "18008"
     - department: "design"
@@ -680,7 +680,7 @@ people:
       name: "Mick Potter"
       person_id: "79472"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Richard Mawbey"
       person_id: "92966"
     - department: "design"
@@ -692,39 +692,39 @@ people:
       name: "Jason Goldsberry"
       person_id: "pbp-jasongoldsberry"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Bryan Johnson"
       person_id: "13302"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Barry Doss"
       person_id: "8525"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Daniel Walker"
       person_id: "pbp-danielwalker"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Anthony Smolenski"
       person_id: "6266"
     - department: "design"
-      role: "Associate Projection Design"
+      role: "Associate Projection Design by"
       name: "Driscoll Otto"
       person_id: "25845"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Christina Cocchiara"
       person_id: "pbp-christinacocchiara"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Robert J Martin"
       person_id: "94291"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Kristina Kloss"
       person_id: "64173"
     - department: "design"
-      role: "Assistant Projection Design"
+      role: "Assistant Projection Design by"
       name: "Daniel Vatsky"
       person_id: "21086"
   producers:
@@ -822,14 +822,11 @@ people:
       name: "Scott Sanders Productions"
       person_id: "ibdbp-scottsandersproductions"
     - role: "Producer"
-      name: "Allan S. Gordon/Adam S. Gordon"
+      name: "Allan S. Gordon / Adam S. Gordon"
       person_id: "ibdbp-allansgordonadamsgordon"
     - role: "Producer"
-      name: "Gutterman Fuld Chernoff/Pittsburgh CLO"
+      name: "Gutterman Fuld Chernoff / Pittsburgh CLO"
       person_id: "ibdbp-guttermanfuldchernoffpittsburghclo"
-    - role: "Producer"
-      name: "Warren & Jâlé Trepp"
-      person_id: "ibdbp-warrenjaletrepp"
   crew:
     - role: "general manager"
       name: "Joe Christopher"
@@ -900,9 +897,27 @@ people:
     - role: "Assistant Company Manager"
       name: "Lee Poulin"
       person_id: "65707"
+    - role: "Moving Light Programmer"
+      name: "Robert Halliday"
+      person_id: "94201"
     - role: "General Manager"
       name: "Bespoke Theatricals"
       person_id: "10137"
+    - role: "Associate General Manager"
+      name: "David Roth"
+      person_id: "ibdbp-davidroth"
+    - role: "Assistant Company Manager"
+      name: "Kate Egan"
+      person_id: "pbp-kateegan"
+    - role: "Musical Coordinator"
+      name: "David Lai"
+      person_id: "21949"
+    - role: "Music Preparation"
+      name: "Robert Meffe"
+      person_id: "94533"
+    - role: "Assistant Synthesizer Programmer"
+      name: "Dave Weiser"
+      person_id: "ibdbp-daveweiser"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
@@ -915,7 +930,7 @@ people:
     - role: "Marketing"
       name: "Anne Rippey"
       person_id: "5904"
-    - role: "Website & Online Marketing"
+    - role: "Online Marketing"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
   orchestra:
@@ -1761,9 +1776,9 @@ No guest appearances recorded.
 | Conductor | Kristen Allen Blodgette, Kristen Blodgette |
 | Lyricist | Tim Rice |
 | Music Supervisor | Kristen Allen Blodgette |
-| Music orchestrated by | Andrew Lloyd+Webber, David Cullen |
 | Musical Supervisor | Kristen Blodgette |
 | Orchestrations | Andrew Lloyd+Webber |
+| Orchestrator | Andrew Lloyd+Webber, David Cullen |
 | composer | Andrew Lloyd+Webber |
 | dance arranger | David Chase |
 | music supervisory and director | Kristen Blodgette |
@@ -1773,7 +1788,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Choreographer | Chris Bailey, Christopher Bailey |
+| Associate Choreographed by | Christopher Bailey |
+| Associate Choreographer | Chris Bailey |
 | Associate Director | Seth Sklar Heyn |
 | Choreographer | Rob Ashford |
 | Director | Michael Grandage |
@@ -1785,25 +1801,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Christina Cocchiara, Robert J Martin |
+| Assistant Costume Design by | Christina Cocchiara, Robert J Martin |
 | Assistant Costume Designer | Christina Cocchiara, Robert J Martin |
-| Assistant Lighting Design | Kristina Kloss |
+| Assistant Lighting Design by | Kristina Kloss |
 | Assistant Lighting Designer | Kristina Kloss |
-| Assistant Projection Design | Daniel Vatsky |
+| Assistant Projection Design by | Daniel Vatsky |
 | Assistant Projection Designer | Daniel Vatsky |
-| Associate Costume Design | Barry Doss |
+| Associate Costume Design by | Barry Doss |
 | Associate Costume Designer | Barry Doss |
-| Associate Lighting Design | Daniel Walker |
+| Associate Lighting Design by | Daniel Walker |
 | Associate Lighting Designer | Daniel L. Walker |
-| Associate Projection Design | Driscoll Otto |
+| Associate Projection Design by | Driscoll Otto |
 | Associate Projection Designer | Driscoll Otto |
-| Associate Scenic Design | Bryan Johnson |
+| Associate Scenic Design by | Bryan Johnson |
 | Associate Scenic Designer | Bryan Johnson |
-| Associate Sound Design | Anthony Smolenski |
+| Associate Sound Design by | Anthony Smolenski |
 | Associate Sound Designer | Tony Smolenski IV |
 | Costume Design | Christopher Oram |
 | Costume Designer | Christopher Oram |
-| Hair and Wig Design by | Richard Mawbey |
+| Hair and Wig Designer | Richard Mawbey |
 | Lighting Design | Neil Austin |
 | Lighting Designer | Neil Austin |
 | Make-up Designer | Jason Goldsberry |
@@ -1825,7 +1841,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Adam Blanshay, Adam S. Gordon, Adam Zotovich, Allan S. Gordon, Allan S. Gordon/Adam S. Gordon, Antonio Marion, Barbara Manocherian, Brian Smith, Carl Moellenberg, Carol R Fineman, Carole L. Haber, Cathy Chernoff, Gutterman Fuld Chernoff/Pittsburgh CLO, Hal Luftig, James Fuld Jr., James L Nederlander, Jay and Cindy Gutterman, Michael A. Alden, Pittsburgh CLO, Ricardo Hornos, Robert Ahrens, Roy Furman, Scott Sanders, Scott Sanders Productions, Stephanie P McClelland, Terry Allen Kramer, The Broadway Consortium, Thousand Stars Productions, Warren & Jâlé Trepp, Warren and Jålé Trepp, Wendy Federman, Yasuhiro Kawana |
+| Producer | Adam Blanshay, Adam S. Gordon, Adam Zotovich, Allan S. Gordon, Allan S. Gordon / Adam S. Gordon, Antonio Marion, Barbara Manocherian, Brian Smith, Carl Moellenberg, Carol R Fineman, Carole L. Haber, Cathy Chernoff, Gutterman Fuld Chernoff / Pittsburgh CLO, Hal Luftig, James Fuld Jr., James L Nederlander, Jay and Cindy Gutterman, Michael A. Alden, Pittsburgh CLO, Ricardo Hornos, Robert Ahrens, Roy Furman, Scott Sanders, Scott Sanders Productions, Stephanie P McClelland, Terry Allen Kramer, The Broadway Consortium, Thousand Stars Productions, Warren and Jålé Trepp, Wendy Federman, Yasuhiro Kawana |
 | producer | Adam Zotovich |
 | producer (thousand stars production) | Tony Marion |
 
@@ -1834,10 +1850,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
-| Assistant Company Manager | Lee Poulin |
+| Assistant Company Manager | Kate Egan, Lee Poulin |
 | Assistant Dance Captain | Matt Wall |
 | Assistant Stage Manager | Jim Athens |
+| Assistant Synthesizer Programmer | Dave Weiser |
 | Associate Company Manager | Kate Egan |
+| Associate General Manager | David Roth |
 | Casting | Telsey + Company |
 | Company Manager | Kate Egan, Nathan Gehan |
 | Dance Captain | Jennie Ford |
@@ -1845,14 +1863,18 @@ No guest appearances recorded.
 | General Press Representative | The Hartman Group |
 | Marketing | Anne Rippey, Type A Marketing |
 | Marketing Services | Anne Rippey, Type A Marketing |
+| Moving Light Programmer | Robert Halliday |
 | Music Copyist | Rob Meffe |
+| Music Preparation | Robert Meffe |
+| Musical Coordinator | David Lai |
+| Online Marketing | SPOTCo, Inc. |
 | Press Representative | Leslie Papa, Michael Hartman, The Hartman Group, Whitney Holden Gore |
 | Production Photographer | Richard Termine |
 | Production Stage Manager | Michael J Passaro |
 | Stage Manager | Pat Sosnow |
 | Synthesizer Programmer | Stuart Andrews |
 | Technical Supervisor | Christopher C Smith |
-| Website & Online Marketing | SPOTCo, Inc., SpotCo |
+| Website & Online Marketing | SpotCo |
 | general manager | Joe Christopher |
 
 ## Orchestra

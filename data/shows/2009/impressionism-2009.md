@@ -351,51 +351,51 @@ people:
       name: "Tom Watson"
       person_id: "105667"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Orit Carroll"
       person_id: "ibdbp-oritcarroll"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Aaron Spivey"
       person_id: "504"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Ashley Hanson"
       person_id: "7479"
     - department: "design"
-      role: "Associate Projection Design"
+      role: "Associate Projection Design by"
       name: "Shawn E Boyle"
       person_id: "99586"
     - department: "design"
-      role: "Associate Projection Design"
+      role: "Associate Projection Design by"
       name: "Austin Switser"
       person_id: "7802"
     - department: "design"
-      role: "Associate Projection Design"
+      role: "Associate Projection Design by"
       name: "Vita Tzykun"
       person_id: "108096"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Frank McCullough"
       person_id: "35747"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Lauren Alvarez"
       person_id: "65057"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Patrick Bevilacqua"
       person_id: "87147"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "David Newell"
       person_id: "22100"
     - department: "design"
-      role: "Assistant Projection Design"
+      role: "Assistant Projection Design by"
       name: "Shawn Duan"
       person_id: "pbp-shawnduan"
     - department: "design"
-      role: "Assistant Projection Design"
+      role: "Assistant Projection Design by"
       name: "Dan Ozminkowski"
       person_id: "20721"
   producers:
@@ -472,19 +472,19 @@ people:
       name: "Richard Jordan"
       person_id: "92859"
     - role: "Producer"
-      name: "Matt Murphy/Suisman-Gasparian"
+      name: "Matt Murphy / Suisman-Gasparian"
       person_id: "ibdbp-mattmurphysuismangasparian"
     - role: "Producer"
-      name: "Philip Geier/Donald Keough"
+      name: "Philip Geier / Donald Keough"
       person_id: "ibdbp-philipgeierdonaldkeough"
     - role: "Producer"
-      name: "Jennifer Manocherian/Wendy Federman"
+      name: "Jennifer Manocherian / Wendy Federman"
       person_id: "ibdbp-jennifermanocherianwendyfederman"
     - role: "Producer"
-      name: "Barbara Freitag/Ergo Entertainment"
+      name: "Barbara Freitag / Ergo Entertainment"
       person_id: "ibdbp-barbarafreitagergoentertainment"
     - role: "Producer"
-      name: "Max Onstage/Hugh Hysell/Richard Jordan"
+      name: "Max Onstage / Hugh Hysell / Richard Jordan"
       person_id: "ibdbp-maxonstagehughhysellrichardjordan"
   crew:
     - role: "general manager"
@@ -763,19 +763,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | David Newell, Patrick Bevilacqua |
+| Assistant Costume Design by | David Newell, Patrick Bevilacqua |
 | Assistant Costume Designer | David Newell, Nicole Moody, Patrick Bevilacqua |
-| Assistant Projection Design | Dan Ozminkowski, Shawn Duan |
+| Assistant Projection Design by | Dan Ozminkowski, Shawn Duan |
 | Assistant Projection Designer | Dan Ozminkowski, Shawn Duan |
-| Assistant Scenic Design | Frank McCullough, Lauren Alvarez |
+| Assistant Scenic Design by | Frank McCullough, Lauren Alvarez |
 | Assistant Set Designer | Frank McCullough, Lauren Alvarez |
-| Associate Lighting Design | Aaron Spivey |
+| Associate Lighting Design by | Aaron Spivey |
 | Associate Lighting Designer | Aaron Spivey |
-| Associate Projection Design | Austin Switser, Shawn E Boyle, Vita Tzykun |
+| Associate Projection Design by | Austin Switser, Shawn E Boyle, Vita Tzykun |
 | Associate Projection Designer | Austin Switser, Shawn E Boyle, Vita Tzykun |
-| Associate Scenic Design | Orit Carroll |
+| Associate Scenic Design by | Orit Carroll |
 | Associate Set Designer | Orit Jacoby Carroll |
-| Associate Sound Design | Ashley Hanson |
+| Associate Sound Design by | Ashley Hanson |
 | Associate Sound Designer | Ashley Hanson |
 | Costume Design | Catherine Zuber |
 | Costume Designer | Catherine Zuber |
@@ -807,7 +807,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Barbara Freitag, Barbara Freitag/Ergo Entertainment, Broadway+Across+America, Chase Mishkin, Donald Keough, Elsa Daspin Suisman, Ergo Entertainment, Eric Falkenstein, Hugh Hysell, Jamie deRoy, Jennifer Manocherian, Jennifer Manocherian/Wendy Federman, Martha R. Gasparian, Matt Murphy, Matt Murphy/Suisman-Gasparian, Max OnStage, Max Onstage/Hugh Hysell/Richard Jordan, Michael Filerman, Morris Berchard, Ostar Productions, Philip Geier, Philip Geier/Donald Keough, Randall L Wreghitt, Richard Jordan, Roy Furman, Stephanie P McClelland, Thomas S. Murphy, Wendy Federman |
+| Producer | Barbara Freitag, Barbara Freitag / Ergo Entertainment, Broadway+Across+America, Chase Mishkin, Donald Keough, Elsa Daspin Suisman, Ergo Entertainment, Eric Falkenstein, Hugh Hysell, Jamie deRoy, Jennifer Manocherian, Jennifer Manocherian / Wendy Federman, Martha R. Gasparian, Matt Murphy, Matt Murphy / Suisman-Gasparian, Max OnStage, Max Onstage / Hugh Hysell / Richard Jordan, Michael Filerman, Morris Berchard, Ostar Productions, Philip Geier, Philip Geier / Donald Keough, Randall L Wreghitt, Richard Jordan, Roy Furman, Stephanie P McClelland, Thomas S. Murphy, Wendy Federman |
 | producer | Ostar Productions |
 
 ## Stage Crew

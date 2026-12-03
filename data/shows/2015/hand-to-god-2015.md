@@ -246,35 +246,35 @@ people:
       name: "Jill Bc Du Boff"
       person_id: "55367"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Alexis Distler"
       person_id: "2804"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Jeremy Cunningham"
       person_id: "54722"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Grant Wilcoxen"
       person_id: "pbp-grantwilcoxen"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Dave Sanderson"
       person_id: "21446"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Jason Lajka"
       person_id: "pbp-jasonlajka"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Jared Rutherford"
       person_id: "pbp-jaredrutherford"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Patrick M. Johnson"
       person_id: "pbp-patrickmjohnson"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Janie Bullard"
       person_id: "pbp-janiebullard"
   producers:
@@ -338,9 +338,6 @@ people:
     - role: "Producer"
       name: "LAMS Productions"
       person_id: "ibdbp-lamsproductions"
-    - role: "Producer"
-      name: "Joan Raffe & Jhett Tolentino"
-      person_id: "ibdbp-joanraffejhetttolentino"
   crew:
     - role: "general manager"
       name: "Llc Corker Group"
@@ -362,7 +359,7 @@ people:
       person_id: "54413"
     - role: "Vocal Coach"
       name: "Ellen Lettrich"
-      person_id: "pbp-ellenlettrich"
+      person_id: "ibdbp-ellenlettrich"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
@@ -370,8 +367,8 @@ people:
       name: "William Cantler"
       person_id: "110356"
     - role: "General Manager"
-      name: "Corker Group LLC"
-      person_id: "pbp-corkergroupllc"
+      name: "Corker Group, LLC"
+      person_id: "ibdbp-corkergroupllc"
     - role: "General Manager"
       name: "John S Corker"
       person_id: "58481"
@@ -417,21 +414,12 @@ people:
     - role: "Casting"
       name: "William Cantler CSA"
       person_id: "110357"
-    - role: "Press Representative"
-      name: "O+M Co"
-      person_id: "85596"
     - role: "Advertising"
       name: "AKA"
       person_id: "pbp-aka"
     - role: "Marketing/Insights"
       name: "AKA"
       person_id: "pbp-aka"
-    - role: "Digital Marketing & Website"
-      name: "AKA"
-      person_id: "pbp-aka"
-    - role: "Digital Marketing & Website"
-      name: "Crystal Chase"
-      person_id: "ibdbp-crystalchase"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -910,17 +898,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Patrick M. Johnson |
+| Assistant Costume Design by | Patrick M. Johnson |
 | Assistant Costume Designer | Patrick M. Johnson |
-| Assistant Scenic Design | Jared Rutherford, Jason Lajka |
+| Assistant Scenic Design by | Jared Rutherford, Jason Lajka |
 | Assistant Set Designer | Jared Rutherford, Jason Lajka |
-| Assistant Sound Design | Janie Bullard |
+| Assistant Sound Design by | Janie Bullard |
 | Assistant Sound Designer | Janie Bullard |
-| Associate Lighting Design | Grant Wilcoxen, Jeremy Cunningham |
+| Associate Lighting Design by | Grant Wilcoxen, Jeremy Cunningham |
 | Associate Lighting Designer | Grant Wilcoxen, Jeremy Cunningham |
-| Associate Scenic Design | Alexis Distler |
+| Associate Scenic Design by | Alexis Distler |
 | Associate Set Designer | Alexis Distler |
-| Associate Sound Design | Dave Sanderson |
+| Associate Sound Design by | Dave Sanderson |
 | Associate Sound Designer | David Sanderson |
 | Costume Design | Sydney Maresca |
 | Costume Designer | Sydney Maresca |
@@ -940,7 +928,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Lucas McMahon |
-| Producer | Ayal Miodovnik, Broadway Global Ventures, CMC, DeSimone/Winkler, JAM Theatricals, Joan Raffe & Jhett Tolentino, Joan Raffe &amp; Jhett Tolentino, Kevin McCollum, LAMS Productions, LAMS Productions, Inc., Lily Fan, MCC Theater, Mariano Tolentino Jr., Mariano V. Tolentino Jr., Morris Berchard, Stephanie Kramer, The Ensemble Studio Theatre, Timothy Laczynski |
+| Producer | Ayal Miodovnik, Broadway Global Ventures, CMC, DeSimone/Winkler, JAM Theatricals, Joan Raffe &amp; Jhett Tolentino, Kevin McCollum, LAMS Productions, LAMS Productions, Inc., Lily Fan, MCC Theater, Mariano Tolentino Jr., Mariano V. Tolentino Jr., Morris Berchard, Stephanie Kramer, The Ensemble Studio Theatre, Timothy Laczynski |
 | associate producer | Lucas McMahon |
 | producer | Broadway Global Ventures |
 
@@ -953,12 +941,11 @@ No music credits recorded.
 | Assistant Stage Manager | Jenn McNeil |
 | Casting | Telsey + Company, William Cantler, William Cantler CSA |
 | Company Manager | Brig Berney, Jeff Klein, Jim Brady |
-| Digital Marketing & Website | AKA, Crystal Chase |
 | Fight Captain | Alex Mandell, James FitzSimmons |
-| General Manager | Corker Group LLC, John S Corker |
+| General Manager | Corker Group, LLC, John S Corker |
 | General Press Representative | DKC/O&amp;M |
 | Marketing/Insights | AKA |
-| Press Representative | Andrew Esposito, Lily Robinson, Michael Jorgensen, O+M Co, Rick Miramontez, Scott Braun |
+| Press Representative | Andrew Esposito, Lily Robinson, Michael Jorgensen, Rick Miramontez, Scott Braun |
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | Charles M. Turner III, James FitzSimmons |
 | Production Supervisor | Brian Lynch, Theatretech, Inc. |

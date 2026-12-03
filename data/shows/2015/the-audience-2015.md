@@ -339,15 +339,15 @@ people:
       name: "Ivana Primorac"
       person_id: "49142"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Ros Coombes"
       person_id: "ibdbp-roscoombes"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Kristina Kloss"
       person_id: "64173"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Anthony Smolenski"
       person_id: "6266"
   producers:
@@ -463,15 +463,18 @@ people:
     - role: "Advertising"
       name: "AKA"
       person_id: "pbp-aka"
+    - role: "Associate General Manager"
+      name: "Nathan Gehan"
+      person_id: "83920"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
     - role: "Marketing/Insights"
       name: "AKA"
       person_id: "pbp-aka"
-    - role: "Digital Marketing & Website"
-      name: "AKA"
-      person_id: "pbp-aka"
+    - role: "Vocal Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -950,11 +953,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Lighting Design | Kristina Kloss |
+| Associate Lighting Design by | Kristina Kloss |
 | Associate Lighting Designer | Kristina Kloss |
-| Associate Scenic Design | Ros Coombes |
+| Associate Scenic Design by | Ros Coombes |
 | Associate Scenic Designer | Rosalind Coombes |
-| Associate Sound Design | Anthony Smolenski |
+| Associate Sound Design by | Anthony Smolenski |
 | Associate Sound Designer | Tony Smolenski IV |
 | Designer | Bob Crowley |
 | Hair Designer | Ivana Primorac |
@@ -983,8 +986,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | AKA |
+| Associate General Manager | Nathan Gehan |
 | Company Manager | Kate Egan |
-| Digital Marketing & Website | AKA |
 | General Manager | Bespoke Theatricals |
 | General Press Representative | Aperture Public Relations |
 | Marketing/Insights | AKA |
@@ -995,6 +998,7 @@ No guest appearances recorded.
 | Supervising Dialect Coach | William Conacher |
 | Technical Supervisor | Hudson Theatrical Associates |
 | U.S. Dialect & Vocal Coach | Kate Wilson |
+| Vocal Coach | Kate Wilson |
 | general manager | Bespoke Theatricals |
 
 ## Orchestra

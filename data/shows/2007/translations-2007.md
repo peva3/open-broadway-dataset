@@ -322,6 +322,14 @@ people:
       role: "Sound Designer"
       name: "John Leonard"
       person_id: "57972"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Peter R Feuchtwanger"
+      person_id: "89389"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Miriam Crowe"
+      person_id: "80386"
   producers:
     - role: "producer"
       name: "McCarter Theatre Company"
@@ -423,6 +431,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Automated Lighting Programmer"
+      name: "Marc Polimeni"
+      person_id: "72042"
     - role: "MTC General Manager"
       name: "Florie Seery"
       person_id: "34349"
@@ -691,7 +702,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Design | Miriam Crowe |
+| Assistant Lighting Design by | Miriam Crowe |
 | Assistant Scenic Design | Peter R Feuchtwanger |
+| Assistant Scenic Design by | Peter R Feuchtwanger |
 | Costume Design | Francis O'Connor |
 | Costume Designer | Francis O'Connor |
 | Lighting Design | Davy Cunningham |
@@ -721,6 +734,7 @@ No guest appearances recorded.
 | Advertising | SPOTCo, Inc., SpotCo |
 | Associate General Manager | Lindsey Sag |
 | Associate Production Manager | Bridget Markov |
+| Automated Lighting Programmer | Marc Polimeni |
 | Casting | David Caparelliotis, Laura Stanczyk, Nancy Piccione |
 | Company Manager | Seth Shepsle |
 | General Manager | Florie Seery |

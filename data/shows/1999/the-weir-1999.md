@@ -323,12 +323,21 @@ people:
     - role: "US Production Manager"
       name: "Elliot Bertoni"
       person_id: "ibdbp-elliotbertoni"
+    - role: "US Casting"
+      name: "Ciaran O'Reilly"
+      person_id: "18247"
+    - role: "US Casting"
+      name: "Charlotte Moore"
+      person_id: "pbp-charlottemoore"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
-    - role: "Marketing"
-      name: "TMG Marketing & Publicity"
-      person_id: "ibdbp-tmgmarketingpublicity"
+    - role: "Publicity and"
+      name: "Scott Walton Communications"
+      person_id: "99079"
+    - role: "Promotions"
+      name: "Seth L Schapiro"
+      person_id: "99341"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -707,15 +716,17 @@ No music credits recorded.
 | Company Manager | Marc Borsak |
 | General Manager | Laura Green, Richard Frankel, Richard Frankel Productions |
 | General Press Representative | Helene Davis Publicity |
-| Marketing | Scott Walton Communications, TMG - The Marketing Group, TMG Marketing & Publicity |
+| Marketing | Scott Walton Communications, TMG - The Marketing Group |
 | Press Representative | Beth Stevens, Helene Davis |
 | Production Stage Manager | Brian Meister |
-| Promotions | Leanne Schanzer Promotions |
+| Promotions | Leanne Schanzer Promotions, Seth L Schapiro |
+| Publicity and | Scott Walton Communications |
 | Stage Manager | Pamela Edington |
 | Technical Supervisor | Tech Production Services, Inc. |
 | U.S. Casting | Charlotte Moore, Ciaran O'Reilly |
 | UK Casting | Lisa Makin |
 | UK Production Manager | Ed Wilson, Front Row Productions |
+| US Casting | Charlotte Moore, Ciaran O'Reilly |
 | US Production Manager | Elliot Bertoni, Peter Fulbright, Tech Production Services, Inc. |
 | Vocal Coach | Deborah Hecht |
 | advertising | Inc. Serino Coyne |

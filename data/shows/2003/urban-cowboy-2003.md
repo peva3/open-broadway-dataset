@@ -384,7 +384,7 @@ people:
       name: "Jason Robert Brown"
       person_id: "53182"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Jason Robert Brown"
       person_id: "53182"
     - department: "writing"
@@ -455,6 +455,14 @@ people:
       role: "Fight Director"
       name: "Rick Sordelet"
       person_id: "93359"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Chad L Schiro"
+      person_id: "15771"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Joey Pizzi"
+      person_id: "56667"
     - department: "design"
       role: "projection consultant"
       name: "Elaine J McCarthy"
@@ -572,27 +580,27 @@ people:
       name: "Peter J Fitzgerald"
       person_id: "89241"
     - department: "design"
-      role: "Assistant Set & Projections Designer"
+      role: "Projections Designer"
       name: "William Moser"
       person_id: "111210"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Daniel Walker"
       person_id: "pbp-danielwalker"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Kristina Kloss"
       person_id: "64173"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Shannon Koger"
       person_id: "99493"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Janet Smith"
       person_id: "52948"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Jill DuBoff"
       person_id: "55379"
     - department: "design"
@@ -672,7 +680,7 @@ people:
       person_id: "58164"
     - role: "Assistant Musical Coordinator"
       name: "Chuck Butler"
-      person_id: "pbp-chuckbutler"
+      person_id: "ibdbp-chuckbutler"
     - role: "Music Copyist"
       name: "Chelsea Music Services, Inc."
       person_id: "pbp-chelseamusicservicesinc"
@@ -739,6 +747,9 @@ people:
     - role: "General Manager"
       name: "Leonard Soloway Prods"
       person_id: "66453"
+    - role: "Technical Supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "Press Representative"
       name: "The Pete Sanders Group"
       person_id: "pbp-thepetesandersgroup"
@@ -1089,17 +1100,19 @@ No guest appearances recorded.
 | Conductor | Jason Robert Brown, Tom Kitt |
 | Music Arrangements | Jason Robert Brown |
 | Music Orchestrations | Jason Robert Brown |
-| Music orchestrated by | Jason Robert Brown |
 | Musical Director | Jason Robert Brown |
+| Orchestrator | Jason Robert Brown |
 | composer/lyricist | Bob Stillman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Joey Pizzi |
 | Assistant Choreographer | Joey Pizzi |
 | Assistant Director | Kyle Davies |
 | Assistant to the Director | Selda Sahin |
+| Associate Choreographed by | Chad L Schiro |
 | Associate Choreographer | Chad L Schiro |
 | Choreographer | Melinda Roy |
 | Director | Lonny Price |
@@ -1115,18 +1128,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Shannon Koger |
+| Assistant Costume Design by | Shannon Koger |
 | Assistant Costume Designer | Shannon Koger |
-| Assistant Lighting Design | Kristina Kloss |
+| Assistant Lighting Design by | Kristina Kloss |
 | Assistant Lighting Designer | Kristina Kloss |
-| Assistant Set & Projections Designer | William Moser |
-| Assistant Sound Design | Jill DuBoff |
+| Assistant Sound Design by | Jill DuBoff |
 | Assistant Sound Designer | Jill Bc Du Boff |
 | Associate Automated Light Designer | Aland Henderson |
-| Associate Lighting Design | Daniel Walker |
+| Associate Lighting Design by | Daniel Walker |
 | Associate Lighting Designer | Daniel L. Walker |
 | Associate Set & Projections Designer | William Moser |
-| Associate Sound Design | Janet Smith |
+| Associate Sound Design by | Janet Smith |
 | Associate Sound Designer | Janet Smith |
 | Costume Design | Ellis Tillman |
 | Costume Designer | Ellis Tillman |
@@ -1135,6 +1147,7 @@ No guest appearances recorded.
 | Projection Consultant | Elaine J McCarthy |
 | Projection Design | James Noone |
 | Projection Designer | James Noone |
+| Projections Designer | William Moser |
 | Scenic Design | James Noone |
 | Scenic Designer | James Noone |
 | Sound Design | Peter Fitzgerald |
@@ -1185,7 +1198,7 @@ No guest appearances recorded.
 | Production Supervisor | Jeffrey M Markowitz |
 | Properties | Mike Pilipski |
 | Stage Manager | Heather Fields |
-| Technical Supervisor | Arthur P Siccardi |
+| Technical Supervisor | Arthur P Siccardi, Arthur Siccardi |
 | advertising | Inc. Spotco |
 | advertising photographer | George Holz |
 | assistant stage manager | Neil Krasnow |

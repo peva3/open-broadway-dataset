@@ -508,6 +508,26 @@ people:
       name: "Aural Fixation"
       person_id: "7757"
     - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Eric Renschler"
+      person_id: "31232"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "David Newell"
+      person_id: "22100"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Chris Akins"
+      person_id: "17668"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Tony Smolenski IV"
+      person_id: "105969"
+    - department: "design"
+      role: "Hair Supervisor and wigs designed by"
+      name: "Lazaro Arencibia"
+      person_id: "65430"
+    - department: "design"
       role: "Assistant to the Scenic Designer"
       name: "Robert Jay Braun"
       person_id: "94306"
@@ -519,10 +539,6 @@ people:
       role: "Make-up Consultant"
       name: "Angelina Avallone"
       person_id: "5008"
-    - department: "design"
-      role: "Hair Supervisor and wigs designed by"
-      name: "Lazaro Arencibia"
-      person_id: "65430"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -1053,11 +1069,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | David Newell |
+| Assistant Costume Design by | David Newell |
 | Assistant Lighting Design | Chris Akins |
+| Assistant Lighting Design by | Chris Akins |
 | Assistant Sound Design | Tony Smolenski IV |
+| Assistant Sound Design by | Tony Smolenski IV |
 | Assistant to the Costume Designer | Michel Slubicki |
 | Assistant to the Scenic Designer | Robert Jay Braun |
 | Associate Scenic Design | Eric Renschler |
+| Associate Scenic Design by | Eric Renschler |
 | Costume Design | Catherine Zuber |
 | Costume Designer | Catherine Zuber |
 | Hair Supervisor and wigs designed by | Lazaro Arencibia |

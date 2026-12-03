@@ -503,7 +503,7 @@ people:
       name: "Frank Loesser"
       person_id: "35685"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Bruce Coughlin"
       person_id: "13145"
     - department: "music"
@@ -578,6 +578,10 @@ people:
       role: "Fight Director"
       name: "Steve Rankin"
       person_id: "101574"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Jane Lanier"
+      person_id: "52648"
     - department: "design"
       role: "associate sound designer"
       name: "Andrew Keister"
@@ -743,63 +747,63 @@ people:
       name: "Steve Canyon Kennedy"
       person_id: "101493"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Charles LaPointe"
       person_id: "16608"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Dustin O'Neill"
       person_id: "25955"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Nancy Palmatier"
       person_id: "83559"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Mark T Simpson"
       person_id: "74817"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Andrew Keister"
       person_id: "4733"
     - department: "design"
-      role: "Associate Hair Design"
+      role: "Associate Hair Design by"
       name: "Leah Loukas"
       person_id: "65503"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Angrette McCloskey"
       person_id: "pbp-angrettemccloskey"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Michael Locher"
       person_id: "pbp-michaellocher"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Daniel Meeker"
       person_id: "21006"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Steven C Kemp"
       person_id: "101634"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Michael Zecker"
       person_id: "79311"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Courtney Watson"
       person_id: "pbp-courtneywatson"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Maria Zamansky"
       person_id: "73169"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Caitlin Hunt"
       person_id: "13975"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Christian DeAngelis"
       person_id: "17814"
     - department: "design"
@@ -1015,12 +1019,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Andrew C. Gottlieb"
       person_id: "pbp-andrewcgottlieb"
+    - role: "Moving Light Programmer"
+      name: "David Arch"
+      person_id: "21499"
     - role: "General Manager"
       name: "Alchemy Production Group LLC"
       person_id: "pbp-alchemyproductiongroupllc"
     - role: "Stage Manager"
       name: "Kelly Martindale"
       person_id: "63094"
+    - role: "Musical Coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
     - role: "Casting"
       name: "Tara Rubin Casting"
       person_id: "103089"
@@ -1150,6 +1160,10 @@ people:
     - instrument: "Keyboard Programmer"
       performer: "Randy Cohen"
       person_id: "91355"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Cenovia Cummins"
+      person_id: "15747"
       chair: null
     - instrument: "Bass Trombone/Tuba"
       performer: "Matthew Ingman"
@@ -1492,9 +1506,9 @@ No guest appearances recorded.
 | Incidental Music Arrangements | Ted Sperling |
 | Incidental music by | Ted Sperling |
 | Lyricist | Frank Loesser |
-| Music orchestrated by | Bruce Coughlin |
 | Musical Director | Ted Sperling |
 | Orchestrations | Bruce Coughlin |
+| Orchestrator | Bruce Coughlin |
 | Vocal Arrangements | Ted Sperling |
 | Vocal arrangements by | Ted Sperling |
 | composer | Frank Loesser |
@@ -1508,6 +1522,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Shelley Butler |
+| Associate Choreographed by | Jane Lanier |
 | Associate Choreographer | Jane Lanier |
 | Choreographer | Sergio Trujillo |
 | Director | Des McAnuff |
@@ -1522,26 +1537,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Caitlin Hunt, Courtney Watson, Maria Zamansky, Michael Zecker |
+| Assistant Costume Design by | Caitlin Hunt, Courtney Watson, Maria Zamansky, Michael Zecker |
 | Assistant Costume Designer | Caitlin Hunt, Courtney Watson, Maria Zamansky, Michael Zecker |
-| Assistant Lighting Design | Christian DeAngelis |
+| Assistant Lighting Design by | Christian DeAngelis |
 | Assistant Lighting Designer | Christian DeAngelis |
-| Assistant Scenic Design | Angrette McCloskey, Daniel Meeker, Michael Locher, Steven C Kemp |
+| Assistant Scenic Design by | Angrette McCloskey, Daniel Meeker, Michael Locher, Steven C Kemp |
 | Assistant Set Designer | Angrette McCloskey, Caleb Levengood, Daniel Meeker, Erica Hemminger, Michael Locher, Steven Kemp |
-| Associate Costume Design | Nancy Palmatier |
+| Associate Costume Design by | Nancy Palmatier |
 | Associate Costume Designer | Nancy Palmatier |
-| Associate Hair Design | Leah Loukas |
+| Associate Hair Design by | Leah Loukas |
 | Associate Hair Designer | Leah J Loukas |
-| Associate Lighting Design | Mark T Simpson |
+| Associate Lighting Design by | Mark T Simpson |
 | Associate Lighting Designer | Mark T Simpson |
-| Associate Scenic Design | Dustin O'Neill |
+| Associate Scenic Design by | Dustin O'Neill |
 | Associate Scenic Designer | Dustin O'Neill |
-| Associate Sound Design | Andrew Keister |
+| Associate Sound Design by | Andrew Keister |
 | Associate Sound Designer | Andrew Keister |
 | Costume Design | Paul Tazewell |
 | Costume Designer | Paul Tazewell |
 | Hair and Wig Design | Charles G LaPointe |
-| Hair and Wig Design by | Charles LaPointe |
+| Hair and Wig Designer | Charles LaPointe |
 | Lighting Design | Howell Binkley |
 | Lighting Designer | Howell Binkley |
 | Make-Up Design | Angelina Avallone |
@@ -1595,6 +1610,8 @@ No guest appearances recorded.
 | Fight Captain | Graham Rowat |
 | General Manager | Alchemy Production Group LLC, Carl Pasbjerg, Frank Scardino |
 | Marketing | Anne Rippey, Type A Marketing |
+| Moving Light Programmer | David Arch |
+| Musical Coordinator | Michael Keller |
 | Press Representative | Barlow Hartman, Barlow Hartman Public Relations, John Barlow, Juliana Hannett, Michael Hartman, Michelle Bergmann |
 | Production Photographer | Carol Rosegg |
 | Production Stage Manager | Frank Hartenstein |
@@ -1628,6 +1645,7 @@ No guest appearances recorded.
 | Bass Trombone/Tuba | Matthew Ingman |
 | Cello 1 | Mairi Dorman Phaneuf |
 | Cello 2 | Sarah Hewitt Roth |
+| Concert Master | Cenovia Cummins |
 | Concertmaster | Cenovia Cummins |
 | Drums | Steve Bartosik |
 | Guitar | Greg Utzig |

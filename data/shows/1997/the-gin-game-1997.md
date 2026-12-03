@@ -249,12 +249,12 @@ people:
     - role: "General Manager"
       name: "Niko Associates, Inc. (Manny Kladitis, Founder and President)"
       person_id: "ibdbp-nikoassociatesincmannykladitisfounderandpresident"
+    - role: "Technical Supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "General Press Representative"
       name: "SpringerChicoine Public Relations"
       person_id: "100714"
-    - role: "Advertising"
-      name: "LeDonne, Wilner, & Weiner, Inc."
-      person_id: "ibdbp-ledonnewilnerweinerinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -627,7 +627,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
 | Company Manager | Rick Shulman |
 | Dialogue Coach | Sandy Pace |
 | General Manager | Niko Associates, Inc. (Manny Kladitis, Founder and President), Niko Companies, Ltd. |
@@ -636,7 +636,7 @@ No music credits recorded.
 | Press Representative | Ann Guzzi, Candi Adams, Charles J. Siedenburg, Gary Springer, Susan Chicoine, Tiina Piirsoo |
 | Production Stage Manager | Mitchell Erickson |
 | Stage Manager | Anita Ross |
-| Technical Supervisor | Arthur P Siccardi, Theatrical Services, Inc. |
+| Technical Supervisor | Arthur P Siccardi, Arthur Siccardi, Theatrical Services, Inc. |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Rick Shulman |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

@@ -624,6 +624,10 @@ people:
       name: "Neil A Mazzella"
       person_id: "84093"
     - department: "direction"
+      role: "Associate Choreographed by"
+      name: "David Eggers"
+      person_id: "21695"
+    - department: "direction"
       role: "Technical Director"
       name: "Neil Mazzella"
       person_id: "84144"
@@ -752,43 +756,43 @@ people:
       name: "Alexander V Nichols"
       person_id: "2717"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Shoko Kambara"
       person_id: "99984"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Amy Clark"
       person_id: "4349"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Paul Toben"
       person_id: "88046"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Cody Spencer"
       person_id: "19254"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Erica Hemminger"
       person_id: "31299"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Justin Hall"
       person_id: "61571"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Heather Lockard"
       person_id: "pbp-heatherlockard"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Amanda Seymour"
       person_id: "pbp-amandaseymour"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Sarah Jakubasz"
       person_id: "pbp-sarahjakubasz"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Jessica Weeks"
       person_id: "pbp-jessicaweeks"
   producers:
@@ -865,16 +869,16 @@ people:
       name: "Harold Newman"
       person_id: "43385"
     - role: "Producer"
-      name: "William Berlind/Ed Burke"
+      name: "William Berlind / Ed Burke"
       person_id: "ibdbp-williamberlindedburke"
     - role: "Producer"
-      name: "Carole L. Haber/Susan Carusi"
+      name: "Carole L. Haber / Susan Carusi"
       person_id: "ibdbp-carolelhabersusancarusi"
     - role: "Producer"
-      name: "Buddy and Barbara Freitag/Sanford Robertson"
+      name: "Buddy and Barbara Freitag / Sanford Robertson"
       person_id: "ibdbp-buddyandbarbarafreitagsanfordrobertson"
     - role: "Producer"
-      name: "Jim Herbert/Under the Wire"
+      name: "Jim Herbert / Under the Wire"
       person_id: "ibdbp-jimherbertunderthewire"
   crew:
     - role: "general manager"
@@ -940,9 +944,39 @@ people:
     - role: "Assistant Company Manager"
       name: "Jim Brady"
       person_id: "pbp-jimbrady"
+    - role: "Moving Light Programmer"
+      name: "Josh Weitzman"
+      person_id: "60331"
+    - role: "Video Programmer"
+      name: "Alexander V Nichols"
+      person_id: "2717"
+    - role: "Assistant Video Programmer"
+      name: "Christian DeAngelis"
+      person_id: "17814"
     - role: "General Manager"
       name: "101 Productions, Ltd."
       person_id: "pbp-101productionsltd"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
+    - role: "Technical Supervisor"
+      name: "Peter Fulbright"
+      person_id: "89162"
+    - role: "Technical Supervisor"
+      name: "Tech Production Services, Inc."
+      person_id: "pbp-techproductionservicesinc"
+    - role: "Technical Supervisor"
+      name: "James Kolpin"
+      person_id: "pbp-jameskolpin"
+    - role: "Musical Coordinator"
+      name: "Seymour Red Press"
+      person_id: "99389"
+    - role: "Synthesizer Programmer"
+      name: "Randy Cohen"
+      person_id: "91355"
+    - role: "Music Preparation"
+      name: "Emily Grishman Music Preparation / Katharine Edmonds / Emily Grishman"
+      person_id: "ibdbp-emilygrishmanmusicpreparationkatharineedmondsemilygrishman"
     - role: "Casting"
       name: "Binder Casting"
       person_id: "ibdbp-bindercasting"
@@ -2167,6 +2201,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | David Eggers |
 | Associate Choreographer | David Eggers |
 | Associate Director | Marc Bruni |
 | Choreographer | Kathleen Marshall |
@@ -2178,23 +2213,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Amanda Seymour, Heather Lockard, Justin Hall |
+| Assistant Costume Design by | Amanda Seymour, Heather Lockard, Justin Hall |
 | Assistant Costume Designer | Amanda Seymour, Heather Lockard, Justin Hall, Leon Dobkowski |
-| Assistant Lighting Design | Sarah Jakubasz |
+| Assistant Lighting Design by | Sarah Jakubasz |
 | Assistant Lighting Designer | Sarah Jakubasz |
 | Assistant Make-Up Designer | Jorge Vargas |
-| Assistant Scenic Design | Erica Hemminger |
+| Assistant Scenic Design by | Erica Hemminger |
 | Assistant Scenic Designer | Erica Hemminger |
-| Assistant Sound Design | Jessica Weeks |
+| Assistant Sound Design by | Jessica Weeks |
 | Assistant Sound Designer | Jessica Weeks |
 | Assistant to the Costume Designer | Valerie Marcus Ramshur |
-| Associate Costume Design | Amy Clark |
+| Associate Costume Design by | Amy Clark |
 | Associate Costume Designer | Amy Clark |
-| Associate Lighting Design | Paul Toben |
+| Associate Lighting Design by | Paul Toben |
 | Associate Lighting Designer | Paul Toben |
-| Associate Scenic Design | Shoko Kambara |
+| Associate Scenic Design by | Shoko Kambara |
 | Associate Scenic Designer | Shoko Kambara |
-| Associate Sound Design | Cody Spencer |
+| Associate Sound Design by | Cody Spencer |
 | Associate Sound Designer | Cody Spencer |
 | Costume Design | Martin Pakledinaz |
 | Costume Designer | Martin Pakledinaz |
@@ -2219,7 +2254,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Barbara &amp; Buddy Freitag, Buddy and Barbara Freitag/Sanford Robertson, Candy Spelling, Carole L. Haber, Carole L. Haber/Susan Carusi, Ed Burke, Emanuel Azenberg, Freddy De Mann, Hal Newman, Harold Newman, Jim Herbert, Jim Herbert/Under the Wire, Jon B Platt, Raise the Roof 8, Roger Berlind, Ronald Frankel, Roy Furman, Sanford Robertson, Scott Landis, Sonia Friedman Productions, Standing CO Vation, Susan Carusi, Takonkiet Viravan, The Shubert Organization, Under the Wire, William Berlind, William Berlind/Ed Burke |
+| Producer | Barbara &amp; Buddy Freitag, Buddy and Barbara Freitag / Sanford Robertson, Candy Spelling, Carole L. Haber, Carole L. Haber / Susan Carusi, Ed Burke, Emanuel Azenberg, Freddy De Mann, Hal Newman, Harold Newman, Jim Herbert, Jim Herbert / Under the Wire, Jon B Platt, Raise the Roof 8, Roger Berlind, Ronald Frankel, Roy Furman, Sanford Robertson, Scott Landis, Sonia Friedman Productions, Standing CO Vation, Susan Carusi, Takonkiet Viravan, The Shubert Organization, Under the Wire, William Berlind, William Berlind / Ed Burke |
 | producer | Under the Wire |
 
 ## Stage Crew
@@ -2231,6 +2266,7 @@ No guest appearances recorded.
 | Assistant Company Manager | Jim Brady |
 | Assistant Dance Captain | Kaitlyn Davidson |
 | Assistant Stage Manager | Scott Rowen |
+| Assistant Video Programmer | Christian DeAngelis |
 | Associate Company Manager | Katrina Elliott, Kevin Beebee, Michelle Tamagawa |
 | Casting | Binder Casting, Jack Bowdan, Jay Binder |
 | Company Manager | Katrina Elliott, Thom Clay |
@@ -2238,11 +2274,17 @@ No guest appearances recorded.
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Marketing | Serino Coyne |
+| Moving Light Programmer | Josh Weitzman |
+| Music Preparation | Emily Grishman Music Preparation / Katharine Edmonds / Emily Grishman |
+| Musical Coordinator | Seymour Red Press |
 | Press Representative | Chris Boneau, Heath Schwartz, Michael Strassheim |
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | Bonnie L Becker |
 | Properties Coordinator | Kathy FabianPropstar |
 | Stage Manager | Charles Underhill |
+| Synthesizer Programmer | Randy Cohen |
+| Technical Supervisor | Hudson Theatrical Associates, James Kolpin, Peter Fulbright, Tech Production Services, Inc. |
+| Video Programmer | Alexander V Nichols |
 | general manager | Ltd. 101 Productions |
 
 ## Orchestra

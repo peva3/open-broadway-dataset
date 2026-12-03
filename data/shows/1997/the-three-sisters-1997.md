@@ -436,7 +436,7 @@ people:
       person_id: "pbp-erindunn"
     - role: "Press Representative"
       name: "Paula Mallino"
-      person_id: "pbp-paulamallino"
+      person_id: "ibdbp-paulamallino"
     - role: "Advertising"
       name: "Nappi / Eliran / Murphy, Ltd."
       person_id: "pbp-nappieliranmurphyltd"

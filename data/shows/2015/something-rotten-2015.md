@@ -584,7 +584,7 @@ people:
       name: "Phil Reno"
       person_id: "89615"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Larry Hochman"
       person_id: "64720"
     - department: "music"
@@ -629,6 +629,10 @@ people:
       person_id: "pbp-stevebebout"
     - department: "direction"
       role: "Associate Choreographer"
+      name: "John MacInnis"
+      person_id: "58035"
+    - department: "direction"
+      role: "Associate Choreographed by"
       name: "John MacInnis"
       person_id: "58035"
     - department: "design"
@@ -748,51 +752,51 @@ people:
       name: "Milagros Medina Cerdeira"
       person_id: "79680"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Orit Jacoby Carroll"
       person_id: "86143"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Tricia Barsamian"
       person_id: "106162"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Lindsay McWilliams"
       person_id: "pbp-lindsaymcwilliams"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Travis McHale"
       person_id: "pbp-travismchale"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Aaron Spivey"
       person_id: "504"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Justin Stasiw"
       person_id: "pbp-justinstasiw"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Lauren Alvarez"
       person_id: "65057"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Jeff Hinchee"
       person_id: "ibdbp-jeffhinchee"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Jerome Martin"
       person_id: "54823"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Frank McCullough"
       person_id: "35747"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Amanda Bujak"
       person_id: "4169"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Timothy Reed"
       person_id: "105094"
   producers:
@@ -871,18 +875,6 @@ people:
     - role: "Associate Producer"
       name: "Lucas McMahon"
       person_id: "69742"
-    - role: "Producer"
-      name: "Jerry & Ronald Frankel"
-      person_id: "ibdbp-jerryronaldfrankel"
-    - role: "Producer"
-      name: "LAMS Productions"
-      person_id: "ibdbp-lamsproductions"
-    - role: "Producer"
-      name: "Winkler/DeSimone"
-      person_id: "ibdbp-winklerdesimone"
-    - role: "Producer"
-      name: "Harris/Karmazin"
-      person_id: "ibdbp-harriskarmazin"
   crew:
     - role: "general manager"
       name: "Bespoke Theatricals"
@@ -950,9 +942,15 @@ people:
     - role: "Associate Company Manager"
       name: "Reeve Pierson"
       person_id: "91963"
+    - role: "Moving Light Programmer"
+      name: "Hillary Knox"
+      person_id: "47065"
     - role: "General Manager"
       name: "Bespoke Theatricals"
       person_id: "10137"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "Casting"
       name: "Bethany Knox C.S.A."
       person_id: "10360"
@@ -1068,6 +1066,10 @@ people:
     - instrument: "Guitar"
       performer: "Nate Brown"
       person_id: "83884"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Rick Dolan"
+      person_id: "93315"
       chair: null
     - instrument: "Violin"
       performer: "Erin Benim Mayland"
@@ -2387,9 +2389,9 @@ No guest appearances recorded.
 | Composer | Karey Kirkpatrick, Wayne Kirkpatrick |
 | Conductor | Phil Reno |
 | Lyricist | Karey Kirkpatrick, Wayne Kirkpatrick |
-| Music orchestrated by | Larry Hochman |
 | Musical Director | Phil Reno |
 | Orchestrations | Larry Hochman |
+| Orchestrator | Larry Hochman |
 | Vocal Arrangements | Phil Reno |
 | Vocal arrangements by | Phil Reno |
 | music arranger | Glen Kelly |
@@ -2400,6 +2402,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | John MacInnis |
 | Associate Choreographer | John MacInnis |
 | Associate Director | Steve Bebout |
 | Choreographer | Casey Nicholaw |
@@ -2413,19 +2416,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Amanda Bujak |
+| Assistant Costume Design by | Amanda Bujak |
 | Assistant Costume Designer | Amanda Bujak |
-| Assistant Lighting Design | Timothy Reed |
+| Assistant Lighting Design by | Timothy Reed |
 | Assistant Lighting Designer | Timothy Reed |
-| Assistant Scenic Design | Frank McCullough, Jeff Hinchee, Jerome Martin, Lauren Alvarez |
+| Assistant Scenic Design by | Frank McCullough, Jeff Hinchee, Jerome Martin, Lauren Alvarez |
 | Assistant Scenic Designer | Frank McCullough, Jeffrey Hinchee, Jerome Martin, Lauren Alvarez |
-| Associate Costume Design | Lindsay McWilliams, Tricia Barsamian |
+| Associate Costume Design by | Lindsay McWilliams, Tricia Barsamian |
 | Associate Costume Designer | Lindsay McWilliams, Tricia Barsamian |
-| Associate Lighting Design | Aaron Spivey, Travis McHale |
+| Associate Lighting Design by | Aaron Spivey, Travis McHale |
 | Associate Lighting Designer | Aaron Spivey, Travis McHale |
-| Associate Scenic Design | Orit Jacoby Carroll |
+| Associate Scenic Design by | Orit Jacoby Carroll |
 | Associate Scenic Designer | Orit Jacoby Carroll |
-| Associate Sound Design | Justin Stasiw |
+| Associate Sound Design by | Justin Stasiw |
 | Associate Sound Designer | Justin Stasiw |
 | Costume Design | Gregg Barnes |
 | Costume Designer | Gregg Barnes |
@@ -2450,7 +2453,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Lucas McMahon |
-| Producer | Barbara Freitag, Broadway Global Ventures, CMC, Dan Markley, DeSimone/Winkler, Harris Karma Productions, Harris/Karmazin, JAM Theatricals, Jerry & Ronald Frankel, Jerry &amp; Ronald Frankel, Jujamcyn Theaters, Kevin McCollum, Kyodo Tokyo, Inc, LAMS Productions, LAMS Productions, Inc., Mastro/Goodman, Morris Berchard, Robert Greenblatt, Timothy Laczynski, Wendy Federman, Winkler/DeSimone |
+| Producer | Barbara Freitag, Broadway Global Ventures, CMC, Dan Markley, DeSimone/Winkler, Harris Karma Productions, JAM Theatricals, Jerry &amp; Ronald Frankel, Jujamcyn Theaters, Kevin McCollum, Kyodo Tokyo, Inc, LAMS Productions, Inc., Mastro/Goodman, Morris Berchard, Robert Greenblatt, Timothy Laczynski, Wendy Federman |
 | associate producer | Lucas McMahon |
 | producer | Broadway Global Ventures |
 | producer (developed in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -2477,6 +2480,8 @@ No guest appearances recorded.
 | General Press Representative | Aperture Public Relations |
 | Interactive Marketing | SPOTCo, Inc. |
 | Marketing | SPOTCo, Inc. |
+| Moving Light Programmer | Hillary Knox |
+| Musical Coordinator | John Miller |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Joe Perrotta, Michelle Farabaugh |
 | Production Stage Manager | Charles Underhill |
 | Props Supervisor | Peter Sarafin |
@@ -2491,6 +2496,7 @@ No guest appearances recorded.
 | --- | --- |
 | Bass | Michael Kuennen |
 | Cello | Kate Spingarn |
+| Concert Master | Rick Dolan |
 | Drums | Perry Cavari, Ray Marchica |
 | French Horn | Kyle Hoyt |
 | Guitar | Larry Saltzman, Nate Brown |

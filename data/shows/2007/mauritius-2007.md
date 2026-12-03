@@ -313,9 +313,33 @@ people:
       name: "Randy Houston Mercer"
       person_id: "91372"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Assistant Scenic Design by"
+      name: "Yoshinori Tanokura"
+      person_id: "112317"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Holly Cain"
+      person_id: "47139"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Court Watson"
+      person_id: "19887"
+    - department: "design"
+      role: "Associate Lighting Design by"
       name: "Philip Rosenberg"
       person_id: "89833"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Paul Hackenmueller"
+      person_id: "87663"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Jill Bc Du Boff"
+      person_id: "55367"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Matthew O'Hare"
+      person_id: "76746"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -411,6 +435,9 @@ people:
     - role: "MTC General Manager"
       name: "Florie Seery"
       person_id: "34349"
+    - role: "Associate Production Manager"
+      name: "Philip Naudé"
+      person_id: "89805"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -639,11 +666,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Court Watson, Holly Cain |
+| Assistant Costume Design by | Court Watson, Holly Cain |
 | Assistant Lighting Design | Paul Hackenmueller |
+| Assistant Lighting Design by | Paul Hackenmueller |
 | Assistant Scenic Design | Yoshinori Tanokura |
+| Assistant Scenic Design by | Yoshinori Tanokura |
 | Assistant Sound Design | Matthew O'Hare |
-| Associate Lighting Design | Philip Rosenberg, Philip S Rosenberg |
+| Assistant Sound Design by | Matthew O'Hare |
+| Associate Lighting Design | Philip S Rosenberg |
+| Associate Lighting Design by | Philip Rosenberg |
 | Associate Sound Design | Jill Bc Du Boff |
+| Associate Sound Design by | Jill Bc Du Boff |
 | Costume Design | Catherine Zuber |
 | Costume Designer | Catherine Zuber |
 | Hair and Make-Up Design by | Randy Houston Mercer |
@@ -677,6 +710,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | SpotCo |
 | Assistant to Mr. Gallo | Travis Sawyer |
+| Associate Production Manager | Philip Naudé |
 | Casting | David Caparelliotis |
 | Company Manager | Seth Shepsle |
 | General Manager | Florie Seery |

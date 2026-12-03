@@ -708,13 +708,9 @@ people:
       name: "Cole Porter"
       person_id: "19271"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Don Sebesky"
       person_id: "24103"
-    - department: "music"
-      role: "Assistant Conductor"
-      name: "Annbritt Gemmer"
-      person_id: "ibdbp-annbrittgemmer"
     - department: "writing"
       role: "additional material"
       name: "John Guare"
@@ -767,6 +763,10 @@ people:
       role: "Assistant to the Director"
       name: "Michael Wilhoite"
       person_id: "79293"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Rob Ashford"
+      person_id: "93578"
     - department: "design"
       role: "special effects designer"
       name: "Chic Silber"
@@ -860,7 +860,7 @@ people:
       name: "Robin Wagner"
       person_id: "95189"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "David Peterson"
       person_id: "22136"
     - department: "design"
@@ -868,15 +868,15 @@ people:
       name: "Martin Pakledinaz"
       person_id: "75332"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Marion Williams"
       person_id: "74245"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Eden Miller"
       person_id: "26862"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Kristian Kraai"
       person_id: "pbp-kristiankraai"
     - department: "design"
@@ -884,7 +884,11 @@ people:
       name: "Peter Kaczorowski"
       person_id: "89260"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
+      name: "Traci Klainer"
+      person_id: "106052"
+    - department: "design"
+      role: "Assistant Lighting Design by"
       name: "Michael P Jones"
       person_id: "79038"
     - department: "design"
@@ -914,9 +918,6 @@ people:
     - role: "Associate Producer"
       name: "Edwin W Schloss"
       person_id: "28604"
-    - role: "Associate Producer"
-      name: "Richard Goodwin"
-      person_id: "ibdbp-richardgoodwin"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -983,7 +984,7 @@ people:
       person_id: "112673"
     - role: "Assistant Stage Manager"
       name: "Elaine Bayless"
-      person_id: "pbp-elainebayless"
+      person_id: "ibdbp-elainebayless"
     - role: "Casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
@@ -1035,15 +1036,15 @@ people:
     - role: "Press Associate"
       name: "Amy Jacobs"
       person_id: "4379"
+    - role: "Moving Light Programmer"
+      name: "Kai Harada"
+      person_id: "61692"
     - role: "Production Manager"
       name: "Arthur Siccardi"
       person_id: "7303"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
-    - role: "Marketing"
-      name: "TMG Marketing & Publicity"
-      person_id: "ibdbp-tmgmarketingpublicity"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
@@ -2532,14 +2533,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Conductor | Annbritt Gemmer, Annbritt duChateau |
+| Assistant Conductor | Annbritt duChateau |
 | Associate Conductor | Mark Mitchell |
 | Composer | Cole Porter |
 | Conductor | Paul Gemignani |
 | Lyricist | Cole Porter |
-| Music orchestrated by | Don Sebesky |
 | Musical Director | Paul Gemignani |
 | Orchestrations | Don Sebesky |
+| Orchestrator | Don Sebesky |
 | associate conductor | Mark Mitchell |
 | composer | Cole Porter |
 | conductor | Paul Gemignani |
@@ -2551,6 +2552,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to the Director | Michael Wilhoite |
+| Associate Choreographed by | Rob Ashford |
 | Associate Choreographer | Rob Ashford |
 | Choreographer | Kathleen Marshall |
 | Director | Michael Blakemore |
@@ -2563,13 +2565,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Eden Miller, Kristian Kraai |
+| Assistant Costume Design by | Eden Miller, Kristian Kraai |
 | Assistant Costume Designer | Eden Miller, Kristian Kraai |
-| Assistant Lighting Design | Michael P Jones, Traci Klainer |
+| Assistant Lighting Design | Traci Klainer |
+| Assistant Lighting Design by | Michael P Jones, Traci Klainer |
 | Assistant Lighting Designer | Michael Jones |
-| Associate Costume Design | Marion Williams |
+| Associate Costume Design by | Marion Williams |
 | Associate Costume Designer | Marion Williams |
-| Associate Scenic Design | David Peterson |
+| Associate Scenic Design by | David Peterson |
 | Associate Scenic Designer | David Peterson |
 | Associate Sound Designer | Kai Harada |
 | Costume Design | Martin Pakledinaz |
@@ -2597,7 +2600,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Edwin W Schloss, Richard Godwin, Richard Goodwin |
+| Associate Producer | Edwin W Schloss, Richard Godwin |
 | Producer | Roger Berlind, Roger Horchow |
 | associate producer | Edwin W Schloss |
 | producer | Roger Horchow |
@@ -2615,8 +2618,8 @@ No guest appearances recorded.
 | Dance Captain | Carol Lee Meadows |
 | General Manager | 101 Productions, Ltd., Jeffrey M Wilson, Wendy Orshan |
 | General Press Representative | Aperture Public Relations |
-| Marketing | TMG - The Marketing Group, TMG Marketing & Publicity |
-| Moving Light Programmer | Josh Weitzman |
+| Marketing | TMG - The Marketing Group |
+| Moving Light Programmer | Josh Weitzman, Kai Harada |
 | Music Contractor | Ronald Sell |
 | Press Associate | Amy Jacobs, Juliana Hannett |
 | Press Representative | Amy Jacobs, Boneau  Bryan Brown, Chris Boneau, Matt Polk |

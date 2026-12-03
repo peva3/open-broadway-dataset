@@ -356,7 +356,7 @@ people:
       name: "Raymond D Schilke"
       person_id: "91695"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Bobby H Grayson"
       person_id: "12285"
   producers:
@@ -399,9 +399,6 @@ people:
     - role: "Producer"
       name: "The Roundabout Theatre Company"
       person_id: "ibdbp-theroundabouttheatrecompany"
-    - role: "Associate Original Producer"
-      name: "RJK Productions"
-      person_id: "pbp-rjkproductions"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -1091,7 +1088,7 @@ No music credits recorded.
 | Costume Design | Tom Broecker |
 | Costume Designer | Tom Broecker |
 | Hair and Wig Design | Bobby H Grayson |
-| Hair and Wig Design by | Bobby H Grayson |
+| Hair and Wig Designer | Bobby H Grayson |
 | Lighting Design | Kenneth Posner |
 | Lighting Designer | Kenneth Posner |
 | Scenic Design | Neil Patel |
@@ -1111,7 +1108,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Original Producer | RJK Productions |
 | Original Producer | New York Stage and Film Company, Powerhouse Theater |
 | Producer | James Cushing, Joan Stein, Peter Manning, Ron Kastner, Roundabout Theatre Company, The Roundabout Theatre Company, Weissberger Theater Group, Weissberger Theater Group (Jay Harris, Producer) |
 | Weissberger Theater Group Founder and Producer | Jay S. Harris |

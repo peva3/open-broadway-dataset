@@ -371,6 +371,78 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Ashley Arcement"
+      person_id: "pbp-ashleyarcement"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Holly Ann Butler"
+      person_id: "47137"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jason Wooten"
+      person_id: "53211"
+      covers: null
+      start: null
+      end: null
+    - character: "Sonny Latierri, Eugene Florczyk, Sonny Latierri"
+      performer: "Joe Komara"
+      person_id: "pbp-joekomara"
+      covers: null
+      start: null
+      end: null
+    - character: "Sandy Dumbrowski, Patty Simcox, \"Born to Hand-Jive\" Specialty Dancer"
+      performer: "Amanda Lea LaVergne"
+      person_id: "4186"
+      covers: null
+      start: null
+      end: null
+    - character: "Roger, Doody, Eugene Florczyk"
+      performer: "Joseph Medeiros"
+      person_id: "59844"
+      covers: null
+      start: null
+      end: null
+    - character: "Kenickie"
+      performer: "Jose Restrepo"
+      person_id: "59319"
+      covers: null
+      start: null
+      end: null
+    - character: "Marty, Patty Simcox, Sandy Dumbrowski"
+      performer: "Christina Rose"
+      person_id: "pbp-christinarose"
+      covers: null
+      start: null
+      end: null
+    - character: "Danny Zuko, Vince Fontaine, Teen Angel"
+      performer: "Josh Rouah"
+      person_id: "pbp-joshrouah"
+      covers: null
+      start: null
+      end: null
+    - character: "Sandy Dumbrowski, Patty Simcox, Cha-Cha Di Gregorio"
+      performer: "Allie Schulz"
+      person_id: "pbp-allieschulz"
+      covers: null
+      start: null
+      end: null
+    - character: "Vince Fontaine, Vince Fontaine"
+      performer: "Jamison Scott"
+      person_id: "52375"
+      covers: null
+      start: null
+      end: null
+    - character: "Kenickie"
+      performer: "Ace Young"
+      person_id: "pbp-aceyoung"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -414,10 +486,38 @@ people:
       role: "Orchestrations"
       name: "Christopher Jahnke"
       person_id: "18099"
+    - department: "music"
+      role: "Composer"
+      name: "Jim Jacobs"
+      person_id: "55499"
+    - department: "music"
+      role: "Composer"
+      name: "Warren Casey"
+      person_id: "109481"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jim Jacobs"
+      person_id: "55499"
+    - department: "music"
+      role: "Lyricist"
+      name: "Warren Casey"
+      person_id: "109481"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Christopher Jahnke"
+      person_id: "18099"
     - department: "writing"
       role: "additional material (additional songs - 2007 broadway revival)"
       name: "Scott J Simon"
       person_id: "98997"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Jim Jacobs"
+      person_id: "55499"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Warren Casey"
+      person_id: "109481"
     - department: "direction"
       role: "associate choreographer"
       name: "Joyce Chittick"
@@ -450,6 +550,10 @@ people:
       role: "Assistant to the Director"
       name: "Jenny Hogan"
       person_id: "pbp-jennyhogan"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Joyce Chittick"
+      person_id: "60497"
     - department: "design"
       role: "associate lighting designer"
       name: "Aaron Spivey"
@@ -578,6 +682,66 @@ people:
       role: "Assistant Sound Designer"
       name: "Michael Creason"
       person_id: "78555"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Ted LeFevre"
+      person_id: "pbp-tedlefevre"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Anne Allen Goelz"
+      person_id: "pbp-anneallengoelz"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Shoko Kambara"
+      person_id: "99984"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Sarah Sophia Turner"
+      person_id: "98806"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Aaron Spivey"
+      person_id: "504"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Kathleen Dobbins"
+      person_id: "62466"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Michael Creason"
+      person_id: "78555"
+    - department: "design"
+      role: "Associate Hair and Wig Design by"
+      name: "Giovanna Calabretta"
+      person_id: "40659"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Joe Dulude II"
+      person_id: "56306"
   producers:
     - role: "executive producer"
       name: "Max Finbow"
@@ -603,6 +767,9 @@ people:
     - role: "Producer"
       name: "Terry Allen Kramer"
       person_id: "103515"
+    - role: "Producer"
+      name: "Paul Nicholas and David Ian"
+      person_id: "ibdbp-paulnicholasanddavidian"
   crew:
     - role: "dance captain"
       name: "Amber Stone"
@@ -727,6 +894,33 @@ people:
     - role: "Assistant Company Manager"
       name: "Michael Bolgar"
       person_id: "78479"
+    - role: "Moving Light Programmer"
+      name: "David Arch"
+      person_id: "21499"
+    - role: "Production Supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
+    - role: "Production Stage Manager"
+      name: "David John O'Brien"
+      person_id: "21889"
+    - role: "Musical Coordinator"
+      name: "Howard Joines"
+      person_id: "47447"
+    - role: "Music Preparation"
+      name: "Mark Cumberland"
+      person_id: "74605"
+    - role: "Casting"
+      name: "Megan Larche"
+      person_id: "77962"
+    - role: "General Press Representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "General Press Representative"
+      name: "Ryan Ratelle"
+      person_id: "pbp-ryanratelle"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra:
     - instrument: "woodwinds"
       performer: "Jack Bashkow"
@@ -779,6 +973,26 @@ people:
     - instrument: "Piano/Synthesizer"
       performer: "John Samorian"
       person_id: "58498"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "John Clancy"
+      person_id: "57126"
+      chair: null
+    - instrument: "electric bass"
+      performer: "Michael Blanco"
+      person_id: "78472"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Jim Hershman"
+      person_id: "55488"
+      chair: null
+    - instrument: "Tenor sax, Clarinet, Flute, Shaker, Tambourine, Triangle"
+      performer: "John Scarpulla"
+      person_id: "58508"
+      chair: null
+    - instrument: "Baritone sax, Clarinet, Bass clarinet, Flute, Piccolo, Shaker, Cabasa"
+      performer: "Jack Bashkow"
+      person_id: "50067"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1414,15 +1628,27 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Betty Rizzo; Marty | Natalie Hill | Understudy/Swing |
+| Danny Zuko, Vince Fontaine, Teen Angel | Josh Rouah | Understudy/Swing |
 | Danny Zuko; Teen Angel; Vince Fontaine | Josh Franklin | Understudy/Swing |
 | Doody; Eugene Florczyk | Brian Sears | Understudy/Swing |
 | Frenchy; Jan; Miss Lynch | Christina Sivrich | Understudy/Swing |
+| Kenickie | Jose Restrepo | Understudy/Swing |
+| Kenickie | Ace Young | Understudy/Swing |
 | Kenickie; Sonny Latierri | Cody Green | Understudy/Swing |
+| Marty, Patty Simcox, Sandy Dumbrowski | Christina Rose | Understudy/Swing |
 | Marty; Patty Simcox; Sandy Dumbrowski | Anna Aimee White | Understudy/Swing |
 | Patty Simcox; Sandy Dumbrowski | Emily Padgett | Understudy/Swing |
+| Roger, Doody, Eugene Florczyk | Joseph Medeiros | Understudy/Swing |
 | Roger; Sonny Latierri | Keven Quillon | Understudy/Swing |
+| Sandy Dumbrowski, Patty Simcox, "Born to Hand-Jive" Specialty Dancer | Amanda Lea LaVergne | Understudy/Swing |
+| Sandy Dumbrowski, Patty Simcox, Cha-Cha Di Gregorio | Allie Schulz | Understudy/Swing |
+| Sonny Latierri, Eugene Florczyk, Sonny Latierri | Joe Komara | Understudy/Swing |
 | Swing; Cha-Cha Di Gregorio; Frenchy; Jan | Amber Stone | Understudy/Swing |
 | Swing; Danny Zuko; Teen Angel | Matthew Hydzik | Understudy/Swing |
+| Understudy/Swing | Holly Ann Butler | Understudy/Swing |
+| Understudy/Swing | Jason Wooten | Understudy/Swing |
+| Understudy/Swing | Ashley Arcement | Understudy/Swing |
+| Vince Fontaine, Vince Fontaine | Jamison Scott | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1463,9 +1689,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Chris Fenwick, John Samorian |
+| Composer | Jim Jacobs, Warren Casey |
 | Conductor | Chris Fenwick, Henry Aronson, Kimberly Grigsby |
+| Lyricist | Jim Jacobs, Warren Casey |
 | Music Director | Kimberly Grigsby |
 | Orchestrations | Christopher Jahnke |
+| Orchestrator | Christopher Jahnke |
 | associate conductor | Chris Fenwick |
 | composer | Jim Jacobs |
 | orchestrator | Christopher Jahnke |
@@ -1475,6 +1704,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to the Director | Jenny Hogan |
+| Associate Choreographed by | Joyce Chittick |
 | Associate Choreographer | Joyce Chittick |
 | Associate Director | Marc Bruni |
 | Choreographer | Kathleen Marshall |
@@ -1487,21 +1717,35 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design by | Sarah Sophia Turner |
 | Assistant Costume Designer | Sarah Sophia Turner |
+| Assistant Lighting Design by | Kathleen Dobbins |
 | Assistant Lighting Designer | Kathleen Dobbins |
+| Assistant Scenic Design by | Anne Allen Goelz, Shoko Kambara |
 | Assistant Scenic Designer | Anne Allen Goelz, Shoko Kambara |
+| Assistant Sound Design by | Michael Creason |
 | Assistant Sound Designer | Michael Creason |
 | Assistant to the Costume Designer | Tescia Seufferlein |
 | Assistant to the Scenic Designer | Court Watson, Erica Hemminger |
+| Associate Costume Design by | Matthew Pachtman |
 | Associate Costume Designer | Matthew Pachtman |
+| Associate Hair and Wig Design by | Giovanna Calabretta |
+| Associate Lighting Design by | Aaron Spivey |
 | Associate Lighting Designer | Aaron Spivey |
+| Associate Scenic Design by | Ted LeFevre |
 | Associate Scenic Designer | Ted LeFevre |
 | Associate Wig and Hair Designer | Giovanna Calabretta |
 | Costume Design | Martin Pakledinaz |
+| Costume Designer | Martin Pakledinaz |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Kenneth Posner |
+| Lighting Designer | Kenneth Posner |
 | Make-Up Design | Joe Dulude II |
+| Make-up Designer | Joe Dulude II |
 | Scenic Design | Derek McLane |
+| Scenic Designer | Derek McLane |
 | Sound Design | Brian Ronan |
+| Sound Designer | Brian Ronan |
 | Wig and Hair Design | Paul Huntley |
 | assistant costume designer | Sarah Sophia Turner |
 | assistant lighting designer | Kathleen Dobbins |
@@ -1523,7 +1767,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Max Finbow |
-| Producer | David Ian, Nederlander Presentations Inc, Paul Nicholas, Terry Allen Kramer |
+| Producer | David Ian, Nederlander Presentations Inc, Paul Nicholas, Paul Nicholas and David Ian, Terry Allen Kramer |
 | executive producer | Max Finbow |
 | producer | Phoenix Productions |
 | producer (in arrangement with) | Robert Stigwood |
@@ -1532,20 +1776,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Megan Trice, Michael Bolgar |
 | Assistant Dance Captain | Keven Quillon |
 | Assistant Stage Manager | Colleen Danaher, Stephen R Gruse |
-| Casting | Jack Bowdan, Jay Binder, Megan Larche Dominick |
+| Casting | Jack Bowdan, Jay Binder, Megan Larche, Megan Larche Dominick |
 | Company Manager | Alexandra Agosta, James Lawson |
 | Dance Captain | Amber Stone |
 | General Manager | The Charlotte Wilcox Company |
-| General Press Representative | Barlow Hartman |
+| General Press Representative | Barlow Hartman, Barlow Hartman Public Relations, Ryan Ratelle |
+| Moving Light Programmer | David Arch |
+| Music Preparation | Mark Cumberland |
 | Music Preparation Service | Mark Cumberland |
+| Musical Coordinator | Howard Joines |
 | Press Representative | John Barlow, Michael Hartman, Ryan Ratelle |
 | Production Photographer | Joan Marcus |
-| Production Stage Manager | David O'Brien, John J Bonanni |
-| Production Supervisor | Patrick Sullivan |
+| Production Stage Manager | David John O'Brien, David O'Brien, John J Bonanni |
+| Production Supervisor | Arthur Siccardi, Patrick Sullivan |
 | Stage Manager | Beverly Jenkins, Stephen R Gruse |
 | Synthesizer Programmer | Randy Cohen |
 | advertising | Inc. Serino Coyne |
@@ -1569,14 +1816,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Baritone sax, Clarinet, Bass clarinet, Flute, Piccolo, Shaker, Cabasa | Jack Bashkow |
 | Bass | Michael Blanco |
 | Drums | John Clancy |
-| Guitars | James Hershman, Michael Aarons |
+| Drums/Percussion | John Clancy |
+| Guitars | James Hershman, Jim Hershman, Michael Aarons |
 | Piano/Synthesizer | Chris Fenwick, John Samorian |
 | Tenor Sax/Woodwinds | John Scarpulla |
+| Tenor sax, Clarinet, Flute, Shaker, Tambourine, Triangle | John Scarpulla |
 | Woodwinds | Jack Bashkow |
 | bass | Michael Blanco |
 | drums | John Clancy |
+| electric bass | Michael Blanco |
 | guitars | Jim Hershman |
 | tenor sax/woodwinds | John Scarpulla |
 | woodwinds | Jack Bashkow |
@@ -1645,5 +1896,6 @@ Because of changes to the musical that have been made since the 1978 film adapta
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Grease (musical)](https://en.wikipedia.org/wiki/Grease_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/grease-brooks-atkinson-theatre-vault-0000007982): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/grease-458339): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

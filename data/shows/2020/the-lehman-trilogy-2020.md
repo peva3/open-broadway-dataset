@@ -72,6 +72,104 @@ people:
       start: null
       end: null
       note: null
+    - character: "Broadway debut Additional Actor in Part Three"
+      performer: "Peter Bush"
+      person_id: "ibdbp-peterbush"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Broadway debut Additional Actor in Part Three"
+      performer: "Jill Dalton"
+      person_id: "ibdbp-jilldalton"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Broadway debut Additional Actor in Part Three"
+      performer: "Daniel Fredrick"
+      person_id: "pbp-danielfredrick"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Broadway debut Additional Actor in Part Three"
+      performer: "Mary E. Hodges"
+      person_id: "pbp-maryehodges"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Additional Actor in Part Three"
+      performer: "Todd A Horman"
+      person_id: "105211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Broadway debut Additional Actor in Part Three"
+      performer: "Robert Michael Johnson"
+      person_id: "ibdbp-robertmichaeljohnson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Additional Actor in Part Three"
+      performer: "Sarah Killough"
+      person_id: "98750"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Broadway debut Additional Actor in Part Three"
+      performer: "Chris Lamberth"
+      person_id: "ibdbp-chrislamberth"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Broadway debut Additional Actor in Part Three"
+      performer: "Abraham Makany"
+      person_id: "ibdbp-abrahammakany"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Broadway debut Additional Actor in Part Three"
+      performer: "Danielle O'Farrell"
+      person_id: "ibdbp-danielleofarrell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Broadway debut Additional Actor in Part Three"
+      performer: "Daniel Popowich"
+      person_id: "ibdbp-danielpopowich"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Additional Actor in Part Three"
+      performer: "Michael Scott"
+      person_id: "79152"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Additional Actor in Part Three"
+      performer: "Harrison Unger"
+      person_id: "pbp-harrisonunger"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Broadway debut Additional Actor in Part Three"
+      performer: "Justin Michael Wagner"
+      person_id: "ibdbp-justinmichaelwagner"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Henry Lehman"
       performer: "Tony Carlin"
@@ -256,6 +354,22 @@ people:
       role: "Co-Sound Design by"
       name: "Dominic Bilkey"
       person_id: "23867"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Daniel Urlie"
+      person_id: "21082"
+    - department: "design"
+      role: "U.K. Associate Costume Designer"
+      name: "Laura Hunt"
+      person_id: "pbp-laurahunt"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Rob Casey"
+      person_id: "pbp-robcasey"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Gina Scherr"
+      person_id: "40603"
   producers:
     - role: "Producer"
       name: "National Theatre"
@@ -377,6 +491,9 @@ people:
     - role: "Producer"
       name: "The National Theatre"
       person_id: "ibdbp-thenationaltheatre"
+    - role: "Producer"
+      name: "Ambassador Theatre Group"
+      person_id: "ibdbp-ambassadortheatregroup"
   crew:
     - role: "Associate Musical Coordinator"
       name: "Kimberlee Wertz"
@@ -462,9 +579,33 @@ people:
     - role: "Associate General Manager"
       name: "Lizbeth Cone"
       person_id: "68165"
-    - role: "Press Representative"
-      name: "DKC/O&M"
-      person_id: "ibdbp-dkcom"
+    - role: "House Manager"
+      name: "David R Calhoun"
+      person_id: "22168"
+    - role: "Lighting Programmer"
+      name: "Kevin Wilson"
+      person_id: "63728"
+    - role: "US General Manager"
+      name: "Wagner Johnson Productions"
+      person_id: "pbp-wagnerjohnsonproductions"
+    - role: "UK General Manager"
+      name: "Jack Bull"
+      person_id: "pbp-jackbull"
+    - role: "Assistant Company Manager"
+      name: "Dylan Glen"
+      person_id: "pbp-dylanglen"
+    - role: "Musical Coordinator"
+      name: "Seymour Red Press"
+      person_id: "99389"
+    - role: "Casting"
+      name: "Wendy Spon CDG"
+      person_id: "ibdbp-wendysponcdg"
+    - role: "Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -849,6 +990,20 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Additional Actor in Part Three | Todd A Horman |
+| Additional Actor in Part Three | Michael Scott |
+| Additional Actor in Part Three | Sarah Killough |
+| Additional Actor in Part Three | Harrison Unger |
+| Broadway debut Additional Actor in Part Three | Abraham Makany |
+| Broadway debut Additional Actor in Part Three | Chris Lamberth |
+| Broadway debut Additional Actor in Part Three | Danielle O'Farrell |
+| Broadway debut Additional Actor in Part Three | Daniel Popowich |
+| Broadway debut Additional Actor in Part Three | Jill Dalton |
+| Broadway debut Additional Actor in Part Three | Justin Michael Wagner |
+| Broadway debut Additional Actor in Part Three | Peter Bush |
+| Broadway debut Additional Actor in Part Three | Robert Michael Johnson |
+| Broadway debut Additional Actor in Part Three | Daniel Fredrick |
+| Broadway debut Additional Actor in Part Three | Mary E. Hodges |
 | Emanuel Lehman | Ben Miles |
 | Emanuel Lehman | Adrian Lester |
 | Henry Lehman | Simon Russell Beale |
@@ -908,9 +1063,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design by | Gina Scherr |
 | Assistant Lighting Designer | Gina Scherr |
+| Associate Costume Design by | Daniel Urlie |
 | Associate Costume Designer | Daniel Urlie |
 | Associate Costume Designer U.K. | Laura Hunt |
+| Associate Lighting Design by | Rob Casey |
 | Associate Lighting Designer | Rob Casey |
 | Associate Scenic Designer | Machiko Weston |
 | Associate Video Designer | Lianne Arnold |
@@ -923,6 +1081,7 @@ No guest appearances recorded.
 | Scenic Design | Es Devlin |
 | Scenic Designer | Es Devlin |
 | Sound Designer | Nick Powell |
+| U.K. Associate Costume Designer | Laura Hunt |
 | co-sound design | Dominic Bilkey |
 | costume design | Katrina Lindsay |
 | lighting design | Jon Clark |
@@ -933,29 +1092,34 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Jillian Robbins, John Johnson, Sue Wagner |
-| Producer | 42nd.Club/Phil &amp; Claire Kenny, ATG Entertainment, Adam Rodner, Amanda Dubois, Annapurna Theatre, Barry Diller, Caro Newling, Catherine Schreiber/Adam Zell, Catwenjam Productions, Craig Balsam/Heni Koenigsberg/John Yonover, David Geffen, Delman Whitney, Eli Bush, Fiery Angel/Seth A. Goldstein, Gavin Kalin Productions, Glass Half Full Productions, Harris Rubin Productions, Independent Presenters Network, James L Nederlander, John Gore Organization, Kallish Weinstein Creative, Kash Bennett, Kors Le Pere Theatricals LLC, Lisa Burger, Mark Pigott KBE. KStJ, National Theatre, Neal Street Productions, No Guarantees Productions, Paul &amp; Selina Burdell/Bill Damaschke, Playing Field, Richard Winkler/Alan Shorr/Dawn Smalberg, Scott Rudin, Starry Night Entertainment, Stephanie P McClelland, The National Theatre, The Shubert Organization, TulchinBartner Productions |
+| Producer | 42nd.Club/Phil &amp; Claire Kenny, ATG Entertainment, Adam Rodner, Amanda Dubois, Ambassador Theatre Group, Annapurna Theatre, Barry Diller, Caro Newling, Catherine Schreiber/Adam Zell, Catwenjam Productions, Craig Balsam/Heni Koenigsberg/John Yonover, David Geffen, Delman Whitney, Eli Bush, Fiery Angel/Seth A. Goldstein, Gavin Kalin Productions, Glass Half Full Productions, Harris Rubin Productions, Independent Presenters Network, James L Nederlander, John Gore Organization, Kallish Weinstein Creative, Kash Bennett, Kors Le Pere Theatricals LLC, Lisa Burger, Mark Pigott KBE. KStJ, National Theatre, Neal Street Productions, No Guarantees Productions, Paul &amp; Selina Burdell/Bill Damaschke, Playing Field, Richard Winkler/Alan Shorr/Dawn Smalberg, Scott Rudin, Starry Night Entertainment, Stephanie P McClelland, The National Theatre, The Shubert Organization, TulchinBartner Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | BLT Communications, SpotCo |
-| Assistant Company Manager | Nicole Parlamas |
+| Advertising | BLT Communications, SPOTCo, Inc., SpotCo |
+| Assistant Company Manager | Dylan Glen, Nicole Parlamas |
 | Associate Company Manager | Dylan Glen |
 | Associate General Manager | Lizbeth Cone, Megan Curren |
 | Associate Musical Coordinator | Kimberlee Wertz |
-| Casting | Jim Carnahan, Wendy Spon |
+| Casting | Jim Carnahan, Jim Carnahan C.S.A., Wendy Spon, Wendy Spon CDG |
 | Company Manager | Deirdre Murphy |
 | Dialect Coach | Kate Wilson |
 | General Manager | Wagner Johnson Productions |
 | General Press Representative | DKC/O&amp;M |
-| Press Representative | Amanda Meyer, Caroline Weber, DKC/O&M, Gerilyn Shur, Kendall Edwards, Marie Bshara, Rick Miramontez |
+| House Manager | David R Calhoun |
+| Lighting Programmer | Kevin Wilson |
+| Musical Coordinator | Seymour Red Press |
+| Press Representative | Amanda Meyer, Caroline Weber, Gerilyn Shur, Kendall Edwards, Marie Bshara, Rick Miramontez |
 | Production Manager | Aurora Productions, Jim Leaver |
 | Production Photographer | Julieta Cervantes |
 | Production Stage Manager | David Lober |
 | Stage Manager | Cynthia Cahill, Danielle Ranno, Melissa M Spengler |
 | U.K. Dialect Coach | Charmian Hoare |
 | U.K. General Manager | Jack Bull |
+| UK General Manager | Jack Bull |
+| US General Manager | Wagner Johnson Productions |
 
 ## Orchestra
 

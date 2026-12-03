@@ -182,19 +182,19 @@ people:
       name: "Delilah"
       person_id: "ibdbp-delilah"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Frank McCullough"
       person_id: "35747"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Jeffrey Hinchee"
       person_id: "54304"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Sarah Laux"
       person_id: "98756"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Craig Stelzenmuller"
       person_id: "19997"
   producers:
@@ -292,12 +292,15 @@ people:
     - role: "Production Photographer"
       name: "Jeremy Daniel Photography"
       person_id: "pbp-jeremydanielphotography"
-    - role: "Press Representative"
-      name: "Polk  Co"
-      person_id: "90270"
+    - role: "Moving Light Programmer"
+      name: "Asher Robinson"
+      person_id: "ibdbp-asherrobinson"
     - role: "Marketing"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Fight Captain"
+      name: "Cain"
+      person_id: "ibdbp-cain"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -515,12 +518,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Costume Design | Sarah Laux |
+| Associate Costume Design by | Sarah Laux |
 | Associate Costume Designer | Sarah Laux |
-| Associate Lighting Design | Craig Stelzenmuller |
+| Associate Lighting Design by | Craig Stelzenmuller |
 | Associate Lighting Designer | Craig Stelzenmuller |
 | Associate Projections Designer | Christopher Ash |
-| Associate Scenic Design | Frank McCullough, Jeffrey Hinchee |
+| Associate Scenic Design by | Frank McCullough, Jeffrey Hinchee |
 | Associate Scenic Designer | Frank McCullough, Jeffrey Hinchee |
 | Costume Design | David Zinn |
 | Costume Designer | David Zinn |
@@ -556,9 +559,11 @@ No guest appearances recorded.
 | Advertising | Serino Coyne |
 | Casting | Caparelliotis Casting |
 | Company Manager | Roseanna Sharrow |
+| Fight Captain | Cain |
 | General Press Representative | Polk &amp; Co. |
 | Marketing | Serino Coyne |
-| Press Representative | Colgan McNeil, Jessica Johnson, Matt Polk, Polk  Co |
+| Moving Light Programmer | Asher Robinson |
+| Press Representative | Colgan McNeil, Jessica Johnson, Matt Polk |
 | Production Photographer | Jeremy Daniel Photography |
 | Production Properties Supervisor | Buist Bickley |
 | Production Stage Manager | Arthur Gaffin |

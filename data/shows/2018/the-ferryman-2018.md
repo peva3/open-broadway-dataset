@@ -713,35 +713,31 @@ people:
       name: "Campbell Young Associates"
       person_id: "14111"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Michael Carnahan"
       person_id: "78522"
     - department: "design"
-      role: "Associate Scenic Design"
-      name: "Ben Davies"
-      person_id: "pbp-bendavies"
-    - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Nancy Palmatier"
       person_id: "83559"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Rachel E. Cleary"
       person_id: "pbp-rachelecleary"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Avgoustos Psillas"
       person_id: "pbp-avgoustospsillas"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Autograph"
       person_id: "pbp-autograph"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Clare Wasserman"
       person_id: "ibdbp-clarewasserman"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Joshua Reid"
       person_id: "60369"
   producers:
@@ -818,7 +814,7 @@ people:
       name: "Thomas Swayne"
       person_id: "pbp-thomasswayne"
     - role: "Producer"
-      name: "Rona Delves Broughton/William Damaschke"
+      name: "Rona Delves Broughton / William Damaschke"
       person_id: "ibdbp-ronadelvesbroughtonwilliamdamaschke"
     - role: "Producer"
       name: "1001 Nights"
@@ -896,6 +892,9 @@ people:
     - role: "Assistant Company Manager"
       name: "Shira Wolf"
       person_id: "pbp-shirawolf"
+    - role: "Moving Light Programmer"
+      name: "Timothy Cook"
+      person_id: "ibdbp-timothycook"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -1694,16 +1693,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Clare Wasserman |
-| Assistant Sound Design | Joshua Reid |
+| Assistant Costume Design by | Clare Wasserman |
+| Assistant Sound Design by | Joshua Reid |
 | Assistant Sound Designer | Joshua Reid |
-| Associate Costume Design | Nancy Palmatier |
+| Associate Costume Design by | Nancy Palmatier |
 | Associate Costume Designer | Adrienne Clare Wasserman, Nancy Palmatier |
-| Associate Lighting Design | Rachel E. Cleary |
+| Associate Lighting Design by | Rachel E. Cleary |
 | Associate Lighting Designer | Rachel E. Cleary |
-| Associate Scenic Design | Ben Davies, Michael Carnahan |
+| Associate Scenic Design by | Michael Carnahan |
 | Associate Scenic Designer | Michael Carnahan |
-| Associate Sound Design | Autograph, Avgoustos Psillas |
+| Associate Sound Design by | Autograph, Avgoustos Psillas |
 | Associate Sound Designer | Autograph, Avgoustos Psillas |
 | Costume Designer | Rob Howell |
 | Designer | Rob Howell |
@@ -1723,7 +1722,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Thomas Swayne |
-| Producer | 1001 Nights, 1001 Nights Productions, Burnt Umber Productions, Gavin Kalin Productions, Jamie deRoy/Catherine Adler, Kallish Weinstein Creative, Neal Street Productions, Ramin Sabi/Christopher Ketner, Richard Winkler, Ron Kastner, Rona Delves Broughton/Bill Damaschke, Rona Delves Broughton/William Damaschke, Ronald Frankel, Roy Furman/Benjamin Lowy, Rupert Gavin, Sam Levy/Lauren Stevens, Scott Landis, Scott M. Delman, Scott Rudin, Sonia Friedman Productions, Starry Night Entertainment, Stephanie P McClelland, Steve Traxler, TulchinBartner Productions |
+| Producer | 1001 Nights, 1001 Nights Productions, Burnt Umber Productions, Gavin Kalin Productions, Jamie deRoy/Catherine Adler, Kallish Weinstein Creative, Neal Street Productions, Ramin Sabi/Christopher Ketner, Richard Winkler, Ron Kastner, Rona Delves Broughton / William Damaschke, Rona Delves Broughton/Bill Damaschke, Ronald Frankel, Roy Furman/Benjamin Lowy, Rupert Gavin, Sam Levy/Lauren Stevens, Scott Landis, Scott M. Delman, Scott Rudin, Sonia Friedman Productions, Starry Night Entertainment, Stephanie P McClelland, Steve Traxler, TulchinBartner Productions |
 | producer | Richard Winkler |
 
 ## Stage Crew
@@ -1738,6 +1737,7 @@ No guest appearances recorded.
 | Fight Captain | Jill Cordle |
 | General Press Representative | Aperture Public Relations |
 | Infant Casting | Andrew Femenella, Andrew Femenella, CSA |
+| Moving Light Programmer | Timothy Cook |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Jackie Green, Michelle Farabaugh |
 | Production Manager | Aurora Productions |
 | Production Photographer | Joan Marcus |

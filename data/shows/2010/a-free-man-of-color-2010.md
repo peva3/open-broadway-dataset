@@ -401,7 +401,7 @@ people:
       start: null
       end: null
       note: null
-    - character: "Cupidon Murmur Cornet's slave"
+    - character: "Cupidon Murmur (Cornet's slave)"
       performer: "Mos"
       person_id: "ibdbp-mos"
       billing: null
@@ -673,7 +673,7 @@ people:
     - department: "design"
       role: "Assistant Set Designer"
       name: "Gaetane Bertol"
-      person_id: "pbp-gaetanebertol"
+      person_id: "ibdbp-gaetanebertol"
     - department: "design"
       role: "Assistant Set Designer"
       name: "Ann Bartok"
@@ -723,7 +723,7 @@ people:
       name: "Peggy Eisenhauer"
       person_id: "88542"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
     - department: "design"
@@ -739,35 +739,35 @@ people:
       name: "Cynthia Demand"
       person_id: "20196"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Dick Jaris"
       person_id: "23481"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "TJ Greenway"
       person_id: "pbp-tjgreenway"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Todd Potter"
       person_id: "105247"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Christopher Vergara"
       person_id: "18167"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Patricia Nichols"
       person_id: "87071"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Dan Ozminkowski"
       person_id: "20721"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Benjamin Furiga"
       person_id: "9397"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Bridget O'Connor"
       person_id: "12989"
   producers:
@@ -850,6 +850,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Associate General Manager"
+      name: "Jessica Niebanck"
+      person_id: "55188"
     - role: "Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -1031,7 +1034,7 @@ No pre-Broadway engagement recorded.
 | Calliope; Doña Athenee | Sara Gettelfinger |
 | Count Achille Creux | Peter Bartlett |
 | Count Achille Creux; Mercure | Peter Bartlett |
-| Cupidon Murmur Cornet's slave | Mos |
+| Cupidon Murmur (Cornet's slave) | Mos |
 | Cupidon Murmur; Toussaint Louverture | Mos Def |
 | Doña Polissena; Mme. Mandragola; Robert Livingston | Veanne Cox |
 | Doña Smeralda | Justina Machado |
@@ -1142,20 +1145,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Christopher Vergara |
+| Assistant Costume Design by | Christopher Vergara |
 | Assistant Costume Designer | Christopher Vergara |
-| Assistant Lighting Design | Dan Ozminkowski, Patricia Nichols |
+| Assistant Lighting Design by | Dan Ozminkowski, Patricia Nichols |
 | Assistant Lighting Designer | Dan Ozminkowski, Patricia Nichols |
-| Assistant Scenic Design | TJ Greenway, Todd Potter |
+| Assistant Scenic Design by | TJ Greenway, Todd Potter |
 | Assistant Set Designer | Ann Bartok, Christine Peters, Gaetane Bertol, TJ Greenway, Todd Potter |
-| Assistant Sound Design | Benjamin Furiga, Bridget O'Connor |
+| Assistant Sound Design by | Benjamin Furiga, Bridget O'Connor |
 | Assistant Sound Designer | Benjamin Furiga, Bridget O'Connor |
-| Associate Scenic Design | Dick Jaris |
+| Associate Scenic Design by | Dick Jaris |
 | Associate Set Designer | Richard Jaris |
 | Costume Design | Ann Hould Ward |
 | Costume Designer | Ann Hould Ward |
 | Hair and Wig Design | Paul Huntley |
-| Hair and Wig Design by | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Jules Fisher, Peggy Eisenhauer |
 | Lighting Designer | Jules Fisher, Peggy Eisenhauer |
 | Make-Up Design | Cynthia Demand |
@@ -1193,6 +1196,7 @@ No guest appearances recorded.
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Kevin Bertolacci |
 | Associate Company Manager | Daniel Hoyos |
+| Associate General Manager | Jessica Niebanck |
 | Company Manager | Jessica Perlmeter Cochrane |
 | Dialect Coach | Deborah Hecht |
 | Fight Captain | Howard W Overshown |

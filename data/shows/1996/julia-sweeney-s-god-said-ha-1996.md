@@ -196,6 +196,12 @@ people:
     - role: "General Manager"
       name: "Fremont Associates, Inc."
       person_id: "ibdbp-fremontassociatesinc"
+    - role: "Production Associate"
+      name: "Michelle Leslie"
+      person_id: "79427"
+    - role: "Production Associate"
+      name: "Ralph Sevush, Esq."
+      person_id: "pbp-ralphsevushesq"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -396,6 +402,7 @@ No music credits recorded.
 | General Press Representative | Aperture Public Relations |
 | Marketing | Michelle Leslie |
 | Press Representative | Boneau  Bryan Brown |
+| Production Associate | Michelle Leslie, Ralph Sevush, Esq. |
 | Production Stage Manager | Franklin Keysar |
 | Production Supervisor | Theatrical Services, Inc. |
 | Vocal Coach | Ralph Zito |

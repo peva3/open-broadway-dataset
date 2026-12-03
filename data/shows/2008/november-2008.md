@@ -225,17 +225,21 @@ people:
       name: "Paul Gallo"
       person_id: "87618"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Philip Rosenberg"
       person_id: "89833"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Jeffrey Hinchee"
       person_id: "54304"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Orit Carroll"
       person_id: "ibdbp-oritcarroll"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Bobby Tilley"
+      person_id: "12345"
   producers:
     - role: "producer"
       name: "Barry Weisbord"
@@ -298,7 +302,7 @@ people:
       name: "Barbara and Buddy Freitag"
       person_id: "ibdbp-barbaraandbuddyfreitag"
     - role: "Producer"
-      name: "Jamie deRoy/Ted Snowdon"
+      name: "Jamie deRoy / Ted Snowdon"
       person_id: "ibdbp-jamiederoytedsnowdon"
   crew:
     - role: "casting"
@@ -367,6 +371,15 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Technical Supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
+    - role: "Technical Supervisor"
+      name: "Sam Ellis"
+      person_id: "98076"
+    - role: "Technical Supervisor"
+      name: "Irene Wang"
+      person_id: "48577"
     - role: "Press Representative"
       name: "Jeffrey Richards Associates"
       person_id: "54339"
@@ -729,8 +742,10 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Bobby Tilley |
-| Assistant Scenic Design | Jeffrey Hinchee, Orit Carroll |
-| Associate Lighting Design | Philip Rosenberg, Philip S Rosenberg |
+| Assistant Costume Design by | Bobby Tilley |
+| Assistant Scenic Design by | Jeffrey Hinchee, Orit Carroll |
+| Associate Lighting Design | Philip S Rosenberg |
+| Associate Lighting Design by | Philip Rosenberg |
 | Costume Design | Laura Bauer |
 | Costume Designer | Laura Bauer |
 | Ladies' Wigs | Paul Huntley |
@@ -752,7 +767,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Producer | Noah Himmelstein |
-| Producer | Barbara &amp; Buddy Freitag, Barbara and Buddy Freitag, Bat-Barry Productions, Ergo Entertainment, Harold Thau, JAM Theatricals, JK Productions, James Fuld Jr., Jamie deRoy, Jamie deRoy/Ted Snowdon, Jeffrey Richards, Jerry Frankel, Michael Cohl, Michael Filerman, Ronald Frankel, Roy Furman, Ted Snowdon, Wendy Federman |
+| Producer | Barbara &amp; Buddy Freitag, Barbara and Buddy Freitag, Bat-Barry Productions, Ergo Entertainment, Harold Thau, JAM Theatricals, JK Productions, James Fuld Jr., Jamie deRoy, Jamie deRoy / Ted Snowdon, Jeffrey Richards, Jerry Frankel, Michael Cohl, Michael Filerman, Ronald Frankel, Roy Furman, Ted Snowdon, Wendy Federman |
 | assistant producer | Noah Himmelstein |
 | producer | Barry Weisbord |
 
@@ -770,7 +785,7 @@ No music credits recorded.
 | Press Representative | Jeffrey Richards Associates |
 | Production Stage Manager | Jill Cordle |
 | Stage Manager | Neil Krasnow |
-| Technical Supervisor | Hudson Theatrical Associates |
+| Technical Supervisor | Hudson Theatrical Associates, Irene Wang, Neil A Mazzella, Sam Ellis |
 | Website Design/Internet Marketing | Chris Powers, Damian Bazadona, Lisa Donnelly, Situation Interactive, Situation Marketing |
 | advertising | Inc. Serino Coyne |
 | casting | Inc. Bernard Telsey Casting |

@@ -218,35 +218,35 @@ people:
       name: "Lucy Mackinnon"
       person_id: "70034"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Charles G LaPointe"
       person_id: "16325"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Brittany Vasta"
       person_id: "pbp-brittanyvasta"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Alice Tavener"
       person_id: "pbp-alicetavener"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Catherine Clark"
       person_id: "15341"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "ien DeNio"
       person_id: "pbp-iendenio"
     - department: "design"
-      role: "Associate Projection Design"
+      role: "Associate Projection Design by"
       name: "Katherine Freer"
       person_id: "pbp-katherinefreer"
     - department: "design"
-      role: "Associate Hair and Wig Design"
+      role: "Associate Hair and Wig Design by"
       name: "Rachael Geier"
       person_id: "pbp-rachaelgeier"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Ben Truppin-Brown"
       person_id: "pbp-bentruppinbrown"
   producers:
@@ -319,18 +319,6 @@ people:
     - role: "Associate Producer"
       name: "Jacob Soroken Porter"
       person_id: "50904"
-    - role: "Producer"
-      name: "Norman & Deanna Twain"
-      person_id: "ibdbp-normandeannatwain"
-    - role: "Producer"
-      name: "Barbara H. Freitag"
-      person_id: "ibdbp-barbarahfreitag"
-    - role: "Producer"
-      name: "Carl Moellenberg/Wendy Federman"
-      person_id: "ibdbp-carlmoellenbergwendyfederman"
-    - role: "Producer"
-      name: "Eric Falkenstein/Brian Moreland"
-      person_id: "ibdbp-ericfalkensteinbrianmoreland"
   crew:
     - role: "general manager"
       name: "Alan Williams"
@@ -374,22 +362,25 @@ people:
     - role: "Press Representative"
       name: "Alex Seeley"
       person_id: "pbp-alexseeley"
+    - role: "Moving Light Programmer"
+      name: "Grant Wilcoxen"
+      person_id: "pbp-grantwilcoxen"
     - role: "General Manager"
       name: "Foresight Theatrical"
       person_id: "34423"
     - role: "General Manager"
       name: "Allan Williams"
       person_id: "3730"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
     - role: "Additional casting by"
       name: "Stephen Kopel C.S.A."
       person_id: "101316"
-    - role: "Press Representative"
-      name: "Polk  Co"
-      person_id: "90270"
     - role: "Advertising"
       name: "AKA NYC"
       person_id: "447"
-    - role: "Digital & Marketing"
+    - role: "Marketing"
       name: "AKA NYC"
       person_id: "447"
   orchestra: []
@@ -644,24 +635,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Sound Design | Ben Truppin-Brown |
+| Assistant Sound Design by | Ben Truppin-Brown |
 | Assistant Sound Designer | Ben Truppin-Brown |
-| Associate Costume Design | Alice Tavener |
+| Associate Costume Design by | Alice Tavener |
 | Associate Costume Designer | Alice Tavener |
 | Associate Hair & Wig Designer | Rachael Geier |
-| Associate Hair and Wig Design | Rachael Geier |
-| Associate Lighting Design | Catherine Clark |
+| Associate Hair and Wig Design by | Rachael Geier |
+| Associate Lighting Design by | Catherine Clark |
 | Associate Lighting Designer | Catherine Clark |
-| Associate Projection Design | Katherine Freer |
+| Associate Projection Design by | Katherine Freer |
 | Associate Projection Designer | Katherine Freer |
-| Associate Scenic Design | Brittany Vasta |
+| Associate Scenic Design by | Brittany Vasta |
 | Associate Scenic Designer | Brittany Vasta |
-| Associate Sound Design | ien DeNio |
+| Associate Sound Design by | ien DeNio |
 | Associate Sound Designer | ien DeNio |
 | Costume Design | Linda Cho |
 | Costume Designer | Linda Cho |
 | Hair & Wig Design | Charles G LaPointe |
-| Hair and Wig Design by | Charles G LaPointe |
+| Hair and Wig Designer | Charles G LaPointe |
 | Lighting Design | Jen Schriever |
 | Lighting Designer | Jen Schriever |
 | Original Music & Sound Design | Palmer Hefferan |
@@ -681,7 +672,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Jacob Soroken Porter |
-| Producer | Barbara Freitag, Barbara H. Freitag, Barbara Manocherian, Caiola Productions, Carl Moellenberg/Wendy Federman, Dominick LaRuffa, Jr., Eric Falkenstein/Brian Moreland, Eric Falkenstein/Moreland Mott, Federman-Moellenberg, Gold-Ross Productions, Jamie deRoy, Jayne Baron Sherman, Jeffrey Richards, Jennifer Manocherian, Ken Greiner, ManGol Productions, Marc David Levine, Norman & Deanna Twain, Norman &amp; Deanna Twain, Remmel T. Dickinson, Suzanne Grant, Van Kaplan, Will Trice, Witzend Productions |
+| Producer | Barbara Freitag, Barbara Manocherian, Caiola Productions, Dominick LaRuffa, Jr., Eric Falkenstein/Moreland Mott, Federman-Moellenberg, Gold-Ross Productions, Jamie deRoy, Jayne Baron Sherman, Jeffrey Richards, Jennifer Manocherian, Ken Greiner, ManGol Productions, Marc David Levine, Norman &amp; Deanna Twain, Remmel T. Dickinson, Suzanne Grant, Van Kaplan, Will Trice, Witzend Productions |
 | associate producer | Jacob S Porter |
 | producer | Norman Twain |
 
@@ -693,13 +684,15 @@ No music credits recorded.
 | Additional casting by | Stephen Kopel C.S.A. |
 | Advertising | AKA, AKA NYC |
 | Company Manager | Jason Haft |
-| Digital & Marketing | AKA NYC |
 | General Manager | Allan Williams, Foresight Theatrical |
 | General Press Representative | Polk &amp; Co. |
-| Press Representative | Alex Seeley, Alexander Kaufman, Lauren Murphy, Matt Polk, Polk  Co, Tom D'Ambrosio |
+| Marketing | AKA NYC |
+| Moving Light Programmer | Grant Wilcoxen |
+| Press Representative | Alex Seeley, Alexander Kaufman, Lauren Murphy, Matt Polk, Tom D'Ambrosio |
 | Production Photographer | Peter Cunningham |
 | Production Stage Manager | Cynthia Cahill, Martha Donaldson |
 | Stage Manager | Brian Rardin |
+| Technical Supervisor | Hudson Theatrical Associates |
 | general manager | Alan Williams |
 
 ## Orchestra

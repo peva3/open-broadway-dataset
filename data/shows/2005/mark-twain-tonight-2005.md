@@ -126,9 +126,6 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
-    - role: "Press Representative"
-      name: "Bill Evans +Associates"
-      person_id: "11121"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
@@ -284,7 +281,7 @@ No design credits recorded.
 | Assistant Company Manager | Jason Ferguson |
 | Company Manager | Sean Free |
 | General Manager | Abbie M Strassler |
-| Press Representative | Bill Evans &amp; Associates, Bill Evans +Associates, Jim Randolph |
+| Press Representative | Bill Evans &amp; Associates, Jim Randolph |
 | Production Supervisor | Richard Costabile |
 | Technical Supervisor | Theatretech, Inc. |
 | advertising | Inc. Serino Coyne |

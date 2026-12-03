@@ -366,7 +366,7 @@ people:
       name: "Obadiah Eaves"
       person_id: "85640"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Tom Watson"
       person_id: "105667"
     - department: "design"
@@ -374,23 +374,23 @@ people:
       name: "Angelina Avallone"
       person_id: "5008"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Jennifer Moeller"
       person_id: "54570"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Peter Hoerburger"
       person_id: "89225"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "brandon wolcott"
       person_id: "112665"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Yoshinori Tanokura"
       person_id: "112317"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Anya Klepicov"
       person_id: "6402"
   producers:
@@ -722,20 +722,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Anya Klepicov |
+| Assistant Costume Design by | Anya Klepicov |
 | Assistant Costume Designer | Anya Klepikov |
-| Assistant Scenic Design | Yoshinori Tanokura |
+| Assistant Scenic Design by | Yoshinori Tanokura |
 | Assistant Scenic Designer | Yoshinori Tanokura |
-| Associate Costume Design | Jennifer Moeller |
+| Associate Costume Design by | Jennifer Moeller |
 | Associate Costume Designer | Jennifer Moeller |
-| Associate Lighting Design | Peter Hoerburger |
+| Associate Lighting Design by | Peter Hoerburger |
 | Associate Lighting Designer | Peter Hoerburger |
-| Associate Sound Design | brandon wolcott |
+| Associate Sound Design by | brandon wolcott |
 | Associate Sound Designer | brandon wolcott |
 | Costume Design | Jane Greenwood |
 | Costume Designer | Jane Greenwood |
 | Hair and Wig Design | Tom Watson |
-| Hair and Wig Design by | Tom Watson |
+| Hair and Wig Designer | Tom Watson |
 | Lighting Design | Brian MacDevitt |
 | Lighting Designer | Brian MacDevitt |
 | Make-Up Design | Angelina Avallone |

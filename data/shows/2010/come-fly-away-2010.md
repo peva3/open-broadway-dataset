@@ -390,14 +390,6 @@ people:
       name: "Patrick Vaccariello"
       person_id: "87266"
     - department: "music"
-      role: "Additional Orchestrations & Arrangements by"
-      name: "Don Sebesky"
-      person_id: "24103"
-    - department: "music"
-      role: "Additional Orchestrations & Arrangements by"
-      name: "Dave Pierce"
-      person_id: "pbp-davepierce"
-    - department: "music"
       role: "Musical Supervisor"
       name: "Patrick Vaccariello"
       person_id: "87266"
@@ -530,27 +522,27 @@ people:
       name: "Peter McBoyle"
       person_id: "89330"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Jerome Martin"
       person_id: "54823"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Amy Clark"
       person_id: "4349"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Jeanne Koenig"
       person_id: "53990"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "David Patridge"
       person_id: "22123"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Caroline Chao"
       person_id: "14905"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Daniel Fiandaca"
       person_id: "20915"
     - department: "design"
@@ -640,11 +632,8 @@ people:
       name: "Barry &amp; Fran Weissler"
       person_id: "pbp-barryampfranweissler"
     - role: "Producer"
-      name: "Patrick Catullo/Jon B. Platt"
+      name: "Patrick Catullo / Jon B. Platt"
       person_id: "ibdbp-patrickcatullojonbplatt"
-    - role: "Producer"
-      name: "Ronald & Marc Frankel"
-      person_id: "ibdbp-ronaldmarcfrankel"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -757,6 +746,9 @@ people:
     - role: "Stage Manager"
       name: "Kevin Bertolacci"
       person_id: "63593"
+    - role: "Musical Coordinator"
+      name: "Patrick Vaccariello"
+      person_id: "87266"
     - role: "General Press Representative"
       name: "Ellen Jacobs Associates"
       person_id: "ibdbp-ellenjacobsassociates"
@@ -1390,7 +1382,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestrations & Arrangements | Dave Pierce, Don Sebesky |
-| Additional Orchestrations & Arrangements by | Dave Pierce, Don Sebesky |
 | Conductor | Russell Kassoff |
 | Music Supervisor | Patrick Vaccariello |
 | Musical Supervisor | Patrick Vaccariello |
@@ -1415,16 +1406,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Designer | Caitlin Hunt, Mike Floyd |
-| Assistant Lighting Design | Caroline Chao |
-| Assistant Sound Design | Daniel Fiandaca |
+| Assistant Lighting Design by | Caroline Chao |
+| Assistant Sound Design by | Daniel Fiandaca |
 | Assistant Sound Designer | Daniel Fiandaca |
-| Associate Costume Design | Amy Clark |
+| Associate Costume Design by | Amy Clark |
 | Associate Costume Designer | Amy Clark |
-| Associate Lighting Design | Jeanne Koenig |
+| Associate Lighting Design by | Jeanne Koenig |
 | Associate Lighting Designer | Caroline Chao, Jeanne Koenig |
-| Associate Scenic Design | Jerome Martin |
+| Associate Scenic Design by | Jerome Martin |
 | Associate Set Designer | Jerome Martin |
-| Associate Sound Design | David Patridge |
+| Associate Sound Design by | David Patridge |
 | Associate Sound Designer | David Patridge |
 | Costume Design | Katherine Roth |
 | Costume Design Assistant | Mike Floyd |
@@ -1450,7 +1441,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Allan S. Gordon, Barry &amp; Fran Weissler, Bonnie Comley, Daryl Roth, Elan McAllister, GSFD, Hal Luftig, JAM Theatricals, James L Nederlander, Jerry Frankel, Jon B Platt, Marc Frankel, Margo Lion, Nicholas Howey, Patrick Catullo, Patrick Catullo/Jon B. Platt, Pittsburgh CLO, Ronald & Marc Frankel, Ronald Frankel, Roy Furman, Spark Productions, Stewart F Lane, Terry Allen Kramer, W.A.T., Ltd., Weinstein Live Entertainment, Yasuhiro Kawana |
+| Producer | Allan S. Gordon, Barry &amp; Fran Weissler, Bonnie Comley, Daryl Roth, Elan McAllister, GSFD, Hal Luftig, JAM Theatricals, James L Nederlander, Jerry Frankel, Jon B Platt, Marc Frankel, Margo Lion, Nicholas Howey, Patrick Catullo, Patrick Catullo / Jon B. Platt, Pittsburgh CLO, Ronald Frankel, Roy Furman, Spark Productions, Stewart F Lane, Terry Allen Kramer, W.A.T., Ltd., Weinstein Live Entertainment, Yasuhiro Kawana |
 | producer | JAM Theatricals |
 | producer (by special arrangement with) | Frank Sinatra Enterprises |
 | producer (world premiere) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1471,6 +1462,7 @@ No guest appearances recorded.
 | General Manager | The Charlotte Wilcox Company |
 | General Press Representative | Ellen Jacobs, Ellen Jacobs Associates, The Hartman Group |
 | Marketing | Scott A Moore |
+| Musical Coordinator | Patrick Vaccariello |
 | Press Representative | Michael Hartman, Michelle Bergmann, Tom D'Ambrosio |
 | Production Stage Manager | Rick Steiger |
 | Stage Manager | Kevin Bertolacci, Lisa Dawn Cave |

@@ -301,7 +301,7 @@ people:
       name: "David Van+Tieghem"
       person_id: "22374"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Tom Watson"
       person_id: "105667"
     - department: "design"
@@ -309,23 +309,23 @@ people:
       name: "Ashley Ryan"
       person_id: "7489"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Kacie Hultgren"
       person_id: "61681"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Ryan Park"
       person_id: "97552"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Peter West"
       person_id: "89473"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "brandon wolcott"
       person_id: "112665"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Aaron Porter"
       person_id: "pbp-aaronporter"
   producers:
@@ -396,9 +396,6 @@ people:
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
-    - role: "Press Representative"
-      name: "Polk  Co"
-      person_id: "90270"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -657,20 +654,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Aaron Porter |
+| Assistant Lighting Design by | Aaron Porter |
 | Assistant Lighting Designer | Aaron Porter |
-| Associate Costume Design | Ryan Park |
+| Associate Costume Design by | Ryan Park |
 | Associate Costume Designer | Ryan Park |
-| Associate Lighting Design | Peter West |
+| Associate Lighting Design by | Peter West |
 | Associate Lighting Designer | Peter West |
-| Associate Scenic Design | Kacie Hultgren |
+| Associate Scenic Design by | Kacie Hultgren |
 | Associate Scenic Designer | Kacie Hultgren |
-| Associate Sound Design | brandon wolcott |
+| Associate Sound Design by | brandon wolcott |
 | Associate Sound Designer | brandon wolcott |
 | Costume Design | Catherine Zuber |
 | Costume Designer | Catherine Zuber |
 | Hair & Wig Design | Tom Watson |
-| Hair and Wig Design by | Tom Watson |
+| Hair and Wig Designer | Tom Watson |
 | Lighting Design | James F Ingalls |
 | Lighting Designer | James F Ingalls |
 | Make-Up Design | Ashley Ryan |
@@ -700,7 +697,7 @@ No guest appearances recorded.
 | Company Manager | Carly DiFulvio, Carly DiFulvio Allen |
 | General Press Representative | Polk &amp; Co. |
 | Interactive Marketing | Situation Interactive |
-| Press Representative | Jessica Johnson, Layne McNish, Matt Polk, Polk  Co, Steven Pipps |
+| Press Representative | Jessica Johnson, Layne McNish, Matt Polk, Steven Pipps |
 | Production Manager | Aurora Productions |
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | Winnie Y Lok |

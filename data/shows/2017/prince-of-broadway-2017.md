@@ -181,9 +181,21 @@ people:
       name: "Jason Livesay"
       person_id: "pbp-jasonlivesay"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Jason Robert Brown"
       person_id: "53182"
+    - department: "music"
+      role: "Associate Music orchestrated by"
+      name: "Charlie Rosen"
+      person_id: "17233"
+    - department: "music"
+      role: "Associate Music orchestrated by"
+      name: "Larry Blank"
+      person_id: "64649"
+    - department: "music"
+      role: "Associate Music orchestrated by"
+      name: "Sam Davis"
+      person_id: "98068"
     - department: "music"
       role: "Musical Supervisor"
       name: "Jason Robert Brown"
@@ -265,21 +277,13 @@ people:
       name: "Lynne Meadow"
       person_id: "70508"
     - department: "direction"
-      role: "Original New York stage production of \"Fiddler on the Roof\" directed and choreographed by"
-      name: "Jerome Robbins"
-      person_id: "54836"
-    - department: "direction"
-      role: "Original Broadway production of \"West Side Story\" directed and choreographed by"
-      name: "Jerome Robbins"
-      person_id: "54836"
-    - department: "direction"
-      role: "Director"
-      name: "Susan Stroman"
-      person_id: "102201"
-    - department: "direction"
       role: "Choreographer"
       name: "Susan Stroman"
       person_id: "102201"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "James Gray"
+      person_id: "51578"
     - department: "direction"
       role: "MTC Director of Production"
       name: "Joshua Helman"
@@ -308,6 +312,14 @@ people:
       role: "MTC Director of Development"
       name: "Lynne Randall"
       person_id: "70514"
+    - department: "direction"
+      role: "Original New York stage production of \"Fiddler on the Roof\" directed and choreographed by"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "direction"
+      role: "Original Broadway production of \"West Side Story\" directed and choreographed by"
+      name: "Jerome Robbins"
+      person_id: "54836"
     - department: "design"
       role: "scenic and projection designer"
       name: "Beowulf Boritt"
@@ -401,7 +413,7 @@ people:
       name: "Beowulf Boritt"
       person_id: "9520"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
     - department: "design"
@@ -409,39 +421,39 @@ people:
       name: "Angelina Avallone"
       person_id: "5008"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Alexis Distler"
       person_id: "2804"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Tom Beall"
       person_id: "105292"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Joe Doran"
       person_id: "pbp-joedoran"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Ryan O'Gara"
       person_id: "97551"
     - department: "design"
-      role: "Associate Projection Design"
+      role: "Associate Projection Design by"
       name: "Christopher Ash"
       person_id: "18004"
     - department: "design"
-      role: "Associate Hair and Wig Design"
+      role: "Associate Hair and Wig Design by"
       name: "Giovanna Calabretta"
       person_id: "40659"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Christopher Ash"
       person_id: "18004"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Josh Millican"
       person_id: "pbp-joshmillican"
     - department: "design"
-      role: "Assistant Make-Up Design"
+      role: "Assistant Make-Up Design by"
       name: "Carole Barone"
       person_id: "pbp-carolebarone"
   producers:
@@ -533,6 +545,21 @@ people:
     - role: "Production Photographer"
       name: "Matthew Murphy"
       person_id: "pbp-matthewmurphy"
+    - role: "Lighting Programmer"
+      name: "David Arch"
+      person_id: "21499"
+    - role: "Associate Production Manager"
+      name: "Celeste Lagrotteria"
+      person_id: "pbp-celestelagrotteria"
+    - role: "Assistant Production Manager"
+      name: "Sarah Pier"
+      person_id: "ibdbp-sarahpier"
+    - role: "Musical Coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
+    - role: "Musical Coordinator"
+      name: "Michael Aarons"
+      person_id: "78404"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -898,12 +925,13 @@ No guest appearances recorded.
 | --- | --- |
 | Additional Orchestrations | James Sampliner, Jason Livesay, Michael B. Nelson, Nolan Livesay |
 | Associate Conductor | James Sampliner |
+| Associate Music orchestrated by | Charlie Rosen, Larry Blank, Sam Davis |
 | Associate Orchestrator | Charlie Rosen, Larry Blank, Sam Davis |
 | Conductor | Fred Lassen |
-| Music orchestrated by | Jason Robert Brown |
 | Musical Director | Fred Lassen |
 | Musical Supervisor | Jason Robert Brown |
 | Orchestrations | Jason Robert Brown |
+| Orchestrator | Jason Robert Brown |
 | arranger | Jason Robert Brown |
 | musical director | Fred Lassen |
 
@@ -913,12 +941,13 @@ No guest appearances recorded.
 | --- | --- |
 | Artistic Director, Manhattan Theatre Club | Lynne Meadow |
 | Associate Artistic Director, Manhattan Theatre Club | Stephen M Kaus |
+| Associate Choreographed by | James Gray |
 | Associate Choreographer | James Gray |
 | Associate Director | Daniel Kutner |
 | Casting Director | Tara Rubin Casting, The TRC Company |
 | Choreographer | Susan Stroman |
 | Co-Direction and Choreography | Susan Stroman |
-| Director | Harold Prince, Susan Stroman |
+| Director | Harold Prince |
 | Director of Artistic Operations, Manhattan Theatre Club | Amy Gilkes Loe |
 | Director of Casting, Manhattan Theatre Club | Nancy Piccione |
 | Director of Development, Manhattan Theatre Club | Lynne Randall |
@@ -941,25 +970,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Make-Up Design | Carole Barone |
+| Assistant Make-Up Design by | Carole Barone |
 | Assistant Makeup Designer | Carole Barone |
-| Assistant Scenic Design | Christopher Ash |
-| Assistant Sound Design | Josh Millican |
+| Assistant Scenic Design by | Christopher Ash |
+| Assistant Sound Design by | Josh Millican |
 | Assistant Sound Designer | Josh Millican |
-| Associate Costume Design | Tom Beall |
+| Associate Costume Design by | Tom Beall |
 | Associate Costume Designer | Thomas M Beall |
 | Associate Hair & Wig Designer | Giovanna Calabretta |
-| Associate Hair and Wig Design | Giovanna Calabretta |
-| Associate Lighting Design | Joe Doran, Ryan O'Gara |
+| Associate Hair and Wig Design by | Giovanna Calabretta |
+| Associate Lighting Design by | Joe Doran, Ryan O'Gara |
 | Associate Lighting Designer | Joe Doran, Ryan O'Gara |
-| Associate Projection Design | Christopher Ash |
+| Associate Projection Design by | Christopher Ash |
 | Associate Projections Designer/Assistant Set Designer | Christopher Ash |
-| Associate Scenic Design | Alexis Distler |
+| Associate Scenic Design by | Alexis Distler |
 | Associate Scenic Designer | Alexis Distler |
 | Costume Design | William Ivey Long |
 | Costume Designer | William Ivey Long |
 | Hair and Wig Design | Paul Huntley |
-| Hair and Wig Design by | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Howell Binkley |
 | Lighting Designer | Howell Binkley |
 | Make-up Design | Angelina Avallone |
@@ -993,12 +1022,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne |
+| Assistant Production Manager | Sarah Pier |
+| Associate Production Manager | Celeste Lagrotteria |
 | Company Manager | Robert Carroll |
 | Creative Consultant | Jeffrey Seller |
 | Dance Captain | Eric Santagata |
 | General Manager | Florie Seery |
 | General Press Representative | Aperture Public Relations |
+| Lighting Programmer | David Arch |
 | Music Copyist | John Blane |
+| Musical Coordinator | Michael Aarons, Michael Keller |
 | Press Representative | Amy Kass, Boneau  Bryan Brown, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
 | Production Photographer | Matthew Murphy |
 | Production Stage Manager | Gregory T. Livoti |

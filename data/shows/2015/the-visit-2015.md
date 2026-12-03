@@ -252,7 +252,7 @@ people:
       name: "Fred Ebb"
       person_id: "36386"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Larry Hochman"
       person_id: "64720"
     - department: "writing"
@@ -312,7 +312,7 @@ people:
       name: "Sash Bischoff"
       person_id: "pbp-sashbischoff"
     - department: "direction"
-      role: "Associate Choreographer"
+      role: "Associate Choreographed by"
       name: "Maddie Kelly"
       person_id: "71230"
     - department: "design"
@@ -404,7 +404,7 @@ people:
       name: "Dan Moses Schreier"
       person_id: "20711"
     - department: "design"
-      role: "Hair & Wig Design by"
+      role: "Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
     - department: "design"
@@ -412,27 +412,27 @@ people:
       name: "J Jared Janas"
       person_id: "49556"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Jerome Martin"
       person_id: "54823"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Christopher Vergara"
       person_id: "18167"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "JAX Messenger"
       person_id: "pbp-jaxmessenger"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Joshua D. Reid"
       person_id: "ibdbp-joshuadreid"
     - department: "design"
-      role: "Associate Hair and Wig Design"
+      role: "Associate Hair and Wig Design by"
       name: "Giovanna Calabretta"
       person_id: "40659"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Wilburn Bonnell"
       person_id: "109849"
   producers:
@@ -520,30 +520,6 @@ people:
     - role: "Associate Producer"
       name: "Invisible Wall Productions"
       person_id: "pbp-invisiblewallproductions"
-    - role: "Producer"
-      name: "Bharat Mitra & Bhavani Lev"
-      person_id: "ibdbp-bharatmitrabhavanilev"
-    - role: "Producer"
-      name: "Taylor Cleghorn"
-      person_id: "ibdbp-taylorcleghorn"
-    - role: "Producer"
-      name: "Sandi Moran"
-      person_id: "pbp-sandimoran"
-    - role: "Producer"
-      name: "Mark Lee & Ed Filipowski"
-      person_id: "ibdbp-markleeedfilipowski"
-    - role: "Producer"
-      name: "Blodgett Calvin Family"
-      person_id: "ibdbp-blodgettcalvinfamily"
-    - role: "Producer"
-      name: "Gabrielle Palitz/Weatherby & Fishman LLC"
-      person_id: "ibdbp-gabriellepalitzweatherbyfishmanllc"
-    - role: "Producer"
-      name: "Veenerick & Katherine Vos Van Liempt"
-      person_id: "ibdbp-veenerickkatherinevosvanliempt"
-    - role: "Associate Producer"
-      name: "Invisible Wall PDS"
-      person_id: "48315"
   crew:
     - role: "casting"
       name: "Calleri Casting"
@@ -602,12 +578,21 @@ people:
     - role: "Production Photographer"
       name: "Joan Marcus"
       person_id: "55972"
+    - role: "Moving Light Programmer"
+      name: "Colin Scott"
+      person_id: "ibdbp-colinscott"
     - role: "General Manager"
       name: "RichardsCliman Inc"
       person_id: "93289"
-    - role: "Press Representative"
-      name: "O+M Co"
-      person_id: "85596"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
+    - role: "Musical Coordinator"
+      name: "John Monaco"
+      person_id: "58182"
+    - role: "Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -656,10 +641,6 @@ people:
     - instrument: "Associate Conductor/Piano/Celeste"
       performer: "Jesse Kissel"
       person_id: "pbp-jessekissel"
-      chair: null
-    - instrument: "Flute/Alto Flute/Piccolo/Clarinet/Bass Clarinet/Alto Sax"
-      performer: "Michael Migliori"
-      person_id: "ibdbp-michaelmigliori"
       chair: null
     - instrument: "Oboe/English Horn/Clarinet"
       performer: "Julie Ferrara"
@@ -1180,8 +1161,8 @@ No guest appearances recorded.
 | Associate Conductor | Jesse Kissel |
 | Composer | John Kander |
 | Lyricist | Fred Ebb |
-| Music orchestrated by | Larry Hochman |
 | Orchestrations | Larry Hochman |
+| Orchestrator | Larry Hochman |
 | composer | John Kander |
 | lyricist | Fred Ebb |
 | orchestrations | Larry Hochman |
@@ -1191,7 +1172,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Sash Bischoff |
-| Associate Choreographer | Maddie Kelly, Madeleine Kelly |
+| Associate Choreographed by | Maddie Kelly |
+| Associate Choreographer | Madeleine Kelly |
 | Associate Director | Adam John Hunter |
 | Choreographer | Graciela Daniele |
 | Director | John Doyle |
@@ -1205,22 +1187,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Wilburn Bonnell |
+| Assistant Lighting Design by | Wilburn Bonnell |
 | Assistant Lighting Designer | Wilburn Bonnell |
-| Associate Costume Design | Christopher Vergara |
+| Associate Costume Design by | Christopher Vergara |
 | Associate Costume Designer | Christopher Vergara |
-| Associate Hair and Wig Design | Giovanna Calabretta |
+| Associate Hair and Wig Design by | Giovanna Calabretta |
 | Associate Hair and Wig Designer | Giovanna Calabretta |
-| Associate Lighting Design | JAX Messenger |
+| Associate Lighting Design by | JAX Messenger |
 | Associate Lighting Designer | JAX Messenger |
-| Associate Scenic Design | Jerome Martin |
+| Associate Scenic Design by | Jerome Martin |
 | Associate Scenic Designer | Jerome Martin |
-| Associate Sound Design | Joshua D. Reid |
+| Associate Sound Design by | Joshua D. Reid |
 | Associate Sound Designer | Joshua Reid |
 | Costume Design | Ann Hould Ward |
 | Costume Designer | Ann Hould Ward |
 | Hair & Wig Design | Paul Huntley |
-| Hair & Wig Design by | Paul Huntley |
 | Lighting Design | Japhy Weideman |
 | Lighting Designer | Japhy Weideman |
 | Make-up Design | J Jared Janas |
@@ -1229,6 +1210,7 @@ No guest appearances recorded.
 | Scenic Designer | Scott Pask |
 | Sound Design | Dan Moses Schreier |
 | Sound Designer | Dan Moses Schreier |
+| Wig Designer | Paul Huntley |
 | costume design | Ann Hould Ward |
 | hair and wig design | Paul Huntley |
 | lighting design | Japhy Weideman |
@@ -1240,8 +1222,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Invisible Wall PDS, Invisible Wall Productions, Marco Nieto |
-| Producer | 42nd Club/Silva Theatrical, Bharat Mitra & Bhavani Lev, Bharat Mitra &amp; Bhavani Lev, Blodgett Calvin Family, Bruno Wang Productions, Carl Daikeler, Carlos Arana, Edgar Bronfman Jr., Gabrielle Palitz/Weatherby & Fishman LLC, Gabrielle Palitz/Weatherby &amp; Fishman LLC, Hugh Hayes, Hunter Arnold, Judith Ann Abrams, Kate Cannova/Terry Loftis, Ken Davenport, Marguerite Hoffman/Jeremy Youett, Mark Lee & Ed Filipowski, Mark Lee &amp; Ed Filipowski, Peter May, Peter Stern, Rich Affannato, Sandi Moran, Taylor Cleghorn, Ted Snowdon, The Shubert Organization, Tom Kirdahy, Tom Smedes, Veenerick & Katherine Vos Van Liempt, Veenerick &amp; Katherine Vos van Liempt |
+| Associate Producer | Invisible Wall Productions, Marco Nieto |
+| Producer | 42nd Club/Silva Theatrical, Bharat Mitra &amp; Bhavani Lev, Bruno Wang Productions, Carl Daikeler, Carlos Arana, Edgar Bronfman Jr., Gabrielle Palitz/Weatherby &amp; Fishman LLC, Hugh Hayes, Hunter Arnold, Judith Ann Abrams, Kate Cannova/Terry Loftis, Ken Davenport, Marguerite Hoffman/Jeremy Youett, Mark Lee &amp; Ed Filipowski, Peter May, Peter Stern, Rich Affannato, Ted Snowdon, The Shubert Organization, Tom Kirdahy, Tom Smedes, Veenerick &amp; Katherine Vos van Liempt |
 | associate producer | Invisible Wall PDS |
 | producer | Jeremy Youett |
 | producer (in association with) | Williamstown Theatre Festival |
@@ -1260,11 +1242,15 @@ No guest appearances recorded.
 | Digital Advertising | Situation Interactive |
 | General Manager | RichardsCliman Inc |
 | General Press Representative | DKC/O&amp;M |
-| Press Representative | Andrew Esposito, Jaron Caldwell, O+M Co, Pete Sanders, Rick Miramontez |
+| Marketing | Serino Coyne |
+| Moving Light Programmer | Colin Scott |
+| Musical Coordinator | John Monaco |
+| Press Representative | Andrew Esposito, Jaron Caldwell, Pete Sanders, Rick Miramontez |
 | Production Photographer | Joan Marcus |
 | Production Properties Supervisor | Buist Bickley |
 | Production Stage Manager | Lori M Doyle |
 | Stage Manager | Thomas J Gates |
+| Technical Supervisor | Hudson Theatrical Associates |
 | casting | Calleri Casting |
 | general manager | RichardsCliman Inc |
 | general manager richards / climan, inc. | Tamar Climan |
@@ -1278,7 +1264,7 @@ No guest appearances recorded.
 | Bass | Jim Donica |
 | Cello | Sarah Carter |
 | Drums/Percussion | Bruce Doctor |
-| Flute/Alto Flute/Piccolo/Clarinet/Bass Clarinet/Alto Sax | Michael Migliore, Michael Migliori |
+| Flute/Alto Flute/Piccolo/Clarinet/Bass Clarinet/Alto Sax | Michael Migliore |
 | Guitar/Zither/Mandolin | Charles Rosen, Charlie Rosen |
 | Oboe/English Horn/Clarinet | Julia Ferrara, Julie Ferrara |
 | Piano/Celeste | Jesse Kissel |

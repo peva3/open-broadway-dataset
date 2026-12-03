@@ -161,6 +161,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Richard Hannay"
+      performer: "Rob Breckenridge"
+      person_id: "pbp-robbreckenridge"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -256,6 +262,10 @@ people:
       role: "Roundabout Founding Director"
       name: "Gene Feist"
       person_id: "37932"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development/Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
     - department: "design"
       role: "assistant lighting designer"
       name: "Aaron Sporer"
@@ -320,6 +330,38 @@ people:
       role: "Associate Lighting Designer"
       name: "Joel Silver"
       person_id: "56617"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter McKintosh"
+      person_id: "89333"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Peter McKintosh"
+      person_id: "89333"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kevin Adams"
+      person_id: "63579"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Mic Pool"
+      person_id: "78391"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Jason Allen"
+      person_id: "53103"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Josh Zangen"
+      person_id: "60336"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Aaron Sporer"
+      person_id: "505"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Drew Levy"
+      person_id: "25825"
   producers:
     - role: "executive producer"
       name: "Ltd. 101 Productions"
@@ -490,6 +532,24 @@ people:
     - role: "Marketing"
       name: "HHC Marketing"
       person_id: "pbp-hhcmarketing"
+    - role: "Assistant Company Manager"
+      name: "Carly DiFulvio"
+      person_id: "14574"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Press Associate"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Associate"
+      name: "Jessica Johnson"
+      person_id: "pbp-jessicajohnson"
+    - role: "Press Associate"
+      name: "Amy Kass"
+      person_id: "pbp-amykass"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1329,6 +1389,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Annabella Schmidt/Pamela/Margaret | Claire Brownell | Understudy/Swing |
 | Man #1; Man #2 | Cameron Folmar | Understudy/Swing |
 | Richard Hannay | Mark Shanahan | Understudy/Swing |
+| Richard Hannay | Rob Breckenridge | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1354,6 +1415,7 @@ No music credits recorded.
 | Roundabout Artistic Director | Todd Haimes |
 | Roundabout Associate Artistic Director | Scott Ellis |
 | Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Artistic Development/Casting | Jim Carnahan |
 | Roundabout Director of Casting | Jim Carnahan |
 | Roundabout Director of Development | Jeffory Lawson |
 | Roundabout Director of Marketing & Sales Promotion | David B Steffen |
@@ -1373,15 +1435,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design by | Aaron Sporer |
 | Assistant Lighting Designer | Aaron Sporer |
+| Assistant Scenic Design by | Josh Zangen |
 | Assistant Scenic Designer | Josh Zangen |
+| Assistant Sound Design by | Drew Levy |
 | Assistant Sound Designer | Drew Levy |
 | Associate Lighting Designer | Joel Silver |
 | Costume Design | Peter McKintosh |
+| Costume Designer | Peter McKintosh |
 | Lighting Design | Kevin Adams |
+| Lighting Designer | Kevin Adams |
 | Scenic Design | Peter McKintosh |
+| Scenic Designer | Peter McKintosh |
 | Sound Design | Mic Pool |
+| Sound Designer | Mic Pool |
 | Wig Design | Jason Allen |
+| Wig Designer | Jason Allen |
 | assistant lighting designer | Aaron Sporer |
 | assistant scenic designer | Josh Zangen |
 | assistant sound designer | Drew Levy |
@@ -1405,8 +1475,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Company Manager | Carly DiFulvio Allen |
+| Advertising | SPOTCo, Inc., SpotCo |
+| Assistant Company Manager | Carly DiFulvio, Carly DiFulvio Allen |
 | Casting | Jack Bowdan, Jay Binder |
 | Company Manager | Bobby Driggers, Daniel Kuney, Nichole Jennino |
 | Dialect Coach | Stephen Gabis |
@@ -1414,7 +1484,8 @@ No music credits recorded.
 | General Press Representative | Aperture Public Relations |
 | Interactive Marketing | Situation Interactive |
 | Marketing | HHC Marketing |
-| Press Representative | Adrian Bryan Brown, Amy Kass, Jessica Johnson, Matt Polk |
+| Press Associate | Amy Kass, Jessica Johnson, Matt Polk |
+| Press Representative | Adrian Bryan Brown, Amy Kass, Boneau  Bryan Brown, Jessica Johnson, Matt Polk |
 | Production Manager | Aurora Productions |
 | Production Photographer | Joan Marcus |
 | Production Properties Supervisor | Peter Sarafin |
@@ -1514,6 +1585,7 @@ Combine a film masterpiece by Alfred Hitchcock with a juicy spy novel and add a 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The 39 Steps (play)](https://en.wikipedia.org/wiki/The_39_Steps_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-39-steps-american-airlines-theatre-vault-0000010372): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-39-steps-469215): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

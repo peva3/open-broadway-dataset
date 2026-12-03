@@ -245,6 +245,10 @@ people:
       role: "Playwright"
       name: "Noel Coward"
       person_id: "85087"
+    - department: "writing"
+      role: "Writer"
+      name: "Noel Coward"
+      person_id: "85087"
     - department: "direction"
       role: "director"
       name: "Michael Langham"
@@ -334,9 +338,17 @@ people:
       name: "Mitch Ely"
       person_id: "81164"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Joe McFate"
       person_id: "56419"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Benjamin Pearcy"
+      person_id: "9435"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Leigh Rand"
+      person_id: "65811"
   producers:
     - role: "producer"
       name: "Leonard Soloway"
@@ -438,18 +450,24 @@ people:
     - role: "General Manager"
       name: "Soloway  Levy"
       person_id: "100505"
+    - role: "Production Supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "Assistant Stage Manager"
       name: "Scott Rollison"
       person_id: "99049"
+    - role: "Assistant Production Supervisor"
+      name: "Pat Sullivan"
+      person_id: "86871"
+    - role: "Musical Coordinator"
+      name: "Mark Vietor"
+      person_id: "74832"
+    - role: "Associate Musical Coordinator"
+      name: "Deborah Lapidus"
+      person_id: "pbp-deborahlapidus"
     - role: "Press Representative"
       name: "David Rothenberg Associates"
       person_id: "22221"
-    - role: "Advertising"
-      name: "Grey Entertainment & Media"
-      person_id: "42110"
-    - role: "Advertising"
-      name: "Jon Bierman"
-      person_id: "59010"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -809,9 +827,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Scenic Design | Leigh Rand |
-| Associate Costume Design | Joe McFate |
+| Assistant Scenic Design by | Leigh Rand |
+| Associate Costume Design by | Joe McFate |
 | Associate Costume Designer | Joe McFate |
 | Associate Lighting Design | Benjamin Pearcy |
+| Associate Lighting Design by | Benjamin Pearcy |
 | Costume Design | Alvin Colt |
 | Costume Designer | Alvin Colt |
 | Hair Design | Mitch Ely |
@@ -843,17 +863,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment & Media, Grey Entertainment, Inc., Jon Bierman |
+| Advertising | Grey Entertainment, Inc. |
 | Assistant Company Manager | Kiersten Mikelas |
+| Assistant Production Supervisor | Pat Sullivan |
 | Assistant Stage Manager | Scott Rollison, Scott Taylor Rollison |
+| Associate Musical Coordinator | Deborah Lapidus |
 | Casting | Johnson Liff Associates |
 | Company Manager | Victoria Stevenson |
 | Dialect Coach | Elizabeth Smith |
 | General Manager | Leonard Soloway, Soloway  Levy, Steven M Levy |
 | General Press Representative | David P Rothenberg |
+| Musical Coordinator | Mark Vietor |
 | Press Representative | David Rothenberg Associates |
 | Production Manager | Beverley Randolph |
-| Production Supervisor | Arthur P Siccardi |
+| Production Supervisor | Arthur P Siccardi, Arthur Siccardi |
 | Stage Manager | Fredric H Orner, Robert Levinstein |
 | advertising | Grey Entertainment & Media |
 | assistant stage manager | Scott Rollison |

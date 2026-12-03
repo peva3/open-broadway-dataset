@@ -150,15 +150,15 @@ people:
       name: "Aaron Gonzalez"
       person_id: "475"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Peter Hoerburger"
       person_id: "89225"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Megan Henninger"
       person_id: "77960"
     - department: "design"
-      role: "Assistant Projection Design"
+      role: "Assistant Projection Design by"
       name: "Eric T Sutton"
       person_id: "31263"
   producers:
@@ -259,12 +259,18 @@ people:
     - role: "Special Promotions"
       name: "Jeffrey Solis"
       person_id: "54353"
-    - role: "Publicity"
-      name: "Creative Link"
-      person_id: "ibdbp-creativelink"
+    - role: "Moving Light Programmer"
+      name: "Sean Beach"
+      person_id: "99115"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
     - role: "General Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "Publicity"
+      name: "Creative Link"
+      person_id: "ibdbp-creativelink"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -513,11 +519,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Projection Design | Eric T Sutton |
+| Assistant Projection Design by | Eric T Sutton |
 | Assistant Projection Designer | Eric T Sutton |
-| Assistant Sound Design | Megan Henninger |
+| Assistant Sound Design by | Megan Henninger |
 | Assistant Sound Designer | Megan Henninger |
-| Associate Lighting Design | Peter Hoerburger |
+| Associate Lighting Design by | Peter Hoerburger |
 | Associate Lighting Designer | Peter Hoerburger |
 | Costume Design | Young-Ah Kim |
 | Lighting Design | Jen Schriever |
@@ -557,12 +563,14 @@ No music credits recorded.
 | Company Manager | John E Gendron |
 | Developmental Production Coordinator | Rus Snelling |
 | General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
+| Moving Light Programmer | Sean Beach |
 | Online Marketing | Bay+Bridge+Productions |
 | Press Representative | Adrian Bryan Brown, Jackie Green, Kelly Guiod |
 | Production Stage Manager | Arabella Powell |
 | Publicity | Blanca Lasalle, Creative Link |
 | Special Promotions | Jeffrey Solis |
 | Stage Manager | Chelsea Antrim |
+| Technical Supervisor | Hudson Theatrical Associates |
 | advertising | Neil Turton |
 | company manager | John E Gendron |
 | general press representative | Boneau  Bryan Brown |

@@ -216,35 +216,35 @@ people:
       name: "Ashley Ryan"
       person_id: "7489"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Edward Pierce"
       person_id: "28208"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Vivien Leone"
       person_id: "108228"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Christopher Cronin"
       person_id: "18047"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Richard Jarvis"
       person_id: "ibdbp-richardjarvis"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "TJ Greenway"
       person_id: "pbp-tjgreenway"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Patrick Bevilacqua"
       person_id: "87147"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Ryan Park"
       person_id: "97552"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "David Newell"
       person_id: "22100"
   producers:
@@ -287,9 +287,6 @@ people:
     - role: "Associate Producer"
       name: "Charlie Stone"
       person_id: "pbp-charliestone"
-    - role: "Associate Producer"
-      name: "Charles Stone"
-      person_id: "17011"
   crew:
     - role: "general manager"
       name: "Ltd. 101 Productions"
@@ -333,6 +330,15 @@ people:
     - role: "General Manager"
       name: "101 Productions, Ltd."
       person_id: "pbp-101productionsltd"
+    - role: "Technical Supervisor"
+      name: "Peter Fulbright"
+      person_id: "89162"
+    - role: "Technical Supervisor"
+      name: "Shaminda Amarakoon"
+      person_id: "ibdbp-shamindaamarakoon"
+    - role: "Technical Supervisor"
+      name: "Tech Production Services, Inc."
+      person_id: "pbp-techproductionservicesinc"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -523,15 +529,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | David Newell, Patrick Bevilacqua, Ryan Park |
+| Assistant Costume Design by | David Newell, Patrick Bevilacqua, Ryan Park |
 | Assistant Costume Designer | David Newell, Patrick Bevilacqua, Ryan Park |
-| Assistant Scenic Design | Richard Jarvis, TJ Greenway |
+| Assistant Scenic Design by | Richard Jarvis, TJ Greenway |
 | Assistant Scenic Designer | Jennifer Price Fick, Nick Francone, Richard Jaris, TJ Greenway |
-| Associate Lighting Design | Vivien Leone |
+| Associate Lighting Design by | Vivien Leone |
 | Associate Lighting Designer | Vivien Leone |
-| Associate Scenic Design | Edward Pierce |
+| Associate Scenic Design by | Edward Pierce |
 | Associate Scenic Designer | Edward Pierce |
-| Associate Sound Design | Christopher Cronin |
+| Associate Sound Design by | Christopher Cronin |
 | Associate Sound Designer | Christopher Cronin |
 | Composition/Sound Design | Mark Bennett |
 | Costume Design | Catherine Zuber |
@@ -554,7 +560,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Charles Stone, Charlie Stone, Jamie Kaye-Phillips |
+| Associate Producer | Charlie Stone, Jamie Kaye-Phillips |
 | Producer | 3toGo Entertainment, Amy Nauiokas, David Mirvish, Double Gemini Productions, Ergo Entertainment, Harriet Newman Leve, Jeffrey Finn, John N. Hart Jr., The Shubert Organization |
 | associate producer | Charles Stone |
 | producer | Double Gemini Productions |
@@ -575,6 +581,7 @@ No music credits recorded.
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | Rolt Smith |
 | Stage Manager | Julia P Jones |
+| Technical Supervisor | Peter Fulbright, Shaminda Amarakoon, Tech Production Services, Inc. |
 | general manager | Ltd. 101 Productions |
 
 ## Orchestra

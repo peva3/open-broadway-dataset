@@ -473,6 +473,10 @@ people:
       name: "Julian Kelly"
       person_id: "61082"
     - department: "music"
+      role: "Composer"
+      name: "Claude Michel Schönberg"
+      person_id: "18817"
+    - department: "music"
       role: "Lyricist"
       name: "Alain Boublil"
       person_id: "1729"
@@ -500,6 +504,14 @@ people:
       role: "Book Writer"
       name: "Alain Boublil"
       person_id: "1729"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Claude Michel Schönberg"
+      person_id: "18817"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Richard Maltby Jr."
+      person_id: "92949"
     - department: "direction"
       role: "choreographer (irish dance choreography)"
       name: "Carol Leavy Joyce"
@@ -560,6 +572,10 @@ people:
       role: "Producer and Artistic Director"
       name: "John McColgan"
       person_id: "58099"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Rachel Bress"
+      person_id: "90831"
     - department: "direction"
       role: "Additional choreography by"
       name: "Mark Dendy"
@@ -725,19 +741,19 @@ people:
       name: "Angelina Avallone"
       person_id: "5008"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Edward Pierce"
       person_id: "28208"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "MaryAnn D Smith"
       person_id: "76366"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Philip Rosenberg"
       person_id: "89833"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Patricia Nichols"
       person_id: "87071"
     - department: "design"
@@ -745,11 +761,11 @@ people:
       name: "Jen Price"
       person_id: "54396"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Erin Spivey"
       person_id: "31392"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Brian Hsieh"
       person_id: "12875"
   producers:
@@ -925,6 +941,15 @@ people:
     - role: "Production Photographer"
       name: "Joan Marcus"
       person_id: "55972"
+    - role: "Moving Light Programmer"
+      name: "David Arch"
+      person_id: "21499"
+    - role: "Electronic Music Programmer"
+      name: "Brett Alan Sommer"
+      person_id: "12774"
+    - role: "Electronic Music Programmer"
+      name: "Jim Harp"
+      person_id: "ibdbp-jimharp"
     - role: "Casting"
       name: "Tara Rubin Casting"
       person_id: "103089"
@@ -1357,6 +1382,7 @@ No guest appearances recorded.
 | Assistant Conductor | Joshua Rosenblum |
 | Associate Musical Director | Brian Connor |
 | Co-Lyricist | John Dempsey |
+| Composer | Claude Michel Schönberg |
 | Conductor | Julian Kelly |
 | Lyricist | Alain Boublil, John Dempsey, Richard Maltby Jr. |
 | Musical Director | Julian Kelly |
@@ -1376,6 +1402,7 @@ No guest appearances recorded.
 | Additional choreography by | Mark Dendy |
 | Artistic Director | John McColgan |
 | Assistant Fight Director | Timothy W Bish |
+| Associate Choreographed by | Rachel Bress |
 | Associate Choreographer | Rachel Bress |
 | Associate Director | Tara Young |
 | Director | Frank Galati |
@@ -1402,15 +1429,15 @@ No guest appearances recorded.
 | 2nd Assistant Scenic Designer | Jen Price, Jennifer Price Fick |
 | 2nd assistant costume designer | Randall E Klein |
 | 2nd assistant scenic designer | Jen Price |
-| Assistant Lighting Design | Erin Spivey |
+| Assistant Lighting Design by | Erin Spivey |
 | Assistant Lighting Designer | Aaron Spivey |
-| Assistant Sound Design | Brian Hsieh |
+| Assistant Sound Design by | Brian Hsieh |
 | Assistant Sound Designer | Brian Hsieh |
-| Associate Costume Design | MaryAnn D Smith |
+| Associate Costume Design by | MaryAnn D Smith |
 | Associate Costume Designer | MaryAnn D Smith |
-| Associate Lighting Design | Patricia Nichols, Philip Rosenberg |
+| Associate Lighting Design by | Patricia Nichols, Philip Rosenberg |
 | Associate Lighting Designer | Patricia Nichols, Philip S Rosenberg |
-| Associate Scenic Design | Edward Pierce |
+| Associate Scenic Design by | Edward Pierce |
 | Costume Design | Martin Pakledinaz |
 | Costume Designer | Martin Pakledinaz |
 | Hair Designer | Paul Huntley |
@@ -1462,10 +1489,12 @@ No guest appearances recorded.
 | Casting | Tara Rubin Casting, The TRC Company |
 | Company Manager | Jim Brandeberry |
 | Dance Captain | Rachel Bress |
+| Electronic Music Programmer | Brett Alan Sommer, Jim Harp |
 | Fight Captain | Timothy W Bish |
 | General Manager | Frank Scardino, Theatre Production Group |
 | General Press Representative | Adrian Bryan Brown, Amy Kass, Aperture Public Relations, Jessica Johnson, Matt Polk, Steven Padla |
 | Marketing | TMG - The Marketing Group |
+| Moving Light Programmer | David Arch |
 | Musical Coordinator | Music Services International, Sam Lutfiyya |
 | Press Representative | Boneau  Bryan Brown |
 | Production Manager | Peter W Lamb |

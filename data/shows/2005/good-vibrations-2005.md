@@ -429,7 +429,7 @@ people:
       name: "The Beach Boys"
       person_id: "pbp-thebeachboys"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Steve Margoshes"
       person_id: "101546"
     - department: "music"
@@ -486,6 +486,26 @@ people:
       person_id: "pbp-chericebarton"
     - department: "direction"
       role: "Assistant Choreographer"
+      name: "Larry Keigwin"
+      person_id: "64731"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Tyce Diorio"
+      person_id: "pbp-tycediorio"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Lisa Shriver"
+      person_id: "68054"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Jodi Melnick"
+      person_id: "56191"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Cherice Barton"
+      person_id: "pbp-chericebarton"
+    - department: "direction"
+      role: "Assistant Choreographed by"
       name: "Larry Keigwin"
       person_id: "64731"
     - department: "design"
@@ -595,7 +615,7 @@ people:
     - department: "design"
       role: "Assistant Scenic Design"
       name: "Gaetane Bertol"
-      person_id: "pbp-gaetanebertol"
+      person_id: "ibdbp-gaetanebertol"
     - department: "design"
       role: "Assistant Scenic Design"
       name: "Daniela Salgado Galli"
@@ -673,15 +693,79 @@ people:
       name: "Elaine McCarthy"
       person_id: "28909"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Charles LaPointe"
       person_id: "16608"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Associate Scenic Design by"
+      name: "Larry Gruber"
+      person_id: "64710"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Gaetane Bertol"
+      person_id: "ibdbp-gaetanebertol"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Daniela Salgado Galli"
+      person_id: "pbp-danielasalgadogalli"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Rachel Short Janocko"
+      person_id: "pbp-rachelshortjanocko"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Heesoo Kim"
+      person_id: "44923"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Edward Pisoni"
+      person_id: "28210"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Thomas Peter Sarr"
+      person_id: "104702"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Alejo Vietti"
+      person_id: "2417"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "China Lee"
+      person_id: "17620"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Elizabeth Flauto"
+      person_id: "pbp-elizabethflauto"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Mark T Simpson"
+      person_id: "74817"
+    - department: "design"
+      role: "Assistant Lighting Design by"
       name: "Jennifer Schriever"
       person_id: "54603"
     - department: "design"
-      role: "Assistant Projection Design"
+      role: "Assistant Lighting Design by"
+      name: "Anne McMills"
+      person_id: "5871"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Susan Ash"
+      person_id: "102024"
+    - department: "design"
+      role: "Associate Projection Design by"
+      name: "Jacob Daniel Pinholster"
+      person_id: "50867"
+    - department: "design"
+      role: "Assistant Projection Design by"
+      name: "Bennett Beckenstein"
+      person_id: "pbp-bennettbeckenstein"
+    - department: "design"
+      role: "Assistant Projection Design by"
+      name: "Gareth Smith"
+      person_id: "37600"
+    - department: "design"
+      role: "Assistant Projection Design by"
       name: "Matthew Myhrom"
       person_id: "ibdbp-matthewmyhrom"
   producers:
@@ -860,6 +944,9 @@ people:
     - role: "Company Manager"
       name: "Alissa Zulvergold"
       person_id: "3618"
+    - role: "Technical Supervisor"
+      name: "Teckeneally, Inc."
+      person_id: "pbp-teckeneallyinc"
     - role: "Casting"
       name: "Tara Rubin Casting"
       person_id: "103089"
@@ -1191,9 +1278,9 @@ No guest appearances recorded.
 | Lyricist | Brian Wilson, The Beach Boys |
 | Music Arrangements | David Holcenberg |
 | Music Orchestrations | Steve Margoshes |
-| Music orchestrated by | Steve Margoshes |
 | Musical Director | Susan Draus |
 | Musical Supervisor | David Holcenberg |
+| Orchestrator | Steve Margoshes |
 | associate conductor | Henry Aronson |
 | composer | Brian Wilson |
 | dance music arranger | Jeff Kazee |
@@ -1204,7 +1291,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Cherice Barton, Jodi Melnick, Larry Keigwin |
 | Assistant Choreographer | Cherice Barton, Jodi Melnick, Larry Keigwin |
+| Associate Choreographed by | Lisa Shriver, Tyce Diorio |
 | Associate Choreographer | Lisa Shriver, Tyce Diorio |
 | Associate Director | Seth Sklar Heyn |
 | Choreographer | John Carrafa |
@@ -1218,18 +1307,27 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | China Lee, Elizabeth Flauto |
-| Assistant Lighting Design | Anne McMills, Jen Schriever, Jennifer Schriever |
-| Assistant Projection Design | Bennett Beckenstein, Gareth Smith, Matthew Myhrom, Matthew Myhrum |
+| Assistant Costume Design by | China Lee, Elizabeth Flauto |
+| Assistant Lighting Design | Anne McMills, Jen Schriever |
+| Assistant Lighting Design by | Anne McMills, Jennifer Schriever |
+| Assistant Projection Design | Bennett Beckenstein, Gareth Smith, Matthew Myhrum |
+| Assistant Projection Design by | Bennett Beckenstein, Gareth Smith, Matthew Myhrom |
 | Assistant Scenic Design | Daniela Salgado Galli, Edward Pisoni, Gaetane Bertol, Heesoo Kim, Rachel Short Janocko, Thomas Peter Sarr |
+| Assistant Scenic Design by | Daniela Salgado Galli, Edward Pisoni, Gaetane Bertol, Heesoo Kim, Rachel Short Janocko, Thomas Peter Sarr |
 | Assistant Sound Design | Susan Ash |
+| Assistant Sound Design by | Susan Ash |
 | Associate Costume Design | Alejo Vietti |
+| Associate Costume Design by | Alejo Vietti |
 | Associate Lighting Design | Mark T Simpson |
+| Associate Lighting Design by | Mark T Simpson |
 | Associate Projection Design | Jacob Daniel Pinholster |
+| Associate Projection Design by | Jacob Daniel Pinholster |
 | Associate Scenic Design | Larry Gruber |
+| Associate Scenic Design by | Larry Gruber |
 | Costume Design | Jess Goldstein |
 | Costume Designer | Jess Goldstein |
 | Hair Design | Charles G LaPointe |
-| Hair and Wig Design by | Charles LaPointe |
+| Hair and Wig Designer | Charles LaPointe |
 | Lighting Design | Brian MacDevitt, Jason Lyons |
 | Lighting Designer | Brian MacDevitt, Jason Lyons |
 | Projection Design | Elaine J McCarthy |
@@ -1289,6 +1387,7 @@ No guest appearances recorded.
 | Promotions | HHC Marketing |
 | Stage Manager | Karen Moore |
 | Synthesizer Programmer | Henry Aronson |
+| Technical Supervisor | Teckeneally, Inc. |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Alissa Zulvergold |
 | assistant stage manager | Brian Bogin |

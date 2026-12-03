@@ -334,7 +334,7 @@ people:
       name: "Irving Berlin"
       person_id: "48723"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Larry Blank"
       person_id: "64649"
     - department: "music"
@@ -414,9 +414,9 @@ people:
       name: "Julia C Levy"
       person_id: "60922"
     - department: "direction"
-      role: "Roundabout Director of Marketing & Audience Development"
-      name: "Robert Sweibel"
-      person_id: "pbp-robertsweibel"
+      role: "Associate Choreographed by"
+      name: "Barry Busby"
+      person_id: "8515"
     - department: "direction"
       role: "Roundabout Director of Development"
       name: "Lynne Gugenheim Gregory"
@@ -514,7 +514,7 @@ people:
       name: "Keith Caggiano"
       person_id: "62966"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Charles G LaPointe"
       person_id: "16325"
     - department: "design"
@@ -522,31 +522,31 @@ people:
       name: "Joe Dulude II"
       person_id: "56306"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Adam Karavatakis"
       person_id: "pbp-adamkaravatakis"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Rachel Attridge"
       person_id: "90824"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Robert Denton"
       person_id: "pbp-robertdenton"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Seth Huling"
       person_id: "pbp-sethhuling"
     - department: "design"
-      role: "Associate Hair and Wig Design"
+      role: "Associate Hair and Wig Design by"
       name: "Ashley Rae Callahan"
       person_id: "pbp-ashleyraecallahan"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Benjamin Klemes"
       person_id: "pbp-benjaminklemes"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Jon Goldman"
       person_id: "59031"
   producers:
@@ -626,9 +626,18 @@ people:
     - role: "General Manager, Roundabout Theatre Company"
       name: "Sydney Beers"
       person_id: "102516"
+    - role: "Moving Light Programmer"
+      name: "Marc Polimeni"
+      person_id: "72042"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Synthesizer Programmer"
+      name: "James Harp"
+      person_id: "pbp-jamesharp"
     - role: "Casting"
       name: "Jim Carnahan C.S.A."
       person_id: "55455"
@@ -638,15 +647,15 @@ people:
     - role: "Casting"
       name: "Stephen Kopel C.S.A."
       person_id: "101316"
-    - role: "Press Representative"
-      name: "Polk  Co"
-      person_id: "90270"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
     - role: "Interactive Marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "Fight Captain"
+      name: "Victor Wisehart"
+      person_id: "107264"
   orchestra:
     - instrument: "Musician"
       performer: "Danny Rutigliano"
@@ -1173,10 +1182,10 @@ No guest appearances recorded.
 | Composer | Irving Berlin |
 | Conductor | Andy Einhorn |
 | Lyricist | Irving Berlin |
-| Music orchestrated by | Larry Blank |
 | Musical Director | Andy Einhorn |
 | Musical Supervisor | Andy Einhorn |
 | Orchestrations | Larry Blank |
+| Orchestrator | Larry Blank |
 | additional dance and vocal arrangements | Bruce Pomahac |
 | music director/supervisor | Andy Einhorn |
 | orchestrator | Larry Blank |
@@ -1188,6 +1197,7 @@ No guest appearances recorded.
 | --- | --- |
 | Adams Associate Artistic Director, Roundabout Theatre Company | Scott Ellis |
 | Artistic Director/CEO, Roundabout Theatre Company | Todd Haimes |
+| Associate Choreographed by | Barry Busby |
 | Associate Choreographer | Barry Busby |
 | Associate Director | Andy Señor |
 | Choreographer | Denis Jones |
@@ -1198,7 +1208,6 @@ No guest appearances recorded.
 | Founding Director, Roundabout Theatre Company | Gene Feist |
 | Roundabout Adams Associate Artistic Director | Scott Ellis |
 | Roundabout Director of Development | Lynne Gugenheim Gregory |
-| Roundabout Director of Marketing & Audience Development | Robert Sweibel |
 | Roundabout Founding Director | Gene Feist |
 | choreographer | Denis Jones |
 | director | Gordon Greenberg |
@@ -1209,24 +1218,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Benjamin Klemes |
+| Assistant Costume Design by | Benjamin Klemes |
 | Assistant Costume Designer | Benjamin Klemes |
-| Assistant Lighting Design | Jon Goldman |
+| Assistant Lighting Design by | Jon Goldman |
 | Assistant Lighting Designer | Jon Goldman |
-| Associate Costume Design | Rachel Attridge |
+| Associate Costume Design by | Rachel Attridge |
 | Associate Costume Designer | Rachel Attridge |
 | Associate Hair & Wig Designer | Ashley Rae Callahan |
-| Associate Hair and Wig Design | Ashley Rae Callahan |
-| Associate Lighting Design | Robert Denton |
+| Associate Hair and Wig Design by | Ashley Rae Callahan |
+| Associate Lighting Design by | Robert Denton |
 | Associate Lighting Designer | Robert Denton |
-| Associate Scenic Design | Adam Karavatakis |
+| Associate Scenic Design by | Adam Karavatakis |
 | Associate Set Designer | Adam Karavatakis |
-| Associate Sound Design | Seth Huling |
+| Associate Sound Design by | Seth Huling |
 | Associate Sound Designer | Seth Huling |
 | Costume Design | Alejo Vietti |
 | Costume Designer | Alejo Vietti |
 | Hair & Wig Design | Charles G LaPointe |
-| Hair and Wig Design by | Charles G LaPointe |
+| Hair and Wig Designer | Charles G LaPointe |
 | Lighting Design | Jeff Croiter |
 | Lighting Designer | Jeff Croiter |
 | Make-up Design | Joe Dulude II |
@@ -1261,16 +1270,19 @@ No guest appearances recorded.
 | Casting | Carrie Gardner, Carrie Gardner C.S.A., Jim Carnahan, Jim Carnahan C.S.A., Stephen Kopel, Stephen Kopel C.S.A. |
 | Company Manager | Cathy Kwon |
 | Dance Captain | Barry Busby |
-| Fight Captain | Victor J. Wisehart |
+| Fight Captain | Victor J. Wisehart, Victor Wisehart |
 | General Manager, Roundabout Theatre Company | Sydney Beers |
 | General Press Representative | Polk &amp; Co. |
 | Interactive Marketing | Situation Interactive |
-| Press Representative | Alexandra Cutler, Jeffrey Fauver, Jessica Johnson, Matt Polk, Polk  Co |
+| Moving Light Programmer | Marc Polimeni |
+| Musical Coordinator | John Miller |
+| Press Representative | Alexandra Cutler, Jeffrey Fauver, Jessica Johnson, Matt Polk |
 | Production Manager | Aurora Productions |
 | Production Props | Julie Sandy |
 | Production Stage Manager | Michael J Passaro |
 | Stage Manager | Pat Sosnow |
 | Synth Programmer | James Harp |
+| Synthesizer Programmer | James Harp |
 | company manager | Cathy Kwon |
 
 ## Orchestra

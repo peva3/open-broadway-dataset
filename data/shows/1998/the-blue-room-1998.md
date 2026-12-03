@@ -66,10 +66,6 @@ people:
       role: "composer (incidental music)"
       name: "Paddy Cunneen"
       person_id: "86546"
-    - department: "music"
-      role: "Incidental music by"
-      name: "Paddy Cunneen"
-      person_id: "86546"
     - department: "writing"
       role: "playwright"
       name: "David Hare"
@@ -143,11 +139,7 @@ people:
       name: "Vivien Leone"
       person_id: "108228"
     - department: "design"
-      role: "Scenic Designer"
-      name: "Mark Thompson"
-      person_id: "74821"
-    - department: "design"
-      role: "Costume Designer"
+      role: "Designer"
       name: "Mark Thompson"
       person_id: "74821"
     - department: "design"
@@ -158,6 +150,26 @@ people:
       role: "Sound Designer"
       name: "Scott Myers"
       person_id: "99030"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "John Owens"
+      person_id: "58275"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Aura Sound Design, Ltd."
+      person_id: "ibdbp-aurasounddesignltd"
+    - department: "design"
+      role: "U.S. Assistant Set Designer"
+      name: "Nancy Thun"
+      person_id: "83600"
+    - department: "design"
+      role: "U.S. Assistant Lighting Designer"
+      name: "Vivien Leone"
+      person_id: "108228"
+    - department: "design"
+      role: "U.K. Assistant Lighting Designer"
+      name: "David Holmes"
+      person_id: "21855"
   producers:
     - role: "producer"
       name: "Scott Rudin"
@@ -253,6 +265,9 @@ people:
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "Voice Coach"
+      name: "Patsy Rodenberg"
+      person_id: "87317"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -461,7 +476,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Incidental music by | Paddy Cunneen |
 | composer (incidental music) | Paddy Cunneen |
 
 ## Direction and Choreography
@@ -477,15 +491,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Sound Design by | Aura Sound Design, Ltd., John Owens |
 | Associate Sound Designer | John Owens |
 | Costume Design | Mark Thompson |
-| Costume Designer | Mark Thompson |
+| Designer | Mark Thompson |
 | Lighting Design | Hugh Vanstone |
 | Lighting Designer | Hugh Vanstone |
 | Scenic Design | Mark Thompson |
-| Scenic Designer | Mark Thompson |
 | Sound Design | Scott Myers |
 | Sound Designer | Scott Myers |
+| U.K. Assistant Lighting Designer | David Holmes |
+| U.S. Assistant Lighting Designer | Vivien Leone |
+| U.S. Assistant Set Designer | Nancy Thun |
 | UK Assistant Lighting Designer | David Holmes |
 | US Assistant Lighting Designer | Vivien Leone |
 | US Assistant Set Designer | Nancy Thun |
@@ -516,6 +533,7 @@ No guest appearances recorded.
 | Stage Manager | Sally J Jacobs, Sally Jacobs |
 | Technical Supervisor | Aurora Productions, Gene O'Donovan |
 | Vocal Coach | Patsy Rodenburg |
+| Voice Coach | Patsy Rodenberg |
 | company manager | James Triner |
 | dialect coach | Penny Dyer |
 | general manager | Stuart Thompson |

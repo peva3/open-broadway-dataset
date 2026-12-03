@@ -267,6 +267,10 @@ people:
       role: "Musical Director"
       name: "Lawrence Yurman"
       person_id: "65415"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Lawrence Yurman"
+      person_id: "65415"
     - department: "writing"
       role: "bookwriter"
       name: "Brian Hargrove"
@@ -301,6 +305,10 @@ people:
       person_id: "99711"
     - department: "direction"
       role: "Associate Choreographer"
+      name: "Lee A Wilkins"
+      person_id: "65545"
+    - department: "direction"
+      role: "Associate Choreographed by"
       name: "Lee A Wilkins"
       person_id: "65545"
     - department: "design"
@@ -400,19 +408,19 @@ people:
       name: "Anne Ford Coates"
       person_id: "5818"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Adam Karavatakis"
       person_id: "pbp-adamkaravatakis"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "David Kaley"
       person_id: "21897"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "John Demous"
       person_id: "57259"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Jason Crystal"
       person_id: "53112"
     - department: "design"
@@ -420,15 +428,15 @@ people:
       name: "Giovanna Calabretta"
       person_id: "40659"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Kayla D. Nault"
       person_id: "pbp-kayladnault"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Hilary Noxon"
       person_id: "46963"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Benjamin C. Travis"
       person_id: "ibdbp-benjaminctravis"
     - department: "design"
@@ -478,6 +486,12 @@ people:
     - role: "Producer"
       name: "Sara Beth Zivitz/Passero Productions"
       person_id: "pbp-sarabethzivitzpasseroproductions"
+    - role: "Producer"
+      name: "Patty Baker"
+      person_id: "pbp-pattybaker"
+    - role: "Producer"
+      name: "Gloken LLC"
+      person_id: "ibdbp-glokenllc"
   crew:
     - role: "general manager"
       name: "Allan Williams"
@@ -548,15 +562,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Melanie T Morgan"
       person_id: "78050"
+    - role: "Moving Light Programmer"
+      name: "Marc Polimeni"
+      person_id: "72042"
     - role: "General Manager"
       name: "Foresight Theatrical"
       person_id: "34423"
     - role: "General Manager"
       name: "Allan Williams"
       person_id: "3730"
-    - role: "Press Representative"
-      name: "O+M Co"
-      person_id: "85596"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Music Preparation"
+      name: "Anixter+Rice+Music+Service"
+      person_id: "5172"
     - role: "Casting"
       name: "Jay Binder, CSA"
       person_id: "ibdbp-jaybindercsa"
@@ -1057,6 +1077,7 @@ No guest appearances recorded.
 | Composer | Barbara Anselmi |
 | Conductor | Lawrence Yurman |
 | Lyricist | Brian Hargrove |
+| Music Arrangements | Lawrence Yurman |
 | Musical Director | Lawrence Yurman |
 | Orchestrator | Doug Besterman |
 | composer | Barbara Anselmi |
@@ -1066,6 +1087,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Lee A Wilkins |
 | Associate Choreographer | Lee A Wilkins |
 | Associate Director | Shelley Butler |
 | Choreographer | Josh Rhodes |
@@ -1080,19 +1102,19 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Hair and Wig Design | Jeannette Harrington |
 | Assistant Hair and Wig Designer | Jeannette Harrington |
-| Assistant Lighting Design | Benjamin C. Travis |
+| Assistant Lighting Design by | Benjamin C. Travis |
 | Assistant Lighting Designer | Benjamin Travis |
-| Assistant Scenic Design | Hilary Noxon, Kayla D. Nault |
+| Assistant Scenic Design by | Hilary Noxon, Kayla D. Nault |
 | Assistant Scenic Designer | Hilary Noxon, Kayla D. Nault |
-| Associate Costume Design | David Kaley |
+| Associate Costume Design by | David Kaley |
 | Associate Costume Designer | David Kaley |
 | Associate Hair and Wig Design | Giovanna Calabretta |
 | Associate Hair and Wig Designer | Giovanna Calabretta |
-| Associate Lighting Design | John Demous |
+| Associate Lighting Design by | John Demous |
 | Associate Lighting Designer | John Demous |
-| Associate Scenic Design | Adam Karavatakis |
+| Associate Scenic Design by | Adam Karavatakis |
 | Associate Scenic Designer | Adam Karavatakis |
-| Associate Sound Design | Jason Crystal |
+| Associate Sound Design by | Jason Crystal |
 | Associate Sound Designer | Jason Crystal |
 | Costume Design | William Ivey Long |
 | Costume Designer | William Ivey Long |
@@ -1115,7 +1137,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Co-Producer | Patty Baker |
-| Producer | Broadway+Across+America, Clear Channel Spectacolor, Daryl Roth, Gloken, James L Nederlander, Jane Bergère, Jayne Baron Sherman, John O'Boyle, Judith Ann Abrams/Jacki Barlia Florin, Old Campus Productions/Ready to Play, Sara Beth Zivitz/Passero Productions, Scott Landis |
+| Producer | Broadway+Across+America, Clear Channel Spectacolor, Daryl Roth, Gloken, Gloken LLC, James L Nederlander, Jane Bergère, Jayne Baron Sherman, John O'Boyle, Judith Ann Abrams/Jacki Barlia Florin, Old Campus Productions/Ready to Play, Patty Baker, Sara Beth Zivitz/Passero Productions, Scott Landis |
 | producer | Sara Beth Zivitz |
 
 ## Stage Crew
@@ -1131,9 +1153,11 @@ No guest appearances recorded.
 | General Manager | Allan Williams, Foresight Theatrical |
 | Head Properties Supervisor | Scott Monroe |
 | Marketing | Type A Marketing |
-| Music Preparation | Anixter Rice Music Services |
+| Moving Light Programmer | Marc Polimeni |
+| Music Preparation | Anixter Rice Music Services, Anixter+Rice+Music+Service |
+| Musical Coordinator | John Miller |
 | National Press Representative | DKC/O&amp;M |
-| Press Representative | Chelsea Nachman, Molly Barnett, O+M Co, Rick Miramontez, Ryan Ratelle |
+| Press Representative | Chelsea Nachman, Molly Barnett, Rick Miramontez, Ryan Ratelle |
 | Production Photographer | Joan Marcus |
 | Production Properties Supervisor | Christopher M. Pantuso |
 | Production Stage Manager | Bess Marie Glorioso |

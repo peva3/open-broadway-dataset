@@ -495,7 +495,7 @@ people:
       name: "Matt Tierney"
       person_id: "76635"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
     - department: "design"
@@ -503,19 +503,19 @@ people:
       name: "Tiffany Hicks"
       person_id: "104887"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Evan F Adamson"
       person_id: "32704"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Tracy Christensen"
       person_id: "106065"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Tess James"
       person_id: "pbp-tessjames"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Alex Neumann"
       person_id: "2527"
   producers:
@@ -561,7 +561,7 @@ people:
       person_id: "22954"
     - role: "Associate General Manager"
       name: "Maggie Cantrick"
-      person_id: "pbp-maggiecantrick"
+      person_id: "ibdbp-maggiecantrick"
     - role: "Company Manager"
       name: "Carly DiFulvio Allen"
       person_id: "pbp-carlydifulvioallen"
@@ -604,9 +604,6 @@ people:
     - role: "Casting"
       name: "Carrie Gardner C.S.A."
       person_id: "15108"
-    - role: "Press Representative"
-      name: "Polk  Co"
-      person_id: "90270"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
@@ -1017,17 +1014,17 @@ No music credits recorded.
 | --- | --- |
 | Assistant to the Costume Designer | Isabelle Coler, Lillian Kingery, Robert Croghan |
 | Assistant to the Lighting Designer | Alex Mannix |
-| Associate Costume Design | Tracy Christensen |
+| Associate Costume Design by | Tracy Christensen |
 | Associate Costume Designer | Tracy Christensen |
-| Associate Lighting Design | Tess James |
+| Associate Lighting Design by | Tess James |
 | Associate Lighting Designer | Tess James |
-| Associate Scenic Design | Evan F Adamson |
+| Associate Scenic Design by | Evan F Adamson |
 | Associate Set Designer | Evan Adamson |
-| Associate Sound Design | Alex Neumann |
+| Associate Sound Design by | Alex Neumann |
 | Associate Sound Designer | Alex Neumann |
 | Costume Design | Michael Krass |
 | Costume Designer | Michael Krass |
-| Hair and Wig Design by | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Jane Cox |
 | Lighting Designer | Jane Cox |
 | Make-up Design | Tiffany Hicks |
@@ -1064,7 +1061,7 @@ No music credits recorded.
 | Dialect Coach | Kate Wilson |
 | General Press Representative | Polk &amp; Co. |
 | Interactive Marketing | Situation Interactive |
-| Press Representative | Jessica Johnson, Layne McNish, Matt Polk, Michelle Bergmann, Polk  Co |
+| Press Representative | Jessica Johnson, Layne McNish, Matt Polk, Michelle Bergmann |
 | Production Manager | Aurora Productions |
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | Beverly Jenkins |

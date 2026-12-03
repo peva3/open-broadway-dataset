@@ -432,7 +432,7 @@ people:
       name: "Angelina Avallone"
       person_id: "5008"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Rosemary Lepre"
       person_id: "96290"
     - department: "design"
@@ -502,7 +502,7 @@ people:
       name: "Ambassador Theatre Group"
       person_id: "ibdbp-ambassadortheatregroup"
     - role: "Producer"
-      name: "Tulchin/Bartner/Bagert"
+      name: "Tulchin / Bartner / Bagert"
       person_id: "ibdbp-tulchinbartnerbagert"
   crew:
     - role: "production stage manager"
@@ -595,6 +595,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Aja Kane"
       person_id: "pbp-ajakane"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "Casting"
       name: "Bernard Telsey Casting, Inc."
       person_id: "ibdbp-bernardtelseycastinginc"
@@ -1373,7 +1376,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Rosemary Lepre |
+| Assistant Costume Design by | Rosemary Lepre |
 | Assistant Costume Designer | Rosemary Lepre |
 | Assistant Hair Designer | Giovanna Calabretta |
 | Associate Costume Designer | Patrick Chevillot |
@@ -1411,7 +1414,7 @@ No guest appearances recorded.
 | --- | --- |
 | Original Producer on Broadway | Charles Woodward, Martin Richards, Mary Lea Johnson, Richard Barr, Robert Fryer |
 | Originating Producer | The Watermill Theatre |
-| Producer | ATG Entertainment, Adam Kenwright, Ambassador Theatre Group, Darren Bagert, Marc Routh, Norman Tulchin, Richard Frankel, Robert G Bartner, Steven Baruch, Ted Tulchin, Thomas Viertel, Tom Viertel, Tulchin/Bartner/Bagert |
+| Producer | ATG Entertainment, Adam Kenwright, Ambassador Theatre Group, Darren Bagert, Marc Routh, Norman Tulchin, Richard Frankel, Robert G Bartner, Steven Baruch, Ted Tulchin, Thomas Viertel, Tom Viertel, Tulchin / Bartner / Bagert |
 | producer | Thomas Viertel |
 
 ## Stage Crew
@@ -1425,6 +1428,7 @@ No guest appearances recorded.
 | Company Manager | Sammy Ledbetter |
 | General Manager | Jo Porter, Richard Frankel Productions |
 | General Press Representative | Barlow Hartman |
+| Musical Coordinator | John Miller |
 | Press Representative | Barlow Hartman Public Relations, John Barlow, Leslie Baden, Leslie Papa, Michael Hartman, Rick Miramontez |
 | Production Manager | Showman Fabricators |
 | Production Stage Manager | Adam John Hunter |

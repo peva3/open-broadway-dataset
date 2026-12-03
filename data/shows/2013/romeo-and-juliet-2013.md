@@ -433,35 +433,35 @@ people:
       name: "David Brian Brown"
       person_id: "21564"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Frank McCullough"
       person_id: "35747"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Rob Ross"
       person_id: "93623"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "David Sanderson"
       person_id: "22248"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Lauren Alvarez"
       person_id: "65057"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Jerome Martin"
       person_id: "54823"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Veronica Spink"
       person_id: "107045"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Holly Cain"
       person_id: "47139"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "David Sexton"
       person_id: "22266"
   producers:
@@ -513,12 +513,6 @@ people:
     - role: "Associate Producer"
       name: "David &amp; Michelle Williams"
       person_id: "pbp-davidampmichellewilliams"
-    - role: "Associate Producer"
-      name: "Willette Klausner"
-      person_id: "ibdbp-willetteklausner"
-    - role: "Associate Producer"
-      name: "David & Michelle Williams"
-      person_id: "ibdbp-davidmichellewilliams"
   crew:
     - role: "general manager"
       name: "Ltd. 101 Productions"
@@ -583,6 +577,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Moving Light Programmer"
+      name: "Alex Fogel"
+      person_id: "2486"
+    - role: "Voice Coach"
+      name: "Patsy Rodenberg"
+      person_id: "87317"
     - role: "Press Representative"
       name: "The Hartman Group"
       person_id: "103794"
@@ -841,18 +841,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Holly Cain |
+| Assistant Costume Design by | Holly Cain |
 | Assistant Costume Designer | Holly Cain |
 | Assistant Hair Designer | Troy Beard |
-| Assistant Lighting Design | David Sexton |
+| Assistant Lighting Design by | David Sexton |
 | Assistant Lighting Designer | David Sexton |
-| Assistant Scenic Design | Jerome Martin, Lauren Alvarez, Veronica Spink |
+| Assistant Scenic Design by | Jerome Martin, Lauren Alvarez, Veronica Spink |
 | Assistant Scenic Designer | Jerome Martin, Lauren Alvarez, Veronica Spink |
-| Associate Lighting Design | Rob Ross |
+| Associate Lighting Design by | Rob Ross |
 | Associate Lighting Designer | Rob Ross |
-| Associate Scenic Design | Frank McCullough |
+| Associate Scenic Design by | Frank McCullough |
 | Associate Scenic Designer | Frank McCullough |
-| Associate Sound Design | David Sanderson |
+| Associate Sound Design by | David Sanderson |
 | Associate Sound Designer | David Sanderson |
 | Costume Design | Fabio Toblini |
 | Costume Designer | Fabio Toblini |
@@ -880,7 +880,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Andrew Carlberg, David & Michelle Williams, David &amp; Michelle Williams, Marvet Britto, Willette Klausner, Willette Murphy Klausner |
+| Associate Producer | Andrew Carlberg, David &amp; Michelle Williams, Marvet Britto, Willette Murphy Klausner |
 | Producer | Alia Jones-Harvey, James L Nederlander, Jon B Platt, Merritt Forrest Baer, Paula Marie Black, Stephen C. Byrd, Stewart F. Lane/Bonnie Comley, Susan Bristow LLC, Terry Allen Kramer |
 | associate producer | Michelle Williams |
 | producer | Jon B Platt |
@@ -894,12 +894,13 @@ No guest appearances recorded.
 | Company Manager | Bobby Driggers |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | The Hartman Group |
+| Moving Light Programmer | Alex Fogel |
 | Press Representative | Michael Hartman, Nicole Capatasto, The Hartman Group, Whitney Holden Gore |
 | Production Stage Manager | Kristen Harris |
 | Stage Manager | Robert Witherow |
 | Technical Supervisor | Hudson Theatrical Associates |
 | Vocal Coach | Andrew Wade |
-| Voice Coach | Patsy Rodenburg |
+| Voice Coach | Patsy Rodenberg, Patsy Rodenburg |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Bobby Driggers |
 | general manager | Ltd. 101 Productions |

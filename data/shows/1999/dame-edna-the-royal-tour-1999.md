@@ -123,6 +123,10 @@ people:
       role: "Additional Material"
       name: "Ian Davidson"
       person_id: "pbp-iandavidson"
+    - department: "writing"
+      role: "Additional material by"
+      name: "Ian Davidson"
+      person_id: "pbp-iandavidson"
     - department: "design"
       role: "lighting designer"
       name: "Jason Kantrowitz"
@@ -180,11 +184,11 @@ people:
       name: "Peter Fitzgerald"
       person_id: "89144"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Stephen Cowles"
       person_id: "101231"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Ed McCarthy"
       person_id: "26599"
   producers:
@@ -208,10 +212,10 @@ people:
       person_id: "59181"
     - role: "Associate Producer"
       name: "Adam Friedson"
-      person_id: "ibdbp-adamfriedson"
+      person_id: "pbp-adamfriedson"
     - role: "Associate Producer"
       name: "David Friedson"
-      person_id: "ibdbp-davidfriedson"
+      person_id: "pbp-davidfriedson"
     - role: "Associate Producer"
       name: "Skylight Productions"
       person_id: "100407"
@@ -653,9 +657,9 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Ed McCarthy |
+| Assistant Lighting Design by | Ed McCarthy |
 | Assistant Lighting Designer | Ed McCarthy |
-| Assistant Scenic Design | Stephen Cowles |
+| Assistant Scenic Design by | Stephen Cowles |
 | Assistant Scenic Designer | Stephen Cowles |
 | Costume Design | Stephen Adnitt |
 | Costume Designer | Stephen Adnitt |

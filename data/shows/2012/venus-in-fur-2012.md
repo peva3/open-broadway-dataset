@@ -231,23 +231,19 @@ people:
       name: "ACME Sound Partners"
       person_id: "444"
     - department: "design"
-      role: "Sound Designer"
-      name: "Nevin Steinberg"
-      person_id: "84483"
-    - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Kacie Hultgren"
       person_id: "61681"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Nicole Jescinth Smith"
       person_id: "pbp-nicolejescinthsmith"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Gina Scherr"
       person_id: "40603"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Jason Crystal"
       person_id: "53112"
     - department: "design"
@@ -385,6 +381,12 @@ people:
     - role: "Production Manager"
       name: "Joshua Helman"
       person_id: "60357"
+    - role: "Associate Production Manager"
+      name: "Bethany Weinstein"
+      person_id: "10364"
+    - role: "Assistant Production Manager"
+      name: "Kevin Service"
+      person_id: "ibdbp-kevinservice"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -611,15 +613,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Nicole Jescinth Smith |
+| Assistant Costume Design by | Nicole Jescinth Smith |
 | Assistant Costume Designer | Nicole Jescinth Smith |
-| Assistant Lighting Design | Gina Scherr |
+| Assistant Lighting Design by | Gina Scherr |
 | Assistant Lighting Designer | Gina Scherr |
 | Associate Costume Designer | Nicole Jescinth Smith |
 | Associate Lighting Designer | Gina Scherr |
-| Associate Scenic Design | Kacie Hultgren |
+| Associate Scenic Design by | Kacie Hultgren |
 | Associate Scenic Designer | Kacie Hultgren |
-| Associate Sound Design | Jason Crystal |
+| Associate Sound Design by | Jason Crystal |
 | Associate Sound Designer | David Thomas, Jason Crystal |
 | Costume Design | Anita Yavich |
 | Costume Designer | Anita Yavich |
@@ -630,7 +632,7 @@ No music credits recorded.
 | Scenic Design | John Lee Beatty |
 | Scenic Designer | John Lee Beatty |
 | Sound Design | ACME Sound Partners |
-| Sound Designer | ACME Sound Partners, Nevin Steinberg |
+| Sound Designer | ACME Sound Partners |
 | costume designer | Anita Yavich |
 | lighting designer | Peter Kaczorowski |
 | scenic designer | John Lee Beatty |
@@ -656,6 +658,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
+| Assistant Production Manager | Kevin Service |
+| Associate Production Manager | Bethany Weinstein |
 | Casting | James Calleri, Nancy Piccione |
 | Company Manager | Erin Moeller |
 | Fight Captain | Winnie Y Lok |

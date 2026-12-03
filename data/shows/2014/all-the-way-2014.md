@@ -471,23 +471,23 @@ people:
       name: "Shawn Sagady"
       person_id: "99594"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Steven C Kemp"
       person_id: "101634"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Sarah Smith"
       person_id: "98801"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Porsche McGovern"
       person_id: "pbp-porschemcgovern"
     - department: "design"
-      role: "Associate Projection Design"
+      role: "Associate Projection Design by"
       name: "Michael Clark"
       person_id: "78539"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Kevin Heard"
       person_id: "pbp-kevinheard"
     - department: "design"
@@ -582,9 +582,6 @@ people:
     - role: "Producer"
       name: "Gutterman Chernoff"
       person_id: "ibdbp-guttermanchernoff"
-    - role: "Associate Producer"
-      name: "Rob Hinderliter & Dominick LaRuffa, Jr."
-      person_id: "ibdbp-robhinderliterdominicklaruffajr"
   crew:
     - role: "press representative"
       name: "Jeffrey Richards Associates"
@@ -646,9 +643,15 @@ people:
     - role: "Production Photographer"
       name: "Evgenia Eliseeva"
       person_id: "pbp-evgeniaeliseeva"
+    - role: "Moving Light Programmer"
+      name: "Jay Penfield"
+      person_id: "53334"
     - role: "General Manager"
       name: "RichardsCliman Inc"
       person_id: "93289"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
     - role: "Casting"
       name: "Will Cantler, CSA"
       person_id: "ibdbp-willcantlercsa"
@@ -1149,15 +1152,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Sound Design | Kevin Heard |
+| Assistant Sound Design by | Kevin Heard |
 | Assistant Sound Designer | Kevin Heard |
-| Associate Costume Design | Sarah Smith |
+| Associate Costume Design by | Sarah Smith |
 | Associate Costume Designer | Sarah Smith |
-| Associate Lighting Design | Porsche McGovern |
+| Associate Lighting Design by | Porsche McGovern |
 | Associate Lighting Designer | Porsche McGovern |
-| Associate Projection Design | Michael Clark |
+| Associate Projection Design by | Michael Clark |
 | Associate Projection Designer | Michael Clark |
-| Associate Scenic Design | Steven C Kemp |
+| Associate Scenic Design by | Steven C Kemp |
 | Associate Scenic Designer | Steven Kemp |
 | Costume Design | Deborah M Dryden |
 | Costume Designer | Deborah M Dryden |
@@ -1183,7 +1186,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Dominick LaRuffa, Jr., Michael Crea, PJ Miller, Rob Hinderliter, Rob Hinderliter & Dominick LaRuffa, Jr. |
+| Associate Producer | Dominick LaRuffa, Jr., Michael Crea, PJ Miller, Rob Hinderliter |
 | Producer | Barbara Freitag, Caiola Productions, Cathy Chernoff, Cheryl Wiesenfeld, Double Gemini Productions, Gabrielle Palitz, Gene Korf, Gene R. Korf, Gutterman Chernoff, Harvey Weinstein, JAM Theatricals, Jay and Cindy Gutterman, Jeffrey Richards, Jerry Frankel, Louise Gund, Louise L. Gund, Luigi Caiola, Rebecca Gold, Scott M. Delman, Stephanie P McClelland, Will Trice, William Berlind |
 | associate producer | PJ Miller |
 | producer | Cheryl Wiesenfeld |
@@ -1202,12 +1205,14 @@ No guest appearances recorded.
 | General Press Representative | Jeffrey Richards Associates |
 | Interactive Marketing | Andy Drachenberg, Broadway's+Best+Shows |
 | Interactive Marketing Service | Broadway's+Best+Shows |
+| Moving Light Programmer | Jay Penfield |
 | Press Associate | Christopher Pineda |
 | Press Representative | Alana Karpoff, Christopher Pineda, Irene Gandy, Steven Strauss, Thomas Raynor |
 | Production Photographer | Evgenia Eliseeva |
 | Production Stage Manager | Matthew Farrell |
 | Sound Consultant | Peter Fitzgerald |
 | Stage Manager | James Latus |
+| Technical Supervisor | Hudson Theatrical Associates |
 | Website/Design/Online Marketing Strategy | AKA |
 | general manager | RichardsCliman Inc |
 | general manager richards / climan, inc. | Tamar Climan |

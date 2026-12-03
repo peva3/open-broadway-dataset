@@ -196,6 +196,10 @@ people:
       role: "Assistant Choreographer"
       name: "Ginger Thatcher"
       person_id: "40623"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Ginger Thatcher"
+      person_id: "40623"
     - department: "design"
       role: "scenic designer"
       name: "Adrianne Lobel"
@@ -288,6 +292,22 @@ people:
       role: "Sound Designer"
       name: "Michael Bodeen"
       person_id: "pbp-michaelbodeen"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Thomas Peter Sarr"
+      person_id: "104702"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Kate Carroll"
+      person_id: "62006"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Penny Jacobus"
+      person_id: "88784"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -410,12 +430,15 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
-    - role: "Stage Manager"
-      name: "Stacy McIntosh"
-      person_id: "100768"
-    - role: "Assistant Stage Manager"
-      name: "Michelle Bosch"
-      person_id: "79412"
+    - role: "Associate General Manager"
+      name: "David Auster"
+      person_id: "21510"
+    - role: "Technical Supervisor"
+      name: "Colleen Houlehen"
+      person_id: "ibdbp-colleenhoulehen"
+    - role: "Technical Supervisor"
+      name: "John Kontogiannis"
+      person_id: "ibdbp-johnkontogiannis"
     - role: "Press Representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
@@ -425,6 +448,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
+    - role: "Assistant to Mr. Pakledinaz"
+      name: "Janine McCabe"
+      person_id: "53023"
   orchestra:
     - instrument: "Piano"
       performer: "Linda Twine"
@@ -720,6 +746,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Ginger Thatcher |
 | Assistant Choreographer | Ginger Thatcher |
 | Assistant Director | Leland Patton |
 | Choreographer | Daniel Pelzig |
@@ -734,10 +761,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Design | Penny Jacobus |
+| Assistant Lighting Design by | Penny Jacobus |
 | Assistant Sound Design | Sten Severson |
 | Associate Costume Design | Kate Carroll |
+| Associate Costume Design by | Kate Carroll |
 | Associate Scenic Design | Thomas Peter Sarr |
+| Associate Scenic Design by | Thomas Peter Sarr |
 | Associate Sound Design | Christopher Cronin |
+| Associate Sound Design by | Christopher Cronin |
 | Costume Design | Martin Pakledinaz |
 | Costume Designer | Martin Pakledinaz |
 | Lighting Design | James F Ingalls |
@@ -767,7 +798,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
-| Assistant Stage Manager | Jason Brouillard, Michelle Bosch |
+| Assistant Stage Manager | Jason Brouillard |
+| Assistant to Mr. Pakledinaz | Janine McCabe |
+| Associate General Manager | David Auster |
 | Casting | Cindy Tolan |
 | Company Manager | David Auster, Heidi Neven |
 | General Manager | 101 Productions, Ltd. |
@@ -777,8 +810,8 @@ No guest appearances recorded.
 | Press Representative | Barlow Hartman Public Relations, John Barlow, Michael Hartman, Rob Finn, Wayne Wolfe |
 | Production Stage Manager | Michael J Passaro |
 | Promotions | HHC Marketing |
-| Stage Manager | Michelle Bosch, Stacy McIntosh |
-| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
+| Stage Manager | Michelle Bosch |
+| Technical Supervisor | Colleen Houlehen, John Kontogiannis, Peter Fulbright, Tech Production Services, Inc. |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Jason Brouillard |
 | assistant to mr. pakledinaz | Janine McCabe |

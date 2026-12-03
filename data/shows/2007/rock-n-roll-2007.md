@@ -208,6 +208,10 @@ people:
       role: "Playwright"
       name: "Tom Stoppard"
       person_id: "105628"
+    - department: "writing"
+      role: "Writer"
+      name: "Tom Stoppard"
+      person_id: "105628"
     - department: "direction"
       role: "assistant director"
       name: "Seth Sklar Heyn"
@@ -318,6 +322,42 @@ people:
       person_id: "pbp-daniellwalker"
     - department: "design"
       role: "Associate Sound Designer"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Jones"
+      person_id: "94315"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Emma Ryott"
+      person_id: "30899"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howard Harrison"
+      person_id: "47427"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Ian Dickinson"
+      person_id: "47908"
+    - department: "design"
+      role: "Wig Designer"
+      name: "David H Lawrence"
+      person_id: "21808"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Ted LeFevre"
+      person_id: "pbp-tedlefevre"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Scott Traugott"
+      person_id: "99074"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Daniel Walker"
+      person_id: "pbp-danielwalker"
+    - department: "design"
+      role: "Associate Sound Design by"
       name: "Christopher Cronin"
       person_id: "18047"
   producers:
@@ -463,6 +503,27 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Automated Lighting Programmer"
+      name: "Marc Polimeni"
+      person_id: "72042"
+    - role: "US Casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
+    - role: "UK Casting"
+      name: "Lisa Makin"
+      person_id: "68023"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Press Associate"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Associate"
+      name: "Matt Ross"
+      person_id: "76622"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -865,17 +926,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design by | Scott Traugott |
 | Associate Costume Designer | Scott Traugott |
+| Associate Lighting Design by | Daniel Walker |
 | Associate Lighting Designer | Daniel L. Walker |
+| Associate Scenic Design by | Ted LeFevre |
 | Associate Set Designer | Ted LeFevre |
+| Associate Sound Design by | Christopher Cronin |
 | Associate Sound Designer | Christopher Cronin |
 | Costume Design | Emma Ryott |
+| Costume Designer | Emma Ryott |
 | Lighting Design | Howard Harrison |
+| Lighting Designer | Howard Harrison |
 | Projection Design | Ian Dickinson |
+| Scenic Designer | Robert Jones |
 | Set Designer | Robert Jones |
 | Sound Design | Ian Dickinson |
+| Sound Designer | Ian Dickinson |
 | U.S. Hair Design | David H Lawrence |
 | U.S. Wig Design | David H Lawrence |
+| Wig Designer | David H Lawrence |
 | associate costume designer | Scott Traugott |
 | associate scenic designer | Edmund A. Lefevre Jr. |
 | associate sound designer | Christopher Cronin |
@@ -905,11 +975,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
+| Automated Lighting Programmer | Marc Polimeni |
 | Company Manager | Penelope Daulton |
 | Dialect Coach | Elizabeth Smith |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Jim Byk, Matt Ross |
+| Press Associate | Jim Byk, Matt Ross |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Jim Byk, Matt Ross |
 | Production Manager | Paul Handley |
 | Production Stage Manager | Rick Steiger |
 | Stage Manager | Alexis Shorter |
@@ -917,6 +989,8 @@ No music credits recorded.
 | U.K. Casting | Lisa Makin |
 | U.S. Casting | The TRC Company |
 | U.S. General Manager | 101 Productions, Ltd. |
+| UK Casting | Lisa Makin |
+| US Casting | Tara Rubin Casting |
 | advertising | Inc. Spotco |
 | automated lighting programmer | Marc Polimeni |
 | casting (ted lefevre) | Tara Rubin Casting |
@@ -1002,6 +1076,7 @@ This play is one of several works in Stoppard's oeuvre concerned with artistic d
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Rock 'n' Roll (play)](https://en.wikipedia.org/wiki/Rock_%27n%27_Roll_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/rock-n-roll-460599): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

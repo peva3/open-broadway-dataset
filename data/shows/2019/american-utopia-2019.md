@@ -249,6 +249,10 @@ people:
       name: "Annie B Parson"
       person_id: "6101"
     - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Elizabeth Dement"
+      person_id: "29540"
+    - department: "direction"
       role: "Additional Choreography by"
       name: "Chris Giarmo"
       person_id: "17710"
@@ -277,7 +281,7 @@ people:
       name: "Pete Keppler"
       person_id: "88975"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Brian Spett"
       person_id: "pbp-brianspett"
   producers:
@@ -357,26 +361,8 @@ people:
       name: "Thomas Laub"
       person_id: "pbp-thomaslaub"
     - role: "Producer"
-      name: "Steve Rosenthal"
-      person_id: "ibdbp-steverosenthal"
-    - role: "Producer"
-      name: "Erica Lynn Schwartz & Matt Picheny"
-      person_id: "ibdbp-ericalynnschwartzmattpicheny"
-    - role: "Producer"
-      name: "Steve Traxler"
-      person_id: "101604"
-    - role: "Producer"
-      name: "Len Blavatnik"
-      person_id: "pbp-lenblavatnik"
-    - role: "Producer"
-      name: "Nonesuch Records"
-      person_id: "pbp-nonesuchrecords"
-    - role: "Producer"
-      name: "Warner/Chappell Music"
-      person_id: "ibdbp-warnerchappellmusic"
-    - role: "Producer"
-      name: "Ambassador Theatre Group Productions"
-      person_id: "ibdbp-ambassadortheatregroupproductions"
+      name: "Steven Rosenthal"
+      person_id: "101700"
   crew:
     - role: "Synthesizer Programmer"
       name: "Karl Mansfield"
@@ -420,18 +406,24 @@ people:
     - role: "Company Manager"
       name: "Todd Piskin"
       person_id: "pbp-toddpiskin"
-    - role: "General Manager"
-      name: "Foresight Theatrical"
-      person_id: "34423"
     - role: "Hudson Theatre General Manager"
       name: "Eric Paris"
       person_id: "pbp-ericparis"
+    - role: "Lighting Programmer"
+      name: "Brian Spett"
+      person_id: "pbp-brianspett"
+    - role: "General Manager"
+      name: "Foresight Theatrical"
+      person_id: "34423"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
+    - role: "Vocal Captain"
+      name: "Chris Giarmo"
+      person_id: "17710"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -607,6 +599,7 @@ No guest appearances recorded.
 | --- | --- |
 | Additional Choreography | Chris Giarmo |
 | Additional Choreography by | Chris Giarmo |
+| Associate Choreographed by | Elizabeth Dement |
 | Associate Choreographer | Elizabeth Dement |
 | Choreography and Musical Staging | Annie B Parson |
 | Choreography and Musical Staging by | Annie B Parson |
@@ -616,7 +609,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Lighting Design | Brian Spett |
+| Associate Lighting Design by | Brian Spett |
 | Associate Lighting Designer | Brian Spett |
 | Lighting Design | Rob Sinclair |
 | Lighting Designer | Rob Sinclair |
@@ -631,7 +624,7 @@ No guest appearances recorded.
 | Associate Producer | Bee Carrozzini |
 | Co-Producer | ATG Entertainment, Annapurna Theatre, Elizabeth Armstrong, Erica Lynn Schwartz &amp; Matt Picheny, Hal Luftig, Jonathan Reinis, Len Blavatnik, Nonesuch Records, Shira Friedman, Steve Traxler, Steven Rosenthal, Thomas Laub, Warner / Chappell Music, Inc. |
 | Executive Producer | Allan Williams |
-| Producer | Ambassador Theatre Group Productions, Annapurna Theatre, Elizabeth Armstrong, Erica Lynn Schwartz & Matt Picheny, Hal Luftig, Jonathan Reinis, Kristin Caskey, Len Blavatnik, Mike Isaacson, Nonesuch Records, Patrick Catullo, Shira Friedman, Steve Rosenthal, Steve Traxler, Thomas Laub, Todomundo, Warner/Chappell Music |
+| Producer | Annapurna Theatre, Elizabeth Armstrong, Hal Luftig, Jonathan Reinis, Kristin Caskey, Mike Isaacson, Patrick Catullo, Shira Friedman, Steven Rosenthal, Thomas Laub, Todomundo |
 
 ## Stage Crew
 
@@ -645,11 +638,13 @@ No guest appearances recorded.
 | General Manager | Foresight Theatrical |
 | General Press Representative | Aperture Public Relations |
 | Hudson Theatre General Manager | Eric Paris |
+| Lighting Programmer | Brian Spett |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Michelle Farabaugh, Susanne Tighe |
 | Production Stage Manager | Gregory T. Livoti |
 | Stage Manager | Julie DeVore |
 | Synthesizer Programmer | Karl Mansfield |
 | Technical Supervisor | Hudson Theatrical Associates, Mark Edwards |
+| Vocal Captain | Chris Giarmo |
 
 ## Orchestra
 

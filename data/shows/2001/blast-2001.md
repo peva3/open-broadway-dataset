@@ -538,7 +538,7 @@ people:
       name: "Paul Rennick"
       person_id: "pbp-paulrennick"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "James Prime"
       person_id: "52036"
     - department: "direction"
@@ -645,6 +645,10 @@ people:
       role: "Sound Designer"
       name: "Tom Morse"
       person_id: "105525"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Nancy Thun"
+      person_id: "83600"
   producers:
     - role: "executive producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -755,6 +759,15 @@ people:
     - role: "Company Manager"
       name: "William Schaeffer"
       person_id: "111456"
+    - role: "Production Supervisor"
+      name: "Tech Production Services, Inc."
+      person_id: "pbp-techproductionservicesinc"
+    - role: "Production Supervisor"
+      name: "Elliot Bertoni"
+      person_id: "ibdbp-elliotbertoni"
+    - role: "Production Supervisor"
+      name: "Rich Cocchiara"
+      person_id: "ibdbp-richcocchiara"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -1093,7 +1106,7 @@ No guest appearances recorded.
 | --- | --- |
 | Music Arrangements | Chris Rasmussen, James Ancona, James Prime, Jeff Lee, Jonathan Vanderkolff, Josh Talbott, Michael Spiro, Paul Rennick, Thom Hannum, Wayne Downey |
 | Music Orchestrations | James Prime |
-| Music orchestrated by | James Prime |
+| Orchestrator | James Prime |
 | orchestrator | James Prime |
 
 ## Direction and Choreography
@@ -1111,6 +1124,7 @@ No guest appearances recorded.
 | Assistant Lighting Design | Frank DenDanto |
 | Assistant Sound Design | Tucker Howard |
 | Associate Scenic Design | Nancy Thun |
+| Associate Scenic Design by | Nancy Thun |
 | Costume Design | Mark Thompson |
 | Costume Designer | Mark Thompson |
 | Lighting Design | Hugh Vanstone |
@@ -1153,6 +1167,7 @@ No guest appearances recorded.
 | Press Representative | Adrian Bryan Brown, Adriana Douzos, Amy Jacobs, Boneau  Bryan Brown, Jackie Green, Susanne Tighe |
 | Production Manager | Tech Production Services, Inc. |
 | Production Stage Manager | William Coiner |
+| Production Supervisor | Elliot Bertoni, Rich Cocchiara, Tech Production Services, Inc. |
 | Stage Manager | Victor Lukas |
 | advertising | Inc. Serino Coyne |
 | company manager | William Schaeffer |

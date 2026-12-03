@@ -257,13 +257,21 @@ people:
       name: "David Van+Tieghem"
       person_id: "22374"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Eric Renschler"
       person_id: "31232"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Yoshinori Tanakura"
       person_id: "112316"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "D M Wood"
+      person_id: "20355"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Walter Trarbach"
+      person_id: "109339"
   producers:
     - role: "executive producer"
       name: "Greg Holland"
@@ -292,6 +300,9 @@ people:
     - role: "Executive Producer"
       name: "Greg Holland"
       person_id: "41886"
+    - role: "Producer"
+      name: "MTC Productions, Inc."
+      person_id: "ibdbp-mtcproductionsinc"
   crew:
     - role: "assistant to scott rudin"
       name: "Aaron Janus"
@@ -374,12 +385,21 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Associate General Manager"
+      name: "James Triner"
+      person_id: "52228"
+    - role: "Assistant Company Manager"
+      name: "Laura Penney"
+      person_id: "64990"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
+    - role: "Assistant to Scott Rudin"
+      name: "Aaron Janus"
+      person_id: "482"
     - role: "Press Associate"
       name: "Jim Byk"
       person_id: "55452"
@@ -1243,10 +1263,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Scenic Design | Yoshinori Tanakura |
+| Assistant Scenic Design by | Yoshinori Tanakura |
 | Assistant Sound Design | Walter Trarbach |
+| Assistant Sound Design by | Walter Trarbach |
 | Associate Lighting Design | D M Wood |
-| Associate Scenic Design | Eric Renschler |
+| Associate Lighting Design by | D M Wood |
+| Associate Scenic Design by | Eric Renschler |
 | Costume Design | Catherine Zuber |
 | Costume Designer | Catherine Zuber |
 | Lighting Design | Pat Collins |
@@ -1267,7 +1289,7 @@ No guest appearances recorded.
 | --- | --- |
 | Executive Producer | Barry Grove, Greg Holland |
 | Original Producer | Manhattan+Theatre+Club |
-| Producer | Carole Shorenstein Hays, Manhattan+Theatre+Club, Roger Berlind, Scott Rudin |
+| Producer | Carole Shorenstein Hays, MTC Productions, Inc., Manhattan+Theatre+Club, Roger Berlind, Scott Rudin |
 | executive producer | Greg Holland |
 | producer | Scott Rudin |
 
@@ -1276,6 +1298,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
+| Assistant Company Manager | Laura Penney |
+| Assistant to Scott Rudin | Aaron Janus |
+| Associate General Manager | James Triner |
 | Casting | David Caparelliotis, Nancy Piccione |
 | Company Manager | Bobby Driggers |
 | Dialect Coach | Stephen Gabis |

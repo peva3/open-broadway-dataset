@@ -183,23 +183,23 @@ people:
       name: "Leon Rothenberg"
       person_id: "66264"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Tim McMath"
       person_id: "pbp-timmcmath"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Amy Jean Wright"
       person_id: "pbp-amyjeanwright"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "G Benjamin Swope"
       person_id: "37270"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Will Pickens"
       person_id: "110030"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Tess James"
       person_id: "pbp-tessjames"
   producers:
@@ -302,21 +302,6 @@ people:
     - role: "Associate Producer"
       name: "PJ Miller"
       person_id: "86525"
-    - role: "Producer"
-      name: "Amy Danis & Mark Johannes"
-      person_id: "ibdbp-amydanismarkjohannes"
-    - role: "Producer"
-      name: "Gesso Productions"
-      person_id: "ibdbp-gessoproductions"
-    - role: "Producer"
-      name: "Grimaldi Astrachan Hello Entertainment"
-      person_id: "ibdbp-grimaldiastrachanhelloentertainment"
-    - role: "Producer"
-      name: "Mara Smigel Rutter Productions"
-      person_id: "ibdbp-marasmigelrutterproductions"
-    - role: "Producer"
-      name: "KM-R&D"
-      person_id: "ibdbp-kmrd"
   crew:
     - role: "general manager"
       name: "Bespoke Theatricals"
@@ -707,15 +692,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Tess James |
+| Assistant Lighting Design by | Tess James |
 | Assistant Lighting Designer | Tess James |
-| Associate Costume Design | Amy Jean Wright |
+| Associate Costume Design by | Amy Jean Wright |
 | Associate Costume Designer | Amy Jean Wright |
-| Associate Lighting Design | G Benjamin Swope |
+| Associate Lighting Design by | G Benjamin Swope |
 | Associate Lighting Designer | G Benjamin Swope |
-| Associate Scenic Design | Tim McMath |
+| Associate Scenic Design by | Tim McMath |
 | Associate Set Designer | Tim McMath |
-| Associate Sound Design | Will Pickens |
+| Associate Sound Design by | Will Pickens |
 | Associate Sound Designer | Will Pickens |
 | Costume Design | Kaye Voyce |
 | Costume Designer | Kaye Voyce |
@@ -736,7 +721,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Michael Crea, PJ Miller |
-| Producer | Amy Danis, Amy Danis & Mark Johannes, Andy Sandberg, Angelina Fiordellisi, Bellanca Smigel Rutter, Caiola Productions, CandyWendyJamie Productions, Daniel Wallace, Dennis Grimaldi, Dominick LaRuffa, Jr., Finn Moellenberg Productions, Gesso Productions, Grimaldi Astrachan Hello Entertainment, Hello Entertainment, JAM Theatricals, Jay Franke, Jeffrey Richards, Jerry Frankel, John Mara, Jr., KM-R&D, Ken Mahoney, Mara Smigel Rutter Productions, Margot Astrachan, Mark Johannes, Mary Lu Roffe, Meg Herman, Rob Hinderliter, Scott M. Delman, Stacey Mindich, Susan Quint Gallin, Trish Whitehurst, Will Trice, William Berlind |
+| Producer | Amy Danis, Andy Sandberg, Angelina Fiordellisi, Bellanca Smigel Rutter, Caiola Productions, CandyWendyJamie Productions, Daniel Wallace, Dennis Grimaldi, Dominick LaRuffa, Jr., Finn Moellenberg Productions, Hello Entertainment, JAM Theatricals, Jay Franke, Jeffrey Richards, Jerry Frankel, John Mara, Jr., Ken Mahoney, Margot Astrachan, Mark Johannes, Mary Lu Roffe, Meg Herman, Rob Hinderliter, Scott M. Delman, Stacey Mindich, Susan Quint Gallin, Trish Whitehurst, Will Trice, William Berlind |
 | associate producer | PJ Miller |
 | producer | Will Trice |
 | producer (in association with) | Yale Repertory Theatre |

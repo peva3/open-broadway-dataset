@@ -60,6 +60,14 @@ people:
       role: "Playwright"
       name: "John Mulaney"
       person_id: "58207"
+    - department: "writing"
+      role: "Writer"
+      name: "Nick Kroll"
+      person_id: "84680"
+    - department: "writing"
+      role: "Writer"
+      name: "John Mulaney"
+      person_id: "58207"
     - department: "direction"
       role: "director"
       name: "Alex Timbers"
@@ -136,6 +144,50 @@ people:
       role: "Associate Sound Designer"
       name: "John Kemp"
       person_id: "pbp-johnkemp"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jake DeGroot"
+      person_id: "51086"
+    - department: "design"
+      role: "Sound Designer"
+      name: "ML Dogg"
+      person_id: "70879"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Annamarie Tendler Mulaney"
+      person_id: "pbp-annamarietendlermulaney"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Orit Jacoby Carroll"
+      person_id: "86143"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Jerome Martin"
+      person_id: "54823"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Lauren Alvarez"
+      person_id: "65057"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Steven Rotramel"
+      person_id: "pbp-stevenrotramel"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "John Kemp"
+      person_id: "pbp-johnkemp"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Alex Fabozzi"
+      person_id: "ibdbp-alexfabozzi"
+    - department: "design"
+      role: "Wig Consultant"
+      name: "Leah Loukas"
+      person_id: "65503"
   producers:
     - role: "producer"
       name: "Barbara Whitman"
@@ -182,6 +234,9 @@ people:
     - role: "Associate Producer"
       name: "Tom Casserly"
       person_id: "105326"
+    - role: "Producer"
+      name: "Jonathan Reinis"
+      person_id: "59181"
   crew:
     - role: "general manager"
       name: "321 Theatrical Management"
@@ -228,7 +283,39 @@ people:
     - role: "Assistant Company Manager"
       name: "Mattea Cogliano-Benedict"
       person_id: "pbp-matteacoglianobenedict"
-  orchestra: []
+    - role: "Moving Light Programmer"
+      name: "Hillary Knox"
+      person_id: "47065"
+    - role: "General Manager"
+      name: "321 Theatrical Management"
+      person_id: "88"
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+  orchestra:
+    - instrument: "Joseph Longthorne / Shira Friedman"
+      performer: "Triptyk Studios"
+      person_id: "106183"
+      chair: null
+    - instrument: "Joseph Longthorne / Shira Friedman"
+      performer: "Bellanca Smigel Rutter"
+      person_id: "pbp-bellancasmigelrutter"
+      chair: null
+    - instrument: "Joseph Longthorne / Shira Friedman"
+      performer: "Nathan Vernon"
+      person_id: "pbp-nathanvernon"
+      chair: null
+    - instrument: "Joseph Longthorne / Shira Friedman"
+      performer: "Mike Lavoie"
+      person_id: "79609"
+      chair: null
+    - instrument: "Joseph Longthorne / Shira Friedman"
+      performer: "Comedy Central"
+      person_id: "pbp-comedycentral"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -358,7 +445,6 @@ flags:
   - "no-wikipedia-match"
 gaps:
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -435,15 +521,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design by | Alex Fabozzi |
 | Assistant Lighting Designer | Alexander Fabozzi |
+| Associate Costume Design by | Steven Rotramel |
 | Associate Costume Designer | Steven Rotramel |
+| Associate Scenic Design by | Jerome Martin, Lauren Alvarez, Orit Jacoby Carroll |
 | Associate Scenic Designer | Jerome Martin, Lauren Alvarez, Orit Jacoby Carroll |
+| Associate Sound Design by | John Kemp |
 | Associate Sound Designer | John Kemp |
 | Lighting Design | Jake DeGroot |
+| Lighting Designer | Jake DeGroot |
+| Make-up Designer | Annamarie Tendler Mulaney |
 | Makeup | Annamarie Tendler Mulaney |
 | Scenic Design | Scott Pask |
+| Scenic Designer | Scott Pask |
 | Sound Design | ML Dogg |
-| Wig Consultant | Leah J Loukas |
+| Sound Designer | ML Dogg |
+| Wig Consultant | Leah J Loukas, Leah Loukas |
 | costume designer | Emily Rebholz |
 | lighting designer | Jake DeGroot |
 | set designer | Scott Pask |
@@ -454,7 +548,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Tom Casserly |
-| Producer | Barbara Whitman, Bellanca Smigel Rutter, Benjamin Simpson &amp; Joseph Longthorne/Shira Friedman, Comedy Central, James G. Kernochan, Marc Platt, Marcia Goldberg, Mike Lavoie, Nathan Vernon, Patrick Catullo, Pierce Cravens, Triptyk Studios |
+| Producer | Barbara Whitman, Bellanca Smigel Rutter, Benjamin Simpson &amp; Joseph Longthorne/Shira Friedman, Comedy Central, James G. Kernochan, Jonathan Reinis, Marc Platt, Marcia Goldberg, Mike Lavoie, Nathan Vernon, Patrick Catullo, Pierce Cravens, Triptyk Studios |
 | associate producer | Tom Casserly |
 | producer | Barbara Whitman |
 
@@ -466,9 +560,12 @@ No music credits recorded.
 | Assistant Company Manager | Mattea Cogliano-Benedict |
 | Associate General Manager | Danielle Karliner Naish |
 | Company Manager | Tracy Geltman |
+| General Manager | 321 Theatrical Management |
 | General Press Representative | Aperture Public Relations |
 | Marketing | The Pekoe Group |
-| Press Representative | Adrian Bryan Brown, Jackie Green, Juliana Hannett |
+| Moving Light Programmer | Hillary Knox |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Jackie Green, Juliana Hannett |
+| Production Manager | Juniper Street Productions |
 | Production Photographer | Joan Marcus |
 | Production Properties Supervisor | Mike Pilipski |
 | Production Stage Manager | Arthur Gaffin |
@@ -477,7 +574,9 @@ No music credits recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Joseph Longthorne / Shira Friedman | Bellanca Smigel Rutter, Comedy Central, Mike Lavoie, Nathan Vernon, Triptyk Studios |
 
 ## Other Credits
 
@@ -526,7 +625,6 @@ Fresh off the success of their hit prank show Too Much Tuna, these two Alan Alda
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -537,4 +635,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/oh-hello-on-broadway-lyceum-theatre-2016-2017): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/oh-hello-on-broadway-508697): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

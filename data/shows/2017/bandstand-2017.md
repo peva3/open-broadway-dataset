@@ -492,10 +492,6 @@ people:
       role: "Musical Supervisor"
       name: "Greg Anthony Rassen"
       person_id: "41873"
-    - department: "music"
-      role: "Associate Conductor"
-      name: "Matt Perri"
-      person_id: "76617"
     - department: "writing"
       role: "Book Writer"
       name: "Rob Taylor"
@@ -530,6 +526,14 @@ people:
       person_id: "74813"
     - department: "direction"
       role: "Assistant Choreographer"
+      name: "Jaime Verazin"
+      person_id: "51081"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Mark Stuart"
+      person_id: "74813"
+    - department: "direction"
+      role: "Assistant Choreographed by"
       name: "Jaime Verazin"
       person_id: "51081"
     - department: "design"
@@ -633,27 +637,27 @@ people:
       name: "Dave Bova"
       person_id: "21389"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Amanda Stephens"
       person_id: "pbp-amandastephens"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Martin Schnellinger"
       person_id: "pbp-martinschnellinger"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Tina McCartney"
       person_id: "pbp-tinamccartney"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Jamie Roderick"
       person_id: "pbp-jamieroderick"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Jessica Paz"
       person_id: "55191"
     - department: "design"
-      role: "Associate Hair Design"
+      role: "Associate Hair Design by"
       name: "Brittany Hartman"
       person_id: "13025"
     - department: "design"
@@ -661,11 +665,11 @@ people:
       name: "Brittany Hartman"
       person_id: "13025"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Rod Lemmond"
       person_id: "95261"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Brandon Bagwell"
       person_id: "pbp-brandonbagwell"
   producers:
@@ -747,27 +751,6 @@ people:
     - role: "Associate Producer"
       name: "Sammy Lopez"
       person_id: "pbp-sammylopez"
-    - role: "Producer"
-      name: "James & Catherine Berges"
-      person_id: "ibdbp-jamescatherineberges"
-    - role: "Producer"
-      name: "Darren DeVerna/Jere Harris"
-      person_id: "ibdbp-darrendevernajereharris"
-    - role: "Producer"
-      name: "Jeff & Ellen Adler"
-      person_id: "ibdbp-jeffellenadler"
-    - role: "Producer"
-      name: "Nancy & Randy Best"
-      person_id: "ibdbp-nancyrandybest"
-    - role: "Producer"
-      name: "Independent Presenters Network/Charles & Lisa Siegel"
-      person_id: "ibdbp-independentpresentersnetworkcharleslisasiegel"
-    - role: "Producer"
-      name: "Rosie Gunther McCooe/J. Scott & Sylvia G. Bechtel"
-      person_id: "ibdbp-rosiegunthermccooejscottsylviagbechtel"
-    - role: "Producer"
-      name: "Diane & John Kalishman/Alison & John Ferring"
-      person_id: "ibdbp-dianejohnkalishmanalisonjohnferring"
   crew:
     - role: "casting"
       name: "Tara Rubin Casting"
@@ -823,12 +806,18 @@ people:
     - role: "Company Manager"
       name: "Lizbeth Cone"
       person_id: "68165"
+    - role: "Moving Light Programmer"
+      name: "Jay Penfield"
+      person_id: "53334"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
     - role: "Stage Manager"
       name: "Julia Jones"
       person_id: "ibdbp-juliajones"
+    - role: "Musical Coordinator"
+      name: "Howard Joines"
+      person_id: "47447"
     - role: "Casting"
       name: "Tara Rubin Casting"
       person_id: "103089"
@@ -838,6 +827,9 @@ people:
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
   orchestra:
     - instrument: "Keyboards"
       performer: "Fred Lassen"
@@ -853,7 +845,7 @@ people:
       chair: null
     - instrument: "Reeds"
       performer: "Harry Hassell"
-      person_id: "ibdbp-harryhassell"
+      person_id: "pbp-harryhassell"
       chair: null
     - instrument: "Reeds"
       performer: "Greg Riley"
@@ -1572,7 +1564,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Arranger | Greg Anthony Rassen |
-| Associate Conductor | Matt Hinkley, Matt Perri, Matthew Antonio Perri |
+| Associate Conductor | Matt Hinkley, Matthew Antonio Perri |
 | Co-Orchestrator | Bill Elliott, Greg Anthony Rassen |
 | Composer | Richard Oberacker |
 | Conductor | Fred Lassen, Matthew Antonio Perri |
@@ -1592,8 +1584,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Jaime Verazin |
 | Assistant Choreographer | Jaime Verazin |
 | Assistant Director | Lindsey Hope Pearlman |
+| Associate Choreographed by | Mark Stuart |
 | Associate Choreographer | Mark Stuart |
 | Choreographer | Andy Blankenbuehler |
 | Director | Andy Blankenbuehler |
@@ -1604,20 +1598,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Brandon Bagwell |
+| Assistant Lighting Design by | Brandon Bagwell |
 | Assistant Lighting Designer | Brandon Bagwell |
-| Assistant Scenic Design | Rod Lemmond |
+| Assistant Scenic Design by | Rod Lemmond |
 | Assistant Scenic Designer | Rod Lemmond |
-| Associate Costume Design | Martin Schnellinger, Tina McCartney |
+| Associate Costume Design by | Martin Schnellinger, Tina McCartney |
 | Associate Costume Designer | Martin Schnellinger, Tina McCartney |
-| Associate Hair Design | Brittany Hartman |
+| Associate Hair Design by | Brittany Hartman |
 | Associate Hair/Makeup Design | Brittany Hartman |
-| Associate Lighting Design | Jamie Roderick |
+| Associate Lighting Design by | Jamie Roderick |
 | Associate Lighting Designer | Jamie Roderick |
 | Associate Makeup Design | Brittany Hartman |
-| Associate Scenic Design | Amanda Stephens |
+| Associate Scenic Design by | Amanda Stephens |
 | Associate Scenic Designer | Amanda Stephens |
-| Associate Sound Design | Jessica Paz |
+| Associate Sound Design by | Jessica Paz |
 | Associate Sound Designer | Jessica Paz |
 | Costume Design | Paloma Young |
 | Costume Designer | Paloma Young |
@@ -1639,7 +1633,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Sammy Lopez |
-| Producer | Darren DeVerna/Jere Harris, David Lyons, Deep End Productions, Diane & John Kalishman/Alison & John Ferring, Diane &amp; John Kalishman/Alison &amp; John Ferring, Gabrielle Palitz, Independent Presenters Network/Charles & Lisa Siegel, Independent Presenters Network/Charles &amp; Lisa Siegel, James & Catherine Berges, James &amp; Catherine Berges, James L Nederlander, Jane Dubin, Jeff & Ellen Adler, Jeff &amp; Ellen Adler, Jeremiah J. Harris &amp; Darren P. Deverna, Michael Palitz, Nancy & Randy Best, Nancy &amp; Randy Best, Patty Baker, Peter Stern, Roger Horchow, Rosie Gunther McCooe/J. Scott & Sylvia G. Bechtel, Rosie Gunther McCooe/J. Scott &amp; Sylvia G. Bechtel, Roy Putrino/Heather Shields, Sarah Perot, Terry D. Loftis/Scott D. Huffman, Terry Schnuck, The Shubert Organization, Tom Kirdahy, Tom Smedes |
+| Producer | David Lyons, Deep End Productions, Diane &amp; John Kalishman/Alison &amp; John Ferring, Gabrielle Palitz, Independent Presenters Network/Charles &amp; Lisa Siegel, James &amp; Catherine Berges, James L Nederlander, Jane Dubin, Jeff &amp; Ellen Adler, Jeremiah J. Harris &amp; Darren P. Deverna, Michael Palitz, Nancy &amp; Randy Best, Patty Baker, Peter Stern, Roger Horchow, Rosie Gunther McCooe/J. Scott &amp; Sylvia G. Bechtel, Roy Putrino/Heather Shields, Sarah Perot, Terry D. Loftis/Scott D. Huffman, Terry Schnuck, The Shubert Organization, Tom Kirdahy, Tom Smedes |
 | associate producer | Paper Mill Playhouse |
 | producer | Tom Smedes |
 
@@ -1656,6 +1650,9 @@ No guest appearances recorded.
 | Dance Captain | Marc A Heitzman |
 | General Manager | The Charlotte Wilcox Company |
 | General Press Representative | Aperture Public Relations |
+| Marketing | AKA |
+| Moving Light Programmer | Jay Penfield |
+| Musical Coordinator | Howard Joines |
 | Press Representative | Boneau  Bryan Brown, Chris Boneau, Joe Perrotta, Melissa Cohen |
 | Production Manager | Juniper Street Productions |
 | Production Photographer | Jeremy Daniel |

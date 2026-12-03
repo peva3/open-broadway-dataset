@@ -216,27 +216,27 @@ people:
       name: "Tal Yarden"
       person_id: "102950"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Meredith Ries"
       person_id: "ibdbp-meredithries"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Matthew Pachtman"
       person_id: "76749"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Nick Solyom"
       person_id: "84715"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Josh Millican"
       person_id: "pbp-joshmillican"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Chris Cronin"
       person_id: "17689"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Tim McMath"
       person_id: "pbp-timmcmath"
   producers:
@@ -339,9 +339,6 @@ people:
     - role: "Producer"
       name: "Barbara H. Freitag"
       person_id: "ibdbp-barbarahfreitag"
-    - role: "Producer"
-      name: "Roxanne Seeman & Jamie deRoy"
-      person_id: "ibdbp-roxanneseemanjamiederoy"
   crew:
     - role: "general manager"
       name: "Joey+Parnes+Productions"
@@ -394,6 +391,9 @@ people:
     - role: "Stage Manager"
       name: "Brian Bogin"
       person_id: "12805"
+    - role: "Moving Light Programmer"
+      name: "Caroline Chao"
+      person_id: "14905"
     - role: "Press Representative"
       name: "The Press Room"
       person_id: "pbp-thepressroom"
@@ -779,15 +779,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Scenic Design | Tim McMath |
+| Assistant Scenic Design by | Tim McMath |
 | Assistant Scenic Designer | Tim McMath |
-| Associate Costume Design | Matthew Pachtman |
+| Associate Costume Design by | Matthew Pachtman |
 | Associate Costume Designer | Matthew Pachtman |
-| Associate Lighting Design | Nick Solyom |
+| Associate Lighting Design by | Nick Solyom |
 | Associate Lighting Designer | Nick Solyom |
-| Associate Scenic Design | Meredith Ries |
+| Associate Scenic Design by | Meredith Ries |
 | Associate Scenic Designer | Meredith B. Ries |
-| Associate Sound Design | Chris Cronin, Josh Millican |
+| Associate Sound Design by | Chris Cronin, Josh Millican |
 | Associate Sound Designer | Christopher Cronin, Josh Millican |
 | Costume Design | Ann Roth |
 | Costume Designer | Ann Roth |
@@ -814,7 +814,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Adam Rodner, Jillian Robbins |
 | Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
-| Producer | Al Nocciolino, Barbara Freitag, Barbara H. Freitag, Benjamin Lowy, Bob Boyett, Columbia Live Stage, David Mirvish, Eli Bush, Eric Falkenstein, Heni Koenigsberg, James L Nederlander, Jason Blum, John Gore Organization, Len Blavatnik, Patty Baker, Peter May, Roxanne Seeman & Jamie deRoy, Roxanne Seeman &amp; Jamie deRoy, Scott Rudin, Stephanie P McClelland, Suzanne Grant, The Shubert Organization, True Love Productions, TulchinBartner Productions, Universal Theatrical Group, Wendy Federman |
+| Producer | Al Nocciolino, Barbara Freitag, Barbara H. Freitag, Benjamin Lowy, Bob Boyett, Columbia Live Stage, David Mirvish, Eli Bush, Eric Falkenstein, Heni Koenigsberg, James L Nederlander, Jason Blum, John Gore Organization, Len Blavatnik, Patty Baker, Peter May, Roxanne Seeman &amp; Jamie deRoy, Scott Rudin, Stephanie P McClelland, Suzanne Grant, The Shubert Organization, True Love Productions, TulchinBartner Productions, Universal Theatrical Group, Wendy Federman |
 | associate producer | Jillian Robbins |
 | executive producer | Sue Wagner |
 | producer | Columbia Live Stage |
@@ -830,6 +830,7 @@ No guest appearances recorded.
 | Dialect Coach | Kate Wilson |
 | General Manager | Joey+Parnes+Productions |
 | General Press Representative | The Press Room |
+| Moving Light Programmer | Caroline Chao |
 | Press Representative | Jim Byk, Kelly Guiod, The Press Room |
 | Production Manager | Aurora Productions |
 | Production Photographer | Brigitte Lacombe |

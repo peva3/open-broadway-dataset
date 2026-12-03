@@ -242,11 +242,11 @@ people:
       name: "Christopher Shutt"
       person_id: "18150"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Colin Pink"
       person_id: "19334"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Daniel Walker"
       person_id: "pbp-danielwalker"
   producers:
@@ -670,9 +670,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Daniel Walker |
+| Assistant Lighting Design by | Daniel Walker |
 | Assistant Lighting Designer | Daniel L. Walker |
-| Associate Sound Design | Colin Pink |
+| Associate Sound Design by | Colin Pink |
 | Associate Sound Designer | Colin Pink |
 | Associate U.S. Set Designer | Bryan Johnson |
 | Associate UK Set Designer | Alistair Turner, Paul Atkinson |

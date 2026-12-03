@@ -558,6 +558,10 @@ people:
       name: "Scott Davis"
       person_id: "98954"
     - department: "design"
+      role: "Scenic Designer"
+      name: "Riccardo Hernandez"
+      person_id: "92430"
+    - department: "design"
       role: "Costume Designer"
       name: "Paul Tazewell"
       person_id: "88040"
@@ -578,31 +582,31 @@ people:
       name: "Jeffrey Frank"
       person_id: "54294"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Paul Weimer"
       person_id: "88082"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Chad McArver"
       person_id: "15773"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Jenny B Sawyers"
       person_id: "54639"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Valerie Marcus Ramshur"
       person_id: "106616"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Vivien Leone"
       person_id: "108228"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Scott Davis"
       person_id: "98954"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Jason Strangfeld"
       person_id: "53194"
   producers:
@@ -675,6 +679,9 @@ people:
     - role: "Producer"
       name: "HBO"
       person_id: "ibdbp-hbo"
+    - role: "Producer"
+      name: "Jeffrey Sine"
+      person_id: "54351"
   crew:
     - role: "marketing"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -769,6 +776,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Music Copyist"
+      name: "Steven Alper"
+      person_id: "101617"
     - role: "Casting"
       name: "Heidi Griffiths, C.S.A."
       person_id: "ibdbp-heidigriffithscsa"
@@ -1411,17 +1421,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Valerie Marcus Ramshur |
+| Assistant Costume Design by | Valerie Marcus Ramshur |
 | Assistant Costume Designer | Valerie Marcus Ramshur |
-| Assistant Lighting Design | Scott Davis |
+| Assistant Lighting Design by | Scott Davis |
 | Assistant Lighting Designer | Scott Davis |
-| Assistant Scenic Design | Chad McArver, Jenny B Sawyers |
+| Assistant Scenic Design by | Chad McArver, Jenny B Sawyers |
 | Assistant Scenic Designer | Chad McArver, Jenny Sawyers |
-| Associate Lighting Design | Vivien Leone |
+| Associate Lighting Design by | Vivien Leone |
 | Associate Lighting Designer | Vivien Leone |
-| Associate Scenic Design | Paul Weimer |
+| Associate Scenic Design by | Paul Weimer |
 | Associate Scenic Designer | Paul Weimer |
-| Associate Sound Design | Jason Strangfeld |
+| Associate Sound Design by | Jason Strangfeld |
 | Associate Sound Designer | Jason Strangfeld |
 | Costume Design | Paul Tazewell |
 | Costume Designer | Paul Tazewell |
@@ -1430,6 +1440,7 @@ No guest appearances recorded.
 | Lighting Design | Jules Fisher, Peggy Eisenhauer |
 | Lighting Designer | Jules Fisher, Peggy Eisenhauer |
 | Scenic Design | Riccardo Hernandez |
+| Scenic Designer | Riccardo Hernandez |
 | Sound Design | Jon Weston |
 | Sound Designer | Jon Weston |
 | assistant costume designer | Valerie Marcus Ramshur |
@@ -1448,7 +1459,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Carole Shorenstein Hays, Cheryl Wiesenfeld, Clear Channel Entertainment, Daryl Roth, Elisabeth Morten, Fox Theatricals, Freddy De Mann, Frederick Zollo, Greg Holland, HBO, Home Box Office, Inc., Jane Bergère, Jeffrey A. Sine, Jennifer Manocherian, Joan Cullman, Jujamcyn Theaters, Margo Lion, Roger Berlind, Ruth Hendel, Scott Nederlander, Scott Rudin |
+| Producer | Carole Shorenstein Hays, Cheryl Wiesenfeld, Clear Channel Entertainment, Daryl Roth, Elisabeth Morten, Fox Theatricals, Freddy De Mann, Frederick Zollo, Greg Holland, HBO, Home Box Office, Inc., Jane Bergère, Jeffrey A. Sine, Jeffrey Sine, Jennifer Manocherian, Joan Cullman, Jujamcyn Theaters, Margo Lion, Roger Berlind, Ruth Hendel, Scott Nederlander, Scott Rudin |
 | producer | Frederick Zollo |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -1464,7 +1475,7 @@ No guest appearances recorded.
 | General Manager | Stuart Thompson Productions |
 | General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Marketing | TMG - The Marketing Group |
-| Music Copyist | Steven M Alper |
+| Music Copyist | Steven Alper, Steven M Alper |
 | Musical Coordinator | John Miller |
 | Press Associate | Amy Jacobs, Juliana Hannett |
 | Press Representative | Amy Jacobs, Chris Boneau, Juliana Hannett |

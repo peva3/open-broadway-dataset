@@ -684,7 +684,7 @@ people:
       name: "Andy Einhorn"
       person_id: "4862"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Danny Troob"
       person_id: "21214"
     - department: "music"
@@ -703,10 +703,6 @@ people:
       role: "Musical Supervisor"
       name: "David Chase"
       person_id: "21615"
-    - department: "music"
-      role: "Associate Conductor"
-      name: "Matt Perri"
-      person_id: "76617"
     - department: "writing"
       role: "bookwriter ((new book))"
       name: "Douglas Carter Beane"
@@ -783,6 +779,14 @@ people:
       role: "Fight Director"
       name: "Thomas Schall"
       person_id: "104739"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Lee A Wilkins"
+      person_id: "65545"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Kristine Bendul"
+      person_id: "64179"
     - department: "design"
       role: "assistant scenic designer"
       name: "Aimee B Dombo"
@@ -924,7 +928,7 @@ people:
       name: "Nevin Steinberg"
       person_id: "84483"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
     - department: "design"
@@ -932,43 +936,43 @@ people:
       name: "Angelina Avallone"
       person_id: "5008"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Hilary Noxon"
       person_id: "46963"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Tom Beall"
       person_id: "105292"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "John Viesta"
       person_id: "58736"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Jason Crystal"
       person_id: "53112"
     - department: "design"
-      role: "Associate Hair and Wig Design"
+      role: "Associate Hair and Wig Design by"
       name: "Edward J Wilson"
       person_id: "28014"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Aimee B Dombo"
       person_id: "1486"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Martha Bromelmeier"
       person_id: "75048"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "David Withrow"
       person_id: "22429"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Nick Solyom"
       person_id: "84715"
     - department: "design"
-      role: "Assistant Make-Up Design"
+      role: "Assistant Make-Up Design by"
       name: "Robert Amodeo"
       person_id: "93692"
   producers:
@@ -1032,18 +1036,6 @@ people:
     - role: "Associate Producer"
       name: "Charles Salameno"
       person_id: "16942"
-    - role: "Producer"
-      name: "Luigi & Rose Caiola"
-      person_id: "ibdbp-luigirosecaiola"
-    - role: "Producer"
-      name: "Peter May/Sanford Robertson"
-      person_id: "ibdbp-petermaysanfordrobertson"
-    - role: "Producer"
-      name: "Glass Slipper Productions LLC/Eric Schmidt"
-      person_id: "ibdbp-glassslipperproductionsllcericschmidt"
-    - role: "Producer"
-      name: "Ted Liebowitz/James Spry"
-      person_id: "ibdbp-tedliebowitzjamesspry"
   crew:
     - role: "stage manager"
       name: "Alexis Shorter"
@@ -1168,6 +1160,18 @@ people:
     - role: "Assistant Company Manager"
       name: "Holli Campbell"
       person_id: "pbp-hollicampbell"
+    - role: "Moving Light Programmer"
+      name: "Timothy F Rogers"
+      person_id: "105052"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
+    - role: "Synthesizer Programmer"
+      name: "Jeff Marder"
+      person_id: "54201"
+    - role: "Musical Coordinator"
+      name: "Howard Joines"
+      person_id: "47447"
     - role: "Press Representative"
       name: "Sam+Rudy+Media+Relations"
       person_id: "98185"
@@ -1384,6 +1388,10 @@ people:
     - instrument: "Trumpet/Fugelhorn"
       performer: "Gareth Flowers"
       person_id: "37591"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Emily Bruskin Yarbrough"
+      person_id: "30672"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -2095,16 +2103,16 @@ No guest appearances recorded.
 | Additional Orchestrations | Bill Elliott, Doug Besterman, Larry Hochman |
 | Additional Orchestrations by | Bill Elliott, Doug Besterman, Larry Hochman |
 | Assistant Conductor | Lawrence Goldberg |
-| Associate Conductor | Matt Perri, Matthew Antonio Perri |
+| Associate Conductor | Matthew Antonio Perri |
 | Composer | Richard Rodgers |
 | Conductor | Andy Einhorn, Constantine Kitsopoulos |
 | Lyricist | Oscar Hammerstein II |
 | Music Director | Andy Einhorn, Constantine Kitsopoulos |
-| Music orchestrated by | Danny Troob |
 | Musical Director | Andy Einhorn |
 | Musical Supervisor | David Chase |
 | Musical Supervisor/Arranger | David Chase |
 | Orchestrations | Danny Troob |
+| Orchestrator | Danny Troob |
 | composer | Richard Rodgers |
 | conductor | Andy Einhorn |
 | music arranger | David Chase |
@@ -2115,8 +2123,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Kristine Bendul |
 | Assistant Choreographer | Kristine Bendul |
 | Assistant Director/SDC Observer | Ryan Domres |
+| Associate Choreographed by | Lee A Wilkins |
 | Associate Choreographer | Lee A Wilkins |
 | Associate Director | Gina Rattan |
 | Choreographer | Josh Rhodes |
@@ -2136,28 +2146,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | David Withrow, Martha Bromelmeier |
+| Assistant Costume Design by | David Withrow, Martha Bromelmeier |
 | Assistant Costume Designer | David Withrow, Martha Bromelmeier |
-| Assistant Lighting Design | Nick Solyom |
+| Assistant Lighting Design by | Nick Solyom |
 | Assistant Lighting Designer | Nick Solyom |
-| Assistant Make-Up Design | Robert Amodeo |
+| Assistant Make-Up Design by | Robert Amodeo |
 | Assistant Make-Up Designer | Robert Amodeo |
-| Assistant Scenic Design | Aimee B Dombo |
+| Assistant Scenic Design by | Aimee B Dombo |
 | Assistant Scenic Designer | Aimee B Dombo |
-| Associate Costume Design | Tom Beall |
+| Associate Costume Design by | Tom Beall |
 | Associate Costume Designer | Thomas M Beall |
 | Associate Hair & Wig Designer | Edward J Wilson |
-| Associate Hair and Wig Design | Edward J Wilson |
-| Associate Lighting Design | John Viesta |
+| Associate Hair and Wig Design by | Edward J Wilson |
+| Associate Lighting Design by | John Viesta |
 | Associate Lighting Designer | John Viesta |
-| Associate Scenic Design | Hilary Noxon |
+| Associate Scenic Design by | Hilary Noxon |
 | Associate Scenic Designer | Hilary Noxon |
-| Associate Sound Design | Jason Crystal |
+| Associate Sound Design by | Jason Crystal |
 | Associate Sound Designer | Jason Crystal |
 | Costume Design | William Ivey Long |
 | Costume Designer | William Ivey Long |
 | Hair and Wig Design | Paul Huntley |
-| Hair and Wig Design by | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Kenneth Posner |
 | Lighting Designer | Kenneth Posner |
 | Make-Up Design | Angelina Avallone |
@@ -2187,7 +2197,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Charles Salameno |
-| Producer | Aged in Wood, Blanket Fort Productions, Caiola Productions, Edward Walson, Eric Schmidt, Glass Slipper Productions LLC, Glass Slipper Productions LLC/Eric Schmidt, James Spry, Jill Furman, Luigi & Rose Caiola, Peter May, Peter May/Sanford Robertson, Robyn Goodman, Roy Furman, Sanford Robertson, Stephen Kocis, Ted Liebowitz, Ted Liebowitz/James Spry, The Araca Group, Venetian Glass Productions, Walter Grossman |
+| Producer | Aged in Wood, Blanket Fort Productions, Caiola Productions, Edward Walson, Eric Schmidt, Glass Slipper Productions LLC, James Spry, Jill Furman, Peter May, Robyn Goodman, Roy Furman, Sanford Robertson, Stephen Kocis, Ted Liebowitz, The Araca Group, Venetian Glass Productions, Walter Grossman |
 | associate producer | Charles Salameno |
 | producer | Edward Walson |
 
@@ -2206,11 +2216,15 @@ No guest appearances recorded.
 | General Press Representative | Sam+Rudy+Media+Relations |
 | Interactive Marketing | Situation Interactive |
 | Marketing and Promotions | SPOTCo, Inc., SpotCo |
+| Moving Light Programmer | Timothy F Rogers |
+| Musical Coordinator | Howard Joines |
 | Press Associate | Bill Coyle |
 | Press Representative | Bill Coyle, Sam Rudy, Sam+Rudy+Media+Relations, Shane Marshall Brown |
 | Production Photographer | Carol Rosegg |
 | Production Stage Manager | Ira Mont |
 | Stage Manager | Alexis Shorter, Zac Chandler |
+| Synthesizer Programmer | Jeff Marder |
+| Technical Supervisor | Hudson Theatrical Associates |
 | advertising | Inc. Spotco |
 | assistant company manager | James Viggiano |
 | assistant stage manager | Allison A Lee |
@@ -2236,6 +2250,7 @@ No guest appearances recorded.
 | Cello | Sarah Seiver |
 | Clarinet/E flat Clarinet/Bass Clarinet | Jonathan Levine |
 | Clarinet/Eâ™­Clarinet/Bass Clarinet | Eric Weidman |
+| Concert Master | Emily Bruskin Yarbrough |
 | Concertmaster | Emily Bruskin Yarbrough |
 | Drums | Paul Pizzuti, Rich Rosenzweig |
 | French Horn | Aaron Korn, Adam Krauthamer, David Byrd Marrow, Eric Reed |

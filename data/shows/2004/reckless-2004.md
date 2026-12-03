@@ -357,19 +357,19 @@ people:
       name: "David Van+Tieghem"
       person_id: "22374"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Warren Karp"
       person_id: "109519"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Tracy Christensen"
       person_id: "106065"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Justin Townsend"
       person_id: "61605"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Jill Bc Du Boff"
       person_id: "55367"
     - department: "design"
@@ -471,6 +471,18 @@ people:
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "Production Assistant"
+      name: "Chad Lewis"
+      person_id: "pbp-chadlewis"
+    - role: "Production Assistant"
+      name: "Sarah Duncan"
+      person_id: "ibdbp-sarahduncan"
+    - role: "Production Assistant"
+      name: "Christine Zinno"
+      person_id: "17991"
+    - role: "Production Assistant"
+      name: "Caroline Andersen"
+      person_id: "ibdbp-carolineandersen"
     - role: "Press Associate"
       name: "Jim Byk"
       person_id: "55452"
@@ -736,13 +748,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Tracy Christensen |
+| Assistant Costume Design by | Tracy Christensen |
 | Assistant Costume Designer | Tracy Christensen |
-| Assistant Lighting Design | Justin Townsend |
+| Assistant Lighting Design by | Justin Townsend |
 | Assistant Lighting Designer | Justin Townsend |
-| Assistant Scenic Design | Warren Karp |
+| Assistant Scenic Design by | Warren Karp |
 | Assistant Set Designer | Warren Carp |
-| Associate Sound Design | Jill Bc Du Boff |
+| Associate Sound Design by | Jill Bc Du Boff |
 | Associate Sound Designer | Jill Bc Du Boff |
 | Costume Design | Michael Krass |
 | Costume Designer | Michael Krass |
@@ -785,6 +797,7 @@ No music credits recorded.
 | Marketing Consultant | TMG - The Marketing Group |
 | Press Associate | Aaron Meier, Jim Byk |
 | Press Representative | Aaron Meier, Boneau  Bryan Brown, Chris Boneau, Jim Byk |
+| Production Assistant | Caroline Andersen, Chad Lewis, Christine Zinno, Sarah Duncan |
 | Production Stage Manager | James FitzSimmons |
 | Stage Manager | Jill Cordle |
 | casting | Tara Rubin |

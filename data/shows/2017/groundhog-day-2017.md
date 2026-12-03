@@ -384,6 +384,38 @@ people:
       role: "Music Director"
       name: "David Holcenberg"
       person_id: "21853"
+    - department: "music"
+      role: "Composer"
+      name: "Tim Minchin"
+      person_id: "104972"
+    - department: "music"
+      role: "Lyricist"
+      name: "Tim Minchin"
+      person_id: "104972"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Christopher Nightingale"
+      person_id: "18125"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Tim Minchin"
+      person_id: "104972"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Christopher Nightingale"
+      person_id: "18125"
+    - department: "music"
+      role: "Musical Director"
+      name: "David Holcenberg"
+      person_id: "21853"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Christopher Nightingale"
+      person_id: "18125"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Danny Rubin"
+      person_id: "21200"
     - department: "direction"
       role: "co-choreographer"
       name: "Ellen Kane"
@@ -436,6 +468,22 @@ people:
       role: "Fight Director"
       name: "Thomas Schall"
       person_id: "104739"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Kate Dunn"
+      person_id: "pbp-katedunn"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Katy Rudd"
+      person_id: "pbp-katyrudd"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Paul Warwick Griffin"
+      person_id: "pbp-paulwarwickgriffin"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Leanne Pinder"
+      person_id: "65524"
     - department: "design"
       role: "video designer"
       name: "Andrzej Goulding"
@@ -498,6 +546,50 @@ people:
       person_id: "pbp-kengoodwin"
     - department: "design"
       role: "Assistant Hair, Wigs & Makeup Designer"
+      name: "Helen Keane"
+      person_id: "pbp-helenkeane"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Rob Howell"
+      person_id: "93602"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Rob Howell"
+      person_id: "93602"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Hugh Vanstone"
+      person_id: "47745"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Simon Baker"
+      person_id: "100271"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Michael Carnahan"
+      person_id: "78522"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Daryl Stone"
+      person_id: "21369"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Joel Shier"
+      person_id: "56614"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Ken Goodwin"
+      person_id: "pbp-kengoodwin"
+    - department: "design"
+      role: "Makeup Designer"
       name: "Helen Keane"
       person_id: "pbp-helenkeane"
   producers:
@@ -585,6 +677,12 @@ people:
     - role: "Producer"
       name: "Jujamcyn Theaters"
       person_id: "pbp-jujamcyntheaters"
+    - role: "Producer"
+      name: "The John Gore Organization"
+      person_id: "ibdbp-thejohngoreorganization"
+    - role: "Producer"
+      name: "Tulbart"
+      person_id: "ibdbp-tulbart"
   crew:
     - role: "production stage manager"
       name: "David Lober"
@@ -658,6 +756,42 @@ people:
     - role: "Associate Company Manager"
       name: "Susan Cody"
       person_id: "pbp-susancody"
+    - role: "Moving Light Programmer"
+      name: "Zach Peletz"
+      person_id: "ibdbp-zachpeletz"
+    - role: "Moving Light Programmer"
+      name: "Chris Hirst"
+      person_id: "ibdbp-chrishirst"
+    - role: "Moving Light Programmer"
+      name: "Brian Jenkins"
+      person_id: "ibdbp-brianjenkins"
+    - role: "General Manager"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Assistant Stage Manager"
+      name: "Melissa Spengler"
+      person_id: "ibdbp-melissaspengler"
+    - role: "Sub Assistant Stage Manager"
+      name: "Emily Hayes"
+      person_id: "pbp-emilyhayes"
+    - role: "Musical Coordinator"
+      name: "Howard Joines"
+      person_id: "47447"
+    - role: "New York Music Copyist"
+      name: "Emily Grishman Music Preparation / Emily Grishman, Katharine Edmonds"
+      person_id: "ibdbp-emilygrishmanmusicpreparationemilygrishmankatharineedmonds"
+    - role: "Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "Casting"
+      name: "Jim Carnahan Casting"
+      person_id: "ibdbp-jimcarnahancasting"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra:
     - instrument: "Keyboard"
       performer: "David Holcenberg"
@@ -706,6 +840,14 @@ people:
     - instrument: "Cello/Guitar"
       performer: "Clara Kennedy"
       person_id: "pbp-clarakennedy"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Michael Gacetta"
+      person_id: "78682"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "David Holcenberg"
+      person_id: "21853"
       chair: null
   replacements: []
   guest_appearances: []
@@ -1274,11 +1416,16 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Conductor | Andy Grobengieser |
 | Associate Conductor | Michael Gacetta |
+| Composer | Tim Minchin |
 | Conductor | David Holcenberg |
+| Lyricist | Tim Minchin |
 | Music Director | David Holcenberg |
-| Musical Supervisor | Chris Nightingale |
+| Musical Director | David Holcenberg |
+| Musical Supervisor | Chris Nightingale, Christopher Nightingale |
 | Orchestrations | Chris Nightingale |
+| Orchestrator | Christopher Nightingale |
 | Vocal Arrangements | Chris Nightingale, Tim Minchin |
+| Vocal arrangements by | Christopher Nightingale, Tim Minchin |
 | composer, lyricist | Tim Minchin |
 | music director | David Holcenberg |
 | orchestrator, musical supervisor | Christopher Nightingale |
@@ -1287,10 +1434,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Leanne Pinder |
 | Assistant Choreographer | Leanne Pinder |
 | Assistant Director | Ryan Emmons |
+| Associate Choreographed by | Kate Dunn |
 | Associate Choreographer | Kate Dunn |
-| Associate Director | Thomas Caruso |
+| Associate Director | Katy Rudd, Paul Warwick Griffin, Thomas Caruso |
 | Associate Director (UK) | Katy Rudd, Paul Warwick Griffin |
 | Choreographer | Peter Darling |
 | Co-Choreographer | Ellen Kane |
@@ -1305,14 +1454,25 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Hair, Wigs & Makeup Designer | Helen Keane |
+| Assistant Sound Design by | Ken Goodwin |
 | Assistant Sound Designer | Ken Goodwin |
+| Associate Costume Design by | Daryl Stone |
 | Associate Costume Designer | Daryl A Stone |
+| Associate Lighting Design by | Joel Shier |
 | Associate Lighting Designer | Joel Shier |
+| Associate Scenic Design by | Michael Carnahan |
 | Associate Scenic Designer | Michael Carnahan |
+| Costume Designer | Rob Howell |
+| Hair Designer | Campbell Young Associates |
 | Hair, Wig & Make-Up Design | Campbell Young Associates |
 | Lighting Design | Hugh Vanstone |
+| Lighting Designer | Hugh Vanstone |
+| Make-up Designer | Campbell Young Associates |
+| Makeup Designer | Helen Keane |
+| Scenic Designer | Rob Howell |
 | Scenic and Costume Design | Rob Howell |
 | Sound Design | Simon Baker |
+| Sound Designer | Simon Baker |
 | U.K. Assistant Lighting Designer | Tim v'ant Hof |
 | U.S. Assistant Lighting Designer | Jon Goldman |
 | hair and wig designer | Campbell Young Associates |
@@ -1325,7 +1485,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Burnt Umber Productions, Columbia Live Stage, Daryl Roth, David Harris, David Walsh, Greenleaf Productions, Independent Presenters Network, John Gore Organization, Jujamcyn Theaters, Just For Laughs Theatricals/Glass Half Full Productions, Ken Davenport, Len Blavatnik, Marion Alden Badway, Marriner Group, Michael Coppel, Michael Watt, Nederlander Presentations Inc, Sonia Friedman Productions, Stephanie P McClelland, Stephen Found, The Araca Group, The+Dodgers, Theater Mogul, Tommy Mottola, Tony &amp; Maureen Wheeler, TulchinBartner Productions, Whistle Pig |
+| Producer | Burnt Umber Productions, Columbia Live Stage, Daryl Roth, David Harris, David Walsh, Greenleaf Productions, Independent Presenters Network, John Gore Organization, Jujamcyn Theaters, Just For Laughs Theatricals/Glass Half Full Productions, Ken Davenport, Len Blavatnik, Marion Alden Badway, Marriner Group, Michael Coppel, Michael Watt, Nederlander Presentations Inc, Sonia Friedman Productions, Stephanie P McClelland, Stephen Found, The Araca Group, The John Gore Organization, The+Dodgers, Theater Mogul, Tommy Mottola, Tony &amp; Maureen Wheeler, Tulbart, TulchinBartner Productions, Whistle Pig |
 | producer | Tony Wheeler |
 
 ## Stage Crew
@@ -1335,17 +1495,22 @@ No guest appearances recorded.
 | Advertising/Marketing/Digital | AKA |
 | Assistant Company Manager | Susan Cody |
 | Assistant Dance Captain | Michael Fatica |
-| Assistant Stage Manager | Emily Hayes, Melissa M Spengler |
+| Assistant Stage Manager | Emily Hayes, Melissa M Spengler, Melissa Spengler |
 | Associate Company Manager | Susan Cody |
-| Casting | Jim Carnahan |
+| Casting | Jim Carnahan, Jim Carnahan C.S.A., Jim Carnahan Casting |
 | Company Manager | Kate Egan |
 | Dance Captain | Camden Gonzales |
 | Fight Captain | Joseph Medeiros |
+| General Manager | Bespoke Theatricals |
 | General Press Representative | Aperture Public Relations |
-| New York Music Copyist | Adriana Grace, Emily Grishman, Emily Grishman Music Preparation |
-| Press Representative | Adrian Bryan Brown, Jackie Green, Michelle Farabaugh |
+| Moving Light Programmer | Brian Jenkins, Chris Hirst, Zach Peletz |
+| Musical Coordinator | Howard Joines |
+| New York Music Copyist | Adriana Grace, Emily Grishman, Emily Grishman Music Preparation, Emily Grishman Music Preparation / Emily Grishman, Katharine Edmonds |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Jackie Green, Michelle Farabaugh |
+| Production Manager | Aurora Productions |
 | Production Stage Manager | David Lober |
 | Stage Manager | Michael Krug |
+| Sub Assistant Stage Manager | Emily Hayes |
 | Vocal Coach | Deborah Hecht |
 | assistant stage manager | Melissa M Spengler |
 | casting | Jim Carnahan |
@@ -1362,6 +1527,7 @@ No guest appearances recorded.
 | Drums | Howard Joines |
 | Guitars | Eric B Davis |
 | Keyboard | David Holcenberg, Michael Gacetta |
+| Keyboards | David Holcenberg, Michael Gacetta |
 | Trumpet | Brian Pareschi, Scott Wendholt |
 | Violin/Guitar | Olivier Manchon |
 | Woodwinds | Deborah Avery, Greg Thymius |
@@ -1460,6 +1626,7 @@ The next morning, Phil wakes on 2 February, alone again and decides to engage wi
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Groundhog Day (musical)](https://en.wikipedia.org/wiki/Groundhog_Day_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/groundhog-day-august-wilson-theatre-2016-2017): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/groundhog-day-510225): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

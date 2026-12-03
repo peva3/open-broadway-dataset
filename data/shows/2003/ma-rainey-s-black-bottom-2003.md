@@ -328,6 +328,26 @@ people:
       name: "Michael Bodeen"
       person_id: "pbp-michaelbodeen"
     - department: "design"
+      role: "Associate Costume Design by"
+      name: "Bonnie McCoy"
+      person_id: "12435"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Hilary Manners"
+      person_id: "46961"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Chris Cronin"
+      person_id: "17689"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Zhanna Gurvich"
+      person_id: "112587"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Catherine D Mardis"
+      person_id: "15353"
+    - department: "design"
       role: "Hair Supervisor / Design"
       name: "Qodi Armstrong"
       person_id: "90560"
@@ -489,6 +509,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Assistant Company Manager"
+      name: "Adam Miller"
+      person_id: "807"
+    - role: "Technical Supervisor"
+      name: "Colleen Houlehen"
+      person_id: "ibdbp-colleenhoulehen"
     - role: "Press Representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
@@ -741,10 +767,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Scenic Design | Zhanna Gurvich |
+| Assistant Scenic Design by | Zhanna Gurvich |
 | Assistant Sound Design | Catherine D Mardis |
+| Assistant Sound Design by | Catherine D Mardis |
 | Associate Costume Design | Bonnie McCoy |
+| Associate Costume Design by | Bonnie McCoy |
 | Associate Lighting Design | Hilary Manners |
+| Associate Lighting Design by | Hilary Manners |
 | Associate Sound Design | Christopher Cronin |
+| Associate Sound Design by | Chris Cronin |
 | Costume Design | Toni Leslie James |
 | Costume Designer | Toni Leslie James |
 | Hair Design | Qodi Armstrong |
@@ -783,7 +814,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
-| Assistant Company Manager | Adam J Miller |
+| Assistant Company Manager | Adam J Miller, Adam Miller |
 | Casting | Janet Foster |
 | Company Manager | Bobby Driggers |
 | General Manager | Roger Alan Gindi |
@@ -796,7 +827,7 @@ No guest appearances recorded.
 | Production Stage Manager | Diane DiVita |
 | Promotions | TMG - The Marketing Group |
 | Stage Manager | Cynthia Kocher |
-| Technical Supervisor | Tech Production Services, Inc. |
+| Technical Supervisor | Colleen Houlehen, Tech Production Services, Inc. |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Adam Miller |
 | casting | Janet Foster |

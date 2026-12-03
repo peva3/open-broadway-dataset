@@ -364,7 +364,7 @@ people:
       name: "Rocco DiSanti"
       person_id: "95225"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Tom Watson"
       person_id: "105667"
     - department: "design"
@@ -372,19 +372,19 @@ people:
       name: "Angelina Avallone"
       person_id: "5008"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Kacie Hultgren"
       person_id: "61681"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Daniel Urlie"
       person_id: "21082"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Yael Lubetzky"
       person_id: "112207"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Joshua Reid"
       person_id: "60369"
   producers:
@@ -506,6 +506,9 @@ people:
     - role: "Production Photographer"
       name: "Joan Marcus"
       person_id: "55972"
+    - role: "Lighting Programmer"
+      name: "John Wilson"
+      person_id: "58843"
     - role: "Production Manager"
       name: "Joshua Helman"
       person_id: "60357"
@@ -720,18 +723,18 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Projection Designer | Hana S. Kim |
-| Assistant Sound Design | Joshua Reid |
+| Assistant Sound Design by | Joshua Reid |
 | Assistant Sound Designer | Joshua Reid |
-| Associate Costume Design | Daniel Urlie |
+| Associate Costume Design by | Daniel Urlie |
 | Associate Costume Designer | Daniel Urlie |
-| Associate Lighting Design | Yael Lubetzky |
+| Associate Lighting Design by | Yael Lubetzky |
 | Associate Lighting Designer | Yael Lubetzky |
-| Associate Scenic Design | Kacie Hultgren |
+| Associate Scenic Design by | Kacie Hultgren |
 | Associate Scenic Designer | Kacie Hultgren |
 | Costume Design | Jane Greenwood |
 | Costume Designer | Jane Greenwood |
 | Hair and Wig Design | Tom Watson |
-| Hair and Wig Design by | Tom Watson |
+| Hair and Wig Designer | Tom Watson |
 | Lighting Design | Japhy Weideman |
 | Lighting Designer | Japhy Weideman |
 | Make-Up Design | Angelina Avallone |
@@ -779,6 +782,7 @@ No music credits recorded.
 | Dance Captain | Victoria Clark |
 | Dialect Coach | Charlotte Fleck |
 | General Press Representative | Aperture Public Relations |
+| Lighting Programmer | John Wilson |
 | MTC Associate General Manager | Lindsey Sag |
 | MTC General Manager | Florie Seery |
 | MTC Production Manager | Joshua Helman |

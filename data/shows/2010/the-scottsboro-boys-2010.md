@@ -323,13 +323,9 @@ people:
       name: "Fred Ebb"
       person_id: "36386"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Larry Hochman"
       person_id: "64720"
-    - department: "music"
-      role: "Music Direction & Vocal Arrangements"
-      name: "David Loud"
-      person_id: "22008"
     - department: "writing"
       role: "bookwriter"
       name: "David Thompson"
@@ -386,6 +382,14 @@ people:
       role: "Director of Marketing"
       name: "Ken Sperr"
       person_id: "63234"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Jeff Whiting"
+      person_id: "54241"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Eric Santagata"
+      person_id: "31242"
     - department: "design"
       role: "assistant scenic designer"
       name: "Alexis Distler"
@@ -487,25 +491,29 @@ people:
       name: "Peter Hylenski"
       person_id: "89234"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Jo Winiarski"
       person_id: "55792"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Alexis Distler"
       person_id: "2804"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "John Demous"
       person_id: "57259"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "James Milkey"
       person_id: "51919"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Nicky Tobolski"
       person_id: "84741"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Wendy Parson"
+      person_id: "109706"
   producers:
     - role: "executive producer"
       name: "Alecia Parker"
@@ -609,33 +617,6 @@ people:
     - role: "Associate Producer"
       name: "Brett England"
       person_id: "12776"
-    - role: "Producer"
-      name: "Barry & Fran Weissler"
-      person_id: "ibdbp-barryfranweissler"
-    - role: "Producer"
-      name: "Janet Pailet/Sharon A. Carr/Patricia R. Klausner"
-      person_id: "ibdbp-janetpailetsharonacarrpatriciarklausner"
-    - role: "Producer"
-      name: "Adam Blanshay/R2D2 Productions"
-      person_id: "ibdbp-adamblanshayr2d2productions"
-    - role: "Producer"
-      name: "Rick Danzansky/Barry Tatelman"
-      person_id: "ibdbp-rickdanzanskybarrytatelman"
-    - role: "Producer"
-      name: "Bruce Robert Harris/Jack W. Batman"
-      person_id: "ibdbp-brucerobertharrisjackwbatman"
-    - role: "Producer"
-      name: "Allen Spivak/Jerry Frankel"
-      person_id: "ibdbp-allenspivakjerryfrankel"
-    - role: "Producer"
-      name: "Bard Theatricals/Probo Productions/Randy Donaldson"
-      person_id: "ibdbp-bardtheatricalsproboproductionsrandydonaldson"
-    - role: "Producer"
-      name: "Catherine Schreiber/Michael Palitz/Patti Laskawy"
-      person_id: "ibdbp-catherineschreibermichaelpalitzpattilaskawy"
-    - role: "Associate Producer"
-      name: "Ruth Eckerd Hall"
-      person_id: "ibdbp-rutheckerdhall"
   crew:
     - role: "stage manager"
       name: "Alex Lyu Volckhausen"
@@ -730,6 +711,9 @@ people:
     - role: "Fight Captain"
       name: "Rodney Hicks"
       person_id: "95312"
+    - role: "Musical Coordinator"
+      name: "John Monaco"
+      person_id: "58182"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
@@ -742,12 +726,6 @@ people:
     - role: "Website Design/Online Marketing Strategy"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
-    - role: "Press Associate"
-      name: "Jim Byk"
-      person_id: "55452"
-    - role: "Press Associate"
-      name: "Michael Strassheim"
-      person_id: "pbp-michaelstrassheim"
   orchestra:
     - instrument: "clarinet/bass clarinet/flute/piccolo"
       performer: "Andrew Sterman"
@@ -1263,10 +1241,9 @@ No guest appearances recorded.
 | Conductor | Paul Masse |
 | Lyricist | Fred Ebb, John Kander |
 | Music Arrangements | Glen Kelly |
-| Music Direction & Vocal Arrangements | David Loud |
 | Music Director | David Loud |
-| Music orchestrated by | Larry Hochman |
 | Orchestrations | Larry Hochman |
+| Orchestrator | Larry Hochman |
 | Vocal Arrangements | David Loud |
 | lyricist | Fred Ebb |
 | lyricist (additional) | John Kander |
@@ -1278,8 +1255,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Eric Santagata |
 | Assistant Choreographer | Eric Santagata |
 | Assistant Director | Eric Santagata |
+| Associate Choreographed by | Jeff Whiting |
 | Associate Choreographer | Jeff Whiting |
 | Associate Director | Jeff Whiting |
 | Choreographer | Susan Stroman |
@@ -1295,15 +1274,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | James Milkey |
+| Assistant Lighting Design by | James Milkey |
 | Assistant Lighting Designer | James Milkey |
-| Assistant Scenic Design | Alexis Distler |
+| Assistant Scenic Design by | Alexis Distler |
 | Assistant Scenic Designer | Alexis Distler |
-| Associate Costume Design | Nicky Tobolski |
+| Associate Costume Design by | Nicky Tobolski |
 | Associate Costume Designer | Nicole Tobolski |
-| Associate Lighting Design | John Demous |
+| Associate Lighting Design by | John Demous |
 | Associate Lighting Designer | John Demous |
-| Associate Scenic Design | Jo Winiarski |
+| Associate Scenic Design by | Jo Winiarski |
 | Associate Scenic Designer | Jo Winiarski |
 | Associate Sound Designer | Keith Caggiano |
 | Costume Design | Toni Leslie James |
@@ -1311,6 +1290,7 @@ No guest appearances recorded.
 | Hair, Wig & Make-Up Design | Wendy Parson |
 | Lighting Design | Ken Billington |
 | Lighting Designer | Ken Billington |
+| Make-up Designer | Wendy Parson |
 | Scenic Design | Beowulf Boritt |
 | Scenic Designer | Beowulf Boritt |
 | Sound Design | Peter Hylenski |
@@ -1330,9 +1310,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Brett England, Carlos Arana, Ruth Eckerd Hall, Ruth Eckerd Hall, Inc. |
+| Associate Producer | Brett England, Carlos Arana, Ruth Eckerd Hall, Inc. |
 | Executive Producer | Alecia Parker |
-| Producer | Adam Blanshay, Adam Blanshay/R2D2 Productions, Allen Spivak, Allen Spivak/Jerry Frankel, Bard Theatricals, Bard Theatricals/Probo Productions/Randy Donaldson, Barry & Fran Weissler, Barry &amp; Fran Weissler, Barry Tatelman, Beechwood Entertainment, Broadway+Across+America, Bruce Robert Harris, Bruce Robert Harris/Jack W. Batman, Catherine Schreiber, Catherine Schreiber/Michael Palitz/Patti Laskawy, Jack W. Batman, Jacki Barlia Florin, Janet Pailet, Janet Pailet/Sharon A. Carr/Patricia R. Klausner, Jerry Frankel, Mark Zimmerman, Michael Palitz, Nederlander Presentations Inc, Patricia R. Klausner, Patti Laskawy, Probo Productions, R2D2 Productions, Randy Donaldson, Rick Danzansky, Rick Danzansky/Barry Tatelman, Sharon A. Carr, The Shubert Organization, Vineyard Theatre |
+| Producer | Adam Blanshay, Allen Spivak, Bard Theatricals, Barry &amp; Fran Weissler, Barry Tatelman, Beechwood Entertainment, Broadway+Across+America, Bruce Robert Harris, Catherine Schreiber, Jack W. Batman, Jacki Barlia Florin, Janet Pailet, Jerry Frankel, Mark Zimmerman, Michael Palitz, Nederlander Presentations Inc, Patricia R. Klausner, Patti Laskawy, Probo Productions, R2D2 Productions, Randy Donaldson, Rick Danzansky, Sharon A. Carr, The Shubert Organization, Vineyard Theatre |
 | associate producer | Brett England |
 | executive producer | Alecia Parker |
 | producer | Mark Zimmerman |
@@ -1352,7 +1332,7 @@ No guest appearances recorded.
 | Fight Captain | Rodney Hicks |
 | General Manager | RichardsCliman Inc |
 | General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
-| Press Associate | Jim Byk, Michael Strassheim |
+| Musical Coordinator | John Monaco |
 | Press Representative | Chris Boneau, Jim Byk, Michael Strassheim |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Joshua Halperin |

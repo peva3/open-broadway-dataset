@@ -136,9 +136,6 @@ people:
     - role: "Producer"
       name: "Lily Tomlin"
       person_id: "67671"
-    - role: "Producer"
-      name: "Janet Beroza"
-      person_id: "52833"
   crew:
     - role: "press representative"
       name: "Barlow Hartman Public Relations"
@@ -535,7 +532,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Co-Producer | Janet Beroza |
-| Producer | Janet Beroza, Lily Tomlin, Tomlin and Wagner Theatricalz |
+| Producer | Lily Tomlin, Tomlin and Wagner Theatricalz |
 | producer | Lily Tomlin |
 | producer (in association with) | Seattle Repertory Theatre |
 

@@ -281,10 +281,6 @@ people:
       role: "composer (incidental music)"
       name: "David Van+Tieghem"
       person_id: "22374"
-    - department: "music"
-      role: "Incidental music by"
-      name: "David Van+Tieghem"
-      person_id: "22374"
     - department: "writing"
       role: "playwright"
       name: "Gore Vidal"
@@ -398,29 +394,29 @@ people:
       name: "David Van+Tieghem"
       person_id: "22374"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair Designer"
       name: "Bobby H Grayson"
       person_id: "12285"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Jesse Poleshuck"
       person_id: "55127"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Wallace G. Lane, Jr."
       person_id: "pbp-wallaceglanejr"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Chad McArver"
       person_id: "15773"
     - department: "design"
-      role: "Assistant Lighting Design"
-      name: "Burke J Wilmore"
-      person_id: "13496"
-    - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Jill DuBoff"
       person_id: "55379"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Burke J Wilmore"
+      person_id: "13496"
   producers:
     - role: "associate producer"
       name: "Louise Levathes"
@@ -452,6 +448,9 @@ people:
     - role: "Associate Producer"
       name: "Louise Levathes"
       person_id: "69524"
+    - role: "Producer"
+      name: "Jeffrey Richards/Michael B. Rothfeld"
+      person_id: "ibdbp-jeffreyrichardsmichaelbrothfeld"
   crew:
     - role: "marketing"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -857,7 +856,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Incidental music by | David Van+Tieghem |
 | composer (incidental music) | David Van+Tieghem |
 
 ## Direction and Choreography
@@ -872,20 +870,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Burke J Wilmore |
+| Assistant Lighting Design by | Burke J Wilmore |
 | Assistant Lighting Designer | Burke J Wilmore |
-| Associate Costume Design | Wallace G. Lane, Jr. |
+| Associate Costume Design by | Wallace G. Lane, Jr. |
 | Associate Costume Designer | Wallace G. Lane, Jr. |
-| Associate Lighting Design | Chad McArver |
+| Associate Lighting Design by | Chad McArver |
 | Associate Lighting Designer | Chad McArver |
-| Associate Scenic Design | Jesse Poleshuck |
+| Associate Scenic Design by | Jesse Poleshuck |
 | Associate Scenic Designer | Jesse Poleshuck |
-| Associate Sound Design | Jill DuBoff |
+| Associate Sound Design by | Jill DuBoff |
 | Associate Sound Designer | Jill Bc Du Boff |
 | Costume Design | Theoni V Aldredge |
 | Costume Designer | Theoni V Aldredge |
+| Hair Designer | Bobby H Grayson |
 | Hair and Wig Design | Bobby H Grayson |
-| Hair and Wig Design by | Bobby H Grayson |
 | Lighting Design | Howell Binkley |
 | Lighting Designer | Howell Binkley |
 | Scenic Design | John Arnone |
@@ -907,7 +905,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Francis Finlay, Louise Levathes, Norma Langworthy |
-| Producer | Darren Bagert, Jeffrey Richards, Jerry Frankel, Michael B Rothfeld, Raymond J Greenwald |
+| Producer | Darren Bagert, Jeffrey Richards, Jeffrey Richards/Michael B. Rothfeld, Jerry Frankel, Michael B Rothfeld, Raymond J Greenwald |
 | associate producer | Louise Levathes |
 | producer | Michael B Rothfeld |
 

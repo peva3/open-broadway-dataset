@@ -298,6 +298,10 @@ people:
       role: "Bob Fosse Choreography Reproduced by"
       name: "Tony Stevens"
       person_id: "105971"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Madeleine Kelly"
+      person_id: "71258"
     - department: "design"
       role: "associate scenic designer"
       name: "Christine Peters"
@@ -419,23 +423,23 @@ people:
       name: "David Brian Brown"
       person_id: "21564"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Christine Peters"
       person_id: "17964"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Matthew Myhrum"
       person_id: "76744"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Neno Russell"
       person_id: "84416"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Scott Davis"
       person_id: "98954"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Leon Rothenberg"
       person_id: "66264"
     - department: "design"
@@ -621,9 +625,15 @@ people:
     - role: "Production Photographer"
       name: "Paul Kolnik"
       person_id: "87759"
+    - role: "Moving Lights Programmer"
+      name: "Thomas Celner"
+      person_id: "104393"
     - role: "General Manager"
       name: "Alan Wasser Associates"
       person_id: "1954"
+    - role: "Musical Coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
     - role: "Press Representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
@@ -956,6 +966,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Madeleine Kelly |
 | Associate Choreographer | Madeleine Kelly |
 | Bob Fosse Choreography Reproduced by | Tony Stevens |
 | Bob Fosse Choreography Reproduction | Tony Stevens |
@@ -973,14 +984,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Designer | Scott Davis |
-| Assistant Scenic Design | Matthew Myhrum |
+| Assistant Scenic Design by | Matthew Myhrum |
 | Assistant Scenic Designer | Matthew Myhrum |
-| Associate Costume Design | Neno Russell |
+| Associate Costume Design by | Neno Russell |
 | Associate Costume Designer | Neno Russell |
-| Associate Lighting Design | Scott Davis |
-| Associate Scenic Design | Christine Peters |
+| Associate Lighting Design by | Scott Davis |
+| Associate Scenic Design by | Christine Peters |
 | Associate Scenic Designer | Christine Peters |
-| Associate Sound Design | Leon Rothenberg |
+| Associate Sound Design by | Leon Rothenberg |
 | Associate Sound Designer | Leon Rothenberg |
 | Costume Design | Toni Leslie James |
 | Costume Designer | Toni Leslie James |
@@ -1032,6 +1043,8 @@ No guest appearances recorded.
 | General Manager | Alan Wasser, Alan Wasser Associates |
 | General Press Representative | Barlow Hartman |
 | Marketing | TMG - The Marketing Group |
+| Moving Lights Programmer | Thomas Celner |
+| Musical Coordinator | Michael Keller |
 | Press Representative | Barlow Hartman Public Relations, John Barlow, Jon Dimond, Michael Hartman, Rick Miramontez |
 | Production Manager | Aurora Productions |
 | Production Photographer | Paul Kolnik |

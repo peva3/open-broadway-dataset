@@ -304,10 +304,6 @@ people:
       name: "ACME Sound Partners"
       person_id: "444"
     - department: "design"
-      role: "Sound Designer"
-      name: "Nevin Steinberg"
-      person_id: "84483"
-    - department: "design"
       role: "Projection Designer"
       name: "Zachary Borovay"
       person_id: "pbp-zacharyborovay"
@@ -320,31 +316,31 @@ people:
       name: "Marilyn Jordan"
       person_id: "73848"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Rod Lemmond"
       person_id: "95261"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Valerie Marcus Ramshur"
       person_id: "106616"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Mark T Simpson"
       person_id: "74817"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Ryan O'Gara"
       person_id: "97551"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Jason Crystal"
       person_id: "53112"
     - department: "design"
-      role: "Associate Projection Design"
+      role: "Associate Projection Design by"
       name: "Daniel Brodie"
       person_id: "20870"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Daryl Stone"
       person_id: "21369"
   producers:
@@ -402,12 +398,6 @@ people:
     - role: "Associate Producer"
       name: "John Johnson"
       person_id: "57844"
-    - role: "Associate Producer"
-      name: "Andrew Frank & John Mara Jr"
-      person_id: "ibdbp-andrewfrankjohnmarajr"
-    - role: "Associate Producer"
-      name: "SD Wagner & John Johnson"
-      person_id: "ibdbp-sdwagnerjohnjohnson"
   crew:
     - role: "general manager"
       name: "Ltd. 101 Productions"
@@ -490,6 +480,12 @@ people:
     - role: "Stage Manager"
       name: "John Bantay"
       person_id: "56834"
+    - role: "Moving Light Programmer"
+      name: "Sean Beach"
+      person_id: "99115"
+    - role: "Technical Supervisor"
+      name: "Peter Fulbright"
+      person_id: "89162"
     - role: "Advertising and New Media Marketing"
       name: "Art Meets Commerce"
       person_id: "6792"
@@ -890,17 +886,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Daryl Stone |
+| Assistant Costume Design by | Daryl Stone |
 | Assistant Costume Designer | Daryl A Stone |
-| Associate Costume Design | Valerie Marcus Ramshur |
+| Associate Costume Design by | Valerie Marcus Ramshur |
 | Associate Costume Designer | Valerie Marcus Ramshur |
-| Associate Lighting Design | Mark T Simpson, Ryan O'Gara |
+| Associate Lighting Design by | Mark T Simpson, Ryan O'Gara |
 | Associate Lighting Designer | Mark T Simpson, Ryan O'Gara |
-| Associate Projection Design | Daniel Brodie |
+| Associate Projection Design by | Daniel Brodie |
 | Associate Projection Designer | Daniel Brodie |
-| Associate Scenic Design | Rod Lemmond |
+| Associate Scenic Design by | Rod Lemmond |
 | Associate Scenic Designer | Rod Lemmond |
-| Associate Sound Design | Jason Crystal |
+| Associate Sound Design by | Jason Crystal |
 | Associate Sound Designer | Jason Crystal |
 | Costume Design | Paul Tazewell |
 | Costume Designer | Paul Tazewell |
@@ -915,7 +911,7 @@ No music credits recorded.
 | Scenic Design | David Korins |
 | Scenic Designer | David Korins |
 | Sound Design | ACME Sound Partners |
-| Sound Designer | ACME Sound Partners, Nevin Steinberg |
+| Sound Designer | ACME Sound Partners |
 | assistant costume designer | Daryl Stone |
 | associate costume designer | Valerie Marcus Ramshur |
 | associate lighting designer | Mark T Simpson |
@@ -934,7 +930,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Al Kahn, Andrew Frank, Andrew Frank & John Mara Jr, John Johnson, John Mara, Jr., Joseph Favorito, Lauren Stevens, Myla Lerner, Rebecca Gold, SD Wagner & John Johnson, Sue Wagner |
+| Associate Producer | Al Kahn, Andrew Frank, John Johnson, John Mara, Jr., Joseph Favorito, Lauren Stevens, Myla Lerner, Rebecca Gold, Sue Wagner |
 | Executive Producer | Red Awning |
 | Producer | Fran Kirmser, Friends of Lombardi, Tony Ponturo |
 | associate producer | Lauren Stevens |
@@ -957,9 +953,11 @@ No music credits recorded.
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Aperture Public Relations |
 | Marketing | HHC Marketing |
+| Moving Light Programmer | Sean Beach |
 | Press Representative | Boneau  Bryan Brown, Chris Boneau, Jackie Green, Kelly Guiod |
 | Production Stage Manager | Tripp Phillips |
 | Stage Manager | Diane DiVita, John Bantay |
+| Technical Supervisor | Peter Fulbright |
 | advertising | Art Meets Commerce |
 | casting | Laura Stanczyk |
 | company manager | Barbara Crompton |

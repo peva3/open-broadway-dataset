@@ -331,11 +331,11 @@ people:
       name: "Robert Jones"
       person_id: "94315"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Paul Weimer"
       person_id: "88082"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Rachel Nemec"
       person_id: "90860"
     - department: "design"
@@ -343,11 +343,11 @@ people:
       name: "Robert Jones"
       person_id: "94315"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Scott Traugott"
       person_id: "99074"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Robert J Martin"
       person_id: "94291"
     - department: "design"
@@ -355,7 +355,7 @@ people:
       name: "Tim Mitchell"
       person_id: "104974"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Alexandra Pontone"
       person_id: "2762"
     - department: "design"
@@ -409,9 +409,6 @@ people:
     - role: "Producer"
       name: "Ambassador Theatre Group"
       person_id: "ibdbp-ambassadortheatregroup"
-    - role: "Associate Producer"
-      name: "Curtis / Johnson"
-      person_id: "ibdbp-curtisjohnson"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -494,6 +491,9 @@ people:
     - role: "Associate Company Manager"
       name: "Stuart Levy"
       person_id: "101849"
+    - role: "Technical Supervisor"
+      name: "Unitech"
+      person_id: "106378"
     - role: "Assistant Stage Manager"
       name: "Thomas J Gates"
       person_id: "104552"
@@ -503,6 +503,12 @@ people:
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
+    - role: "Production Assistant"
+      name: "Thomas Gates"
+      person_id: "104480"
+    - role: "Production Assistant"
+      name: "Kelly McGrath"
+      person_id: "63099"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1048,15 +1054,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Robert J Martin |
+| Assistant Costume Design by | Robert J Martin |
 | Assistant Costume Designer | Robert J Martin |
-| Assistant Scenic Design | Rachel Nemec |
+| Assistant Scenic Design by | Rachel Nemec |
 | Assistant Scenic Designer | Rachel Nemec |
-| Associate Costume Design | Scott Traugott |
+| Associate Costume Design by | Scott Traugott |
 | Associate Costume Designer | Scott Traugott |
-| Associate Lighting Design | Alexandra Pontone |
+| Associate Lighting Design by | Alexandra Pontone |
 | Associate Lighting Designer | Alexandra Pontone |
-| Associate Scenic Design | Paul Weimer |
+| Associate Scenic Design by | Paul Weimer |
 | Associate Scenic Designer | Paul Weimer |
 | Costume Design | Robert Jones |
 | Costume Designer | Robert Jones |
@@ -1079,7 +1085,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Curtis / Johnson, ICT Productions, Pre-Eminence Ltd. |
+| Associate Producer | ICT Productions, Pre-Eminence Ltd. |
 | Original Producer | National Theatre |
 | Producer | ACT Productions, ATG Entertainment, Ambassador Theatre Group, Dede Harris, Morton Swinsky, Nederlander Presentations Inc, USA OSTAR Theatricals, Waxman Williams Entertainment |
 | associate producer | ICT Productions |
@@ -1100,10 +1106,10 @@ No music credits recorded.
 | General Press Representative | Barlow Hartman |
 | Marketing | TMG - The Marketing Group |
 | Press Representative | Barlow Hartman Public Relations, John Barlow, Michael Hartman, Wayne Wolfe |
-| Production Assistant | Lisa Gilbar |
+| Production Assistant | Kelly McGrath, Lisa Gilbar, Thomas Gates |
 | Production Stage Manager | David O'Brien |
 | Stage Manager | Allison Sommers |
-| Technical Supervisor | Unitech II, Corp |
+| Technical Supervisor | Unitech, Unitech II, Corp |
 | advertising | Inc. Spotco |
 | associate general manager | David Auster |
 | casting | Jim Carnahan |

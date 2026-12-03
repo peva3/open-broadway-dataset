@@ -151,7 +151,7 @@ people:
       name: "Doug Katsaros"
       person_id: "25589"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Doug Katsaros"
       person_id: "25589"
     - department: "music"
@@ -174,6 +174,10 @@ people:
       role: "Book Writer"
       name: "Digby Wolfe"
       person_id: "23575"
+    - department: "writing"
+      role: "Additional material by"
+      name: "Jackie Mason"
+      person_id: "50820"
     - department: "direction"
       role: "assistant director"
       name: "Jayme McDaniel"
@@ -206,6 +210,10 @@ people:
       role: "Assistant Director"
       name: "Jayme McDaniel"
       person_id: "53377"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Joe Bowerman"
+      person_id: "56246"
     - department: "direction"
       role: "Assistant. to the Choreographer"
       name: "Danette Holden"
@@ -303,15 +311,15 @@ people:
       name: "Jon Jordan"
       person_id: "59035"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Robert Monaco"
       person_id: "94560"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Dale Knoth"
       person_id: "20528"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Amanda Whidden"
       person_id: "4208"
     - department: "design"
@@ -403,16 +411,28 @@ people:
       person_id: "26516"
     - role: "Executive Assistant to Jackie Mason and Jyll Rosenfeld"
       name: "Karen Maman"
-      person_id: "pbp-karenmaman"
+      person_id: "ibdbp-karenmaman"
     - role: "Personal Assistant to Jackie Mason and Jyll Rosenfeld"
       name: "Melissa Flores"
-      person_id: "pbp-melissaflores"
-    - role: "Advertising / Marketing"
-      name: "Echo Advertising"
-      person_id: "26516"
+      person_id: "ibdbp-melissaflores"
+    - role: "Automated Lighting Programmer"
+      name: "Paul Sonnleitner"
+      person_id: "ibdbp-paulsonnleitner"
     - role: "Assistant to the General Manager"
       name: "Tegan Meyer"
       person_id: "103374"
+    - role: "Advertising / Marketing"
+      name: "Echo Advertising"
+      person_id: "26516"
+    - role: "Production Assistant"
+      name: "Cassie Apthorpe"
+      person_id: "ibdbp-cassieapthorpe"
+    - role: "Production Assistant"
+      name: "Andrew Haver"
+      person_id: "ibdbp-andrewhaver"
+    - role: "Production Assistant"
+      name: "Jennifer Marik"
+      person_id: "54568"
   orchestra:
     - instrument: "Keyboards I"
       performer: "Joseph Baker"
@@ -588,8 +608,8 @@ No guest appearances recorded.
 | Conductor | Joseph Baker |
 | Lyricist | Doug Katsaros |
 | Music Orchestrations | Doug Katsaros |
-| Music orchestrated by | Doug Katsaros |
 | Musical Director | Joseph Baker |
+| Orchestrator | Doug Katsaros |
 | Vocal Arrangements | Joseph Baker |
 | Vocal arrangements by | Joseph Baker |
 | dance music arranger | Ian Herman |
@@ -603,6 +623,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Director | Jayme McDaniel |
 | Assistant. to the Choreographer | Danette Holden |
+| Associate Choreographed by | Joe Bowerman |
 | Associate Choreographer | Joe Bowerman |
 | Choreographer | Michael Lichtefeld |
 | Director | Robert Johanson |
@@ -616,11 +637,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Amanda Whidden |
+| Assistant Costume Design by | Amanda Whidden |
 | Assistant Costume Designer | Amanda Whidden |
-| Assistant Lighting Design | Dale Knoth |
+| Assistant Lighting Design by | Dale Knoth |
 | Assistant Lighting Designer | Dale Knoth |
-| Assistant Scenic Design | Robert Monaco |
+| Assistant Scenic Design by | Robert Monaco |
 | Assistant Scenic Designer | Robert Monaco |
 | Assistant to the Costume Designer | Kate Jones |
 | Costume Design | Thom Heyer |
@@ -659,6 +680,7 @@ No guest appearances recorded.
 | Advertising/Marketing | Echo Advertising |
 | Assistant Stage Manager | Don Myers, Sandra M. Franck |
 | Assistant to the General Manager | Tegan Meyer |
+| Automated Lighting Programmer | Paul Sonnleitner |
 | Casting | Norman Meranus |
 | Company Manager | Randy Meyer |
 | Dance Captain | Danette Holden |
@@ -666,6 +688,7 @@ No guest appearances recorded.
 | General Manager | Theatre Production Group |
 | General Press Representative | Larry Weinberg |
 | Personal Assistant to Jackie Mason and Jyll Rosenfeld | Melissa Flores |
+| Production Assistant | Andrew Haver, Cassie Apthorpe, Jennifer Marik |
 | Production Stage Manager | C Randall White |
 | Technical Supervisor | Michael W Kelly |
 | assistant stage manager | Don Myers |

@@ -208,9 +208,18 @@ people:
     - role: "General Manager"
       name: "Ben Sprecher"
       person_id: "9303"
+    - role: "Technical Supervisor"
+      name: "Overlap Productions"
+      person_id: "86391"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "Press Representative"
       name: "The Publicity Office"
       person_id: "103886"
+    - role: "Production Assistant"
+      name: "Cyrille Blackburn"
+      person_id: "20286"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
@@ -379,9 +388,12 @@ No guest appearances recorded.
 | Apprentice Company Manager | David Van+Zyll+de+Jong |
 | General Manager | Ben Sprecher, Peter Bogyo, The Sprecher Organization |
 | General Press Representative | The Publicity Office |
+| Musical Coordinator | John Miller |
 | Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski, The Publicity Office |
+| Production Assistant | Cyrille Blackburn |
 | Production Stage Manager | Robert Bennett |
 | Production Supervisor | Roger Ball |
+| Technical Supervisor | Overlap Productions |
 | advertising | Inc. Serino Coyne |
 | general manager | The Sprecher Organization |
 | musical coordinator | John Miller |

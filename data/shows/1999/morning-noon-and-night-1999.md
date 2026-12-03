@@ -143,9 +143,6 @@ people:
     - role: "General Press Representative"
       name: "Philip Rinaldi"
       person_id: "89826"
-    - role: "Advertising"
-      name: "Berenter Greenhouse & Webster"
-      person_id: "ibdbp-berentergreenhousewebster"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -365,7 +362,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Berenter Greenhouse & Webster, James Russek |
+| Advertising | James Russek |
 | Assistant Company Manager | Manjit Kapany |
 | Assistant General Manager | Mala Yee Mosher |
 | Assistant Production Manager | Paul Smithyman |

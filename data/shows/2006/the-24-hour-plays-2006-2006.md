@@ -393,54 +393,6 @@ people:
       role: "Director"
       name: "Sarah Tuft"
       person_id: "98819"
-    - department: "direction"
-      role: "Assistant Director"
-      name: "Moira Boag"
-      person_id: "81473"
-    - department: "direction"
-      role: "Assistant Director"
-      name: "Charlotte Rahn Lee"
-      person_id: "17366"
-    - department: "direction"
-      role: "Assistant Director"
-      name: "David T. Little"
-      person_id: "pbp-davidtlittle"
-    - department: "direction"
-      role: "Assistant Director"
-      name: "Sarah Ries"
-      person_id: "98790"
-    - department: "direction"
-      role: "Assistant Director"
-      name: "Sarah Tuft"
-      person_id: "98819"
-    - department: "direction"
-      role: "Assistant Director"
-      name: "Ryan Mekenian"
-      person_id: "97549"
-    - department: "direction"
-      role: "Assistant Director"
-      name: "Diana Basmajian"
-      person_id: "pbp-dianabasmajian"
-    - department: "direction"
-      role: "Assistant Director"
-      name: "Bree Eley"
-      person_id: "12696"
-    - department: "direction"
-      role: "Assistant Director"
-      name: "Katharina Drechsner"
-      person_id: "pbp-katharinadrechsner"
-    - department: "direction"
-      role: "Assistant Director"
-      name: "Allison Talis"
-      person_id: "3887"
-    - department: "direction"
-      role: "Assistant Director"
-      name: "Melissa Attebery"
-      person_id: "78086"
-    - department: "direction"
-      role: "Assistant Director"
-      name: "Stephanie Parsons"
-      person_id: "101161"
     - department: "design"
       role: "lighting designer"
       name: "Josh Bradford"
@@ -461,6 +413,10 @@ people:
       role: "Lighting Designer"
       name: "Josh Bradford"
       person_id: "60289"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Lily Fossner"
+      person_id: "67646"
   producers:
     - role: "producer (in association with)"
       name: "Gran Centenario Tequila"
@@ -508,6 +464,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Mike Alifanz"
       person_id: "79564"
+    - role: "Production Assistant"
+      name: "Megan Wildebour"
+      person_id: "77977"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -644,7 +603,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Director | Allison Talis, Bree Eley, Charlotte Rahn Lee, David T. Little, Diana Basmajian, Katharina Drechsner, Melissa Attebery, Moira Boag, Ryan Mekenian, Sarah Ries, Sarah Tuft, Stephanie Parsons |
 | Director | Allison Talis, Andrew McCarthy, Bennett Miller, Bree Eley, Charlotte Rahn Lee, David T. Little, Diana Basmajian, Elinor Renfield, Ian Morgan, Josie Rourke, Katharina Drechsner, Melissa Attebery, Miguel Arteta, Moira Boag, Ryan Mekenian, Sarah Ries, Sarah Tuft, Stephanie Parsons |
 | assistant director ("jack on film") | Sarah Tuft |
 | assistant director ("the blizzard") | Allison Talis |
@@ -664,6 +622,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Design | Lily Fossner |
+| Assistant Lighting Design by | Lily Fossner |
 | Lighting Design | Josh Bradford |
 | Lighting Designer | Josh Bradford |
 | assistant lighting designer | Lily Fossner |
@@ -683,6 +642,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Mike Alifanz |
+| Production Assistant | Megan Wildebour |
 | Production Supervisor | Elisa Kuhar |
 | Stage Manager | Jennifer Marik |
 | assistant stage manager | Mike Alifanz |

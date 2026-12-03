@@ -356,23 +356,23 @@ people:
       name: "Scott Lehrer"
       person_id: "99012"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Tom Watson"
       person_id: "105667"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Kacie Hultgren"
       person_id: "61681"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Wade Laboissonniere"
       person_id: "108752"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "John Viesta"
       person_id: "58736"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Alex Hawthorn"
       person_id: "2495"
   producers:
@@ -434,13 +434,13 @@ people:
       name: "The Weinstein Company"
       person_id: "103957"
     - role: "Producer"
-      name: "Sonia Friedman Productions/Robert G. Bartner"
+      name: "Sonia Friedman Productions / Robert G. Bartner"
       person_id: "ibdbp-soniafriedmanproductionsrobertgbartner"
     - role: "Producer"
-      name: "Mort Swinsky/Joseph Deitch"
+      name: "Mort Swinsky / Joseph Deitch"
       person_id: "ibdbp-mortswinskyjosephdeitch"
     - role: "Producer"
-      name: "Adam Zotovich/Ruth Hendel/Orin Wolf"
+      name: "Adam Zotovich / Ruth Hendel / Orin Wolf"
       person_id: "ibdbp-adamzotovichruthhendelorinwolf"
   crew:
     - role: "press representative"
@@ -968,18 +968,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Costume Design | Wade Laboissonniere |
+| Associate Costume Design by | Wade Laboissonniere |
 | Associate Costume Designer | Wade Laboissonniere |
-| Associate Lighting Design | John Viesta |
+| Associate Lighting Design by | John Viesta |
 | Associate Lighting Designer | John Viesta |
-| Associate Scenic Design | Kacie Hultgren |
+| Associate Scenic Design by | Kacie Hultgren |
 | Associate Scenic Designer | Kacie Hultgren |
-| Associate Sound Design | Alex Hawthorn |
+| Associate Sound Design by | Alex Hawthorn |
 | Associate Sound Designer | Alex Hawthorn |
 | Costume Design | Jane Greenwood |
 | Costume Designer | Jane Greenwood |
 | Hair and Wig Design | Tom Watson |
-| Hair and Wig Design by | Tom Watson |
+| Hair and Wig Designer | Tom Watson |
 | Lighting Design | Peter Kaczorowski |
 | Lighting Designer | Peter Kaczorowski |
 | Scenic Design | John Lee Beatty |
@@ -1000,7 +1000,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Adam Zotovich, Adam Zotovich/Ruth Hendel/Orin Wolf, Broadway+Across+America, Jeffrey Finn, Jon B Platt, Joseph Deitch, Marisa Sechrest, Mort Swinsky/Joseph Deitch, Morton Swinsky, Olympus Theatricals, Orin Wolf, Robert G Bartner, Ruth Hendel, Shelter Island Enterprises, Sonia Friedman Productions, Sonia Friedman Productions/Robert G. Bartner, Stuart Thompson, The Araca Group, The Shubert Organization, The Weinstein Company, Weinstein Live Entertainment |
+| Producer | Adam Zotovich, Adam Zotovich / Ruth Hendel / Orin Wolf, Broadway+Across+America, Jeffrey Finn, Jon B Platt, Joseph Deitch, Marisa Sechrest, Mort Swinsky / Joseph Deitch, Morton Swinsky, Olympus Theatricals, Orin Wolf, Robert G Bartner, Ruth Hendel, Shelter Island Enterprises, Sonia Friedman Productions, Sonia Friedman Productions / Robert G. Bartner, Stuart Thompson, The Araca Group, The Shubert Organization, The Weinstein Company, Weinstein Live Entertainment |
 | producer | Stuart Thompson |
 
 ## Stage Crew

@@ -605,11 +605,23 @@ people:
       name: "Aural Fixation"
       person_id: "7757"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Associate Lighting Design by"
+      name: "John McKernon"
+      person_id: "58124"
+    - department: "design"
+      role: "Assistant Scenic Design by"
       name: "Paul Melia"
       person_id: "pbp-paulmelia"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Costume Design by"
+      name: "Laurie A Churba"
+      person_id: "65171"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Murrell Horton"
+      person_id: "83075"
+    - department: "design"
+      role: "Assistant Sound Design by"
       name: "David M Schulman"
       person_id: "22019"
   producers:
@@ -692,6 +704,12 @@ people:
     - role: "Company Manager"
       name: "David Richards"
       person_id: "ibdbp-davidrichards"
+    - role: "Technical Supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
+    - role: "Associate Technical Supervisor"
+      name: "Patrick Sullivan"
+      person_id: "87261"
     - role: "General Press Representative"
       name: "Springer Associates, Inc."
       person_id: "ibdbp-springerassociatesinc"
@@ -1019,11 +1037,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Laurie A Churba, Murrell Horton |
-| Assistant Scenic Design | Paul Melia |
+| Assistant Costume Design by | Laurie A Churba, Murrell Horton |
+| Assistant Scenic Design by | Paul Melia |
 | Assistant Set Designer | Paul Melia |
-| Assistant Sound Design | David M Schulman |
+| Assistant Sound Design by | David M Schulman |
 | Assistant Sound Designer | David M Schulman |
 | Associate Lighting Design | John McKernon |
+| Associate Lighting Design by | John McKernon |
 | Costume Design | Jess Goldstein |
 | Costume Designer | Jess Goldstein |
 | Lighting Design | Ken Billington |
@@ -1054,6 +1074,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to Mr. Billington | Benjamin Pearcy |
+| Associate Technical Supervisor | Patrick Sullivan |
 | Casting | Deborah Brown |
 | Company Manager | David R Richards, David Richards |
 | General Manager | Niko Associates, Inc. (Manny Kladitis, Founder and President) |
@@ -1061,7 +1082,7 @@ No music credits recorded.
 | Production Stage Manager | Wm. Hare |
 | Production Supervisor | Maureen F Gibson |
 | Stage Manager | Jill Rendall |
-| Technical Supervisor | Arthur P Siccardi |
+| Technical Supervisor | Arthur P Siccardi, Arthur Siccardi |
 | casting | Deborah Brown |
 | company manager | David R Richards |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

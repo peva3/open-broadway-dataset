@@ -491,7 +491,7 @@ people:
       name: "Lynne Shankel"
       person_id: "70517"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Christopher Jahnke"
       person_id: "18099"
     - department: "music"
@@ -563,7 +563,15 @@ people:
       name: "Rick Sordelet"
       person_id: "93359"
     - department: "direction"
-      role: "Assistant Choreographer"
+      role: "Associate Choreographed by"
+      name: "Joey Pizzi"
+      person_id: "56667"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Spencer Liff"
+      person_id: "100685"
+    - department: "direction"
+      role: "Assistant Choreographed by"
       name: "Christopher Bailey"
       person_id: "18008"
     - department: "design"
@@ -703,35 +711,35 @@ people:
       name: "Randy Houston Mercer"
       person_id: "91372"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Orit Carroll"
       person_id: "ibdbp-oritcarroll"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Jeffrey Hinchee"
       person_id: "54304"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Holly Cain"
       person_id: "47139"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Lynn Bowling"
       person_id: "70412"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Court Watson"
       person_id: "19887"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Ryan O'Gara"
       person_id: "97551"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Carrie J Wood"
       person_id: "15117"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Keith Caggiano"
       person_id: "62966"
   producers:
@@ -777,6 +785,15 @@ people:
     - role: "Producer"
       name: "The Pelican Group"
       person_id: "pbp-thepelicangroup"
+    - role: "Producer"
+      name: "Élan V. McAllister"
+      person_id: "ibdbp-elanvmcallister"
+    - role: "Producer"
+      name: "Universal Pictures Stage Productions"
+      person_id: "ibdbp-universalpicturesstageproductions"
+    - role: "Producer"
+      name: "Pelican Group"
+      person_id: "ibdbp-pelicangroup"
   crew:
     - role: "general manager"
       name: "Allan Williams"
@@ -895,6 +912,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Automated Lights Programmer"
+      name: "Eric Norris"
+      person_id: "31218"
     - role: "Stage Manager"
       name: "Andrea O Saraffian"
       person_id: "4598"
@@ -1046,6 +1066,10 @@ people:
     - instrument: "Guitar 2"
       performer: "Chris Biesterfeldt"
       person_id: "17676"
+      chair: null
+    - instrument: "electric bass"
+      performer: "Steve Count"
+      person_id: "101504"
       chair: null
     - instrument: "Trombone/Bass Trombone/Tuba"
       performer: "Dan Levine"
@@ -1473,8 +1497,8 @@ No guest appearances recorded.
 | Lyricist | Adam Schlesinger, David Javerbaum |
 | Music Arrangements | Lynne Shankel |
 | Music Orchestrations | Christopher Jahnke |
-| Music orchestrated by | Christopher Jahnke |
 | Musical Director | Lynne Shankel |
+| Orchestrator | Christopher Jahnke |
 | Songwriter | Adam Schlesinger, David Javerbaum |
 | composer | Adam Schlesinger |
 | dance music arranger | David Chase |
@@ -1485,7 +1509,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Choreographer | Chris Bailey, Christopher Bailey, Spencer Liff |
+| Assistant Choreographed by | Christopher Bailey, Spencer Liff |
+| Assistant Choreographer | Chris Bailey, Spencer Liff |
+| Associate Choreographed by | Joey Pizzi |
 | Associate Choreographer | Joey Pizzi |
 | Associate Director | Moritz von Stuelpnagel |
 | Choreographer | Rob Ashford |
@@ -1501,18 +1527,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Court Watson, Lynn Bowling |
+| Assistant Costume Design by | Court Watson, Lynn Bowling |
 | Assistant Costume Designer | Court Watson, Holly Cain, Lynn Bowling |
-| Assistant Lighting Design | Carrie J Wood |
+| Assistant Lighting Design by | Carrie J Wood |
 | Assistant Lighting Designer | Carrie J Wood |
-| Assistant Scenic Design | Jeffrey Hinchee |
+| Assistant Scenic Design by | Jeffrey Hinchee |
 | Assistant Scenic Designer | Jeffrey Hinchee |
-| Associate Costume Design | Holly Cain |
-| Associate Lighting Design | Ryan O'Gara |
+| Associate Costume Design by | Holly Cain |
+| Associate Lighting Design by | Ryan O'Gara |
 | Associate Lighting Designer | Ryan O'Gara |
-| Associate Scenic Design | Orit Carroll |
+| Associate Scenic Design by | Orit Carroll |
 | Associate Scenic Designer | Orit Jacoby Carroll |
-| Associate Sound Design | Keith Caggiano |
+| Associate Sound Design by | Keith Caggiano |
 | Associate Sound Designer | Keith Caggiano |
 | Costume Design | Catherine Zuber |
 | Costume Designer | Catherine Zuber |
@@ -1546,7 +1572,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Music Producer | Steven M Gold |
-| Producer | Adam Epstein, Adam S. Gordon, Allan S. Gordon, Anne Caruso, Brian Grazer, Elan McAllister, James P. MacGilvray, Latitude Link, The Pelican Group, Universal Theatrical Group |
+| Producer | Adam Epstein, Adam S. Gordon, Allan S. Gordon, Anne Caruso, Brian Grazer, Elan McAllister, James P. MacGilvray, Latitude Link, Pelican Group, The Pelican Group, Universal Pictures Stage Productions, Universal Theatrical Group, Élan V. McAllister |
 | music producer | Steven M Gold |
 | producer | Universal Pictures |
 | producer (in association with) | Philip Morgaman |
@@ -1559,6 +1585,7 @@ No guest appearances recorded.
 | Assistant Dance Captain | Courtney Laine Mazza |
 | Assistant Stage Manager | Jennifer Slattery, Jenny Slattery |
 | Associate Company Manager | Christopher D'Angelo |
+| Automated Lights Programmer | Eric Norris |
 | Casting | Telsey + Company |
 | Company Manager | Laura Kirspel |
 | Creative Consultant | John Waters |
@@ -1617,6 +1644,7 @@ No guest appearances recorded.
 | acoustic & electric bass | Steve Count |
 | cello | Sarah J Seiver |
 | drums/percussion | Frank Pagano |
+| electric bass | Steve Count |
 | guitar 1 (electric/acoustic/harmonica/banjo/lap steel guitar) | John Benthal |
 | guitar 2 (electric/acoustic/ukelele/mandolin) | Chris Biesterfeldt |
 | keyboard 2/accordion | Henry Aronson |

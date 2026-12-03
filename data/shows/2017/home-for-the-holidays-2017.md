@@ -109,10 +109,6 @@ people:
       role: "Musical Director"
       name: "Jonathan Tessero"
       person_id: "59208"
-    - department: "music"
-      role: "Associate Conductor"
-      name: "Jacob Yates"
-      person_id: "pbp-jacobyates"
     - department: "direction"
       role: "Associate Director"
       name: "Hadley Schnuck"
@@ -150,7 +146,7 @@ people:
       name: "Bruce Landon Yauger"
       person_id: "13202"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Vivien Leone"
       person_id: "108228"
   producers:
@@ -175,9 +171,6 @@ people:
     - role: "Associate Producer"
       name: "Carol Molus"
       person_id: "14784"
-    - role: "Associate Producer"
-      name: "Mike & Carol Molus"
-      person_id: "ibdbp-mikecarolmolus"
   crew:
     - role: "general manager"
       name: "Niko Companies"
@@ -221,12 +214,15 @@ people:
     - role: "Pre-Production Photographer"
       name: "Jeremy Daniel"
       person_id: "pbp-jeremydaniel"
+    - role: "Lighting Programmer"
+      name: "Jim Ohrberg"
+      person_id: "ibdbp-jimohrberg"
     - role: "General Manager"
       name: "Niko Companies"
       person_id: "84857"
-    - role: "Press Representative"
-      name: "David Gersten & Associates"
-      person_id: "ibdbp-davidgerstenassociates"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
   orchestra:
     - instrument: "Piano"
       performer: "Jonathan Tessero"
@@ -400,7 +396,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Conductor | Jacob Yates |
 | Conductor | Jonathan Tessero |
 | Musical Director | Jonathan Tessero |
 | creative and music director | Jonathan Tessero |
@@ -416,7 +411,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Lighting Design | Vivien Leone |
+| Associate Lighting Design by | Vivien Leone |
 | Associate Lighting Designer | Vivien Leone |
 | Lighting Design | Jason Kantrowitz |
 | Lighting Designer | Jason Kantrowitz |
@@ -429,7 +424,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Carol Molus, Mike & Carol Molus, Mike Molus |
+| Associate Producer | Carol Molus, Mike Molus |
 | Producer | Chart Breakers Live!, Jeffrey Chrzczon, Michael J. Guccione |
 | associate producer | Carol Molus |
 | producer | Chart Breakers Live! |
@@ -442,9 +437,11 @@ No guest appearances recorded.
 | Company Manager | Jesse White |
 | General Manager | Jeffrey Chrzczon, Niko Companies |
 | General Press Representative | David Gersten &amp; Associates |
+| Lighting Programmer | Jim Ohrberg |
 | Marketing | Blue Vista 725 |
+| Musical Coordinator | John Miller |
 | Pre-Production Photographer | Jeremy Daniel |
-| Press Representative | Daniel DeMello, David Gersten, David Gersten & Associates |
+| Press Representative | Daniel DeMello, David Gersten |
 | Production Manager | Juniper Street Productions |
 | Production Photographer | Carol Rosegg |
 | Production Stage Manager | C Randall White |

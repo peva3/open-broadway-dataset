@@ -105,12 +105,6 @@ people:
     - role: "Advertising"
       name: "LeDonne, Wilner &amp; Weiner, Inc."
       person_id: "pbp-ledonnewilnerampweinerinc"
-    - role: "Press Representative"
-      name: "Frimark & Thibodeau Associates"
-      person_id: "ibdbp-frimarkthibodeauassociates"
-    - role: "Advertising"
-      name: "LeDonne, Wilner, & Weiner, Inc."
-      person_id: "ibdbp-ledonnewilnerweinerinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -812,10 +806,9 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
 | Company Manager | Todd Grove |
 | General Press Representative | Merle Frimark |
-| Press Representative | Frimark & Thibodeau Associates |
 | Production Stage Manager | Jason Lindhorst |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Todd Grove |

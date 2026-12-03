@@ -186,10 +186,6 @@ people:
       name: "Casey Reitz"
       person_id: "15245"
     - department: "direction"
-      role: "2ST Director of Marketing & Communications"
-      name: "Laura DiLorenzo"
-      person_id: "pbp-lauradilorenzo"
-    - department: "direction"
       role: "2ST Director of Finance"
       name: "Samuel J. Bellinger"
       person_id: "pbp-samueljbellinger"
@@ -282,27 +278,27 @@ people:
       name: "Jason Allen"
       person_id: "53103"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Vivien Leone"
       person_id: "108228"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Alan E Schwanke"
       person_id: "1805"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Elizabeth Donelan"
       person_id: "ibdbp-elizabethdonelan"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Coby Chasman-Beck"
       person_id: "ibdbp-cobychasmanbeck"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Yuki Nakase"
       person_id: "pbp-yukinakase"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "John Kemp"
       person_id: "pbp-johnkemp"
   producers:
@@ -391,9 +387,6 @@ people:
     - role: "Casting"
       name: "Karyn Casl, CSA"
       person_id: "ibdbp-karyncaslcsa"
-    - role: "Press Representative"
-      name: "Polk  Co"
-      person_id: "90270"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -601,7 +594,6 @@ No music credits recorded.
 | --- | --- |
 | 2ST Director of Development | Rob Mooney |
 | 2ST Director of Finance | Samuel J. Bellinger |
-| 2ST Director of Marketing & Communications | Laura DiLorenzo |
 | Choreographer | Faye Driscoll |
 | Director | Anna D Shapiro |
 | Director of Development, Second Stage Theater | Rob Mooney |
@@ -618,15 +610,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Elizabeth Donelan |
+| Assistant Costume Design by | Elizabeth Donelan |
 | Assistant Costume Designer | Lizzie Donelan |
-| Assistant Lighting Design | Coby Chasman-Beck, Yuki Nakase |
+| Assistant Lighting Design by | Coby Chasman-Beck, Yuki Nakase |
 | Assistant Lighting Designer | Jacob Chasman-Beck, Yuki Nakase |
-| Assistant Scenic Design | Alan E Schwanke |
+| Assistant Scenic Design by | Alan E Schwanke |
 | Assistant Scenic Designer | Alan E Schwanke |
-| Assistant Sound Design | John Kemp |
+| Assistant Sound Design by | John Kemp |
 | Assistant Sound Designer | John Kemp |
-| Associate Lighting Design | Vivien Leone |
+| Associate Lighting Design by | Vivien Leone |
 | Associate Lighting Designer | Vivien Leone |
 | Costume Design | Suttirat Larlarb |
 | Costume Designer | Suttirat Larlarb |
@@ -664,7 +656,7 @@ No music credits recorded.
 | Company Manager | Jonathan Whitton |
 | General Manager | Sara Danielsen |
 | General Press Representative | Polk &amp; Co. |
-| Press Representative | Kelly Stotmeister, Lauren Murphy, Matt Polk, Polk  Co, Tom D'Ambrosio |
+| Press Representative | Kelly Stotmeister, Lauren Murphy, Matt Polk, Tom D'Ambrosio |
 | Production Manager | Bethany Weinstein Stewert |
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | Jane Grey, Jane Grey-Jones |

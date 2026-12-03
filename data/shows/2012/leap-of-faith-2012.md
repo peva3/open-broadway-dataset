@@ -626,11 +626,11 @@ people:
       name: "Brent-Alan Huffman"
       person_id: "pbp-brentalanhuffman"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Michael Starobin"
       person_id: "79203"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Joseph Joubert"
       person_id: "59705"
     - department: "music"
@@ -645,6 +645,10 @@ people:
       role: "Incidental Music Arranger"
       name: "Michael Kosarin"
       person_id: "78859"
+    - department: "music"
+      role: "Associate Musical Director"
+      name: "Jason Michael Webb"
+      person_id: "53163"
     - department: "music"
       role: "Music Supervisor"
       name: "Michael Kosarin"
@@ -691,6 +695,14 @@ people:
       person_id: "26904"
     - department: "direction"
       role: "Assistant Choreographer"
+      name: "Dionne Figgins"
+      person_id: "23634"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Edgar Godineaux"
+      person_id: "26904"
+    - department: "direction"
+      role: "Assistant Choreographed by"
       name: "Dionne Figgins"
       person_id: "23634"
     - department: "design"
@@ -774,7 +786,7 @@ people:
       name: "John Shivers"
       person_id: "58553"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
     - department: "design"
@@ -782,43 +794,43 @@ people:
       name: "Angelina Avallone"
       person_id: "5008"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "David Peterson"
       person_id: "22136"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Martha Bromelmeier"
       person_id: "75048"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Jeanne Koenig"
       person_id: "53990"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "David Patridge"
       person_id: "22123"
     - department: "design"
-      role: "Associate Wig Design"
+      role: "Associate Wig Design by"
       name: "Giovanna Calabretta"
       person_id: "40659"
     - department: "design"
-      role: "Associate Wig Design"
+      role: "Associate Wig Design by"
       name: "Edward J Wilson"
       person_id: "28014"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Atkin Pace"
       person_id: "7542"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Brenda Abbandandolo"
       person_id: "pbp-brendaabbandandolo"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Heather Graff"
       person_id: "44858"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Karen Spahn"
       person_id: "61836"
   producers:
@@ -958,9 +970,18 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Moving Light Programmer"
+      name: "Aland Henderson"
+      person_id: "1974"
     - role: "General Manager"
       name: "Frankel Green Theatrical Management"
       person_id: "36121"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Video Programmer"
+      name: "Dan Mueller"
+      person_id: "ibdbp-danmueller"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -1032,6 +1053,10 @@ people:
     - instrument: "Woodwinds"
       performer: "Dave Noland"
       person_id: "21433"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Rick Dolan"
+      person_id: "93315"
       chair: null
     - instrument: "Woodwinds"
       performer: "Gregory Thymius"
@@ -1478,6 +1503,7 @@ No guest appearances recorded.
 | Assistant Conductor | Jeff Marder |
 | Associate Conductor | Jason Michael Webb |
 | Associate Music Director | Jason Michael Webb |
+| Associate Musical Director | Jason Michael Webb |
 | Composer | Alan Menken |
 | Conductor | Brent-Alan Huffman |
 | Dance Music Arrangements | Zane Mark |
@@ -1486,9 +1512,9 @@ No guest appearances recorded.
 | Lyricist | Glenn Slater |
 | Music Director | Brent-Alan Huffman |
 | Music Supervisor | Michael Kosarin |
-| Music orchestrated by | Joseph Joubert, Michael Starobin |
 | Musical Director | Brent-Alan Huffman |
 | Orchestrations | Joseph Joubert, Michael Starobin |
+| Orchestrator | Joseph Joubert, Michael Starobin |
 | Vocal & Incidental Music Arrangements | Michael Kosarin |
 | Vocal arrangements by | Michael Kosarin |
 | composer | Alan Menken |
@@ -1497,7 +1523,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Dionne Figgins |
 | Assistant Choreographer | Dionne Figgins |
+| Associate Choreographed by | Edgar Godineaux |
 | Associate Choreographer | Edgar Godineaux |
 | Associate Director | Beatrice Terry |
 | Choreographer | Sergio Trujillo |
@@ -1509,25 +1537,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Brenda Abbandandolo |
+| Assistant Costume Design by | Brenda Abbandandolo |
 | Assistant Costume Designer | Brenda Abbandandolo |
-| Assistant Lighting Design | Heather Graff, Karen Spahn |
+| Assistant Lighting Design by | Heather Graff, Karen Spahn |
 | Assistant Lighting Designer | Heather Graff, Karen Spahn |
-| Assistant Scenic Design | Atkin Pace |
+| Assistant Scenic Design by | Atkin Pace |
 | Assistant Scenic Designer | Atkin Pace |
-| Associate Costume Design | Martha Bromelmeier |
+| Associate Costume Design by | Martha Bromelmeier |
 | Associate Costume Designer | Martha Bromelmeier |
-| Associate Lighting Design | Jeanne Koenig |
+| Associate Lighting Design by | Jeanne Koenig |
 | Associate Lighting Designer | Jeanne Koenig |
-| Associate Scenic Design | David Peterson |
+| Associate Scenic Design by | David Peterson |
 | Associate Scenic Designer | David Peterson |
-| Associate Sound Design | David Patridge |
+| Associate Sound Design by | David Patridge |
 | Associate Sound Designer | David Patridge |
-| Associate Wig Design | Edward J Wilson, Giovanna Calabretta |
+| Associate Wig Design by | Edward J Wilson, Giovanna Calabretta |
 | Associate Wig Designer | Edward J Wilson, Giovanna Calabretta |
 | Costume Design | William Ivey Long |
 | Costume Designer | William Ivey Long |
-| Hair and Wig Design by | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Donald Holder |
 | Lighting Designer | Don Holder |
 | Make-Up Design | Angelina Avallone |
@@ -1563,17 +1591,21 @@ No guest appearances recorded.
 | Dance Captain | Ian Paget |
 | General Manager | Frankel Green Theatrical Management |
 | General Press Representative | Aperture Public Relations |
+| Moving Light Programmer | Aland Henderson |
+| Musical Coordinator | John Miller |
 | Press Representative | Boneau  Bryan Brown, Chris Boneau, Jackie Green, Kelly Guiod |
 | Production Supervisor | Steven Zweigbaum |
 | Stage Manager | Joseph Sheridan |
 | Synthesizer Programmer | Jeff Marder |
 | Technical Supervisor | Hudson Theatrical Associates, Sam Ellis |
+| Video Programmer | Dan Mueller |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
 | Cello | Sarah Hewitt Roth |
+| Concert Master | Rick Dolan |
 | Concertmaster | Rick Dolan |
 | Drums/Percussion | Perry Cavari |
 | Electric Bass | Lynn Keller |

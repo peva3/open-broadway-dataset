@@ -166,11 +166,11 @@ people:
       name: "Scott Lehrer"
       person_id: "99012"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Walter Trarbach"
       person_id: "109339"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Keri Thibodeau"
       person_id: "63548"
   producers:
@@ -253,7 +253,7 @@ people:
       name: "Postmark Entertainment Group"
       person_id: "ibdbp-postmarkentertainmentgroup"
     - role: "Producer"
-      name: "Judith Ann Abrams/Pat Flicker Addiss"
+      name: "Judith Ann Abrams / Pat Flicker Addiss"
       person_id: "ibdbp-judithannabramspatflickeraddiss"
   crew:
     - role: "company manager"
@@ -328,9 +328,6 @@ people:
     - role: "Marketing"
       name: "AKA"
       person_id: "pbp-aka"
-    - role: "General Press Representative"
-      name: "Polk  Co"
-      person_id: "90270"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -537,9 +534,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Designer | Jessica Ford |
-| Assistant Lighting Design | Keri Thibodeau |
+| Assistant Lighting Design by | Keri Thibodeau |
 | Assistant Lighting Designer | Keri Thibodeau |
-| Associate Sound Design | Walter Trarbach |
+| Associate Sound Design by | Walter Trarbach |
 | Associate Sound Designer | Walter Trarbach |
 | Costume Design | Jane Greenwood |
 | Costume Designer | Jane Greenwood |
@@ -560,7 +557,7 @@ No music credits recorded.
 | --- | --- |
 | Associate Producer | Jeffrey Solis, Jonathan Demar |
 | Co-Producer | Dan Frishwasser, Elliott Masie, Joe Sirola, Jon Bierman, Mai Nguyen, Paige Patel, Scott Lane, Tim Degraye |
-| Producer | Barbara Broccoli, Colleen Camp, Frederick Zollo, Judith Ann Abrams, Judith Ann Abrams/Pat Flicker Addiss, Kenneth Teaton, Lou Spisto, Louis G. Spisto, Michael G. Wilson, Nelle Nugent, Olympus Theatricals, Patricia Flicker Addiss, Postmark Entertainment, Postmark Entertainment Group |
+| Producer | Barbara Broccoli, Colleen Camp, Frederick Zollo, Judith Ann Abrams, Judith Ann Abrams / Pat Flicker Addiss, Kenneth Teaton, Lou Spisto, Louis G. Spisto, Michael G. Wilson, Nelle Nugent, Olympus Theatricals, Patricia Flicker Addiss, Postmark Entertainment, Postmark Entertainment Group |
 | associate producer | Jeffrey Solis |
 | producer | Fredrick Zollo |
 | producer (in association with) | Joseph Sirola |
@@ -574,7 +571,7 @@ No music credits recorded.
 | Casting | Andrew Femenella, Andrew Femenella, CSA, Telsey + Company, William Cantler, William Cantler CSA |
 | Company Manager | Elizabeth M Talmadge |
 | General Manager | Peter Bogyo |
-| General Press Representative | Polk  Co, Polk &amp; Co. |
+| General Press Representative | Polk &amp; Co. |
 | Marketing | AKA |
 | Marketing/Promotions | Leanne Schanzer Promotions |
 | Press Representative | Colgan McNeil, Matt Polk, Wayne Wolfe |

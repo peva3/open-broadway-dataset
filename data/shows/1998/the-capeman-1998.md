@@ -700,13 +700,17 @@ people:
       name: "Derek Walcott"
       person_id: "23134"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Stanley Silverman"
       person_id: "100953"
     - department: "music"
       role: "Choral arrangements by"
       name: "Stanley Silverman"
       person_id: "100953"
+    - department: "music"
+      role: "Conductor"
+      name: "Oscar Hernandez"
+      person_id: "86226"
     - department: "writing"
       role: "Book Writer"
       name: "Paul Simon"
@@ -741,6 +745,10 @@ people:
       person_id: "51788"
     - department: "direction"
       role: "Assistant Choreographer"
+      name: "Megan Williams"
+      person_id: "77978"
+    - department: "direction"
+      role: "Assistant Choreographed by"
       name: "Megan Williams"
       person_id: "77978"
     - department: "design"
@@ -864,27 +872,27 @@ people:
       name: "Wendall K Harrington"
       person_id: "109666"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Bryan Johnson"
       person_id: "13302"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Gregory Cohen"
       person_id: "41955"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Scott Traugott"
       person_id: "99074"
     - department: "design"
-      role: "Associate Projection Design"
+      role: "Associate Projection Design by"
       name: "Sage Carter"
       person_id: "97808"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Janet Smith"
       person_id: "52948"
     - department: "design"
@@ -928,9 +936,6 @@ people:
       name: "James L Nederlander"
       person_id: "51770"
     - role: "Co-Producer"
-      name: "Stephen Eich"
-      person_id: "101253"
-    - role: "Producer"
       name: "Stephen Eich"
       person_id: "101253"
   crew:
@@ -1033,12 +1038,18 @@ people:
     - role: "Company Manager"
       name: "Devin M Keudell"
       person_id: "23203"
+    - role: "Associate Company Manager"
+      name: "Amy Beth Jacobs"
+      person_id: "4337"
     - role: "Production Manager"
       name: "Arthur Siccardi"
       person_id: "7303"
     - role: "Stage Manager"
       name: "Valerie Lau Kee Lai"
       person_id: "106606"
+    - role: "Music Contractor"
+      name: "Marc Silag"
+      person_id: "72058"
     - role: "Casting"
       name: "Bernard Telsey Casting, Inc."
       person_id: "ibdbp-bernardtelseycastinginc"
@@ -1048,6 +1059,9 @@ people:
     - role: "Assistant Stage Manager / Fight Captain"
       name: "Frankie Ocasio"
       person_id: "pbp-frankieocasio"
+    - role: "Production Assistant"
+      name: "Michael Hicks"
+      person_id: "78762"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
@@ -1627,10 +1641,11 @@ No guest appearances recorded.
 | Choral Arrangements | Stanley Silverman |
 | Choral arrangements by | Stanley Silverman |
 | Composer | Paul Simon |
+| Conductor | Oscar Hernandez |
 | Lyricist | Derek Walcott, Paul Simon |
-| Music orchestrated by | Stanley Silverman |
 | Musical Director | Oscar Hernandez |
 | Orchestrations | Stanley Silverman |
+| Orchestrator | Stanley Silverman |
 | bookwriter/lyricist | Derek Walcott |
 | music arrangements | Paul Simon |
 
@@ -1638,6 +1653,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Megan Williams |
 | Assistant Choreographer | Megan Williams |
 | Assistant Director | James Latus |
 | Choreographer | Mark Morris |
@@ -1650,22 +1666,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Sound Design | Janet Smith |
+| Assistant Sound Design by | Janet Smith |
 | Assistant Sound Designer | Janet Smith |
 | Assistant to the Costume Designer | Harry Nadal |
-| Associate Costume Design | Scott Traugott |
+| Associate Costume Design by | Scott Traugott |
 | Associate Costume Designer | Scott Traugott |
-| Associate Lighting Design | Gregory Cohen |
+| Associate Lighting Design by | Gregory Cohen |
 | Associate Lighting Designer | Gregory Cohen |
-| Associate Projection Design | Sage Carter |
+| Associate Projection Design by | Sage Carter |
 | Associate Projection Designer | Sage Marie Carter |
-| Associate Scenic Design | Bryan Johnson |
+| Associate Scenic Design by | Bryan Johnson |
 | Associate Scenic Designer | Bryan Johnson |
 | Associate Vari*Lite Designer | Richard Knight |
 | Costume Design | Bob Crowley |
 | Costume Designer | Bob Crowley |
 | Hair Design | Paul Huntley |
-| Hair and Wig Design by | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Natasha Katz |
 | Lighting Designer | Natasha Katz |
 | Make-Up Design | Ruth Pongstaphone |
@@ -1695,7 +1711,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Co-Producer | Stephen Eich |
-| Producer | Brad Grey, Dan Klores, Edgar Dobie, James L Nederlander, Plenaro Productions, Stephen Eich |
+| Producer | Brad Grey, Dan Klores, Edgar Dobie, James L Nederlander, Plenaro Productions |
 | producer | Plenaro Productions |
 | producer (co-producer) | Stephen Eich |
 | producer (in association with) | DreamWorks Records, Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1707,16 +1723,18 @@ No guest appearances recorded.
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Frankie Ocasio |
 | Assistant Stage Manager / Fight Captain | Frankie Ocasio |
-| Associate Company Manager | Amy Jacobs |
+| Associate Company Manager | Amy Beth Jacobs, Amy Jacobs |
 | Casting | Bernard Telsey, Bernard Telsey Casting, Inc. |
 | Company Manager | Devin Keudell, Devin M Keudell |
 | Dance Captain | Raymond Rodriguez |
 | Fight Captain | Frankie Ocasio |
 | General Manager | Nina Lannan Associates |
 | General Press Representative | Aperture Public Relations |
+| Music Contractor | Marc Silag |
 | Music Preparation | Music Preparation, Inc. |
 | Press Associate | Amy Jacobs, John Barlow |
 | Press Representative | Adrian Bryan Brown, Amy Jacobs, Boneau  Bryan Brown, John Barlow |
+| Production Assistant | Michael Hicks |
 | Production Manager | Arthur P Siccardi, Arthur Siccardi |
 | Production Stage Manager | Malcolm Ewen |
 | Stage Manager | Fredric H Orner, Valerie Lau Kee, Valerie Lau Kee Lai |

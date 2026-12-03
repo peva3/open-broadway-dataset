@@ -156,6 +156,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ida Hallar"
+      performer: "Maja C. Wampuszyc"
+      person_id: "ibdbp-majacwampuszyc"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Irena Gut Opdyke"
       performer: "Tina Benko"
@@ -190,6 +197,10 @@ people:
       person_id: "20654"
     - department: "writing"
       role: "Playwright"
+      name: "Dan Gordon"
+      person_id: "pbp-dangordon"
+    - department: "writing"
+      role: "Writer"
       name: "Dan Gordon"
       person_id: "pbp-dangordon"
     - department: "direction"
@@ -278,6 +289,42 @@ people:
       person_id: "54586"
     - department: "design"
       role: "Assistant Sound Designer"
+      name: "Josh Liebert"
+      person_id: "60312"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Kevin Judge"
+      person_id: "63652"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Astrid Brucker"
+      person_id: "7518"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David Castaneda"
+      person_id: "21608"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Alex Koch"
+      person_id: "2506"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Quentin Chiappetta"
+      person_id: "90587"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Leah J Loukas"
+      person_id: "65498"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Cory Pattak"
+      person_id: "19858"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Jen Price"
+      person_id: "54396"
+    - department: "design"
+      role: "Assistant Sound Design by"
       name: "Josh Liebert"
       person_id: "60312"
   producers:
@@ -390,6 +437,15 @@ people:
     - role: "Production Photographer"
       name: "Carol Rosegg"
       person_id: "14815"
+    - role: "Company Manager"
+      name: "Penny Daulton"
+      person_id: "88773"
+    - role: "Technical Supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
+    - role: "Advertising"
+      name: "The Eliran Murphy Group, Ltd."
+      person_id: "ibdbp-theeliranmurphygroupltd"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -582,6 +638,7 @@ No pre-Broadway engagement recorded.
 | Gene Silvers | Lazar Hallar |
 | Helen; Rokita's Secretary | Sandi Carroll |
 | Ida Hallar | Maja Wampuszyc |
+| Ida Hallar | Maja C. Wampuszyc |
 | Irena Gut Opdyke | Tina Benko |
 | Irena Gut Opdyke | Tovah Feldshuh |
 | Lazar Hallar | Gene Silvers |
@@ -632,14 +689,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design by | Jen Price |
 | Assistant Scenic Designer | Jennifer Price Fick |
+| Assistant Sound Design by | Josh Liebert |
 | Assistant Sound Designer | Josh Liebert |
+| Associate Lighting Design by | Cory Pattak |
 | Associate Lighting Designer | Cory Pattak |
 | Costume Design | Astrid Brucker |
+| Costume Designer | Astrid Brucker |
+| Hair and Wig Designer | Leah J Loukas |
 | Lighting Design | David Castaneda |
+| Lighting Designer | David Castaneda |
 | Projection Design | Alex Koch |
+| Projection Designer | Alex Koch |
 | Scenic Design | Kevin Judge |
+| Scenic Designer | Kevin Judge |
 | Sound Design | Quentin Chiappetta |
+| Sound Designer | Quentin Chiappetta |
 | Wig and Hair Design | Leah J Loukas |
 | assistant scenic designer | Jen Price |
 | assistant sound designer | Josh Liebert |
@@ -666,8 +732,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Additional Casting | Jim Carnahan |
-| Advertising | Eliran Murphy Group |
-| Company Manager | Penelope Daulton |
+| Advertising | Eliran Murphy Group, The Eliran Murphy Group, Ltd. |
+| Company Manager | Penelope Daulton, Penny Daulton |
 | Dialect Coach | Ralph Zito |
 | General Manager | Leonard Soloway |
 | General Press Representative | DKC/O&amp;M, Molly Barnett, Rick Miramontez |
@@ -676,7 +742,7 @@ No music credits recorded.
 | Production Stage Manager | Alan Fox |
 | Production Supervisor | Theatrical Services, Inc. |
 | Stage Manager | Michael Joseph Ormond |
-| Technical Supervisor | Arthur P Siccardi, Patrick Sullivan |
+| Technical Supervisor | Arthur P Siccardi, Arthur Siccardi, Patrick Sullivan |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Penny Daulton |
 | general manager | Leonard Soloway |
@@ -744,5 +810,6 @@ One day Gut's employer discovered that she was concealing Jews in his house. Gut
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Irena's Vow](https://en.wikipedia.org/wiki/Irena%27s_Vow) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/irenas-vow-482325): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

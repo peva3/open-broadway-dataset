@@ -215,19 +215,19 @@ people:
       name: "Michael Bodeen"
       person_id: "pbp-michaelbodeen"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Steven C Kemp"
       person_id: "101634"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Lauren Phillips"
       person_id: "65089"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "David Stollings"
       person_id: "22320"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Maggie Lee Burdorff"
       person_id: "71637"
   producers:
@@ -277,17 +277,14 @@ people:
       name: "MCC Theater"
       person_id: "70890"
     - role: "Producer"
-      name: "Ronald Frankel/Bat-Barry Productions"
+      name: "Ronald Frankel / Bat-Barry Productions"
       person_id: "ibdbp-ronaldfrankelbatbarryproductions"
     - role: "Producer"
       name: "Kathleen Seidel"
       person_id: "ibdbp-kathleenseidel"
     - role: "Producer"
-      name: "Rachel Helson/Heather Provost"
+      name: "Rachel Helson / Heather Provost"
       person_id: "ibdbp-rachelhelsonheatherprovost"
-    - role: "Associate Producer"
-      name: "Adam Cunningham"
-      person_id: "ibdbp-adamcunningham"
   crew:
     - role: "production stage manager"
       name: "Christine Lemme"
@@ -364,12 +361,15 @@ people:
     - role: "Production Photographer"
       name: "Robert J Saferstein"
       person_id: "94294"
-    - role: "General Press Representative"
-      name: "O+M Co"
-      person_id: "85596"
+    - role: "Lighting Programmer"
+      name: "Marc Polimeni"
+      person_id: "72042"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
+    - role: "Fight Captain"
+      name: "Michael D Dempsey"
+      person_id: "78574"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -691,13 +691,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Maggie Lee Burdorff |
+| Assistant Costume Design by | Maggie Lee Burdorff |
 | Assistant Costume Designer | Maggie Lee Burdorff |
-| Associate Lighting Design | Lauren Phillips |
+| Associate Lighting Design by | Lauren Phillips |
 | Associate Lighting Designer | Lauren Phillips |
-| Associate Scenic Design | Steven C Kemp |
+| Associate Scenic Design by | Steven C Kemp |
 | Associate Scenic Designer | Steven Kemp |
-| Associate Sound Design | David Stollings |
+| Associate Sound Design by | David Stollings |
 | Associate Sound Designer | David Stollings |
 | Costume Design | Sarah J Holden |
 | Costume Designer | Sarah J Holden |
@@ -719,8 +719,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Adam Cunningham |
-| Producer | Bat-Barry Productions, Doug Nevin/Erica Lynn Schwartz, Gary Goddard Entertainment, Heather Provost, JAM Theatricals, Jeffrey Richards, Jerry Frankel, Kathleen Seidel, Kelpie Arts, Kit Seidel, Rachel Helson, Rachel Helson/Heather Provost, Ronald Frankel, Ronald Frankel/Bat-Barry Productions, Ted Snowdon |
+| Producer | Bat-Barry Productions, Doug Nevin/Erica Lynn Schwartz, Gary Goddard Entertainment, Heather Provost, JAM Theatricals, Jeffrey Richards, Jerry Frankel, Kathleen Seidel, Kelpie Arts, Kit Seidel, Rachel Helson, Rachel Helson / Heather Provost, Ronald Frankel, Ronald Frankel / Bat-Barry Productions, Ted Snowdon |
 | World Premiere Producer | MCC Theater |
 | producer | JAM Theatricals |
 | producer (world premiere) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -733,10 +732,11 @@ No music credits recorded.
 | Associate Technical Supervisor | BD White |
 | Casting | Telsey + Company |
 | Company Manager | Christopher D'Angelo |
-| Fight Captain | Michael Dempsey |
+| Fight Captain | Michael D Dempsey, Michael Dempsey |
 | General Manager | Daniel Kuney |
-| General Press Representative | Amanda Kaus, DKC/O&amp;M, Jon Dimond, O+M Co, Rick Miramontez |
+| General Press Representative | Amanda Kaus, DKC/O&amp;M, Jon Dimond, Rick Miramontez |
 | Interactive Marketing | Situation Interactive |
+| Lighting Programmer | Marc Polimeni |
 | Production Photographer | Robert J Saferstein |
 | Production Stage Manager | Christine Lemme |
 | Stage Manager | Matthew Farrell |

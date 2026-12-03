@@ -474,6 +474,18 @@ people:
       role: "Music Orchestrations"
       name: "Jonathan Tunick"
       person_id: "59210"
+    - department: "music"
+      role: "Composer"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Jonathan Tunick"
+      person_id: "59210"
     - department: "writing"
       role: "source material (based on play)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -538,6 +550,10 @@ people:
       role: "LCT Artistic Director"
       name: "Andre Bishop"
       person_id: "4519"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Tara Young"
+      person_id: "103093"
     - department: "design"
       role: "assistant sound designer"
       name: "Anthony Smolenski"
@@ -626,6 +642,46 @@ people:
       role: "Assistant Sound Designer"
       name: "Tony Smolenski IV"
       person_id: "105969"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Giles Cadle"
+      person_id: "40539"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Robert John Andrusko"
+      person_id: "94313"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Tom Beall"
+      person_id: "105292"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Melissa Silver"
+      person_id: "78117"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Ben Stanton"
+      person_id: "9304"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Anthony Smolenski"
+      person_id: "6266"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -742,6 +798,36 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Automated Lighting Programmer"
+      name: "Timothy F Rogers"
+      person_id: "105052"
+    - role: "LCT Company Manager"
+      name: "Matthew Markoff"
+      person_id: "76734"
+    - role: "Music Copyist"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
+    - role: "Casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
+    - role: "General Press Representative"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Production Assistant"
+      name: "Chad Lewis"
+      person_id: "pbp-chadlewis"
+    - role: "Production Assistant"
+      name: "Rachel Wolff"
+      person_id: "90886"
+    - role: "Assistant to William Ivey Long"
+      name: "Rachel Attridge"
+      person_id: "90824"
+    - role: "Assistant to William Ivey Long"
+      name: "Donald Sanders"
+      person_id: "24366"
   orchestra:
     - instrument: "bass trombone"
       performer: "Dean Plank"
@@ -874,6 +960,14 @@ people:
     - instrument: "Violin"
       performer: "Mineko Yajima"
       person_id: "80233"
+      chair: null
+    - instrument: "First Bassoon"
+      performer: "Tom Sefcovic"
+      person_id: "105607"
+      chair: null
+    - instrument: "First Trombone"
+      performer: "Richard Clark"
+      person_id: "92599"
       chair: null
   replacements: []
   guest_appearances: []
@@ -1124,9 +1218,12 @@ No guest appearances recorded.
 | Assistant Conductor | Thad Wheeler |
 | Associate Conductor | Annbritt duChateau |
 | Associate Musical Director | Annbritt duChateau |
+| Composer | Stephen Sondheim |
 | Conductor | Paul Gemignani |
+| Lyricist | Stephen Sondheim |
 | Music Orchestrations | Jonathan Tunick |
 | Musical Director | Paul Gemignani |
+| Orchestrator | Jonathan Tunick |
 | associate conductor | Annbritt duChateau |
 | composer (additional) | Michael Feingold |
 | dance music arranger | Glen Kelly |
@@ -1140,6 +1237,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Scott Bishop |
+| Associate Choreographed by | Tara Young |
 | Associate Choreographer | Tara Young |
 | Associate Director | Tara Young |
 | Choreographer | Susan Stroman |
@@ -1157,15 +1255,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design by | Tom Beall |
 | Assistant Costume Designer | Thomas M Beall |
+| Assistant Scenic Design by | Robert John Andrusko |
 | Assistant Set Designer | Robert John Andrusko |
+| Assistant Sound Design by | Anthony Smolenski |
 | Assistant Sound Designer | Tony Smolenski IV |
+| Associate Lighting Design by | Ben Stanton |
 | Associate Lighting Designer | Ben Stanton |
 | Costume Design | William Ivey Long |
+| Costume Designer | William Ivey Long |
 | Hair and Wig Design | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Kenneth Posner |
+| Lighting Designer | Kenneth Posner |
 | Make-Up Design | Melissa Silver |
+| Make-up Designer | Melissa Silver |
+| Scenic Designer | Giles Cadle |
 | Sound Design | Scott Lehrer |
+| Sound Designer | Scott Lehrer |
 | assistant costume designer | Tom Beall |
 | assistant scenic designer | Robert John Andrusko |
 | assistant sound designer | Anthony Smolenski |
@@ -1195,18 +1303,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Josh Lowenthal |
 | Assistant Stage Manager | Sarah Marie Elliott, Scott Taylor Rollison |
 | Assistant to Kenneth Posner | Paul Hackenmueller |
-| Casting | The TRC Company |
+| Assistant to William Ivey Long | Donald Sanders, Rachel Attridge |
+| Automated Lighting Programmer | Timothy F Rogers |
+| Casting | Tara Rubin Casting, The TRC Company |
 | Company Manager | Matthew Markoff |
 | Dance Captain | James Brown III, Joanne Manning |
 | Dialect Coach | Stephen Gabis |
+| General Press Representative | Philip Rinaldi |
 | LCT Assistant General Manager | Melanie Weinraub |
+| LCT Company Manager | Matthew Markoff |
 | LCT General Manager | Adam Siegel |
 | LCT General Press Agent | Philip Rinaldi |
 | LCT Production Manager | Jeff Hamlin |
+| Music Copyist | Emily Grishman Music Preparation |
+| Production Assistant | Chad Lewis, Rachel Wolff |
 | Stage Manager | Thom Widmann |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Josh Lowenthal |
@@ -1234,9 +1348,9 @@ No guest appearances recorded.
 | Bass Trombone | Dean Plank |
 | Cello | Deborah Sepe |
 | Drums and Percussion | Paul Pizzuti |
-| First Bassoon | Thomas Sefcovic |
+| First Bassoon | Thomas Sefcovic, Tom Sefcovic |
 | First Clarinet | Les Scott |
-| First Trombone | Dick Clark |
+| First Trombone | Dick Clark, Richard Clark |
 | First Trumpet | Dominic Derasse |
 | Harp | Jennifer Hoult |
 | Percussion | Thad Wheeler |
@@ -1339,4 +1453,5 @@ Dionysos tells Pluto of his plan to bring Shaw back to earth, and Pluto reveals 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Frogs (musical)](https://en.wikipedia.org/wiki/The_Frogs_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-frogs-vivian-beaumont-theatre-vault-0000011220): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-frogs-13591): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

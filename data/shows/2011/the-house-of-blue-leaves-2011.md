@@ -179,6 +179,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Ronnie Shaughnessy"
+      performer: "Jimmy Davis"
+      person_id: "55652"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -188,6 +194,10 @@ people:
       person_id: "57601"
     - department: "writing"
       role: "Playwright"
+      name: "John Guare"
+      person_id: "57601"
+    - department: "writing"
+      role: "Writer"
       name: "John Guare"
       person_id: "57601"
     - department: "direction"
@@ -298,6 +308,54 @@ people:
       role: "Associate Sound Designer"
       name: "Joanna Lynne Staub"
       person_id: "56090"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Fitz Patton"
+      person_id: "33792"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Josh Schmidt"
+      person_id: "60326"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Christine Peters"
+      person_id: "17964"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Lauren Alvarez"
+      person_id: "65057"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Moria Clinton"
+      person_id: "81821"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Jennifer Schriever"
+      person_id: "54603"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Joshua Reid"
+      person_id: "60369"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Joanna Lynne Staub"
+      person_id: "56090"
   producers:
     - role: "producer"
       name: "Stuart Thompson"
@@ -341,6 +399,12 @@ people:
     - role: "Producer"
       name: "Scott Landis"
       person_id: "99011"
+    - role: "Producer"
+      name: "Mary Lu Roffe / Susan Gallin / Rodger Hess"
+      person_id: "ibdbp-maryluroffesusangallinrodgerhess"
+    - role: "Producer"
+      name: "Sonia Friedman Productions / Scott Landis"
+      person_id: "ibdbp-soniafriedmanproductionsscottlandis"
   crew:
     - role: "production manager"
       name: "Aurora Productions"
@@ -414,6 +478,18 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Moving Light Programmer"
+      name: "Timothy F Rogers"
+      person_id: "105052"
+    - role: "General Manager"
+      name: "Stuart Thompson Productions"
+      person_id: "101875"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -702,6 +778,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Bunny Flingus | Susan Bennett | Understudy/Swing |
 | Corrinna Stroller; Little Nun | Amelia McClain | Understudy/Swing |
 | Ronnie Shaughnessy | James Davis | Understudy/Swing |
+| Ronnie Shaughnessy | Jimmy Davis | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -730,15 +807,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design by | Moria Clinton |
 | Associate Costume Designer | Moria Clinton |
+| Associate Lighting Design by | Jennifer Schriever |
 | Associate Lighting Designer | Jen Schriever |
+| Associate Scenic Design by | Christine Peters, Lauren Alvarez |
 | Associate Scenic Designer | Christine Peters, Lauren Alvarez |
+| Associate Sound Design by | Joanna Lynne Staub, Joshua Reid |
 | Associate Sound Designer | Joanna Lynne Staub, Joshua Reid |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
+| Hair and Wig Designer | Tom Watson |
 | Hair/Wig Design | Tom Watson |
 | Lighting Design | Brian MacDevitt |
+| Lighting Designer | Brian MacDevitt |
 | Scenic Design | Scott Pask |
+| Scenic Designer | Scott Pask |
 | Sound Design | Fitz Patton, Josh Schmidt |
+| Sound Designer | Fitz Patton, Josh Schmidt |
 | associate costume designer | Moria Clinton |
 | associate lighting designer | Jennifer Schriever |
 | associate scenic designer | Christine Peters |
@@ -753,7 +839,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Jean Doumanian, Jon B Platt, Mary Lu Roffe, Rodger Hess, Roy Furman, Ruth Hendel, Scott Landis, Scott M. Delman, Scott Rudin, Sonia Friedman Productions, Stuart Thompson, Susan Quint Gallin, The Araca Group |
+| Producer | Jean Doumanian, Jon B Platt, Mary Lu Roffe, Mary Lu Roffe / Susan Gallin / Rodger Hess, Rodger Hess, Roy Furman, Ruth Hendel, Scott Landis, Scott M. Delman, Scott Rudin, Sonia Friedman Productions, Sonia Friedman Productions / Scott Landis, Stuart Thompson, Susan Quint Gallin, The Araca Group |
 | producer | Stuart Thompson |
 
 ## Stage Crew
@@ -765,9 +851,11 @@ No music credits recorded.
 | Company Manager | Chris Morey |
 | Dialect Coach | Howard Samuelsohn |
 | Digital and Interactive Marketing | AKA |
-| General Manager | Marshall B Purdy |
+| General Manager | Marshall B Purdy, Stuart Thompson Productions |
 | Marketing | AKA |
-| Press Representative | Aperture Public Relations, Chris Boneau, Heath Schwartz, Michael Strassheim |
+| Moving Light Programmer | Timothy F Rogers |
+| Press Representative | Aperture Public Relations, Boneau  Bryan Brown, Chris Boneau, Heath Schwartz, Michael Strassheim |
+| Production Manager | Aurora Productions |
 | Production Stage Manager | Barclay Stiff |
 | Stage Manager | Kelly Beaulieu |
 | advertising | Inc. Serino Coyne |
@@ -849,6 +937,7 @@ On the day in 1965 that the Pope visits New York and masses of people line the s
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The House of Blue Leaves](https://en.wikipedia.org/wiki/The_House_of_Blue_Leaves) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-house-of-blue-leaves-walter-kerr-theatre-vault-0000013722): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-house-of-blue-leaves-489428): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

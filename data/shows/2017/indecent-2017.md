@@ -246,7 +246,7 @@ people:
       name: "Aaron Halva"
       person_id: "477"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Aaron Halva"
       person_id: "477"
     - department: "music"
@@ -362,6 +362,10 @@ people:
       name: "Will Pickens"
       person_id: "110030"
     - department: "design"
+      role: "Scenic Designer"
+      name: "Riccardo Hernandez"
+      person_id: "92430"
+    - department: "design"
       role: "Costume Designer"
       name: "Emily Rebholz"
       person_id: "30770"
@@ -378,27 +382,31 @@ people:
       name: "Tal Yarden"
       person_id: "102950"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "J Jared Janas"
       person_id: "49556"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Dave Bova"
       person_id: "21389"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Scenic Design by"
+      name: "Taísa Malouf"
+      person_id: "pbp-taisamalouf"
+    - department: "design"
+      role: "Associate Costume Design by"
       name: "Steven M. Rotramel"
       person_id: "ibdbp-stevenmrotramel"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Yael Lubetzky"
       person_id: "112207"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "William J. Pickens"
       person_id: "ibdbp-williamjpickens"
     - department: "design"
-      role: "Associate Projection Design"
+      role: "Associate Projection Design by"
       name: "Keith Skretch"
       person_id: "pbp-keithskretch"
   producers:
@@ -474,21 +482,6 @@ people:
     - role: "Producer"
       name: "Marc Platt"
       person_id: "72040"
-    - role: "Producer"
-      name: "Jay Alix & Una Jackman"
-      person_id: "ibdbp-jayalixunajackman"
-    - role: "Producer"
-      name: "GLS Productions"
-      person_id: "ibdbp-glsproductions"
-    - role: "Producer"
-      name: "The John Gore Organization"
-      person_id: "ibdbp-thejohngoreorganization"
-    - role: "Producer"
-      name: "Jenn Maley"
-      person_id: "ibdbp-jennmaley"
-    - role: "Associate Producer"
-      name: "National Yiddish Theatre Folksbiene"
-      person_id: "ibdbp-nationalyiddishtheatrefolksbiene"
   crew:
     - role: "production stage manager"
       name: "James Latus"
@@ -559,12 +552,21 @@ people:
     - role: "Fight Captain"
       name: "Max Gordon Moore"
       person_id: "77338"
+    - role: "Lighting Programmer"
+      name: "Caroline Chao"
+      person_id: "14905"
     - role: "General Manager"
       name: "DR Theatrical Management"
       person_id: "pbp-drtheatricalmanagement"
     - role: "General Manager"
       name: "Grant A Rice"
       person_id: "41802"
+    - role: "Production Supervisor"
+      name: "Theatersmith Associates LLC"
+      person_id: "103978"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "Casting"
       name: "Tara Rubin Casting"
       person_id: "103089"
@@ -1014,9 +1016,9 @@ No guest appearances recorded.
 | Co-Composer | Aaron Halva, Lisa Gutkin |
 | Co-Music Director | Aaron Halva, Lisa Gutkin |
 | Composer | Aaron Halva, Lisa Gutkin |
-| Music orchestrated by | Aaron Halva |
 | Musical Director | Aaron Halva, Lisa Gutkin |
 | Orchestrations | Aaron Halva, Lisa Gutkin |
+| Orchestrator | Aaron Halva |
 | co-composer/co-music director | Aaron Halva |
 
 ## Direction and Choreography
@@ -1035,24 +1037,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Costume Design | Steven M. Rotramel |
+| Associate Costume Design by | Steven M. Rotramel |
 | Associate Costume Designer | Steven Rotramel |
-| Associate Lighting Design | Yael Lubetzky |
+| Associate Lighting Design by | Yael Lubetzky |
 | Associate Lighting Designer | Yael Lubetzky |
-| Associate Projection Design | Keith Skretch |
+| Associate Projection Design by | Keith Skretch |
 | Associate Projection Designer | Keith Skretch |
+| Associate Scenic Design by | Taísa Malouf |
 | Associate Scenic Designer | Taísa Malouf |
-| Associate Sound Design | William J. Pickens |
+| Associate Sound Design by | William J. Pickens |
 | Associate Sound Designer | Will Pickens |
 | Costume Design | Emily Rebholz |
 | Costume Designer | Emily Rebholz |
 | Hair and Wig Design | Dave Bova, J Jared Janas |
-| Hair and Wig Design by | Dave Bova, J Jared Janas |
+| Hair and Wig Designer | Dave Bova, J Jared Janas |
 | Lighting Design | Christopher Akerlind |
 | Lighting Designer | Christopher Akerlind |
 | Projection Design | Tal Yarden |
 | Projection Designer | Tal Yarden |
 | Scenic Design | Riccardo Hernandez |
+| Scenic Designer | Riccardo Hernandez |
 | Sound Design | Matthew Hubbs |
 | Sound Designer | Matt Hubbs |
 | costume designer | Emily Rebholz |
@@ -1065,8 +1069,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Adam Hess, National Yiddish Theatre Folksbiene, Sharon Fallon, The National Yiddish Theatre – Folksbiene |
-| Producer | CoGro Partners, Cody Lassen, Dana M. Lerner, Daryl Roth, Elizabeth Armstrong, Elizabeth I McCann, Four Star Productions, GLS Productions, JJ Maley, Jay Alix & Una Jackman, Jay Alix &amp; Una Jackman, Jenn Maley, Jerry Meyer, John Gore Organization, Julie Boardman, Kathleen K Johnson, Liebowitz/Grossman/Shields Productions, Mano-Horn Productions, Marc David Levine, Marc Platt, Nicole Eisenberg, Storyboard Entertainment, The John Gore Organization |
+| Associate Producer | Adam Hess, Sharon Fallon, The National Yiddish Theatre – Folksbiene |
+| Producer | CoGro Partners, Cody Lassen, Dana M. Lerner, Daryl Roth, Elizabeth Armstrong, Elizabeth I McCann, Four Star Productions, JJ Maley, Jay Alix &amp; Una Jackman, Jerry Meyer, John Gore Organization, Julie Boardman, Kathleen K Johnson, Liebowitz/Grossman/Shields Productions, Mano-Horn Productions, Marc David Levine, Marc Platt, Nicole Eisenberg, Storyboard Entertainment |
 | associate producer | Actors Theatre |
 | producer | Daryl Roth |
 
@@ -1084,11 +1088,13 @@ No guest appearances recorded.
 | Fight Captain | Max Gordon Moore |
 | General Manager | DR Theatrical Management, Grant A Rice |
 | General Press Representative | Sam+Rudy+Media+Relations |
+| Lighting Programmer | Caroline Chao |
 | Marketing | Leanne Schanzer Promotions |
+| Musical Coordinator | John Miller |
 | Press Representative | Jim Byk, Joe Trentacosta, Miguel Mendiola, Sam Rudy, Sam+Rudy+Media+Relations, Shane Marshall Brown |
 | Production Photographer | Carol Rosegg |
 | Production Stage Manager | James Latus |
-| Production Supervisor | Full Stage Productions, LLC |
+| Production Supervisor | Full Stage Productions, LLC, Theatersmith Associates LLC |
 | Props Supervisor | Kathy FabianPropstar |
 | Stage Manager | Amanda Spooner |
 | casting | Tara Rubin Casting |

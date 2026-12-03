@@ -310,7 +310,7 @@ people:
       name: "John Gromada"
       person_id: "57599"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
     - department: "design"
@@ -318,23 +318,23 @@ people:
       name: "Joe Dulude II"
       person_id: "56306"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Shoko Kambara"
       person_id: "99984"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Matthew Pachtman"
       person_id: "76749"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Erica Hemminger"
       person_id: "31299"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Pete Bragg"
       person_id: "88966"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Matthew Walsh"
       person_id: "pbp-matthewwalsh"
   producers:
@@ -423,9 +423,6 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
-    - role: "General Manager, American Airlines Theatre"
-      name: "Denise Cooper"
-      person_id: "22954"
     - role: "Company Manager"
       name: "Carly DiFulvio"
       person_id: "14574"
@@ -670,20 +667,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Pete Bragg |
+| Assistant Lighting Design by | Pete Bragg |
 | Assistant Lighting Designer | Peter Bragg |
-| Assistant Scenic Design | Erica Hemminger |
+| Assistant Scenic Design by | Erica Hemminger |
 | Assistant Scenic Designer | Erica Hemminger |
-| Assistant Sound Design | Matthew Walsh |
+| Assistant Sound Design by | Matthew Walsh |
 | Assistant Sound Designer | Matthew Walsh |
-| Associate Costume Design | Matthew Pachtman |
+| Associate Costume Design by | Matthew Pachtman |
 | Associate Costume Designer | Matthew Pachtman |
-| Associate Scenic Design | Shoko Kambara |
+| Associate Scenic Design by | Shoko Kambara |
 | Associate Scenic Designer | Shoko Kambara |
 | Costume Design | Martin Pakledinaz |
 | Costume Designer | Martin Pakledinaz |
 | Hair and Wig Design | Paul Huntley |
-| Hair and Wig Design by | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Kevin Adams |
 | Lighting Designer | Kevin Adams |
 | Make-Up Design | Joe Dulude II |
@@ -718,7 +715,6 @@ No music credits recorded.
 | Company Manager | Carly DiFulvio, Carly DiFulvio Allen |
 | Dialect Coach | Stephen Gabis |
 | General Manager | Denise Cooper |
-| General Manager, American Airlines Theatre | Denise Cooper |
 | General Press Representative | Aperture Public Relations |
 | Interactive Marketing | Situation Interactive |
 | Press Representative | Adrian Bryan Brown, Amy Kass, Boneau  Bryan Brown, Jessica Johnson, Matt Polk |

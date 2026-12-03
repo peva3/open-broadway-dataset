@@ -105,10 +105,6 @@ people:
       role: "Incidental Music"
       name: "John Gromada"
       person_id: "57599"
-    - department: "music"
-      role: "Incidental music by"
-      name: "John Gromada"
-      person_id: "57599"
     - department: "writing"
       role: "playwright"
       name: "Donald Margulies"
@@ -270,19 +266,19 @@ people:
       name: "Chuck LaPointe"
       person_id: "18219"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Chad Owens"
       person_id: "15775"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "China Lee"
       person_id: "17620"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "D M Wood"
       person_id: "20355"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Ryan Rumery"
       person_id: "97556"
   producers:
@@ -356,6 +352,9 @@ people:
     - role: "Marketing Consultant"
       name: "TMG - The Marketing Group"
       person_id: "pbp-tmgthemarketinggroup"
+    - role: "Musical Coordinator"
+      name: "Kimberlee Wertz"
+      person_id: "63836"
     - role: "Casting"
       name: "Nancy Piccione"
       person_id: "83565"
@@ -365,12 +364,18 @@ people:
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "Production Assistant"
+      name: "Gregory Covert"
+      person_id: "41957"
     - role: "Press Associate"
       name: "Jim Byk"
       person_id: "55452"
     - role: "Press Associate"
       name: "Aaron Meier"
       person_id: "491"
+    - role: "Dialect Coach"
+      name: "Elizabeth A Smith"
+      person_id: "29475"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -608,7 +613,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | John Gromada |
-| Incidental music by | John Gromada |
 
 ## Direction and Choreography
 
@@ -634,13 +638,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | China Lee |
+| Assistant Costume Design by | China Lee |
 | Assistant Costume Designer | China Lee |
-| Assistant Lighting Design | D M Wood |
+| Assistant Lighting Design by | D M Wood |
 | Assistant Lighting Designer | D M Wood |
-| Assistant Scenic Design | Chad Owens |
+| Assistant Scenic Design by | Chad Owens |
 | Assistant Scenic Designer | Chad Owens |
-| Assistant Sound Design | Ryan Rumery |
+| Assistant Sound Design by | Ryan Rumery |
 | Assistant Sound Designer | Ryan Rumery |
 | Costume Design | Jess Goldstein |
 | Costume Designer | Jess Goldstein |
@@ -675,12 +679,15 @@ No guest appearances recorded.
 | --- | --- |
 | Casting | David Caparelliotis, Nancy Piccione |
 | Company Manager | Denise Cooper |
+| Dialect Coach | Elizabeth A Smith |
 | MTC Associate General Manager | Seth Shepsle |
 | MTC General Manager | Harold Wolpert |
 | MTC Production Manager | Michael R Moody |
 | Marketing Consultant | TMG - The Marketing Group |
+| Musical Coordinator | Kimberlee Wertz |
 | Press Associate | Aaron Meier, Jim Byk |
 | Press Representative | Aaron Meier, Aperture Public Relations, Boneau  Bryan Brown, Chris Boneau, Jim Byk |
+| Production Assistant | Gregory Covert |
 | Production Stage Manager | Roy Harris |
 | Stage Manager | Denise Yaney |
 | casting | Nancy Piccione |

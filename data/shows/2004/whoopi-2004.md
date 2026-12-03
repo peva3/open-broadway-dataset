@@ -90,11 +90,11 @@ people:
       name: "Peter Fitzgerald"
       person_id: "89144"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Stephen Boulmetis"
       person_id: "101207"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Wallace Florel"
       person_id: "108823"
   producers:
@@ -171,6 +171,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "Press Representative"
       name: "The Pete Sanders Group"
       person_id: "pbp-thepetesandersgroup"
@@ -357,9 +360,9 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Stephen Boulmetis |
+| Assistant Lighting Design by | Stephen Boulmetis |
 | Assistant Lighting Designer | Stephen Boulmetis |
-| Assistant Sound Design | Wallace Florel |
+| Assistant Sound Design by | Wallace Florel |
 | Assistant Sound Designer | Wallace Florel |
 | Lighting Design | Benjamin Pearcy |
 | Lighting Designer | Benjamin Pearcy |
@@ -387,7 +390,7 @@ No direction and choreography credits recorded.
 | Press Associate | Glenna Freedman |
 | Press Representative | Bill Coyle, Glenna Freedman, Jeremy Shaffer, Pete Sanders, The Pete Sanders Group |
 | Production Stage Manager | Barclay Stiff |
-| Production Supervisor | Arthur P Siccardi |
+| Production Supervisor | Arthur P Siccardi, Arthur Siccardi |
 | advertising | Inc. Serino Coyne |
 | general manager | Leonard Soloway |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

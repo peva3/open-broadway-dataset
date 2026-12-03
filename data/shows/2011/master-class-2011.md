@@ -276,19 +276,19 @@ people:
       name: "Angelina Avallone"
       person_id: "5008"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Charlie Corcoran"
       person_id: "ibdbp-charliecorcoran"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Sarah Cubbage"
       person_id: "98709"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Ben Pilat"
       person_id: "9271"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Veronika Vorel"
       person_id: "pbp-veronikavorel"
   producers:
@@ -401,6 +401,15 @@ people:
     - role: "Production Manager"
       name: "Joshua Helman"
       person_id: "60357"
+    - role: "Associate Production Manager"
+      name: "Bethany Weinstein"
+      person_id: "10364"
+    - role: "Assistant Production Manager"
+      name: "Kevin Service"
+      person_id: "ibdbp-kevinservice"
+    - role: "Vocal Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -650,12 +659,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Sarah Cubbage |
+| Assistant Costume Design by | Sarah Cubbage |
 | Assistant Costume Designer | Sarah Cubbage |
-| Assistant Sound Design | Veronika Vorel |
-| Associate Lighting Design | Ben Pilat |
+| Assistant Sound Design by | Veronika Vorel |
+| Associate Lighting Design by | Ben Pilat |
 | Associate Lighting Designer | Ben Pilat |
-| Associate Scenic Design | Charlie Corcoran |
+| Associate Scenic Design by | Charlie Corcoran |
 | Associate Scenic Designer | Charles Corcoran |
 | Associate Sound Designer | Veronika Vorel |
 | Costume Design | Martin Pakledinaz |
@@ -694,6 +703,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
+| Assistant Production Manager | Kevin Service |
+| Associate Production Manager | Bethany Weinstein |
 | Company Manager | Erin Moeller, Seth Shepsle |
 | General Press Representative | Aperture Public Relations |
 | Italian Coach | Corradina Caporello |
@@ -709,6 +720,7 @@ No guest appearances recorded.
 | Production Manager | Joshua Helman |
 | Production Stage Manager | Susie Cordon |
 | Stage Manager | Allison Sommers |
+| Vocal Coach | Kate Wilson |
 | Voice Coach | Kate Wilson |
 | company manager | Seth Shepsle |
 | general manager | Florie Seery |

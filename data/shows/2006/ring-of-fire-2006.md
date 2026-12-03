@@ -393,7 +393,7 @@ people:
       name: "Michelle Weber"
       person_id: "79454"
     - department: "direction"
-      role: "Associate Choreographer"
+      role: "Associate Choreographed by"
       name: "Michelle Weber"
       person_id: "79454"
     - department: "design"
@@ -533,39 +533,39 @@ people:
       name: "Michael Clark"
       person_id: "78539"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Timothy R Mackabee"
       person_id: "105092"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Arnulfo Maldonado"
       person_id: "6763"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Kevin Brainerd"
       person_id: "63598"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "John Demous"
       person_id: "57259"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Stephen Boulmetis"
       person_id: "101207"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Domonic Sack"
       person_id: "23896"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Janet Smith"
       person_id: "52948"
     - department: "design"
-      role: "Assistant Projection Design"
+      role: "Assistant Projection Design by"
       name: "Chris Kateff"
       person_id: "pbp-chriskateff"
     - department: "design"
-      role: "Assistant Projection Design"
+      role: "Assistant Projection Design by"
       name: "Jennifer Kievit"
       person_id: "54553"
     - department: "design"
@@ -609,9 +609,6 @@ people:
     - role: "Producer"
       name: "CTM Productions (David Weil, Cricket Hooper, Mark Kaufman)"
       person_id: "ibdbp-ctmproductionsdavidweilcrickethoopermarkkaufman"
-    - role: "Associate Producer"
-      name: "Tamlyn Freund Yerkes"
-      person_id: "103014"
   crew:
     - role: "associate company manager"
       name: "Adam Miller"
@@ -712,6 +709,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Moving Light Programmer"
+      name: "David Arch"
+      person_id: "21499"
     - role: "General Manager"
       name: "Snug Harbor Productions"
       person_id: "100443"
@@ -721,6 +721,9 @@ people:
     - role: "General Manager"
       name: "Brannon Wiles"
       person_id: "12689"
+    - role: "Associate Company Manager"
+      name: "Adam Miller"
+      person_id: "807"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -957,7 +960,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Choreographer | Michelle Weber |
+| Associate Choreographed by | Michelle Weber |
 | Associate/Resident Choreographer | Michelle Weber |
 | Choreographer | Lisa Shriver |
 | Director | Richard Maltby Jr. |
@@ -969,23 +972,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Stephen Boulmetis |
+| Assistant Lighting Design by | Stephen Boulmetis |
 | Assistant Lighting Designer | Stephen Boulmetis |
-| Assistant Projection Design | Chris Kateff, Jennifer Kievit |
+| Assistant Projection Design by | Chris Kateff, Jennifer Kievit |
 | Assistant Projection Designer | Jennifer Kievit |
-| Assistant Scenic Design | Arnulfo Maldonado |
+| Assistant Scenic Design by | Arnulfo Maldonado |
 | Assistant Scenic Designer | Arnulfo Maldonado |
-| Assistant Sound Design | Janet Smith |
+| Assistant Sound Design by | Janet Smith |
 | Assistant Sound Designer | Janet Smith |
 | Assistant to the Costume Designer | Angela Harner, Matthew Pachtman |
 | Assistant to the Projection Designer | Chris Kateff |
-| Associate Costume Design | Kevin Brainerd |
+| Associate Costume Design by | Kevin Brainerd |
 | Associate Costume Designer | Kevin Brainerd |
-| Associate Lighting Design | John Demous |
+| Associate Lighting Design by | John Demous |
 | Associate Lighting Designer | John Demous |
-| Associate Scenic Design | Timothy R Mackabee |
+| Associate Scenic Design by | Timothy R Mackabee |
 | Associate Scenic Designer | Timothy R Mackabee |
-| Associate Sound Design | Domonic Sack |
+| Associate Sound Design by | Domonic Sack |
 | Associate Sound Designer | Domonic Sack |
 | Costume Design | David C Woolard |
 | Costume Designer | David C Woolard |
@@ -1014,7 +1017,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | David Maltby, IDT Entertainment, Tamlyn Freund, Tamlyn Freund Yerkes |
+| Associate Producer | David Maltby, IDT Entertainment, Tamlyn Freund |
 | Executive Producer | James B Freydberg |
 | Producer | Bob Cuillo, CTM Productions, CTM Productions (David Weil, Cricket Hooper, Mark Kaufman), GFOUR Productions, James B Freydberg, William Meade |
 | associate producer | Tamlyn Freund Yerkes |
@@ -1027,13 +1030,14 @@ No guest appearances recorded.
 | Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Stage Manager | Nancy Elizabeth Vest |
 | Associate Casting | Sara Schatz |
-| Associate Company Manager | Adam J Miller |
+| Associate Company Manager | Adam J Miller, Adam Miller |
 | Associate General Manager | Jamie Tyrol |
 | Associate Technical Supervisor | Matt Maraffi |
 | Casting | Dave Clemmons, Dave Clemmons Casting |
 | Company Manager | Susan Bell |
 | General Manager | Brannon Wiles, Snug Harbor Productions, Steven Chaikelson |
 | Marketing | HHC Marketing |
+| Moving Light Programmer | David Arch |
 | Press Representative | Aperture Public Relations, Boneau  Bryan Brown, Chris Boneau, Jessica Johnson, Matt Polk, Shanna Marcus |
 | Production Stage Manager | Mark Dobrow |
 | Stage Manager | Beverly Jenkins |

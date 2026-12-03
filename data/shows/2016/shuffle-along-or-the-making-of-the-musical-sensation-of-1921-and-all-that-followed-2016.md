@@ -437,7 +437,7 @@ people:
       name: "Noble Sissle"
       person_id: "85070"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Daryl Waters"
       person_id: "21371"
     - department: "music"
@@ -497,9 +497,9 @@ people:
       name: "Awpye Timpo"
       person_id: "pbp-awpyetimpo"
     - department: "direction"
-      role: "Assistant Director"
-      name: "Awoye Timpo"
-      person_id: "ibdbp-awoyetimpo"
+      role: "Associate Choreographed by"
+      name: "Marshall L. Davis Jr."
+      person_id: "pbp-marshallldavisjr"
     - department: "design"
       role: "costume designer"
       name: "Ann Roth"
@@ -601,31 +601,31 @@ people:
       name: "Natalie Young"
       person_id: "83865"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Evan Adamson"
       person_id: "pbp-evanadamson"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Jisun Kim"
       person_id: "55734"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Matthew Pachtman"
       person_id: "76749"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Vivien Leone"
       person_id: "108228"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Alex Neumann"
       person_id: "2527"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Antje Ellermann"
       person_id: "6288"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Ken Elliott"
       person_id: "63155"
   producers:
@@ -710,9 +710,6 @@ people:
     - role: "Executive Producer"
       name: "John Johnson"
       person_id: "57844"
-    - role: "Producer"
-      name: "Jay Alix & Una Jackman"
-      person_id: "ibdbp-jayalixunajackman"
   crew:
     - role: "general manager"
       name: "Joey+Parnes+Productions"
@@ -789,9 +786,21 @@ people:
     - role: "Press Representative"
       name: "Rick Miramontez"
       person_id: "93343"
+    - role: "Moving Light Programmer"
+      name: "Victor Seastone"
+      person_id: "107234"
+    - role: "Light Programmer"
+      name: "Michael Hill"
+      person_id: "ibdbp-michaelhill"
     - role: "General Manager"
       name: "Joey+Parnes+Productions"
       person_id: "56666"
+    - role: "Musical Coordinator"
+      name: "Seymour Red Press"
+      person_id: "99389"
+    - role: "Music Contractor"
+      name: "Seymour Red Press"
+      person_id: "99389"
     - role: "Casting"
       name: "Jordan Thaler, C.S.A."
       person_id: "ibdbp-jordanthalercsa"
@@ -1796,10 +1805,10 @@ No guest appearances recorded.
 | Conductor | Shelton Becton |
 | Lyricist | Noble Sissle |
 | Music Director | Shelton Becton |
-| Music orchestrated by | Daryl Waters |
 | Musical Director | Shelton Becton |
 | Musical Supervisor | Daryl Waters |
 | Orchestrations | Daryl Waters |
+| Orchestrator | Daryl Waters |
 | music supervision, arrangements, and orchestrations | Daryl Waters |
 | musical director | Shelton Becton |
 | songwriter | Noble Sissle |
@@ -1808,7 +1817,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Director | Awoye Timpo, Awpye Timpo |
+| Assistant Director | Awpye Timpo |
+| Associate Choreographed by | Marshall L. Davis Jr. |
 | Associate Choreographer | Marshall L. Davis Jr. |
 | Choreographer | Savion Glover |
 | Director | George C Wolfe |
@@ -1822,17 +1832,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Ken Elliott |
+| Assistant Lighting Design by | Ken Elliott |
 | Assistant Lighting Designer | Ken Elliott |
-| Assistant Scenic Design | Antje Ellermann |
+| Assistant Scenic Design by | Antje Ellermann |
 | Assistant Scenic Designer | Antje Ellermann |
-| Associate Costume Design | Matthew Pachtman |
+| Associate Costume Design by | Matthew Pachtman |
 | Associate Costume Designer | Matthew Pachtman |
-| Associate Lighting Design | Vivien Leone |
+| Associate Lighting Design by | Vivien Leone |
 | Associate Lighting Designer | Vivien Leone |
-| Associate Scenic Design | Evan Adamson, Jisun Kim |
+| Associate Scenic Design by | Evan Adamson, Jisun Kim |
 | Associate Scenic Designer | Evan Adamson, Jisun Kim |
-| Associate Sound Design | Alex Neumann |
+| Associate Sound Design by | Alex Neumann |
 | Associate Sound Designer | Alex Neumann |
 | Costume Design | Ann Roth |
 | Costume Designer | Ann Roth |
@@ -1856,7 +1866,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
-| Producer | Broadway+Across+America, Center Theatre Group, Color Mad Productions, Columbia Live Stage, Daryl Roth, Eli Bush, Heni Koenigsberg, Independent Presenters Network, Jay Alix & Una Jackman, Jay Alix &amp; Una Jackman, Jon B Platt, Len Blavatnik, Peter May, Roger Berlind, Roy Furman, Ruth Hendel, Scott M. Delman, Scott Rudin, Sonia Friedman, Spring Sirkin, The Araca Group, TulchinBartner Productions, William Berlind |
+| Producer | Broadway+Across+America, Center Theatre Group, Color Mad Productions, Columbia Live Stage, Daryl Roth, Eli Bush, Heni Koenigsberg, Independent Presenters Network, Jay Alix &amp; Una Jackman, Jon B Platt, Len Blavatnik, Peter May, Roger Berlind, Roy Furman, Ruth Hendel, Scott M. Delman, Scott Rudin, Sonia Friedman, Spring Sirkin, The Araca Group, TulchinBartner Productions, William Berlind |
 | executive producer | Sue Wagner |
 | producer | Columbia Live Stage |
 
@@ -1873,7 +1883,11 @@ No guest appearances recorded.
 | Dance Captain | Karissa Royster |
 | General Manager | Joey+Parnes+Productions |
 | General Press Representative | DKC/O&amp;M, Philip+Rinaldi+Publicity |
+| Light Programmer | Michael Hill |
+| Moving Light Programmer | Victor Seastone |
+| Music Contractor | Seymour Red Press |
 | Music Preparation | Emily Grishman, Katharine Edmonds |
+| Musical Coordinator | Seymour Red Press |
 | Press Representative | Andy Snyder, Jim Byk, Juliana Hannett, Maddy Ransom, Molly Barnett, Philip Rinaldi, Rick Miramontez, Scott Braun |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Lisa Dawn Cave |

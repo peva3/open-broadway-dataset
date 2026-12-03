@@ -105,19 +105,19 @@ people:
       name: "Brian Ronan"
       person_id: "12938"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Jacob Climer"
       person_id: "ibdbp-jacobclimer"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Dan Walker"
       person_id: "20766"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Mike Tracey"
       person_id: "pbp-miketracey"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Katherine DeNeve"
       person_id: "ibdbp-katherinedeneve"
   producers:
@@ -161,15 +161,15 @@ people:
     - role: "Production Photographer"
       name: "Rob DeMartin"
       person_id: "pbp-robdemartin"
+    - role: "Lighting Programmer"
+      name: "Anthony Pearson"
+      person_id: "6235"
     - role: "General Manager"
       name: "Thrill Hill Productions"
       person_id: "pbp-thrillhillproductions"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
-    - role: "Press Representative"
-      name: "DKC/O&M"
-      person_id: "ibdbp-dkcom"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -553,12 +553,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Scenic Design | Katherine DeNeve |
-| Associate Lighting Design | Dan Walker |
+| Assistant Scenic Design by | Katherine DeNeve |
+| Associate Lighting Design by | Dan Walker |
 | Associate Lighting Designer | Daniel L. Walker |
-| Associate Scenic Design | Jacob Climer |
+| Associate Scenic Design by | Jacob Climer |
 | Associate Scenic Designer | Jacob A Climer |
-| Associate Sound Design | Mike Tracey |
+| Associate Sound Design by | Mike Tracey |
 | Associate Sound Designer | Mike Tracey |
 | Lighting Design | Natasha Katz |
 | Lighting Designer | Natasha Katz |
@@ -585,7 +585,8 @@ No music credits recorded.
 | --- | --- |
 | General Manager | Benjamin Travis, Thrill Hill Productions |
 | General Press Representative | DKC/O&amp;M |
-| Press Representative | DKC/O&M, Marie Bshara, Rick Miramontez |
+| Lighting Programmer | Anthony Pearson |
+| Press Representative | Marie Bshara, Rick Miramontez |
 | Production Manager | Aurora Productions |
 | Production Photographer | Danny Clinch, Rob DeMartin |
 | Publicity/Media Relations | Shore Fire Media |

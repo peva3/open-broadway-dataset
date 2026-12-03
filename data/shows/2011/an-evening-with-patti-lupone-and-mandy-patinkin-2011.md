@@ -56,6 +56,10 @@ people:
       role: "Music Director"
       name: "Paul Ford"
       person_id: "87607"
+    - department: "music"
+      role: "Musical Director"
+      name: "Paul Ford"
+      person_id: "87607"
     - department: "writing"
       role: "conceiver"
       name: "Mandy Patinkin"
@@ -108,6 +112,26 @@ people:
       role: "Assistant Lighting Designer"
       name: "Cory Pattak"
       person_id: "19858"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jon Can Coskunses"
+      person_id: "59013"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Eric Cornwell"
+      person_id: "31135"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Daniel J. Gerhard"
+      person_id: "pbp-danieljgerhard"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Rod Lemmond"
+      person_id: "95261"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Cory Pattak"
+      person_id: "19858"
   producers:
     - role: "producer"
       name: "Jon B Platt"
@@ -158,12 +182,40 @@ people:
     - role: "Advertising and Marketing"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Moving Light Programmer"
+      name: "Sean Beach"
+      person_id: "99115"
+    - role: "General Manager"
+      name: "RichardsCliman Inc"
+      person_id: "93289"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Stage Manager"
+      name: "Laura Skolnik"
+      person_id: "pbp-lauraskolnik"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Press Associate"
+      name: "Christine Olver"
+      person_id: "17961"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "Piano"
       performer: "Paul Ford"
       person_id: "87607"
       chair: null
     - instrument: "Onstage Bass Player"
+      performer: "John Beal"
+      person_id: "56869"
+      chair: null
+    - instrument: "Bass"
       performer: "John Beal"
       person_id: "56869"
       chair: null
@@ -315,6 +367,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Music Director | Paul Ford |
+| Musical Director | Paul Ford |
 | musical director | Paul Ford |
 
 ## Direction and Choreography
@@ -329,11 +382,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design by | Cory Pattak |
 | Assistant Lighting Designer | Cory Pattak |
+| Associate Scenic Design by | Rod Lemmond |
 | Associate Scenic Designer | Rod Lemmond |
 | Costume Design | Jon Can Coskunses |
+| Costume Designer | Jon Can Coskunses |
 | Lighting Design | Eric Cornwell |
+| Lighting Designer | Eric Cornwell |
 | Sound Design | Daniel J. Gerhard |
+| Sound Designer | Daniel J. Gerhard |
 | costume designer | Jon Can Coskunses |
 | lighting designer | Eric Cornwell |
 | production designer | David Korins |
@@ -351,18 +409,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Advertising and Marketing | Serino Coyne |
 | Assistant Stage Manager | Laura Skolnik |
 | Company Manager | Jennifer Hindman Kemp |
-| Press Representative | Adrian Bryan Brown, Aperture Public Relations, Christine Olver, Susanne Tighe |
-| Production Manager | Eric Cornwell |
+| General Manager | RichardsCliman Inc |
+| Marketing | Serino Coyne |
+| Moving Light Programmer | Sean Beach |
+| Press Associate | Christine Olver |
+| Press Representative | Adrian Bryan Brown, Aperture Public Relations, Boneau  Bryan Brown, Christine Olver, Susanne Tighe |
+| Production Manager | Aurora Productions, Eric Cornwell |
 | Production Stage Manager | Matthew Aaron Stern |
+| Stage Manager | Laura Skolnik |
 | general manager richards / climan, inc. | Tamar Climan |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
+| Bass | John Beal |
 | Onstage Bass Player | John Beal |
 | Piano | Paul Ford |
 
@@ -424,4 +489,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/an-evening-with-patti-lupone-and-mandy-patinkin-ethel-barrymore-theatre-vault-0000013750): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/an-evening-with-patti-lupone-and-mandy-patinkin-490614): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

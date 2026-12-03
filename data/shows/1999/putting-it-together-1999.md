@@ -221,6 +221,10 @@ people:
       role: "Director"
       name: "Eric D Schaeffer"
       person_id: "31138"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Jodi Moccia"
+      person_id: "56192"
     - department: "design"
       role: "costume designer"
       name: "Bob Crowley"
@@ -354,9 +358,33 @@ people:
       name: "Wendall K Harrington"
       person_id: "109666"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Ed McCarthy"
       person_id: "26599"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Stephan Olson"
+      person_id: "101110"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Rory Powers"
+      person_id: "95897"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Jason Livingston"
+      person_id: "53153"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Tim Pritchard"
+      person_id: "104987"
+    - department: "design"
+      role: "Associate Projection Design by"
+      name: "Chelsea Pennebaker"
+      person_id: "17462"
+    - department: "design"
+      role: "Assistant Projection Design by"
+      name: "Michael Clark"
+      person_id: "78539"
     - department: "design"
       role: "Projection Programmer"
       name: "Paul Vershbow"
@@ -486,9 +514,18 @@ people:
     - role: "Kathie Lee Gifford's wardrobe by"
       name: "Donald Deal"
       person_id: "ibdbp-donalddeal"
+    - role: "Associate Production Manager"
+      name: "Jack Anderson"
+      person_id: "pbp-jackanderson"
+    - role: "Assistant Production Manager"
+      name: "Laura Eichholz"
+      person_id: "64897"
     - role: "Assistant to the General Manager"
       name: "Bill Klemm"
       person_id: "11179"
+    - role: "Vari*Lite Programmer"
+      name: "Robert Halliday"
+      person_id: "94201"
   orchestra:
     - instrument: "oboe/english horn"
       performer: "Elizabeth Kieronski"
@@ -810,6 +847,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Jodi Moccia |
 | Associate Choreographer | Jodi Moccia |
 | Associate Director | Jodi Moccia |
 | Center Theatre Group / Mark Taper Forum Artistic Director | Gordon Davidson |
@@ -824,12 +862,18 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Rory Powers |
+| Assistant Costume Design by | Rory Powers |
 | Assistant Lighting Design | Ed McCarthy, Jason Livingston |
+| Assistant Lighting Design by | Jason Livingston |
 | Assistant Projection Design | Michael Clark |
+| Assistant Projection Design by | Michael Clark |
 | Assistant Scenic Design | Stephan Olson |
+| Assistant Scenic Design by | Stephan Olson |
 | Assistant Sound Design | Tim Pritchard |
-| Associate Lighting Design | Ed McCarthy |
+| Assistant Sound Design by | Tim Pritchard |
+| Associate Lighting Design by | Ed McCarthy |
 | Associate Projection Design | Chelsea Pennebaker |
+| Associate Projection Design by | Chelsea Pennebaker |
 | Costume Design | Bob Crowley |
 | Costume Designer | Bob Crowley |
 | Lighting Design | Howard Harrison |
@@ -872,9 +916,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne |
+| Assistant Production Manager | Laura Eichholz |
 | Assistant Technical Production Manager | Laura Eichholz |
 | Assistant to the General Manager | Bill Klemm |
 | Associate General Manager | Allan Williams |
+| Associate Production Manager | Jack Anderson |
 | Associate Technical Production Manager | Jack Anderson |
 | Casting | Johnson Liff Associates |
 | Company Manager | Gillian Roth |
@@ -889,6 +935,7 @@ No guest appearances recorded.
 | Stage Manager | Robert Witherow, Susie Walsh |
 | Synthesizer Programmer | Bruce Samuels |
 | Technical Production Manager | Jake Bell, John H. Paull, III |
+| Vari*Lite Programmer | Robert Halliday |
 | assistant to the general manager | Bill Klemm |
 | associate general manager | Allan Williams |
 | casting | Johnson Liff Associates |

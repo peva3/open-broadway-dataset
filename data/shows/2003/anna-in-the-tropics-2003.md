@@ -136,6 +136,10 @@ people:
       role: "Writer"
       name: "Nilo Cruz"
       person_id: "84888"
+    - department: "writing"
+      role: "McCarter Theatre Center Dramaturg"
+      name: "Janice Paran"
+      person_id: "52999"
     - department: "direction"
       role: "assistant to the director"
       name: "Chris Wendell"
@@ -261,13 +265,37 @@ people:
       name: "Dan Moses Schreier"
       person_id: "20711"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Tom Watson"
       person_id: "105667"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Scenic Design by"
+      name: "Antje Ellermann"
+      person_id: "6288"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Leiko Fuseya"
+      person_id: "65829"
+    - department: "design"
+      role: "Assistant Costume Design by"
       name: "Michael McAleer"
       person_id: "78950"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Traci Klainer"
+      person_id: "106052"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "James Milkey"
+      person_id: "51919"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Anne McMills"
+      person_id: "5871"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "David Bullard"
+      person_id: "21571"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -674,16 +702,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Michael McAleer |
+| Assistant Costume Design by | Michael McAleer |
 | Assistant Costume Designer | Michael McAleer |
 | Assistant Lighting Design | Anne McMills, James Milkey |
+| Assistant Lighting Design by | Anne McMills, James Milkey |
 | Assistant Scenic Design | Antje Ellermann, Leiko Fuseya |
+| Assistant Scenic Design by | Antje Ellermann, Leiko Fuseya |
 | Associate Lighting Design | Traci Klainer |
+| Associate Lighting Design by | Traci Klainer |
 | Associate Sound Design | David Bullard |
+| Associate Sound Design by | David Bullard |
 | Costume Design | Anita Yavich |
 | Costume Designer | Anita Yavich |
 | Hair Design | Tom Watson |
-| Hair and Wig Design by | Tom Watson |
+| Hair and Wig Designer | Tom Watson |
 | Lighting Design | Peter Kaczorowski |
 | Lighting Designer | Peter Kaczorowski |
 | Scenic Designer | Robert Brill |

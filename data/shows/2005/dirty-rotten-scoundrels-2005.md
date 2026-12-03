@@ -553,7 +553,7 @@ people:
       name: "David Yazbek"
       person_id: "22440"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Harold Wheeler"
       person_id: "43476"
     - department: "music"
@@ -609,9 +609,9 @@ people:
       name: "Benjamin Endsley Klein"
       person_id: "9388"
     - department: "direction"
-      role: "Assistant Director"
-      name: "Benjamin Klein"
-      person_id: "ibdbp-benjaminklein"
+      role: "Associate Choreographed by"
+      name: "Denis Jones"
+      person_id: "22941"
     - department: "design"
       role: "sound designer"
       name: "ACME Sound Partners"
@@ -729,17 +729,45 @@ people:
       name: "ACME Sound Partners"
       person_id: "444"
     - department: "design"
-      role: "Sound Designer"
-      name: "Nevin Steinberg"
-      person_id: "84483"
-    - department: "design"
       role: "Make-up Designer"
       name: "Jorge Vargas"
       person_id: "59289"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Scenic Design by"
+      name: "Richard Jaris"
+      person_id: "92854"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Larry Gruber"
+      person_id: "64710"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Todd Ivins"
+      person_id: "ibdbp-toddivins"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Rachel Short Janocko"
+      person_id: "pbp-rachelshortjanocko"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Daniel Kuchar"
+      person_id: "20973"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Sky Switser"
+      person_id: "100399"
+    - department: "design"
+      role: "Associate Lighting Design by"
       name: "Philip Rosenberg"
       person_id: "89833"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Patricia Nichols"
+      person_id: "87071"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Jeffrey Yoshi Lee"
+      person_id: "54371"
   producers:
     - role: "executive producer"
       name: "Aldo Scrofani"
@@ -937,6 +965,12 @@ people:
     - role: "Dance Captain"
       name: "Roxane Barlow"
       person_id: "96457"
+    - role: "Moving Lights Programmer"
+      name: "Timothy F Rogers"
+      person_id: "105052"
+    - role: "Assistant Company Manager"
+      name: "Dina Steinberg"
+      person_id: "23597"
     - role: "Casting"
       name: "Bernard Telsey Casting, Inc."
       person_id: "ibdbp-bernardtelseycastinginc"
@@ -2191,9 +2225,9 @@ No guest appearances recorded.
 | Incidental Music Arrangements | Ted Sperling |
 | Incidental Music Arrangements by | Ted Sperling |
 | Lyricist | David Yazbek |
-| Music orchestrated by | Harold Wheeler |
 | Musical Director | Ted Sperling |
 | Orchestrations | Harold Wheeler |
+| Orchestrator | Harold Wheeler |
 | Vocal Arrangements | David Yazbek, Ted Sperling |
 | Vocal arrangements by | David Yazbek, Ted Sperling |
 | associate conductor | Jan Rosenberg |
@@ -2207,7 +2241,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Director | Benjamin Endsley Klein, Benjamin Klein |
+| Assistant Director | Benjamin Endsley Klein |
+| Associate Choreographed by | Denis Jones |
 | Associate Choreographer | Denis Jones |
 | Choreographer | Jerry Mitchell |
 | Director | Jack O'Brien |
@@ -2220,11 +2255,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Design | Patricia Nichols |
+| Assistant Lighting Design by | Patricia Nichols |
 | Assistant Scenic Design | Daniel Kuchar, Larry Gruber, Rachel Short Janocko, Todd Ivins |
+| Assistant Scenic Design by | Daniel Kuchar, Larry Gruber, Rachel Short Janocko, Todd Ivins |
 | Assistant Sound Design | Jeffrey Yoshi Lee |
+| Assistant Sound Design by | Jeffrey Yoshi Lee |
 | Associate Costume Design | Sky Switser |
-| Associate Lighting Design | Philip Rosenberg, Philip S Rosenberg |
+| Associate Costume Design by | Sky Switser |
+| Associate Lighting Design | Philip S Rosenberg |
+| Associate Lighting Design by | Philip Rosenberg |
 | Associate Scenic Design | Richard Jaris |
+| Associate Scenic Design by | Richard Jaris |
 | Costume Design | Gregg Barnes |
 | Costume Designer | Gregg Barnes |
 | Lighting Design | Kenneth Posner |
@@ -2234,7 +2275,7 @@ No guest appearances recorded.
 | Scenic Design | David Rockwell |
 | Scenic Designer | David Rockwell |
 | Sound Design | ACME Sound Partners |
-| Sound Designer | ACME Sound Partners, Nevin Steinberg |
+| Sound Designer | ACME Sound Partners |
 | assistant lighting designer | Patricia Nichols |
 | assistant scenic designer | Daniel Kuchar |
 | associate costume designer | Sky Switser |
@@ -2262,6 +2303,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Spot Design, SpotCo |
+| Assistant Company Manager | Dina Steinberg |
 | Assistant Stage Manager | Dana Williams |
 | Casting | Bernard Telsey, Bernard Telsey Casting, Inc. |
 | Company Manager | Dina Steinberg, Matthew Lambert |
@@ -2269,6 +2311,7 @@ No guest appearances recorded.
 | General Manager | The Charlotte Wilcox Company |
 | General Press Representative | Barlow Hartman |
 | Marketing | Margery Singer Company |
+| Moving Lights Programmer | Timothy F Rogers |
 | Music Preparation | Emily Grishman Music Preparation |
 | Musical Coordinator | Howard Joines |
 | Press Representative | Barlow Hartman Public Relations, John Barlow, Jon Dimond, Michael Hartman, Rick Miramontez |

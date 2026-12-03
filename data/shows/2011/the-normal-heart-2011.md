@@ -285,23 +285,23 @@ people:
       name: "Batwin & Robin Productions, Inc."
       person_id: "ibdbp-batwinrobinproductionsinc"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Richard Jaris"
       person_id: "92854"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "David Kaley"
       person_id: "21897"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Michael P Jones"
       person_id: "79038"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "David Sanderson"
       person_id: "22248"
     - department: "design"
-      role: "Associate Projection Design"
+      role: "Associate Projection Design by"
       name: "Bob Peterson"
       person_id: "12116"
   producers:
@@ -399,16 +399,25 @@ people:
     - role: "Advertising & New Media Marketing"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
-    - role: "Press Representative"
-      name: "O+M Co"
-      person_id: "85596"
-    - role: "Advertising & New Media Marketing Associate"
+    - role: "Video Programmer"
+      name: "Paul Vershbow"
+      person_id: "88064"
+    - role: "Technical Supervisor"
+      name: "Colleen Houlehen"
+      person_id: "ibdbp-colleenhoulehen"
+    - role: "Technical Supervisor"
+      name: "Kaitlyn Anderson"
+      person_id: "ibdbp-kaitlynanderson"
+    - role: "New Media Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "New Media Marketing Associate"
       name: "Jim Glaub"
       person_id: "pbp-jimglaub"
-    - role: "Advertising & New Media Marketing Associate"
+    - role: "New Media Marketing Associate"
       name: "Whitney Manalio Creighton"
       person_id: "ibdbp-whitneymanaliocreighton"
-    - role: "Advertising & New Media Marketing Associate"
+    - role: "New Media Marketing Associate"
       name: "Mark Seeley"
       person_id: "ibdbp-markseeley"
   orchestra: []
@@ -856,15 +865,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Costume Design | David Kaley |
+| Associate Costume Design by | David Kaley |
 | Associate Costume Designer | David Kaley |
-| Associate Lighting Design | Michael P Jones |
+| Associate Lighting Design by | Michael P Jones |
 | Associate Lighting Designer | Michael Jones |
-| Associate Projection Design | Bob Peterson |
+| Associate Projection Design by | Bob Peterson |
 | Associate Projection Designer | Bob Peterson |
-| Associate Scenic Design | Richard Jaris |
+| Associate Scenic Design by | Richard Jaris |
 | Associate Scenic Designer | Richard Jaris |
-| Associate Sound Design | David Sanderson |
+| Associate Sound Design by | David Sanderson |
 | Associate Sound Designer | David Sanderson |
 | Costume Design | Martin Pakledinaz |
 | Costume Designer | Martin Pakledinaz |
@@ -901,16 +910,18 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising & New Media Marketing | Serino Coyne |
-| Advertising & New Media Marketing Associate | Jim Glaub, Mark Seeley, Whitney Manalio Creighton |
 | Casting | Telsey + Company |
 | Company Manager | Ron Gubin |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | DKC/O&amp;M |
 | Marketing | Serino Coyne |
-| Press Representative | Andy Snyder, Molly Barnett, O+M Co, Rick Miramontez, Sam Corbett |
+| New Media Marketing | Serino Coyne |
+| New Media Marketing Associate | Jim Glaub, Mark Seeley, Whitney Manalio Creighton |
+| Press Representative | Andy Snyder, Molly Barnett, Rick Miramontez, Sam Corbett |
 | Production Stage Manager | Karen Armstrong |
 | Stage Manager | Matthew Farrell |
-| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
+| Technical Supervisor | Colleen Houlehen, Kaitlyn Anderson, Peter Fulbright, Tech Production Services, Inc. |
+| Video Programmer | Paul Vershbow |
 | casting | Telsey + Company |
 | company manager | Ron Gubin |
 | general manager | Ltd. 101 Productions |

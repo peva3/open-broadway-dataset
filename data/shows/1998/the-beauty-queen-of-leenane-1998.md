@@ -196,7 +196,7 @@ people:
       name: "Peter J Fitzgerald"
       person_id: "89241"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Neil Austin"
       person_id: "84098"
   producers:
@@ -979,7 +979,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Lighting Design | Neil Austin |
+| Associate Lighting Design by | Neil Austin |
 | Associate Lighting Designer | Neil Austin |
 | Costume Design | Francis O'Connor |
 | Costume Designer | Francis O'Connor |

@@ -176,11 +176,11 @@ people:
       name: "Santiago"
       person_id: "98587"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Aaron Sporer"
       person_id: "505"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Jonathan Solari"
       person_id: "59202"
   producers:
@@ -266,9 +266,6 @@ people:
     - role: "Press Representative"
       name: "Jim Randolph"
       person_id: "55541"
-    - role: "Press Representative"
-      name: "Bill Evans +Associates"
-      person_id: "11121"
     - role: "Advertising"
       name: "Jim Weiner"
       person_id: "55588"
@@ -495,8 +492,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Jonathan Solari |
-| Assistant Lighting Design | Aaron Sporer |
+| Assistant Costume Design by | Jonathan Solari |
+| Assistant Lighting Design by | Aaron Sporer |
 | Assistant Lighting Designer | Aaron Sporer |
 | Associate Video Designer | Kevin Frech, Marc Gamboa |
 | Costume Design | Santiago |
@@ -534,7 +531,7 @@ No music credits recorded.
 | General Manager | Morer/Bowman Productions |
 | General Press Representative | Bill Evans &amp; Associates, Jim Randolph |
 | Marketing | Jim Weiner, Weiner Associates |
-| Press Representative | Bill Evans +Associates, Jim Randolph, Susie Albin, Trina Bardusco |
+| Press Representative | Jim Randolph, Susie Albin, Trina Bardusco |
 | Production Stage Manager | Arabella Powell |
 | Stage Manager | Pat Sosnow |
 | casting | Elsie Stark |

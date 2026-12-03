@@ -413,11 +413,11 @@ people:
       name: "Don Schlitz"
       person_id: "24100"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Michael Starobin"
       person_id: "79203"
     - department: "music"
-      role: "Dance and incidental music by"
+      role: "Incidental Music by"
       name: "David Krane"
       person_id: "21932"
     - department: "writing"
@@ -484,6 +484,10 @@ people:
       role: "Additional Choreography by"
       name: "Jodi Moccia"
       person_id: "56192"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Rommy Sandhu"
+      person_id: "95588"
     - department: "design"
       role: "costume designer"
       name: "\"i\" Anthony Powell"
@@ -605,49 +609,17 @@ people:
       name: "Heidi Ettinger"
       person_id: "44926"
     - department: "design"
-      role: "Associate Scenic Design"
-      name: "Richard Jaris"
-      person_id: "92854"
-    - department: "design"
-      role: "Assistant Scenic Design"
-      name: "Curtis Wallin"
-      person_id: "20147"
-    - department: "design"
-      role: "Assistant Scenic Design"
-      name: "Bryan Johnson"
-      person_id: "13302"
-    - department: "design"
       role: "Costume Designer"
       name: "Anthony Powell"
       person_id: "6241"
-    - department: "design"
-      role: "Associate Costume Design"
-      name: "Scott Traugott"
-      person_id: "99074"
-    - department: "design"
-      role: "Assistant Costume Design"
-      name: "Cory Ching"
-      person_id: "19853"
     - department: "design"
       role: "Lighting Designer"
       name: "Kenneth Posner"
       person_id: "63422"
     - department: "design"
-      role: "Associate Lighting Design"
-      name: "Douglas Cox"
-      person_id: "25653"
-    - department: "design"
-      role: "Assistant Lighting Design"
-      name: "Michele Disco"
-      person_id: "79377"
-    - department: "design"
       role: "Sound Designer"
       name: "Lew Mead"
       person_id: "66960"
-    - department: "design"
-      role: "Assistant Sound Design"
-      name: "Charles Vorce"
-      person_id: "17086"
     - department: "design"
       role: "Hair Designer"
       name: "David Brian Brown"
@@ -656,6 +628,38 @@ people:
       role: "Make-up Designer"
       name: "Randy Mercer"
       person_id: "91382"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Richard Jaris"
+      person_id: "92854"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Scott Traugott"
+      person_id: "99074"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Douglas Cox"
+      person_id: "25653"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Curtis Wallin"
+      person_id: "20147"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Bryan Johnson"
+      person_id: "13302"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Cory Ching"
+      person_id: "19853"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Michele Disco"
+      person_id: "79377"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Charles Vorce"
+      person_id: "17086"
   producers:
     - role: "producer"
       name: "WattDobie Productions"
@@ -775,12 +779,15 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Automated Lighting Programmer"
+      name: "Paul J Sonnleitner"
+      person_id: "87715"
     - role: "Production Manager"
       name: "Arthur Siccardi"
       person_id: "7303"
-    - role: "Assistant Stage Manager"
-      name: "Scott Rollison"
-      person_id: "99049"
+    - role: "Music Contractor"
+      name: "Ronald Sell"
+      person_id: "95810"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -921,6 +928,10 @@ people:
       performer: "Martha Hyde"
       person_id: "pbp-marthahyde"
       chair: null
+    - instrument: "Concert Master"
+      performer: "Marilyn Reynolds"
+      person_id: "73871"
+      chair: null
     - instrument: "Violin"
       performer: "Marilyn Reynolds"
       person_id: "73871"
@@ -928,6 +939,10 @@ people:
     - instrument: "Viola"
       performer: "Shelly Holland Moritz"
       person_id: "99734"
+      chair: null
+    - instrument: "Cello"
+      performer: "Deborah Assael"
+      person_id: "22662"
       chair: null
   replacements: []
   guest_appearances: []
@@ -1281,12 +1296,12 @@ No guest appearances recorded.
 | Associate Conductor | Nicholas Archer |
 | Composer | Don Schlitz |
 | Conductor | Paul Gemignani |
-| Dance and incidental music by | David Krane |
 | Incidental Music | David Krane |
+| Incidental Music by | David Krane |
 | Lyricist | Don Schlitz |
 | Music Orchestrations | Michael Starobin |
-| Music orchestrated by | Michael Starobin |
 | Musical Director | Paul Gemignani |
+| Orchestrator | Michael Starobin |
 | associate conductor | Nicholas Archer |
 | lyricist | Don Schlitz |
 | musical director | Paul Gemignani |
@@ -1300,6 +1315,7 @@ No guest appearances recorded.
 | Additional Choreography by | Jodi Moccia |
 | Assistant Director | Darren Katz |
 | Assistant Fight Director | David DeBesse |
+| Associate Choreographed by | Rommy Sandhu |
 | Associate Choreographer | Rommy Sandhu |
 | Choreographer | David Marques |
 | Director | Scott Ellis |
@@ -1314,19 +1330,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Cory Ching |
+| Assistant Costume Design by | Cory Ching |
 | Assistant Costume Designer | Cory Ching |
-| Assistant Lighting Design | Michele Disco |
+| Assistant Lighting Design by | Michele Disco |
 | Assistant Lighting Designer | Michele Disco |
-| Assistant Scenic Design | Bryan Johnson, Curtis Wallin |
+| Assistant Scenic Design by | Bryan Johnson, Curtis Wallin |
 | Assistant Set Designer | Bryan Johnson, Curtis Wallin |
-| Assistant Sound Design | Charles Vorce |
+| Assistant Sound Design by | Charles Vorce |
 | Assistant Sound Designer | Charles Vorce |
-| Associate Costume Design | Scott Traugott |
+| Associate Costume Design by | Scott Traugott |
 | Associate Costume Designer | Scott Traugott |
-| Associate Lighting Design | Douglas Cox |
+| Associate Lighting Design by | Douglas Cox |
 | Associate Lighting Designer | Douglas Cox |
-| Associate Scenic Design | Richard Jaris |
+| Associate Scenic Design by | Richard Jaris |
 | Associate Set Designer | Richard Jaris |
 | Costume Design | Anthony Powell |
 | Costume Designer | Anthony Powell |
@@ -1367,8 +1383,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
-| Assistant Stage Manager | Scott Rollison, Scott Taylor Rollison |
+| Assistant Stage Manager | Scott Taylor Rollison |
 | Associate Company Manager | Shelley Ott |
+| Automated Lighting Programmer | Paul J Sonnleitner |
 | Casting | Jim Carnahan |
 | Company Manager | Sean Free |
 | Dance Captain | Elise Santora |
@@ -1377,6 +1394,7 @@ No guest appearances recorded.
 | General Manager | Devin Keudell |
 | General Press Representative | Aperture Public Relations |
 | Marketing | TMG - The Marketing Group, The Marketing Group |
+| Music Contractor | Ronald Sell |
 | Musical Coordinator | Ronald Sell |
 | Press Associate | Amy Jacobs |
 | Press Representative | Adrian Bryan Brown, Amy Jacobs, Boneau  Bryan Brown |
@@ -1406,7 +1424,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Bass | Kermit Driscoll |
-| Cello | Deborah Assaael |
+| Cello | Deborah Assaael, Deborah Assael |
+| Concert Master | Marilyn Reynolds |
 | Drums | Larry Lelli |
 | French Horn | Lawrence DiBello |
 | Guitar | Andrew Schwartz, Gordon Titcomb, Greg Utzig |

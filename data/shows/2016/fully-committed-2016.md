@@ -137,19 +137,19 @@ people:
       name: "Darron L West"
       person_id: "21339"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Erica Hemminger"
       person_id: "31299"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Wilburn Bonnell"
       person_id: "109849"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Charles Coes"
       person_id: "16096"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Matt Hubbs"
       person_id: "76591"
   producers:
@@ -217,6 +217,9 @@ people:
     - role: "Production Photographer"
       name: "Joan Marcus"
       person_id: "55972"
+    - role: "Moving Light Programmer"
+      name: "Sean Beach"
+      person_id: "99115"
     - role: "General Manager"
       name: "321 Theatrical Management"
       person_id: "88"
@@ -226,16 +229,13 @@ people:
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
-    - role: "Press Representative"
-      name: "Polk  Co"
-      person_id: "90270"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
     - role: "Marketing"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
-    - role: "Website & Interactive Marketing"
+    - role: "Interactive Marketing"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
   orchestra: []
@@ -476,11 +476,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Lighting Design | Wilburn Bonnell |
+| Associate Lighting Design by | Wilburn Bonnell |
 | Associate Lighting Designer | Wilburn Bonnell |
-| Associate Scenic Design | Erica Hemminger |
+| Associate Scenic Design by | Erica Hemminger |
 | Associate Scenic Designer | Erica Hemminger |
-| Associate Sound Design | Charles Coes, Matt Hubbs |
+| Associate Sound Design by | Charles Coes, Matt Hubbs |
 | Associate Sound Designer | Charles Coes, Matthew Hubbs |
 | Costume Design | Sarah Laux |
 | Costume Designer | Sarah Laux |
@@ -514,14 +514,15 @@ No music credits recorded.
 | Dialect Coach | Kate Wilson |
 | General Manager | 321 Theatrical Management |
 | General Press Representative | Polk &amp; Co. |
+| Interactive Marketing | SPOTCo, Inc. |
 | Marketing | SPOTCo, Inc. |
-| Press Representative | Jeffrey Fauver, Lauren Murphy, Matt Polk, Polk  Co, Tom D'Ambrosio |
+| Moving Light Programmer | Sean Beach |
+| Press Representative | Jeffrey Fauver, Lauren Murphy, Matt Polk, Tom D'Ambrosio |
 | Production Manager | Juniper Street Productions |
 | Production Photographer | Joan Marcus |
 | Production Properties Supervisor | Mike Pilipski |
 | Production Stage Manager | Beverly Jenkins |
 | Stage Manager | Michael Rico Cohen |
-| Website & Interactive Marketing | SPOTCo, Inc. |
 | general manager | 321 Theatrical Management |
 
 ## Orchestra

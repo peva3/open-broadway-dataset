@@ -372,6 +372,72 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Alexis Carra"
+      person_id: "2803"
+      covers: null
+      start: null
+      end: null
+    - character: "Herman"
+      performer: "Manuel Herrera"
+      person_id: "71916"
+      covers: null
+      start: null
+      end: null
+    - character: "Ursula"
+      performer: "Corinne McFadden"
+      person_id: "19775"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "James Kinney"
+      person_id: "51754"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jonathan Ritter"
+      person_id: "59185"
+      covers: null
+      start: null
+      end: null
+    - character: "Ursula"
+      performer: "Joey Dowling"
+      person_id: "56653"
+      covers: null
+      start: null
+      end: null
+    - character: "Helene"
+      performer: "Kisha Howard"
+      person_id: "63955"
+      covers: null
+      start: null
+      end: null
+    - character: "Vittorio Vidal"
+      performer: "Eric Sciotto"
+      person_id: "31248"
+      covers: null
+      start: null
+      end: null
+    - character: "Helene"
+      performer: "LaQuet Sharnell"
+      person_id: "64472"
+      covers: null
+      start: null
+      end: null
+    - character: "Helene"
+      performer: "Nicole Snelson"
+      person_id: "ibdbp-nicolesnelson"
+      covers: null
+      start: null
+      end: null
+    - character: "Nickie"
+      performer: "Amanda Watkins"
+      person_id: "4206"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -423,6 +489,22 @@ people:
       role: "Additional Music and Vocal Arrangements"
       name: "Michael Rafter"
       person_id: "79089"
+    - department: "music"
+      role: "Composer"
+      name: "Cy Coleman"
+      person_id: "20159"
+    - department: "music"
+      role: "Lyricist"
+      name: "Dorothy Fields"
+      person_id: "25071"
+    - department: "music"
+      role: "Musical Director"
+      name: "Donald York"
+      person_id: "24412"
+    - department: "music"
+      role: "Additional Musical and Vocal Arrangements by"
+      name: "Michael Rafter"
+      person_id: "79089"
     - department: "writing"
       role: "conceiver"
       name: "Bob Fosse"
@@ -435,6 +517,10 @@ people:
       role: "source material (based on screenplay)"
       name: "Tullio Pinelli"
       person_id: "106309"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Neil Simon"
+      person_id: "84165"
     - department: "direction"
       role: "associate choreographer"
       name: "Corinne McFadden"
@@ -471,6 +557,14 @@ people:
       role: "Associate Choreographer"
       name: "Corinne McFadden Herrera"
       person_id: "pbp-corinnemcfaddenherrera"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Ted Banfalvi"
+      person_id: "pbp-tedbanfalvi"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Corinne McFadden"
+      person_id: "19775"
     - department: "design"
       role: "make-up designer"
       name: "Angelina Avallone"
@@ -587,6 +681,70 @@ people:
       role: "Assistant Lighting Designer"
       name: "Jen Schriever"
       person_id: "54397"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Orit Carroll"
+      person_id: "ibdbp-oritcarroll"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Lauren Alvarez"
+      person_id: "65057"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Tal Goldin"
+      person_id: "pbp-talgoldin"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Bryan Johnson"
+      person_id: "13302"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Martha Bromelmeier"
+      person_id: "75048"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Rachel Attridge"
+      person_id: "90824"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Charlie Pennebaker"
+      person_id: "17226"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Rachel Eichorn"
+      person_id: "90838"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Jennifer Schriever"
+      person_id: "54603"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Anthony Smolenski"
+      person_id: "6266"
   producers:
     - role: "executive producer"
       name: "Alecia Parker"
@@ -727,6 +885,39 @@ people:
     - role: "Stage Manager"
       name: "Bryan Landrine"
       person_id: "13303"
+    - role: "Moving Lights Programmer"
+      name: "David Arch"
+      person_id: "21499"
+    - role: "Production Supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
+    - role: "Stage Manager"
+      name: "Stephen R Gruse"
+      person_id: "101378"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Press Representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "Press Representative"
+      name: "Dennis Crowley"
+      person_id: "23021"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "V.P. World Wide Marketing"
+      name: "Scott Moore"
+      person_id: "99028"
+    - role: "Website/Internet Marketing"
+      name: "Situation Marketing"
+      person_id: "100363"
+    - role: "Website/Internet Marketing"
+      name: "Damian Bazadona"
+      person_id: "ibdbp-damianbazadona"
+    - role: "Website/Internet Marketing"
+      name: "Ian Bennett"
+      person_id: "ibdbp-ianbennett"
   orchestra:
     - instrument: "bass"
       performer: "Bill Holcomb"
@@ -843,6 +1034,42 @@ people:
     - instrument: "Violin"
       performer: "Cecelia Hobbs Gardner"
       person_id: "15554"
+      chair: null
+    - instrument: "Keyboard Programmer"
+      performer: "Karl Mansfield"
+      person_id: "61917"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Don Downs"
+      person_id: "23949"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Glenn Drewes"
+      person_id: "40962"
+      chair: null
+    - instrument: "Trombones"
+      performer: "Keith O'Quinn"
+      person_id: "63007"
+      chair: null
+    - instrument: "Trombones"
+      performer: "Jeffrey Nelson"
+      person_id: "54332"
+      chair: null
+    - instrument: "Drums"
+      performer: "David Ratajczak"
+      person_id: "22184"
+      chair: null
+    - instrument: "Violins"
+      performer: "Mineko Yajima"
+      person_id: "80233"
+      chair: null
+    - instrument: "Violins"
+      performer: "Cecelia Hobbs Gardner"
+      person_id: "15554"
+      chair: null
+    - instrument: "Violins"
+      performer: "Jonathan Dinklage"
+      person_id: "59119"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1394,12 +1621,23 @@ Roles are alphabetical; the source does not preserve billing order.
 | Charity Hope Valentine | Charlotte d'Amboise | Understudy/Swing |
 | Charity Hope Valentine | Dylis Croman | Understudy/Swing |
 | Helene | Anika Ellis | Understudy/Swing |
+| Helene | Kisha Howard | Understudy/Swing |
+| Helene | LaQuet Sharnell | Understudy/Swing |
+| Helene | Nicole Snelson | Understudy/Swing |
+| Herman | Manuel Herrera | Understudy/Swing |
+| Nickie | Amanda Watkins | Understudy/Swing |
 | Nickie | Joyce Chittick | Understudy/Swing |
 | Oscar Lindquist | Timothy Edward Smith | Understudy/Swing |
 | Swing | Alexis Ann Carra | Understudy/Swing |
 | Swing | Reginald Holden Jennings | Understudy/Swing |
+| Understudy/Swing | Alexis Carra | Understudy/Swing |
+| Understudy/Swing | James Kinney | Understudy/Swing |
+| Understudy/Swing | Jonathan Ritter | Understudy/Swing |
+| Ursula | Corinne McFadden | Understudy/Swing |
+| Ursula | Joey Dowling | Understudy/Swing |
 | Ursula | Corinne McFadden Herrera | Understudy/Swing |
 | Vittorio Vidal | Bob Gaynor | Understudy/Swing |
+| Vittorio Vidal | Eric Sciotto | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1424,9 +1662,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Music and Vocal Arrangements | Michael Rafter |
+| Additional Musical and Vocal Arrangements by | Michael Rafter |
 | Associate Conductor | John Samorian |
+| Composer | Cy Coleman |
 | Conductor | Donald York |
+| Lyricist | Dorothy Fields |
 | Music Director | Donald York |
+| Musical Director | Donald York |
 | Orchestrator | Don Sebesky |
 | associate conductor | John Samorian |
 | composer | Cy Coleman |
@@ -1440,6 +1682,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Corinne McFadden, Ted Banfalvi |
 | Associate Choreographer | Corinne McFadden Herrera, Ted Banfalvi |
 | Associate Director | Marc Bruni |
 | Choreographer | Wayne Cilento |
@@ -1453,19 +1696,32 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design by | Rachel Attridge |
 | Assistant Costume Designer | Rachel Attridge |
+| Assistant Lighting Design by | Jennifer Schriever, Rachel Eichorn |
 | Assistant Lighting Designer | Jen Schriever, Rachel Eichorn |
+| Assistant Scenic Design by | Bryan Johnson, Lauren Alvarez, Tal Goldin |
 | Assistant Scenic Designer | Bryan Johnson, Lauren Alvarez, Tal Goldin |
+| Associate Costume Design by | Martha Bromelmeier |
 | Associate Costume Designer | Martha Bromelmeier |
+| Associate Lighting Design by | Charlie Pennebaker |
 | Associate Lighting Designer | Charles Pennebaker |
+| Associate Scenic Design by | Orit Carroll |
 | Associate Scenic Designer | Orit Jacoby Carroll |
+| Associate Sound Design by | Anthony Smolenski |
 | Associate Sound Designer | Tony Smolenski IV |
 | Costume Design | William Ivey Long |
+| Costume Designer | William Ivey Long |
 | Hair Design | Paul Huntley |
+| Hair Designer | Paul Huntley |
 | Lighting Design | Brian MacDevitt |
+| Lighting Designer | Brian MacDevitt |
 | Make-Up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
 | Scenic Design | Scott Pask |
+| Scenic Designer | Scott Pask |
 | Sound Design | Peter Hylenski |
+| Sound Designer | Peter Hylenski |
 | assistant costume designer | Rachel Attridge |
 | assistant lighting designer | Jennifer Schriever |
 | assistant scenic designer | Bryan Johnson |
@@ -1496,7 +1752,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Jeff Klein |
 | Assistant Stage Manager | Stephen R Gruse |
 | Associate General Manager | Michael Buchanan |
@@ -1505,14 +1761,16 @@ No guest appearances recorded.
 | Dance Captain | Reginald Holden Jennings |
 | General Manager | BJ Holt |
 | Marketing Manager | Ken Sperr |
+| Moving Lights Programmer | David Arch |
 | Music Copyist | Kaye Houston Music |
+| Musical Coordinator | John Miller |
 | Press Associate | Dennis Crowley, Ryan Ratelle |
-| Press Representative | Barlow Hartman |
+| Press Representative | Barlow Hartman, Barlow Hartman Public Relations, Dennis Crowley |
 | Production Stage Manager | David O'Brien |
-| Production Supervisor | Arthur P Siccardi |
-| Stage Manager | Beverly Jenkins, Bryan Landrine |
-| V.P. World Wide Marketing | Scott A Moore |
-| Website/Internet Marketing | Situation Interactive |
+| Production Supervisor | Arthur P Siccardi, Arthur Siccardi |
+| Stage Manager | Beverly Jenkins, Bryan Landrine, Stephen R Gruse |
+| V.P. World Wide Marketing | Scott A Moore, Scott Moore |
+| Website/Internet Marketing | Damian Bazadona, Ian Bennett, Situation Interactive, Situation Marketing |
 | advertising | Inc. Spotco |
 | assistant company manager | Jeff Klein |
 | associate general manager | "ii" Michael Buchanan |
@@ -1536,15 +1794,19 @@ No guest appearances recorded.
 | --- | --- |
 | Bass | Bill Holcomb |
 | Cello | Stephanie Cummins |
-| Drums | Dave Ratajczak |
+| Drums | Dave Ratajczak, David Ratajczak |
 | French Horn | Brad Gemeinhardt |
 | Guitar | Ed Hamilton |
+| Keyboard Programmer | Karl Mansfield |
 | Keyboards | John Samorian |
 | Percussion | Charles Descarfino |
 | Reeds | Chuck Wilson, Roger Rosenberg, Tom Christensen, Walt Weiskopf |
 | Trombone | Jeffrey Nelson, Keith O'Quinn |
+| Trombones | Jeffrey Nelson, Keith O'Quinn |
 | Trumpet | Don Downs, Glenn Drewes |
+| Trumpets | Don Downs, Glenn Drewes |
 | Violin | Cecelia Hobbs Gardner, Jonathan Dinklage, Mineko Yajima |
+| Violins | Cecelia Hobbs Gardner, Jonathan Dinklage, Mineko Yajima |
 | bass | Bill Holcomb |
 | cello | Stephanie Cummins |
 | drums | David Ratajczak |
@@ -1634,6 +1896,7 @@ After being trapped in a broken elevator, Oscar and Charity are finally rescued 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sweet Charity](https://en.wikipedia.org/wiki/Sweet_Charity) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/sweet-charity-al-hirschfeld-theatre-vault-0000008205): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/sweet-charity-378059): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -53,7 +53,7 @@ people:
       note: null
     - character: "Judy Sears"
       performer: "Danielle Campbell"
-      person_id: "pbp-daniellecampbell"
+      person_id: "ibdbp-daniellecampbell"
       billing: null
       start: null
       end: null

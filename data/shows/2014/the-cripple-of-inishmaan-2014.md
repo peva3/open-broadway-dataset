@@ -268,19 +268,19 @@ people:
       name: "Campbell Young"
       person_id: "14109"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Tim Mackabee"
       person_id: "ibdbp-timmackabee"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Amanda Seymour"
       person_id: "pbp-amandaseymour"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Gina Scherr"
       person_id: "40603"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Chris Cronin"
       person_id: "17689"
   producers:
@@ -329,9 +329,6 @@ people:
     - role: "Producer"
       name: "L.T.D. Productions Inc."
       person_id: "ibdbp-ltdproductionsinc"
-    - role: "Associate Producer"
-      name: "Just For Laughs"
-      person_id: "ibdbp-justforlaughs"
   crew:
     - role: "general manager"
       name: "Ltd. 101 Productions"
@@ -378,6 +375,9 @@ people:
     - role: "Marketing and Interactive"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Lighting Programmer"
+      name: "Michael Hill"
+      person_id: "ibdbp-michaelhill"
     - role: "General Manager"
       name: "101 Productions, Ltd."
       person_id: "pbp-101productionsltd"
@@ -387,6 +387,12 @@ people:
     - role: "U.K. Casting"
       name: "Anne McNulty CDG"
       person_id: "5873"
+    - role: "Dialect Coach"
+      name: "Penny Dyer"
+      person_id: "88775"
+    - role: "Vocal Coach"
+      name: "Penny Dyer"
+      person_id: "88775"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -826,13 +832,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Costume Design | Amanda Seymour |
+| Associate Costume Design by | Amanda Seymour |
 | Associate Costume Designer | Amanda Seymour |
-| Associate Lighting Design | Gina Scherr |
+| Associate Lighting Design by | Gina Scherr |
 | Associate Lighting Designer | Gina Scherr |
-| Associate Scenic Design | Tim Mackabee |
+| Associate Scenic Design by | Tim Mackabee |
 | Associate Scenic Designer | Timothy R Mackabee |
-| Associate Sound Design | Chris Cronin |
+| Associate Sound Design by | Chris Cronin |
 | Associate Sound Designer | Christopher Cronin |
 | Costume Design | Christopher Oram |
 | Costume Designer | Christopher Oram |
@@ -852,7 +858,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Just For Laughs, Just+For+Laughs+Theatricals |
+| Associate Producer | Just+For+Laughs+Theatricals |
 | Producer | Arielle Tepper, Arielle Tepper Madover, L.T.D. Productions, L.T.D. Productions Inc., Martin McCallum, Michael Grandage Company, Scott M. Delman, Stacey Mindich, Starry Night Entertainment, Stephanie P McClelland, The Shubert Organization, Zeilinger Productions |
 | associate producer | Just+For+Laughs+Theatricals |
 | producer | Zeilinger Productions |
@@ -863,9 +869,11 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne |
 | Company Manager | Thom Clay |
+| Dialect Coach | Penny Dyer |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Aperture Public Relations |
 | Interactive Marketing | Serino Coyne |
+| Lighting Programmer | Michael Hill |
 | Marketing | Serino Coyne |
 | Marketing and Interactive | Serino Coyne |
 | Marketing and Interactive Associate | Brian DeVito, Mark Seeley |
@@ -876,6 +884,7 @@ No guest appearances recorded.
 | Stage Manager | Lisa Buxbaum |
 | U.K. Casting | Anne McNulty, Anne McNulty CDG |
 | U.S. Casting Consultant | Telsey + Company |
+| Vocal Coach | Penny Dyer |
 | Voice and Dialect Coach | Penny Dyer |
 | casting | Anne McNulty CDG |
 | general manager | Ltd. 101 Productions |

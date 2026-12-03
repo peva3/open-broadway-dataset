@@ -395,6 +395,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Madam von Krolock"
+      performer: "Dame Edith Shorthouse"
+      person_id: "ibdbp-dameedithshorthouse"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Villager, Vampire and Creature of the Night"
+      performer: "Joye Ross"
+      person_id: "ibdbp-joyeross"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Count von Krolock; Professor Abronsius"
       performer: "Robert Evan"
@@ -474,6 +488,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Chagal"
+      performer: "Raymond McLeod"
+      person_id: "91763"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -525,10 +545,34 @@ people:
       role: "Vocal Arrangements"
       name: "Michael Reed"
       person_id: "79104"
+    - department: "music"
+      role: "Composer"
+      name: "Jim Steinman"
+      person_id: "55565"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jim Steinman"
+      person_id: "55565"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Steve Margoshes"
+      person_id: "101546"
     - department: "writing"
       role: "source material (based on film)"
       name: "Roman Polanski"
       person_id: "95581"
+    - department: "writing"
+      role: "Book Writer"
+      name: "David Ives"
+      person_id: "21876"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Jim Steinman"
+      person_id: "55565"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Michael Kunze"
+      person_id: "pbp-michaelkunze"
     - department: "direction"
       role: "assistant director"
       name: "David Kennedy"
@@ -577,6 +621,14 @@ people:
       role: "Fight Director"
       name: "Rick Sordelet"
       person_id: "93359"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Tara Young"
+      person_id: "103093"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Jennie Ford"
+      person_id: "54457"
     - department: "design"
       role: "make-up designer"
       name: "Angelina Avallone"
@@ -709,6 +761,86 @@ people:
       role: "Assistant Sound Designer"
       name: "Gary M Stocker"
       person_id: "37735"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Hould Ward"
+      person_id: "5304"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Richard Ryan"
+      person_id: "93106"
+    - department: "design"
+      role: "Hair Designer"
+      name: "David H Lawrence"
+      person_id: "21808"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Robert Bissinger"
+      person_id: "93774"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Tracy Christensen"
+      person_id: "106065"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Ed McCarthy"
+      person_id: "26599"
+    - department: "design"
+      role: "Associate Hair Design by"
+      name: "Wanda Gregory"
+      person_id: "pbp-wandagregory"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Robert John Andrusko"
+      person_id: "94313"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Emily Beck"
+      person_id: "30667"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Heesoo Kim"
+      person_id: "44923"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Cynthia Nordstrom"
+      person_id: "20225"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Janet Edwards"
+      person_id: "pbp-janetedwards"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "James Milkey"
+      person_id: "51919"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Gary M Stocker"
+      person_id: "37735"
+    - department: "design"
+      role: "Scenic Design Graphics"
+      name: "Zak Borovay"
+      person_id: "112502"
+    - department: "design"
+      role: "Scenic Design Graphics"
+      name: "Robert Jay Braun"
+      person_id: "94306"
+    - department: "design"
+      role: "Assistant to the Lighting Designer"
+      name: "Ken Elliott"
+      person_id: "63155"
   producers:
     - role: "associate producer"
       name: "Morton Swinsky"
@@ -906,6 +1038,36 @@ people:
     - role: "Promotions"
       name: "Scott Walton"
       person_id: "99078"
+    - role: "Associate General Manager"
+      name: "David Auster"
+      person_id: "21510"
+    - role: "Technical Supervisor"
+      name: "Colleen Houlehen"
+      person_id: "ibdbp-colleenhoulehen"
+    - role: "Technical Supervisor"
+      name: "Elliot Bertoni"
+      person_id: "ibdbp-elliotbertoni"
+    - role: "Music Preparation"
+      name: "Donald Oliver"
+      person_id: "24345"
+    - role: "Assistant to Michael Reed"
+      name: "Adrian Werum"
+      person_id: "1181"
+    - role: "Casting"
+      name: "Bernard Telsey Casting, Inc."
+      person_id: "ibdbp-bernardtelseycastinginc"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Press Representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "Marketing"
+      name: "Hugh Hysell Communications"
+      person_id: "47681"
+    - role: "Moving Light Programmer"
+      name: "David Arch"
+      person_id: "21499"
   orchestra:
     - instrument: "keyboard 1"
       performer: "Adam Ben David"
@@ -1066,6 +1228,14 @@ people:
     - instrument: "Violin"
       performer: "Fritz Krakowski"
       person_id: "pbp-fritzkrakowski"
+      chair: null
+    - instrument: "Oboe/ English Horn"
+      performer: "Tuck Lee"
+      person_id: "106290"
+      chair: null
+    - instrument: "Lead Trumpet"
+      performer: "Tom Hoyt"
+      person_id: "105448"
       chair: null
   replacements: []
   guest_appearances: []
@@ -1248,6 +1418,7 @@ No pre-Broadway engagement recorded.
 | Ensemble/Other Roles | Ashley Amber Haase |
 | Herbert | Asa Somers |
 | Herbert; Villager, Vampire and Creature of the Night | Asa Somers |
+| Madam von Krolock | Dame Edith Shorthouse |
 | Madam von Krolok | Edith Shorthouse |
 | Magda | Leah Hocking |
 | Nadja | E Alyssa Claar |
@@ -1281,6 +1452,7 @@ No pre-Broadway engagement recorded.
 | Villager, Vampire and Creature of the Night | Ashley Amber |
 | Villager, Vampire and Creature of the Night | Raymond Jaramillo McLeod |
 | Villager, Vampire and Creature of the Night | Robin Irwin |
+| Villager, Vampire and Creature of the Night | Joye Ross |
 | Villager, Vampire and Creature of the Night; Zsa-Zsa | Erin Leigh Peck |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -1293,6 +1465,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Alfred; Boris; Herbert | Jason Wooten | Understudy/Swing |
 | Chagal | David Benoit | Understudy/Swing |
 | Chagal | Raymond Jaramillo McLeod | Understudy/Swing |
+| Chagal | Raymond McLeod | Understudy/Swing |
 | Count von Krolock; Professor Abronsius | Robert Evan | Understudy/Swing |
 | Magda; Rebecca | Jenny Lynn Suckling | Understudy/Swing |
 | Nadja; Zsa-Zsa | Heather McFadden | Understudy/Swing |
@@ -1316,10 +1489,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Jim Laev |
+| Composer | Jim Steinman |
 | Conductor | Patrick Vaccariello |
+| Lyricist | Jim Steinman |
 | Music Orchestrations | Steve Margoshes |
 | Musical Director | Patrick Vaccariello |
 | Musical Supervisor | Michael Reed |
+| Orchestrator | Steve Margoshes |
 | Vocal Arrangements | Michael Reed |
 | associate conductor | Jim Laev |
 | composer | Jim Steinman |
@@ -1332,8 +1508,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Jennie Ford |
 | Assistant Choreographer | Jennie Ford |
 | Assistant Director | David Kennedy |
+| Associate Choreographed by | Tara Young |
 | Associate Choreographer | Tara Young |
 | Choreographer | John Carrafa |
 | Director | John Rando |
@@ -1349,20 +1527,36 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design by | Cynthia Nordstrom, Janet Edwards |
 | Assistant Costume Designer | Cynthia Nordstrom, Janet Edwards |
+| Assistant Lighting Design by | James Milkey |
 | Assistant Lighting Designer | James Milkey |
+| Assistant Scenic Design by | Emily Beck, Heesoo Kim, Robert John Andrusko |
 | Assistant Set Designer | Emily Beck, Heesoo Kim, Robert John Andrusko |
+| Assistant Sound Design by | Gary M Stocker |
 | Assistant Sound Designer | Gary M Stocker |
+| Assistant to the Lighting Designer | Ken Elliott |
+| Associate Costume Design by | Tracy Christensen |
 | Associate Costume Designer | Tracy Christensen |
+| Associate Hair Design by | Wanda Gregory |
 | Associate Hair Designer | Wanda Gregory |
+| Associate Lighting Design by | Ed McCarthy |
 | Associate Lighting Designer | Ed McCarthy |
+| Associate Scenic Design by | Robert Bissinger |
 | Associate Scenic Designer | Robert Bissinger |
 | Costume Design | Ann Hould Ward |
+| Costume Designer | Ann Hould Ward |
 | Hair Design | David H Lawrence |
+| Hair Designer | David H Lawrence |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Make-Up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
 | Scenic Design | David Gallo |
+| Scenic Design Graphics | Robert Jay Braun, Zak Borovay |
+| Scenic Designer | David Gallo |
 | Sound Design | Richard Ryan |
+| Sound Designer | Richard Ryan |
 | assistant costume designer | Cynthia Nordstrom |
 | assistant lighting designer | James Milkey |
 | assistant scenic designer | Heesoo Kim |
@@ -1393,26 +1587,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Gregg Arst |
 | Assistant Dance Captain | Nathan Peck |
 | Assistant Stage Manager | Bryan Scott Clark, Jason Brouillard |
-| Casting | Bernard Telsey |
+| Assistant to Michael Reed | Adrian Werum |
+| Associate General Manager | David Auster |
+| Casting | Bernard Telsey, Bernard Telsey Casting, Inc. |
 | Company Manager | Elie Landau |
 | Dance Captain | Heather McFadden |
 | Dialect Coach | Claudia Hill Sparks |
 | Fight Captain | Brendan King, Timothy Warmen |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Barlow Hartman |
-| Marketing | HHC Marketing |
-| Music Preparation | Chelsea Music Services, Inc. |
+| Marketing | HHC Marketing, Hugh Hysell Communications |
+| Moving Light Programmer | David Arch |
+| Music Preparation | Chelsea Music Services, Inc., Donald Oliver |
 | Musical Coordinator | Michael Keller |
-| Press Representative | John Barlow, Michael Hartman, Rob Finn, Wayne Wolfe |
+| Press Representative | Barlow Hartman Public Relations, John Barlow, Michael Hartman, Rob Finn, Wayne Wolfe |
 | Production Stage Manager | Bonnie Panson |
 | Production Supervisor | Bonnie Panson |
 | Promotions | Scott Walton |
 | Stage Manager | Michael J Passaro |
-| Technical Supervisor | Tech Production Services, Inc. |
+| Technical Supervisor | Colleen Houlehen, Elliot Bertoni, Tech Production Services, Inc. |
 | advertising | Inc. Spotco |
 | assistant company manager | Gregg Arst |
 | assistant dance captain | Nathan Peck |
@@ -1450,7 +1647,8 @@ No guest appearances recorded.
 | Guitar | JJ McGeehan |
 | Keyboard 1 | Adam Ben David |
 | Keyboards | Jim Laev, TO Sterrett |
-| Lead Trumpet | Thomas Hoyt |
+| Lead Trumpet | Thomas Hoyt, Tom Hoyt |
+| Oboe/ English Horn | Tuck Lee |
 | Oboe/English Horn | Tuck Lee |
 | Percussion | David Rozenblatt |
 | Reeds | Dennis Anderson |
@@ -1537,4 +1735,5 @@ Note: This synopsis applies to European and Japanese productions only. The Broad
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Dance of the Vampires (musical)](https://en.wikipedia.org/wiki/Dance_of_the_Vampires_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/dance-of-the-vampires-minskoff-theatre-vault-0000002330): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/dance-of-the-vampires-13164): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

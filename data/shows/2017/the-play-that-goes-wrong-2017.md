@@ -222,12 +222,6 @@ people:
       covers: null
       start: null
       end: null
-    - character: "Trevor, Robert, Chris, Max, Dennis"
-      performer: "Adam Daveline"
-      person_id: "pbp-adamdaveline"
-      covers: null
-      start: null
-      end: null
     - character: "Trevor, Robert, Jonathan"
       performer: "Michael Thatcher"
       person_id: "pbp-michaelthatcher"
@@ -243,6 +237,12 @@ people:
     - character: "Max, Jonathan, Dennis, Trevor, Robert"
       performer: "Preston Truman Boyd"
       person_id: "90393"
+      covers: null
+      start: null
+      end: null
+    - character: "Trevor, Robert, Chris, Max, Dennis"
+      performer: "Adam Daveline"
+      person_id: "pbp-adamdaveline"
       covers: null
       start: null
       end: null
@@ -380,19 +380,19 @@ people:
       name: "Andrew Johnson"
       person_id: "pbp-andrewjohnson"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Lisa Zinni"
       person_id: "68067"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Jeremy Cunningham"
       person_id: "54722"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Beth Lake"
       person_id: "pbp-bethlake"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Amanda Jenks"
       person_id: "pbp-amandajenks"
   producers:
@@ -511,7 +511,7 @@ people:
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
-    - role: "Advertising & Marketing"
+    - role: "Marketing"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
   orchestra: []
@@ -1259,13 +1259,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Amanda Jenks |
+| Assistant Costume Design by | Amanda Jenks |
 | Assistant Costume Designer | Amanda Jenks |
-| Associate Costume Design | Lisa Zinni |
+| Associate Costume Design by | Lisa Zinni |
 | Associate Costume Designer | Lisa Zinni |
-| Associate Lighting Design | Jeremy Cunningham |
+| Associate Lighting Design by | Jeremy Cunningham |
 | Associate Lighting Designer | Jeremy Cunningham |
-| Associate Sound Design | Beth Lake |
+| Associate Sound Design by | Beth Lake |
 | Associate Sound Designer | Beth Lake |
 | Costume Design | Roberto Surace |
 | Costume Designer | Roberto Surace |
@@ -1292,10 +1292,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | SPOTCo, Inc., SpotCo |
+| Advertising & Marketing | SpotCo |
 | Company Manager | Jim Brady, Michelle H Tamagawa, Michelle Tamagawa |
 | General Manager | Bespoke Theatricals |
 | General Press Representative | Aperture Public Relations |
+| Marketing | SPOTCo, Inc. |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Imani Punch, Jackie Green, Joe Perrotta, Michelle Farabaugh |
 | Production Manager | David Benken, Rose Palombo |
 | Production Stage Manager | Matt DiCarlo, Sharika Niles |

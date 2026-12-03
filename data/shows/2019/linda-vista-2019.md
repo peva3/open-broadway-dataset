@@ -114,6 +114,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "duotone audio group"
+      person_id: "ibdbp-duotoneaudiogroup"
     - department: "writing"
       role: "playwright"
       name: "Tracy Letts"
@@ -166,6 +170,18 @@ people:
       role: "Associate Artistic Director, Second Stage Theater"
       name: "Christie Evangelisto"
       person_id: "pbp-christieevangelisto"
+    - department: "direction"
+      role: "2ST Associate Artistic Director"
+      name: "Christie Evangelisto"
+      person_id: "pbp-christieevangelisto"
+    - department: "direction"
+      role: "2ST Director of Finance"
+      name: "Samuel J. Bellinger"
+      person_id: "pbp-samueljbellinger"
+    - department: "direction"
+      role: "2ST Director of Development"
+      name: "Anne McMillen"
+      person_id: "pbp-annemcmillen"
     - department: "design"
       role: "assistant scenic design"
       name: "Alan E Schwanke"
@@ -258,10 +274,41 @@ people:
       role: "Sound Designer"
       name: "Richard Woodbury"
       person_id: "93270"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Earon Chew Nealey"
+      person_id: "26494"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Jessie Mojica"
+      person_id: "pbp-jessiemojica"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Alan E Schwanke"
+      person_id: "1805"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Beth Ann Hoppe"
+      person_id: "10276"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Nathan W Scheuer"
+      person_id: "83954"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Josh Samuels"
+      person_id: "60325"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Kelsi Halverson"
+      person_id: "pbp-kelsihalverson"
   producers:
     - role: "Producer"
       name: "Second Stage Theater"
       person_id: "99201"
+    - role: "Producer"
+      name: "Steppenwolf Theatre Company"
+      person_id: "101445"
   crew:
     - role: "Casting"
       name: "JC Clementz"
@@ -320,9 +367,21 @@ people:
     - role: "Production Photographer"
       name: "Joan Marcus"
       person_id: "55972"
-    - role: "Press Representative"
-      name: "Polk  Co"
-      person_id: "90270"
+    - role: "House Manager"
+      name: "Richard Ponce"
+      person_id: "ibdbp-richardponce"
+    - role: "2ST General Manager"
+      name: "Sara Danielsen"
+      person_id: "pbp-saradanielsen"
+    - role: "Casting"
+      name: "JC Clementz, CSA"
+      person_id: "ibdbp-jcclementzcsa"
+    - role: "Casting"
+      name: "William Cantler CSA"
+      person_id: "110357"
+    - role: "Casting"
+      name: "Karyn Casl, CSA"
+      person_id: "ibdbp-karyncaslcsa"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -521,12 +580,17 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Musical Supervisor | duotone audio group |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| 2ST Associate Artistic Director | Christie Evangelisto |
+| 2ST Director of Development | Anne McMillen |
+| 2ST Director of Finance | Samuel J. Bellinger |
 | Assistant Director | Juli Del Prete |
 | Associate Artistic Director, Second Stage Theater | Christie Evangelisto |
 | Director | Dexter Bullard |
@@ -541,15 +605,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design by | Beth Ann Hoppe |
 | Assistant Costume Designer | Beth Ann Hoppe |
+| Assistant Lighting Design by | Nathan W Scheuer |
 | Assistant Lighting Designer | Nathan W Scheuer |
+| Assistant Scenic Design by | Alan E Schwanke |
 | Assistant Scenic Designer | Alan E Schwanke |
+| Assistant Sound Design by | Josh Samuels, Kelsi Halverson |
 | Assistant Sound Designer | Josh Samuels, Kelsi Halverson |
 | Costume Design | Laura Bauer |
 | Costume Designer | Laura Bauer |
 | Hair and Makeup Design | Jessie Mojica |
 | Lighting Design | Marcus Doshi |
 | Lighting Designer | Marcus Doshi |
+| Make-up Designer | Earon Chew Nealey, Jessie Mojica |
 | Scenic Design | Todd Rosenthal |
 | Scenic Designer | Todd Rosenthal |
 | Sound Design | Richard Woodbury |
@@ -568,19 +637,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Second Stage Theater |
+| Producer | Second Stage Theater, Steppenwolf Theatre Company |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| 2ST General Manager | Sara Danielsen |
 | Advertising | RPM |
 | Associate General Manager, Second Stage Theater | Reed Wilkerson |
-| Casting | JC Clementz, Karyn Casl, Telsey + Company, William Cantler |
+| Casting | JC Clementz, JC Clementz, CSA, Karyn Casl, Karyn Casl, CSA, Telsey + Company, William Cantler, William Cantler CSA |
 | Company Manager | Lee Poulin |
 | General Manager, Second Stage Theater | Sara Danielsen |
 | General Press Representative | Kelly Stotmeister, Lauren Murphy, Matt Polk, Polk &amp; Co., Tom D'Ambrosio |
-| Press Representative | Polk  Co |
+| House Manager | Richard Ponce |
 | Production Manager | Juniper Street Productions |
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | James Harker |

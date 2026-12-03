@@ -340,6 +340,10 @@ people:
       role: "Incidental Music"
       name: "David Amram"
       person_id: "21492"
+    - department: "music"
+      role: "Incidental music by"
+      name: "David Amram"
+      person_id: "21492"
     - department: "writing"
       role: "playwright"
       name: "Stan Silverman"
@@ -402,6 +406,26 @@ people:
       person_id: "20711"
     - department: "design"
       role: "Hair Design"
+      name: "David H Lawrence"
+      person_id: "21808"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Eugene Lee"
+      person_id: "32381"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Hould Ward"
+      person_id: "5304"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Hair Designer"
       name: "David H Lawrence"
       person_id: "21808"
   producers:
@@ -544,6 +568,12 @@ people:
     - role: "Advertising"
       name: "Russek Advertising"
       person_id: "96911"
+    - role: "Associate General Manager"
+      name: "Susan Sampliner"
+      person_id: "102179"
+    - role: "Press Assistant"
+      name: "Bill Klemm"
+      person_id: "11179"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -714,6 +744,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | David Amram |
+| Incidental music by | David Amram |
 | composer (incidental music) | David Amram |
 
 ## Direction and Choreography
@@ -728,10 +759,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ann Hould Ward |
+| Costume Designer | Ann Hould Ward |
 | Hair Design | David H Lawrence |
+| Hair Designer | David H Lawrence |
 | Lighting Design | Peter Kaczorowski |
+| Lighting Designer | Peter Kaczorowski |
 | Scenic Design | Eugene Lee |
+| Scenic Designer | Eugene Lee |
 | Sound Design | Dan Moses Schreier |
+| Sound Designer | Dan Moses Schreier |
 | costume designer | Ann Hould Ward |
 | hair designer | David H Lawrence |
 | lighting designer | Peter Kaczorowski |
@@ -753,10 +789,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Russek Advertising |
+| Associate General Manager | Susan Sampliner |
 | Casting | Jay Binder |
 | Company Manager | Mitchell Weiss |
 | General Manager | Charlotte W Wilcox |
 | Musical Coordinator | William Meade |
+| Press Assistant | Bill Klemm |
 | Press Representative | Peter Cromarty |
 | Production Stage Manager | Franklin Keysar |
 | Production Supervisor | Maureen F Gibson |
@@ -832,4 +870,5 @@ When he is excluded from the next hiring call at the harbor, Terry confronts Fri
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [On the Waterfront](https://en.wikipedia.org/wiki/On_the_Waterfront) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/on-the-waterfront-4298): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

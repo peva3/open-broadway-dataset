@@ -338,9 +338,33 @@ people:
       name: "John Gromada"
       person_id: "57599"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Kevin Judge"
+      person_id: "63652"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Robin Vest"
+      person_id: "95187"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Daniel Baker"
+      person_id: "pbp-danielbaker"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "David S Baker"
+      person_id: "22233"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Stephen Boulmetis"
+      person_id: "101207"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Daniele Hollywood"
+      person_id: "21107"
   producers:
     - role: "producer"
       name: "Roundabout Theatre Company"
@@ -424,6 +448,9 @@ people:
     - role: "Production Photographer"
       name: "Joan Marcus"
       person_id: "55972"
+    - role: "Assistant Technical Supervisor"
+      name: "Elisa Kuhar"
+      person_id: "29384"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -643,17 +670,22 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Daniele Hollywood |
+| Assistant Costume Design by | Daniele Hollywood |
 | Assistant Lighting Design | Stephen Boulmetis |
+| Assistant Lighting Design by | Stephen Boulmetis |
 | Assistant Scenic Design | Robin Vest |
+| Assistant Scenic Design by | Robin Vest |
 | Assistant Sound Design | Daniel Baker, David S Baker |
+| Assistant Sound Design by | Daniel Baker, David S Baker |
 | Assistant to Scenic Designer | Andrew Layton, Kenichi Takahashi |
 | Assistant to the Costume Designer | Angela Harner |
 | Assistant to the Lighting Designer | Jake DeGroot |
 | Associate Scenic Design | Kevin Judge |
+| Associate Scenic Design by | Kevin Judge |
 | Costume Design | David C Woolard |
 | Costume Designer | David C Woolard |
 | Hair Design | Paul Huntley |
-| Hair and Wig Design by | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Rui Rita |
 | Lighting Designer | Rui Rita |
 | Original Music and Sound Design by | John Gromada |
@@ -683,6 +715,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Eliran Murphy Group, The Eliran Murphy Group, Ltd. |
+| Assistant Technical Supervisor | Elisa Kuhar |
 | Company Manager | Nichole Jennino |
 | Dialect Coach | Deborah Hecht |
 | General Press Representative | Aperture Public Relations |

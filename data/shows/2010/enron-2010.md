@@ -325,6 +325,10 @@ people:
       role: "Choreographer"
       name: "Scott Ambler"
       person_id: "98927"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Ben Hartley"
+      person_id: "9206"
     - department: "design"
       role: "sound designer"
       name: "Adam Cork"
@@ -410,19 +414,19 @@ people:
       name: "Jon Driscoll"
       person_id: "59025"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Christine Peters"
       person_id: "17964"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Patrick Bevilacqua"
       person_id: "87147"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Michael Jones"
       person_id: "78820"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Chris Cronin"
       person_id: "17689"
   producers:
@@ -561,24 +565,6 @@ people:
     - role: "Original Producer"
       name: "The Royal Court Theatre"
       person_id: "pbp-theroyalcourttheatre"
-    - role: "Producer"
-      name: "Beverly Bartner & Norman Tulchin"
-      person_id: "ibdbp-beverlybartnernormantulchin"
-    - role: "Producer"
-      name: "Parnassus Enterprise"
-      person_id: "ibdbp-parnassusenterprise"
-    - role: "Producer"
-      name: "Stein and Gunderson Company"
-      person_id: "ibdbp-steinandgundersoncompany"
-    - role: "Producer"
-      name: "The Weinstein Company"
-      person_id: "103957"
-    - role: "Producer"
-      name: "Barry & Carole Kaye"
-      person_id: "ibdbp-barrycarolekaye"
-    - role: "Producer"
-      name: "Barry & Fran Weissler"
-      person_id: "ibdbp-barryfranweissler"
   crew:
     - role: "press representative"
       name: "Alana Karpoff"
@@ -661,6 +647,9 @@ people:
     - role: "Company Manager"
       name: "Mary C Miller"
       person_id: "75641"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
@@ -947,6 +936,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Ben Hartley |
 | Assistant Choreographer | Ben Hartley |
 | Associate Director | Sophie Hunter |
 | Choreographer | Scott Ambler |
@@ -961,13 +951,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Costume Design | Patrick Bevilacqua |
+| Associate Costume Design by | Patrick Bevilacqua |
 | Associate Costume Designer | Patrick Bevilacqua |
-| Associate Lighting Design | Michael Jones |
+| Associate Lighting Design by | Michael Jones |
 | Associate Lighting Designer | Michael Jones |
-| Associate Scenic Design | Christine Peters |
+| Associate Scenic Design by | Christine Peters |
 | Associate Scenic Designer | Christine Peters |
-| Associate Sound Design | Chris Cronin |
+| Associate Sound Design by | Chris Cronin |
 | Associate Sound Designer | Christopher Cronin |
 | Costume Design | Anthony Ward |
 | Costume Designer | Anthony Ward |
@@ -993,7 +983,7 @@ No music credits recorded.
 | --- | --- |
 | Associate Producer | Jeremy Scott Blaustein |
 | Original Producer | Chichester Festival Theatre, Headlong Theatre, The Royal Court Theatre |
-| Producer | ACT Productions, Anita Waxman, Barry & Carole Kaye, Barry & Fran Weissler, Barry &amp; Carole Kaye, Barry &amp; Fran Weissler, Beverly Bartner & Norman Tulchin, Bob Boyett, Cheryl Lachowicz, Daryl Roth, Dena Hammerstein, INFINITY Stages, Ian Flooks, JAM Theatricals, JK Productions, James Fuld Jr., James Gunderson, Jamie deRoy, Jeffrey Richards, Jerry Frankel, Joan Stein, Jon B Platt, Judith Resnick, Lee Menzies, M. Beverly Bartner, Mallory Factor, Matthew Byam Shaw, Michael Filerman, Neal Street Productions, Norman Tulchin, Ostar Productions, Parnassus Enterprise, Parnassus Enterprise Inc, Rodger Hess, Ronald Frankel, Scott M. Delman, Sharon Karmazin, Stein and Gunderson Company, Stewart F. Lane/Bonnie Comley, The Araca Group, The Shubert Organization, The Weinstein Company, Weinstein Live Entertainment |
+| Producer | ACT Productions, Anita Waxman, Barry &amp; Carole Kaye, Barry &amp; Fran Weissler, Bob Boyett, Cheryl Lachowicz, Daryl Roth, Dena Hammerstein, INFINITY Stages, Ian Flooks, JAM Theatricals, JK Productions, James Fuld Jr., James Gunderson, Jamie deRoy, Jeffrey Richards, Jerry Frankel, Joan Stein, Jon B Platt, Judith Resnick, Lee Menzies, M. Beverly Bartner, Mallory Factor, Matthew Byam Shaw, Michael Filerman, Neal Street Productions, Norman Tulchin, Ostar Productions, Parnassus Enterprise Inc, Rodger Hess, Ronald Frankel, Scott M. Delman, Sharon Karmazin, Stewart F. Lane/Bonnie Comley, The Araca Group, The Shubert Organization, Weinstein Live Entertainment |
 | Producer for Neal Street | Caro Newling |
 | associate producer | Jeremy Scott Blaustein |
 | producer | Anita Waxman |
@@ -1016,6 +1006,7 @@ No music credits recorded.
 | Press Representative | Alana Karpoff, Diana Rissetto, Elon Rutberg, Irene Gandy, Jeffrey Richards Associates |
 | Production Stage Manager | Barclay Stiff |
 | Stage Manager | Matthew Farrell |
+| Technical Supervisor | Hudson Theatrical Associates |
 | Vocal Coach | David Shrubsole |
 | advertising | Inc. Serino Coyne |
 | casting | Telsey + Company |

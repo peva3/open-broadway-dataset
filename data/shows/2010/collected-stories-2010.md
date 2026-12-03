@@ -244,23 +244,23 @@ people:
       name: "Paul Huntley"
       person_id: "87708"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Jenny B Sawyers"
       person_id: "54639"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Wade Laboissonniere"
       person_id: "108752"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Aaron Spivey"
       person_id: "504"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "brandon wolcott"
       person_id: "112665"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Yoki Lai"
       person_id: "112282"
   producers:
@@ -576,15 +576,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Scenic Design | Yoki Lai |
+| Assistant Scenic Design by | Yoki Lai |
 | Assistant Scenic Designer | Yoki Lai |
-| Associate Costume Design | Wade Laboissonniere |
+| Associate Costume Design by | Wade Laboissonniere |
 | Associate Costume Designer | Wade Laboissonniere |
-| Associate Lighting Design | Aaron Spivey |
+| Associate Lighting Design by | Aaron Spivey |
 | Associate Lighting Designer | Aaron Spivey |
-| Associate Scenic Design | Jenny B Sawyers |
+| Associate Scenic Design by | Jenny B Sawyers |
 | Associate Scenic Designer | Jenny Sawyers |
-| Associate Sound Design | brandon wolcott |
+| Associate Sound Design by | brandon wolcott |
 | Associate Sound Designer | brandon wolcott |
 | Costume Design | Jane Greenwood |
 | Costume Designer | Jane Greenwood |

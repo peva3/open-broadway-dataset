@@ -254,6 +254,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Ado Annie, Gertie Cummings"
+      performer: "Trista Dollison"
+      person_id: "106195"
+      covers: null
+      start: null
+      end: null
     - character: "Will Parker, Jud Fry, Ali Hakim, Mike"
       performer: "Luke Marinkovich"
       person_id: "70169"
@@ -472,31 +478,31 @@ people:
       name: "Anne Ford Coates"
       person_id: "5818"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Grace Laubacher"
       person_id: "pbp-gracelaubacher"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Frank J. Oliva"
       person_id: "pbp-frankjoliva"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Justin Hall"
       person_id: "61571"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Joel Shier"
       person_id: "56614"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Sam Lerner"
       person_id: "pbp-samlerner"
     - department: "design"
-      role: "Associate Projection Design"
+      role: "Associate Projection Design by"
       name: "Nick Graci"
       person_id: "pbp-nickgraci"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Rachel Townsend"
       person_id: "pbp-racheltownsend"
   producers:
@@ -563,30 +569,6 @@ people:
     - role: "Associate Producer"
       name: "Tanninger Entertainment"
       person_id: "pbp-tanningerentertainment"
-    - role: "Producer"
-      name: "Barbara Manocherian & Carl Moellenberg"
-      person_id: "ibdbp-barbaramanocheriancarlmoellenberg"
-    - role: "Producer"
-      name: "Mickey Liddell & Robert Ahrens"
-      person_id: "ibdbp-mickeyliddellrobertahrens"
-    - role: "Producer"
-      name: "BSL Enterprises & MagicSpace Entertainment"
-      person_id: "ibdbp-bslenterprisesmagicspaceentertainment"
-    - role: "Producer"
-      name: "The John Gore Organization"
-      person_id: "ibdbp-thejohngoreorganization"
-    - role: "Producer"
-      name: "T. Narang/ZKM Media"
-      person_id: "ibdbp-tnarangzkmmedia"
-    - role: "Producer"
-      name: "Tamar Climan"
-      person_id: "102973"
-    - role: "Producer"
-      name: "Bard Summerscape"
-      person_id: "ibdbp-bardsummerscape"
-    - role: "Associate Producer"
-      name: "Square+1+Theatrics"
-      person_id: "100717"
   crew:
     - role: "Music Preparation"
       name: "Anixter Rice Music Services"
@@ -648,21 +630,24 @@ people:
     - role: "General Manager, Circle in the Square"
       name: "Susan Frankel"
       person_id: "pbp-susanfrankel"
-    - role: "Circle in the Square Theatre General Manager"
-      name: "Cheryl Dennis"
-      person_id: "17497"
+    - role: "Lighting Programmer"
+      name: "Chelsea Zalikowski"
+      person_id: "ibdbp-chelseazalikowski"
     - role: "Production Stage Manager"
       name: "James D Latus"
       person_id: "51382"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Circle in the Square Theatre General Manager"
+      name: "Cheryl Dennis"
+      person_id: "17497"
     - role: "Casting"
       name: "William Cantler CSA"
       person_id: "110357"
     - role: "Casting"
       name: "Adam Caldwell, CSA"
       person_id: "ibdbp-adamcaldwellcsa"
-    - role: "Press Representative"
-      name: "DKC/O&M"
-      person_id: "ibdbp-dkcom"
   orchestra:
     - instrument: "Accordian/Drums"
       performer: "Nathan Koci"
@@ -1366,6 +1351,7 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Ado Annie, Gertie Cummings | Trista Dollison | Understudy/Swing |
 | Ali Hakim | Anthony Cason | Understudy/Swing |
 | Aunt Eller | Mallory Portnoy | Understudy/Swing |
 | Aunt Eller; Gertie Cummings; Andrew Carnes | Kristie Dale Sanders | Understudy/Swing |
@@ -1425,17 +1411,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Rachel Townsend |
+| Assistant Costume Design by | Rachel Townsend |
 | Assistant Costume Designer | Rachel Townsend |
-| Associate Costume Design | Justin Hall |
+| Associate Costume Design by | Justin Hall |
 | Associate Costume Designer | Justin Hall |
-| Associate Lighting Design | Joel Shier |
+| Associate Lighting Design by | Joel Shier |
 | Associate Lighting Designer | Joel Shier |
-| Associate Projection Design | Nick Graci |
+| Associate Projection Design by | Nick Graci |
 | Associate Projection Designer | Nick Graci |
-| Associate Scenic Design | Frank J. Oliva, Grace Laubacher |
+| Associate Scenic Design by | Frank J. Oliva, Grace Laubacher |
 | Associate Scenic Designer | Frank J. Oliva, Grace Laubacher |
-| Associate Sound Design | Sam Lerner |
+| Associate Sound Design by | Sam Lerner |
 | Associate Sound Designer | Sam Lerner |
 | Costume Design | Terese Wadden |
 | Costume Designer | Terese Wadden |
@@ -1461,9 +1447,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Square+1+Theatrics, Tanninger Entertainment |
+| Associate Producer | Tanninger Entertainment |
 | Consulting Producer | Tamar Climan |
-| Producer | Abigail Disney, Araca/IPN, BSL Enterprises & MagicSpace Entertainment, BSL Enterprises &amp; Magicspace Entertainment, Barbara Manocherian & Carl Moellenberg, Barbara Manocherian &amp; Carl Moellenberg, Bard Fisher/R. Gold, Bard Summerscape, Berlind Productions, Cornice Productions, David Mirvish, Eva Price, James L Nederlander, John Gore Organization, LAMF/J. Geller, Level Forward, Mickey Liddell & Robert Ahrens, Mickey Liddell &amp; Robert Ahrens, St. Ann's Warehouse, T. Narang &amp; ZKM Media, T. Narang/ZKM Media, Tamar Climan, The John Gore Organization, The RFBV Group |
+| Producer | Abigail Disney, Araca/IPN, BSL Enterprises &amp; Magicspace Entertainment, Barbara Manocherian &amp; Carl Moellenberg, Bard Fisher/R. Gold, Berlind Productions, Cornice Productions, David Mirvish, Eva Price, James L Nederlander, John Gore Organization, LAMF/J. Geller, Level Forward, Mickey Liddell &amp; Robert Ahrens, St. Ann's Warehouse, T. Narang &amp; ZKM Media, The RFBV Group |
 | associate producer | Square+1+Theatrics |
 | producer | Summerscape |
 
@@ -1482,8 +1468,10 @@ No guest appearances recorded.
 | General Manager, Circle in the Square | Susan Frankel |
 | General Press Representative | DKC/O&amp;M |
 | Interactive Marketing | Situation Interactive |
+| Lighting Programmer | Chelsea Zalikowski |
 | Music Preparation | Anixter Rice Music Services |
-| Press Representative | Alana Karpoff, DKC/O&M, Pete Sanders, Rick Miramontez |
+| Musical Coordinator | John Miller |
+| Press Representative | Alana Karpoff, Pete Sanders, Rick Miramontez |
 | Production Stage Manager | James D Latus, James Latus |
 | Stage Manager | Jason Kaiser |
 | Technical Supervisor | Hudson Theatrical Associates |

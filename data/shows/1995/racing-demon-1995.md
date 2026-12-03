@@ -217,10 +217,6 @@ people:
       role: "Incidental Music"
       name: "George Fenton"
       person_id: "38714"
-    - department: "music"
-      role: "Incidental music by"
-      name: "George Fenton"
-      person_id: "38714"
     - department: "writing"
       role: "lct dramaturg"
       name: "Anne Cattaneo"
@@ -273,10 +269,6 @@ people:
       role: "LCT Artistic Director"
       name: "Andre Bishop"
       person_id: "4519"
-    - department: "direction"
-      role: "Assistant Director"
-      name: "Christopher Wigle"
-      person_id: "18176"
     - department: "design"
       role: "hair designer"
       name: "Angela Gari"
@@ -374,21 +366,33 @@ people:
       name: "Mark Henderson"
       person_id: "74662"
     - department: "design"
-      role: "Projection Designer"
-      name: "Wendall K Harrington"
-      person_id: "109666"
-    - department: "design"
       role: "Sound Designer"
       name: "Scott Myers"
       person_id: "99030"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Wendall K Harrington"
+      person_id: "109666"
     - department: "design"
       role: "Hair Designer"
       name: "Angela Gari"
       person_id: "4952"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Scenic Design by"
+      name: "Bryan Johnson"
+      person_id: "13302"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Mitchell Bloom"
+      person_id: "81186"
+    - department: "design"
+      role: "Associate Lighting Design by"
       name: "Michael Baldassari"
       person_id: "78436"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Jim Fulton"
+      person_id: "pbp-jimfulton"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -472,6 +476,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Alexis Shorter"
       person_id: "2820"
+    - role: "Voice/Dialect Coach"
+      name: "Elizabeth A Smith"
+      person_id: "29475"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -704,14 +711,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | George Fenton |
-| Incidental music by | George Fenton |
 | composer (incidental music) | George Fenton |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
-| Assistant Director | Christopher C Wigle, Christopher Wigle |
+| Assistant Director | Christopher C Wigle |
 | Director | Richard Eyre |
 | LCT Artistic Director | Andre Bishop |
 | LCT Director of Development | Hattie K Jutagir |
@@ -726,9 +732,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Design | Jim Fulton |
+| Assistant Lighting Design by | Jim Fulton |
 | Associate Costume Design | Mitchell Bloom |
-| Associate Lighting Design | Michael Baldassari, Mike Baldassari |
+| Associate Costume Design by | Mitchell Bloom |
+| Associate Lighting Design | Mike Baldassari |
+| Associate Lighting Design by | Michael Baldassari |
 | Associate Scenic Design | Bryan Johnson |
+| Associate Scenic Design by | Bryan Johnson |
 | Costume Design | Bob Crowley |
 | Costume Designer | Bob Crowley |
 | Hair Design | Angela Gari |
@@ -779,6 +789,7 @@ No guest appearances recorded.
 | LCT Production Manager | Jeff Hamlin |
 | Stage Manager | Susie Cordon |
 | Vocal / Dialect Coach | Elizabeth Smith |
+| Voice/Dialect Coach | Elizabeth A Smith |
 | advertising | Russek Advertising |
 | assistant stage manager | Thom Widmann |
 | company manager | Edward J Nelson |

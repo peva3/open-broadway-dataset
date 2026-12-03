@@ -64,6 +64,10 @@ people:
       role: "Playwright"
       name: "Terrence McNally"
       person_id: "103493"
+    - department: "writing"
+      role: "Writer"
+      name: "Terrence McNally"
+      person_id: "103493"
     - department: "direction"
       role: "director"
       name: "Arin Arbus"
@@ -78,6 +82,10 @@ people:
       person_id: "pbp-andrewwatkins"
     - department: "direction"
       role: "Intimacy and Fight Director"
+      name: "Claire Warden"
+      person_id: "18422"
+    - department: "direction"
+      role: "Fight Director"
       name: "Claire Warden"
       person_id: "18422"
     - department: "design"
@@ -152,6 +160,66 @@ people:
       role: "Associate Hair, Wig & Makeup Designer"
       name: "Brittany Hartman"
       person_id: "13025"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Riccardo Hernandez"
+      person_id: "92430"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Emily Rebholz"
+      person_id: "30770"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Nevin Steinberg"
+      person_id: "84483"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "J Jared Janas"
+      person_id: "49556"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "J Jared Janas"
+      person_id: "49556"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Claire DeLiso"
+      person_id: "pbp-clairedeliso"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Steven M. Rotramel"
+      person_id: "ibdbp-stevenmrotramel"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Travis McHale"
+      person_id: "pbp-travismchale"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Jason Crystal"
+      person_id: "53112"
+    - department: "design"
+      role: "Associate Hair and Wig Design by"
+      name: "Brittany Hartman"
+      person_id: "13025"
+    - department: "design"
+      role: "Associate Makeup Design"
+      name: "Brittany Hartman"
+      person_id: "13025"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Maruti Evans"
+      person_id: "pbp-marutievans"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Jungah Han"
+      person_id: "pbp-jungahhan"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Z Worthington"
+      person_id: "pbp-zworthington"
   producers:
     - role: "Producer"
       name: "Hunter Arnold"
@@ -277,6 +345,21 @@ people:
     - role: "Production Photographer"
       name: "Deen Van+Meer"
       person_id: "22785"
+    - role: "House Manager"
+      name: "Joseph Tantalo"
+      person_id: "ibdbp-josephtantalo"
+    - role: "Moving Light Programmer"
+      name: "Alex Fogel"
+      person_id: "2486"
+    - role: "Company Manager"
+      name: "Steve Lukens"
+      person_id: "ibdbp-stevelukens"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
+    - role: "Casting"
+      name: "Stephanie Yankwitt, CSA"
+      person_id: "ibdbp-stephanieyankwittcsa"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -526,6 +609,7 @@ No music credits recorded.
 | --- | --- |
 | Assistant Director | Andrew Watkins |
 | Director | Arin Arbus |
+| Fight Director | Claire Warden |
 | Intimacy and Fight Director | Claire Warden |
 | director | Arin Arbus |
 
@@ -533,18 +617,32 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design by | Jungah Han, Maruti Evans |
 | Assistant Scenic Designer | Jungah Han, Maruti Evans |
+| Assistant Sound Design by | Z Worthington |
 | Assistant Sound Designer | Z Worthington |
+| Associate Costume Design by | Steven M. Rotramel |
 | Associate Costume Designer | Steven Rotramel |
+| Associate Hair and Wig Design by | Brittany Hartman |
 | Associate Hair, Wig & Makeup Designer | Brittany Hartman |
+| Associate Lighting Design by | Travis McHale |
 | Associate Lighting Designer | Travis McHale |
+| Associate Makeup Design | Brittany Hartman |
+| Associate Scenic Design by | Claire DeLiso |
 | Associate Scenic Designer | Claire DeLiso |
+| Associate Sound Design by | Jason Crystal |
 | Associate Sound Designer | Jason Crystal |
 | Costume Design | Emily Rebholz |
+| Costume Designer | Emily Rebholz |
+| Hair and Wig Designer | J Jared Janas |
 | Hair, Wig, and Makeup Design | J Jared Janas |
 | Lighting Design | Natasha Katz |
+| Lighting Designer | Natasha Katz |
+| Make-up Designer | J Jared Janas |
 | Scenic Design | Riccardo Hernandez |
+| Scenic Designer | Riccardo Hernandez |
 | Sound Design | Nevin Steinberg |
+| Sound Designer | Nevin Steinberg |
 | costume designer | Emily Rebholz |
 | hair, wig, and makeup designer | J Jared Janas |
 | lighting designer | Natasha Katz |
@@ -563,16 +661,19 @@ No music credits recorded.
 | --- | --- |
 | Advertising | AKA |
 | Assistant Company Manager | Emily Cates |
-| Casting | Margaret Dunn, Stephanie Yankwitt, TBD Casting |
-| Company Manager | Steven Lukens |
+| Casting | Margaret Dunn, Stephanie Yankwitt, Stephanie Yankwitt, CSA, TBD Casting |
+| Company Manager | Steve Lukens, Steven Lukens |
 | Fight Captain | Brian Bogin |
 | General Manager | 101 Productions, Ltd. |
 | General Press | Polk &amp; Co. |
+| House Manager | Joseph Tantalo |
+| Moving Light Programmer | Alex Fogel |
 | Press Representative | Alex Seeley, Jeffrey Fauver, Matt Polk |
 | Production Photographer | Deen Van+Meer |
 | Production Stage Manager | Laurie Goldfeder |
 | Props Supervisor | Jon Knust |
 | Stage Manager | Brian Bogin |
+| Technical Supervisor | Hudson Theatrical Associates |
 | production stage manager | Laurie Goldfeder |
 
 ## Orchestra
@@ -634,6 +735,7 @@ The play opens in the dark with a couple making love in her one-room walk-up apa
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Frankie and Johnny in the Clair de Lune](https://en.wikipedia.org/wiki/Frankie_and_Johnny_in_the_Clair_de_Lune) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/frankie-and-johnny-in-the-clair-de-lune-521362): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

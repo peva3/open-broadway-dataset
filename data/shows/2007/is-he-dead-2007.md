@@ -332,7 +332,7 @@ people:
       name: "Peter Kaczorowski"
       person_id: "89260"
     - department: "design"
-      role: "Music & Sound Design by"
+      role: "Sound Designer"
       name: "David Van+Tieghem"
       person_id: "22374"
     - department: "design"
@@ -344,23 +344,23 @@ people:
       name: "Angelina Avallone"
       person_id: "5008"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Bryan Johnson"
       person_id: "13302"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Jill DuBoff"
       person_id: "55379"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Katie Irish"
       person_id: "62761"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Aaron Sporer"
       person_id: "505"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Aaron Spivey"
       person_id: "504"
   producers:
@@ -415,6 +415,15 @@ people:
     - role: "Associate Producer"
       name: "Robert G Bartner"
       person_id: "94129"
+    - role: "Producer"
+      name: "E. Morten / P. Robbins"
+      person_id: "ibdbp-emortenprobbins"
+    - role: "Producer"
+      name: "J. O'Boyle-R. Stevens"
+      person_id: "ibdbp-joboylerstevens"
+    - role: "Producer"
+      name: "Sonia Friedman Productions / Ambassador Theatre Group"
+      person_id: "ibdbp-soniafriedmanproductionsambassadortheatregroup"
     - role: "General Management/Executive Producers"
       name: "101 Productions, Ltd."
       person_id: "pbp-101productionsltd"
@@ -765,13 +774,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Katie Irish |
+| Assistant Costume Design by | Katie Irish |
 | Assistant Costume Designer | Katie Irish |
-| Assistant Lighting Design | Aaron Spivey, Aaron Sporer |
+| Assistant Lighting Design by | Aaron Spivey, Aaron Sporer |
 | Assistant Lighting Designer | Aaron Spivey, Aaron Sporer |
-| Associate Scenic Design | Bryan Johnson |
+| Associate Scenic Design by | Bryan Johnson |
 | Associate Scenic Designer | Bryan Johnson |
-| Associate Sound Design | Jill DuBoff |
+| Associate Sound Design by | Jill DuBoff |
 | Associate Sound Designer | Jill Bc Du Boff |
 | Costume Design | Martin Pakledinaz |
 | Costume Designer | Martin Pakledinaz |
@@ -781,10 +790,10 @@ No music credits recorded.
 | Lighting Designer | Peter Kaczorowski |
 | Make-Up Design | Angelina Avallone |
 | Make-up Designer | Angelina Avallone |
-| Music & Sound Design by | David Van+Tieghem |
 | Scenic Design | Peter J Davison |
 | Scenic Designer | Peter J Davison |
 | Sound Design | David Van+Tieghem |
+| Sound Designer | David Van+Tieghem |
 | Wig Design | Paul Huntley |
 | assistant costume designer | Katie Irish |
 | assistant lighting designer | Aaron Sporer |
@@ -806,7 +815,7 @@ No music credits recorded.
 | Associate Producer | Jacki Barlia Florin, Robert G Bartner |
 | Executive Producer | 101 Productions, Ltd. |
 | General Management/Executive Producers | 101 Productions, Ltd. |
-| Producer | ATG Entertainment, Bob Boyett, Daryl Roth, Elisabeth Morten, Jane Bergère, Jody &amp; Peter Robbins, John O'Boyle, Ricky Stevens, Roger Berlind, Roy Miller, Sonia Friedman Productions, Tim Levy |
+| Producer | ATG Entertainment, Bob Boyett, Daryl Roth, E. Morten / P. Robbins, Elisabeth Morten, J. O'Boyle-R. Stevens, Jane Bergère, Jody &amp; Peter Robbins, John O'Boyle, Ricky Stevens, Roger Berlind, Roy Miller, Sonia Friedman Productions, Sonia Friedman Productions / Ambassador Theatre Group, Tim Levy |
 | associate producer | Jacki Barlia Florin |
 | producer | Daryl Roth |
 

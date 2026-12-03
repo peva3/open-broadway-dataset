@@ -577,6 +577,10 @@ people:
       role: "Assistant Choreographer"
       name: "Rachelle Rak"
       person_id: "90894"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Rachelle Rak"
+      person_id: "90894"
     - department: "design"
       role: "make-up designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -650,13 +654,17 @@ people:
       name: "Scott Stauffer"
       person_id: "99066"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Jon Jordan"
       person_id: "59035"
     - department: "design"
       role: "Make-up Designer"
       name: "Make Up For Ever"
       person_id: "pbp-makeupforever"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Jeff Johnson Doherty"
+      person_id: "54186"
   producers:
     - role: "executive producer"
       name: "Andrew Kato"
@@ -824,9 +832,33 @@ people:
     - role: "Stage Manager"
       name: "Townsend Teague"
       person_id: "106038"
+    - role: "Musical Coordinator"
+      name: "Charles Gordon"
+      person_id: "16364"
+    - role: "Music Preparation"
+      name: "Nick Cheng"
+      person_id: "pbp-nickcheng"
     - role: "Advertising"
       name: "The Eliran Murphy Group, Ltd."
       person_id: "ibdbp-theeliranmurphygroupltd"
+    - role: "Production Assistant"
+      name: "Phillip McBride"
+      person_id: "ibdbp-phillipmcbride"
+    - role: "Production Assistant"
+      name: "Marti McIntosh"
+      person_id: "75194"
+    - role: "Production Assistant"
+      name: "James Valletti"
+      person_id: "52241"
+    - role: "Production Assistant"
+      name: "Amber Webb"
+      person_id: "ibdbp-amberwebb"
+    - role: "Production Assistant"
+      name: "Todd Zamarripa"
+      person_id: "pbp-toddzamarripa"
+    - role: "Production Assistant"
+      name: "Alissa Zulvergold"
+      person_id: "3618"
   orchestra:
     - instrument: "cello"
       performer: "Anik Oulianine"
@@ -938,7 +970,7 @@ people:
       chair: null
     - instrument: "Violin"
       performer: "Ashley Horne"
-      person_id: "pbp-ashleyhorne"
+      person_id: "ibdbp-ashleyhorne"
       chair: null
     - instrument: "Violin"
       performer: "Jorge Avila"
@@ -1148,6 +1180,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Rachelle Rak |
 | Assistant Choreographer | Rachelle Rak |
 | Choreographer | Denis Jones |
 | Director | Peter Flynn |
@@ -1161,10 +1194,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Costume Design | Jeff Johnson Doherty |
+| Associate Costume Design by | Jeff Johnson Doherty |
 | Costume Design | Rob Bevenger |
 | Costume Designer | Rob Bevenger |
 | Hair and Wig Design | Jon Jordan |
-| Hair and Wig Design by | Jon Jordan |
+| Hair and Wig Designer | Jon Jordan |
 | Lighting Design | Jeff Croiter |
 | Lighting Designer | Jeff Croiter |
 | Make-Up Design | Make Up For Ever |
@@ -1201,9 +1235,11 @@ No guest appearances recorded.
 | Assistant Stage Manager | Jason Truitt, Karen Monkel, Mary Kathryn Flynt, Susan Davison |
 | Casting Consultant | Mark Simon |
 | Event Marketing | Adam Jay, HHC Marketing |
-| Music Preparation | DJ Thacker, Seth Bisen-Hersh |
+| Music Preparation | DJ Thacker, Nick Cheng, Seth Bisen-Hersh |
 | Music Preparation Supervisor | Nick Cheng |
+| Musical Coordinator | Charles Gordon |
 | Press Representative | Jeremy Shaffer, Shaffer Coyle Public Relations |
+| Production Assistant | Alissa Zulvergold, Amber Webb, James Valletti, Marti McIntosh, Phillip McBride, Todd Zamarripa |
 | Production Stage Manager | Bernita Robinson |
 | Props Design | David Masenheimer, Jerry Marshall |
 | Stage Manager | Alex Lyu Volckhausen, Alexis Gitman, Alissa Zulvergold, Amber Wedin, Bradley Crews, David Sugarman, Dawn O'Conner, James Valletti, Janet Friedman, Justin Scribner, Kerry B. Riffle, Marci Glotzer, Marti McIntosh, Michael Pule, Michael Wilhoite, Rachel Wolff, Rina L Saltzman, Samuel-Moses Jones, Sarah Tschirpke, Sherry Cohen, Stephen Gruse, Townsend Teague |

@@ -261,23 +261,23 @@ people:
       name: "David Van+Tieghem"
       person_id: "22374"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "David Sanderson"
       person_id: "22248"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Warren Karp"
       person_id: "109519"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Brenda Abbandandolo"
       person_id: "pbp-brendaabbandandolo"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Travis McHale"
       person_id: "pbp-travismchale"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Emma Wilk"
       person_id: "30924"
   producers:
@@ -328,7 +328,7 @@ people:
       name: "Aurora Productions"
       person_id: "7773"
     - role: "Casting"
-      name: "Henry Russell Bergstein, C.S.A."
+      name: "Henry Russell Bergstein, CSA"
       person_id: "ibdbp-henryrussellbergsteincsa"
     - role: "Advertising"
       name: "AKA"
@@ -651,15 +651,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Brenda Abbandandolo |
+| Assistant Costume Design by | Brenda Abbandandolo |
 | Assistant Costume Designer | Brenda Abbandandolo |
-| Assistant Lighting Design | Travis McHale |
+| Assistant Lighting Design by | Travis McHale |
 | Assistant Lighting Designer | Travis McHale |
-| Assistant Scenic Design | Warren Karp |
+| Assistant Scenic Design by | Warren Karp |
 | Assistant Set Designer | Warren Karp |
-| Assistant Sound Design | Emma Wilk |
+| Assistant Sound Design by | Emma Wilk |
 | Assistant Sound Designer | Emma Wilk |
-| Associate Sound Design | David Sanderson |
+| Associate Sound Design by | David Sanderson |
 | Associate Sound Designer | David Sanderson |
 | Costume Design | Michael Krass |
 | Costume Designer | Michael Krass |
@@ -691,7 +691,7 @@ No music credits recorded.
 | --- | --- |
 | Advertising | AKA |
 | Advertising and Marketing | AKA |
-| Casting | Henry Russell Bergstein, Henry Russell Bergstein, C.S.A. |
+| Casting | Henry Russell Bergstein, Henry Russell Bergstein, CSA |
 | General Manager | Niko Companies, Ltd. |
 | General Press Representative | Sam+Rudy+Media+Relations |
 | Marketing | AKA |

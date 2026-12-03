@@ -882,6 +882,14 @@ people:
       role: "Assistant Choreographer"
       name: "Lisa Shriver"
       person_id: "68054"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Warren Carlyle"
+      person_id: "109480"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Lisa Shriver"
+      person_id: "68054"
     - department: "design"
       role: "associate scenic designer"
       name: "Dave Peterson"
@@ -991,15 +999,15 @@ people:
       name: "Robin Wagner"
       person_id: "95189"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Dave Peterson"
       person_id: "21434"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Atkin Pace"
       person_id: "7542"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Thomas Peter Sarr"
       person_id: "104702"
     - department: "design"
@@ -1007,11 +1015,11 @@ people:
       name: "William Ivey Long"
       person_id: "110901"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Martha Bromelmeier"
       person_id: "75048"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Tom Beall"
       person_id: "105292"
     - department: "design"
@@ -1019,21 +1027,21 @@ people:
       name: "Peter Kaczorowski"
       person_id: "89260"
     - department: "design"
-      role: "Assistant Lighting Design"
-      name: "Paul Miller"
-      person_id: "87847"
-    - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Mick Smith"
       person_id: "79474"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Philip Rosenberg"
       person_id: "89833"
     - department: "design"
       role: "Sound Designer"
       name: "Steve Canyon Kennedy"
       person_id: "101493"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "John Shivers"
+      person_id: "58553"
     - department: "design"
       role: "Hair and Wig Designer"
       name: "Paul Huntley"
@@ -1212,6 +1220,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Alexis Shorter"
       person_id: "2820"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "Press Representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
@@ -1227,6 +1238,12 @@ people:
     - role: "Press Associate"
       name: "Joe Perrotta"
       person_id: "56464"
+    - role: "Assistant to William Ivey Long"
+      name: "Laura Oppenheimer"
+      person_id: "64987"
+    - role: "Assistant to William Ivey Long"
+      name: "Heather Bair"
+      person_id: "pbp-heatherbair"
   orchestra:
     - instrument: "harp"
       performer: "Anna Reinersman"
@@ -1342,7 +1359,7 @@ people:
       chair: null
     - instrument: "Violin"
       performer: "Ashley Horne"
-      person_id: "pbp-ashleyhorne"
+      person_id: "ibdbp-ashleyhorne"
       chair: null
     - instrument: "Violin"
       performer: "Louise Owen"
@@ -4142,8 +4159,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Lisa Shriver |
 | Assistant Choreographer | Lisa Shriver |
 | Assistant Director | Scott Bishop |
+| Associate Choreographed by | Warren Carlyle |
 | Associate Choreographer | Warren Carlyle |
 | Associate Director | Steven Zweigbaum |
 | Choreographer | Susan Stroman |
@@ -4158,17 +4177,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Tom Beall |
+| Assistant Costume Design by | Tom Beall |
 | Assistant Costume Designer | Thomas M Beall |
-| Assistant Lighting Design | Mick Smith, Paul Miller, Philip Rosenberg |
+| Assistant Lighting Design by | Mick Smith, Philip Rosenberg |
 | Assistant Lighting Designer | Mick Smith, Philip S Rosenberg |
-| Assistant Scenic Design | Atkin Pace, Thomas Peter Sarr |
+| Assistant Scenic Design by | Atkin Pace, Thomas Peter Sarr |
 | Assistant Set Designer | Atkin Pace |
-| Associate Costume Design | Martha Bromelmeier |
+| Associate Costume Design by | Martha Bromelmeier |
 | Associate Costume Designer | Martha Bromelmeier |
-| Associate Scenic Design | Dave Peterson |
+| Associate Scenic Design by | Dave Peterson |
 | Associate Set Designer | David Peterson |
 | Associate Sound Design | John Shivers |
+| Associate Sound Design by | John Shivers |
 | Costume Design | William Ivey Long |
 | Costume Designer | William Ivey Long |
 | First Assistant Lighting Designer | Paul Miller |
@@ -4211,6 +4231,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Alexis Shorter, Casey Aileen Rafter, Àra Marx |
+| Assistant to William Ivey Long | Heather Bair, Laura Oppenheimer |
 | Associate Company Manager | Jackie Newman |
 | Automated Light Programmer | Josh Weitzman |
 | Casting | Johnson Liff Associates, The TRC Company |
@@ -4219,6 +4240,7 @@ No guest appearances recorded.
 | General Manager | Laura Green, Richard Frankel Productions |
 | General Press Representative | Barlow Hartman |
 | Music Preparation | Miller Music Services |
+| Musical Coordinator | John Miller |
 | Press Associate | Bill Coyle, Joe Perrotta |
 | Press Representative | Barlow Hartman Public Relations, Bill Coyle, John Barlow, Michael Hartman, Rick Miramontez |
 | Production Stage Manager | Steven Zweigbaum |

@@ -89,10 +89,6 @@ people:
       role: "Lyricist"
       name: "Harold Lubin"
       person_id: "43354"
-    - department: "music"
-      role: "Music orchestrated by"
-      name: "Tom Kitt"
-      person_id: "105470"
     - department: "writing"
       role: "playwright"
       name: "Mario Cantone"
@@ -121,10 +117,6 @@ people:
       role: "Musical Staging"
       name: "Lisa Leguillou"
       person_id: "68013"
-    - department: "direction"
-      role: "Assistant Director"
-      name: "Jerry Dixon"
-      person_id: "54916"
     - department: "design"
       role: "assistant scenic designer"
       name: "Jenny Sawyers"
@@ -190,19 +182,19 @@ people:
       name: "Tony Meola"
       person_id: "105935"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Jenny B Sawyers"
       person_id: "54639"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Scott Davis"
       person_id: "98954"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Pamela Kupper"
       person_id: "86657"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Ryan Powers"
       person_id: "97555"
   producers:
@@ -288,9 +280,18 @@ people:
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
+    - role: "Assistant to Mr. Mantello"
+      name: "Jeffery Self"
+      person_id: "54262"
+    - role: "Production Assistant"
+      name: "Dave Solomon"
+      person_id: "21449"
     - role: "Press Associate"
       name: "Glenna Freedman"
       person_id: "41009"
+    - role: "Assistant to Mr. Brill"
+      name: "Dustin O'Neill"
+      person_id: "25955"
   orchestra:
     - instrument: "drums"
       performer: "Damien Bassman"
@@ -507,7 +508,6 @@ No guest appearances recorded.
 | Lyricist | Harold Lubin, Jerry Dixon, Mario Cantone |
 | Music Arrangements | Jerry Dixon, Tom Kitt |
 | Music Supervisor | Jerry Dixon |
-| Music orchestrated by | Tom Kitt |
 | Musical Director | Tom Kitt |
 | Orchestrator | Tom Kitt |
 | composer (additional music) | Harold Lubin |
@@ -517,7 +517,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Director | Jerry Dixon |
 | Director | Joe Mantello |
 | Musical Staging | Lisa Leguillou |
 | assistant director | Jerry Dixon |
@@ -528,11 +527,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Pamela Kupper, Scott Davis |
+| Assistant Lighting Design by | Pamela Kupper, Scott Davis |
 | Assistant Lighting Designer | Pamela Kupper, Scott Davis |
-| Assistant Scenic Design | Jenny B Sawyers |
+| Assistant Scenic Design by | Jenny B Sawyers |
 | Assistant Scenic Designer | Jenny Sawyers |
-| Assistant Sound Design | Ryan Powers |
+| Assistant Sound Design by | Ryan Powers |
 | Assistant Sound Designer | Ryan Powers |
 | Lighting Design | Jules Fisher, Peggy Eisenhauer |
 | Lighting Designer | Jules Fisher, Peggy Eisenhauer |
@@ -558,12 +557,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
+| Assistant to Mr. Brill | Dustin O'Neill |
+| Assistant to Mr. Mantello | Jeffery Self |
 | Company Manager | Bruce Klinger |
 | General Manager | Roy Gabay, Roy Gabay+Theatrical Management |
 | General Press Representative | The Pete Sanders Group |
 | Marketing | HHC Marketing |
 | Press Associate | Glenna Freedman |
 | Press Representative | Glenna Freedman, Jim Mannino, Pete Sanders, The Pete Sanders Group |
+| Production Assistant | Dave Solomon |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | William Joseph Barnes |
 | Stage Manager | Jon Krause |

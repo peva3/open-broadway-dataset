@@ -143,9 +143,6 @@ people:
     - role: "Producer"
       name: "CTM Productions (David Jiranek, David Weil, Cricket Hooper)"
       person_id: "ibdbp-ctmproductionsdavidjiranekdavidweilcrickethooper"
-    - role: "Associate Producer"
-      name: "Sammi Rose Cannold"
-      person_id: "98267"
   crew:
     - role: "press representative"
       name: "Boneau  Bryan Brown"
@@ -222,12 +219,15 @@ people:
     - role: "General Manager"
       name: "Robert Cole Productions, Inc."
       person_id: "pbp-robertcoleproductionsinc"
+    - role: "Technical Supervisor"
+      name: "Unitech II, Corp"
+      person_id: "pbp-unitechiicorp"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
-    - role: "Advertising"
-      name: "Grey Entertainment & Media"
-      person_id: "42110"
+    - role: "Production Associate"
+      name: "Nancy Harrington"
+      person_id: "83494"
   orchestra:
     - instrument: "Banjo, Flute, Oboe, Tin Whistle, Keyboard"
       performer: "Mark Roberts"
@@ -431,7 +431,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Sammi Cannold, Sammi Rose Cannold |
+| Associate Producer | Sammi Cannold |
 | Producer | CTM Productions, CTM Productions (David Jiranek, David Weil, Cricket Hooper), Dori Berinstein, James B Freydberg, Jeffrey Ash |
 | associate producer | Sammi Rose Cannold |
 | producer | James B Freydberg |
@@ -440,15 +440,17 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment & Media, Grey Entertainment, Inc. |
+| Advertising | Grey Entertainment, Inc. |
 | Assistant Stage Manager | Elizabeth Valsing |
 | Company Manager | Nick Kaledin |
 | General Manager | Fremont Associates, Fremont Associates, Inc., Robert Cole, Robert Cole Productions, Inc., Steven Chaikelson |
 | General Press Representative | Aperture Public Relations |
 | Press Representative | Boneau  Bryan Brown, Chris Boneau, Cindy Valk, Colleen Hughes, Jackie Green, Matt Polk |
+| Production Associate | Nancy Harrington |
 | Production Coordinator | Doug MacArthur |
 | Production Stage Manager | Nancy Harrington |
 | Stage Manager | Julie Baldauff |
+| Technical Supervisor | Unitech II, Corp |
 | advertising | Grey Entertainment & Media |
 | company manager | Nick Kaledin |
 | general manager | Inc. Fremont Associates |

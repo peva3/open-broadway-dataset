@@ -445,6 +445,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Lisette"
+      performer: "Rosena M. Hill"
+      person_id: "96316"
+      covers: null
+      start: null
+      end: null
+    - character: "Celeste, Ozelia, Prisoner #1, Prisoner #2, Prisoner #3"
+      performer: "Monique Midgette"
+      person_id: "81679"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -472,6 +484,18 @@ people:
       role: "Orchestrations"
       name: "Jonathan Tunick"
       person_id: "59210"
+    - department: "music"
+      role: "Composer"
+      name: "Michael John LaChiusa"
+      person_id: "78818"
+    - department: "music"
+      role: "Lyricist"
+      name: "Michael John LaChiusa"
+      person_id: "78818"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Jonathan Tunick"
+      person_id: "59210"
     - department: "writing"
       role: "bookwriter"
       name: "Michael John LaChiusa"
@@ -480,6 +504,10 @@ people:
       role: "Dramaturg"
       name: "Anne Cattaneo"
       person_id: "5791"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Michael John LaChiusa"
+      person_id: "78818"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Donna Dunmire"
@@ -536,6 +564,14 @@ people:
       role: "LCT Artistic Director"
       name: "Andre Bishop"
       person_id: "4519"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Willie Rosario"
+      person_id: "111775"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Donna Dunmire"
+      person_id: "24441"
     - department: "design"
       role: "lighting designer"
       name: "Jules Fisher"
@@ -594,6 +630,34 @@ people:
       person_id: "pbp-brianranger"
     - department: "design"
       role: "Assistant Sound Design"
+      name: "Robert Kaplowitz"
+      person_id: "94328"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Christopher H. Barreca"
+      person_id: "ibdbp-christopherhbarreca"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Toni Leslie James"
+      person_id: "105802"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Scott Stauffer"
+      person_id: "99066"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Linda Rice"
+      person_id: "67813"
+    - department: "design"
+      role: "Assistant Sound Design by"
       name: "Robert Kaplowitz"
       person_id: "94328"
   producers:
@@ -700,6 +764,12 @@ people:
     - role: "Advertising"
       name: "Berenter Greenhouse &amp; Webster"
       person_id: "pbp-berentergreenhouseampwebster"
+    - role: "Production Assistant"
+      name: "Stephen R Gruse"
+      person_id: "101378"
+    - role: "Dialect/Vocal Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
   orchestra:
     - instrument: "trumpet"
       performer: "Brian O'Flaherty"
@@ -804,6 +874,50 @@ people:
     - instrument: "Woodwinds"
       performer: "John J Moses"
       person_id: "57814"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Lawrence Yurman"
+      person_id: "65415"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Steven Kenyon"
+      person_id: "101668"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "John Moses"
+      person_id: "ibdbp-johnmoses"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Richard Heckman"
+      person_id: "ibdbp-richardheckman"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "John Winder"
+      person_id: "58848"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Brian O'Flaherty"
+      person_id: "12923"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Kamau Adilifu"
+      person_id: "pbp-kamauadilifu"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Peter Gordon"
+      person_id: "89180"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Janet Lantz"
+      person_id: "52892"
+      chair: null
+    - instrument: "Violin"
+      performer: "Robert Lawrence"
+      person_id: "94397"
+      chair: null
+    - instrument: "Violin"
+      performer: "Maura Giannini"
+      person_id: "pbp-mauragiannini"
       chair: null
   replacements: []
   guest_appearances: []
@@ -1100,12 +1214,14 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Bartender; Dante Keyes | Brent Black | Understudy/Swing |
 | Beatrice; Prisoner #1; Prisoner #2; Prisoner #3 | Lovette George | Understudy/Swing |
+| Celeste, Ozelia, Prisoner #1, Prisoner #2, Prisoner #3 | Monique Midgette | Understudy/Swing |
 | Celeste; Lisette; Ozelia; Prisoner #1; Prisoner #2; Prisoner #3 | Monique L Midgette | Understudy/Swing |
 | Duchess; Helena; Petal | Ana Maria Andricain | Understudy/Swing |
 | Gates | Michael McCormick | Understudy/Swing |
 | Jean L'Adrese | Jim Weaver | Understudy/Swing |
 | Joachim; Monsieur Archambeau; Monsieur St. Vinson; Osmond | Franz C Alderfer | Understudy/Swing |
 | Leary | Peter Samuel | Understudy/Swing |
+| Lisette | Rosena M. Hill | Understudy/Swing |
 | Lisette | Rosena M Hill+Jackson | Understudy/Swing |
 | Magdalena | Janet Metz | Understudy/Swing |
 | Marie Christine's Mother; Prisoner #1; Prisoner #2; Prisoner #3 | Joy Lynn Matthews | Understudy/Swing |
@@ -1125,9 +1241,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Lawrence Yurman |
+| Composer | Michael John LaChiusa |
 | Conductor | David Evans |
+| Lyricist | Michael John LaChiusa |
 | Musical Director | David Evans |
 | Orchestrations | Jonathan Tunick |
+| Orchestrator | Jonathan Tunick |
 | associate conductor | Lawrence Yurman |
 | orchestrator | Jonathan Tunick |
 
@@ -1136,6 +1255,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to the Choreographer | Donna Dunmire |
+| Assistant. to the Choreographer | Donna Dunmire |
+| Associate Choreographed by | Willie Rosario |
 | Associate Choreographer | Willie Rosario |
 | Choreographer | Graciela Daniele |
 | Director | Graciela Daniele |
@@ -1156,11 +1277,17 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Scenic Design | Anna Pasquale, Brian Ranger, Julianna Haubrich, Sean McMullen |
 | Assistant Sound Design | Robert Kaplowitz |
+| Assistant Sound Design by | Robert Kaplowitz |
 | Costume Design | Toni Leslie James |
+| Costume Designer | Toni Leslie James |
 | Hair and Wig Design | Linda Rice |
+| Hair and Wig Designer | Linda Rice |
 | Lighting Design | Jules Fisher, Peggy Eisenhauer |
+| Lighting Designer | Jules Fisher, Peggy Eisenhauer |
 | Scenic Design | Chris Barreca |
+| Scenic Designer | Christopher H. Barreca |
 | Sound Design | Scott Stauffer |
+| Sound Designer | Scott Stauffer |
 | costume designer | Toni Leslie James |
 | hair and wig designer | Linda Rice |
 | lighting designer | Jules Fisher |
@@ -1189,11 +1316,13 @@ No guest appearances recorded.
 | Casting | Alan Filderman |
 | Company Manager | Susan Sampliner |
 | Dialect Coach | Deborah Hecht |
+| Dialect/Vocal Coach | Deborah Hecht |
 | LCT General Manager | Steven C Callahan |
 | LCT General Press Representative | Philip Rinaldi |
 | LCT Production Manager | Jeff Hamlin |
 | Marketing Consultant | Monique Martin |
 | Musical Coordinator | Seymour Red Press |
+| Production Assistant | Stephen R Gruse |
 | Stage Manager | Arturo E Porazzi |
 | Synthesizer Programmer | Bruce Samuels |
 | Vocal Coach | Deborah Hecht |
@@ -1213,13 +1342,18 @@ No guest appearances recorded.
 | --- | --- |
 | Bass | Raymond Kilday |
 | Cello | Scott Ballantyne |
+| French Horn | Janet Lantz, Peter Gordon |
 | French Horns | Janet Lantz, Peter Gordon |
 | Keyboard | David Evans, Lawrence Yurman |
+| Keyboards | Lawrence Yurman |
 | Percussion | Raymond Grappone |
 | Percussion / Synthesizer | Lawrence Spivack |
+| Trumpet | Brian O'Flaherty, Kamau Adilifu |
 | Trumpets | Brian O'Flaherty, Kamau Adilifu |
 | Viola | Kenneth Burward Hoy |
+| Violin | Maura Giannini, Robert Lawrence |
 | Violins | Maura Giannini, Robert Lawrence |
+| Woodwind | John Moses, John Winder, Richard Heckman, Steven Kenyon |
 | Woodwinds | John J Moses, John Winder, Rick Heckman, Steven Kenyon |
 | bass | Raymond Kilday |
 | cello | Scott Ballantyne |
@@ -1301,6 +1435,7 @@ Lisette walks in on the servants gossiping about Dante's imminent departure and 
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Marie Christine](https://en.wikipedia.org/wiki/Marie_Christine) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/marie-christine-9685): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

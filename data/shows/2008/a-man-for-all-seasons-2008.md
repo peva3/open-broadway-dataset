@@ -387,19 +387,19 @@ people:
       name: "David Van+Tieghem"
       person_id: "22374"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Tom Watson"
       person_id: "105667"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Jenny B Sawyers"
       person_id: "54639"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Jill Bc Du Boff"
       person_id: "55367"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Justin Partier"
       person_id: "61588"
   producers:
@@ -726,19 +726,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Justin Partier |
+| Assistant Lighting Design by | Justin Partier |
 | Assistant Lighting Designer | Justin Partier |
 | Assistant to the Sound Designer | brandon wolcott |
-| Associate Scenic Design | Jenny B Sawyers |
+| Associate Scenic Design by | Jenny B Sawyers |
 | Associate Scenic Designer | Jenny Sawyers |
-| Associate Sound Design | Jill Bc Du Boff |
+| Associate Sound Design by | Jill Bc Du Boff |
 | Associate Sound Designer | Jill Bc Du Boff |
 | Costume Design | Catherine Zuber |
 | Costume Design Assistant | David Newell, Lindsey Jones |
 | Costume Designer | Catherine Zuber |
 | First Costume Design Assistant | Nicole Moody |
 | Hair and Wig Design | Tom Watson |
-| Hair and Wig Design by | Tom Watson |
+| Hair and Wig Designer | Tom Watson |
 | Lighting Design | David Lander |
 | Lighting Designer | David J. Lander |
 | Scenic Design | Santo Loquasto |

@@ -86,10 +86,6 @@ people:
       role: "bookwriter"
       name: "Stephen Temperley"
       person_id: "101414"
-    - department: "writing"
-      role: "Writer"
-      name: "Stephen Temperley"
-      person_id: "101414"
     - department: "direction"
       role: "director"
       name: "Vivian Matalon"
@@ -187,19 +183,19 @@ people:
       name: "David Budries"
       person_id: "21570"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Robert Monaco"
       person_id: "94560"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Colleen Kesterson"
       person_id: "19359"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Aaron Spivey"
       person_id: "504"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Phillip Peglow"
       person_id: "89928"
     - department: "design"
@@ -283,9 +279,9 @@ people:
     - role: "Advertising"
       name: "Eliran Murphy Group"
       person_id: "pbp-eliranmurphygroup"
-    - role: "Press Representative"
-      name: "Richard Kornberg +Associates"
-      person_id: "92888"
+    - role: "Casting"
+      name: "Barry Moss, CSA"
+      person_id: "ibdbp-barrymosscsa"
     - role: "Advertising"
       name: "The Eliran Murphy Group, Ltd."
       person_id: "ibdbp-theeliranmurphygroupltd"
@@ -508,13 +504,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Colleen Kesterson |
+| Assistant Costume Design by | Colleen Kesterson |
 | Assistant Costume Designer | Colleen Kesterson |
-| Assistant Lighting Design | Aaron Spivey |
+| Assistant Lighting Design by | Aaron Spivey |
 | Assistant Lighting Designer | Aaron Spivey |
-| Assistant Scenic Design | Robert Monaco |
+| Assistant Scenic Design by | Robert Monaco |
 | Assistant Set Designer | Robert Monaco |
-| Assistant Sound Design | Phillip Peglow |
+| Assistant Sound Design by | Phillip Peglow |
 | Assistant Sound Designer | Phillip Peglow |
 | Costume Design | Tracy Christensen |
 | Costume Designer | Tracy Christensen |
@@ -551,12 +547,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Eliran Murphy Group, The Eliran Murphy Group, Ltd. |
-| Casting | Barry Moss, Bob Kale |
+| Casting | Barry Moss, Barry Moss, CSA, Bob Kale |
 | Company Manager | Bruce Klinger |
 | General Manager | Roy Gabay |
 | General Press Representative | Richard Kornberg &amp; Associates |
 | Marketing | HHC Marketing |
-| Press Representative | Laura Kaplow-Goldman, Richard Kornberg +Associates, Tom D'Ambrosio |
+| Press Representative | Laura Kaplow-Goldman, Tom D'Ambrosio |
 | Production Manager | Showman Fabricators |
 | Production Stage Manager | Jack Gianino |
 | Stage Manager | Alex Finch |

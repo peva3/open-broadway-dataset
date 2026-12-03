@@ -29,7 +29,119 @@ venues:
     engagements: []
   tours: []
 people:
-  cast: []
+  cast:
+    - character: "Performer"
+      performer: "John Carrafa"
+      person_id: "57088"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "'The Bix Pieces' Narrator"
+      performer: "Jill Eikenberry"
+      person_id: "55380"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Katie Glasner"
+      person_id: "62758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest Artist"
+      performer: "Cynthia Gregory"
+      person_id: "ibdbp-cynthiagregory"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "'The Bix Pieces' Narrator"
+      performer: "Marybeth Hurt"
+      person_id: "76384"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mary Ann Kellogg"
+      person_id: "75539"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Raymond Kurshals"
+      person_id: "91747"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "John Malashock"
+      person_id: "ibdbp-johnmalashock"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Tom Rawe"
+      person_id: "105573"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Sara Rudner"
+      person_id: "ibdbp-sararudner"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest Artist"
+      performer: "Christine Sarry"
+      person_id: "ibdbp-christinesarry"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Christine Uchida"
+      person_id: "17982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Shelley Washington"
+      person_id: "99722"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jennifer Way"
+      person_id: "ibdbp-jenniferway"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "William Whitener"
+      person_id: "111706"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Keith Young"
+      person_id: "63038"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -38,14 +150,6 @@ people:
       role: "composer/lyricist"
       name: "David Byrne"
       person_id: "21579"
-    - department: "music"
-      role: "Composer"
-      name: "David Byrne"
-      person_id: "21580"
-    - department: "music"
-      role: "Lyricist"
-      name: "David Byrne"
-      person_id: "21580"
     - department: "direction"
       role: "director"
       name: "Twyla Tharp"
@@ -54,6 +158,18 @@ people:
       role: "Director"
       name: "Twyla Tharp"
       person_id: "106328"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Twyla Tharp"
+      person_id: "106328"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jennifer Tipton"
+      person_id: "54612"
   producers:
     - role: "producer"
       name: "Twyla Tharp Foundation"
@@ -98,13 +214,11 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-cast"
   - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -147,7 +261,26 @@ No pre-Broadway engagement recorded.
 
 ## Cast
 
-No cast credits recorded.
+| Character | Performer |
+| --- | --- |
+| 'The Bix Pieces' Narrator | Jill Eikenberry |
+| 'The Bix Pieces' Narrator | Marybeth Hurt |
+| Guest Artist | Christine Sarry |
+| Guest Artist | Cynthia Gregory |
+| Performer | Tom Rawe |
+| Performer | William Whitener |
+| Performer | Christine Uchida |
+| Performer | John Carrafa |
+| Performer | Katie Glasner |
+| Performer | Keith Young |
+| Performer | Mary Ann Kellogg |
+| Performer | Raymond Kurshals |
+| Performer | Shelley Washington |
+| Performer | Jennifer Way |
+| Performer | John Malashock |
+| Performer | Sara Rudner |
+
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
@@ -165,20 +298,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Composer | David Byrne |
-| Lyricist | David Byrne |
 | composer/lyricist | David Byrne |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Twyla Tharp |
 | Director | Twyla Tharp |
 | director | Twyla Tharp |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Lighting Designer | Jennifer Tipton |
+| Scenic Designer | Santo Loquasto |
 
 ## Producing and Management
 
@@ -221,7 +356,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No cast credits recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -231,7 +365,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-cast`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

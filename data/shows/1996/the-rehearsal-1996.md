@@ -271,7 +271,7 @@ people:
       name: "Aural Fixation"
       person_id: "7757"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
   producers:
@@ -341,7 +341,7 @@ people:
       person_id: "pbp-erindunn"
     - role: "Press Representative"
       name: "Paula Mallino"
-      person_id: "pbp-paulamallino"
+      person_id: "ibdbp-paulamallino"
     - role: "Advertising"
       name: "Nappi / Eliran / Murphy, Ltd."
       person_id: "pbp-nappieliranmurphyltd"
@@ -607,7 +607,7 @@ No music credits recorded.
 | Costume Design | Michael Krass |
 | Costume Designer | Michael Krass |
 | Hair and Wig Design | Paul Huntley |
-| Hair and Wig Design by | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Kenneth Posner |
 | Lighting Designer | Kenneth Posner |
 | Scenic Design | Robert Brill |

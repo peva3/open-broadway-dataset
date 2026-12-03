@@ -308,7 +308,7 @@ people:
       name: "Rob Fisher"
       person_id: "93597"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Jonathan Tunick"
       person_id: "59210"
     - department: "writing"
@@ -411,6 +411,10 @@ people:
       role: "Roundabout Founding Director"
       name: "Gene Feist"
       person_id: "37932"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Joanne Manning"
+      person_id: "56135"
     - department: "direction"
       role: "Roundabout Director of Artistic Development/Casting"
       name: "Jim Carnahan"
@@ -528,7 +532,7 @@ people:
       name: "Dan Moses Schreier"
       person_id: "20711"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Charles LaPointe"
       person_id: "16608"
     - department: "design"
@@ -536,13 +540,33 @@ people:
       name: "Angelina Avallone"
       person_id: "5008"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Matthew Myhrum"
       person_id: "76744"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Yoshinori Tanokura"
       person_id: "112317"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "China Lee"
+      person_id: "17620"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "David Withrow"
+      person_id: "22429"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Michael Jones"
+      person_id: "78820"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Catherine Tate"
+      person_id: "15468"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Phillip Peglow"
+      person_id: "89928"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -644,6 +668,12 @@ people:
     - role: "Dance Captain"
       name: "Eric Santagata"
       person_id: "31242"
+    - role: "Moving Light Programmer"
+      name: "Eric Norris"
+      person_id: "31218"
+    - role: "Assistant Company Manager"
+      name: "Katie McKee"
+      person_id: "62769"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -1085,9 +1115,9 @@ No guest appearances recorded.
 | Composer | Jerry Bock |
 | Conductor | Rob Fisher |
 | Lyricist | Sheldon Harnick |
-| Music orchestrated by | Jonathan Tunick |
 | Musical Director | Rob Fisher |
 | Orchestrations | Jonathan Tunick |
+| Orchestrator | Jonathan Tunick |
 | Vocal Arrangements | Rob Fisher |
 | Vocal arrangements by | Rob Fisher |
 | composer | Jerry Bock |
@@ -1099,6 +1129,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Joanne Manning |
 | Assistant Choreographer | Joanne Manning |
 | Assistant Director | Todd Lundquist |
 | Choreographer | Andy Blankenbuehler |
@@ -1128,16 +1159,21 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | David Withrow |
+| Assistant Costume Design by | David Withrow |
 | Assistant Lighting Design | Catherine Tate |
-| Assistant Scenic Design | Yoshinori Tanokura |
+| Assistant Lighting Design by | Catherine Tate |
+| Assistant Scenic Design by | Yoshinori Tanokura |
 | Assistant Sound Design | Phillip Peglow |
+| Assistant Sound Design by | Phillip Peglow |
 | Associate Costume Design | China Lee |
+| Associate Costume Design by | China Lee |
 | Associate Lighting Design | Michael Jones |
-| Associate Scenic Design | Matthew Myhrum |
+| Associate Lighting Design by | Michael Jones |
+| Associate Scenic Design by | Matthew Myhrum |
 | Costume Design | Jess Goldstein |
 | Costume Designer | Jess Goldstein |
 | Hair Design | Charles G LaPointe |
-| Hair and Wig Design by | Charles LaPointe |
+| Hair and Wig Designer | Charles LaPointe |
 | Lighting Design | Donald Holder |
 | Lighting Designer | Donald Holder |
 | Make-Up Design | Angelina Avallone |
@@ -1171,11 +1207,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Eliran Murphy Group, The Eliran Murphy Group, Ltd. |
+| Assistant Company Manager | Katie McKee |
 | Assistant Stage Manager | Jon Krause |
 | Assistant Technical Supervisor | Elisa Kuhar |
 | Company Manager | Nancy Mulliner |
 | Dance Captain | Eric Santagata, Lorin Latarro |
 | General Press Representative | Adrian Bryan Brown, Amy Kass, Aperture Public Relations, Jessica Johnson, Matt Polk |
+| Moving Light Programmer | Eric Norris |
 | Musical Coordinator | Seymour Red Press |
 | Press Representative | Boneau  Bryan Brown |
 | Production Photographer | Joan Marcus |

@@ -158,10 +158,6 @@ people:
       name: "Steve Dow"
       person_id: "101508"
     - department: "direction"
-      role: "Roundabout Director of Marketing & Audience Development"
-      name: "Robert Sweibel"
-      person_id: "pbp-robertsweibel"
-    - department: "direction"
       role: "Roundabout Director of Development"
       name: "Lynne Gugenheim Gregory"
       person_id: "70500"
@@ -262,27 +258,27 @@ people:
       name: "Amanda Miller"
       person_id: "pbp-amandamiller"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Brett Banakis"
       person_id: "ibdbp-brettbanakis"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Carolyn Mraz"
       person_id: "pbp-carolynmraz"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Sara Jean Tosetti"
       person_id: "98633"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Alex Jainchill"
       person_id: "pbp-alexjainchill"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Charles Coes"
       person_id: "16096"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Gary Slootskiy"
       person_id: "37769"
   producers:
@@ -332,9 +328,6 @@ people:
     - role: "\"Old Times\" General Manager"
       name: "Denise Cooper"
       person_id: "22954"
-    - role: "Roundabout General Manager"
-      name: "Sydney Beers"
-      person_id: "102516"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -344,9 +337,6 @@ people:
     - role: "Casting"
       name: "Carrie Gardner C.S.A."
       person_id: "15108"
-    - role: "Press Representative"
-      name: "Polk  Co"
-      person_id: "90270"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
@@ -544,7 +534,6 @@ No guest appearances recorded.
 | Roundabout Adams Associate Artistic Director | Scott Ellis |
 | Roundabout Associate Managing Director | Steve Dow |
 | Roundabout Director of Development | Lynne Gugenheim Gregory |
-| Roundabout Director of Marketing & Audience Development | Robert Sweibel |
 | Roundabout Founding Director | Gene Feist |
 | director | Douglas Hodge |
 | producer (artistic director, roundabout theatre company) | Todd Haimes |
@@ -555,15 +544,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Gary Slootskiy |
+| Assistant Lighting Design by | Gary Slootskiy |
 | Assistant Lighting Designer | Gary Slootskiy |
-| Associate Costume Design | Sara Jean Tosetti |
+| Associate Costume Design by | Sara Jean Tosetti |
 | Associate Costume Designer | Sara Jean Tosetti |
-| Associate Lighting Design | Alex Jainchill |
+| Associate Lighting Design by | Alex Jainchill |
 | Associate Lighting Designer | Alex Jainchill |
-| Associate Scenic Design | Brett Banakis, Carolyn Mraz |
+| Associate Scenic Design by | Brett Banakis, Carolyn Mraz |
 | Associate Set Designer | Brett J Banakis, Carolyn Mraz |
-| Associate Sound Design | Charles Coes |
+| Associate Sound Design by | Charles Coes |
 | Associate Sound Designer | Charles Coes |
 | Costume Design | Constance Hoffman |
 | Costume Designer | Constance Hoffman |
@@ -603,11 +592,9 @@ No guest appearances recorded.
 | General Manager, Roundabout Theatre Company | Sydney Beers |
 | General Press Representative | Polk &amp; Co. |
 | Interactive Marketing | Situation Interactive |
-| Press Representative | Polk  Co |
 | Production Manager | Aurora Productions |
 | Production Props | Buist Bickley |
 | Production Stage Manager | Nevin Hedley |
-| Roundabout General Manager | Sydney Beers |
 | Stage Manager | Janet Takami |
 | general manager | Denise Cooper |
 

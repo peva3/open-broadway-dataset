@@ -563,7 +563,7 @@ people:
       name: "Tony Meola"
       person_id: "105935"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
     - department: "design"
@@ -571,13 +571,37 @@ people:
       name: "Angelina Avallone"
       person_id: "5008"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Scenic Design by"
+      name: "Frank McCullough"
+      person_id: "35747"
+    - department: "design"
+      role: "Associate Costume Design by"
       name: "Tom Beall"
       person_id: "105292"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Scenic Design by"
+      name: "Lauren Alvarez"
+      person_id: "65057"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Jeffrey Hinchee"
+      person_id: "54304"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Cathy Parrott"
+      person_id: "15524"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "David Leonard"
+      person_id: "21982"
+    - department: "design"
+      role: "Assistant Sound Design by"
       name: "Adam Rigby"
       person_id: "pbp-adamrigby"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Zach Williamson"
+      person_id: "112465"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -652,6 +676,9 @@ people:
     - role: "Production Photographer"
       name: "Joan Marcus"
       person_id: "55972"
+    - role: "Moving Light Programmer"
+      name: "Richard Tyndall"
+      person_id: "93215"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -942,17 +969,23 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Cathy Parrott |
+| Assistant Costume Design by | Cathy Parrott |
 | Assistant Lighting Design | David Leonard |
+| Assistant Lighting Design by | David Leonard |
 | Assistant Scenic Design | Jeffrey Hinchee, Lauren Alvarez |
-| Assistant Sound Design | Adam Rigby, Zach Williamson |
+| Assistant Scenic Design by | Jeffrey Hinchee, Lauren Alvarez |
+| Assistant Sound Design | Zach Williamson |
+| Assistant Sound Design by | Adam Rigby, Zach Williamson |
 | Assistant to the Costume Designer | Donald Sanders |
-| Associate Costume Design | Thomas M Beall, Tom Beall |
+| Associate Costume Design | Thomas M Beall |
+| Associate Costume Design by | Tom Beall |
 | Associate Scenic Design | Frank McCullough |
+| Associate Scenic Design by | Frank McCullough |
 | Associate Sound Design | Adam Rigby |
 | Costume Design | William Ivey Long |
 | Costume Designer | William Ivey Long |
 | Hair Design | Paul Huntley |
-| Hair and Wig Design by | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Jules Fisher, Peggy Eisenhauer |
 | Lighting Designer | Jules Fisher, Peggy Eisenhauer |
 | Make-Up Design | Angelina Avallone |
@@ -992,6 +1025,7 @@ No guest appearances recorded.
 | General Press Representative | Aperture Public Relations |
 | Interactive Marketing | Situation Marketing |
 | Marketing | TMG - The Marketing Group |
+| Moving Light Programmer | Richard Tyndall |
 | Press Representative | Boneau  Bryan Brown |
 | Production Photographer | Joan Marcus |
 | Production Properties Supervisor | Peter Sarafin |

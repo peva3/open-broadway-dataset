@@ -68,6 +68,10 @@ people:
       role: "Additional Material"
       name: "Rob Tannenbaum"
       person_id: "pbp-robtannenbaum"
+    - department: "writing"
+      role: "Additional material by"
+      name: "Stephen Chbosky"
+      person_id: "pbp-stephenchbosky"
     - department: "direction"
       role: "director"
       name: "Peter Askin"
@@ -150,9 +154,6 @@ people:
     - role: "General Manager"
       name: "Paul Morer Productions, Ltd."
       person_id: "pbp-paulmorerproductionsltd"
-    - role: "Press Representative"
-      name: "Bill Evans +Associates"
-      person_id: "11121"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -312,7 +313,7 @@ No music credits recorded.
 | General Manager | Paul Morer, Paul Morer Productions, Ltd. |
 | General Press Representative | Bill Evans &amp; Associates |
 | Marketing | The Karpel Group |
-| Press Representative | Bill Evans +Associates, Jim Randolph |
+| Press Representative | Jim Randolph |
 | Production Stage Manager | Arabella Powell |
 | Stage Manager | Arabella Powell |
 | advertising | Jim Weiner |

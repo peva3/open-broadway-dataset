@@ -284,6 +284,42 @@ people:
       role: "Assistant Special Effects Designer"
       name: "Patrick Boyd"
       person_id: "87150"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian Nason"
+      person_id: "12919"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Andrew Keister"
+      person_id: "4733"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Anna Louizos"
+      person_id: "5609"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Jennifer Vogt"
+      person_id: "54619"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Juliet Ouyoung"
+      person_id: "61283"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Amy Appleyard"
+      person_id: "4332"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Brett Bingman"
+      person_id: "12775"
   producers:
     - role: "associate producer"
       name: "Meyer Ackerman"
@@ -315,6 +351,12 @@ people:
     - role: "Associate Producer"
       name: "Meyer Ackerman"
       person_id: "78361"
+    - role: "Producer"
+      name: "Mark Golub"
+      person_id: "ibdbp-markgolub"
+    - role: "Producer"
+      name: "David Golub"
+      person_id: "ibdbp-davidgolub"
   crew:
     - role: "casting"
       name: "Amy Schecter"
@@ -370,6 +412,18 @@ people:
     - role: "Advertising"
       name: "Grey Entertainment, Inc."
       person_id: "pbp-greyentertainmentinc"
+    - role: "General Manager"
+      name: "EGS"
+      person_id: "ibdbp-egs"
+    - role: "General Manager"
+      name: "David Stone"
+      person_id: "22321"
+    - role: "Company Manager"
+      name: "Matt Rimmer"
+      person_id: "76620"
+    - role: "Production Stage Manager"
+      name: "Jane Grey"
+      person_id: "52593"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -567,14 +621,22 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Juliet Ouyoung |
+| Assistant Costume Design by | Juliet Ouyoung |
 | Assistant Sound Design | Brett Bingman |
+| Assistant Sound Design by | Brett Bingman |
 | Assistant Special Effects Designer | Patrick Boyd |
 | Associate Lighting Design | Amy Appleyard |
+| Associate Lighting Design by | Amy Appleyard |
 | Associate Scenic Design | Anna Louizos, Jennifer Vogt |
+| Associate Scenic Design by | Anna Louizos, Jennifer Vogt |
 | Costume Design | Martin Pakledinaz |
+| Costume Designer | Martin Pakledinaz |
 | Lighting Design | Brian Nason |
+| Lighting Designer | Brian Nason |
 | Scenic Design | Tony Walton |
+| Scenic Designer | Tony Walton |
 | Sound Design | Andrew Keister |
+| Sound Designer | Andrew Keister |
 | assistant costume designer | Juliet Ouyoung |
 | assistant sound designer | Brett Bingman |
 | associate lighting designer | Amy Appleyard |
@@ -590,7 +652,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Meyer Ackerman |
-| Producer | Darren Bagert, Hal Luftig, Jon B Platt, Julian Schlossberg, Maidstone Productions, Mark S. Golub &amp; David S. Golub, Ted Tulchin |
+| Producer | Darren Bagert, David Golub, Hal Luftig, Jon B Platt, Julian Schlossberg, Maidstone Productions, Mark Golub, Mark S. Golub &amp; David S. Golub, Ted Tulchin |
 | associate producer | Meyer Ackerman |
 | producer | Ted Tulchin |
 
@@ -600,10 +662,10 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Grey Entertainment, Inc. |
 | Casting | Amy Schecter, Howard Meltzer, Stuart Howard |
-| Company Manager | Matthew Rimmer |
-| General Manager | 321 Theatrical Management |
+| Company Manager | Matt Rimmer, Matthew Rimmer |
+| General Manager | 321 Theatrical Management, David Stone, EGS |
 | Press Representative | Brett Kristofferson, Jeffrey Richards Associates, Matthew Brookshire |
-| Production Stage Manager | Jane Grey-Jones |
+| Production Stage Manager | Jane Grey, Jane Grey-Jones |
 | Stage Manager | William Gilinsky |
 | Technical Supervisor | Larry Morley |
 | casting | Amy Schecter |
@@ -670,4 +732,5 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/taller-than-a-dwarf-longacre-theatre-vault-0000006859): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/taller-than-a-dwarf-12494): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

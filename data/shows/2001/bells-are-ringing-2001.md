@@ -479,7 +479,7 @@ people:
       name: "Jule Styne"
       person_id: "60836"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Don Sebesky"
       person_id: "24103"
     - department: "music"
@@ -542,6 +542,10 @@ people:
       role: "Director of Marketing"
       name: "Tracey Mendelsohn"
       person_id: "106049"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Patti D'Beck"
+      person_id: "87343"
     - department: "design"
       role: "sound designer"
       name: "ACME Sound Partners"
@@ -639,7 +643,11 @@ people:
       name: "Karen Spahn"
       person_id: "61836"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Scenic Designer"
+      name: "Riccardo Hernandez"
+      person_id: "92430"
+    - department: "design"
+      role: "Associate Scenic Design by"
       name: "Paul Weimer"
       person_id: "88082"
     - department: "design"
@@ -647,11 +655,11 @@ people:
       name: "David C Woolard"
       person_id: "21586"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Tracy Christensen"
       person_id: "106065"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Kevin Brainerd"
       person_id: "63598"
     - department: "design"
@@ -659,35 +667,35 @@ people:
       name: "Donald Holder"
       person_id: "24273"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Jeanne Koenig"
       person_id: "53990"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Hilary Manners"
       person_id: "46961"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Lara Dubin"
       person_id: "64611"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Karen Spahn"
       person_id: "61836"
+    - department: "design"
+      role: "Associate Moving Light Designer"
+      name: "Warren Flynn"
+      person_id: "109503"
     - department: "design"
       role: "Sound Designer"
       name: "ACME Sound Partners"
       person_id: "444"
     - department: "design"
-      role: "Sound Designer"
-      name: "Nevin Steinberg"
-      person_id: "84483"
-    - department: "design"
       role: "Hair Designer"
       name: "David H Lawrence"
       person_id: "21808"
     - department: "design"
-      role: "Associate Hair Design"
+      role: "Associate Hair Design by"
       name: "Wanda Gregory"
       person_id: "pbp-wandagregory"
   producers:
@@ -836,9 +844,15 @@ people:
     - role: "General Manager"
       name: "Robert V. Straus Productions"
       person_id: "ibdbp-robertvstrausproductions"
+    - role: "Assistant Company Manager"
+      name: "James Matthew Thompson"
+      person_id: "51877"
     - role: "Press Representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
+    - role: "Assistant to Mr. Woolard"
+      name: "Melissa Schlachtmeyer"
+      person_id: "78115"
   orchestra:
     - instrument: "trumpet"
       performer: "Bruce Staelens"
@@ -1266,8 +1280,8 @@ No guest appearances recorded.
 | Incidental music by | David Evans, Mark Hummel |
 | Lyricist | Adolph Green, Betty Comden |
 | Music Orchestrations | Don Sebesky |
-| Music orchestrated by | Don Sebesky |
 | Musical Director | David Evans |
+| Orchestrator | Don Sebesky |
 | Vocal Arrangements | David Evans |
 | Vocal arrangements by | David Evans |
 | composer | Jule Styne |
@@ -1279,6 +1293,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Coy Middlebrook |
+| Associate Choreographed by | Patti D'Beck |
 | Associate Choreographer | Patti D'Beck |
 | Choreographer | Jeff Calhoun |
 | Director | Tina Landau |
@@ -1293,16 +1308,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Kevin Brainerd, Tracy Christensen |
+| Assistant Costume Design by | Kevin Brainerd, Tracy Christensen |
 | Assistant Costume Designer | Kevin Brainerd, Tracy Christensen |
-| Assistant Lighting Design | Hilary Manners, Karen Spahn, Lara Dubin |
+| Assistant Lighting Design by | Hilary Manners, Karen Spahn, Lara Dubin |
 | Assistant Lighting Designer | Hilary Manners, Karen Spahn, Lara Dubin |
-| Associate Hair Design | Wanda Gregory |
+| Associate Hair Design by | Wanda Gregory |
 | Associate Hair Designer | Wanda Gregory |
-| Associate Lighting Design | Jeanne Koenig |
+| Associate Lighting Design by | Jeanne Koenig |
 | Associate Lighting Designer | Jeanne Koenig |
 | Associate Lighting Moving Light Designer | Warren Flynn |
-| Associate Scenic Design | Paul Weimer |
+| Associate Moving Light Designer | Warren Flynn |
+| Associate Scenic Design by | Paul Weimer |
 | Associate Scenic Designer | Paul Weimer |
 | Costume Design | David C Woolard |
 | Costume Designer | David C Woolard |
@@ -1311,8 +1327,9 @@ No guest appearances recorded.
 | Lighting Design | Donald Holder |
 | Lighting Designer | Donald Holder |
 | Scenic Design | Riccardo Hernandez |
+| Scenic Designer | Riccardo Hernandez |
 | Sound Design | ACME Sound Partners |
-| Sound Designer | ACME Sound Partners, Nevin Steinberg |
+| Sound Designer | ACME Sound Partners |
 | assistant costume designer | Tracy Christensen |
 | assistant lighting designer | Karen Spahn |
 | associate lighting designer | Jeanne Koenig |
@@ -1339,7 +1356,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Eliran Murphy Group |
+| Assistant Company Manager | James Matthew Thompson |
 | Assistant Stage Manager | Richard Rauscher |
+| Assistant to Mr. Woolard | Melissa Schlachtmeyer |
 | Associate Company Manager | Joseph Matthew Thompson |
 | Casting | Stephanie Klapper |
 | Company Manager | Bruce Kagel |

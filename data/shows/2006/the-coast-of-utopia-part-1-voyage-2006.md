@@ -578,10 +578,6 @@ people:
       role: "LCT Artistic Director"
       name: "Andre Bishop"
       person_id: "4519"
-    - department: "direction"
-      role: "Associate Director"
-      name: "Benjamin Klein"
-      person_id: "ibdbp-benjaminklein"
     - department: "design"
       role: "associate lighting designer"
       name: "Aaron Spivey"
@@ -707,35 +703,35 @@ people:
       name: "Brian MacDevitt"
       person_id: "12901"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Frank McCullough"
       person_id: "35747"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Jeffrey Hinchee"
       person_id: "54304"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Lauren Alvarez"
       person_id: "65057"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Michael Zecker"
       person_id: "79311"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Michele K Short"
       person_id: "79382"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Aaron Spivey"
       person_id: "504"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Kathleen Dobbins"
       person_id: "62466"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Leon Rothenberg"
       person_id: "66264"
     - department: "design"
@@ -743,7 +739,7 @@ people:
       name: "William Cusick"
       person_id: "110456"
     - department: "design"
-      role: "Associate Projection Design"
+      role: "Associate Projection Design by"
       name: "Ryan Hosopple"
       person_id: "97535"
     - department: "design"
@@ -1046,7 +1042,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Director | Caitlin Moon |
 | Assistant to the Director | Seth Sklar Heyn |
-| Associate Director | Benjamin Endsley Klein, Benjamin Klein |
+| Associate Director | Benjamin Endsley Klein |
 | Choreographer | Michele Lynch |
 | Director | Jack O'Brien |
 | LCT Artistic Director | Andre Bishop |
@@ -1064,22 +1060,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Michele K Short |
+| Assistant Costume Design by | Michele K Short |
 | Assistant Costume Designer | Michele K Short |
-| Assistant Lighting Design | Kathleen Dobbins |
+| Assistant Lighting Design by | Kathleen Dobbins |
 | Assistant Lighting Designer | Kathleen Dobbins |
-| Assistant Scenic Design | Jeffrey Hinchee, Lauren Alvarez |
+| Assistant Scenic Design by | Jeffrey Hinchee, Lauren Alvarez |
 | Assistant Set Designer | Jeffrey Hinchee, Lauren Alvarez |
 | Assistant to the Costume Designer | Court Watson |
-| Associate Costume Design | Michael Zecker |
+| Associate Costume Design by | Michael Zecker |
 | Associate Costume Designer | Michael Zecker |
-| Associate Lighting Design | Aaron Spivey |
+| Associate Lighting Design by | Aaron Spivey |
 | Associate Lighting Designer | Aaron Spivey |
-| Associate Projection Design | Ryan Hosopple |
+| Associate Projection Design by | Ryan Hosopple |
 | Associate Projections Designer | Ryan Hosopple |
-| Associate Scenic Design | Frank McCullough |
+| Associate Scenic Design by | Frank McCullough |
 | Associate Set Designer | Frank McCullough |
-| Associate Sound Design | Leon Rothenberg |
+| Associate Sound Design by | Leon Rothenberg |
 | Associate Sound Designer | Leon Rothenberg |
 | Costume Design | Catherine Zuber |
 | Costume Designer | Catherine Zuber |

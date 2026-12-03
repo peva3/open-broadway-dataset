@@ -56,6 +56,10 @@ people:
       role: "Playwright"
       name: "John Leguizamo"
       person_id: "57967"
+    - department: "writing"
+      role: "Writer"
+      name: "John Leguizamo"
+      person_id: "57967"
     - department: "direction"
       role: "producer (director of public theater productions, the public theater)"
       name: "Mandy Hackett"
@@ -128,6 +132,34 @@ people:
       role: "Associate Sound Designer"
       name: "Matthew Bell"
       person_id: "pbp-matthewbell"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Rachel Hauck"
+      person_id: "90844"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Luke McDonough"
+      person_id: "pbp-lukemcdonough"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Alexander V Nichols"
+      person_id: "2717"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Bray Poor"
+      person_id: "12692"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Ryan Howell"
+      person_id: "pbp-ryanhowell"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Adam H. Greene"
+      person_id: "pbp-adamhgreene"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Matthew Bell"
+      person_id: "pbp-matthewbell"
   producers:
     - role: "producer (in association with)"
       name: "Morwin Schmookler"
@@ -163,6 +195,12 @@ people:
       name: "Berkeley Repertory Theatre"
       person_id: "pbp-berkeleyrepertorytheatre"
     - role: "Originating Producer"
+      name: "The Public Theater"
+      person_id: "103884"
+    - role: "Producer"
+      name: "Berkeley Repertory Theatre"
+      person_id: "pbp-berkeleyrepertorytheatre"
+    - role: "Producer"
       name: "The Public Theater"
       person_id: "103884"
   crew:
@@ -217,6 +255,15 @@ people:
     - role: "Production Photographer"
       name: "Matthew Murphy"
       person_id: "pbp-matthewmurphy"
+    - role: "Stage Manager"
+      name: "Aaron Gonzalez"
+      person_id: "475"
+    - role: "Publicity"
+      name: "Blanca Lassalle"
+      person_id: "ibdbp-blancalassalle"
+    - role: "Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -445,13 +492,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Design by | Adam H. Greene |
 | Associate Lighting Designer | Adam H. Greene |
+| Associate Scenic Design by | Ryan Howell |
 | Associate Scenic Designer | Ryan Howell |
+| Associate Sound Design by | Matthew Bell |
 | Associate Sound Designer | Matthew Bell |
 | Costume Design | Luke McDonough |
+| Costume Designer | Luke McDonough |
 | Lighting Design | Alexander V Nichols |
+| Lighting Designer | Alexander V Nichols |
 | Original Music and Sound Design | Bray Poor |
 | Scenic Design | Rachel Hauck |
+| Scenic Designer | Rachel Hauck |
+| Sound Designer | Bray Poor |
 | lighting designer | Alexander V Nichols |
 | scenic designer | Rachel Hauck |
 | sound designer | Bray Poor |
@@ -461,7 +515,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Originating Producer | Berkeley Repertory Theatre, The Public Theater |
-| Producer | Audible, Avex International Inc., Denoff Salmira Amigos — Jeremy Handelman / Ben DeJesus, Jamie deRoy, Jon B Platt, Kenneth Teaton, Nelle Nugent, Peter Fine |
+| Producer | Audible, Avex International Inc., Berkeley Repertory Theatre, Denoff Salmira Amigos — Jeremy Handelman / Ben DeJesus, Jamie deRoy, Jon B Platt, Kenneth Teaton, Nelle Nugent, Peter Fine, The Public Theater |
 | producer | The Public Theater |
 | producer (in association with) | Morwin Schmookler |
 
@@ -476,10 +530,12 @@ No music credits recorded.
 | Digital Marketing | Situation Interactive |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Polk &amp; Co. |
+| Marketing | AKA |
 | Press Representative | Carly Berkenblit, Kelly Stotmeister, Matt Polk, Tom D'Ambrosio |
 | Production Photographer | Matthew Murphy |
 | Production Stage Manager | Lisa Iacucci |
-| Publicity | Blanca Lasalle, Creative Link |
+| Publicity | Blanca Lasalle, Blanca Lassalle, Creative Link |
+| Stage Manager | Aaron Gonzalez |
 | Technical Supervisor | Hudson Theatrical Associates |
 | general manager | Ltd. 101 Productions |
 
@@ -543,5 +599,6 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/latin-history-for-morons-studio-54-2017-2018): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/latin-history-for-morons-515722): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

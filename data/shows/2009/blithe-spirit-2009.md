@@ -130,6 +130,10 @@ people:
       role: "Playwright"
       name: "Noel Coward"
       person_id: "85087"
+    - department: "writing"
+      role: "Writer"
+      name: "Noel Coward"
+      person_id: "85087"
     - department: "direction"
       role: "associate director"
       name: "Kim Weild"
@@ -247,19 +251,19 @@ people:
       name: "Paul Huntley"
       person_id: "87708"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Ted LeFevre"
       person_id: "pbp-tedlefevre"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "MaryAnn D Smith"
       person_id: "76366"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Caroline Chao"
       person_id: "14905"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Megan Henninger"
       person_id: "77960"
   producers:
@@ -330,14 +334,8 @@ people:
       name: "Wendy Federman"
       person_id: "pbp-wendyfederman"
     - role: "Producer"
-      name: "Jamie deRoy/Alan D. Marks"
+      name: "Jamie deRoy / Alan D. Marks"
       person_id: "ibdbp-jamiederoyalandmarks"
-    - role: "Producer"
-      name: "Zev Bufman"
-      person_id: "112585"
-    - role: "Producer"
-      name: "Barbara & Buddy Freitag/Wendy Federman"
-      person_id: "ibdbp-barbarabuddyfreitagwendyfederman"
   crew:
     - role: "production manager"
       name: "Aurora Productions"
@@ -426,6 +424,9 @@ people:
     - role: "Production Photographer"
       name: "Robert J Saferstein"
       person_id: "94294"
+    - role: "Associate General Manager"
+      name: "John Gendron"
+      person_id: "57542"
     - role: "General Press Representative"
       name: "Jeffrey Richards Associates"
       person_id: "54339"
@@ -874,13 +875,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Designer | Peter Hoerburger |
-| Assistant Sound Design | Megan Henninger |
+| Assistant Sound Design by | Megan Henninger |
 | Assistant Sound Designer | Megan Henninger |
-| Associate Costume Design | MaryAnn D Smith |
+| Associate Costume Design by | MaryAnn D Smith |
 | Associate Costume Designer | MaryAnn D Smith |
-| Associate Lighting Design | Caroline Chao |
+| Associate Lighting Design by | Caroline Chao |
 | Associate Lighting Designer | Caroline Chao |
-| Associate Scenic Design | Ted LeFevre |
+| Associate Scenic Design by | Ted LeFevre |
 | Associate Scenic Designer | Ted LeFevre |
 | Costume Design | Martin Pakledinaz |
 | Costume Designer | Martin Pakledinaz |
@@ -907,7 +908,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Alan D. Marks, Arlene Scanlan, Barbara & Buddy Freitag/Wendy Federman, Barbara &amp; Buddy Freitag, Bat-Barry Productions, Broadway+Across+America, JK Productions, Jamie deRoy, Jamie deRoy/Alan D. Marks, Jeffrey Finn, Jeffrey Richards, Jerry Frankel, Judith Resnick, Kathleen K Johnson, Ken Davenport, Michael Filerman, Patty Ann McKinnon, Ronald Frankel, Scott M. Delman, Steve Traxler, Terry Schnuck, Wendy Federman, Zev Buffman, Zev Bufman |
+| Producer | Alan D. Marks, Arlene Scanlan, Barbara &amp; Buddy Freitag, Bat-Barry Productions, Broadway+Across+America, JK Productions, Jamie deRoy, Jamie deRoy / Alan D. Marks, Jeffrey Finn, Jeffrey Richards, Jerry Frankel, Judith Resnick, Kathleen K Johnson, Ken Davenport, Michael Filerman, Patty Ann McKinnon, Ronald Frankel, Scott M. Delman, Steve Traxler, Terry Schnuck, Wendy Federman, Zev Buffman |
 | producer | Steve Traxler |
 
 ## Stage Crew
@@ -915,7 +916,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
-| Associate General Manager | John E Gendron |
+| Associate General Manager | John E Gendron, John Gendron |
 | Casting | Telsey + Company |
 | Company Manager | Bruce Klinger |
 | General Manager | RichardsCliman Inc |

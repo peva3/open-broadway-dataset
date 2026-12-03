@@ -94,6 +94,22 @@ people:
       role: "Sound Design"
       name: "Thomas Morse"
       person_id: "104668"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Douglas Stein"
+      person_id: "25750"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bill Kellard"
+      person_id: "11175"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Nancy Schertler"
+      person_id: "83587"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tom Morse"
+      person_id: "105525"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -122,6 +138,9 @@ people:
     - role: "Original Producer"
       name: "Dori Berinstein"
       person_id: "pbp-doriberinstein"
+    - role: "Producer"
+      name: "Pachyderm Entertainment (Kenneth Feld, James B. Freydberg, Dori Berinstein)"
+      person_id: "ibdbp-pachydermentertainmentkennethfeldjamesbfreydbergdoriberinste"
   crew:
     - role: "general press representative"
       name: "Boneau  Bryan Brown"
@@ -162,6 +181,15 @@ people:
     - role: "Advertising"
       name: "Grey Entertainment, Inc."
       person_id: "pbp-greyentertainmentinc"
+    - role: "General Manager"
+      name: "Fremont Associates, Inc."
+      person_id: "ibdbp-fremontassociatesinc"
+    - role: "Production Associate"
+      name: "Nancy Harrington"
+      person_id: "83494"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -298,9 +326,13 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Bill Kellard |
+| Costume Designer | Bill Kellard |
 | Lighting Design | Nancy Schertler |
+| Lighting Designer | Nancy Schertler |
 | Scenic Design | Douglas Stein |
+| Scenic Designer | Douglas Stein |
 | Sound Design | Thomas Morse |
+| Sound Designer | Tom Morse |
 | costume designer | Bill Kellard |
 | lighting designer | Nancy Schertler |
 | scenic designer | Douglas Stein |
@@ -312,7 +344,7 @@ No direction and choreography credits recorded.
 | --- | --- |
 | Associate Producer | Daniel F Kearns |
 | Original Producer | Dori Berinstein, James B Freydberg, Jeffrey Ash, Kenneth Feld |
-| Producer | Pachyderm Entertainment |
+| Producer | Pachyderm Entertainment, Pachyderm Entertainment (Kenneth Feld, James B. Freydberg, Dori Berinstein) |
 | associate producer | Daniel F Kearns |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | James B Freydberg |
@@ -323,8 +355,9 @@ No direction and choreography credits recorded.
 | --- | --- |
 | Advertising | Grey Entertainment, Inc. |
 | Associate Company Manager | Steven Chaikelson |
-| General Manager | Fremont Associates, Robert Kamlot |
-| General Press Representative | Aperture Public Relations |
+| General Manager | Fremont Associates, Fremont Associates, Inc., Robert Kamlot |
+| General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
+| Production Associate | Nancy Harrington |
 | Production Stage Manager | Nancy Harrington |
 | Stage Manager | Tami Toon |
 | advertising | Grey Entertainment & Media |
@@ -392,4 +425,5 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Fool Moon](https://en.wikipedia.org/wiki/Fool_Moon) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/fool-moon-ambassador-theatre-vault-0000000978): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/fool-moon-4311): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

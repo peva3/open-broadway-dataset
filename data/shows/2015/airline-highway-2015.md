@@ -342,19 +342,19 @@ people:
       name: "Angelina Avallone"
       person_id: "5008"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Jerome Martin"
       person_id: "54823"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Justin Hall"
       person_id: "61571"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Yael Lubetzky"
       person_id: "112207"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Andrew Rovner"
       person_id: "pbp-andrewrovner"
   producers:
@@ -473,6 +473,9 @@ people:
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
+    - role: "Dialect/Vocal Coach"
+      name: "Eva Breneman"
+      person_id: "pbp-evabreneman"
     - role: "MTC Marketing Manager"
       name: "Tony Lance"
       person_id: "105916"
@@ -808,13 +811,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Sound Design | Andrew Rovner |
+| Assistant Sound Design by | Andrew Rovner |
 | Assistant Sound Designer | Andrew Rovner |
-| Associate Costume Design | Justin Hall |
+| Associate Costume Design by | Justin Hall |
 | Associate Costume Designer | Justin Hall |
-| Associate Lighting Design | Yael Lubetzky |
+| Associate Lighting Design by | Yael Lubetzky |
 | Associate Lighting Designer | Yael Lubetzky |
-| Associate Scenic Design | Jerome Martin |
+| Associate Scenic Design by | Jerome Martin |
 | Associate Scenic Designer | Jerome Martin |
 | Costume Design | David Zinn |
 | Costume Designer | David Zinn |
@@ -850,6 +853,7 @@ No music credits recorded.
 | Associate General Manager | Lindsey Sag |
 | Company Manager | Erin Moeller |
 | Dialect Coach | Eva Breneman |
+| Dialect/Vocal Coach | Eva Breneman |
 | General Manager | Florie Seery |
 | General Press Representative | Aperture Public Relations |
 | MTC Associate General Manager | Lindsey Sag |

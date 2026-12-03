@@ -216,19 +216,19 @@ people:
       name: "Jill Bc Du Boff"
       person_id: "55367"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Kacie Hultgren"
       person_id: "61681"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Leslie Bernstein"
       person_id: "pbp-lesliebernstein"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Paul Hackenmueller"
       person_id: "87663"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Dave Sanderson"
       person_id: "21446"
   producers:
@@ -298,12 +298,6 @@ people:
     - role: "Executive Producer"
       name: "Marisa Sechrest"
       person_id: "74265"
-    - role: "Producer"
-      name: "Alden & Bergson/Rachel Weinstein"
-      person_id: "ibdbp-aldenbergsonrachelweinstein"
-    - role: "Producer"
-      name: "Darren DeVerna/Jere Harris"
-      person_id: "ibdbp-darrendevernajereharris"
   crew:
     - role: "general manager"
       name: "Allan Williams"
@@ -359,6 +353,9 @@ people:
     - role: "Company Manager"
       name: "Edward Nelson"
       person_id: "28171"
+    - role: "Technical Supervisor"
+      name: "Juniper Street Productions"
+      person_id: "61541"
     - role: "Stage Manager"
       name: "Laurie Goldfeder"
       person_id: "65188"
@@ -674,13 +671,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Costume Design | Leslie Bernstein |
+| Associate Costume Design by | Leslie Bernstein |
 | Associate Costume Designer | Leslie Bernstein |
-| Associate Lighting Design | Paul Hackenmueller |
+| Associate Lighting Design by | Paul Hackenmueller |
 | Associate Lighting Designer | Paul Hackenmueller |
-| Associate Scenic Design | Kacie Hultgren |
+| Associate Scenic Design by | Kacie Hultgren |
 | Associate Scenic Designer | Kacie Hultgren |
-| Associate Sound Design | Dave Sanderson |
+| Associate Sound Design by | Dave Sanderson |
 | Associate Sound Designer | David Sanderson |
 | Costume Design | Jennifer Von+Mayrhauser |
 | Costume Designer | Jennifer Von+Mayrhauser |
@@ -701,7 +698,7 @@ No music credits recorded.
 | --- | --- |
 | Associate Producer | Gregg Christenson |
 | Executive Producer | Marisa Sechrest |
-| Producer | Alden & Bergson/Rachel Weinstein, Alden &amp; Bergson/Rachel Weinstein, Amanda Watkins, Carl Levin/Ashley DeSimone/TNTDynamite Productions, Darren DeVerna/Jere Harris, David Merrick Arts Foundation, Greenleaf Productions, Jenifer Evans, Jeremiah J. Harris &amp; Darren P. Deverna, Jessica Genick, Jonathan Reinis, Lincoln Center Theater, Richard Winkler, Rodger Hess, Stephanie P McClelland, Steven Suskin, The Araca Group, The Shubert Organization, TulchinBartner Productions |
+| Producer | Alden &amp; Bergson/Rachel Weinstein, Amanda Watkins, Carl Levin/Ashley DeSimone/TNTDynamite Productions, David Merrick Arts Foundation, Greenleaf Productions, Jenifer Evans, Jeremiah J. Harris &amp; Darren P. Deverna, Jessica Genick, Jonathan Reinis, Lincoln Center Theater, Richard Winkler, Rodger Hess, Stephanie P McClelland, Steven Suskin, The Araca Group, The Shubert Organization, TulchinBartner Productions |
 | associate producer | Gregg Christenson |
 | executive producer | Marisa Sechrest |
 | producer | Richard Winkler |
@@ -724,6 +721,7 @@ No music credits recorded.
 | Production Stage Manager | William Joseph Barnes |
 | Stage Manager | Laurie Goldfeder |
 | Strategic Marketing | On the Rialto |
+| Technical Supervisor | Juniper Street Productions |
 | general manager | Allan Williams |
 
 ## Orchestra

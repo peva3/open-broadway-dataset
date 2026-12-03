@@ -295,11 +295,11 @@ people:
       name: "Paul Arditti"
       person_id: "87427"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "David Arsenault"
       person_id: "ibdbp-davidarsenault"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Daryl Stone"
       person_id: "21369"
     - department: "design"
@@ -341,36 +341,6 @@ people:
     - role: "Producer"
       name: "Norman Tulchin"
       person_id: "85511"
-    - role: "Producer"
-      name: "Lee Dean & Charles Diamond"
-      person_id: "ibdbp-leedeancharlesdiamond"
-    - role: "Producer"
-      name: "Scott M. Delman"
-      person_id: "pbp-scottmdelman"
-    - role: "Producer"
-      name: "Ruth Hendel"
-      person_id: "97217"
-    - role: "Producer"
-      name: "Stephanie P McClelland"
-      person_id: "101159"
-    - role: "Producer"
-      name: "Jon B Platt"
-      person_id: "59009"
-    - role: "Producer"
-      name: "Scott Rudin"
-      person_id: "99051"
-    - role: "Producer"
-      name: "Richard Winkler"
-      person_id: "93268"
-    - role: "Producer"
-      name: "Zeilinger Productions"
-      person_id: "112536"
-    - role: "Producer"
-      name: "The Shubert Organization"
-      person_id: "103908"
-    - role: "Associate Producer"
-      name: "1001 Nights"
-      person_id: "ibdbp-1001nights"
   crew:
     - role: "Production Stage Manager"
       name: "Barclay Stiff"
@@ -420,12 +390,12 @@ people:
     - role: "Press Representative"
       name: "Michael Jorgensen"
       person_id: "pbp-michaeljorgensen"
+    - role: "Moving Light Programmer"
+      name: "Michael Hill"
+      person_id: "ibdbp-michaelhill"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
-    - role: "Press Representative"
-      name: "O+M Co"
-      person_id: "85596"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
@@ -435,6 +405,9 @@ people:
     - role: "U.K. Casting"
       name: "Joyce Nettles"
       person_id: "pbp-joycenettles"
+    - role: "U.K. Production Photographer"
+      name: "Johan Perrson"
+      person_id: "56677"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -874,9 +847,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Costume Design | Daryl Stone |
+| Associate Costume Design by | Daryl Stone |
 | Associate Costume Designer | Daryl A Stone |
-| Associate Scenic Design | David Arsenault |
+| Associate Scenic Design by | David Arsenault |
 | Associate Scenic Designer | David L. Arsenault |
 | Costume Designer | Tom Scutt |
 | Lighting Design | Jon Clark |
@@ -897,8 +870,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | 1001 Nights, 1001 Nights Productions, Kevin Emrick, Rupert Gavin |
-| Producer | Jon B Platt, Lee Dean & Charles Diamond, Norman Tulchin, Richard Winkler, Robert G Bartner, Ruth Hendel, Scott M. Delman, Scott Rudin, Sonia Friedman Productions, Stephanie P McClelland, Stuart Thompson, The Almeida Theatre Company, The Shubert Organization, Zeilinger Productions |
+| Associate Producer | 1001 Nights Productions, Kevin Emrick, Rupert Gavin |
+| Producer | Norman Tulchin, Robert G Bartner, Sonia Friedman Productions, Stuart Thompson, The Almeida Theatre Company |
 | associate producer | Rupert Gavin |
 | producer | Richard Winkler |
 
@@ -911,11 +884,12 @@ No guest appearances recorded.
 | Company Manager | Megan Curren |
 | Dialect Coach | Ben Furey |
 | General Press Representative | DKC/O&amp;M |
-| Press Representative | Jaron Caldwell, Lily Robinson, Michael Jorgensen, O+M Co, Rick Miramontez, Sarah Babin, Shelly Massachi |
+| Moving Light Programmer | Michael Hill |
+| Press Representative | Jaron Caldwell, Lily Robinson, Michael Jorgensen, Rick Miramontez, Sarah Babin, Shelly Massachi |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Barclay Stiff |
 | U.K. Casting | Joyce Nettles |
-| U.K. Production Photographer | Johan Persson |
+| U.K. Production Photographer | Johan Perrson, Johan Persson |
 | U.S. Casting | Jim Carnahan, Jim Carnahan Casting |
 | U.S. Production Photographer | Joan Marcus |
 | UK Casting | Joyce Nettles |

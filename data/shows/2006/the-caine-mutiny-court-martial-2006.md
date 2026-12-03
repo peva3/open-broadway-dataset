@@ -349,27 +349,27 @@ people:
       name: "Dan Moses Schreier"
       person_id: "20711"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Eric Renschler"
       person_id: "31232"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Thomas M Beall"
       person_id: "104618"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Philip Rosenberg"
       person_id: "89833"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "John Viesta"
       person_id: "58736"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Phillip Peglow"
       person_id: "89928"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Julie Pittman"
       person_id: "61231"
   producers:
@@ -494,6 +494,9 @@ people:
     - role: "Production Stage Manager"
       name: "Steve Beckler"
       person_id: "101480"
+    - role: "Technical Supervisor"
+      name: "Neil Mazzella"
+      person_id: "84144"
     - role: "Assistant Stage Manager"
       name: "Lisa Dawn Cave"
       person_id: "67973"
@@ -815,13 +818,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Thomas M Beall |
+| Assistant Costume Design by | Thomas M Beall |
 | Assistant Costume Designer | Thomas M Beall |
-| Assistant Lighting Design | John Viesta, Philip Rosenberg |
+| Assistant Lighting Design by | John Viesta, Philip Rosenberg |
 | Assistant Lighting Designer | John Viesta, Philip S Rosenberg |
-| Assistant Scenic Design | Eric Renschler |
+| Assistant Scenic Design by | Eric Renschler |
 | Assistant Set Designer | Eric Renschler |
-| Assistant Sound Design | Julie Pittman, Phillip Peglow |
+| Assistant Sound Design by | Julie Pittman, Phillip Peglow |
 | Assistant Sound Designer | Julie Pittman, Phillip Peglow |
 | Costume Design | William Ivey Long |
 | Costume Designer | William Ivey Long |
@@ -865,6 +868,7 @@ No music credits recorded.
 | Production Photographer | Scott Landis |
 | Production Stage Manager | Steve Beckler, Steven Beckler |
 | Stage Manager | Lisa Dawn Cave |
+| Technical Supervisor | Neil Mazzella |
 | advertising | Inc. Spotco |
 | assistant stage manager | Lisa Dawn Cave |
 | associate press representative | Eric Sanders |

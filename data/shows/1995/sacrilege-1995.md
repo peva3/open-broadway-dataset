@@ -234,6 +234,38 @@ people:
       role: "Assistant Sound Design"
       name: "David M. Shulman"
       person_id: "pbp-davidmshulman"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Arnone"
+      person_id: "56788"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Aural Fixation"
+      person_id: "7757"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "David Kutos"
+      person_id: "21941"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "David M. Shulman"
+      person_id: "pbp-davidmshulman"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Martin Vreeland"
+      person_id: "75385"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Joe McFate"
+      person_id: "56419"
   producers:
     - role: "associate producer"
       name: "Hildy Parks"
@@ -299,6 +331,12 @@ people:
     - role: "Advertising"
       name: "Grey Entertainment, Inc."
       person_id: "pbp-greyentertainmentinc"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates, Inc."
+      person_id: "ibdbp-marvinakraussassociatesinc"
+    - role: "Production Stage Manager"
+      name: "Bob Borod"
+      person_id: "11940"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -450,14 +488,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design by | Joe McFate |
 | Assistant Lighting Design | Martin Vreeland |
+| Assistant Lighting Design by | Martin Vreeland |
 | Assistant Scenic Design | David Kutos |
+| Assistant Scenic Design by | David Kutos |
 | Assistant Sound Design | David M. Shulman |
+| Assistant Sound Design by | David M. Shulman |
 | Assistant to the Costume Designer | Joe McFate |
 | Costume Design | Alvin Colt |
+| Costume Designer | Alvin Colt |
 | Lighting Design | Howell Binkley |
+| Lighting Designer | Howell Binkley |
 | Scenic Design | John Arnone |
+| Scenic Designer | John Arnone |
 | Sound Design | Aural Fixation |
+| Sound Designer | Aural Fixation |
 | assistant costume designer | Joe McFate |
 | assistant lighting designer | Martin Vreeland |
 | assistant scenic designer | David Kutos |
@@ -484,10 +530,10 @@ No music credits recorded.
 | Associate Company Manager | Jessica R Jenen |
 | Casting | Meg Simon |
 | Company Manager | Kathy Lowe |
-| General Manager | Marvin A. Krauss Associates |
+| General Manager | Marvin A. Krauss Associates, Marvin A. Krauss Associates, Inc. |
 | General Press Representative | Merle Debuskey |
 | Marketing | Leanne Schanzer Promotions |
-| Production Stage Manager | Robert L Borod |
+| Production Stage Manager | Bob Borod, Robert L Borod |
 | Stage Manager | Ira Mont |
 | advertising | Grey Entertainment & Media |
 | casting | Meg Simon |
@@ -550,4 +596,5 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/sacrilege-4313): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

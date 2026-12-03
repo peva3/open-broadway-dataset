@@ -191,10 +191,6 @@ people:
       name: "Gene Feist"
       person_id: "37932"
     - department: "direction"
-      role: "Assistant Director"
-      name: "Lori Wolter"
-      person_id: "68660"
-    - department: "direction"
       role: "Roundabout Director of Marketing and Sales Promotion"
       name: "David B Steffen"
       person_id: "21512"
@@ -279,7 +275,7 @@ people:
       name: "Gregory Clarke"
       person_id: "41954"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Ashley Ryan"
       person_id: "7489"
     - department: "design"
@@ -287,15 +283,15 @@ people:
       name: "James Vincent"
       person_id: "52248"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Tobin Ost"
       person_id: "105186"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Daniel Walker"
       person_id: "pbp-danielwalker"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Sean Tribble"
       person_id: "99177"
   producers:
@@ -586,7 +582,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Director | Lori Wolter, Lori Wolter Hudson |
+| Assistant Director | Lori Wolter Hudson |
 | Director | David Grindley |
 | Roundabout Artistic Director | Todd Haimes |
 | Roundabout Associate Artistic Director | Scott Ellis |
@@ -606,16 +602,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Sean Tribble |
+| Assistant Costume Design by | Sean Tribble |
 | Assistant Costume Designer | Sean Tribble |
-| Associate Lighting Design | Daniel Walker |
+| Associate Lighting Design by | Daniel Walker |
 | Associate Lighting Designer | Daniel L. Walker |
-| Associate Scenic Design | Tobin Ost |
+| Associate Scenic Design by | Tobin Ost |
 | Associate Scenic Designer | Tobin Ost |
 | Costume Design | Tobin Ost |
 | Costume Designer | Tobin Ost |
 | Hair Design | Ashley Ryan |
-| Hair and Wig Design by | Ashley Ryan |
+| Hair and Wig Designer | Ashley Ryan |
 | Lighting Design | Rick Fisher |
 | Lighting Designer | Rick Fisher |
 | Make-Up Design | James Vincent |

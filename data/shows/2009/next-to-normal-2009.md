@@ -293,17 +293,21 @@ people:
       name: "Brian Yorkey"
       person_id: "12971"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Michael Starobin"
       person_id: "79203"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Tom Kitt"
       person_id: "105470"
     - department: "music"
       role: "Vocal arrangements by"
       name: "AnnMarie Milazzo"
       person_id: "5475"
+    - department: "music"
+      role: "Assistant Musical Director"
+      name: "Mat Eisenstein"
+      person_id: "76504"
     - department: "writing"
       role: "Book Writer"
       name: "Brian Yorkey"
@@ -340,6 +344,10 @@ people:
       role: "Assistant Director"
       name: "Laura Pietropinto"
       person_id: "64996"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Dontee Kiehn"
+      person_id: "24509"
     - department: "design"
       role: "sound designer"
       name: "Brian Ronan"
@@ -429,23 +437,23 @@ people:
       name: "Brian Ronan"
       person_id: "12938"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Joel Silver"
       person_id: "56617"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "David Stollings"
       person_id: "22320"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Rachel Nemec"
       person_id: "90860"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Paul Toben"
       person_id: "88046"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Aaron Sporer"
       person_id: "505"
   producers:
@@ -594,6 +602,9 @@ people:
     - role: "General Manager"
       name: "321 Theatrical Management"
       person_id: "88"
+    - role: "Musical Coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
     - role: "Press Representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
@@ -1553,12 +1564,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Music Director | Mat Eisenstein |
+| Assistant Musical Director | Mat Eisenstein |
 | Co-Orchestrator | Michael Starobin, Tom Kitt |
 | Composer | Tom Kitt |
 | Conductor | Charlie Alterman |
 | Lyricist | Brian Yorkey |
-| Music orchestrated by | Michael Starobin, Tom Kitt |
 | Musical Director | Charlie Alterman |
+| Orchestrator | Michael Starobin, Tom Kitt |
 | Vocal Arrangements | AnnMarie Milazzo |
 | Vocal arrangements by | AnnMarie Milazzo |
 | assistant musical director | Mat Eisenstein |
@@ -1573,6 +1585,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Laura Pietropinto |
+| Associate Choreographed by | Dontee Kiehn |
 | Associate Choreographer | Dontee Kiehn |
 | Director | Michael Greif |
 | Musical Staging | Sergio Trujillo |
@@ -1585,13 +1598,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Aaron Sporer, Paul Toben |
+| Assistant Lighting Design by | Aaron Sporer, Paul Toben |
 | Assistant Lighting Designer | Aaron Sporer, Paul Toben |
-| Assistant Scenic Design | Rachel Nemec |
+| Assistant Scenic Design by | Rachel Nemec |
 | Assistant Scenic Designer | Rachel Nemec |
-| Associate Lighting Design | Joel Silver |
+| Associate Lighting Design by | Joel Silver |
 | Associate Lighting Designer | Joel Silver |
-| Associate Sound Design | David Stollings |
+| Associate Sound Design by | David Stollings |
 | Associate Sound Designer | David Stollings |
 | Costume Design | Jeff Mahshie |
 | Costume Designer | Jeff Mahshie |
@@ -1634,6 +1647,7 @@ No guest appearances recorded.
 | General Press Representative | Barlow Hartman, John Barlow, Michael Hartman, Michelle Bergmann, Tom D'Ambrosio |
 | Interactive Marketing | Situation Interactive, Situation Marketing |
 | Music Copyist | Emily Grishman Music Preparation |
+| Musical Coordinator | Michael Keller |
 | Press Representative | Barlow Hartman Public Relations |
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | Judith Schoenfeld |

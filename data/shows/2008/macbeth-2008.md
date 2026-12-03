@@ -440,7 +440,7 @@ people:
       name: "Howard Harrison"
       person_id: "47427"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Paul Miller"
       person_id: "87847"
     - department: "design"
@@ -491,12 +491,6 @@ people:
     - role: "Producer"
       name: "Brooklyn Academy of Music"
       person_id: "pbp-brooklynacademyofmusic"
-    - role: "Producer"
-      name: "Terri & Timothy Childs"
-      person_id: "ibdbp-territimothychilds"
-    - role: "Producer"
-      name: "BAM"
-      person_id: "ibdbp-bam"
   crew:
     - role: "general manager"
       name: "Abbie M Strassler"
@@ -576,6 +570,15 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Automated Lighting Programmer"
+      name: "Marc Polimeni"
+      person_id: "72042"
+    - role: "Technical Supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
+    - role: "Technical Supervisor"
+      name: "Sam Ellis"
+      person_id: "98076"
     - role: "Press Representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
@@ -935,7 +938,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Paul Miller |
+| Assistant Lighting Design by | Paul Miller |
 | Associate Lighting Design | Paul Miller |
 | Associate Sound Design | Christopher Cronin |
 | Composition and Sound Design | Adam Cork |
@@ -954,7 +957,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Adriana Mnuchin, BAM, Bill Ballard, Brooklyn Academy of Music, David Mirvish, Duncan C Weldon, Emanuel Azenberg, Jeffrey Archer, Paul Elliott, Rodger Hess, Terri & Timothy Childs, Terri B. Childs, Timothy Childs |
+| Producer | Adriana Mnuchin, Bill Ballard, Brooklyn Academy of Music, David Mirvish, Duncan C Weldon, Emanuel Azenberg, Jeffrey Archer, Paul Elliott, Rodger Hess, Terri B. Childs, Timothy Childs |
 | producer | Duncan C Weldon |
 | producer (original producer) | Chichester Festival Theatre |
 
@@ -965,12 +968,14 @@ No guest appearances recorded.
 | Additional Casting | Jack Bowdan, Jay Binder |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Laura Levis, Sarah Coates |
+| Automated Lighting Programmer | Marc Polimeni |
 | Company Manager | John E Gendron |
 | General Manager | Abbie M Strassler |
 | General Press Representative | Barlow Hartman |
 | Press Representative | Barlow Hartman Public Relations, John Barlow, Michael Hartman, Michelle Bergmann, Tom D'Ambrosio |
 | Production Stage Manager | Jane Pole |
 | Stage Manager | Lorna Seymour |
+| Technical Supervisor | Neil A Mazzella, Sam Ellis |
 | UK Production Manager | Dan Watkins, The Production Desk, Ltd. |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Laura Levis |

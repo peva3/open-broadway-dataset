@@ -166,13 +166,13 @@ people:
       name: "Amauta Marston Firmino"
       person_id: "4216"
     - department: "writing"
-      role: "Developed during a residency at the National Playwrights Conference in 2018 at the"
-      name: "The Eugene O'Neill Theatre Center"
-      person_id: "ibdbp-theeugeneoneilltheatrecenter"
-    - department: "writing"
       role: "Writer"
       name: "Jeremy O Harris"
       person_id: "54744"
+    - department: "writing"
+      role: "Developed during a residency at the National Playwrights Conference in 2018 at the"
+      name: "The Eugene O'Neill Theatre Center"
+      person_id: "ibdbp-theeugeneoneilltheatrecenter"
     - department: "direction"
       role: "movement director"
       name: "Byron Easley"
@@ -214,7 +214,7 @@ people:
       name: "Taylor Williams"
       person_id: "103146"
     - department: "direction"
-      role: "Intimacy & Fight Director"
+      role: "Fight Director"
       name: "Claire Warden"
       person_id: "18422"
     - department: "design"
@@ -290,27 +290,27 @@ people:
       name: "Lindsay Jones"
       person_id: "67855"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Cookie Jordan"
       person_id: "19665"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Diggle"
       person_id: "pbp-diggle"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Kara Branch"
       person_id: "pbp-karabranch"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Caroline Ortiz"
       person_id: "ibdbp-carolineortiz"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Alex Neumann"
       person_id: "2527"
     - department: "design"
-      role: "Assistant Hair and Wig Design"
+      role: "Assistant Hair and Wig Design by"
       name: "Joya Giambrone"
       person_id: "pbp-joyagiambrone"
   producers:
@@ -456,10 +456,10 @@ people:
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
-    - role: "Press Representative"
-      name: "DKC/O&M"
-      person_id: "ibdbp-dkcom"
-    - role: "Public Relations & Strategic Marketing"
+    - role: "Stage Manager"
+      name: "Jhanaë Bonnick"
+      person_id: "ibdbp-jhanaebonnick"
+    - role: "Strategic Marketing"
       name: "The Chamber Group"
       person_id: "pbp-thechambergroup"
   orchestra: []
@@ -952,7 +952,7 @@ No music credits recorded.
 | Assistant Intimacy and Fight Director | Teniece Divya Johnson |
 | Casting Director | Taylor Williams |
 | Director | Robert O'Hara |
-| Intimacy & Fight Director | Claire Warden |
+| Fight Director | Claire Warden |
 | Intimacy and Fight Director | Claire Warden |
 | casting director | Taylor Williams |
 | director | Robert O'Hara |
@@ -963,20 +963,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Hair and Wig Design | Joya Giambrone |
+| Assistant Hair and Wig Design by | Joya Giambrone |
 | Assistant Hair and Wig Designer | Joya Giambrone |
-| Associate Costume Design | Kara Branch |
+| Associate Costume Design by | Kara Branch |
 | Associate Costume Designer | Kara Branch |
-| Associate Lighting Design | Caroline Ortiz |
+| Associate Lighting Design by | Caroline Ortiz |
 | Associate Lighting Designer | Carolina Ortiz Herrera |
-| Associate Scenic Design | Diggle |
+| Associate Scenic Design by | Diggle |
 | Associate Scenic Designer | Diggle |
-| Associate Sound Design | Alex Neumann |
+| Associate Sound Design by | Alex Neumann |
 | Associate Sound Designer | Alexander Newman |
 | Costume Design | Dede Ayite |
 | Costume Designer | Dede Ayite |
 | Hair and Wig Design | Cookie Jordan |
-| Hair and Wig Design by | Cookie Jordan |
+| Hair and Wig Designer | Cookie Jordan |
 | Lighting Design | Jiyoun Chang |
 | Lighting Designer | Jiyoun Chang |
 | Scenic Design | Clint Ramos |
@@ -1008,14 +1008,14 @@ No music credits recorded.
 | General Manager | Foresight Theatrical, Mark Shacket |
 | General Press Representative | DKC/O&amp;M |
 | Marketing Consultant | Damien Hewitt |
-| Press Representative | Aaron Meier, Briana Sanchez, DKC/O&M, Rick Miramontez |
+| Press Representative | Aaron Meier, Briana Sanchez, Rick Miramontez |
 | Production Manager | Juniper Street Productions |
 | Production Photographer | Matthew Murphy |
 | Production Properties | Samantha Shoffner |
 | Production Stage Manager | Gwendolyn M Gilliam |
-| Public Relations & Strategic Marketing | The Chamber Group |
 | Public Relations and Strategic Marketing | The Chamber Group |
-| Stage Manager | Jhanaë K-C Bonnick |
+| Stage Manager | Jhanaë Bonnick, Jhanaë K-C Bonnick |
+| Strategic Marketing | The Chamber Group |
 
 ## Orchestra
 

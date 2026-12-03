@@ -440,25 +440,25 @@ people:
       name: "Victoria Sagady"
       person_id: "107312"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Tom Watson"
       person_id: "105667"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Justin West"
       person_id: "pbp-justinwest"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Sydney Gallas"
       person_id: "pbp-sydneygallas"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Aaron Porter"
       person_id: "pbp-aaronporter"
     - department: "design"
-      role: "Assistant Scenic Design"
-      name: "Javier Ameijerias"
-      person_id: "ibdbp-javierameijerias"
+      role: "Assistant Scenic Design by"
+      name: "Javier Ameijeiras"
+      person_id: "ibdbp-javierameijeiras"
   producers:
     - role: "Producer"
       name: "Jeffrey Richards"
@@ -569,15 +569,21 @@ people:
     - role: "Production Photographer"
       name: "Matthew Murphy"
       person_id: "pbp-matthewmurphy"
+    - role: "House Manager"
+      name: "Rheba Flegelman"
+      person_id: "92363"
+    - role: "Moving Light Programmer"
+      name: "Victor Seastone"
+      person_id: "107234"
     - role: "General Manager"
       name: "RCI Theatricals"
       person_id: "90812"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
     - role: "Casting"
       name: "Daniel Swee, C.S.A."
       person_id: "ibdbp-danielsweecsa"
-    - role: "Press Representative"
-      name: "Polk  Co"
-      person_id: "90270"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -830,19 +836,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Scenic Design | Javier Ameijerias |
+| Assistant Scenic Design by | Javier Ameijeiras |
 | Assistant Scenic Designer | Javier Amerijerias |
-| Associate Costume Design | Sydney Gallas |
+| Associate Costume Design by | Sydney Gallas |
 | Associate Costume Designer | Sydney Gallas |
-| Associate Lighting Design | Aaron Porter |
+| Associate Lighting Design by | Aaron Porter |
 | Associate Lighting Designer | Aaron Porter |
 | Associate Projections Designer | Ruey Horng Sun |
-| Associate Scenic Design | Justin West |
+| Associate Scenic Design by | Justin West |
 | Associate Scenic Designer | Justin West |
 | Costume Design | Linda Cho |
 | Costume Designer | Linda Cho |
 | Hair and Wig Design | Tom Watson |
-| Hair and Wig Design by | Tom Watson |
+| Hair and Wig Designer | Tom Watson |
 | Lighting Design | David Weiner |
 | Lighting Designer | David Weiner |
 | Projection Design | Victoria Sagady |
@@ -878,9 +884,12 @@ No guest appearances recorded.
 | Fight Captain | Ty Jones |
 | General Manager | RCI Theatricals |
 | General Press Representative | Polk &amp; Co. |
-| Press Representative | Jeffrey Fauver, Lauren Duffy, Lauren Murphy, Matt Polk, Polk  Co |
+| House Manager | Rheba Flegelman |
+| Moving Light Programmer | Victor Seastone |
+| Press Representative | Jeffrey Fauver, Lauren Duffy, Lauren Murphy, Matt Polk |
 | Production Photographer | Matthew Murphy |
 | Production Stage Manager | Jennifer Rae Moore |
+| Technical Supervisor | Hudson Theatrical Associates |
 
 ## Orchestra
 

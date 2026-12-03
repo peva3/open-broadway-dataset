@@ -341,6 +341,42 @@ people:
       role: "Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Eric Renschler"
+      person_id: "31232"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Shelley Barclay"
+      person_id: "99706"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Robert Jay Braun"
+      person_id: "94306"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Ted LeFevre"
+      person_id: "pbp-tedlefevre"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "MaryAnn D Smith"
+      person_id: "76366"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Junghyun Georgia Lee"
+      person_id: "61530"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Jane Cox"
+      person_id: "52524"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Charles Pennebaker"
+      person_id: "16828"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Dave Myers"
+      person_id: "21431"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -403,6 +439,12 @@ people:
     - role: "Advertising"
       name: "Rave Advertising"
       person_id: "pbp-raveadvertising"
+    - role: "Technical Supervisor"
+      name: "Walter Murphy"
+      person_id: "109218"
+    - role: "Technical Supervisor"
+      name: "Patrick Merryman"
+      person_id: "pbp-patrickmerryman"
     - role: "LCT Casting"
       name: "Daniel Swee"
       person_id: "21074"
@@ -946,10 +988,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Junghyun Georgia Lee, MaryAnn D Smith |
+| Assistant Costume Design by | Junghyun Georgia Lee, MaryAnn D Smith |
 | Assistant Lighting Design | Charles Pennebaker |
+| Assistant Lighting Design by | Charles Pennebaker |
 | Assistant Scenic Design | Eric Renschler, Robert Jay Braun, Shelley Barclay, Ted LeFevre |
+| Assistant Scenic Design by | Eric Renschler, Robert Jay Braun, Shelley Barclay, Ted LeFevre |
 | Assistant Sound Design | Dave Myers |
+| Assistant Sound Design by | Dave Myers |
 | Associate Lighting Design | Jane Cox |
+| Associate Lighting Design by | Jane Cox |
 | Costume Design | Jane Greenwood |
 | Costume Designer | Jane Greenwood |
 | Lighting Design | Brian MacDevitt |
@@ -993,6 +1040,7 @@ No music credits recorded.
 | LCT General Press Representative | Philip Rinaldi |
 | LCT Production Manager | Jeff Hamlin |
 | Production Stage Manager | Roy Harris |
+| Technical Supervisor | Patrick Merryman, Walter Murphy |
 | assistant stage manager | Denise Yaney |
 | company manager | LA Glassburn |
 | lct casting | Daniel Swee |

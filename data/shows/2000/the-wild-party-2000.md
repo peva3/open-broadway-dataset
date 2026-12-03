@@ -304,7 +304,7 @@ people:
       name: "Michael John LaChiusa"
       person_id: "78818"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Bruce Coughlin"
       person_id: "13145"
     - department: "writing"
@@ -391,6 +391,10 @@ people:
       role: "NYSF Managing Director"
       name: "Mark Litvin"
       person_id: "74711"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Marisha Ploski"
+      person_id: "74269"
     - department: "design"
       role: "assistant lighting designer"
       name: "Bobby Harrell"
@@ -484,9 +488,25 @@ people:
       name: "Robin Wagner"
       person_id: "95189"
     - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Atkin Pace"
+      person_id: "7542"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "David Peterson"
+      person_id: "22136"
+    - department: "design"
       role: "Costume Designer"
       name: "Toni Leslie James"
       person_id: "105802"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Veronica Worts"
+      person_id: "107047"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Bonnie McCoy"
+      person_id: "12435"
     - department: "design"
       role: "Lighting Designer"
       name: "Jules Fisher"
@@ -496,9 +516,17 @@ people:
       name: "Peggy Eisenhauer"
       person_id: "88542"
     - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Bobby Harrell"
+      person_id: "12287"
+    - department: "design"
       role: "Sound Designer"
       name: "Tony Meola"
       person_id: "105935"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Kai Harada"
+      person_id: "61692"
     - department: "design"
       role: "Hair Designer"
       name: "Jeffrey Frank"
@@ -667,6 +695,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Moving Light Programmer"
+      name: "Richard Tyndall"
+      person_id: "93215"
     - role: "NYSF Casting"
       name: "Heidi Griffiths, C.S.A."
       person_id: "ibdbp-heidigriffithscsa"
@@ -747,7 +778,7 @@ people:
       chair: null
     - instrument: "Violin"
       performer: "Ashley Horne"
-      person_id: "pbp-ashleyhorne"
+      person_id: "ibdbp-ashleyhorne"
       chair: null
     - instrument: "Violin"
       performer: "Lesa Terry"
@@ -1202,9 +1233,9 @@ No guest appearances recorded.
 | Composer | Michael John LaChiusa |
 | Conductor | Todd Ellison |
 | Lyricist | Michael John LaChiusa |
-| Music orchestrated by | Bruce Coughlin |
 | Musical Director | Todd Ellison |
 | Orchestrations | Bruce Coughlin |
+| Orchestrator | Bruce Coughlin |
 | associate conductor | Linda Twine |
 | composer | Michael John LaChiusa |
 | musical director | Todd Ellison |
@@ -1214,6 +1245,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Marisha Ploski |
 | Assistant Choreographer | Marisha Ploski |
 | Assistant Director | Robert Castro |
 | Assistant to the Director | Joy Tomasko |
@@ -1236,10 +1268,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Bonnie McCoy |
+| Assistant Costume Design by | Bonnie McCoy |
 | Assistant Lighting Design | Bobby Harrell |
+| Assistant Lighting Design by | Bobby Harrell |
 | Associate Costume Design | Veronica Worts |
+| Associate Costume Design by | Veronica Worts |
 | Associate Scenic Design | Atkin Pace, David Peterson |
+| Associate Scenic Design by | Atkin Pace, David Peterson |
 | Associate Sound Design | Kai Harada |
+| Associate Sound Design by | Kai Harada |
 | Costume Design | Toni Leslie James |
 | Costume Designer | Toni Leslie James |
 | Hair Designer | Jeffrey Frank |
@@ -1285,6 +1322,7 @@ No guest appearances recorded.
 | Dance Captain | Adrian Bailey |
 | General Manager | 101 Productions, Ltd. |
 | Marketing | The Karpel Group |
+| Moving Light Programmer | Richard Tyndall |
 | Musical Coordinator | Seymour Red Press |
 | NYSF Casting | Heidi Griffiths, Heidi Griffiths, C.S.A., Jordan Thaler |
 | NYSF General Manager | Michael Hurst |

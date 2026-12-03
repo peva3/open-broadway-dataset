@@ -172,10 +172,6 @@ people:
       role: "Assistant Director"
       name: "Mark Schneider"
       person_id: "74792"
-    - department: "direction"
-      role: "Associate Director"
-      name: "Mark Schneider"
-      person_id: "74792"
     - department: "design"
       role: "associate sound designer"
       name: "Christopher Cronin"
@@ -253,19 +249,19 @@ people:
       name: "Simon Baker"
       person_id: "100271"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Paul Weimer"
       person_id: "88082"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Daryl Stone"
       person_id: "21369"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Vivien Leone"
       person_id: "108228"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Christopher Cronin"
       person_id: "18047"
   producers:
@@ -333,7 +329,7 @@ people:
       name: "Douglas G Smith"
       person_id: "25668"
     - role: "Producer"
-      name: "Michael Filerman/Jennifer Manocherian"
+      name: "Michael Filerman / Jennifer Manocherian"
       person_id: "ibdbp-michaelfilermanjennifermanocherian"
   crew:
     - role: "production manager"
@@ -550,7 +546,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Mark Schneider |
-| Associate Director | Annabel Bolton, Mark Schneider |
+| Associate Director | Annabel Bolton |
 | Director | Matthew Warchus |
 | assistant director | Mark Schneider |
 | associate director | Annabel Bolton |
@@ -560,13 +556,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Costume Design | Daryl Stone |
+| Associate Costume Design by | Daryl Stone |
 | Associate Costume Designer | Daryl A Stone |
-| Associate Lighting Design | Vivien Leone |
+| Associate Lighting Design by | Vivien Leone |
 | Associate Lighting Designer | Vivien Leone |
-| Associate Scenic Design | Paul Weimer |
+| Associate Scenic Design by | Paul Weimer |
 | Associate Set Designer | Paul Weimer |
-| Associate Sound Design | Christopher Cronin |
+| Associate Sound Design by | Christopher Cronin |
 | Associate Sound Designer | Christopher Cronin |
 | Costume Design | Rob Howell |
 | Lighting Design | David Howe |
@@ -588,7 +584,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Original Producer | The Old Vic Theatre |
-| Producer | Dede Harris, Douglas G Smith, Douglas Smith, Eric Falkenstein, Harriet Newman Leve, Jamie deRoy, Jennifer Manocherian, Marc Routh, Michael Filerman, Michael Filerman/Jennifer Manocherian, Probo Productions, Richard Frankel, Richard Winkler, Sonia Friedman Productions, Steven Baruch, Thomas Viertel, Tom Viertel, Tulchin/Bartner/Lauren Doll |
+| Producer | Dede Harris, Douglas G Smith, Douglas Smith, Eric Falkenstein, Harriet Newman Leve, Jamie deRoy, Jennifer Manocherian, Marc Routh, Michael Filerman, Michael Filerman / Jennifer Manocherian, Probo Productions, Richard Frankel, Richard Winkler, Sonia Friedman Productions, Steven Baruch, Thomas Viertel, Tom Viertel, Tulchin/Bartner/Lauren Doll |
 | producer | Richard Winkler |
 | producer (in association with) | Barbara ManocherianJennifer Isaacson |
 | producer (original) | Old Vic |

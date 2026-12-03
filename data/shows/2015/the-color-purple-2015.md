@@ -392,7 +392,7 @@ people:
       name: "Jason Michael Webb"
       person_id: "53163"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Joseph Joubert"
       person_id: "59705"
     - department: "writing"
@@ -512,27 +512,31 @@ people:
       name: "Charles G LaPointe"
       person_id: "16325"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Costume Design by"
+      name: "Christopher Vergara"
+      person_id: "18167"
+    - department: "design"
+      role: "Associate Scenic Design by"
       name: "David L. Arsenault"
       person_id: "pbp-davidlarsenault"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Tess James"
       person_id: "pbp-tessjames"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Joanna Lynne Staub"
       person_id: "56090"
     - department: "design"
-      role: "Associate Wig Design"
+      role: "Associate Wig Design by"
       name: "Ashley Rae Callahan"
       person_id: "pbp-ashleyraecallahan"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Angela Kahler"
       person_id: "pbp-angelakahler"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Shawn McCulloch"
       person_id: "pbp-shawnmcculloch"
   producers:
@@ -614,9 +618,6 @@ people:
     - role: "Producer"
       name: "Carol Fineman"
       person_id: "ibdbp-carolfineman"
-    - role: "Producer"
-      name: "The Menier Chocolate Factory (David Babani, Artistic Director)"
-      person_id: "ibdbp-themenierchocolatefactorydavidbabaniartisticdirector"
   crew:
     - role: "general manager"
       name: "Bespoke Theatricals"
@@ -687,18 +688,27 @@ people:
     - role: "Marketing"
       name: "Elyce Henkin"
       person_id: "pbp-elycehenkin"
+    - role: "Moving Light Programmer"
+      name: "Jay Penfield"
+      person_id: "53334"
     - role: "General Manager"
       name: "Bespoke Theatricals"
       person_id: "10137"
+    - role: "Associate General Manager"
+      name: "Danielle Saks"
+      person_id: "pbp-daniellesaks"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
+    - role: "Musical Coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
+    - role: "Musical Coordinator"
+      name: "Michael Aarons"
+      person_id: "78404"
     - role: "Casting"
       name: "Justin Huff, C.S.A."
       person_id: "ibdbp-justinhuffcsa"
-    - role: "Press Representative"
-      name: "Polk  Co"
-      person_id: "90270"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
@@ -1521,10 +1531,10 @@ No guest appearances recorded.
 | Conductor | Jason Michael Webb |
 | Lyricist | Allee Willis, Brenda Russell, Stephen Bray |
 | Music Director | Jason Michael Webb |
-| Music orchestrated by | Joseph Joubert |
 | Musical Director | Jason Michael Webb |
 | Musical Supervisor | Catherine Jayes |
 | Orchestrations | Joseph Joubert |
+| Orchestrator | Joseph Joubert |
 | lyricist | Allee Willis |
 | orchestrator | Joseph Joubert |
 
@@ -1543,16 +1553,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Angela Kahler, Shawn McCulloch |
+| Assistant Costume Design by | Angela Kahler, Shawn McCulloch |
 | Assistant Costume Designer | Angela Kahler, Shawn McCulloch |
 | Associate Costume Design | Christopher Vergara |
-| Associate Lighting Design | Tess James |
+| Associate Costume Design by | Christopher Vergara |
+| Associate Lighting Design by | Tess James |
 | Associate Lighting Designer | Tess James |
-| Associate Scenic Design | David L. Arsenault |
+| Associate Scenic Design by | David L. Arsenault |
 | Associate Scenic Designer | David L. Arsenault |
-| Associate Sound Design | Joanna Lynne Staub |
+| Associate Sound Design by | Joanna Lynne Staub |
 | Associate Sound Designer | Joanna Lynne Staub |
-| Associate Wig Design | Ashley Rae Callahan |
+| Associate Wig Design by | Ashley Rae Callahan |
 | Associate Wig Designer | Ashley Rae Callahan |
 | Costume Design | Ann Hould Ward |
 | Costume Designer | Ann Hould Ward |
@@ -1572,7 +1583,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Original Producer | The Menier Chocolate Factory |
-| Producer | Adam S. Gordon, Adam Zotovich, Caiola Productions, Candy Spelling, Carol Fineman, Carol R Fineman, Darren Bagert, David Babani, Eric Falkenstein/Morris Berchard, Independent Presenters Network, JAM Theatricals, James Fantaci, James L Nederlander, Just For Laughs Theatricals/Tanya Link Productions, Kelsey Grammer, Oprah Winfrey, Quincy Jones, Roy Furman, Sandy Block, Scott Sanders, Scott Sanders Productions, Stephanie P McClelland, Ted Liebowitz, The Menier Chocolate Factory (David Babani, Artistic Director), Tom Siracusa |
+| Producer | Adam S. Gordon, Adam Zotovich, Caiola Productions, Candy Spelling, Carol Fineman, Carol R Fineman, Darren Bagert, David Babani, Eric Falkenstein/Morris Berchard, Independent Presenters Network, JAM Theatricals, James Fantaci, James L Nederlander, Just For Laughs Theatricals/Tanya Link Productions, Kelsey Grammer, Oprah Winfrey, Quincy Jones, Roy Furman, Sandy Block, Scott Sanders, Scott Sanders Productions, Stephanie P McClelland, Ted Liebowitz, Tom Siracusa |
 | producer | Adam Zotovich |
 
 ## Stage Crew
@@ -1582,6 +1593,7 @@ No guest appearances recorded.
 | Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Susan Cody |
 | Assistant Stage Manager | Phoenix Best |
+| Associate General Manager | Danielle Saks |
 | Casting | Justin Huff, Justin Huff, C.S.A., Telsey + Company |
 | Company Manager | Doug Gaeta |
 | Dance Captain | Grasan Kingsberry |
@@ -1590,7 +1602,9 @@ No guest appearances recorded.
 | General Press Representative | Polk &amp; Co. |
 | Marketing | AKA, Elyce Henkin, Type A Marketing |
 | Marketing and Press Outreach | Linda J. Stewart, Linda Stewart |
-| Press Representative | Kelly Stotmeister, Lauren Murphy, Matt Polk, Polk  Co, Tom D'Ambrosio |
+| Moving Light Programmer | Jay Penfield |
+| Musical Coordinator | Michael Aarons, Michael Keller |
+| Press Representative | Kelly Stotmeister, Lauren Murphy, Matt Polk, Tom D'Ambrosio |
 | Production Manager | Juniper Street Productions |
 | Production Photographer | Matthew Murphy |
 | Production Properties Supervisor | Buist Bickley |

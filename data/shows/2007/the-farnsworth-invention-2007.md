@@ -359,6 +359,10 @@ people:
       role: "Production Dramaturg"
       name: "Adam Greenfield"
       person_id: "781"
+    - department: "writing"
+      role: "Writer"
+      name: "Aaron Sorkin"
+      person_id: "503"
     - department: "direction"
       role: "assistant director"
       name: "Daisy Walker"
@@ -487,6 +491,54 @@ people:
       role: "Assistant Lighting Design"
       name: "Amanda Zieve"
       person_id: "4210"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Klara Zieglerova"
+      person_id: "64068"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David C Woolard"
+      person_id: "21586"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Walter Trarbach"
+      person_id: "109339"
+    - department: "design"
+      role: "Co-Sound Designer"
+      name: "Tony Smolenski IV"
+      person_id: "105969"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Mark Adam Rampmeyer"
+      person_id: "74553"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Rob Andrusko"
+      person_id: "93577"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Mark T Simpson"
+      person_id: "74817"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Ashley Hanson"
+      person_id: "7479"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Sarah Sophia Turner"
+      person_id: "98806"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Amanda Zieve"
+      person_id: "4210"
   producers:
     - role: "producer (in association with)"
       name: "Frederick Zollo"
@@ -536,6 +588,9 @@ people:
     - role: "Producer"
       name: "The Pelican Group"
       person_id: "pbp-thepelicangroup"
+    - role: "Producer"
+      name: "Dodger Properties"
+      person_id: "23693"
   crew:
     - role: "production assistant"
       name: "Alissa Zulvergold"
@@ -645,6 +700,39 @@ people:
     - role: "Promotions"
       name: "HHC Marketing"
       person_id: "pbp-hhcmarketing"
+    - role: "Technical Supervisor"
+      name: "Robert Spink"
+      person_id: "ibdbp-robertspink"
+    - role: "Technical Supervisor"
+      name: "Colleen Houlehen"
+      person_id: "ibdbp-colleenhoulehen"
+    - role: "Stage Manager"
+      name: "Kelly Martindale"
+      person_id: "63094"
+    - role: "East Coast Casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Press Associate"
+      name: "Heath Schwartz"
+      person_id: "44842"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Production Assistant"
+      name: "Stephanie Celustka"
+      person_id: "101123"
+    - role: "Production Assistant"
+      name: "Ryan Mekenian"
+      person_id: "97549"
+    - role: "Production Assistant"
+      name: "Sally Sibson"
+      person_id: "97986"
+    - role: "Production Assistant"
+      name: "Alissa Zulvergold"
+      person_id: "3618"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -950,17 +1038,29 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Sarah Sophia Turner |
+| Assistant Costume Design by | Sarah Sophia Turner |
 | Assistant Lighting Design | Amanda Zieve |
+| Assistant Lighting Design by | Amanda Zieve |
 | Associate Costume Design | Matthew Pachtman |
+| Associate Costume Design by | Matthew Pachtman |
 | Associate Lighting Design | Mark T Simpson |
+| Associate Lighting Design by | Mark T Simpson |
 | Associate Scenic Design | Robert John Andrusko |
+| Associate Scenic Design by | Rob Andrusko |
 | Associate Sound Design | Ashley Hanson |
+| Associate Sound Design by | Ashley Hanson |
 | Co-Sound Design | Tony Smolenski IV |
+| Co-Sound Designer | Tony Smolenski IV |
 | Costume Design | David C Woolard |
+| Costume Designer | David C Woolard |
 | Hair Design | Mark Adam Rampmeyer |
+| Hair and Wig Designer | Mark Adam Rampmeyer |
 | Lighting Design | Howell Binkley |
+| Lighting Designer | Howell Binkley |
 | Scenic Design | Klara Zieglerova |
+| Scenic Designer | Klara Zieglerova |
 | Sound Design | Walter Trarbach |
+| Sound Designer | Walter Trarbach |
 | Wig Design | Mark Adam Rampmeyer |
 | assistant costume designer | Sarah Sophia Turner |
 | assistant lighting designer | Amanda Zieve |
@@ -981,7 +1081,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Lauren Mitchell |
 | Executive Producer | Sally Campbell Morse |
-| Producer | Aubrey Dan, Dancap Productions, Inc., Frederick Zollo, Jeffrey A. Sine, Latitude Link, Rabbit Ears, LLC, Steven Spielberg, The Pelican Group, The+Dodgers |
+| Producer | Aubrey Dan, Dancap Productions, Inc., Dodger Properties, Frederick Zollo, Jeffrey A. Sine, Latitude Link, Rabbit Ears, LLC, Steven Spielberg, The Pelican Group, The+Dodgers |
 | associate producer | Lauren Mitchell |
 | executive producer | Sally Campbell Morse |
 | page to stage producer | La Jolla Playhouse |
@@ -992,21 +1092,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant General Manager | Dean A Carpenter |
 | Assistant Stage Manager | Stephanie Atlan |
 | Associate General Manager | Jennifer F Vaughan |
 | Company Manager | Jennifer Hindman Kemp |
 | Dialect Coach | Stephen Gabis |
-| East Coast Casting | The TRC Company |
+| East Coast Casting | Tara Rubin Casting, The TRC Company |
 | General Manager | Dodger Management Group |
 | General Press Representative | Aperture Public Relations |
 | Marketing | Dodger Marketing |
-| Press Representative | Adrian Bryan Brown, Heath Schwartz, Susanne Tighe |
+| Press Associate | Heath Schwartz |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Heath Schwartz, Susanne Tighe |
+| Production Assistant | Alissa Zulvergold, Ryan Mekenian, Sally Sibson, Stephanie Celustka |
 | Production Stage Manager | Frank Hartenstein |
 | Promotions | HHC Marketing |
-| Stage Manager | Kelly A Martindale |
-| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
+| Stage Manager | Kelly A Martindale, Kelly Martindale |
+| Technical Supervisor | Colleen Houlehen, Peter Fulbright, Robert Spink, Tech Production Services, Inc. |
 | West Coast Casting | Sharon Bialy, Sherry Thomas |
 | advertising | Inc. Serino Coyne |
 | assistant general manager | Dean A Carpenter |
@@ -1096,5 +1198,6 @@ Cocker and a lawyer he hired inform Farnsworth of Zworykin's breakthrough and te
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Farnsworth Invention](https://en.wikipedia.org/wiki/The_Farnsworth_Invention) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-farnsworth-invention-465456): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

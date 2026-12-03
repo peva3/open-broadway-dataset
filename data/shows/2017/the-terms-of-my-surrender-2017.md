@@ -79,6 +79,10 @@ people:
       role: "Playwright"
       name: "Michael Moore"
       person_id: "79000"
+    - department: "writing"
+      role: "Writer"
+      name: "Michael Moore"
+      person_id: "79000"
     - department: "direction"
       role: "director"
       name: "Michael Mayer"
@@ -163,6 +167,50 @@ people:
       role: "Associate Sound Designer"
       name: "Cody Spencer"
       person_id: "19254"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Rockwell"
+      person_id: "22204"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jeff Mahshie"
+      person_id: "54199"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kevin Adams"
+      person_id: "63579"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Dick Jaris"
+      person_id: "23481"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "TJ Greenway"
+      person_id: "pbp-tjgreenway"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Paul Toben"
+      person_id: "88046"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "James E. Lawlor III"
+      person_id: "pbp-jameselawloriii"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Cody Spencer"
+      person_id: "19254"
+    - department: "design"
+      role: "Assistant Projection Design by"
+      name: "Aaron Parsekian"
+      person_id: "494"
+    - department: "design"
+      role: "Assistant Projection Design by"
+      name: "Kat Sullivan"
+      person_id: "pbp-katsullivan"
   producers:
     - role: "executive producer"
       name: "Ltd. 101 Productions"
@@ -228,6 +276,24 @@ people:
     - role: "Press Representative"
       name: "Haley DeLuca"
       person_id: "pbp-haleydeluca"
+    - role: "Moving Light Programmer"
+      name: "Paul Toben"
+      person_id: "88046"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Stage Manager"
+      name: "Christopher R Munnell"
+      person_id: "18137"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Marketing"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Dance Captain"
+      name: "Sara Brians"
+      person_id: "98609"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -347,15 +413,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Projection Design by | Aaron Parsekian, Kat Sullivan |
 | Assistant Projection Designer | Aaron Parsekian, Kat Sullivan |
+| Associate Lighting Design by | James E. Lawlor III, Paul Toben |
 | Associate Lighting Designer | James E. Lawlor III, Paul Toben |
+| Associate Scenic Design by | Dick Jaris, TJ Greenway |
 | Associate Scenic Designer | Richard Jaris, TJ Greenway |
+| Associate Sound Design by | Cody Spencer |
 | Associate Sound Designer | Cody Spencer |
 | Costume Design | Jeff Mahshie |
+| Costume Designer | Jeff Mahshie |
 | Lighting Design | Kevin Adams |
+| Lighting Designer | Kevin Adams |
 | Projections & Video Design | Andrew Lazarow |
 | Scenic Design | David Rockwell |
+| Scenic Designer | David Rockwell |
 | Sound Design | Brian Ronan |
+| Sound Designer | Brian Ronan |
 | costume designer | Jeff Mahshie |
 | lighting designer | Kevin Adams |
 | projections & video designer | Andrew Lazarow |
@@ -377,14 +451,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Associate General Manager | Ron Gubin |
 | Company Manager | Holly Sutton |
+| Dance Captain | Sara Brians |
 | General Press Representative | DKC/O&amp;M |
+| Marketing | SPOTCo, Inc. |
+| Moving Light Programmer | Paul Toben |
 | Press Representative | Brendan Charles, Collin Yarusso, Haley DeLuca, Rick Miramontez, Ryan Ratelle |
+| Production Manager | Aurora Productions |
 | Production Stage Manager | Christopher Munnell, Lisa Iacucci |
 | Props & Set Dressing | Faye Armon-Troncoso |
-| Stage Manager | Christopher Munnell, Jeff Siebert |
+| Stage Manager | Christopher Munnell, Christopher R Munnell, Jeff Siebert |
 
 ## Orchestra
 
@@ -432,3 +510,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/michael-moore-the-terms-of-my-surrender-belasco-theatre-2017-2018): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-terms-of-my-surrender-514772): opening-night credits, orchestra and understudies.

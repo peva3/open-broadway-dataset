@@ -306,19 +306,19 @@ people:
       name: "Erica Whelan"
       person_id: "pbp-ericawhelan"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Ted LeFevre"
       person_id: "pbp-tedlefevre"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Brian Russman"
       person_id: "12943"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Anthony Pearson"
       person_id: "6235"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Christopher Cronin"
       person_id: "18047"
   producers:
@@ -377,14 +377,11 @@ people:
       name: "The Weinstein Company"
       person_id: "103957"
     - role: "Producer"
-      name: "Susan Gallin/Mary Lu Roffe"
+      name: "Susan Gallin / Mary Lu Roffe"
       person_id: "ibdbp-susangallinmaryluroffe"
     - role: "Associate Producer for RBT"
       name: "Tim Levy"
       person_id: "104963"
-    - role: "Associate Producer"
-      name: "Douglas G Smith"
-      person_id: "25668"
   crew:
     - role: "production manager"
       name: "Aurora Productions"
@@ -994,13 +991,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Costume Design | Brian Russman |
+| Associate Costume Design by | Brian Russman |
 | Associate Costume Designer | Brian Russman |
-| Associate Lighting Design | Anthony Pearson |
+| Associate Lighting Design by | Anthony Pearson |
 | Associate Lighting Designer | Anthony Pearson |
-| Associate Scenic Design | Ted LeFevre |
+| Associate Scenic Design by | Ted LeFevre |
 | Associate Scenic Designer | Ted LeFevre |
-| Associate Sound Design | Christopher Cronin |
+| Associate Sound Design by | Christopher Cronin |
 | Associate Sound Designer | Christopher Cronin |
 | Costume Design | Rob Howell |
 | Costume Designer | Rob Howell |
@@ -1027,10 +1024,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Douglas G Smith, Douglas Smith, Jill Lenhart |
+| Associate Producer | Douglas Smith, Jill Lenhart |
 | Associate Producer for RBT | Tim Levy |
 | Associate Producer for Robert Boyett Theatricals | Tim Levy |
-| Producer | ACT Productions, Bob Boyett, Broadway+Across+America, Mary Lu Roffe, Matthew Byam Shaw, Robert G Bartner, Sonia Friedman Productions, Susan Gallin/Mary Lu Roffe, Susan Quint Gallin, The Araca Group, The Weinstein Company, Tulchin/Jenkins/DSM, Weinstein Live Entertainment |
+| Producer | ACT Productions, Bob Boyett, Broadway+Across+America, Mary Lu Roffe, Matthew Byam Shaw, Robert G Bartner, Sonia Friedman Productions, Susan Gallin / Mary Lu Roffe, Susan Quint Gallin, The Araca Group, The Weinstein Company, Tulchin/Jenkins/DSM, Weinstein Live Entertainment |
 | associate producer | Douglas G Smith |
 | associate producer (for rbt) | Tim Levy |
 | producer | Matthew Byam Shaw |

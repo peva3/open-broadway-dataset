@@ -483,7 +483,7 @@ people:
       name: "Robert Billig"
       person_id: "93771"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Harold Wheeler"
       person_id: "43476"
     - department: "writing"
@@ -540,6 +540,14 @@ people:
       person_id: "56192"
     - department: "direction"
       role: "Assistant Choreographer"
+      name: "Greg Graham"
+      person_id: "41883"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Jodi Moccia"
+      person_id: "56192"
+    - department: "direction"
+      role: "Assistant Choreographed by"
       name: "Greg Graham"
       person_id: "41883"
     - department: "design"
@@ -675,33 +683,41 @@ people:
       name: "Paul Huntley"
       person_id: "87708"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "David Peterson"
       person_id: "22136"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Thomas Peter Sarr"
       person_id: "104702"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Robert F Wolin"
       person_id: "94082"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Scott Traugott"
       person_id: "99074"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Robert J Martin"
       person_id: "94291"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Brian Russman"
       person_id: "12943"
     - department: "design"
       role: "Make-up Designer"
       name: "Melissa Silver"
       person_id: "78117"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Philip Rosenberg"
+      person_id: "89833"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "John Viesta"
+      person_id: "58736"
     - department: "design"
       role: "Assistant to Costume Designer"
       name: "Donald Sanders"
@@ -710,14 +726,6 @@ people:
       role: "Assistant to Costume Designer"
       name: "Rachel Attridge"
       person_id: "90824"
-    - department: "design"
-      role: "Associate Lighting Design"
-      name: "Philip Rosenberg"
-      person_id: "89833"
-    - department: "design"
-      role: "Assistant Lighting Design"
-      name: "John Viesta"
-      person_id: "58736"
     - department: "design"
       role: "Sound Design Assistant"
       name: "Jeffrey Lee"
@@ -853,9 +861,15 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Automated Lighting Programmer"
+      name: "David Arch"
+      person_id: "21499"
     - role: "Company Manager"
       name: "Leslie A Glassburn"
       person_id: "66634"
+    - role: "Technical Supervisor"
+      name: "Theatresmith Inc"
+      person_id: "103998"
     - role: "Casting"
       name: "Bernard Telsey Casting, Inc."
       person_id: "ibdbp-bernardtelseycastinginc"
@@ -1307,8 +1321,8 @@ No guest appearances recorded.
 | Composer | Jerome Kern |
 | Conductor | Robert Billig |
 | Music Orchestrations | Harold Wheeler |
-| Music orchestrated by | Harold Wheeler |
 | Musical Director | Robert Billig |
+| Orchestrator | Harold Wheeler |
 | Vocal Arrangements | Robert Billig |
 | Vocal arrangements by | Robert Billig |
 | assistant conductor | Howard Joines |
@@ -1322,7 +1336,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Greg Graham |
 | Assistant Choreographer | Greg Graham |
+| Associate Choreographed by | Jodi Moccia |
 | Associate Choreographer | Jodi Moccia |
 | Associate Director | Leigh Silverman |
 | Choreographer | Jerry Mitchell |
@@ -1337,18 +1353,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Brian Russman, Robert J Martin |
+| Assistant Costume Design by | Brian Russman, Robert J Martin |
 | Assistant Costume Designer | Brian Russman, Robert J Martin |
-| Assistant Lighting Design | John Viesta |
+| Assistant Lighting Design by | John Viesta |
 | Assistant Lighting Designer | John Viesta |
-| Assistant Scenic Design | Robert F Wolin, Thomas Peter Sarr |
+| Assistant Scenic Design by | Robert F Wolin, Thomas Peter Sarr |
 | Assistant Scenic Designer | Robert F Wolin, Thomas Peter Sarr |
 | Assistant to Costume Designer | Donald Sanders, Rachel Attridge |
-| Associate Costume Design | Scott Traugott |
+| Associate Costume Design by | Scott Traugott |
 | Associate Costume Designer | Scott Traugott |
-| Associate Lighting Design | Philip Rosenberg |
+| Associate Lighting Design by | Philip Rosenberg |
 | Associate Lighting Designer | Philip S Rosenberg |
-| Associate Scenic Design | David Peterson |
+| Associate Scenic Design by | David Peterson |
 | Associate Scenic Designer | David Peterson |
 | Costume Design | William Ivey Long |
 | Costume Designer | William Ivey Long |
@@ -1391,6 +1407,7 @@ No guest appearances recorded.
 | Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Stage Manager | Jason Trubitt |
 | Associate Company Manager | Janice Jacobson |
+| Automated Lighting Programmer | David Arch |
 | Casting | Bernard Telsey, Bernard Telsey Casting, Inc. |
 | Company Manager | LA Glassburn, Leslie A Glassburn |
 | Dance Captain | Denis Jones |
@@ -1402,7 +1419,7 @@ No guest appearances recorded.
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown |
 | Production Stage Manager | Kristen Harris |
 | Stage Manager | Michael John Egan |
-| Technical Supervisor | Full Stage Productions, LLC |
+| Technical Supervisor | Full Stage Productions, LLC, Theatresmith Inc |
 | advertising | Inc. Spotco |
 | assistant stage manager | Jason Trubitt |
 | associate company manager | Janice Jacobson |
